@@ -136,7 +136,9 @@ struct PassportView: View {
                 .accessibilityLabel("All badges")
             }
         }
-        .etiqoDestinations()
+        // No `etiqoDestinations()` here. The passport is always pushed now, so the stack that
+        // pushed it has already registered Route, and a second registration in the same stack
+        // is ignored with a runtime warning.
     }
 
     /// Passports are roughly 125 × 88mm. Keep that ratio, then shrink to whatever the phone

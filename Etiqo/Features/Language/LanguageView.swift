@@ -19,6 +19,11 @@ struct LanguageView: View {
     }
     private var lexicon: Lexicon? { language.flatMap { content.lexicon($0.code) } }
     private var palette: CountryPalette { country.palette }
+    /// nil for the languages iOS has no voice for, which is most of them. Everything downstream
+    /// treats nil as "this screen has no audio" and simply draws no speakers.
+    private var speechCode: String? {
+        language.flatMap { Speech.code(slug: $0.code, country: country.id) }
+    }
 
     var body: some View {
         ScrollView {
@@ -208,6 +213,7 @@ struct LanguageView: View {
                 .overlay(RoundedRectangle(cornerRadius: CU.R.sm, style: .continuous).strokeBorder(CU.C.hairline, lineWidth: 1))
                 .accessibilityElement(children: .ignore)
                 .accessibilityLabel("\(ch.c), \(ch.r)")
+                .speakable(ch.c, languageCode: speechCode, tint: palette.primary)
             }
         }
         .cuGutter()
@@ -306,42 +312,48 @@ struct LanguageView: View {
         }
     }
 
+    // The speaker sits outside the save button rather than inside its label: a button nested in
+    // another button's label does not reliably get the tap.
     private func wordRow(_ word: LexWord) -> some View {
         let learned = progress.progress(for: country.id).phrasesLearned.contains(word.native)
-        return Button {
-            Haptics.soft()
-            progress.markPhraseLearned(
-                country: country,
-                phrase: Phrase(native: word.native, roman: word.roman, english: word.english, context: "")
-            )
-        } label: {
-            HStack(spacing: CU.S.sm) {
-                VStack(alignment: .leading, spacing: 1) {
-                    Text(word.native)
-                        .font(.system(size: 19, weight: .semibold, design: .rounded))
-                        .foregroundStyle(CU.C.text)
-                        .fixedSize(horizontal: false, vertical: true)
-                    if word.showsRoman {
-                        Text(word.roman).font(.cuCaption).foregroundStyle(CU.C.textFaint)
+        return HStack(spacing: CU.S.xs) {
+            Button {
+                Haptics.soft()
+                progress.markPhraseLearned(
+                    country: country,
+                    phrase: Phrase(native: word.native, roman: word.roman, english: word.english, context: "")
+                )
+            } label: {
+                HStack(spacing: CU.S.sm) {
+                    VStack(alignment: .leading, spacing: 1) {
+                        Text(word.native)
+                            .font(.system(size: 19, weight: .semibold, design: .rounded))
+                            .foregroundStyle(CU.C.text)
+                            .fixedSize(horizontal: false, vertical: true)
+                        if word.showsRoman {
+                            Text(word.roman).font(.cuCaption).foregroundStyle(CU.C.textFaint)
+                        }
                     }
+                    Spacer(minLength: CU.S.sm)
+                    Text(word.english)
+                        .font(.cuCallout).foregroundStyle(CU.C.textSoft)
+                        .multilineTextAlignment(.trailing)
+                    Image(systemName: learned ? "checkmark.circle.fill" : "plus.circle")
+                        .font(.system(size: 18))
+                        .foregroundStyle(learned ? CU.C.jade : palette.primary.opacity(0.55))
                 }
-                Spacer(minLength: CU.S.sm)
-                Text(word.english)
-                    .font(.cuCallout).foregroundStyle(CU.C.textSoft)
-                    .multilineTextAlignment(.trailing)
-                Image(systemName: learned ? "checkmark.circle.fill" : "plus.circle")
-                    .font(.system(size: 18))
-                    .foregroundStyle(learned ? CU.C.jade : palette.primary.opacity(0.55))
+                .contentShape(Rectangle())
             }
-            .padding(.horizontal, CU.S.sm)
-            .padding(.vertical, 10)
-            .frame(maxWidth: .infinity)
-            .background(RoundedRectangle(cornerRadius: CU.R.sm, style: .continuous).fill(CU.C.surface1))
-            .overlay(RoundedRectangle(cornerRadius: CU.R.sm, style: .continuous).strokeBorder(CU.C.hairline, lineWidth: 1))
-            .contentShape(Rectangle())
+            .cuPressable()
+            .accessibilityLabel("\(word.native), \(word.english). \(learned ? "Saved" : "Tap to save")")
+
+            SpeakButton(text: word.native, languageCode: speechCode, size: 30, tint: palette.primary)
         }
-        .cuPressable()
-        .accessibilityLabel("\(word.native), \(word.english). \(learned ? "Saved" : "Tap to save")")
+        .padding(.horizontal, CU.S.sm)
+        .padding(.vertical, 10)
+        .frame(maxWidth: .infinity)
+        .background(RoundedRectangle(cornerRadius: CU.R.sm, style: .continuous).fill(CU.C.surface1))
+        .overlay(RoundedRectangle(cornerRadius: CU.R.sm, style: .continuous).strokeBorder(CU.C.hairline, lineWidth: 1))
     }
 
     // MARK: Shared

@@ -165,6 +165,12 @@ struct UserProgress: Codable {
     var hapticsEnabled: Bool = true
     var reduceCelebration: Bool = false
 
+    /// The language game's entire state, and the only key the game adds here. It is Optional so
+    /// the synthesized decoder uses `decodeIfPresent`: a save file written before the game
+    /// existed still decodes, and nobody's country progress is wiped on the update. Everything
+    /// else nests inside `LanguageProgress`, which hand-writes its decoder for the same reason.
+    var language: LanguageProgress? = nil
+
     var accuracy: Double { totalAnswered == 0 ? 0 : Double(totalCorrect) / Double(totalAnswered) }
 }
 
@@ -289,8 +295,17 @@ final class ProgressStore {
         let dir = (try? FileManager.default.url(for: .applicationSupportDirectory, in: .userDomainMask, appropriateFor: nil, create: true))
             ?? URL.documentsDirectory
         url = dir.appendingPathComponent(filename)
-        if let d = try? Data(contentsOf: url), let p = try? JSONDecoder().decode(UserProgress.self, from: d) {
-            data = p
+        if let d = try? Data(contentsOf: url) {
+            if let p = try? JSONDecoder().decode(UserProgress.self, from: d) {
+                data = p
+            } else {
+                // A file that exists but will not decode is somebody's whole history. Keep it
+                // before starting over, so a bad schema change is recoverable rather than silent.
+                let backup = url.deletingLastPathComponent()
+                    .appendingPathComponent("etiqo-progress.corrupt-\(Int(Date().timeIntervalSince1970)).json")
+                try? d.write(to: backup, options: .atomic)
+                data = UserProgress()
+            }
         } else {
             data = UserProgress()
         }
@@ -301,8 +316,31 @@ final class ProgressStore {
         try? d.write(to: url, options: .atomic)
     }
 
+    /// Writes `data` as it stands. The language game pays Miles, touches the streak and checks
+    /// badges after `updateLanguage` has already written the file, and none of those three saves
+    /// on its own, so without this a finished stop lands on disk while the Miles it earned do not.
+    func flush() { save() }
+
+    /// Main actor because the pronunciation switch lives in its own file next to this one, and
+    /// "delete all my data" that leaves one preference behind is not a delete.
+    @MainActor
     func resetEverything() {
         data = UserProgress()
+        // `setHaptics` keeps the runtime flag and the stored value in step, and a reset has to do
+        // the same: the flag is otherwise only re-read at launch, so the toggle would read on
+        // while every tap stayed silent until the next cold start.
+        Haptics.enabled = data.hapticsEnabled
+        save()
+        Speaker.shared.forgetPreference()
+    }
+
+    /// The one door into the language game's state. `data`'s setter and `save()` are file
+    /// private, and the game lives in Game*.swift, so every mutation it makes comes through
+    /// here rather than the store being opened up wholesale.
+    func updateLanguage(_ body: (inout LanguageProgress) -> Void) {
+        var lang = data.language ?? LanguageProgress()
+        body(&lang)
+        data.language = lang
         save()
     }
 
@@ -352,7 +390,9 @@ final class ProgressStore {
 
     // MARK: Miles
 
-    private func award(_ amount: Int, celebrate: Bool = false) {
+    /// Internal rather than private so the language game can pay into the same economy from
+    /// its own file. There is one currency, not two.
+    func award(_ amount: Int, celebrate: Bool = false) {
         guard amount > 0 else { return }
         let before = level
         data.miles += amount

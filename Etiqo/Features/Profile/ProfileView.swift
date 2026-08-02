@@ -22,6 +22,7 @@ struct ProfileView: View {
                 weekSection
                 activitySection
                 badgesSection
+                passportRow
                 destinationsCard
 
                 Color.clear.frame(height: 8)
@@ -311,6 +312,48 @@ struct ProfileView: View {
             }
         }
         .cuScrollReveal()
+    }
+
+    // MARK: Passport
+
+    /// The passport used to be a tab. It reads better here, next to the rank and the badges it
+    /// prints, than as a fifth surface competing with the ones you use while travelling.
+    private var passportRow: some View {
+        NavigationLink(value: Route.passport) {
+            HStack(spacing: CU.S.sm) {
+                rowIcon("book.closed.fill")
+                VStack(alignment: .leading, spacing: 1) {
+                    Text("Passport").font(.cuSubhead).foregroundStyle(CU.C.text)
+                    Text(passportSubtitle)
+                        .font(.cuCaption)
+                        .foregroundStyle(CU.C.textFaint)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                Spacer(minLength: 0)
+                Image(systemName: "chevron.right")
+                    .font(.system(size: 13, weight: .bold))
+                    .foregroundStyle(CU.C.textFaint)
+            }
+            .padding(CU.S.md)
+            .contentShape(Rectangle())
+        }
+        .cuPressable()
+        .cuCard()
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel("Passport. \(passportSubtitle)")
+        .accessibilityAddTraits(.isButton)
+        .cuScrollReveal()
+    }
+
+    private var passportSubtitle: String {
+        guard stampedCount > 0 else {
+            return "Your travel document, waiting on its first stamp"
+        }
+        let stamps = "\(stampedCount) stamp\(stampedCount == 1 ? "" : "s")"
+        guard sealedCount > 0 else {
+            return "\(stamps) inked in, page by page"
+        }
+        return "\(stamps), \(sealedCount) sealed, bound like the real thing"
     }
 
     // MARK: Destinations + settings

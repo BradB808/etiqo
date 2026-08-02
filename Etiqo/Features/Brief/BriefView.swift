@@ -209,10 +209,16 @@ struct BriefView: View {
     // MARK: Say this
 
     private func sayThisSection(_ country: Country) -> some View {
-        VStack(alignment: .leading, spacing: CU.S.sm) {
-            SectionHeader(title: "Say this", subtitle: "Tap to save it · hold to copy")
+        // One lookup for the whole section. nil means this destination's phrases are in a language
+        // iOS cannot speak, and every speaker below quietly disappears.
+        let code = Speech.code(for: country, content: content)
 
-            greetingCard(country)
+        return VStack(alignment: .leading, spacing: CU.S.sm) {
+            SectionHeader(title: "Say this",
+                          subtitle: code == nil ? "Tap to save it · hold to copy"
+                                                : "Tap to save it · hold to copy · speaker to hear it")
+
+            greetingCard(country, code: Speech.code(for: country, text: country.greeting.native, content: content))
 
             if !country.bestPhrase.isEmpty {
                 bestPhraseCard(country)
@@ -230,6 +236,9 @@ struct BriefView: View {
                             phrase: phrase,
                             learned: learned.contains(phrase.native),
                             accent: country.palette.primary,
+                            // Per phrase, not per section: Singapore's list runs Malay, Mandarin
+                            // and Tamil, and each one deserves its own voice or none.
+                            languageCode: Speech.code(for: country, text: phrase.native, content: content),
                             onTap: { save(phrase, in: country) },
                             onCopy: { copy(phrase.native) }
                         )
@@ -259,7 +268,7 @@ struct BriefView: View {
         }
     }
 
-    private func greetingCard(_ country: Country) -> some View {
+    private func greetingCard(_ country: Country, code: String?) -> some View {
         let g = country.greeting
         return HStack(alignment: .top, spacing: 0) {
             Rectangle()
@@ -306,7 +315,8 @@ struct BriefView: View {
             .frame(maxWidth: .infinity, alignment: .leading)
             .padding(CU.S.md)
 
-            VStack {
+            VStack(spacing: CU.S.xs) {
+                SpeakButton(text: g.native, languageCode: code, size: 34, tint: country.palette.primary)
                 Button {
                     copy(g.native)
                 } label: {
@@ -717,75 +727,86 @@ private struct BriefPhraseRow: View {
     let phrase: Phrase
     let learned: Bool
     let accent: Color
+    /// nil when this destination has no voice. The strip below then never appears.
+    let languageCode: String?
     let onTap: () -> Void
     let onCopy: () -> Void
 
     var body: some View {
-        Button(action: onTap) {
-            HStack(alignment: .top, spacing: CU.S.sm) {
-                VStack(alignment: .leading, spacing: 4) {
-                    Text(phrase.native)
-                        .font(.system(size: 26, weight: .semibold))
-                        .foregroundStyle(CU.C.text)
-                        .multilineTextAlignment(.leading)
-                        .fixedSize(horizontal: false, vertical: true)
-
-                    if phrase.showsRomanization {
-                        Text(phrase.roman)
-                            .font(.system(size: 16, weight: .medium))
-                            .foregroundStyle(CU.C.textSoft)
+        // The speakers live outside the save button rather than inside its label, because a button
+        // nested in another button's label does not reliably get the tap.
+        VStack(alignment: .leading, spacing: 0) {
+            Button(action: onTap) {
+                HStack(alignment: .top, spacing: CU.S.sm) {
+                    VStack(alignment: .leading, spacing: 4) {
+                        Text(phrase.native)
+                            .font(.system(size: 26, weight: .semibold))
+                            .foregroundStyle(CU.C.text)
                             .multilineTextAlignment(.leading)
                             .fixedSize(horizontal: false, vertical: true)
-                    }
 
-                    Text(phrase.english)
-                        .font(.cuBody)
-                        .foregroundStyle(CU.C.textFaint)
-                        .multilineTextAlignment(.leading)
-                        .fixedSize(horizontal: false, vertical: true)
+                        if phrase.showsRomanization {
+                            Text(phrase.roman)
+                                .font(.system(size: 16, weight: .medium))
+                                .foregroundStyle(CU.C.textSoft)
+                                .multilineTextAlignment(.leading)
+                                .fixedSize(horizontal: false, vertical: true)
+                        }
 
-                    if !phrase.context.isEmpty {
-                        Text(phrase.context)
-                            .font(.cuCaption)
+                        Text(phrase.english)
+                            .font(.cuBody)
                             .foregroundStyle(CU.C.textFaint)
                             .multilineTextAlignment(.leading)
-                            .lineLimit(2)
                             .fixedSize(horizontal: false, vertical: true)
-                            .padding(.top, 2)
+
+                        if !phrase.context.isEmpty {
+                            Text(phrase.context)
+                                .font(.cuCaption)
+                                .foregroundStyle(CU.C.textFaint)
+                                .multilineTextAlignment(.leading)
+                                .lineLimit(2)
+                                .fixedSize(horizontal: false, vertical: true)
+                                .padding(.top, 2)
+                        }
                     }
-                }
 
-                Spacer(minLength: 0)
+                    Spacer(minLength: 0)
 
-                Image(systemName: learned ? "checkmark.circle.fill" : "plus.circle")
-                    .font(.system(size: 21, weight: learned ? .bold : .regular))
-                    .foregroundStyle(learned ? CU.C.jade : CU.C.strokeStrong)
-                    .padding(.top, 3)
-            }
-            .padding(CU.S.md)
-            .frame(maxWidth: .infinity, alignment: .leading)
-            .frame(minHeight: 72, alignment: .top)
-            .cuCard(radius: CU.R.md,
-                    fill: CU.C.surface1,
-                    stroke: learned ? CU.C.jade.opacity(0.35) : CU.C.hairline)
-            .overlay(alignment: .leading) {
-                if learned {
-                    Capsule()
-                        .fill(accent.opacity(0.0))
-                        .frame(width: 0)
+                    Image(systemName: learned ? "checkmark.circle.fill" : "plus.circle")
+                        .font(.system(size: 21, weight: learned ? .bold : .regular))
+                        .foregroundStyle(learned ? CU.C.jade : CU.C.strokeStrong)
+                        .padding(.top, 3)
                 }
+                .contentShape(Rectangle())
             }
-            .contentShape(Rectangle())
+            .cuPressable()
+            .simultaneousGesture(
+                LongPressGesture(minimumDuration: 0.45).onEnded { _ in onCopy() }
+            )
+            .accessibilityElement(children: .ignore)
+            .accessibilityLabel("\(phrase.native). \(phrase.showsRomanization ? phrase.roman + ". " : "")\(phrase.english)")
+            .accessibilityValue(learned ? "Saved to your phrasebook" : "Not saved")
+            .accessibilityHint("Double tap to save this phrase")
+            .accessibilityAction(named: "Copy") { onCopy() }
+
+            if Speech.canSpeak(phrase.native, in: languageCode) {
+                HStack(spacing: CU.S.xs) {
+                    SpeakButton(text: phrase.native, languageCode: languageCode, size: 34, tint: accent)
+                    SpeakButton(text: phrase.native, languageCode: languageCode, slow: true, size: 34, tint: accent)
+                    Text("Normal · slow")
+                        .font(.cuMicro)
+                        .foregroundStyle(CU.C.textFaint)
+                        .accessibilityHidden(true)
+                }
+                .padding(.top, CU.S.sm)
+            }
         }
-        .cuPressable()
-        .simultaneousGesture(
-            LongPressGesture(minimumDuration: 0.45).onEnded { _ in onCopy() }
-        )
-        .accessibilityElement(children: .ignore)
-        .accessibilityLabel("\(phrase.native). \(phrase.showsRomanization ? phrase.roman + ". " : "")\(phrase.english)")
-        .accessibilityValue(learned ? "Saved to your phrasebook" : "Not saved")
-        .accessibilityHint("Double tap to save this phrase")
-        .accessibilityAction(named: "Copy") { onCopy() }
+        .padding(CU.S.md)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .frame(minHeight: 72, alignment: .top)
+        .cuCard(radius: CU.R.md,
+                fill: CU.C.surface1,
+                stroke: learned ? CU.C.jade.opacity(0.35) : CU.C.hairline)
     }
 }
 

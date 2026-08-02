@@ -23,6 +23,18 @@ extension Color {
     static func adaptive(light: String, dark: String) -> Color {
         Color(UIColor { $0.userInterfaceStyle == .dark ? UIColor(Color(hex: dark)) : UIColor(Color(hex: light)) })
     }
+
+    /// WCAG relative luminance. Used to pick which of the two fixed on-colours a flag colour can
+    /// carry, since the 200 palettes run from #F5F10A to #0723B0 and one answer does not cover both.
+    var cuLuminance: Double {
+        var r: CGFloat = 0, g: CGFloat = 0, b: CGFloat = 0, a: CGFloat = 0
+        UIColor(self).getRed(&r, green: &g, blue: &b, alpha: &a)
+        func channel(_ v: CGFloat) -> Double {
+            let x = max(0, min(1, Double(v)))
+            return x <= 0.03928 ? x / 12.92 : pow((x + 0.055) / 1.055, 2.4)
+        }
+        return 0.2126 * channel(r) + 0.7152 * channel(g) + 0.0722 * channel(b)
+    }
 }
 
 // MARK: - Design tokens
@@ -59,6 +71,12 @@ enum CU {
         static let textSoft  = Color.adaptive(light: "#5A5049", dark: "#C2B8B0")
         static let textFaint = Color.adaptive(light: "#8A7F76", dark: "#8C837C")
         static let onBrand   = Color.adaptive(light: "#FFFFFF", dark: "#0D0B0A")
+
+        /// Fixed, not adaptive. These are for content sitting on a flag colour, and a flag colour
+        /// is the same hex in both interface styles: an adaptive on-colour would go near-black on
+        /// a navy the moment the user turned the lights off.
+        static let onColorLight = Color(hex: "#FFFFFF")
+        static let onColorDark  = Color(hex: "#12100E")
 
         // ---- Brand ----------------------------------------------------------
         // Burnt off-orange. #BC521F clears 4.8:1 on white, so it can carry text as
@@ -165,21 +183,34 @@ extension Severity {
 // MARK: - Typography
 
 extension Font {
-    static func cuDisplay(_ size: CGFloat, _ weight: Font.Weight = .bold) -> Font {
-        .system(size: size, weight: weight, design: .rounded)
+
+    /// Dynamic Type for the fixed point sizes below.
+    ///
+    /// `Font.system(size:)` does not scale, and every screen in the app is drawn from these
+    /// tokens, so nothing responded to the text size setting at all. Scaling is capped rather
+    /// than uncapped: at AX5 an uncapped 26pt title is 60pt and pushes the four options of a
+    /// question off the screen it is being answered on, which is the same trade `NativeText`
+    /// already makes for native headwords. The larger a token starts, the tighter its cap: a
+    /// display size is already loud, a caption is the one that has to grow.
+    private static func scaled(_ size: CGFloat, _ style: UIFont.TextStyle, _ cap: CGFloat) -> CGFloat {
+        min(UIFontMetrics(forTextStyle: style).scaledValue(for: size), size * cap)
     }
-    static var cuHero: Font { .system(size: 34, weight: .heavy, design: .rounded) }
-    static var cuTitle: Font { .system(size: 26, weight: .bold, design: .rounded) }
-    static var cuHeading: Font { .system(size: 20, weight: .bold, design: .rounded) }
-    static var cuSubhead: Font { .system(size: 17, weight: .semibold, design: .rounded) }
-    static var cuBody: Font { .system(size: 16, weight: .regular) }
-    static var cuBodyMedium: Font { .system(size: 16, weight: .medium) }
-    static var cuCallout: Font { .system(size: 15, weight: .regular) }
-    static var cuLabel: Font { .system(size: 14, weight: .semibold, design: .rounded) }
-    static var cuCaption: Font { .system(size: 12.5, weight: .medium, design: .rounded) }
-    static var cuMicro: Font { .system(size: 11, weight: .bold, design: .rounded) }
+
+    static func cuDisplay(_ size: CGFloat, _ weight: Font.Weight = .bold) -> Font {
+        .system(size: scaled(size, .title2, 1.35), weight: weight, design: .rounded)
+    }
+    static var cuHero: Font { .system(size: scaled(34, .largeTitle, 1.3), weight: .heavy, design: .rounded) }
+    static var cuTitle: Font { .system(size: scaled(26, .title1, 1.35), weight: .bold, design: .rounded) }
+    static var cuHeading: Font { .system(size: scaled(20, .title3, 1.4), weight: .bold, design: .rounded) }
+    static var cuSubhead: Font { .system(size: scaled(17, .headline, 1.45), weight: .semibold, design: .rounded) }
+    static var cuBody: Font { .system(size: scaled(16, .body, 1.6), weight: .regular) }
+    static var cuBodyMedium: Font { .system(size: scaled(16, .body, 1.6), weight: .medium) }
+    static var cuCallout: Font { .system(size: scaled(15, .callout, 1.6), weight: .regular) }
+    static var cuLabel: Font { .system(size: scaled(14, .subheadline, 1.6), weight: .semibold, design: .rounded) }
+    static var cuCaption: Font { .system(size: scaled(12.5, .caption1, 1.7), weight: .medium, design: .rounded) }
+    static var cuMicro: Font { .system(size: scaled(11, .caption2, 1.7), weight: .bold, design: .rounded) }
     static func cuStat(_ size: CGFloat) -> Font {
-        .system(size: size, weight: .heavy, design: .rounded).monospacedDigit()
+        .system(size: scaled(size, .title2, 1.3), weight: .heavy, design: .rounded).monospacedDigit()
     }
 }
 

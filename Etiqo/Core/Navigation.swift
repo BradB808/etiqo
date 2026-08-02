@@ -12,6 +12,7 @@ enum Route: Hashable {
     case settings
     case stamps
     case profile
+    case passport
 }
 
 /// Registered once per NavigationStack so any screen can push by value.
@@ -45,6 +46,7 @@ struct EtiqoDestinations: ViewModifier {
             case .settings:   SettingsView()
             case .stamps:     StampsGridView()
             case .profile:    ProfileView()
+            case .passport:   PassportView()
             }
         }
     }

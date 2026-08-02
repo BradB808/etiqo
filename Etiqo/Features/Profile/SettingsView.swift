@@ -9,6 +9,13 @@ struct SettingsView: View {
     @State private var draftCountry: String?
     @State private var confirmReset = false
     @State private var deleted = false
+    /// The course the user has asked to start over, held until they confirm.
+    @State private var resetting: CourseSummary?
+
+    private var startedCourses: [CourseSummary] {
+        let started = Set(progress.startedCourseCodes)
+        return LanguageCatalog.summaries(content).filter { started.contains($0.code) }
+    }
 
     private var appVersion: String {
         let v = Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "1.0"
@@ -18,7 +25,7 @@ struct SettingsView: View {
 
     var body: some View {
         List {
-            Section("Feel") {
+            Section {
                 Toggle(isOn: Binding(
                     get: { progress.data.hapticsEnabled },
                     set: { progress.setHaptics($0) }
@@ -32,11 +39,21 @@ struct SettingsView: View {
                     settingLabel("speaker.wave.2.fill", "Sound", "Audio cues in quizzes")
                 }
                 Toggle(isOn: Binding(
+                    get: { Speaker.shared.isEnabled },
+                    set: { Speaker.shared.isEnabled = $0 }
+                )) {
+                    settingLabel("waveform", "Pronunciation", "Speakers on words and phrases you can tap to hear")
+                }
+                Toggle(isOn: Binding(
                     get: { progress.data.reduceCelebration },
                     set: { progress.setReduceCelebration($0) }
                 )) {
                     settingLabel("sparkles", "Calmer celebrations", "Skip the confetti when you earn a stamp")
                 }
+            } header: {
+                Text("Feel")
+            } footer: {
+                Text("Pronunciation uses the voices built into iOS, on your device and offline. Some of Etiqo's 119 languages have no voice on iOS, and those simply show no speaker.")
             }
 
             Section("Learning") {
@@ -53,6 +70,31 @@ struct SettingsView: View {
                 } label: {
                     countryRow("airplane.departure", "Focus destination", progress.data.focusCountryId,
                                "Shown on Today and in your Brief")
+                }
+                Toggle(isOn: Binding(
+                    get: { progress.language.hideTimers },
+                    set: { progress.setHideTimers($0) }
+                )) {
+                    settingLabel("stopwatch", "Hide the stopwatch",
+                                 "Match up still cannot be failed. This just removes the readout.")
+                }
+            }
+
+            if !startedCourses.isEmpty {
+                Section {
+                    ForEach(startedCourses, id: \.code) { summary in
+                        Button(role: .destructive) {
+                            resetting = summary
+                        } label: {
+                            settingLabel("arrow.counterclockwise", summary.name,
+                                         "Back to stop one. Your miles and badges stay.")
+                            .foregroundStyle(CU.C.danger)
+                        }
+                    }
+                } header: {
+                    Text("Start a course over")
+                } footer: {
+                    Text("Only that course's path and word memory are cleared. Everything else on this iPhone is untouched.")
                 }
             }
 
@@ -90,7 +132,7 @@ struct SettingsView: View {
                     confirmReset = true
                 } label: {
                     settingLabel("trash.fill", "Delete all my data",
-                                 "Removes your miles, level, streak, stamps, badges, saved phrases and country choices from this iPhone.")
+                                 "Removes your miles, level, streak, stamps, badges, saved phrases, language courses and country choices from this iPhone.")
                     .foregroundStyle(CU.C.danger)
                 }
             } header: {
@@ -117,7 +159,21 @@ struct SettingsView: View {
             }
             Button("Keep my data", role: .cancel) {}
         } message: {
-            Text("Your miles, level, streak, stamps, badges, saved phrases and country choices will be erased from this iPhone. This can't be undone.")
+            Text("Your miles, level, streak, stamps, badges, saved phrases, language courses and country choices will be erased from this iPhone. This can't be undone.")
+        }
+        .confirmationDialog("Start \(resetting?.name ?? "this course") over?",
+                            isPresented: Binding(get: { resetting != nil },
+                                                 set: { if !$0 { resetting = nil } }),
+                            titleVisibility: .visible) {
+            Button("Start over", role: .destructive) {
+                guard let code = resetting?.code else { return }
+                Haptics.warning()
+                progress.resetCourse(code)
+                resetting = nil
+            }
+            Button("Keep my progress", role: .cancel) { resetting = nil }
+        } message: {
+            Text("The path goes back to stop one and the words this course remembers are forgotten. Your miles, level and badges are not touched.")
         }
         .alert("Data deleted", isPresented: $deleted) {
             Button("OK", role: .cancel) {}

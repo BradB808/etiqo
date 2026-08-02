@@ -379,7 +379,10 @@ struct PrimaryButton: View {
                 if let symbol { Image(systemName: symbol).font(.system(size: 16, weight: .bold)) }
                 Text(title).font(.cuSubhead)
             }
-            .foregroundStyle(foreground)
+            // The disabled fill is a pale warm grey, so the caller's foreground goes with it:
+            // "Check" in white on surface4 measured 1.49:1, and that is the one word the user
+            // needs in order to know what the button is for.
+            .foregroundStyle(enabled ? foreground : CU.C.textFaint)
             .frame(maxWidth: fullWidth ? .infinity : nil)
             .padding(.horizontal, fullWidth ? 0 : 22)
             .padding(.vertical, 16)

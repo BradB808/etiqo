@@ -324,7 +324,9 @@ struct CountryDetailView: View {
             VStack(spacing: CU.S.xs) {
                 ForEach(Array(country.phrases.prefix(4).enumerated()), id: \.offset) { _, phrase in
                     PhraseRow(phrase: phrase, tint: palette.primary,
-                              learned: cp.phrasesLearned.contains(phrase.native)) {
+                              learned: cp.phrasesLearned.contains(phrase.native),
+                              // Resolved per phrase: a multilingual country's list is not one language.
+                              languageCode: Speech.code(for: country, text: phrase.native, content: content)) {
                         progress.markPhraseLearned(country: country, phrase: phrase)
                     }
                 }
@@ -489,37 +491,46 @@ struct PhraseRow: View {
     let phrase: Phrase
     var tint: Color
     var learned: Bool
+    /// nil when the destination has no voice, and then no speaker is drawn at all.
+    var languageCode: String? = nil
     var onLearn: () -> Void
 
     var body: some View {
-        Button {
-            Haptics.soft()
-            onLearn()
-        } label: {
-            HStack(alignment: .center, spacing: CU.S.sm) {
-                VStack(alignment: .leading, spacing: 2) {
-                    Text(phrase.native)
-                        .font(.system(size: 19, weight: .semibold, design: .rounded))
-                        .foregroundStyle(CU.C.text)
-                        .fixedSize(horizontal: false, vertical: true)
-                    if phrase.showsRomanization {
-                        Text(phrase.roman).font(.cuCaption).foregroundStyle(CU.C.textFaint)
+        // The speaker sits beside the save button, not inside its label: a button nested in another
+        // button's label does not reliably get the tap.
+        HStack(spacing: CU.S.xs) {
+            Button {
+                Haptics.soft()
+                onLearn()
+            } label: {
+                HStack(alignment: .center, spacing: CU.S.sm) {
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text(phrase.native)
+                            .font(.system(size: 19, weight: .semibold, design: .rounded))
+                            .foregroundStyle(CU.C.text)
+                            .fixedSize(horizontal: false, vertical: true)
+                        if phrase.showsRomanization {
+                            Text(phrase.roman).font(.cuCaption).foregroundStyle(CU.C.textFaint)
+                        }
+                        Text(phrase.english).font(.cuCallout).foregroundStyle(CU.C.textSoft)
+                        if !phrase.context.isEmpty {
+                            Text(phrase.context).font(.cuMicro).foregroundStyle(CU.C.textFaint)
+                        }
                     }
-                    Text(phrase.english).font(.cuCallout).foregroundStyle(CU.C.textSoft)
-                    if !phrase.context.isEmpty {
-                        Text(phrase.context).font(.cuMicro).foregroundStyle(CU.C.textFaint)
-                    }
+                    Spacer(minLength: 0)
+                    Image(systemName: learned ? "checkmark.circle.fill" : "plus.circle")
+                        .font(.system(size: 20))
+                        .foregroundStyle(learned ? CU.C.jade : tint.opacity(0.6))
                 }
-                Spacer(minLength: 0)
-                Image(systemName: learned ? "checkmark.circle.fill" : "plus.circle")
-                    .font(.system(size: 20))
-                    .foregroundStyle(learned ? CU.C.jade : tint.opacity(0.6))
+                .contentShape(Rectangle())
             }
-            .padding(CU.S.sm)
-            .frame(maxWidth: .infinity, alignment: .leading)
-            .cuCard(radius: CU.R.md)
+            .cuPressable()
+            .accessibilityLabel("\(phrase.native), \(phrase.english). \(learned ? "Learned" : "Tap to mark learned")")
+
+            SpeakButton(text: phrase.native, languageCode: languageCode, size: 32, tint: tint)
         }
-        .cuPressable()
-        .accessibilityLabel("\(phrase.native), \(phrase.english). \(learned ? "Learned" : "Tap to mark learned")")
+        .padding(CU.S.sm)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .cuCard(radius: CU.R.md)
     }
 }

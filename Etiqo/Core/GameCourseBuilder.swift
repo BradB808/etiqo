@@ -1,0 +1,589 @@
+import Foundation
+
+/// Builds the whole route for one language: legs, stops, and the order they sit in.
+///
+/// Every lexicon in the bundle has the same 50 words in the same eight categories, so the word
+/// spine below is fixed for all 119 courses and the builder never has to handle a ragged lexicon.
+/// Everything that does vary (a writing system or none, a phrase pool of 130 or of 3) is handled
+/// by the capability set rather than by special cases.
+enum CourseBuilder {
+
+    struct LegSpec {
+        let slug: String
+        let title: String
+        let subtitle: String
+        let category: LexCategory
+    }
+
+    static let spine: [LegSpec] = [
+        .init(slug: "l1", title: "Arrival", subtitle: "Hello, please, thank you", category: .greetings),
+        .init(slug: "l2", title: "Getting by", subtitle: "The words that get you through a door", category: .survival),
+        .init(slug: "l3", title: "Numbers", subtitle: "Prices, platforms, room numbers", category: .numbers),
+        .init(slug: "l4", title: "Finding your way", subtitle: "Left, right, and where is it", category: .directions),
+        .init(slug: "l5", title: "Eating", subtitle: "Ordering without pointing", category: .food),
+        .init(slug: "l6", title: "Money and shops", subtitle: "How much, and how to pay", category: .shopping),
+        .init(slug: "l7", title: "Time", subtitle: "Today, tomorrow, now", category: .time),
+        .init(slug: "l8", title: "If something goes wrong", subtitle: "The three words you hope not to need", category: .emergency),
+    ]
+
+    /// Words per teaching stop. Chunking is by count, not by hard-coded stops, so a bigger
+    /// lexicon in a later phase absorbs into the same structure with no redesign.
+    static let wordsPerStop = 4
+    /// Characters per script stop. A row of six or fewer is never split: the Japanese gojuon is
+    /// learned in rows of five and the existing character grid already makes that point.
+    static let charsPerStop = 6
+
+    // MARK: Entry point
+
+    static func build(code: String,
+                      languageName: String,
+                      lexicon: Lexicon,
+                      scripts: [WritingScript],
+                      latinVariant: LatinVariant?,
+                      latinKey: String?,
+                      phrases: [AttributedPhrase],
+                      countryIds: [String],
+                      representativeCountryId: String?) -> Course {
+
+        let capabilities = capabilities(lexicon: lexicon,
+                                        scripts: scripts,
+                                        latinVariant: latinVariant,
+                                        phrases: phrases,
+                                        countryIds: countryIds)
+
+        let runs = scriptRuns(scripts)
+        // The first two script stops sit before leg one, so the user meets the writing system
+        // immediately. The rest are dealt round robin between the word legs: twenty hiragana
+        // stops before the word "hello" would kill the course.
+        let prologueRuns = Array(runs.prefix(2))
+        let remainingRuns = Array(runs.dropFirst(2))
+
+        let situationPlan = situationPlan(phrases: phrases)
+        var index = 0
+        var taught: [String] = []
+        var legs: [Leg] = []
+
+        // Prologue: the writing system, or the sounds of a Latin variant, or the tips.
+        if let prologue = prologueLeg(code: code,
+                                      runs: prologueRuns,
+                                      scripts: scripts,
+                                      latinVariant: latinVariant,
+                                      lexicon: lexicon,
+                                      index: &index,
+                                      taught: taught) {
+            legs.append(prologue)
+        }
+
+        for (legIndex, spec) in spine.enumerated() {
+            let legId = "\(code).\(spec.slug)"
+            let words = lexicon.words(in: spec.category)
+            var stops: [Stop] = []
+
+            let sizes = chunkSizes(total: words.count, maxPer: wordsPerStop)
+            var cursor = 0
+            var teaching: [Stop] = []
+            for (i, size) in sizes.enumerated() {
+                let chunk = Array(words[cursor..<min(cursor + size, words.count)])
+                cursor += size
+                teaching.append(Stop(id: "\(legId).s\(i + 1)",
+                                     legId: legId,
+                                     kind: .teaching,
+                                     title: chunk.first?.english.capitalizedFirst ?? spec.title,
+                                     subtitle: "\(chunk.count) new words",
+                                     index: 0,
+                                     slotCount: teachingSlots(newWords: chunk.count),
+                                     newWordIds: chunk.map(\.id),
+                                     categories: [spec.category]))
+            }
+
+            // Script stops for this leg, dealt round robin so no leg is all alphabet.
+            let mine = remainingRuns.enumerated()
+                .filter { $0.offset % spine.count == legIndex }
+                .map(\.element)
+            var scriptStops: [Stop] = []
+            for (i, run) in mine.enumerated() {
+                scriptStops.append(scriptStop(id: "\(legId).c\(i + 1)",
+                                              legId: legId,
+                                              run: run,
+                                              isFirst: false))
+            }
+
+            // Interleave so the path alternates rather than front loading either kind.
+            var a = 0, b = 0
+            while a < teaching.count || b < scriptStops.count {
+                if a < teaching.count { stops.append(teaching[a]); a += 1 }
+                if b < scriptStops.count { stops.append(scriptStops[b]); b += 1 }
+            }
+
+            // One language, many borders. Late in the course, and only where the language
+            // actually crosses one.
+            if legIndex == 6, capabilities.supports(.borders) {
+                stops.append(Stop(id: "\(legId).b1",
+                                  legId: legId,
+                                  kind: .borders,
+                                  title: "Many borders",
+                                  subtitle: "Same words, different room",
+                                  index: 0,
+                                  slotCount: 6,
+                                  categories: [spec.category]))
+            }
+
+            if let assigned = situationPlan[legIndex], !assigned.isEmpty {
+                stops.append(Stop(id: "\(legId).r1",
+                                  legId: legId,
+                                  kind: .situation,
+                                  title: "Read the room",
+                                  subtitle: assigned.count == 1 ? "One scene" : "\(assigned.count) scenes",
+                                  index: 0,
+                                  slotCount: assigned.count * 2 + 2,
+                                  phraseIds: assigned.map(\.id),
+                                  categories: [spec.category]))
+            }
+
+            stops.append(Stop(id: "\(legId).cp",
+                              legId: legId,
+                              kind: .checkpoint,
+                              title: "Checkpoint",
+                              subtitle: "12 items from \(spec.title.lowercased())",
+                              index: 0,
+                              slotCount: 12,
+                              categories: [spec.category]))
+
+            let numbered = stops.map { stop -> Stop in
+                let s = renumber(stop, index: index, review: taught)
+                index += 1
+                taught += stop.newWordIds
+                return s
+            }
+
+            legs.append(Leg(id: legId,
+                            title: spec.title,
+                            subtitle: spec.subtitle,
+                            symbol: spec.category.symbol,
+                            category: spec.category,
+                            stops: numbered,
+                            isPrologue: false))
+        }
+
+        // Departure. The path visibly ends, on purpose.
+        let departureId = "\(code).departure"
+        let departure = Stop(id: "\(departureId).s1",
+                             legId: departureId,
+                             kind: .departure,
+                             title: "Departure",
+                             subtitle: "20 items across everything",
+                             index: index,
+                             slotCount: 20,
+                             reviewWordIds: taught,
+                             categories: LexCategory.allCases)
+        legs.append(Leg(id: departureId,
+                        title: "Departure",
+                        subtitle: "Everything, one last time",
+                        symbol: "airplane.departure",
+                        category: nil,
+                        stops: [departure],
+                        isPrologue: false))
+
+        return Course(code: code,
+                      language: languageName,
+                      representativeCountryId: representativeCountryId,
+                      countryIds: countryIds,
+                      legs: legs,
+                      capabilities: capabilities,
+                      lexicon: lexicon,
+                      scripts: scripts,
+                      latinVariant: latinVariant,
+                      latinKey: latinKey,
+                      phrases: phrases)
+    }
+
+    // MARK: Capabilities
+
+    static func capabilities(lexicon: Lexicon,
+                             scripts: [WritingScript],
+                             latinVariant: LatinVariant?,
+                             phrases: [AttributedPhrase],
+                             countryIds: [String]) -> CourseCapabilities {
+        var caps = CourseCapabilities()
+        caps.scripts = scripts
+        caps.latinVariant = latinVariant
+        caps.phrasePool = phrases
+        caps.countryIds = countryIds
+
+        caps.tileableWords = Set(lexicon.words.filter { TileSplit.split($0) != nil }.map(\.id))
+        caps.typeableWords = Set(lexicon.words.filter { TileSplit.typeTarget($0).count >= 3 }.map(\.id))
+
+        // The floor. Every course has 50 words with no duplicate glosses, so these three are
+        // always available and word to meaning is the backstop every preference list ends on.
+        var kinds: Set<ExerciseKind> = [.present, .wordToMeaning, .meaningToWord, .matchPairs, .oddOneOut]
+
+        if !lexicon.words(in: .numbers).isEmpty {
+            kinds.insert(.numeralDrill)
+            kinds.insert(.numeralRecall)
+        }
+        if !lexicon.pronunciationTips.isEmpty { kinds.insert(.tipRecall) }
+
+        if !scripts.isEmpty {
+            kinds.formUnion([.scriptRow, .glyphRecognition, .glyphRecall, .spotTheCharacter])
+        }
+        if lexicon.words.filter(\.showsRoman).count >= 4 { kinds.insert(.transliterationRead) }
+        // Gate per word, not per language. Chinese only has nine qualifying words, and the
+        // factory shifts that budget elsewhere rather than the course losing a stop.
+        if caps.tileableWords.count >= 4 { kinds.insert(.tileWord) }
+        if caps.typeableWords.count >= 6 { kinds.insert(.typedRecall) }
+        if let v = latinVariant, v.chars.count >= 4 {
+            kinds.insert(.letterSound)
+            if !wordsContainingVariantChars(lexicon: lexicon, variant: v).isEmpty {
+                kinds.insert(.spellingChoice)
+            }
+        }
+        if phrases.filter({ $0.phrase.native.split(separator: " ").count >= 3 }).count >= 2 {
+            kinds.insert(.tilePhrase)
+        }
+        if !phrases.isEmpty {
+            kinds.insert(.situationSay)
+            kinds.insert(.situationDo)
+        }
+        if countryIds.count >= 2 { kinds.insert(.borders) }
+
+        caps.kinds = kinds
+        return caps
+    }
+
+    /// Real lexicon words that carry one of the variant's special letters. These are what the
+    /// spelling choice item is built from, so a variant with none simply does not get that kind.
+    static func wordsContainingVariantChars(lexicon: Lexicon, variant: LatinVariant) -> [LexWord] {
+        let specials = Set(variant.chars.flatMap { $0.c.lowercased().filter { !$0.isWhitespace } })
+        guard !specials.isEmpty else { return [] }
+        return lexicon.words.filter { word in
+            word.native.lowercased().contains { specials.contains($0) }
+        }
+    }
+
+    // MARK: Prologue
+
+    private static func prologueLeg(code: String,
+                                    runs: [ScriptRun],
+                                    scripts: [WritingScript],
+                                    latinVariant: LatinVariant?,
+                                    lexicon: Lexicon,
+                                    index: inout Int,
+                                    taught: [String]) -> Leg? {
+        let legId = "\(code).l0"
+        var stops: [Stop] = []
+
+        if !runs.isEmpty {
+            for (i, run) in runs.enumerated() {
+                stops.append(scriptStop(id: "\(legId).c\(i + 1)", legId: legId, run: run, isFirst: i == 0))
+            }
+            let title = scripts.first.map { $0.name } ?? "The writing system"
+            return finishPrologue(legId: legId,
+                                  title: title,
+                                  subtitle: scripts.first?.learnFirst ?? "Where the reading starts",
+                                  symbol: "character.textbox",
+                                  stops: stops,
+                                  index: &index,
+                                  taught: taught)
+        }
+
+        // No new writing system. Forty odd courses land here, and they do not get an empty
+        // alphabet track: they get the sounds their spelling actually hides.
+        if let variant = latinVariant, !variant.chars.isEmpty {
+            let sizes = chunkSizes(total: variant.chars.count, maxPer: 4)
+            var cursor = 0
+            for (i, size) in sizes.prefix(2).enumerated() {
+                let chunk = Array(variant.chars[cursor..<min(cursor + size, variant.chars.count)])
+                cursor += size
+                stops.append(Stop(id: "\(legId).x\(i + 1)",
+                                  legId: legId,
+                                  kind: .sounds,
+                                  title: "Letters and sounds",
+                                  subtitle: chunk.map(\.c).joined(separator: "  "),
+                                  index: 0,
+                                  slotCount: max(4, chunk.count + 2),
+                                  characters: chunk))
+            }
+            return finishPrologue(legId: legId,
+                                  title: "Sounds and spelling",
+                                  subtitle: variant.note.isEmpty ? "The letters English does not have" : variant.note,
+                                  symbol: "waveform",
+                                  stops: stops,
+                                  index: &index,
+                                  taught: taught)
+        }
+
+        // Neither a script nor extra letters. All 119 lexicons have four pronunciation tips,
+        // so this is short and honest rather than absent, but the code still handles absent.
+        guard !lexicon.pronunciationTips.isEmpty else { return nil }
+        stops.append(Stop(id: "\(legId).x1",
+                          legId: legId,
+                          kind: .sounds,
+                          title: "How it sounds",
+                          subtitle: "Four things worth knowing before you speak",
+                          index: 0,
+                          slotCount: 4))
+        return finishPrologue(legId: legId,
+                              title: "How it sounds",
+                              subtitle: "No new alphabet here, just the traps",
+                              symbol: "waveform",
+                              stops: stops,
+                              index: &index,
+                              taught: taught)
+    }
+
+    private static func finishPrologue(legId: String,
+                                       title: String,
+                                       subtitle: String,
+                                       symbol: String,
+                                       stops: [Stop],
+                                       index: inout Int,
+                                       taught: [String]) -> Leg? {
+        guard !stops.isEmpty else { return nil }
+        let numbered = stops.map { stop -> Stop in
+            let s = renumber(stop, index: index, review: taught)
+            index += 1
+            return s
+        }
+        return Leg(id: legId, title: title, subtitle: subtitle, symbol: symbol,
+                   category: nil, stops: numbered, isPrologue: true)
+    }
+
+    // MARK: Script runs
+
+    struct ScriptRun: Hashable {
+        let script: WritingScript
+        let rowLabel: String
+        let rowNote: String
+        let chars: [ScriptChar]
+    }
+
+    /// Rows of six or fewer stay whole. A row of 23 (Khmer, Lao, Burmese) splits 6/6/6/5.
+    /// Scripts are consumed in `scriptIds` order, so Japanese does all of hiragana, then
+    /// katakana, then kanji, rather than mixing three systems in one stop.
+    static func scriptRuns(_ scripts: [WritingScript]) -> [ScriptRun] {
+        var out: [ScriptRun] = []
+        for script in scripts {
+            for row in script.rows {
+                let sizes = chunkSizes(total: row.chars.count, maxPer: charsPerStop)
+                var cursor = 0
+                for size in sizes {
+                    let chunk = Array(row.chars[cursor..<min(cursor + size, row.chars.count)])
+                    cursor += size
+                    guard !chunk.isEmpty else { continue }
+                    out.append(ScriptRun(script: script,
+                                         rowLabel: row.label,
+                                         rowNote: row.note,
+                                         chars: chunk))
+                }
+            }
+        }
+        return out
+    }
+
+    private static func scriptStop(id: String, legId: String, run: ScriptRun, isFirst: Bool) -> Stop {
+        Stop(id: id,
+             legId: legId,
+             kind: .script,
+             title: run.script.name,
+             subtitle: run.rowLabel.isEmpty ? run.chars.map(\.c).joined(separator: " ") : run.rowLabel,
+             index: 0,
+             slotCount: min(11, max(6, run.chars.count + 5)),
+             scriptId: run.script.id,
+             rowLabel: run.rowLabel,
+             characters: run.chars,
+             isFirstScriptStop: isFirst)
+    }
+
+    // MARK: Situations
+
+    /// Which phrases each leg's Read the room stop uses. Legs whose theme matches a phrase's
+    /// intent get first refusal, so the food leg gets the restaurant scene where one exists.
+    static func situationPlan(phrases: [AttributedPhrase]) -> [Int: [AttributedPhrase]] {
+        guard !phrases.isEmpty else { return [:] }
+        var pool = phrases
+        var plan: [Int: [AttributedPhrase]] = [:]
+        let scenesPerStop = 3
+        let stops = min(spine.count, max(1, min(phrases.count, phrases.count / scenesPerStop + (phrases.count % scenesPerStop == 0 ? 0 : 1))))
+
+        for legIndex in 0..<stops {
+            let category = spine[legIndex].category
+            var picked: [AttributedPhrase] = []
+            let wanted = min(scenesPerStop, max(1, pool.count / max(1, stops - legIndex)))
+            for _ in 0..<wanted {
+                guard !pool.isEmpty else { break }
+                let i = pool.firstIndex { matches($0.intent, category) } ?? 0
+                picked.append(pool.remove(at: i))
+            }
+            if !picked.isEmpty { plan[legIndex] = picked }
+        }
+        return plan
+    }
+
+    private static func matches(_ intent: PhraseIntent, _ category: LexCategory) -> Bool {
+        switch category {
+        case .greetings:  return intent == .greeting || intent == .farewell
+        case .survival:   return intent == .thanks || intent == .apology || intent == .request
+        case .numbers:    return intent == .money
+        case .directions: return intent == .question
+        case .food:       return intent == .food
+        case .shopping:   return intent == .money
+        case .time:       return intent == .question
+        case .emergency:  return intent == .request
+        }
+    }
+
+    // MARK: Placement
+
+    enum PlacementDepth: Int, Hashable, CaseIterable {
+        case none = 0, few = 8, some = 12
+
+        var title: String {
+            switch self {
+            case .none: return "New to it"
+            case .few:  return "I know a few words"
+            case .some: return "I can get by"
+            }
+        }
+        var copy: String {
+            switch self {
+            case .none: return "Start from hello."
+            case .few:  return "We'll check what sticks, 8 quick questions."
+            case .some: return "Let's find the right place to start, 12 questions."
+            }
+        }
+    }
+
+    /// One item per word leg, drawn from that leg's hardest words, in leg order. The twelve item
+    /// version adds two glyph drills and two transliteration reads. No timer, no lives, and the
+    /// player can bail out on any question.
+    static func placement(for course: Course, depth: PlacementDepth) -> [Exercise] {
+        guard depth != .none else { return [] }
+        var rng = GameRandom("\(course.code)|placement|\(depth.rawValue)")
+        var out: [Exercise] = []
+
+        for spec in spine {
+            let words = course.lexicon.words(in: spec.category)
+            guard let word = words.last else { continue }
+            if let ex = ExerciseFactory.wordToMeaning(word: word,
+                                                     course: course,
+                                                     tier: .learned,
+                                                     idPrefix: "placement.\(spec.slug)",
+                                                     rng: &rng) {
+                out.append(ex)
+            }
+        }
+
+        if depth == .some {
+            if let script = course.scripts.first {
+                let rows = script.rows
+                if let first = rows.first?.chars.first,
+                   let ex = ExerciseFactory.glyph(char: first, script: script, course: course,
+                                                  reverse: false, tier: .learned,
+                                                  idPrefix: "placement.g1", rng: &rng) {
+                    out.append(ex)
+                }
+                if let late = rows.last?.chars.last,
+                   let ex = ExerciseFactory.glyph(char: late, script: script, course: course,
+                                                  reverse: true, tier: .learned,
+                                                  idPrefix: "placement.g2", rng: &rng) {
+                    out.append(ex)
+                }
+            }
+            let readable = course.lexicon.words.filter(\.showsRoman)
+            for (i, word) in readable.sampled(2, using: &rng).enumerated() {
+                if let ex = ExerciseFactory.transliteration(word: word, course: course,
+                                                           tier: .learned,
+                                                           idPrefix: "placement.t\(i)", rng: &rng) {
+                    out.append(ex)
+                }
+            }
+            // Top up with vocabulary if the course has no script to test.
+            while out.count < depth.rawValue {
+                let pool = course.lexicon.words.filter { w in
+                    !out.contains { $0.itemKeys.contains(ItemKey.word(w)) }
+                }
+                guard let word = pool.sampled(1, using: &rng).first,
+                      let ex = ExerciseFactory.wordToMeaning(word: word, course: course,
+                                                             tier: .learned,
+                                                             idPrefix: "placement.x\(out.count)",
+                                                             rng: &rng) else { break }
+                out.append(ex)
+            }
+        }
+
+        return Array(out.prefix(depth.rawValue))
+    }
+
+    /// Credited legs are unlocked, not completed, and never more than five of the eight. Even a
+    /// perfect run leaves shopping, time and emergency plus every checkpoint to play, because an
+    /// expert opening a finished looking course is the worst possible first session.
+    static let maxPlacementSkip = 5
+
+    struct PlacementOutcome: Hashable {
+        var creditedLegIds: [String] = []
+        var seededWordIds: [String] = []
+        var unlockedLegs: Int = 1
+    }
+
+    static func score(placement exercises: [Exercise], correct: Set<String>, course: Course) -> PlacementOutcome {
+        var outcome = PlacementOutcome()
+        let wordLegs = course.legs.filter { !$0.isPrologue && $0.category != nil }
+        var credited = 0
+        for leg in wordLegs {
+            guard credited < maxPlacementSkip, let category = leg.category else { break }
+            // Only the leg's own probe counts, which is the word `placement` actually asked. The
+            // twelve item run tops up from the whole lexicon, and every word belongs to one of the
+            // eight spine categories, so scoring the category as a whole made one missed bonus
+            // word fail the leg it happened to land in and, through the break, every leg after it.
+            guard let probe = course.lexicon.words(in: category).last else { break }
+            let probeKey = ItemKey.word(probe)
+            let asked = exercises.filter { $0.itemKeys.contains(probeKey) }
+            guard !asked.isEmpty, asked.allSatisfy({ correct.contains($0.id) }) else { break }
+            credited += 1
+            outcome.creditedLegIds.append(leg.id)
+            outcome.seededWordIds += course.lexicon.words(in: category).map(\.id)
+        }
+        outcome.unlockedLegs = credited + 1
+        return outcome
+    }
+
+    // MARK: Helpers
+
+    /// Even split with the larger chunks first. Ten words at four per stop gives 4, 3, 3 rather
+    /// than 4, 4, 2, and a trailing chunk of one never happens.
+    static func chunkSizes(total: Int, maxPer: Int) -> [Int] {
+        guard total > 0, maxPer > 0 else { return [] }
+        let n = max(1, Int(ceil(Double(total) / Double(maxPer))))
+        let base = total / n
+        let rem = total % n
+        return (0..<n).map { base + ($0 < rem ? 1 : 0) }
+    }
+
+    static func teachingSlots(newWords: Int) -> Int { min(14, 3 + 2 * newWords) }
+
+    private static func renumber(_ stop: Stop, index: Int, review: [String]) -> Stop {
+        Stop(id: stop.id,
+             legId: stop.legId,
+             kind: stop.kind,
+             title: stop.title,
+             subtitle: stop.subtitle,
+             index: index,
+             slotCount: stop.slotCount,
+             newWordIds: stop.newWordIds,
+             reviewWordIds: review,
+             scriptId: stop.scriptId,
+             rowLabel: stop.rowLabel,
+             characters: stop.characters,
+             isFirstScriptStop: stop.isFirstScriptStop,
+             phraseIds: stop.phraseIds,
+             categories: stop.categories)
+    }
+}
+
+extension String {
+    /// Title case for a gloss without touching the rest of the string, which may be a phrase.
+    var capitalizedFirst: String {
+        guard let first else { return self }
+        return String(first).uppercased() + dropFirst()
+    }
+}

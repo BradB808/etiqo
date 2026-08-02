@@ -96,7 +96,7 @@ struct SplashView: View {
 // MARK: - Tabs
 
 enum EtiqoTab: Hashable {
-    case today, explore, brief, passport, search
+    case today, explore, brief, learn, search
 }
 
 struct MainTabView: View {
@@ -118,9 +118,11 @@ struct MainTabView: View {
                 .tabItem { Label("Brief", systemImage: "list.clipboard.fill") }
                 .tag(EtiqoTab.brief)
 
-            NavigationStack { PassportView() }
-                .tabItem { Label("Passport", systemImage: "book.closed.fill") }
-                .tag(EtiqoTab.passport)
+            // The passport moved into Profile: it is a keepsake you visit, not a surface you
+            // need one tap away. This slot goes to the thing you come back to daily.
+            NavigationStack { LearnHomeView() }
+                .tabItem { Label("Learn", systemImage: "gamecontroller.fill") }
+                .tag(EtiqoTab.learn)
 
             NavigationStack { RuleSearchView() }
                 .tabItem { Label("Search", systemImage: "magnifyingglass") }
