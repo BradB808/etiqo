@@ -1,0 +1,688 @@
+{
+  "id": "tw",
+  "tagline": "Astonishing kindness, careful manners, delicate politics",
+  "overview": "Taiwan layers Austronesian Indigenous roots, fifty years of Japanese rule, the arrival of the Nationalist government in 1949 and four decades of martial law under a young, noisy democracy — and the result is a place that feels relaxed on the surface and runs on precise, unspoken courtesy underneath. The organising ideas are face, which means never putting anyone in a position where they look bad, and a hospitality reflex so strong that asking for directions can end with a stranger walking you there. It is one of the easiest places in Asia to travel and one of the easiest to be quietly clumsy in.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 4,
+    "directness": 2,
+    "personalSpace": 3,
+    "hierarchy": 4,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "你好",
+    "roman": "Nǐ hǎo",
+    "english": "Hello",
+    "note": "A small nod and a smile is the whole physical greeting — handshakes appear in business and are lighter than Western ones, and Taiwanese people do not bow like the Japanese or hug like Europeans."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Taiwan speaks Mandarin in public life, Taiwanese Hokkien at home in much of the south, Hakka in parts of the north-west, and sixteen recognised Indigenous languages in the mountains and on the east coast. Whatever the language, greetings are warm, low-contact and slightly deferential.",
+      "rules": [
+        {
+          "title": "Nod and smile; the bow is Japanese",
+          "body": "The default greeting is a small nod with a smile and 你好 (nǐ hǎo), or 早安 (zǎo ān) in the morning. In business you'll get a handshake, softer and shorter than a Western one, usually offered by the more senior person first. Hugging, back-slapping and cheek kisses are not part of the repertoire and will produce a very polite flinch.",
+          "severity": "important",
+          "do": "Nod, smile, and let the more senior person decide whether hands are shaken",
+          "dont": "Don't bow deeply or go in for a hug — neither belongs to Taiwanese greeting"
+        },
+        {
+          "title": "Surname first, then the title",
+          "body": "Chinese names run surname first, so Chen Wei-ting is Mr Chen, not Mr Wei-ting. Use 先生 (xiānshēng) for Mr and 小姐 (xiǎojiě) for Miss after the surname, or better still the person's role — 陳老師 for a teacher, 陳經理 for a manager. Many Taiwanese professionals also carry an English name and will offer it; when they do, use it, because they chose it.",
+          "severity": "essential",
+          "do": "Say the surname with a title, and switch to the English name if they offer one",
+          "dont": "Don't use a Taiwanese person's given name alone unless invited to"
+        },
+        {
+          "title": "'Have you eaten?' is a hello",
+          "body": "吃飽了沒 (chī bǎo le méi) in Mandarin, or 食飽未 in Taiwanese, literally asks whether you've eaten and functions as an ordinary greeting, roughly like 'how are you'. Answer 吃飽了 (chī bǎo le), I've eaten, and the exchange is complete. Say you're hungry and there is a fair chance someone will genuinely feed you.",
+          "severity": "good-to-know",
+          "do": "Answer 'chī bǎo le' — I've eaten — and return the greeting",
+          "dont": "Don't take it as a lunch invitation or explain your last meal in detail"
+        },
+        {
+          "title": "Acknowledge the oldest person first",
+          "body": "When you enter a room, greet the most senior person before anyone else, then work outwards by age and rank. At a family meal that means the grandparents, and children will be prompted to greet you in the same order. Getting the sequence right registers immediately, even when nobody mentions it.",
+          "severity": "important",
+          "do": "Find the oldest or most senior person in the room and greet them first",
+          "dont": "Don't greet whoever you already know and leave the elders until later"
+        },
+        {
+          "title": "不好意思 opens almost everything",
+          "body": "不好意思 (bù hǎo yìsi) means 'excuse me', 'sorry', 'I'm slightly embarrassed' and 'may I bother you' all at once, and Taiwanese people use it dozens of times a day. It gets a waiter's attention, gets you past someone on the MRT, and softens any request. It is the highest-value phrase in the language for a visitor.",
+          "severity": "important",
+          "do": "Lead with 'bù hǎo yìsi' before any question, request or squeeze past",
+          "dont": "Don't shout or wave for service — say bù hǎo yìsi and wait to be seen"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Taiwan eats constantly and cheaply, from breakfast shops at six in the morning to night markets past midnight, and food is the medium through which most affection gets expressed. The table rules come from Chinese custom and are enforced entirely by nobody saying anything.",
+      "rules": [
+        {
+          "title": "Never stand chopsticks in the rice",
+          "body": "Two chopsticks planted upright in a bowl of rice look exactly like the incense sticks burned for the dead, and doing it at a Taiwanese table is genuinely unsettling for the people watching. Rest them on the holder, across the rim of your bowl, or flat on the table. Also don't tap the bowl with them, don't spear food, and don't pass food chopstick to chopstick — that mirrors a funeral bone-transfer rite.",
+          "severity": "essential",
+          "do": "Lay chopsticks on the rest or across your bowl between mouthfuls",
+          "dont": "Don't stick them upright in rice or pass food directly from chopstick to chopstick"
+        },
+        {
+          "title": "Elders eat first, and you lift the bowl",
+          "body": "At a shared table nobody starts before the eldest person has picked up their chopsticks, and you may be invited to eat by name. Lift your rice bowl towards your mouth rather than leaning down to it — leaving it on the table and bending over is what's considered impolite here. Dishes are shared from the middle, so take from the side nearest you and use the serving chopsticks if there are any.",
+          "severity": "important",
+          "do": "Wait for the eldest to begin, then lift your bowl and take from your side of the dish",
+          "dont": "Don't dig through a shared dish for the best piece or start before the elders"
+        },
+        {
+          "title": "Your host will overfeed you on purpose",
+          "body": "A Taiwanese host orders far more than the table can finish, because a bare table would suggest they were being mean, and food will keep landing on your plate whether or not you asked. Refusing outright is awkward; the move is to thank them, eat a little more, and then leave a small amount so it's clear you were well looked after. Saying 好吃 (hǎochī), delicious, early and often is the currency they want.",
+          "severity": "important",
+          "do": "Accept a little, praise the food, and leave a small amount at the end",
+          "dont": "Don't clear every plate — it reads as though you weren't given enough"
+        },
+        {
+          "title": "The bill is a contest you should lose",
+          "body": "Whoever invited pays, and the closing moments of a meal often involve a genuine scramble for the bill. Make a real attempt, let the host win, and invite them next time — that reciprocity is how the relationship builds. Among younger friends splitting is normal and is called AA制 (AA zhì), usually settled by LINE Pay, but you never offer to split with a much older host.",
+          "severity": "important",
+          "do": "Reach for the bill, then let the host take it and offer to host next time",
+          "dont": "Don't insist on splitting with an older host — it takes their face away"
+        },
+        {
+          "title": "乾杯 means the whole glass",
+          "body": "乾杯 (gānbēi) literally means dry the cup, and at a business or family banquet it is taken at face value. Toast people individually, and when clinking with someone older or more senior, hold the rim of your glass below theirs. If you don't want to commit, say 隨意 (suíyì) — as you like — and sip, because Kinmen kaoliang is 58% sorghum spirit and does not care about your plans for tomorrow.",
+          "severity": "important",
+          "do": "Clink lower than a senior person's glass, and say suíyì if you want to sip",
+          "dont": "Don't gānbēi with kaoliang unless you have genuinely finished for the evening"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Giving in Taiwan is constant, small-scale and heavily coded: what the gift is matters far less than what its name sounds like. Learn the handful of forbidden objects and everything else is straightforward.",
+      "rules": [
+        {
+          "title": "Shoes off at the door, always",
+          "body": "Shoes come off at the entrance of every Taiwanese home and your host will put out slippers for you; there is usually a visible line where the tiles change or a rack by the door. The same applies in many clinics, some tea houses, temple inner halls, homestays and a fair number of small shops. If you see a shoe rack, that's your answer.",
+          "severity": "essential",
+          "do": "Take your shoes off at the entrance and put on the slippers provided",
+          "dont": "Don't step onto the raised or tiled inner floor with outdoor shoes on"
+        },
+        {
+          "title": "Never give a clock, umbrella or knife",
+          "body": "The problem is the words: giving a clock, 送鐘 (sòng zhōng), sounds identical to 送終, attending someone's deathbed, and an umbrella, 傘 (sǎn), sounds like 散, to separate. Knives and scissors symbolise cutting a relationship, and a green hat tells a man his wife is unfaithful. Avoid white or black wrapping and white chrysanthemums too — those are for funerals.",
+          "severity": "essential",
+          "do": "Wrap in red or gold, and give food, tea or good alcohol when in doubt",
+          "dont": "Don't give clocks, umbrellas, blades, green hats, or anything wrapped in white"
+        },
+        {
+          "title": "Two hands, and don't open it yet",
+          "body": "Gifts, business cards, money and documents are given and received with both hands and a slight nod. A Taiwanese recipient will typically set the gift aside unopened, which is politeness rather than indifference, so do the same unless they tell you to open it. Expect a token refusal first — offer again, warmly, and it will be accepted on the second or third pass.",
+          "severity": "important",
+          "do": "Present with both hands and offer twice if the first attempt is waved away",
+          "dont": "Don't tear a gift open in front of the giver or hand anything over one-handed"
+        },
+        {
+          "title": "Bring 伴手禮 back from everywhere",
+          "body": "伴手禮 (bànshǒulǐ) are the small edible souvenirs Taiwanese people bring back from any trip, and the office genuinely expects a box of something to share. Pineapple cake, nougat, mochi and local tea are the standard currency, and something distinctive from your own country is even better received. If you're visiting a home, a good box of fruit is close to unbeatable.",
+          "severity": "good-to-know",
+          "do": "Bring a shareable box of snacks from home and hand it round the whole office",
+          "dont": "Don't turn up empty-handed after a trip if you've been someone's guest"
+        },
+        {
+          "title": "Red envelope, even number, never four",
+          "body": "Cash for weddings and Lunar New Year goes in a red 紅包 (hóngbāo), never handed over bare. Use crisp notes, keep the total an even number for weddings — 1,200, 3,600, 6,000 — and never any amount containing a four, because 四 sounds like 死, death. White envelopes with cash are for funerals only, so getting the colour wrong is a serious mistake rather than a small one.",
+          "severity": "essential",
+          "do": "Use a red envelope with new notes and an even, four-free amount",
+          "dont": "Don't hand over loose cash, or use a white envelope for anything but a funeral"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Taiwanese communication is soft-edged and heavily context-dependent, built to protect everyone's dignity in the room. Almost nothing important is stated flatly, and almost everything important is still communicated.",
+      "rules": [
+        {
+          "title": "Protect face at all costs",
+          "body": "面子 (miànzi) is the public dignity a person carries, and the fastest way to damage a relationship in Taiwan is to correct, contradict or expose someone in front of others. Praise happens in public; problems get raised privately, one to one, and preferably framed as your own misunderstanding. Even asking a question someone can't answer in a meeting costs them something.",
+          "severity": "essential",
+          "do": "Raise every criticism privately and give people an easy way to save face",
+          "dont": "Don't correct a Taiwanese colleague in front of their team, however gently"
+        },
+        {
+          "title": "No is never the word 'no'",
+          "body": "Refusals arrive as 有點困難 (a bit difficult), 不方便 (inconvenient), 再說 (we'll talk about it later), 我想想 (I'll think about it), or an audible intake of breath followed by a change of subject. All of these mean no. Equally, your own polite 'maybe' will be heard as a yes, so decline with the same softness but leave no ambiguity about direction.",
+          "severity": "essential",
+          "do": "Read hesitation as a decline and offer an alternative that lets them agree",
+          "dont": "Don't keep pushing for a straight yes or no — you'll only get a warmer no"
+        },
+        {
+          "title": "Personal questions are friendliness",
+          "body": "Expect to be asked your age, whether you're married, whether you have children, what you earn, and what your rent is, sometimes within ten minutes of meeting. It is warmth and placement rather than intrusion — knowing your age tells someone how to speak to you. Answer lightly, deflect with a joke if you'd rather not, and feel free to ask back.",
+          "severity": "good-to-know",
+          "do": "Take the questions as interest and answer approximately if you'd rather not be exact",
+          "dont": "Don't bristle or lecture someone about privacy — it will confuse and embarrass them"
+        },
+        {
+          "title": "Deflect the compliment",
+          "body": "Praise gets batted away rather than accepted: 哪裡哪裡 (nǎlǐ nǎlǐ), roughly 'not at all', is the standard response, and someone who has just cooked you a superb meal will insist it was thrown together. Do the same when you're praised — a modest deflection reads as good manners, while 'thank you, I know' reads as boasting. Praise the group rather than yourself.",
+          "severity": "good-to-know",
+          "do": "Wave off compliments with a smile and redirect the credit to someone else",
+          "dont": "Don't accept praise squarely or list your own achievements unprompted"
+        },
+        {
+          "title": "The smile can mean discomfort",
+          "body": "A laugh or a broad smile in Taiwan often signals embarrassment, uncertainty or a wish that the subject would move on, not amusement. If you press a point and get a nervous laugh, you have found the edge of what someone wants to discuss. Back off, change the subject, and come back to it privately later if it matters.",
+          "severity": "important",
+          "do": "Treat an awkward laugh as a stop sign and move the conversation on",
+          "dont": "Don't repeat the question louder because you think the smile meant agreement"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Taiwan is hot, humid and casual, and nobody is judging your shorts on a Tuesday. The places where dress matters are temples, offices, funerals and hot springs, and in each the rule is specific rather than general.",
+      "rules": [
+        {
+          "title": "Casual is fine; scruffy is not",
+          "body": "Shorts, t-shirts and sandals are normal everywhere from Taipei 101 to a Tainan breakfast shop, and the heat makes anything else unkind. Where Taiwanese people do put in effort is neatness — clean, pressed, tidy hair — rather than formality. For a dinner invitation or a nicer restaurant, long trousers and a collar are enough of a lift.",
+          "severity": "good-to-know",
+          "do": "Dress light and casual, but keep everything clean and unwrinkled",
+          "dont": "Don't wear beach clothes or vests to a restaurant dinner or a family home"
+        },
+        {
+          "title": "Cover up before you enter a temple",
+          "body": "Taiwanese temples rarely post dress codes, which fools visitors into walking into Longshan or Bao'an straight from the beach. Cover your shoulders and knees, take off hats and sunglasses in the main hall, and keep your voice down while people are praying. A light long-sleeved layer in your bag handles this and doubles as protection from ferocious air conditioning.",
+          "severity": "important",
+          "do": "Carry a light layer to cover shoulders and knees before you go in",
+          "dont": "Don't walk into a working temple in a swimsuit, vest or very short shorts"
+        },
+        {
+          "title": "Everyone here is hiding from the sun",
+          "body": "Pale skin is widely prized, and the practical result is long sleeves in 34-degree heat, arm covers on scooter riders, wide hats, gloves and umbrellas held up in blazing sunshine. Sunbathing is rare, women often swim in rash guards and leggings, and topless sunbathing is not done anywhere in Taiwan. Nobody minds what you wear at the beach within reason, but you will be the only person seeking sunlight.",
+          "severity": "good-to-know",
+          "do": "Bring a hat and a light long-sleeved layer; borrow the local sun logic",
+          "dont": "Don't sunbathe topless — it isn't done here, on any beach"
+        },
+        {
+          "title": "Office dress is lighter than you think",
+          "body": "Taipei offices generally run to a shirt and trousers or a blouse and skirt, with jackets frequently dropped in the summer even for meetings — the humidity wins. Banking, law and government stay formal, so wear the jacket to a first meeting and read the room afterwards. Closed shoes matter more than a tie.",
+          "severity": "good-to-know",
+          "do": "Wear a jacket to the first meeting and take your cue from the room after that",
+          "dont": "Don't wear shorts to any professional meeting, however hot the day"
+        },
+        {
+          "title": "Hot springs: naked or nothing",
+          "body": "At Beitou, Jiaoxi and the mountain resorts, single-sex pools are almost always nude and swimwear is genuinely not permitted, while mixed pools require a swimsuit and often a swimming cap. You shower and scrub thoroughly before getting in, tie long hair up, and keep your small towel out of the water. Large visible tattoos are fine in most places but occasionally refused at older establishments, so check at the desk.",
+          "severity": "important",
+          "do": "Wash completely before entering, and follow the sign on which pool needs what",
+          "dont": "Don't wear a swimsuit into a nude pool, or dunk your towel in the water"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Taiwanese business is relationship-first, hierarchical in form and remarkably fast in execution once trust exists. Expect the real conversation to happen over dinner rather than in the meeting room.",
+      "rules": [
+        {
+          "title": "The business card is the person",
+          "body": "Present your 名片 (míngpiàn) with both hands, Chinese side facing the recipient, and take theirs the same way. Read it properly for a few seconds, acknowledge the title, and place it on the table in front of you for the length of the meeting rather than pocketing it. Writing on someone's card, folding it, or sliding it into a back pocket is the equivalent of putting them in your back pocket.",
+          "severity": "essential",
+          "do": "Offer and receive cards with both hands, read them, and lay them on the table",
+          "dont": "Don't write on a card, bend it, or put it away while the person is still talking"
+        },
+        {
+          "title": "Rank decides the room",
+          "body": "The most senior person enters first, sits first and speaks first, and at a banquet the host takes the seat facing the door with the guest of honour to their right. Wait to be shown where to sit. Address people by surname plus title — 王總 for a general manager, 陳董 for a chairman — and route your questions through the seniority order rather than to whoever seems friendliest.",
+          "severity": "important",
+          "do": "Wait to be seated and address people by surname plus their job title",
+          "dont": "Don't take a seat at a banquet before the host has placed everyone"
+        },
+        {
+          "title": "關係 first, contract second",
+          "body": "關係 (guānxì) is the web of personal relationships that business actually runs on, and a first meeting is usually about deciding whether you're someone worth knowing. Expect dinner, possibly KTV, and questions about your family before anything is signed. A yes in the meeting may still need internal consensus afterwards, so treat warmth as progress rather than as a decision.",
+          "severity": "important",
+          "do": "Accept the dinner invitation — it is the meeting that actually matters",
+          "dont": "Don't push for signatures on a first visit or decline the after-hours socialising"
+        },
+        {
+          "title": "Be early, and know about the lunch nap",
+          "body": "Turn up five to ten minutes before a Taiwanese meeting; punctuality is expected in business even though social gatherings run looser. Offices go genuinely quiet from around 12:00 to 13:30, when 午休 means lunch and then a nap at the desk with the lights dimmed — don't call, and don't be alarmed if you walk into a room of sleeping colleagues. LINE, not email or WhatsApp, is the default business messenger.",
+          "severity": "important",
+          "do": "Arrive early, install LINE, and avoid calling anyone between 12:00 and 13:30",
+          "dont": "Don't wake an office at lunchtime or expect email to get a same-day reply"
+        },
+        {
+          "title": "The calendar bends around the festivals",
+          "body": "Lunar New Year closes Taiwanese business for a week or more and slows it for a fortnight either side, and Tomb Sweeping in early April, Dragon Boat and Mid-Autumn all take days out. January and February also bring 尾牙 (wěiyá), the year-end company banquet with lucky draws, karaoke and a boss's speech, and being invited to one is a genuine compliment. Check the lunar calendar before booking flights.",
+          "severity": "important",
+          "do": "Check the lunar calendar and avoid the two weeks around Lunar New Year",
+          "dont": "Don't decline a wěiyá invitation — it's a mark of being counted as an insider"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Taiwanese public space is orderly in a way that surprises first-time visitors to Asia: neat queues, quiet trains, and elaborate systems for rubbish. Most of the rules are posted, and all of them are watched.",
+      "rules": [
+        {
+          "title": "Nothing crosses the red line on the MRT",
+          "body": "Eating, drinking, chewing gum or betel nut is banned past the red line inside every Taipei MRT station as well as on the trains, and this includes bottled water and a mint. Under the Mass Rapid Transit Act the fine runs from NT$1,500 to NT$7,500, guards patrol, and fellow passengers will point you out. Queue on the marked floor arrows, let people off before you board, and stand on the right of the escalator.",
+          "severity": "essential",
+          "do": "Finish your drink before you pass the red line, and queue on the floor markings",
+          "dont": "Don't sip water on the platform or the train — even water counts"
+        },
+        {
+          "title": "Leave the priority seats empty",
+          "body": "The dark blue 博愛座 (bó'ài zuò) priority seats often sit empty on a packed carriage because nobody young and healthy will take them, and a visitor sitting there can attract genuine public disapproval. If you do sit, stand the moment anyone older, pregnant, injured or carrying a child appears. Giving up an ordinary seat for an elderly passenger is expected too.",
+          "severity": "important",
+          "do": "Stand rather than take a priority seat, and offer any seat to older passengers",
+          "dont": "Don't stay in a priority seat because the carriage looks empty enough"
+        },
+        {
+          "title": "Scooters, hook turns and crossings",
+          "body": "Taiwan runs on scooters, and at many big junctions riders can't turn left directly — you pull into a painted 待轉區 box on the far right, wait for the lights to change, and go. Helmets are compulsory and you need the right licence and an international permit to rent legally. As a pedestrian, note that Taiwan spent years being called a 行人地獄, a pedestrian hell; drivers now face fines of up to NT$6,000 for failing to yield at crossings, but look twice anyway.",
+          "severity": "essential",
+          "do": "Use the painted two-stage turn box on a scooter and wear the helmet properly",
+          "dont": "Don't step onto a crossing assuming turning traffic has seen you"
+        },
+        {
+          "title": "Chase the singing rubbish truck",
+          "body": "There are almost no public bins in Taiwan, and household waste is handed directly to yellow trucks that tour the streets each evening playing Beethoven's Für Elise or A Maiden's Prayer, with residents running out with their bags. In Taipei and New Taipei general waste must go in an official blue municipal bag bought at convenience stores; recycling goes on the smaller truck behind. Until then, carry your rubbish and use a 7-Eleven bin.",
+          "severity": "important",
+          "do": "Buy the official municipal bag and hold on to your rubbish until you find a bin",
+          "dont": "Don't leave bags on the street — collection is hand-to-truck and fines apply"
+        },
+        {
+          "title": "EasyCard in, receipts kept",
+          "body": "Get an EasyCard or iPASS at any MRT station or convenience store: it covers metro, buses, the YouBike scheme, and paying at 7-Eleven and FamilyMart, and it discounts transfers. Carry cash as well, because night markets, small shops and older restaurants often don't take cards. Keep your receipts — every one carries a number in the government's uniform-invoice lottery, drawn every two months, and visitors can and do win.",
+          "severity": "good-to-know",
+          "do": "Buy an EasyCard on arrival and keep every printed receipt until the next draw",
+          "dont": "Don't rely on cards alone at night markets or in small family restaurants"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Folk religion, Buddhism and Taoism blend seamlessly in Taiwan and shape the calendar far more than any doctrine does. Politics is the other live current, and unlike religion it runs straight through families.",
+      "rules": [
+        {
+          "title": "Say Taiwan, and let people speak for themselves",
+          "body": "Taiwan governs itself, issues its own passports and currency and holds fiercely contested elections, while the People's Republic claims it as a province — and whether it should be called a country is precisely the contested part. Calling it a province of China, or simply calling it China, will offend most people you meet. The blue and green political camps divide friends and families, so ask open questions and don't announce a position for them.",
+          "severity": "essential",
+          "do": "Say Taiwan, ask what people think, and listen to the range of answers",
+          "dont": "Don't call Taiwan a province of China or tell Taiwanese people what they are"
+        },
+        {
+          "title": "Temples have a doorway grammar",
+          "body": "Step over the raised wooden threshold, never on it, and use the right-hand dragon door to enter and the left-hand tiger door to leave — the centre door is for the deities. Move clockwise, hold incense with both hands, and don't point at statues, touch offerings or photograph people mid-prayer. Watching someone throw 擲筊 divination blocks is fine; picking them up to try is not.",
+          "severity": "important",
+          "do": "Enter by the dragon door on the right, step over the threshold, and move clockwise",
+          "dont": "Don't use the centre doorway, tread on the threshold, or handle the offerings"
+        },
+        {
+          "title": "Ghost Month changes people's plans",
+          "body": "During the seventh lunar month, usually falling in August, the gates of the underworld are said to open. Taiwanese people avoid swimming in the sea, moving house, marrying, starting businesses and whistling at night, and offerings of food and paper money appear outside shops. At street operas the empty front row is reserved for the ghosts, so don't take one — nobody will scold a visitor, but plenty of locals take all of this entirely seriously.",
+          "severity": "good-to-know",
+          "do": "Leave the front-row seats at a street opera empty and take the swimming advice",
+          "dont": "Don't schedule anything ceremonial in Ghost Month, or sit in the ghosts' chairs"
+        },
+        {
+          "title": "The drug law is genuinely severe",
+          "body": "Cannabis is a Category 2 narcotic in Taiwan, not a soft-touch offence: use alone can bring up to three years' imprisonment, possession is prosecuted, and manufacturing or trafficking carries sentences up to life, with the death penalty still on the books for the most serious Category 1 offences. Deportation follows for foreigners. Alcohol is easy by comparison — the drinking age is 18 — but the drink-driving limit is 0.03% blood alcohol and enforcement is heavy, and smoking is banned indoors and in many outdoor public areas.",
+          "severity": "essential",
+          "do": "Treat every drug as entirely off-limits and stay well under the driving limit",
+          "dont": "Don't carry, use or accept anything, including cannabis you bought legally elsewhere"
+        },
+        {
+          "title": "Asia's most progressive on LGBTQ+ rights",
+          "body": "Taiwan became the first place in Asia to legalise same-sex marriage in May 2019, extended recognition to transnational couples in 2023, and hosts the region's largest Pride march in Taipei each October. Queer travellers are safe and generally welcome, with visible scenes in Taipei, Kaohsiung and Tainan. Older and more rural communities can be considerably more conservative, and public displays of affection are low-key here for couples of any orientation.",
+          "severity": "important",
+          "do": "Expect legal equality and an easy time in the cities",
+          "dont": "Don't assume a rural temple town matches Taipei's Ximending in attitude"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You're introduced to a Taiwanese contact whose card reads Chen Wei-ting. What do you call him?",
+      "options": [
+        "Mr Wei-ting",
+        "Mr Chen",
+        "Wei-ting, straight away",
+        "Chen-san"
+      ],
+      "answer": 1,
+      "explain": "Chinese names put the surname first, so Chen is the family name. Use the surname with a title, or the English name if he offers one — he chose it for you to use.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "A neighbour passes you in the corridor and asks 吃飽了沒 — have you eaten? What's she doing?",
+      "options": [
+        "Inviting you to lunch",
+        "Checking whether you can cook for yourself",
+        "Asking if you're unwell",
+        "Saying hello — it's a standard greeting"
+      ],
+      "answer": 3,
+      "explain": "'Have you eaten?' works like 'how are you' in Taiwan. Answer 吃飽了 — I've eaten — and the exchange is done, though saying you're hungry may get you fed.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "You pause mid-meal and need to put your chopsticks down. Where do they go?",
+      "options": [
+        "Across the rim of your bowl or on the rest",
+        "Standing upright in the rice",
+        "Crossed on the tablecloth",
+        "Left in the shared dish in the middle"
+      ],
+      "answer": 0,
+      "explain": "Chopsticks upright in rice mirror the incense burned for the dead, and it genuinely unsettles a Taiwanese table. The rest or the rim of your bowl is the safe answer.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "Your Taiwanese host keeps loading food onto your plate and you're completely full. What do you do?",
+      "options": [
+        "Clear the plate to show respect",
+        "Say no firmly and push the plate away",
+        "Thank them, eat a little more, and leave a small amount",
+        "Cover the plate with your hand and refuse"
+      ],
+      "answer": 2,
+      "explain": "Hosts deliberately over-order so the table never looks mean. Praising the food and leaving a little at the end shows you were well looked after rather than under-fed.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You want to bring your Taiwanese hosts a present. Which of these is the bad idea?",
+      "options": [
+        "A box of pineapple cakes",
+        "Good tea from your home country",
+        "A bottle of decent whisky",
+        "A nice desk clock"
+      ],
+      "answer": 3,
+      "explain": "Giving a clock, 送鐘, sounds exactly like 送終 — attending someone's deathbed. Umbrellas and knives are out for similar reasons; food, tea and alcohol are always safe.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "A Taiwanese friend hands you a wrapped gift over dinner. What's the right move?",
+      "options": [
+        "Open it immediately and praise it loudly",
+        "Take it with both hands, thank them, and set it aside",
+        "Refuse it twice before accepting it",
+        "Open it and produce something in return"
+      ],
+      "answer": 1,
+      "explain": "Gifts are received with both hands and usually set aside unopened; tearing into it in front of the giver reads as greedy. Open it later unless they urge you to now.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You ask a Taiwanese supplier for a rushed deadline. He breathes in and says 這個有點困難. What does he mean?",
+      "options": [
+        "He wants a small extra fee",
+        "He'd like you to ask his manager",
+        "It's a no",
+        "He needs the specification clarified"
+      ],
+      "answer": 2,
+      "explain": "'A bit difficult' is a complete refusal. So are 'inconvenient', 'we'll talk later' and a long pause — pressing harder only produces a warmer version of the same no.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "A Taiwanese colleague states something wrong in a team meeting. What's the right response?",
+      "options": [
+        "Say nothing there and raise it with him privately after",
+        "Correct it at once so the team isn't misled",
+        "Ask a leading question that hints at the error",
+        "Email the group with the correct figures"
+      ],
+      "answer": 0,
+      "explain": "Face is public dignity, and correcting someone in front of their team costs it. Problems go one to one, ideally framed as your own misunderstanding.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You're heading into a single-sex pool at a Beitou hot spring. What do you wear?",
+      "options": [
+        "A swimsuit and a swimming cap",
+        "Board shorts",
+        "Your small towel, in the water",
+        "Nothing — swimwear isn't allowed in nude pools"
+      ],
+      "answer": 3,
+      "explain": "Single-sex Taiwanese hot spring pools are nude and swimwear is genuinely not permitted; mixed pools require a swimsuit and often a cap. Scrub thoroughly first.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You want to visit Longshan Temple straight from an afternoon at the beach. What's the issue?",
+      "options": [
+        "Nothing — Taiwanese temples have no dress expectations",
+        "Beachwear reads as disrespectful; cover shoulders and knees",
+        "You must buy a sash at the temple entrance",
+        "Bare feet are required inside the main hall"
+      ],
+      "answer": 1,
+      "explain": "Taiwanese temples rarely post dress codes, which catches visitors out. Cover your shoulders and knees, take off your hat and sunglasses, and keep your voice down.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "A Taiwanese executive offers you his business card with both hands. What do you do?",
+      "options": [
+        "Take it one-handed and put it away",
+        "Take it, glance down, and slide it into your back pocket",
+        "Take it with both hands, read it, and lay it on the table",
+        "Take it and jot his mobile number on the back"
+      ],
+      "answer": 2,
+      "explain": "The card stands in for the person. Two hands, a few seconds of genuine reading, then on the table in front of you for the meeting — never folded, written on or pocketed.",
+      "difficulty": 1,
+      "category": "businessWork"
+    },
+    {
+      "q": "Your Taiwanese counterpart asks for your LINE ID after the first meeting. Why?",
+      "options": [
+        "LINE is the default business channel here, ahead of email",
+        "It signals personal friendship rather than a business tie",
+        "They want to keep the discussion off any paper trail",
+        "It's how junior staff talk; seniors stick to email"
+      ],
+      "answer": 0,
+      "explain": "LINE dominates Taiwanese communication, business included, and email often gets a slower reply. Install it before you land and expect deals to move through it.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You're waiting on a Taipei MRT platform past the red line and you're thirsty. Can you drink your water?",
+      "options": [
+        "Yes — water is the one exception",
+        "Yes, as long as you're discreet about it",
+        "Only on the platform, never on the train",
+        "No — even water is banned, with fines from NT$1,500"
+      ],
+      "answer": 3,
+      "explain": "The ban covers eating, drinking, gum and betel nut past the red line and on trains, with fines of NT$1,500 to NT$7,500. Bottled water and mints are included.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You hear Für Elise drifting down a Taipei street at eight in the evening. What is it?",
+      "options": [
+        "An ice cream van doing its round",
+        "The rubbish truck — residents bring their bags out to it",
+        "A wedding procession passing through",
+        "A temple parade warming up"
+      ],
+      "answer": 1,
+      "explain": "Taiwan's yellow refuse trucks announce themselves with Für Elise or A Maiden's Prayer, and households hand bags straight over. There are almost no street bins as a result.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "You reach the entrance of a Taiwanese temple with a raised wooden beam across the doorway. What now?",
+      "options": [
+        "Stand on the beam and pause before entering",
+        "Use the central doorway, which is for visitors",
+        "Step over it, and enter by the right-hand door",
+        "Take your shoes off at the outer gate"
+      ],
+      "answer": 2,
+      "explain": "You step over the threshold rather than on it, enter by the right-hand dragon door and leave by the left-hand tiger door. The centre doorway belongs to the deities.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "Someone offers you cannabis at a party in Taipei. What's the legal reality?",
+      "options": [
+        "A Category 2 narcotic — use alone can mean up to three years in prison",
+        "Decriminalised, much as in western Europe",
+        "A small administrative fine for personal amounts",
+        "Legal in private for anyone over twenty"
+      ],
+      "answer": 0,
+      "explain": "Taiwan's drug laws are among the strictest in the region: use is imprisonable, trafficking can carry life, and foreigners are deported. Legality elsewhere is no defence.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "你好",
+      "roman": "Nǐ hǎo",
+      "english": "Hello",
+      "context": "Universal greeting; 早安 zǎo ān works before about ten"
+    },
+    {
+      "native": "謝謝",
+      "roman": "Xièxie",
+      "english": "Thank you",
+      "context": "Used constantly; add 你 nǐ to make it warmer"
+    },
+    {
+      "native": "不好意思",
+      "roman": "Bù hǎo yìsi",
+      "english": "Excuse me / sorry",
+      "context": "Calls a waiter, gets you past, softens any request"
+    },
+    {
+      "native": "對不起",
+      "roman": "Duìbùqǐ",
+      "english": "I'm sorry",
+      "context": "A real apology, for when you've actually done something"
+    },
+    {
+      "native": "請給我這個",
+      "roman": "Qǐng gěi wǒ zhège",
+      "english": "This one, please",
+      "context": "Point and say it — the night market phrase that works"
+    },
+    {
+      "native": "多少錢",
+      "roman": "Duōshǎo qián",
+      "english": "How much is it?",
+      "context": "Stalls and markets; prices are fixed, so don't haggle hard"
+    },
+    {
+      "native": "好吃",
+      "roman": "Hǎochī",
+      "english": "Delicious",
+      "context": "The compliment every host and stall holder wants to hear"
+    },
+    {
+      "native": "再見",
+      "roman": "Zàijiàn",
+      "english": "Goodbye",
+      "context": "Formal-ish; 掰掰 bāibāi is the everyday casual version"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Shoes off at the door of any home, and often in clinics too",
+    "No eating or drinking past the red line in MRT stations",
+    "Give and take cards, gifts and money with both hands",
+    "Never leave chopsticks standing upright in a bowl of rice",
+    "Keep receipts — each one is a lottery ticket, drawn every two months",
+    "Get an EasyCard: MRT, buses, YouBike and convenience stores",
+    "Say bù hǎo yìsi before every question and every squeeze past",
+    "Leave the dark blue priority seats empty, however full the train"
+  ],
+  "taboos": [
+    {
+      "title": "Calling Taiwan a province of China",
+      "why": "Identity is the most contested subject in the country, and having a visitor settle it for them offends people across the political spectrum."
+    },
+    {
+      "title": "Giving a clock, umbrella or blade",
+      "why": "The words for these gifts sound like attending a deathbed, separating, and cutting a relationship — the sound matters more than the object."
+    },
+    {
+      "title": "Writing someone's name in red ink",
+      "why": "Red-inked names are associated with the dead and with severing ties, so a red-pen signature on a card is a genuinely unpleasant surprise."
+    },
+    {
+      "title": "The number four, wherever it counts",
+      "why": "四 sounds like 死, death, so gifts in fours and amounts containing four are avoided, and many buildings skip the fourth floor altogether."
+    },
+    {
+      "title": "Swimming in the sea during Ghost Month",
+      "why": "The seventh lunar month is when locals believe drowned spirits seek replacements; plenty of Taiwanese genuinely stay out of the water for it."
+    },
+    {
+      "title": "Touching offerings or climbing on temple statues",
+      "why": "The fruit, cakes and paper money on an altar are personal petitions from real families, and handling them is a straightforward insult."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Counting six to ten on one hand",
+      "meaning": "Six is thumb and little finger extended, eight is thumb and index like a pistol — useful at market stalls where nobody wants to shout",
+      "warning": false
+    },
+    {
+      "gesture": "Tapping two fingers on the table when tea is poured",
+      "meaning": "A silent thank you to whoever poured, so the conversation doesn't have to stop",
+      "warning": false
+    },
+    {
+      "gesture": "Beckoning with the palm facing down, fingers waving",
+      "meaning": "The correct way to call someone over; palm up with a crooked finger is how you'd summon a dog",
+      "warning": true
+    },
+    {
+      "gesture": "Pointing at a person with your index finger",
+      "meaning": "Confrontational and rude; use an open hand, and never point at a temple statue",
+      "warning": true
+    },
+    {
+      "gesture": "Passing anything with both hands",
+      "meaning": "Cards, cash, gifts and documents all go two-handed with a slight nod; one hand reads as careless",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Taiwan's rubbish trucks announce themselves with Beethoven's Für Elise or A Maiden's Prayer, and entire streets come running out with their bags at the first few notes.",
+    "Every printed receipt in Taiwan is a lottery ticket: the government's uniform-invoice draw runs every two months with a top prize of NT$10 million, an ingenious way of making shoppers police tax evasion.",
+    "Bubble tea was invented in Taichung in the 1980s, and two tea houses have argued for decades about which of them dropped the tapioca pearls in first.",
+    "Taiwan has more than 13,000 convenience stores for 23 million people, where you can pay a parking fine, collect a parcel, book a train ticket and eat a hot meal at 3am.",
+    "In May 2019 Taiwan became the first place in Asia to legalise same-sex marriage, and Taipei Pride is now the largest in the region.",
+    "Taiwanese families barbecue outdoors for Mid-Autumn Festival, a tradition with no ancient roots at all — it is widely blamed on a barbecue sauce advertising campaign from the 1980s."
+  ],
+  "tipping": {
+    "summary": "No tipping culture — sit-down restaurants add 10% service and that is genuinely the end of it",
+    "restaurant": "Nothing; 10% service is added at sit-down places",
+    "taxi": "Round up to the nearest NT$10 if you feel like it",
+    "hotel": "NT$50–100 for a porter at high-end hotels only",
+    "cafeBar": "Nothing — tip jars are rare and nobody expects one"
+  },
+  "bestPhrase": "不好意思 (bù hǎo yìsi) — 'excuse me, sorry, may I bother you', the phrase that gets you through every single day here"
+}

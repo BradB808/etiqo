@@ -1,0 +1,464 @@
+{
+  "id": "bo",
+  "tagline": "Pachamama first: a splash for the earth before you drink",
+  "overview": "Bolivia is the most indigenous country in the Americas — Aymara, Quechua, Guaraní and dozens of other recognised peoples — and its manners blend Andean reciprocity with Spanish formality. Politeness runs through diminutives and professional titles, offerings to Pachamama punctuate ordinary drinking, and very little happens at the speed a visitor expects, partly because much of the country sits above 3,000 metres. Take it slowly: the altitude, the paperwork and the friendships all reward patience.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 2,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "Buenos días, ¿cómo está?",
+    "roman": "Buenos dias, como esta?",
+    "english": "Good morning, how are you?",
+    "note": "A handshake with everyone present, and between women — or a man and a woman who already know each other — a single kiss on the right cheek, one only."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Bolivians greet formally and individually: you shake every hand in the room, use 'usted' with anyone you don't know well, and reach for a title wherever one exists. The Andean register is more reserved than the back-slapping warmth of lowland Santa Cruz.",
+      "rules": [
+        {
+          "title": "Greet every single person",
+          "body": "Walking into a shop, an office or a room of ten people, you greet each one — a handshake, or one cheek kiss between women and between friends of different sexes. A general 'hola' thrown at the room is what you do on a bus, not with people you are about to deal with.",
+          "severity": "important",
+          "do": "Shake every hand and say 'buenos días' before you raise anything else",
+          "dont": "Don't greet a room collectively and go straight into your business"
+        },
+        {
+          "title": "Licenciado, Ingeniera, Doctora",
+          "body": "Bolivia takes qualifications seriously. Anyone with a degree is 'Licenciado' or 'Licenciada', an engineer 'Ingeniero/a', a lawyer or physician 'Doctor/a', and these are used as forms of address the way 'Mr' is elsewhere. Ask what someone's title is if you are unsure — getting it right is real currency.",
+          "severity": "important",
+          "do": "Use 'Licenciado' or 'Ingeniera' plus surname in any formal setting",
+          "dont": "Don't default to first names with officials, teachers or professionals"
+        },
+        {
+          "title": "Kamisaraki in the Altiplano",
+          "body": "Aymara is spoken across the highlands around La Paz and Lake Titicaca; Quechua runs through Cochabamba, Sucre and Potosí. 'Kamisaraki?' answered 'Waliki' in Aymara, or 'Imaynalla?' answered 'Waliqllami' in Quechua, gets a delighted reaction from people used to being addressed only in Spanish.",
+          "severity": "good-to-know",
+          "do": "Try 'Kamisaraki' in the highlands and 'Imaynalla' around Cochabamba",
+          "dont": "Don't assume Spanish is everyone's first language, especially in rural markets"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "The real meal is almuerzo, eaten between noon and two, and much of Bolivia shuts down for it. Salteñas are a mid-morning ritual with their own technique, and singani, the national grape brandy, is treated as a point of national pride.",
+      "rules": [
+        {
+          "title": "Almuerzo is the day's real meal",
+          "body": "Between roughly 12:30 and 2pm, offices, shops and banks close and everyone sits down to a set almuerzo — soup, a main, a drink, sometimes a dessert — for a few bolivianos. Turning up to do business at 1pm means finding a locked door. Dinner, by contrast, is late and light.",
+          "severity": "important",
+          "do": "Eat the set almuerzo around 12:30 and plan meetings around it",
+          "dont": "Don't schedule errands, banking or meetings for the middle of the day"
+        },
+        {
+          "title": "Bite the corner off the salteña",
+          "body": "Salteñas — juicy baked pastries eaten standing up between about nine and eleven in the morning — are full of scalding broth. Hold it upright, nip a small hole in the pointed end, sip, then eat. Laying it flat and going in with a knife and fork is how you wear your breakfast.",
+          "severity": "good-to-know",
+          "do": "Hold it vertical, nip the end, and drink the juice before you bite",
+          "dont": "Don't put a salteña flat on a plate and cut into it"
+        },
+        {
+          "title": "A splash for Pachamama before you drink",
+          "body": "Before the first drink — beer, chicha or singani — Bolivians tip a little onto the ground for Pachamama, the earth. In Cochabamba's chicherías the tumbler is shared: you drink, flick out the last drops, refill and pass it on. Join in and you are in; skip it and you are the tourist.",
+          "severity": "important",
+          "do": "Pour a splash on the ground 'para la Pachamama' before your first sip",
+          "dont": "Don't refuse the shared chicha glass outright — take a sip and pass it on"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Invitations into Bolivian homes come slowly and mean a great deal. Andean hospitality runs on reciprocity — whatever you are given, you are quietly expected to return one day — and on coca leaves as the opener to almost any request.",
+      "rules": [
+        {
+          "title": "Arrive fifteen to thirty minutes late",
+          "body": "For a social invitation at 8pm, 8:20 is correct and 8pm sharp will find your hosts still in the shower. This is the one context where 'hora boliviana' genuinely applies, and being early creates work rather than a good impression. Business meetings are a different matter entirely.",
+          "severity": "important",
+          "do": "Turn up 15-30 minutes after the stated time for dinner at a home",
+          "dont": "Don't ring the bell exactly on the hour and expect to be let straight in"
+        },
+        {
+          "title": "Bring something for the table",
+          "body": "Wine, a bottle of singani or a cake from a proper pastelería all work, and nothing so expensive that it obliges your hosts. If you happen to be visiting in late January, an Alasitas miniature of whatever you wish for them — a little house, a tiny car — is the most Bolivian gift there is.",
+          "severity": "good-to-know",
+          "do": "Take singani, wine or a cake from a good pastelería",
+          "dont": "Don't bring something lavish enough to create a debt they must repay"
+        },
+        {
+          "title": "Coca is the social currency in the countryside",
+          "body": "In highland communities and in the Potosí mines, you open a conversation or ask a favour by offering coca leaves from a bag, taken with both hands and shared around. A bag from the market before a rural trip, or coca, cigarettes and a fizzy drink for miners, is the standard courtesy.",
+          "severity": "good-to-know",
+          "do": "Carry a bag of coca leaves to share when visiting rural communities",
+          "dont": "Don't try to carry coca leaves out of Bolivia — illegal almost everywhere else"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Bolivians are polite, indirect and devoted to diminutives — everything is 'un ratito', 'ahorita', 'un poquitito'. Confrontation is avoided in public, and an outright 'no' is almost never said to your face.",
+      "rules": [
+        {
+          "title": "'Ahorita' does not mean now",
+          "body": "'Ahorita', 'ya vengo' and 'en un ratito' are elastic and can cover anything from five minutes to tomorrow. Rather than pressing, ask for a specific hour and confirm the day before. Visible irritation about it marks you as a foreigner and changes precisely nothing.",
+          "severity": "important",
+          "do": "Ask '¿a qué hora exactamente?' and confirm again the day before",
+          "dont": "Don't read 'ahorita' as a promise about the next ten minutes"
+        },
+        {
+          "title": "Nobody will tell you no",
+          "body": "A Bolivian who cannot or will not do something says 'quizás', 'vamos a ver', or simply stops replying, rather than refusing you. This is politeness rather than evasion. Read the absence of enthusiasm as your answer and give people an easy, face-saving exit.",
+          "severity": "important",
+          "do": "Offer an out: 'if it's difficult, honestly just tell me'",
+          "dont": "Don't keep pushing for a commitment you can already tell isn't coming"
+        },
+        {
+          "title": "Two political landmines: Evo and the sea",
+          "body": "The 2019 crisis — coup or fraud, depending who you ask — still splits families and workplaces. So does the loss of Bolivia's Pacific coastline to Chile in 1879, marked every 23 March as Día del Mar. Ask questions, listen properly, and do not deliver a verdict on either.",
+          "severity": "essential",
+          "do": "Ask what people think, then listen without announcing a side",
+          "dont": "Don't joke about Bolivia being landlocked or pronounce on Evo Morales"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Bolivians dress neatly and conservatively, and the Andean chola outfit — pollera skirt, manta shawl, bowler hat — is everyday clothing worn with hard-won pride, not a costume. Altitude, not fashion, should drive your packing.",
+      "rules": [
+        {
+          "title": "Neat and covered in the highlands",
+          "body": "La Paz, Potosí and Sucre are cold, formal and entirely unimpressed by shorts and hiking sandals in town; long trousers, closed shoes and layers are the norm. Santa Cruz, three thousand metres lower and tropical, is far more relaxed about bare arms and short skirts.",
+          "severity": "important",
+          "do": "Pack layers, long trousers and a warm jacket for anywhere above 3,000m",
+          "dont": "Don't wear shorts and flip-flops around La Paz and expect to blend in"
+        },
+        {
+          "title": "Don't dress up as a cholita",
+          "body": "The pollera, manta and bowler hat identify a woman of Aymara or Quechua heritage and carry a long history of discrimination that Bolivian women fought to turn into pride. Buy the textiles, admire the tailoring, learn the names — but don't put the outfit on for photographs.",
+          "severity": "important",
+          "do": "Buy an aguayo or a hat you like and wear it as your own clothes",
+          "dont": "Don't wear a full chola outfit as a costume or for a photo shoot"
+        },
+        {
+          "title": "Cover up in churches and villages",
+          "body": "Sucre and Potosí's colonial churches expect shoulders and knees covered, and rural Andean communities are conservative about visible skin generally. Men take hats off indoors and inside churches, which is more noticed than you would think in a country of excellent hats.",
+          "severity": "good-to-know",
+          "do": "Carry a scarf or light layer for churches and village visits",
+          "dont": "Don't walk into a church in a vest, or keep your hat on inside"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Bolivian business is relationship-first and hierarchical, wrapped in formality — titles, handshakes, business cards — and a bureaucracy that takes exactly as long as it takes. Santa Cruz is the commercial engine and moves noticeably faster than La Paz.",
+      "rules": [
+        {
+          "title": "You be punctual; they may not be",
+          "body": "Foreign visitors are expected on time, while Bolivian counterparts may run fifteen to thirty minutes behind, especially in La Paz where a march or a blockade can swallow an afternoon. Confirm the meeting that morning, bring something to read, and show no irritation when they arrive.",
+          "severity": "important",
+          "do": "Arrive on time, confirm by WhatsApp that morning, and bring a book",
+          "dont": "Don't make a point of the delay once they finally sit down"
+        },
+        {
+          "title": "Small talk is the meeting's first act",
+          "body": "Ten or fifteen minutes of family, football and how you are coping with the altitude comes before any business, and skipping it reads as cold. Deals move on trust built over repeated contact, so expect several meetings rather than one decisive one.",
+          "severity": "good-to-know",
+          "do": "Give the first fifteen minutes to conversation and coffee",
+          "dont": "Don't open a first meeting with a pricing slide"
+        },
+        {
+          "title": "Expect the trámite",
+          "body": "Bolivian bureaucracy — the trámite — runs on stamps, photocopies and originals, and everything needs more visits than you budgeted. Carry several photocopies of your passport, be relentlessly polite to every clerk, and never hint at a payment to speed things up.",
+          "severity": "good-to-know",
+          "do": "Carry passport photocopies and treat every clerk with patience",
+          "dont": "Don't offer money to hurry an official — it's a crime and it backfires"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Bolivia is cash-first, altitude-affected and prone to road blockades, and La Paz gets around on the largest urban cable-car network in the world. None of that is a problem if you leave slack in the plan.",
+      "rules": [
+        {
+          "title": "Take the altitude seriously for two days",
+          "body": "La Paz sits at about 3,650 metres and El Alto airport above 4,000. Soroche flattens people who are otherwise extremely fit. Arrive, do almost nothing for 48 hours, drink mate de coca, skip the alcohol, and get to a clinic if a headache comes with breathlessness or confusion.",
+          "severity": "essential",
+          "do": "Rest for two days on arrival and drink coca tea for the headache",
+          "dont": "Don't land in La Paz and go straight up a mountain or out drinking"
+        },
+        {
+          "title": "Bloqueos are part of the calendar",
+          "body": "Road blockades and marches are a normal, long-established form of protest here and can close highways — including the road to the airport — for days. Never try to drive through one. Check the news before intercity travel and leave a spare day before any international flight.",
+          "severity": "important",
+          "do": "Check for bloqueos before intercity travel and build in a buffer day",
+          "dont": "Don't push a vehicle through a blockade or photograph protesters up close"
+        },
+        {
+          "title": "Cash, small notes, and ask first",
+          "body": "Cards work in Santa Cruz and smarter parts of La Paz and nowhere else useful, so carry bolivianos in small notes because change is permanently scarce. Always ask before photographing people, particularly cholitas and children — refusal is common and a small payment is often expected.",
+          "severity": "important",
+          "do": "Break 100s in supermarkets and ask '¿puedo tomar una foto?' first",
+          "dont": "Don't photograph market vendors or children without asking them"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Catholicism here is layered over Andean belief rather than replacing it: the same family may light a candle to a saint and burn an offering to Pachamama in the same week. Coca is central, legal and completely unrelated to what you are thinking of.",
+      "rules": [
+        {
+          "title": "Coca leaf is legal; cocaine will ruin you",
+          "body": "Chewing coca and drinking mate de coca is legal, traditional and constitutionally protected in Bolivia. Cocaine is not. Drug offences bring long pre-trial detention in genuinely grim prisons, and the cocaine offered to tourists in La Paz nightlife is frequently a setup.",
+          "severity": "essential",
+          "do": "Enjoy coca tea and leaves inside Bolivia, and leave them at the border",
+          "dont": "Don't buy cocaine here — the sentences and the jails are as bad as they sound"
+        },
+        {
+          "title": "Offerings are religion, not folklore",
+          "body": "The mesas and dried llama foetuses sold in La Paz's Mercado de las Brujas are for ch'alla offerings and house blessings, and August is Pachamama's month when offerings are burned across the Andes. Photograph the stalls only with permission, and don't handle the goods for laughs.",
+          "severity": "important",
+          "do": "Ask before photographing a witches' market stall or a ch'alla ceremony",
+          "dont": "Don't pose with ritual objects or treat an offering table as a novelty"
+        },
+        {
+          "title": "Same-sex couples: legal, but read the room",
+          "body": "Same-sex activity is legal and Bolivia's courts have required civil unions to be registered since rulings in 2020 and 2022. Society remains conservative outside Santa Cruz and central La Paz, though, and public affection can attract hostility, particularly in smaller towns.",
+          "severity": "essential",
+          "do": "Be as affectionate as you like in private and judicious on the street",
+          "dont": "Don't assume legal recognition has translated into everyday acceptance"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You land at El Alto airport, above 4,000 metres, after an overnight flight. What's the plan for day one?",
+      "options": [
+        "Head straight for Huayna Potosí to make the most of the light",
+        "Do almost nothing, drink mate de coca and sleep",
+        "Go out drinking — alcohol helps you adjust",
+        "Go for a long run to speed up acclimatisation"
+      ],
+      "answer": 1,
+      "explain": "Soroche hits fit people just as hard as anyone else. Two quiet days, plenty of water and coca tea is the standard local advice, and it works.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "Someone hands you a salteña at ten in the morning. How do you eat it?",
+      "options": [
+        "Held upright — bite a small hole in the end and sip the broth first",
+        "Flat on a plate, cut with a knife and fork",
+        "Break it in half and share it",
+        "Dunk it in your coffee like a pastry"
+      ],
+      "answer": 0,
+      "explain": "Salteñas are full of hot broth. Keeping it vertical and drinking the juice out first is the difference between breakfast and a laundry problem.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "A market stall in La Paz is openly selling bags of coca leaves. Is that legal?",
+      "options": [
+        "No — it's tolerated but technically illegal",
+        "Only for registered indigenous buyers",
+        "Yes — coca is legal and traditional in Bolivia, unlike cocaine",
+        "Only in the Yungas, where it's grown"
+      ],
+      "answer": 2,
+      "explain": "Coca leaf is legal and constitutionally protected in Bolivia and has nothing to do with cocaine — but taking leaves across a border will get you arrested.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "Before the first round of beer, your Bolivian friend pours a little on the floor. What should you do?",
+      "options": [
+        "Point out the spill discreetly",
+        "Do the same — it's an offering to Pachamama",
+        "Ask for a clean glass",
+        "Nothing; it's a superstition only older people keep"
+      ],
+      "answer": 1,
+      "explain": "The ch'alla, a splash of the first drink for Pachamama, is completely ordinary across Bolivia. Joining in is noticed and appreciated.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "At dinner, someone asks what you think about Evo Morales and 2019. What's the smart answer?",
+      "options": [
+        "Give a firm view — Bolivians respect directness on politics",
+        "Say you don't follow politics and change the subject abruptly",
+        "Ask what they think, listen, and don't declare a side",
+        "Repeat whatever your guide told you earlier"
+      ],
+      "answer": 2,
+      "explain": "Whether 2019 was a coup or a fraud still divides families. Curiosity is welcome; a foreigner's verdict is not.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You're introduced to an accountant at a La Paz meeting. How do you address her?",
+      "options": [
+        "'Licenciada' plus her surname",
+        "By her first name straight away",
+        "'Señorita' plus her first name",
+        "'Compañera' plus her surname"
+      ],
+      "answer": 0,
+      "explain": "Professional titles are used like 'Mr' and 'Ms' in Bolivia. Anyone with a degree is Licenciado or Licenciada, and using it correctly earns real goodwill.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "You love the bowler hat and pollera look and want a photo wearing one. What's the call?",
+      "options": [
+        "Rent an outfit — it's a normal tourist activity",
+        "Buy the pieces and wear them as your own everyday clothes instead",
+        "Ask a cholita to swap clothes with you for the shot",
+        "Wear it, but only outside La Paz"
+      ],
+      "answer": 1,
+      "explain": "The chola outfit marks Aymara and Quechua identity and a history of discrimination that women turned into pride. Buy and wear the textiles, not the costume.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your 10am meeting in La Paz gets going at 10:25. How do you handle it?",
+      "options": [
+        "Mention the delay lightly so it doesn't happen again",
+        "Leave at 10:15 to make the point",
+        "Greet them warmly and say nothing about the time",
+        "Reschedule for a slot they can actually make"
+      ],
+      "answer": 2,
+      "explain": "You are expected to be punctual; they are not held to the same clock, and traffic or a protest may be genuinely to blame. Let it go and start well.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You're invited to a Bolivian home for dinner at 8pm. When do you arrive?",
+      "options": [
+        "Around 8:20",
+        "7:50, to be safe",
+        "8:00 exactly",
+        "After 9:30, once the food will definitely be ready"
+      ],
+      "answer": 0,
+      "explain": "Social invitations run on 'hora boliviana'. Fifteen to thirty minutes late is correct; arriving on the dot catches your hosts mid-preparation.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "A bloqueo has closed the highway to the airport the day before your flight. What now?",
+      "options": [
+        "Hire a driver willing to push through it",
+        "Walk through the blockade with your luggage",
+        "Find another route or fly earlier — never try to cross a blockade",
+        "Film it and post it so the airline knows"
+      ],
+      "answer": 2,
+      "explain": "Blockades are a serious, organised form of protest and forcing one is dangerous. Locals build a buffer day into travel plans, and so should you.",
+      "difficulty": 3,
+      "category": "publicLife"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Buenos días",
+      "roman": "Buenos dias",
+      "english": "Good morning",
+      "context": "Say it to every person in the room before anything else"
+    },
+    {
+      "native": "Kamisaraki",
+      "roman": "Kamisaraki",
+      "english": "How are you? (Aymara)",
+      "context": "Highland greeting near La Paz and Titicaca; answer is 'Waliki'"
+    },
+    {
+      "native": "Muchas gracias",
+      "roman": "Muchas gracias",
+      "english": "Thank you very much",
+      "context": "Add 'señora' or the person's title for extra warmth"
+    },
+    {
+      "native": "Por favor",
+      "roman": "Por favor",
+      "english": "Please",
+      "context": "Bolivians often soften it further to 'por favorcito'"
+    },
+    {
+      "native": "Disculpe",
+      "roman": "Disculpe",
+      "english": "Excuse me / sorry",
+      "context": "For squeezing past, interrupting, or a genuine apology"
+    },
+    {
+      "native": "Hasta luego",
+      "roman": "Hasta luego",
+      "english": "Goodbye / see you later",
+      "context": "Standard parting; 'chau' is the casual version among friends"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Rest for 48 hours before doing anything strenuous in La Paz",
+    "Greet and shake hands with every person in the room",
+    "Tip a splash of your first drink onto the ground for Pachamama",
+    "Carry small notes — change is permanently scarce",
+    "Ask before photographing anyone, every time",
+    "Leave a buffer day before your flight in case of bloqueos"
+  ],
+  "taboos": [
+    {
+      "title": "Joking that Bolivia has no sea",
+      "why": "The coastline lost to Chile in 1879 is commemorated every 23 March, the navy still trains on Lake Titicaca, and the grievance is felt right across the political spectrum. It is not a punchline here."
+    },
+    {
+      "title": "Calling an indigenous person 'indio'",
+      "why": "It is a slur with a long colonial history. The right words are 'indígena', or better, the specific people — Aymara, Quechua, Guaraní."
+    },
+    {
+      "title": "Haggling hard over a few bolivianos",
+      "why": "Market margins are thin and grinding a vendor down over the price of a coffee reads as mean rather than shrewd. A gentle '¿un poquito menos?' is as far as it goes."
+    },
+    {
+      "title": "Treating Tiwanaku as a playground",
+      "why": "These are active ceremonial sites for Aymara people, not abandoned ruins. Climbing on the stonework or flying a drone over a ceremony causes real offence."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Pointing with the lips",
+      "meaning": "Bolivians often indicate direction with a purse of the lips or a lift of the chin rather than a finger — watch for it or you'll miss your answer.",
+      "warning": false
+    },
+    {
+      "gesture": "Tapping your elbow",
+      "meaning": "Tapping the elbow with the opposite hand calls someone stingy — a joke between friends, an insult to a stranger.",
+      "warning": true
+    },
+    {
+      "gesture": "Beckoning with a raised index finger",
+      "meaning": "Reads as summoning a servant. Call someone with your whole hand, palm down, fingers waving towards you.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Bolivia has two capitals and makes no apology for it: Sucre is the constitutional capital and home of the supreme court, while the president and congress sit in La Paz.",
+    "Bolivia has kept a navy since 1963 despite being landlocked, patrolling Lake Titicaca and the rivers while waiting for a coastline it has never given up claiming.",
+    "Every 24 January La Paz fills with tiny things — miniature houses, cars, banknotes, passports — bought at the Alasitas fair, blessed, and given to the god Ekeko so the full-size version follows.",
+    "La Paz's Mi Teleférico is the largest urban cable-car network on earth, and locals use it as an ordinary commuter train with an absurd view."
+  ],
+  "tipping": {
+    "summary": "Not a tipping culture — around 10% at smarter restaurants, and nobody minds if you leave nothing",
+    "restaurant": "10% at nicer places; small change at almuerzo spots",
+    "taxi": "No tip — agree the fare before you get in",
+    "hotel": "Bs. 10-20 for a porter",
+    "cafeBar": "Round up to the nearest boliviano"
+  },
+  "bestPhrase": "Kamisaraki? (Aymara for 'how are you?' — the answer is 'Waliki')"
+}

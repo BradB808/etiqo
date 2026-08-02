@@ -1,0 +1,464 @@
+{
+  "id": "ao",
+  "tagline": "Greet everyone, dance everything, ask before you shoot",
+  "overview": "Angola is formal on the surface and extremely warm underneath: greetings run long, elders go first, and very little gets done until you are known personally. Four decades of war ended only in 2002, so the country is young, fast-changing and unevenly rebuilt — Luanda is one of the most expensive cities on earth while parts of the interior are still being cleared of mines. Portuguese is the shared language, but Umbundu, Kimbundu and Kikongo carry the countryside, and Angolan slang has enough flavour of its own to confuse a visitor from Lisbon.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 2,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 5,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "Olá, tudo bem?",
+    "roman": "Olá, tudo bem?",
+    "english": "Hello, everything good?",
+    "note": "A soft, long handshake with steady eye contact; women who know each other exchange two or three light cheek kisses."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "In Angola the greeting is the relationship in miniature — who you acknowledge, in what order, and how long you take over it. Rushing it is the single most common mistake visitors make.",
+      "rules": [
+        {
+          "title": "Greet the whole room, one by one",
+          "body": "Walking into an Angolan office, shop or living room and speaking only to the person you came for is a genuine snub. Work along the room — bom dia or boa tarde, a handshake, eye contact — starting with the oldest person present. It costs ninety seconds and it changes how the next hour goes.",
+          "severity": "important",
+          "do": "Shake every hand in the room, starting with the oldest person there",
+          "dont": "Walk in, find your contact and open with business straight away"
+        },
+        {
+          "title": "Hold the handshake, and use both hands",
+          "body": "Angolan handshakes are softer and much longer than European ones, and the grip often stays put while the first questions are asked. To show respect to an elder — a kota — support your right forearm with your left hand as you shake, or offer both hands. Pulling away early reads as being in a hurry to leave.",
+          "severity": "important",
+          "do": "Let them decide when the handshake ends; touch your left hand to your forearm",
+          "dont": "Deliver a brisk two-pump grip and snatch your hand back"
+        },
+        {
+          "title": "Tudo bem? is a conversation, not a hello",
+          "body": "Tudo bem opens almost every exchange, and the expected reply is tudo bem back, followed by questions about health, family and how the journey was. Skipping straight to the point marks you as cold, and in a country where trust is personal that is expensive. Ask about someone's mother and they will ask about yours.",
+          "severity": "important",
+          "do": "Spend two minutes on family and health before you raise what you want",
+          "dont": "Answer 'tudo bem' and immediately launch into your request"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Angolan food is built around funge, the smooth cassava or maize porridge that anchors muamba de galinha, calulu and mufete. Meals are shared, generous and organised strictly by age.",
+      "rules": [
+        {
+          "title": "Funge is finger food, and hands get washed",
+          "body": "A bowl of water and a towel are often passed round before the meal — use them, and don't wave them away. Funge is pinched off with the fingers of your right hand, rolled into a ball, dented with your thumb and used to scoop up the sauce. Cutlery exists in restaurants, but hands are how the dish is meant to work.",
+          "severity": "important",
+          "do": "Wash when the bowl comes round, then eat funge with your right hand",
+          "dont": "Attack a plate of funge with a knife and fork while everyone watches"
+        },
+        {
+          "title": "The oldest person is served first",
+          "body": "Wait to be shown where to sit, and let the mais velhos be served and start eating before you lift anything. In family homes children often eat last or in another room, and nobody comments on it. Following the order is the quickest way to show you understand the house.",
+          "severity": "important",
+          "do": "Wait until the eldest at the table has been served and has started eating",
+          "dont": "Help yourself the second the food lands because you were told to relax"
+        },
+        {
+          "title": "Lunch is the real meal; dinner runs late",
+          "body": "Lunch between roughly midday and two is the main event, and in Luanda it stretches well past the hour it was booked for. Dinner starts at eight or later, especially at weekends. Cuca and Ngola are the everyday beers, imported whisky is the status drink, and your host will keep topping up your glass unless you leave it visibly full.",
+          "severity": "good-to-know",
+          "do": "Put business over lunch and clear the whole afternoon behind it",
+          "dont": "Turn up for dinner at six and wonder where all the Angolans are"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Angolan hospitality is generous past the point of comfort, and a household with very little will still put its best on the table for a visitor. Your job is to arrive with something and to stay long enough.",
+      "rules": [
+        {
+          "title": "Never arrive empty-handed or on time",
+          "body": "Bring something — a bottle of whisky or wine, imported chocolates, a cake from a pastelaria — and if there are children in the house, bring something for them as well. Turning up at exactly the stated hour for a social invitation catches your host mid-preparation; thirty to sixty minutes later is normal. Business punctuality is a completely separate matter.",
+          "severity": "important",
+          "do": "Arrive half an hour late with a bottle and something small for the kids",
+          "dont": "Ring the bell dead on the hour holding absolutely nothing"
+        },
+        {
+          "title": "You will be fed, and you will eat",
+          "body": "Food will appear whether or not you said you were hungry, and refusing it outright lands badly. Take a portion, say something specific and admiring about it, and leave what you can't finish. A second helping is the cheapest compliment you will ever pay a cook.",
+          "severity": "important",
+          "do": "Accept a plate even if you've eaten, and praise the muamba by name",
+          "dont": "Decline the food on the grounds that you don't want to be any trouble"
+        },
+        {
+          "title": "An invitation costs you the whole evening",
+          "body": "A drink at an Angolan home is rarely just a drink: food appears, relatives arrive, the music goes on and the evening finds its own length. Leaving after an hour because you have another plan reads as a rejection of the welcome. When you do go, say goodbye to each person individually rather than announcing one collective departure.",
+          "severity": "good-to-know",
+          "do": "Clear the whole evening, and say goodbye to every person one by one",
+          "dont": "Announce at eight that you'll be leaving at nine — it deflates the room"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Angolans are animated, funny and physically close in conversation, and simultaneously careful about what gets said in front of whom. Learn to hear a refusal that never uses the word no.",
+      "rules": [
+        {
+          "title": "Keep political opinions off the street",
+          "body": "The MPLA has governed since independence in 1975, and while Angolans argue politics vigorously among themselves, a foreigner holding forth about the government, the Lourenço administration or the dos Santos years in a public place is asking for trouble. Journalists and protesters have been detained. Ask questions, listen, and let Angolans set the limits of the conversation.",
+          "severity": "essential",
+          "do": "Ask open questions and let your Angolan hosts decide how far to take it",
+          "dont": "Broadcast opinions about the government in a bar, taxi or public square"
+        },
+        {
+          "title": "Amanhã is usually a soft no",
+          "body": "Flat refusals are avoided here. Amanhã (tomorrow), vamos ver, estamos a tratar disso and a long friendly silence are all ways of declining without the discomfort of saying no. Pushing three times will not produce a yes, only a cooler room — read the deflection, thank them, and find another route in.",
+          "severity": "important",
+          "do": "Treat 'amanhã' and 'vamos ver' as a polite no and look for another way",
+          "dont": "Repeat the same request louder until you get a firm answer"
+        },
+        {
+          "title": "Portuguese opens doors; English mostly doesn't",
+          "body": "Portuguese is the working language of the whole country and the first language of most Luandans, while Umbundu, Kimbundu and Kikongo dominate in the central highlands, the north and the countryside. English lives in the oil and diplomatic bubble and almost nowhere else. Angolan slang has its own flavour — bué for loads, kota for an elder, camba for a mate — and using a word of it earns real delight.",
+          "severity": "important",
+          "do": "Learn ten words of Portuguese and try 'bué' and 'camba' with friends",
+          "dont": "Assume English or Spanish will carry you through outside Luanda"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Luandans dress with care and notice who hasn't. Heat is never accepted as an excuse for scruffiness, because everyone else is hot too.",
+      "rules": [
+        {
+          "title": "Angolans dress up; scruffy reads as rude",
+          "body": "Appearance carries real social weight, and Luandans in particular turn out sharply for work, church and a night out — pressed shirts, good shoes, careful hair. Arriving at an office or a decent restaurant in shorts, sandals and a faded t-shirt is read as not taking the occasion seriously. Overdressing costs you nothing here.",
+          "severity": "important",
+          "do": "Pack a pressed shirt, long trousers and shoes that aren't flip-flops",
+          "dont": "Wear beach shorts and a vest to a Luanda restaurant or an office"
+        },
+        {
+          "title": "Swimwear belongs on the Ilha, nowhere else",
+          "body": "The beach bars of the Ilha do Cabo and Mussulo are relaxed about swimwear and two streets inland nobody is. Topless sunbathing is not part of the culture anywhere in Angola. Pull on a shirt and shorts the moment you leave the sand.",
+          "severity": "important",
+          "do": "Throw a shirt and shorts over swimwear before you leave the beach strip",
+          "dont": "Sunbathe topless, or walk into a shop bare-chested or in a bikini"
+        },
+        {
+          "title": "Church and the provinces are more covered",
+          "body": "Sunday services are dressed-up occasions: women in smart dresses or wrapped panos, men in shirts, shoulders and knees covered. Outside Luanda and Benguela — particularly in the central highlands and the far south — dress is noticeably more modest and short shorts on women draw comment. Match the women around you and you will never be wrong.",
+          "severity": "good-to-know",
+          "do": "Cover shoulders and knees for church and for travel in the provinces",
+          "dont": "Wear very short shorts to a rural market or a Sunday service"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Angolan business is relationship-led, steeply hierarchical and slower than any timeline you flew in with. The paperwork is physical and the decisions are personal.",
+      "rules": [
+        {
+          "title": "The relationship is the deal",
+          "body": "Angolan business runs on personal trust built through repeated meetings, meals and phone calls, and the first meeting is often entirely about who you are and who you know. Expect timelines to stretch from weeks into months. Sending a contract before you have shared a lunch is a reliable way to be politely ignored.",
+          "severity": "important",
+          "do": "Budget several trips and put real time into meals and phone calls",
+          "dont": "Fly in for two days expecting to leave with a signature"
+        },
+        {
+          "title": "Talk to the person who actually decides",
+          "body": "Angolan organisations are steeply hierarchical, and juniors will not contradict a superior in front of others or commit to anything above their level. Address the most senior person present, use Senhor, Senhora or Doutor with a surname until invited to do otherwise, and route decisions upwards. Pressing a junior for a yes only produces a vague one.",
+          "severity": "important",
+          "do": "Direct proposals to the senior person; use Doutor or Senhor with surnames",
+          "dont": "Push a junior manager to commit on the spot in front of their boss"
+        },
+        {
+          "title": "Paperwork, stamps and patience",
+          "body": "Angolan bureaucracy still runs on originals, notarised copies and physical stamps, and local firms routinely hire a despachante to walk documents through offices in person. Build weeks, not days, into anything needing a permit or a registration. Meetings themselves often start twenty or thirty minutes late without anyone considering that late.",
+          "severity": "good-to-know",
+          "do": "Carry notarised copies of everything and allow weeks for any permit",
+          "dont": "Assume an emailed attachment will satisfy an Angolan government office"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Luanda traffic is a way of life rather than a delay — blue-and-white candongueiro minibuses weave through it while zungueiras sell everything from head-baskets between the lanes. Three things will keep you out of trouble: your camera, your documents and your feet.",
+      "rules": [
+        {
+          "title": "Don't photograph anything official",
+          "body": "Photographing government buildings, the presidential palace, military and police, airports, ports, bridges and border posts is prohibited, and visitors have had phones confiscated and been held for hours over a casual snap. There are rarely any warning signs. If there is a uniform outside a building, put the camera away.",
+          "severity": "essential",
+          "do": "Ask permission before photographing anything with a uniform near it",
+          "dont": "Photograph police, soldiers, ports, bridges or the airport, ever"
+        },
+        {
+          "title": "Carry a passport copy and cash in kwanza",
+          "body": "Police checkpoints are routine and officers do ask foreigners for documents, so keep a colour copy of your passport and visa on you and the original somewhere safe. Foreign Visa and Mastercard frequently fail at Angolan terminals, so bring US dollars or euros to change and carry kwanza in small notes. Change money at a bank or hotel, never with the men on the pavement.",
+          "severity": "essential",
+          "do": "Keep a passport and visa photocopy on you, plus kwanza in small notes",
+          "dont": "Rely on a foreign card, or change money with someone on the street"
+        },
+        {
+          "title": "Stay on tracks that other people use",
+          "body": "The civil war ended in 2002 but Angola remains one of the most heavily mined countries in the world, and clearance in Moxico, Bié and Cuando Cubango is still under way. Stick to roads and paths that are visibly in use, never take a shortcut across open ground or an abandoned field, and treat red skull-and-crossbones markers absolutely literally.",
+          "severity": "essential",
+          "do": "Walk only on roads and paths in active use, and heed every red marker",
+          "dont": "Cut across open ground or explore an abandoned field in the interior"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Angola is overwhelmingly Christian, deeply musical, and carrying a war that ended within most adults' memory. Two subjects need care: what happened between 1975 and 2002, and who currently runs the country.",
+      "rules": [
+        {
+          "title": "The war is inside living memory",
+          "body": "Angola fought a war of independence and then a civil war from 1975 to 2002 that killed hundreds of thousands and displaced millions, and almost every adult you meet lost someone or moved because of it. People will talk about it, often frankly, but let them open the subject. Asking a stranger which side their family was on is not small talk.",
+          "severity": "important",
+          "do": "Let Angolans raise the war themselves, then listen more than you speak",
+          "dont": "Ask a new acquaintance whether their family backed the MPLA or UNITA"
+        },
+        {
+          "title": "Sunday belongs to church, and it runs long",
+          "body": "Catholicism arrived with the Portuguese and never left, and it now shares the country with fast-growing evangelical and Pentecostal congregations and the homegrown Tocoist and Kimbanguist churches. Services with singing and dancing routinely run three hours. If you are invited, dress up, arrive on time for once, and expect to be introduced to the whole congregation.",
+          "severity": "good-to-know",
+          "do": "Dress smartly for a service, arrive on time, and stay to the end",
+          "dont": "Slip out halfway through a service you were personally invited to"
+        },
+        {
+          "title": "Legal since 2021, discreet in practice",
+          "body": "Angola's penal code, in force since February 2021, scrapped the colonial-era provision used against same-sex relations and made discrimination on grounds of sexual orientation punishable — a real legal shift for the region. Social attitudes, especially outside Luanda, remain conservative and there is no visible scene. Same-sex couples face no legal risk, but public affection stays private here for straight couples too.",
+          "severity": "important",
+          "do": "Travel confidently and keep public affection low-key, as locals do",
+          "dont": "Assume the old colonial-era law still stands — it was repealed in 2021"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You arrive at a Luanda office for a 10am meeting. Six people are in the room. What do you do first?",
+      "options": [
+        "Wave hello to the room and sit down where you're pointed",
+        "Introduce yourself to your contact and let them handle the rest",
+        "Shake hands with everyone individually, starting with the eldest",
+        "Hand your business card to the most senior-looking person"
+      ],
+      "answer": 2,
+      "explain": "Greeting only the person you came for is a real snub in Angola. Working round the room by hand, oldest first, is the expected opening move.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "A bowl of funge arrives with muamba de galinha. How is it meant to be eaten?",
+      "options": [
+        "Spooned like porridge into the stew",
+        "Pinched with the right hand and rolled into a ball to scoop",
+        "Cut into slices with a knife and fork",
+        "Left alone — it's a side for the host only"
+      ],
+      "answer": 1,
+      "explain": "Funge is finger food: right hand, roll, dent with the thumb, scoop. That's also why a bowl of water goes round the table beforehand.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You're invited to an Angolan family's home for dinner at 7pm. When should you knock?",
+      "options": [
+        "6:50, so you're not late",
+        "7:00 on the dot",
+        "After 10, once things get going",
+        "Around 7:30 to 8:00"
+      ],
+      "answer": 3,
+      "explain": "Social invitations run on a generous margin, and arriving on the hour catches the host mid-preparation. Business meetings are a different matter entirely.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You ask an Angolan contact for a document and he says 'amanhã'. What has he told you?",
+      "options": [
+        "It's very likely a polite refusal",
+        "You'll have it in the morning",
+        "He needs to check with his boss overnight",
+        "He didn't understand the request"
+      ],
+      "answer": 0,
+      "explain": "Flat refusals are avoided here. 'Amanhã', 'vamos ver' and a warm silence are all ways of saying no without the word, and pushing harder rarely helps.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You've been swimming off the Ilha do Cabo and want to grab groceries on the way home. What do you do?",
+      "options": [
+        "Go in as you are — it's a beach city",
+        "Go in bare-chested but put shoes on",
+        "Wrap a towel round your waist at the door",
+        "Pull on a shirt and shorts before leaving the beach strip"
+      ],
+      "answer": 3,
+      "explain": "Swimwear is fine on the sand and out of place everywhere else in Angola. Covering up before you leave the beach is basic courtesy in a country that dresses carefully.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your junior Angolan counterpart won't confirm a delivery date in front of his director. Why?",
+      "options": [
+        "He's negotiating for a better price",
+        "Juniors don't commit above their level in front of a superior",
+        "The date is commercially confidential",
+        "He's waiting for you to make the first offer"
+      ],
+      "answer": 1,
+      "explain": "Angolan workplaces are steeply hierarchical. Commitments come from the top, so route the question to the senior person rather than squeezing the junior.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "There's a beautiful old bridge with a soldier standing at one end. What's the photography rule?",
+      "options": [
+        "Fine as long as you don't photograph the soldier",
+        "Don't — bridges, ports and anything guarded are off limits",
+        "Fine if you're clearly a tourist with a phone",
+        "Ask the soldier to step out of the frame first"
+      ],
+      "answer": 1,
+      "explain": "Angola prohibits photographing military, police, government buildings, airports, ports and bridges, and phones do get confiscated. The signage is often nonexistent.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "You're driving in rural Moxico and see a shortcut across an empty field. What now?",
+      "options": [
+        "Stay on the used track — mine clearance is still ongoing here",
+        "Walk it slowly and watch the ground",
+        "Follow the field edge rather than the middle",
+        "Take it if there are no warning signs posted"
+      ],
+      "answer": 0,
+      "explain": "Angola is still one of the world's most heavily mined countries, and clearance in the eastern provinces continues. Unmarked does not mean cleared.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "Over dinner, an Angolan you've just met mentions the civil war. What's the right move?",
+      "options": [
+        "Ask straight out whether his family were MPLA or UNITA",
+        "Change the subject to spare him the discomfort",
+        "Let him lead, ask gentle questions, and mostly listen",
+        "Offer your own view of who was in the right"
+      ],
+      "answer": 2,
+      "explain": "The war touched nearly every family and Angolans do discuss it — on their own terms. Asking a near-stranger which side they were on is not small talk.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "Your foreign credit card has been declined three times in Luanda. What's the fix?",
+      "options": [
+        "Try a different bank's terminal — it's a network issue",
+        "Use a cash machine; those accept foreign cards reliably",
+        "Pay in dollars directly — most places prefer them",
+        "Bring US dollars or euros to change and carry kwanza in cash"
+      ],
+      "answer": 3,
+      "explain": "Foreign Visa and Mastercard often don't work on Angolan terminals. Bring hard currency, change it at a bank or hotel, and keep kwanza in small notes.",
+      "difficulty": 3,
+      "category": "publicLife"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Olá, tudo bem?",
+      "roman": "Olá, tudo bem?",
+      "english": "Hello, everything good?",
+      "context": "The universal opener; reply 'tudo bem' and ask after the family"
+    },
+    {
+      "native": "Obrigado / Obrigada",
+      "roman": "Obrigado / Obrigada",
+      "english": "Thank you (male / female speaker)",
+      "context": "Matches your own gender, not the gender of the person thanked"
+    },
+    {
+      "native": "Por favor",
+      "roman": "Por favor",
+      "english": "Please / excuse me",
+      "context": "Opens any request and flags a waiter or a shop assistant"
+    },
+    {
+      "native": "Desculpe",
+      "roman": "Desculpe",
+      "english": "Sorry / excuse me",
+      "context": "For bumping into someone or interrupting a conversation"
+    },
+    {
+      "native": "Até logo",
+      "roman": "Até logo",
+      "english": "See you later / goodbye",
+      "context": "Warmer than adeus; say it to each person as you leave"
+    },
+    {
+      "native": "Quanto custa?",
+      "roman": "Quanto custa?",
+      "english": "How much does it cost?",
+      "context": "Essential in markets and before you get into any taxi"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Shake hands with everyone in the room, starting with the oldest",
+    "Camera away near police, ports, bridges and government buildings",
+    "Keep a photocopy of your passport and visa on you at all times",
+    "Bring US dollars or euros — foreign cards often fail at terminals",
+    "Yellow fever certificate is required to enter; take malaria pills",
+    "Never cut across open ground in the interior — mines remain uncleared"
+  ],
+  "taboos": [
+    {
+      "title": "Pointing a camera at anything official",
+      "why": "Military sites, police, ports, bridges and government buildings are all off limits, and enforcement is real. Visitors have had phones seized and spent hours explaining themselves."
+    },
+    {
+      "title": "Shooting the musseques as scenery",
+      "why": "Photographing Luanda's informal neighbourhoods and the people living in them without asking is read as treating poverty as a tourist attraction, and you will be confronted."
+    },
+    {
+      "title": "Loud opinions about the government in public",
+      "why": "Angolans criticise the MPLA freely among themselves, but a foreigner doing it in a bar or taxi puts the Angolans within earshot at more risk than himself."
+    },
+    {
+      "title": "Asking which side someone's family fought on",
+      "why": "The 1975-2002 war split families and villages, and the wounds are recent. Wait for people to raise it, and take whatever they choose to tell you."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Beckoning with the palm down, fingers scratching inwards",
+      "meaning": "The correct way to call someone over; palm-up with a crooked finger is for animals",
+      "warning": false
+    },
+    {
+      "gesture": "Handing something over with the right hand, left touching the forearm",
+      "meaning": "A mark of respect, especially to an elder — worth copying every time",
+      "warning": false
+    },
+    {
+      "gesture": "Pointing an index finger straight at a person",
+      "meaning": "Accusatory and confrontational; gesture with an open hand instead",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Angola has well over three times as many Portuguese speakers as Portugal does — around 37 million to Portugal's 10 million.",
+    "The giant sable antelope, Angola's national symbol, was feared extinct after the civil war until live animals were photographed again in 2004.",
+    "Kuduro was invented in Luanda's musseques in the late 1980s and is now danced in clubs from Lisbon to São Paulo.",
+    "The slang word 'bué', meaning loads, travelled from Angola to Lisbon rather than the other way round."
+  ],
+  "tipping": {
+    "summary": "Not a deep-rooted custom, but 5-10% in Luanda restaurants is now normal and always welcome",
+    "restaurant": "5-10% if no service charge is on the bill",
+    "taxi": "Round the fare up; agree the price before you set off",
+    "hotel": "A small kwanza note per bag for porters",
+    "cafeBar": "Leave the coins from your change"
+  },
+  "bestPhrase": "Tudo bem? (Everything good?) — the greeting, the check-in and the whole of Angolan small talk in two words"
+}

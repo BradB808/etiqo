@@ -1,0 +1,70 @@
+{
+  "code": "georgian",
+  "language": "Georgian",
+  "pronunciationTips": [
+    "Georgian has ejective consonants, written here with an apostrophe: k', p', t', ts', ch'. Say them with a sharp pop, air held in the throat rather than breathed out.",
+    "kh is the rasp in Scottish 'loch'. gh is a gargled French r, made further back than any English sound.",
+    "Stress is light and sits on the first syllable. Do not hammer it the way English does.",
+    "Clusters like tskhra and rva really do have no vowel inside them. Run the consonants together."
+  ],
+  "note": "Georgian has no grammatical gender. Use თქვენ (tkven), the polite you, with strangers and anyone older than you.",
+  "words": [
+    { "native": "გამარჯობა", "roman": "gah-mar-JO-bah", "english": "hello", "category": "greetings" },
+    { "native": "ნახვამდის", "roman": "nakh-VAM-dis", "english": "goodbye", "category": "greetings" },
+    { "native": "გთხოვთ", "roman": "g-TKHOVT", "english": "please", "category": "greetings" },
+    { "native": "მადლობა", "roman": "MAD-lo-bah", "english": "thank you", "category": "greetings" },
+    { "native": "უკაცრავად", "roman": "oo-KATS-ra-vad", "english": "excuse me", "category": "greetings" },
+    { "native": "დიახ", "roman": "DEE-akh", "english": "yes", "category": "greetings" },
+    { "native": "არა", "roman": "AH-rah", "english": "no", "category": "greetings" },
+
+    { "native": "წყალი", "roman": "TS'QA-lee", "english": "water", "category": "survival" },
+    { "native": "საჭმელი", "roman": "sach'-ME-lee", "english": "food", "category": "survival" },
+    { "native": "ტუალეტი", "roman": "t'oo-a-LE-t'ee", "english": "toilet", "category": "survival" },
+    { "native": "დახმარება", "roman": "dakh-ma-RE-bah", "english": "help", "category": "survival" },
+    { "native": "ვერ გავიგე", "roman": "ver gah-VEE-geh", "english": "I don't understand", "category": "survival" },
+    { "native": "ინგლისურად ლაპარაკობთ?", "roman": "een-glee-SOO-rad la-p'a-ra-KOBT", "english": "do you speak English", "category": "survival" },
+    { "native": "რა ღირს?", "roman": "rah GHEERS", "english": "how much", "category": "survival" },
+    { "native": "სად არის?", "roman": "sahd AH-ris", "english": "where is", "category": "survival" },
+
+    { "native": "ერთი", "roman": "ER-tee", "english": "one", "category": "numbers" },
+    { "native": "ორი", "roman": "O-ree", "english": "two", "category": "numbers" },
+    { "native": "სამი", "roman": "SAH-mee", "english": "three", "category": "numbers" },
+    { "native": "ოთხი", "roman": "OT-khee", "english": "four", "category": "numbers" },
+    { "native": "ხუთი", "roman": "KHOO-tee", "english": "five", "category": "numbers" },
+    { "native": "ექვსი", "roman": "EK-vsee", "english": "six", "category": "numbers" },
+    { "native": "შვიდი", "roman": "SHVEE-dee", "english": "seven", "category": "numbers" },
+    { "native": "რვა", "roman": "rvah", "english": "eight", "category": "numbers" },
+    { "native": "ცხრა", "roman": "TSKH-rah", "english": "nine", "category": "numbers" },
+    { "native": "ათი", "roman": "AH-tee", "english": "ten", "category": "numbers" },
+
+    { "native": "მარცხნივ", "roman": "marts-KHNEEV", "english": "left", "category": "directions" },
+    { "native": "მარჯვნივ", "roman": "marj-VNEEV", "english": "right", "category": "directions" },
+    { "native": "პირდაპირ", "roman": "p'eer-da-P'EER", "english": "straight on", "category": "directions" },
+    { "native": "აქ", "roman": "ahk", "english": "here", "category": "directions" },
+    { "native": "სადგური", "roman": "sad-GOO-ree", "english": "station", "category": "directions" },
+    { "native": "აეროპორტი", "roman": "a-e-ro-P'OR-t'ee", "english": "airport", "category": "directions" },
+
+    { "native": "ანგარიში", "roman": "an-ga-REE-shee", "english": "bill", "category": "food" },
+    { "native": "მენიუ", "roman": "MEN-yoo", "english": "menu", "category": "food" },
+    { "native": "ვეგეტარიანელი", "roman": "ve-ge-t'a-ree-a-NE-lee", "english": "vegetarian", "category": "food" },
+    { "native": "ხორცის გარეშე", "roman": "KHOR-tsis GA-re-she", "english": "no meat", "category": "food" },
+    { "native": "გემრიელია", "roman": "gem-ree-E-lee-ah", "english": "delicious", "category": "food" },
+    { "native": "ღვინო", "roman": "GHVEE-no", "english": "wine", "category": "food" },
+    { "native": "ალერგია", "roman": "a-LER-gee-ah", "english": "allergy", "category": "food" },
+
+    { "native": "ფული", "roman": "POO-lee", "english": "money", "category": "shopping" },
+    { "native": "ნაღდი ფული", "roman": "NAGH-dee POO-lee", "english": "cash", "category": "shopping" },
+    { "native": "ბარათი", "roman": "BA-ra-tee", "english": "card", "category": "shopping" },
+    { "native": "ძვირია", "roman": "dzvee-REE-ah", "english": "expensive", "category": "shopping" },
+    { "native": "ქვითარი", "roman": "KVEE-ta-ree", "english": "receipt", "category": "shopping" },
+
+    { "native": "დღეს", "roman": "dghes", "english": "today", "category": "time" },
+    { "native": "ხვალ", "roman": "khval", "english": "tomorrow", "category": "time" },
+    { "native": "ახლა", "roman": "AKH-lah", "english": "now", "category": "time" },
+    { "native": "რომელი საათია?", "roman": "RO-me-lee sa-A-tee-ah", "english": "what time is it", "category": "time" },
+
+    { "native": "პოლიცია", "roman": "p'o-LEE-tsee-ah", "english": "police", "category": "emergency" },
+    { "native": "ექიმი", "roman": "E-kee-mee", "english": "doctor", "category": "emergency" },
+    { "native": "დავიკარგე", "roman": "da-vee-KAR-geh", "english": "I'm lost", "category": "emergency" }
+  ]
+}

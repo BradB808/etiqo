@@ -1,0 +1,688 @@
+{
+  "id": "cl",
+  "tagline": "Warm people, formal edges, Spanish at double speed",
+  "overview": "Chile is more reserved and more formal than its neighbours — think usted, tidy clothes and lowered voices — but once you're inside someone's circle the warmth is total and slightly overwhelming. Geography shapes everything: a country 4,300 km long and barely 180 km wide, walled off by the Andes and the Pacific, which has bred both a distinct, extremely fast dialect and a quiet pride in being different from the rest of Latin America. Greet every single person, eat late, take the earthquake signs seriously, and let people warm to you rather than forcing it.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 2,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "Hola, ¿cómo estái?",
+    "roman": "OH-la, KOH-mo es-TIE",
+    "english": "Hi, how are you?",
+    "note": "One kiss, right cheek to right cheek — women with everyone, men with women; men shake hands, or hug with a back-slap once they're friends."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Chileans greet physically and individually, and skipping either part is the classic foreigner mistake. The language itself is the second hurdle: Chilean Spanish is famously fast, clipped and full of local grammar that no textbook prepared you for.",
+      "rules": [
+        {
+          "title": "One kiss, never two",
+          "body": "The Chilean greeting is a single kiss on the right cheek — cheeks touch, lips make a soft sound in the air. Women do it with everyone; men do it with women and shake hands or hug other men. Going in for a second kiss the way you would in Spain or Argentina leaves you both mid-air and slightly embarrassed.",
+          "severity": "important",
+          "do": "Lean right, one cheek touch, one soft kiss sound, then step back",
+          "dont": "Don't go for a second kiss or an actual lip-to-cheek press"
+        },
+        {
+          "title": "Greet everyone in the room, one by one",
+          "body": "Walk into an office, a kitchen or a party and you greet each person individually — kiss, handshake, name. A group 'hola' from the doorway reads as cold and self-important. You do the same tour again on the way out, which is why leaving a Chilean gathering takes half an hour.",
+          "severity": "essential",
+          "do": "Work around the room greeting each person, then repeat it when you leave",
+          "dont": "Don't wave a general hello at a room and go sit down"
+        },
+        {
+          "title": "Usted first, tú when invited",
+          "body": "Use usted with anyone older, any official, shopkeepers and new business contacts; tú comes once they use it with you. Chileans are more formal here than Argentines or Colombians, and jumping straight to tú with a grandmother or a manager sounds presumptuous. Don Ricardo and doña Marta — title plus first name — is the affectionate register for older people.",
+          "severity": "important",
+          "do": "Open with usted and switch to tú only after they do",
+          "dont": "Don't tutear an older Chilean or a new client on first meeting"
+        },
+        {
+          "title": "Two surnames, and the first one counts",
+          "body": "Chileans carry the father's surname followed by the mother's: Camila Ríos Fuentes is Señorita Ríos, not Señorita Fuentes. Professional titles are used seriously in formal settings — profesor, doctora, ingeniero. Getting the order right in an email opener is a small thing that Chileans notice immediately.",
+          "severity": "good-to-know",
+          "do": "Address people by the first of their two surnames, with a title if formal",
+          "dont": "Don't use the second surname — that's their mother's family name"
+        },
+        {
+          "title": "Chilean Spanish will humble you",
+          "body": "Final s sounds vanish, 'po' gets tacked onto everything (sí po, ya po), and '¿cachái?' means 'you follow?' Even fluent Spanish speakers from elsewhere ask Chileans to slow down. Learning two or three local words is charming; performing a full Chilean accent sounds like mockery, and 'weón' swings between 'mate' and a serious insult depending on tone, so leave it alone until you have Chilean friends.",
+          "severity": "good-to-know",
+          "do": "Say '¿Puedes hablar más lento, por favor?' — nobody will mind",
+          "dont": "Don't drop 'weón' into conversation with people you've just met"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Chile eats late, eats with cutlery, and replaces dinner with a tea-and-bread ritual called once. Wine, pisco and the Sunday asado are the three social engines, and the bill has its own small choreography.",
+      "rules": [
+        {
+          "title": "Lunch is the meal, once replaces dinner",
+          "body": "Almuerzo between 1 and 3pm is the real meal of the day, often two courses, and offices genuinely stop for it. In the evening comes once — pronounced ON-say — around 7 to 9: tea or coffee with bread, avocado, ham, cheese and cake, taken instead of dinner in most homes. Restaurants serve dinner from about 8:30 or 9 for people going out.",
+          "severity": "important",
+          "do": "Eat properly at lunch, then treat once as your evening meal",
+          "dont": "Don't turn up hungry to a Chilean home at 8pm expecting a hot dinner"
+        },
+        {
+          "title": "Knife and fork for almost everything",
+          "body": "Chileans eat pizza, burgers, chicken and even chips with cutlery, and eating with your hands at the table reads as crude rather than casual. The great exception is the completo — the loaded hot dog — which is eaten by hand, wrapped in a napkin, over your plate. Keep your hands above the table, wrists resting on the edge, not in your lap.",
+          "severity": "important",
+          "do": "Pick up the knife and fork even for pizza and burgers",
+          "dont": "Don't grab a chicken thigh or a slice of pizza with your fingers"
+        },
+        {
+          "title": "Ask for the bill, then handle the 10%",
+          "body": "'La cuenta, por favor' — it never arrives unasked, and hovering won't speed it up. By law since 2014, table-service places must print a suggested 10% propina on the bill; it is genuinely voluntary and you can decline it, but almost everyone pays it and staff depend on it. Card payment machines will ask you to confirm or remove it.",
+          "severity": "important",
+          "do": "Ask for the bill and leave the suggested 10% unless service was bad",
+          "dont": "Don't wait for the bill to appear on its own — it won't"
+        },
+        {
+          "title": "Pisco, wine and zero tolerance",
+          "body": "The pisco sour is the national handshake and Chilean wine at restaurant prices is absurdly good; the terremoto — pipeño wine, pineapple ice cream, grenadine — is a Fiestas Patrias tradition that lives up to its name. Toast with '¡Salud!' and eye contact. Chile's Ley de Tolerancia Cero starts penalties at 0.3 g/L of blood alcohol, so one glass can cost you your licence — nobody drives after drinking here.",
+          "severity": "essential",
+          "do": "Take a taxi or app car if you've had anything at all to drink",
+          "dont": "Don't drive after even one pisco sour — 0.3 g/L is the legal threshold"
+        },
+        {
+          "title": "The asado belongs to the asador",
+          "body": "Sunday asado is the core Chilean family ritual and being invited means something. One person runs the grill — you do not touch it, poke it, or suggest improvements. Arrive with wine or beer, expect to sit for four or five hours, and don't be the first to leave.",
+          "severity": "good-to-know",
+          "do": "Bring wine or beer and stay for the long, slow afternoon",
+          "dont": "Don't touch the parrilla or offer the asador grilling advice"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Chilean hospitality is generous to the point of insistence — you will be fed, offered more, and driven home. The rhythms differ from Europe and Asia in small ways that are easy to get wrong.",
+      "rules": [
+        {
+          "title": "Shoes stay on",
+          "body": "Unlike Canada, Japan or much of Asia, Chileans keep their shoes on indoors and taking yours off unprompted is awkward for everyone. Follow the host: if there's a pile of shoes by the door, join it, otherwise walk in as you are. In winter in the south, plenty of homes will have you swap into slippers if the floors are cold.",
+          "severity": "good-to-know",
+          "do": "Keep your shoes on unless you can see everyone else's by the door",
+          "dont": "Don't start unlacing your boots in the hallway of a Chilean home"
+        },
+        {
+          "title": "Arrive fifteen minutes late",
+          "body": "For a house dinner or a party, turning up exactly on time catches a Chilean host still in the shower. Fifteen to thirty minutes after the stated hour is polite; an hour is fine for a big party. Business meetings are a different world — go on time for those.",
+          "severity": "important",
+          "do": "Add fifteen to thirty minutes to any social invitation time",
+          "dont": "Don't ring the doorbell at a home exactly at the stated hour"
+        },
+        {
+          "title": "Bring wine, or cake from the south",
+          "body": "A bottle of decent Chilean wine is the default and never wrong — Carmenère is the national grape and a good bottle costs very little here. Kuchen, the German-influenced fruit cake from the southern lake district, is the other winner, along with pastries or chocolates. Skip boxed wine and avoid making a display of an expensive gift, which embarrasses the host.",
+          "severity": "important",
+          "do": "Turn up with Chilean wine, kuchen or good pastries",
+          "dont": "Don't bring boxed wine, or a gift so expensive it demands reciprocation"
+        },
+        {
+          "title": "Accept the food, decline it softly",
+          "body": "You will be offered tea, bread, cake and more of everything, repeatedly, and a flat 'no' feels like a rejection of the host. Take a little, praise it, and when you've truly finished say 'gracias, quedé muy bien' or 'estoy lleno, todo estuvo delicioso'. Leaving a little on the plate is fine; refusing the first offer outright is not.",
+          "severity": "important",
+          "do": "Accept a small serving, compliment it, then decline gently and warmly",
+          "dont": "Don't refuse the first offer flatly — soften it or take a token amount"
+        },
+        {
+          "title": "Whoever invites, pays",
+          "body": "'Te invito' literally means 'this is on me' — if a Chilean says it, let them pay and return the favour next time rather than fighting over the bill at the table. Hosts will also insist on driving you home, lending you things and feeding you again; accepting graciously is the correct move. Among younger friends splitting evenly is normal, and Chileans say 'a la chilena' for an even split rather than itemising.",
+          "severity": "good-to-know",
+          "do": "Let the person who said 'te invito' pay, and invite them next time",
+          "dont": "Don't wrestle for the bill after someone has explicitly invited you"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Chileans are conflict-averse and indirect, quieter than their Argentine or Brazilian neighbours but physically much closer. What gets said is often less useful than what didn't get said.",
+      "rules": [
+        {
+          "title": "Nobody says no",
+          "body": "'Puede ser', 'lo vemos', 'te aviso', 'estamos en contacto' and 'sí, pero...' are all refusals. A Chilean would rather leave the door ajar than close it in your face, so an unanswered follow-up is also an answer. Push twice and you'll get the same soft deflection with slightly less warmth.",
+          "severity": "essential",
+          "do": "Read 'te aviso' as no and offer a graceful alternative",
+          "dont": "Don't press for a definite yes after two soft deflections"
+        },
+        {
+          "title": "Quiet voices, close bodies",
+          "body": "Chileans speak more softly and gesture less than most of Latin America, and a loud table of foreigners is noticed from across the restaurant. But conversation happens at close range with hands on your arm or shoulder — backing away to reclaim your space reads as cold. Hold your ground and lower your volume.",
+          "severity": "important",
+          "do": "Drop your volume a notch and let people stand closer than feels natural",
+          "dont": "Don't step backwards when a Chilean moves in to talk to you"
+        },
+        {
+          "title": "Three words of chilenismo go far",
+          "body": "'Cachái' (you follow?), 'bacán' (great), 'fome' (boring), 'al tiro' (right away, in theory) and 'la raja' (excellent, mildly crude) are the ones you'll hear hourly. Using two or three correctly delights people. Note that 'al tiro' means anywhere from thirty seconds to tomorrow, so ask for a time if it matters.",
+          "severity": "good-to-know",
+          "do": "Deploy '¿cachái?' at the end of a sentence and watch faces change",
+          "dont": "Don't trust 'al tiro' as a schedule — ask for an actual hour"
+        },
+        {
+          "title": "Nicknames sound harsher than they are",
+          "body": "Chileans hand out affectionate nicknames based on appearance — gordo, flaco, negro, chino, guatón — and among friends and family they carry no cruelty at all. Take it as inclusion if you're given one. Don't invent them for other people; you haven't earned the licence yet.",
+          "severity": "good-to-know",
+          "do": "Take a physical nickname as a sign you've been accepted",
+          "dont": "Don't start assigning nicknames to Chileans you've just met"
+        },
+        {
+          "title": "Family is fair game, money isn't",
+          "body": "Expect questions about your parents, whether you're married, and why you don't have children — that's friendly interest, not intrusion. Salary, how you voted and what you paid for things are private, and class is read quietly through neighbourhood, school and surname rather than discussed openly. Deflect with a joke if you'd rather not answer.",
+          "severity": "important",
+          "do": "Answer family questions warmly and ask the same back",
+          "dont": "Don't ask a Chilean what they earn or who they voted for"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Chileans dress neatly, conservatively and a little formally, and scruffy travel gear stands out more here than almost anywhere else in South America. The country's absurd length means the correct clothing changes completely between regions.",
+      "rules": [
+        {
+          "title": "Neat and understated beats stylish",
+          "body": "Santiago professionals dress in dark, tidy, well-kept clothes and judge scruffiness quickly. Zip-off trousers, hiking sandals and a rucksack in the city mark you instantly as a tourist and, in some neighbourhoods, as an easy target. Clean jeans, a plain shirt and real shoes cost nothing and change how you're treated.",
+          "severity": "important",
+          "do": "Wear clean, plain, well-fitting clothes and proper shoes in the city",
+          "dont": "Don't wander Santiago in full trekking kit unless you're leaving for a trek"
+        },
+        {
+          "title": "Don't advertise on the metro",
+          "body": "Visible expensive watches, chains, camera straps and phones in your hand at the kerb are what phone-snatchers look for in Santiago and Valparaíso. Wear the cheap watch, keep the phone in an inside pocket, and carry your bag in front of you on the metro. This is a practical precaution, not paranoia.",
+          "severity": "essential",
+          "do": "Keep jewellery, phone and camera out of sight in crowds and on the metro",
+          "dont": "Don't stand at a kerb scrolling your phone with your bag on your back"
+        },
+        {
+          "title": "One country, four wardrobes",
+          "body": "The Atacama is fierce sun and freezing nights, central Chile is Mediterranean, Valdivia and Chiloé are properly rainy, and Patagonia is wind that will take a jacket off your back. Layers plus a genuine windproof shell cover most of it. Bring strong sunscreen and sunglasses everywhere — UV is severe at altitude in the north and in the thin-ozone skies of the far south.",
+          "severity": "important",
+          "do": "Pack layers, a windproof shell and high-factor sunscreen for any Chile trip",
+          "dont": "Don't assume 'South America' means warm — Patagonia is cold in January"
+        },
+        {
+          "title": "The beach is for looking at",
+          "body": "Bikinis and swim shorts are entirely normal on the sand at Viña del Mar, Pichilemu or La Serena, but cover up the moment you leave the beach — walking into a shop or café in swimwear is not done. The Humboldt Current keeps the Pacific around 14-16°C even in February, which is why the beaches are packed and the water is mostly empty.",
+          "severity": "good-to-know",
+          "do": "Throw on a shirt and shorts before stepping off the sand",
+          "dont": "Don't walk into a beachfront café in nothing but swimwear"
+        },
+        {
+          "title": "Business dress runs conservative",
+          "body": "Santiago's finance, law and mining sectors still wear dark suits, and a first meeting is not the place to test how casual you can be. Startups in Providencia and Barrio Italia are relaxed, and under-35s show tattoos without a thought, but traditional firms remain formal. In churches — including the busy ones in Santiago and Chiloé's wooden churches — cover your shoulders and take your hat off.",
+          "severity": "important",
+          "do": "Wear a suit or full smart outfit to any first business meeting in Santiago",
+          "dont": "Don't turn up to a Santiago law or mining firm in jeans and trainers"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Chilean business is formal, hierarchical and relationship-led, with a reputation for being the most punctual and institutionally reliable in the region. Two months of the year, however, the country effectively closes.",
+      "rules": [
+        {
+          "title": "Be on time — this isn't the rest of the region",
+          "body": "Chilean business punctuality is genuinely high by regional standards and being fifteen minutes late to a Santiago meeting is a mark against you, even though the same person will arrive an hour late to a party. Confirm the meeting the day before by WhatsApp. Traffic in Santiago is brutal, so build in an extra half hour.",
+          "severity": "essential",
+          "do": "Arrive on time and confirm by WhatsApp the day before",
+          "dont": "Don't apply 'Latin American time' to a Chilean business appointment"
+        },
+        {
+          "title": "Coffee first, business second",
+          "body": "The first meeting is largely about deciding whether you're someone they can work with: family, football, your trip, the wine. Rushing to the agenda in the first ten minutes reads as cold and slightly insulting. Chile's business world is small and tightly networked, so a warm introduction from someone they trust is worth more than any deck.",
+          "severity": "important",
+          "do": "Spend the first fifteen minutes on genuine small talk and questions",
+          "dont": "Don't open a first Chilean meeting by putting a proposal on the table"
+        },
+        {
+          "title": "Decisions come from the top",
+          "body": "Chilean firms are hierarchical: the senior person speaks first and last, junior staff will not contradict them in the room, and the person you're negotiating with may not be the one who decides. Establish early who signs. Going around your counterpart to their boss will end the relationship, not speed it up.",
+          "severity": "important",
+          "do": "Ask politely who else needs to approve, and address the senior person first",
+          "dont": "Don't escalate over your counterpart's head to speed a decision along"
+        },
+        {
+          "title": "Formal email, informal WhatsApp",
+          "body": "Written Spanish here is noticeably formal: open with 'Estimado señor Ríos' or 'Estimada Camila', close with 'Saludos cordiales'. Everything else happens on WhatsApp, including contract chasing and voice notes, and being added to a work group is a good sign. Business cards are exchanged with the right hand and a glance at the name — no ceremony required.",
+          "severity": "good-to-know",
+          "do": "Write email formally and expect the real conversation on WhatsApp",
+          "dont": "Don't open a business email with just 'Hola' and a first name"
+        },
+        {
+          "title": "February and September are lost",
+          "body": "February is the national summer holiday and Santiago empties; nothing gets decided. Fiestas Patrias around 18-19 September closes the country for the best part of a week, and the days either side are a write-off. Office hours are roughly 9 to 6 with a real lunch break in the middle.",
+          "severity": "important",
+          "do": "Schedule Chilean business for March-December and avoid mid-September",
+          "dont": "Don't plan a February deal cycle — your counterparts are at the coast"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Chile is the most orderly and institutionally functional country in South America, and also the most seismically active place on earth. Both facts shape daily life more than visitors expect.",
+      "rules": [
+        {
+          "title": "Metro rules are enforced, and political",
+          "body": "Santiago's metro is fast, clean and strict: buy a Bip! card, don't eat or drink on board, and give up your seat for the elderly, pregnant and disabled — Chileans do this without being asked. Jumping a turnstile is not a harmless prank here; fare evasion protests in October 2019 sparked the estallido social that reshaped Chilean politics. Rush hour is genuinely crushing, so avoid Line 1 at 8:30am.",
+          "severity": "essential",
+          "do": "Buy and top up a Bip! card, and give your seat up without being asked",
+          "dont": "Don't jump a turnstile — it's loaded with meaning far beyond the fare"
+        },
+        {
+          "title": "Sticker prices are final",
+          "body": "The 19% IVA is already baked into every price you see, so what's on the label is what you pay — no Canadian-style surprise at the till. Haggling is not a thing in shops or restaurants; only artisan markets and some flea markets have any give. Card payment is universal, but keep small notes for micros and colectivos.",
+          "severity": "good-to-know",
+          "do": "Pay the marked price and carry small notes for buses and colectivos",
+          "dont": "Don't try to haggle in a Chilean shop, café or supermarket"
+        },
+        {
+          "title": "Claim your hotel tax exemption",
+          "body": "Foreign visitors staying under 60 days are exempt from the 19% IVA on hotel accommodation if they pay in foreign currency or with a foreign-issued card. You need your passport and the immigration slip you get on arrival, and the hotel has to be registered with the SII. Ask at check-in rather than at check-out — it saves you nearly a fifth of the bill.",
+          "severity": "important",
+          "do": "Show your passport and tourist card at check-in and ask for the IVA exemption",
+          "dont": "Don't pay a Chilean hotel in pesos if you can pay with a foreign card"
+        },
+        {
+          "title": "Phone snatching is the real risk",
+          "body": "Violent crime against tourists is rare, but grab-and-run phone and bag theft in Santiago's centro, Bellavista and Valparaíso's hills is common and quick. Don't hold a phone near the road, don't hook a bag over the back of a chair, and don't leave anything visible in a parked car. Chileans themselves take these precautions constantly, which tells you something.",
+          "severity": "essential",
+          "do": "Keep your phone away from kerbs and your bag on your lap, not the chair",
+          "dont": "Don't leave a phone, camera or bag on a café table, even briefly"
+        },
+        {
+          "title": "Learn the zona de seguridad signs",
+          "body": "Chile sits on the most active subduction zone on the planet — the 1960 Valdivia quake at magnitude 9.5 is still the largest ever recorded. Buildings are engineered for it and Chileans are unbothered by tremors that would empty a building elsewhere. Find the green 'zona de seguridad' sign wherever you're staying, stay inside and away from windows during shaking, and if you're on the coast and the shaking is long or strong, walk uphill immediately without waiting for a siren.",
+          "severity": "essential",
+          "do": "Note the zona de seguridad in your building on the day you arrive",
+          "dont": "Don't wait for a tsunami warning on the coast — long shaking is the signal"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Chile is Catholic by heritage and rapidly secularising in practice, and its deepest sensitivities are political rather than religious. The dictatorship and the Mapuche conflict are the two subjects where a visitor's opinion is worth nothing and their questions are worth a lot.",
+      "rules": [
+        {
+          "title": "Pinochet divides families, not just parties",
+          "body": "The 1973 coup and the seventeen years that followed — thousands killed, disappeared and tortured — remain unresolved in Chilean households, and 11 September is a tense date every year, with protests and heavy police presence. Almost every Chilean over fifty has a personal stake. Ask what someone's family lived through, listen, and never volunteer a verdict, whichever direction it leans.",
+          "severity": "essential",
+          "do": "Visit the Museo de la Memoria and ask questions rather than offering opinions",
+          "dont": "Don't defend or denounce Pinochet to a Chilean you've just met"
+        },
+        {
+          "title": "The Mapuche conflict is live",
+          "body": "The Mapuche are Chile's largest Indigenous people, concentrated in the Araucanía, and the dispute over land, autonomy and state violence there is ongoing and sometimes violent. 'Indio' is a slur — say Mapuche, or pueblos originarios. Romanticising them as noble ancients is nearly as unwelcome as dismissing the conflict as terrorism.",
+          "severity": "essential",
+          "do": "Say Mapuche or pueblos originarios and ask how people see the conflict",
+          "dont": "Don't use 'indio', and don't hand out a verdict on the Araucanía"
+        },
+        {
+          "title": "Catholic roots, secular present",
+          "body": "Chile was one of the last countries in the world to legalise divorce, in 2004, and abortion is legal only in three circumstances — risk to the mother's life, a fatal foetal condition, or rape — under a 2017 law. Yet weekly mass attendance is low, especially among the young, and the Church's authority has fallen sharply after abuse scandals. Semana Santa and religious processions still matter; assume nothing about any individual's beliefs.",
+          "severity": "good-to-know",
+          "do": "Treat religion as personal and let Chileans tell you where they stand",
+          "dont": "Don't assume a Chilean is a practising Catholic because Chile is Catholic"
+        },
+        {
+          "title": "LGBTQ+ rights: legal, unevenly lived",
+          "body": "Same-sex marriage has been legal since March 2022 and the 2012 anti-discrimination law — the Ley Zamudio, named after Daniel Zamudio, a young man murdered in a homophobic attack — gives legal recourse. Santiago, Valparaíso and Viña are comfortable and visibly queer; conservative rural areas and small towns are considerably less so. Public affection between anyone tends to be more restrained than in Brazil or Argentina.",
+          "severity": "important",
+          "do": "Expect legal protection and city-level ease, and read the room in small towns",
+          "dont": "Don't assume rural Chile matches Santiago's comfort level"
+        },
+        {
+          "title": "Animitas are sacred, not scenery",
+          "body": "Those tiny painted roadside shrines are animitas, built where someone died suddenly, and many Chileans treat them as places where the dead can intercede for the living — people leave candles, flowers and written petitions. They are not folk-art photo props. Don't climb on them, move the offerings, or take anything.",
+          "severity": "important",
+          "do": "Photograph an animita from a respectful distance and leave everything alone",
+          "dont": "Don't pose at a roadside shrine or touch the candles and offerings"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You arrive at a Chilean office where eight people are working. What do you do?",
+      "options": [
+        "Say a clear 'hola a todos' from the door",
+        "Wait to be introduced by whoever you're meeting",
+        "Greet each person individually — kiss, handshake, name",
+        "Nod to the room and go straight to reception"
+      ],
+      "answer": 2,
+      "explain": "Chileans greet person by person, and repeat the round on the way out. A group hello from the doorway reads as cold and self-important.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You're introduced to Camila Ríos Fuentes at a formal meeting. How do you address her?",
+      "options": [
+        "Señorita Fuentes",
+        "Señora Ríos Fuentes, using both names",
+        "Camila, since Chile is informal",
+        "Señorita Ríos"
+      ],
+      "answer": 3,
+      "explain": "The first surname is the father's and the one used; the second is the mother's. Ríos is her name, Fuentes is not.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "A pizza arrives at your table in Santiago. How do you eat it?",
+      "options": [
+        "With a knife and fork, like everyone else",
+        "By hand — it's pizza everywhere in the world",
+        "By hand, but only after the host starts",
+        "Folded in half, New York style"
+      ],
+      "answer": 0,
+      "explain": "Chileans use cutlery for pizza, burgers and even chips. Eating with your hands at the table reads as crude rather than relaxed.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "It's 8pm and a Chilean friend invites you over for 'once'. What are you turning up to?",
+      "options": [
+        "An eleven-course tasting menu",
+        "Pre-dinner drinks at eleven o'clock",
+        "Tea and coffee with bread, avocado, ham and cake",
+        "A late three-course dinner"
+      ],
+      "answer": 2,
+      "explain": "Once (ON-say) is the evening bread-and-tea meal that replaces dinner in most Chilean homes. Don't arrive expecting a hot main course.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You're invited to a Chilean home for dinner at 8pm. When do you knock?",
+      "options": [
+        "7:55, to be safely early",
+        "Around 8:20",
+        "8:00 exactly",
+        "Around 9:30"
+      ],
+      "answer": 1,
+      "explain": "Fifteen to thirty minutes late is polite for social invitations. Business meetings are the opposite — go on time for those.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Your host offers you a third slice of kuchen and you're full. What do you say?",
+      "options": [
+        "\"No\" clearly, so they stop offering",
+        "Accept and quietly leave it on your plate",
+        "Nothing, and just push the plate away",
+        "\"Estoy lleno, todo estuvo delicioso\" with a smile"
+      ],
+      "answer": 3,
+      "explain": "A flat no reads as rejecting the host. Praise the food warmly as you decline, and leaving a little on the plate is perfectly acceptable.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You ask a Chilean colleague to join a project. She says \"Ya, te aviso.\" What has she told you?",
+      "options": [
+        "She's in, and will confirm the details",
+        "She needs the request in writing",
+        "It's a polite no — don't chase it",
+        "She's waiting on her manager"
+      ],
+      "answer": 2,
+      "explain": "'Te aviso', 'puede ser' and 'lo vemos' are Chile's soft refusals. Pushing twice gets you the same deflection with less warmth.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "A Chilean friend leans in close and rests a hand on your arm mid-conversation. What now?",
+      "options": [
+        "Hold your position and keep talking",
+        "Step back to restore normal distance",
+        "Mirror it by leaning in even further",
+        "Move the hand away politely"
+      ],
+      "answer": 0,
+      "explain": "Chileans talk at close range with casual touch. Backing away to reclaim personal space reads as cold, even hostile.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You're wandering central Santiago on a summer afternoon. What are you wearing?",
+      "options": [
+        "Full trekking kit, ready for a spontaneous hike",
+        "Swim shorts, since the coast is nearby",
+        "Clean jeans, a plain shirt and proper shoes",
+        "A suit — Santiago is a formal city"
+      ],
+      "answer": 2,
+      "explain": "Chileans dress neatly and read scruffiness quickly. Hiking gear in the city marks you as a tourist and, in some areas, as a target.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You're heading to Torres del Paine in January — Patagonian high summer. Pack for what?",
+      "options": [
+        "Beach heat with one light jumper",
+        "Cold, relentless wind and a windproof shell",
+        "Tropical humidity and mosquito nets",
+        "Dry desert heat and freezing nights"
+      ],
+      "answer": 1,
+      "explain": "Patagonia in summer is cold and famously windy. The Atacama gets the desert extremes; the two ends of Chile need completely different kit.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your Santiago client meeting is at 10am. When should you arrive?",
+      "options": [
+        "10:20 — Latin American time applies",
+        "Whenever traffic allows; everyone understands",
+        "10:00, and confirm by WhatsApp the day before",
+        "10:45, matching how Chileans arrive at parties"
+      ],
+      "answer": 2,
+      "explain": "Chilean business punctuality is high by regional standards, even though the same person will happily arrive an hour late to a party.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "When should you not try to close a deal in Chile?",
+      "options": [
+        "March and April, right after summer",
+        "November, before the year-end rush",
+        "Any Friday afternoon",
+        "February, and the week around 18 September"
+      ],
+      "answer": 3,
+      "explain": "February is the national summer holiday and Fiestas Patrias closes the country in mid-September. Both are dead zones for decisions.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "You're checking into a Santiago hotel as a foreign tourist. What can save you 19%?",
+      "options": [
+        "Showing your passport and paying with a foreign card",
+        "Booking through a Chilean travel agency",
+        "Paying in cash pesos at check-out",
+        "Asking for a tax refund at the airport"
+      ],
+      "answer": 0,
+      "explain": "Non-resident tourists staying under 60 days are exempt from IVA on hotel rooms when paying in foreign currency or with a foreign card. Ask at check-in.",
+      "difficulty": 3,
+      "category": "publicLife"
+    },
+    {
+      "q": "You're in a Valparaíso café when the floor starts shaking hard for a long minute. What do you do?",
+      "options": [
+        "Run outside immediately into the street",
+        "Stand in the doorway until it stops",
+        "Stay inside away from windows, then head uphill",
+        "Wait for the tsunami siren before deciding"
+      ],
+      "answer": 2,
+      "explain": "Chilean buildings are engineered for quakes, so stay in and away from glass. On the coast, long strong shaking is itself the tsunami warning — walk uphill without waiting.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "Someone at a Chilean dinner brings up 11 September 1973. What's the right move?",
+      "options": [
+        "Explain what you think Pinochet's legacy really was",
+        "Ask what their family lived through and listen",
+        "Change the subject to something lighter",
+        "Point out that the economy did well afterwards"
+      ],
+      "answer": 1,
+      "explain": "The dictatorship divides Chilean families, not just parties. Questions are welcome from a visitor; verdicts in either direction are not.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "Driving in the south, you pass a small painted shrine at the roadside with candles. What is it?",
+      "options": [
+        "A regional folk-art tradition, fine to photograph up close",
+        "A bus stop marker used in rural Chile",
+        "A shop shrine advertising a nearby business",
+        "An animita marking a sudden death, treated as sacred"
+      ],
+      "answer": 3,
+      "explain": "Animitas mark where someone died suddenly, and many Chileans believe the dead there can intercede for the living. Don't pose at them or move the offerings.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Hola",
+      "roman": "OH-la",
+      "english": "Hello",
+      "context": "Paired with one kiss on the right cheek, or a handshake"
+    },
+    {
+      "native": "Muchas gracias",
+      "roman": "MOO-chas GRA-syas",
+      "english": "Thank you very much",
+      "context": "Chileans thank constantly — use it more than feels necessary"
+    },
+    {
+      "native": "Por favor",
+      "roman": "Por fa-VOR",
+      "english": "Please",
+      "context": "Attach it to every request, especially with usted"
+    },
+    {
+      "native": "Con permiso",
+      "roman": "Kon per-MEE-so",
+      "english": "Excuse me (may I pass)",
+      "context": "Squeezing through a packed Santiago metro carriage"
+    },
+    {
+      "native": "Disculpe",
+      "roman": "Dis-KOOL-peh",
+      "english": "Sorry / excuse me",
+      "context": "Apologising, or getting a waiter's attention politely"
+    },
+    {
+      "native": "Chao",
+      "roman": "Chow",
+      "english": "Bye",
+      "context": "The universal Chilean goodbye, often doubled: chao chao"
+    },
+    {
+      "native": "¿Cachái?",
+      "roman": "Ka-CHAI",
+      "english": "You follow? / You know?",
+      "context": "The most Chilean word there is — use it and watch faces light up"
+    },
+    {
+      "native": "Al tiro",
+      "roman": "Al TEE-ro",
+      "english": "Right away",
+      "context": "Means anything from thirty seconds to tomorrow — ask for a time"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Greet every person individually — a group hola is cold here",
+    "One kiss on the right cheek, never two",
+    "Eat pizza, burgers and chips with a knife and fork",
+    "Lunch 1-3pm is the main meal; once replaces dinner around 7",
+    "Ask for the bill — it never comes on its own",
+    "Prices include 19% IVA; the sticker price is what you pay",
+    "Find the green zona de seguridad sign the day you arrive",
+    "Keep your phone off the table and away from the kerb"
+  ],
+  "taboos": [
+    {
+      "title": "Calling pisco Peruvian",
+      "why": "Chile and Peru have argued over pisco's origin for a century and both claim it in law. You cannot win this and you will not enjoy trying."
+    },
+    {
+      "title": "Taking a side on Pinochet",
+      "why": "Chileans lost relatives on both sides of 1973 and the wounds are open. A foreigner's verdict, in either direction, ends the conversation cold."
+    },
+    {
+      "title": "Using the word 'indio'",
+      "why": "It's a slur for Indigenous people in Chile. Say Mapuche, Aymara, Rapa Nui, or pueblos originarios — the specific name is always better."
+    },
+    {
+      "title": "Doing an impression of the accent",
+      "why": "Chileans joke constantly about how badly they speak Spanish. From a foreigner it stops being self-deprecation and starts being mockery."
+    },
+    {
+      "title": "Jumping a metro turnstile",
+      "why": "Fare evasion protests triggered the estallido social of October 2019. It is a political act here, not a cheeky shortcut, and it's fined."
+    },
+    {
+      "title": "Bringing fruit, seeds, honey or meat in",
+      "why": "Chile's SAG agricultural inspection is one of the strictest on earth, protecting an isolated farming ecosystem. Undeclared items mean immediate fines."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Corte de manga (forearm jerk)",
+      "meaning": "The crudest insult in Chile, stronger than the middle finger; you'll see it in Santiago traffic and nowhere polite",
+      "warning": true
+    },
+    {
+      "gesture": "Tapping your own elbow",
+      "meaning": "Calls someone stingy — 'codo duro', hard elbow; funny between friends, insulting from a stranger",
+      "warning": true
+    },
+    {
+      "gesture": "Pulling down the lower eyelid",
+      "meaning": "Ojo — watch out, be sharp, that person is not to be trusted; a warning to you, not an insult at you",
+      "warning": false
+    },
+    {
+      "gesture": "Flat palm rocked side to side",
+      "meaning": "Más o menos — so-so, the national answer to how's work, how's the food and how's the country",
+      "warning": false
+    },
+    {
+      "gesture": "Beckoning palm down, fingers scooping",
+      "meaning": "The correct way to call someone over; the palm-up curled finger is how you'd call a dog and lands badly",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Chile runs about 4,300 km north to south but averages only 180 km wide — driving its length is Oslo to Casablanca.",
+    "Parts of the Atacama have weather stations that have never recorded a drop of rain.",
+    "The 1960 Valdivia earthquake, magnitude 9.5, is the most powerful ever recorded anywhere on the planet.",
+    "Chile's Congress doesn't sit in the capital — it moved to Valparaíso, two hours from Santiago, in 1990.",
+    "Chileans are among the world's biggest bread eaters, and fresh marraqueta comes out of neighbourhood ovens twice a day.",
+    "Easter Island is Chilean and sits 3,700 km offshore, stretching the country a third of the way across the Pacific."
+  ],
+  "tipping": {
+    "summary": "A 10% propina is printed on table-service bills as a suggestion — voluntary, but usually paid",
+    "restaurant": "10% suggested on the bill; you may decline it",
+    "taxi": "No tip; round up to the nearest 500 pesos",
+    "hotel": "1,000-2,000 CLP a bag; a little for housekeeping",
+    "cafeBar": "10% with table service; nothing at a counter"
+  },
+  "bestPhrase": "¿Cachái? (You follow? — drop it into a sentence and any Chilean decides you're half local)"
+}

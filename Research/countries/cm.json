@@ -1,0 +1,464 @@
+{
+  "id": "cm",
+  "tagline": "Africa in miniature — greet long, tread lightly",
+  "overview": "Cameroon packs desert, rainforest, savannah, volcano and coastline into one country, along with some 250 ethnic groups, two colonial languages and a Muslim north that feels very different from the Christian and animist south. Social life is hierarchical and courteous: you greet everybody individually, you defer visibly to elders and traditional rulers, and you never correct someone in front of an audience. Cameroonians are funny, direct in private and famously good hosts, but the country carries live political fault lines — the Anglophone conflict in the North-West and South-West above all — that a visitor should understand and stay well clear of.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 2,
+    "directness": 3,
+    "personalSpace": 2,
+    "hierarchy": 5,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "Bonjour, ça va?",
+    "roman": "Bonjour, ça va?",
+    "english": "Good morning, how are you?",
+    "note": "A long, soft handshake that often lingers through the first few sentences — between friends it ends with a shared finger snap."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "French carries eight of the ten regions, English carries the North-West and South-West, and Cameroonian Pidgin — Kamtok — is what actually crosses the line between them. Whichever language you pick, the greeting is long, individual and non-negotiable.",
+      "rules": [
+        {
+          "title": "Greet everyone, one at a time",
+          "body": "Walking into an office, a shop or a compound, you greet each person present with a handshake and a 'bonjour' or 'good morning' before you say what you want. Skipping straight to your request reads as treating people as furniture, and the service you get will reflect it. Add 'ça va?' and wait for 'ça va' back.",
+          "severity": "essential",
+          "do": "Shake every hand in the room before you open your business",
+          "dont": "Don't address the room collectively with one wave and a question"
+        },
+        {
+          "title": "Know which language the region speaks",
+          "body": "Open in English in Bamenda, Buea, Kumba and Limbe; open in French almost everywhere else, including Yaoundé and Douala. Since 2016 the Anglophone regions have been in armed conflict rooted partly in language and marginalisation, so leading in French there is not a neutral choice. If in doubt, greet in Pidgin — it belongs to everyone.",
+          "severity": "essential",
+          "do": "Match the regional language, or default to Pidgin as neutral ground",
+          "dont": "Don't assume French works everywhere, or joke about the language divide"
+        },
+        {
+          "title": "Papa, Mama and the chief's compound",
+          "body": "Anyone a generation older than you is 'Papa' or 'Mama', 'Tonton' or 'Tantie' — using a first name to an elder is jarring. Offer your right hand with your left touching your right forearm, and drop your eyes slightly. In the Grassfields chiefdoms people lower their gaze and clap softly with cupped hands before a Fon; copy exactly what your host does.",
+          "severity": "important",
+          "do": "Call elders Papa, Mama, Tonton or Tantie and greet them first",
+          "dont": "Don't stare an elder or a traditional ruler in the eye while being introduced"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Ndolé — bitterleaf stewed with ground peanuts, shrimp or beef — is the national dish, with eru in the South-West, achu and yellow soup in the North-West and grilled soya brochettes on every street after dark. Most of it is eaten with the fingers, from a shared bowl, sitting down.",
+      "rules": [
+        {
+          "title": "Wash first, then eat with your right",
+          "body": "A jug of water, a basin and soap come round before food arrives — hold your hands out and let someone pour. Fufu, couscous de maïs or achu is pinched off with the fingers of the right hand, rolled, dipped and swallowed without chewing much. The left hand is the bathroom hand and does not touch food or get passed to anyone.",
+          "severity": "essential",
+          "do": "Take the handwash when it's offered and eat with your right hand only",
+          "dont": "Don't reach into a shared bowl with your left hand, ever"
+        },
+        {
+          "title": "Eat from your side of the bowl",
+          "body": "When several people share one dish, you take from the section directly in front of you rather than roaming across the middle, and the meat is distributed by the host rather than grabbed. Achu in the North-West is eaten by pressing a well into the fufu and pouring the yellow soup in. Take a second helping if you're able — the first refusal is never accepted.",
+          "severity": "important",
+          "do": "Stay in your quadrant of the shared bowl and let the host serve the meat",
+          "dont": "Don't pick out the best pieces or reach across in front of an elder"
+        },
+        {
+          "title": "The 65cl bottle and your round",
+          "body": "Cameroonian drinking happens at roadside buvettes over big 65cl bottles of beer, and the etiquette is that everyone buys a round in turn — leaving before you've bought yours is remembered. In villages, palm wine (matango) is shared from a calabash. Alcohol is far less present in the largely Muslim north, so follow local practice there.",
+          "severity": "important",
+          "do": "Buy your round at the buvette, and stay long enough to be sociable",
+          "dont": "Don't order beer in a conservative northern setting without checking first"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Cameroonians host generously and expect visitors to arrive with something and to stay a while. Turning up is not enough; showing that you thought about the household is the point.",
+      "rules": [
+        {
+          "title": "Something for the house, something for the kids",
+          "body": "A crate of beer, a bottle of whisky, rice, sugar or a bag of fruit works for a town home; in villages practical things — salt, soap, cooking oil — are better received than novelties. Bring sweets or biscuits for the children. Hand it over with the right hand or both hands, and don't expect it opened in front of you.",
+          "severity": "important",
+          "do": "Bring a crate of beer or a practical staple, plus something for the children",
+          "dont": "Don't arrive with nothing and expect to be fed anyway"
+        },
+        {
+          "title": "In a chief's compound, follow your host",
+          "body": "Traditional rulers — the Fons of the Grassfields, the Lamibe of the north, the Sultan of Foumban — hold real authority, and their compounds have protocol. Don't sit until told where, don't photograph anything without asking, and take your hat off. A discreet cash gift or a bottle presented through an intermediary is normal and expected.",
+          "severity": "important",
+          "do": "Copy your host's movements exactly and wait to be seated",
+          "dont": "Don't wander, photograph or start conversations in a palace uninvited"
+        },
+        {
+          "title": "The njangi is the real social calendar",
+          "body": "Njangi (or tontine) groups — rotating savings and meeting circles — are where Cameroonians actually organise money, weddings, funerals and status, and being invited to one is a genuine compliment. Dress well, bring your contribution in an envelope, expect speeches, and don't leave early. Bamiléké and Bamenda njangis in particular can run enormous sums.",
+          "severity": "good-to-know",
+          "do": "Accept a njangi invitation, dress up, and bring your contribution",
+          "dont": "Don't treat a njangi as a casual drinks night you can slip away from"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Cameroonian conversation is loud, funny and full of teasing among equals, but tightly controlled around rank and audience. What is said privately and what can be said publicly are two different registers.",
+      "rules": [
+        {
+          "title": "Never correct someone in public",
+          "body": "Cameroonians can be blunt one-to-one, but shaming a person in front of colleagues, family or customers is a serious offence and the relationship rarely recovers. Take the problem to one side, greet first, and frame it as something you need help with rather than something they got wrong.",
+          "severity": "essential",
+          "do": "Pull someone aside and raise the issue privately, with a greeting first",
+          "dont": "Don't contradict, correct or complain about anyone in front of an audience"
+        },
+        {
+          "title": "Learn a little Pidgin",
+          "body": "Kamtok crosses the Anglophone-Francophone line and instantly softens a stranger. 'How you dey?' opens; 'na so' agrees; 'wetin?' asks what; 'ashia' is the all-purpose sympathy and encouragement you offer to anyone working hard, sick or unlucky. Cameroonians find a foreigner attempting it delightful rather than presumptuous.",
+          "severity": "good-to-know",
+          "do": "Try 'How you dey?' and 'Ashia' and enjoy the reaction",
+          "dont": "Don't perform an exaggerated accent — the words are enough"
+        },
+        {
+          "title": "'On va voir' is often no",
+          "body": "A direct refusal to a guest or a senior is avoided, so 'on va voir', 'demain' or an enthusiastic yes can all mean the thing will not happen. Watch for delay, vagueness and a change of subject. Conversations close with 'on est ensemble' — we're together — which is a genuine statement of solidarity, not a brush-off.",
+          "severity": "important",
+          "do": "Reconfirm arrangements the day before, and read the vagueness",
+          "dont": "Don't treat 'on va voir' as a commitment you can plan around"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Cameroonians dress with serious care — 'nyanga' is the local word for style, and it is a compliment. Money has little to do with it; ironing does.",
+      "rules": [
+        {
+          "title": "Pressed clothes, polished shoes",
+          "body": "Creased shirts, scuffed shoes and shorts on an adult man all read as disrespect toward whoever you are meeting, not as travel practicality. Offices, churches, njangis and any official appointment expect long trousers and a collared shirt, or a dress or skirt below the knee. Shoes are the item Cameroonians look at first.",
+          "severity": "important",
+          "do": "Iron your shirt and clean your shoes before any meeting or visit",
+          "dont": "Don't wear shorts or sandals to an office, a church or a chief's compound"
+        },
+        {
+          "title": "Wax print, toghu and dressing up",
+          "body": "Wax-print pagne, the kaba ngondo dress, the embroidered toghu of the North-West and the gandoura in the north are all worn with pride, especially at weddings, funerals and Fridays. Having an outfit made by a local tailor for a few thousand francs and wearing it to an event is warmly received, not seen as costume.",
+          "severity": "good-to-know",
+          "do": "Get something made in local cloth and wear it to a wedding or a njangi",
+          "dont": "Don't wear traditional royal cloth like toghu without asking if it's appropriate"
+        },
+        {
+          "title": "Cover up in the north, beachwear at Kribi",
+          "body": "The Adamawa, North and Far North regions are largely Muslim and conservative: women should cover shoulders and knees and avoid tight clothing, and men should wear long trousers. Swimwear works at Kribi and Limbe's black-sand beaches and nowhere else. Leave camouflage-patterned clothing at home entirely — with soldiers at every checkpoint, it invites questions you don't want.",
+          "severity": "important",
+          "do": "Cover shoulders and knees in the north; carry a scarf if you're a woman",
+          "dont": "Don't wear camouflage anywhere in Cameroon, including as a fashion item"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Business is done between people who have taken the time to know each other, and the decision sits with the most senior person in the building. Expect several visits, a lot of paper, and WhatsApp doing the work email does elsewhere.",
+      "rules": [
+        {
+          "title": "Relationships first, and go to the top",
+          "body": "Nothing gets agreed in the first meeting, and staff below the directeur will not commit. Budget for repeat visits, bring a formal letter in the region's language, and greet everyone from the gateman up — the gateman decides how long you wait. Business cards are exchanged with the right hand and read before being put away.",
+          "severity": "important",
+          "do": "Plan several visits and get in front of the directeur or the patron",
+          "dont": "Don't expect an email to substitute for showing up in person"
+        },
+        {
+          "title": "Be on time, then wait cheerfully",
+          "body": "'L'heure camerounaise' is real: you should arrive at the stated hour, and the meeting will begin when the senior person does. Showing irritation at the delay costs you more than the delay does. Public-sector offices generally run a continuous day from around 7.30am to 3.30pm, so morning is when things actually happen.",
+          "severity": "good-to-know",
+          "do": "Arrive punctually, bring something to read, and stay relaxed",
+          "dont": "Don't sigh, check your watch or mention the wait when they arrive"
+        },
+        {
+          "title": "WhatsApp is the office",
+          "body": "Deals, documents, invoices and scheduling all move through WhatsApp, and a phone number is worth more than an email address. Voice notes are normal and often preferred to typing. Save contacts immediately after meeting, and send a short greeting message the same evening — the follow-up is what makes you real.",
+          "severity": "good-to-know",
+          "do": "Swap WhatsApp numbers and send a greeting message the same day",
+          "dont": "Don't rely on email for anything time-sensitive"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Cameroon runs on cash, mobile money and shared transport, and on a great many roadside checks. Most friction dissolves with a greeting, correct paperwork and unhurried patience.",
+      "rules": [
+        {
+          "title": "Checkpoints: documents, greeting, patience",
+          "body": "Police and gendarme checkpoints are frequent on every road, and they will ask for identification. Carry your passport, or a certified copy with your visa page, and produce it politely — greet the officer, answer plainly, don't film. Officers sometimes solicit 'un petit quelque chose'; stay friendly, plead ignorance and wait rather than paying, and never initiate an offer yourself.",
+          "severity": "essential",
+          "do": "Carry a certified passport copy and greet every officer before speaking",
+          "dont": "Don't film a checkpoint or offer money to speed things along"
+        },
+        {
+          "title": "How to catch a taxi in Douala",
+          "body": "Yellow shared taxis don't stop for a raised hand — you shout your destination and your price at the driver as he slows, and if he honks or flashes, get in and pay at the end. Intercity travel means the bus agencies (Général Voyages, Touristique Express), which leave when full, so book a seat and go early. Moto-taxis — 'bendskin' in the west, 'okada' elsewhere — are fastest and least safe.",
+          "severity": "important",
+          "do": "Call out your destination and fare, and get in only if he signals yes",
+          "dont": "Don't travel between towns after dark, on any road"
+        },
+        {
+          "title": "Mobile money, cash and no change",
+          "body": "MTN Mobile Money and Orange Money are how Cameroonians pay for almost everything; cards work only in a handful of city hotels and supermarkets, so set up a mobile wallet with a local SIM on arrival. The CFA franc is pegged to the euro, and nobody — taxis, hawkers, small shops — will ever have change for a 10,000 note.",
+          "severity": "important",
+          "do": "Get a local SIM and MoMo account, and hoard 500 and 1,000 notes",
+          "dont": "Don't rely on your bank card outside Douala and Yaoundé"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "The south and west are largely Christian, the north largely Muslim, and traditional beliefs and chieftaincy run underneath both — funerals and 'cry-dies' are the largest social events of the year. The genuine hazards for a visitor here are political and legal rather than religious.",
+      "rules": [
+        {
+          "title": "The Anglophone regions are a conflict zone",
+          "body": "Armed conflict between separatists and the army has run in the North-West and South-West since 2016, with kidnappings, school closures and enforced 'ghost town' Mondays when everything shuts. Most governments advise against travel there. Don't take a side, don't use 'Ambazonia' as small talk, and don't discuss it with strangers — people have been arrested for less.",
+          "severity": "essential",
+          "do": "Check current advice before any travel to the North-West or South-West",
+          "dont": "Don't debate Anglophone politics in bars, taxis or on social media"
+        },
+        {
+          "title": "Same-sex relationships are illegal",
+          "body": "Section 347-1 of the penal code criminalises same-sex sexual relations with six months to five years in prison plus a fine, and Cameroon prosecutes it more actively than most countries with such laws. There is no legal protection, and arrests have followed from phone contents and appearance. LGBTQ+ travellers should be discreet and assume devices may be examined.",
+          "severity": "essential",
+          "do": "Be discreet, secure your phone, and use non-local accounts for anything personal",
+          "dont": "Don't be openly affectionate with a same-sex partner in public or in hotels"
+        },
+        {
+          "title": "The president and the camera",
+          "body": "The presidency has been held by the same man since 1982, insulting the head of state is a criminal offence, and political criticism from a foreigner puts your Cameroonian companions at risk more than you. Photographing soldiers, police, checkpoints, the presidency, ports, airports and government buildings is prohibited and phones do get seized.",
+          "severity": "essential",
+          "do": "Keep political views to yourself and your camera pointed at the scenery",
+          "dont": "Don't photograph uniforms, checkpoints, airports, ports or state buildings"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a small government office in Yaoundé with five staff in the room. What comes first?",
+      "options": [
+        "Explain your problem to whoever looks least busy",
+        "Greet and shake hands with each person, then state your business",
+        "Wait quietly by the door until someone calls you",
+        "Announce your business loudly so the right person responds"
+      ],
+      "answer": 1,
+      "explain": "Individual greetings are not a nicety in Cameroon, they are the entry fee. Skipping them treats people as obstacles and slows everything down.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You've just arrived in Bamenda. How should you open a conversation with a shopkeeper?",
+      "options": [
+        "In French — it's the majority language nationally",
+        "In English or Pidgin — the North-West is Anglophone",
+        "In whichever language you're more comfortable with",
+        "In French, then switch if they seem not to understand"
+      ],
+      "answer": 1,
+      "explain": "The North-West and South-West are English-speaking, and language sits at the heart of the conflict there. Pidgin is the safe neutral option anywhere.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "You're sharing a bowl of fufu and ndolé with a family. Which is correct?",
+      "options": [
+        "Take from anywhere in the bowl with either hand",
+        "Serve yourself a portion onto a separate plate first",
+        "Eat only from the part of the bowl in front of you, right hand only",
+        "Wait for a spoon rather than eating with your fingers"
+      ],
+      "answer": 2,
+      "explain": "Communal bowls are divided by unspoken territory, and the left hand never touches food. Roaming across the middle looks greedy, especially in front of elders.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You've been drinking at a buvette for two hours and your friends have each bought a round. What now?",
+      "options": [
+        "Buy your round before you think about leaving",
+        "Offer cash to cover your share of what's been drunk",
+        "Slip away quietly and reciprocate another time",
+        "Buy a bottle for yourself only and take it away"
+      ],
+      "answer": 0,
+      "explain": "Rounds at a Cameroonian buvette are a running social ledger. Leaving before you've bought yours is noticed and remembered long after the beer's gone.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You've been invited to a njangi meeting in Douala. What do you bring?",
+      "options": [
+        "Nothing — it's just a social evening with friends",
+        "A bottle of wine and an hour of your time",
+        "Your contribution in an envelope, dressed to impress",
+        "A written note explaining you can only stay briefly"
+      ],
+      "answer": 2,
+      "explain": "A njangi is a rotating savings circle and a serious social institution — money, dress and staying for the speeches all signal that you take the invitation seriously.",
+      "difficulty": 3,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "A supplier tells you 'on va voir' about your delivery date. What has he said?",
+      "options": [
+        "It's confirmed and he'll email the details",
+        "He wants a bigger order before committing",
+        "He needs you to speak to his manager",
+        "Probably no — vagueness is how refusal is delivered"
+      ],
+      "answer": 3,
+      "explain": "Flat refusals are avoided with guests and clients, so 'we'll see', 'tomorrow' or an enthusiastic yes often carry the no. Reconfirm and watch for delay.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You're packing for two weeks in the Far North in July. Which item should stay at home?",
+      "options": [
+        "A camouflage-print jacket",
+        "A long-sleeved cotton shirt",
+        "A headscarf for visiting towns",
+        "Sandals for the guesthouse"
+      ],
+      "answer": 0,
+      "explain": "With soldiers and gendarmes at checkpoints across the country, civilian camouflage clothing draws exactly the attention you want to avoid. Modest cotton is the north's uniform.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your meeting was set for 10am and the director arrives at 11.20. What do you do?",
+      "options": [
+        "Mention the time politely so it doesn't happen again",
+        "Greet him warmly and start as if nothing happened",
+        "Reschedule to show your time is valuable too",
+        "Ask his assistant to explain the delay in front of him"
+      ],
+      "answer": 1,
+      "explain": "Arriving on time is on you; the meeting starts when the senior person does. Visible irritation costs you far more standing than the delay ever cost you time.",
+      "difficulty": 1,
+      "category": "businessWork"
+    },
+    {
+      "q": "A yellow shared taxi slows as you stand at the roadside in Douala. What do you do?",
+      "options": [
+        "Open the door and get in, then say where you're going",
+        "Hold up a hand and wait for it to stop fully",
+        "Shout your destination and price; get in if he honks",
+        "Ask the price through the window and negotiate down"
+      ],
+      "answer": 2,
+      "explain": "Douala's shared taxis run fixed routes and pick up multiple fares, so you call out where you're going and what you'll pay. A honk or a flash means he'll take you.",
+      "difficulty": 3,
+      "category": "publicLife"
+    },
+    {
+      "q": "A gendarme at a roadside checkpoint hints that 'un petit quelque chose' would speed things up. What's the sensible response?",
+      "options": [
+        "Pay a small amount quickly to keep moving",
+        "Refuse loudly and ask for his service number",
+        "Greet him, hand over your documents, and wait patiently",
+        "Film the exchange on your phone as insurance"
+      ],
+      "answer": 2,
+      "explain": "Correct paperwork, a proper greeting and unhurried patience resolve most checkpoints. Filming is prohibited and confrontational, and initiating a payment makes you the offender.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Bonjour, ça va?",
+      "roman": "Bonjour, ça va?",
+      "english": "Hello, how are you?",
+      "context": "The default opener in the eight francophone regions"
+    },
+    {
+      "native": "How you dey?",
+      "roman": "How you dey?",
+      "english": "How are you? (Pidgin)",
+      "context": "Kamtok crosses the language line — answer 'I dey fine'"
+    },
+    {
+      "native": "Merci beaucoup",
+      "roman": "Merci beaucoup",
+      "english": "Thank you very much",
+      "context": "Use freely; 'tank you' in Pidgin does the same job"
+    },
+    {
+      "native": "S'il vous plaît",
+      "roman": "S'il vous plaît",
+      "english": "Please",
+      "context": "Softens any request, especially at a counter or a checkpoint"
+    },
+    {
+      "native": "Pardon",
+      "roman": "Pardon",
+      "english": "Sorry / excuse me",
+      "context": "Used constantly — to squeeze past, apologise, or plead a favour"
+    },
+    {
+      "native": "On est ensemble",
+      "roman": "On est ensemble",
+      "english": "We're together",
+      "context": "The warm Cameroonian sign-off; say it as you part"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Shake every hand in the room before you say what you came for",
+    "English or Pidgin in Bamenda and Buea; French almost everywhere else",
+    "Carry a certified copy of your passport and visa for road checkpoints",
+    "Set up MTN MoMo or Orange Money — cards work almost nowhere",
+    "No photos of soldiers, police, checkpoints, airports or state buildings",
+    "Hoard 500 and 1,000 CFA notes; nobody has change for a 10,000"
+  ],
+  "taboos": [
+    {
+      "title": "Photographing anything official",
+      "why": "Soldiers, police, checkpoints, ports, airports, bridges and government buildings are all off limits, and phones are confiscated and people detained over it."
+    },
+    {
+      "title": "Insulting the head of state",
+      "why": "It is a criminal offence in Cameroon, and even a joke overheard in a bar creates real risk for the Cameroonians sitting with you."
+    },
+    {
+      "title": "Giving or receiving with the left hand",
+      "why": "In the Muslim north especially, the left is the bathroom hand — passing money, food or a gift with it is a visible discourtesy."
+    },
+    {
+      "title": "Public affection between couples",
+      "why": "Kissing in public draws disapproval anywhere outside a Douala nightclub, and same-sex affection is criminalised with prison sentences attached."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "The finger-snap handshake",
+      "meaning": "Friends end a handshake by sliding apart and snapping fingers together. Warm and very Cameroonian — let them lead and try to keep up.",
+      "warning": false
+    },
+    {
+      "gesture": "Offering or taking with the left hand",
+      "meaning": "Reads as an insult, particularly in the north and with elders. Use the right hand, or the right supported at the elbow by the left.",
+      "warning": true
+    },
+    {
+      "gesture": "Beckoning palm-up with one finger",
+      "meaning": "How you summon an animal. Beckon with the whole hand, palm down, fingers sweeping toward you.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Cameroon is nicknamed 'Africa in miniature' because it contains desert, Sahel, rainforest, savannah, mountains and coast within one border.",
+    "Around 250 languages are spoken here, and the two official ones — French and English — are often the third and fourth a Cameroonian learns.",
+    "Lake Nyos in the north-west released a vast cloud of carbon dioxide in 1986 that suffocated some 1,700 people; it is now permanently degassed by pipe.",
+    "The Indomitable Lions have reached eight World Cups, more than any other African side, and Roger Milla's 1990 corner-flag dance is still copied worldwide."
+  ],
+  "tipping": {
+    "summary": "Not obligatory, but 'un petit quelque chose' for good service is completely normal in cities",
+    "restaurant": "5-10% in sit-down places; nothing at a roadside grill",
+    "taxi": "Round up; agree the fare before you get in",
+    "hotel": "500-1,000 CFA a bag; a little for housekeeping",
+    "cafeBar": "Leave the coins at the buvette"
+  },
+  "bestPhrase": "On est ensemble (We're together) — Cameroon's warmest goodbye and its whole social philosophy in three words"
+}

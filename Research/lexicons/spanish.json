@@ -1,0 +1,70 @@
+{
+  "code": "spanish",
+  "language": "Spanish",
+  "pronunciationTips": [
+    "Vowels are short and pure and never change: a as in father, e as in bet, i as in machine, o as in or, u as in flute.",
+    "h is always silent. j, and g before e or i, are the throaty ch of loch. ll and y are the y in yes.",
+    "In Spain, z and c before e or i are the th in think. In Latin America they are a plain s.",
+    "Stress goes on the second last syllable, or the last if the word ends in a consonant other than n or s. A written accent overrides both."
+  ],
+  "note": "Use usted with strangers, tú with friends. Spain says la carta and el servicio, Latin America says el menú and el baño.",
+  "words": [
+    { "native": "Hola", "roman": "OH-lah", "english": "hello", "category": "greetings" },
+    { "native": "Adiós", "roman": "ah-DYOS", "english": "goodbye", "category": "greetings" },
+    { "native": "Por favor", "roman": "por fah-VOR", "english": "please", "category": "greetings" },
+    { "native": "Gracias", "roman": "GRAH-syas", "english": "thank you", "category": "greetings" },
+    { "native": "Perdón", "roman": "per-DON", "english": "sorry, excuse me", "category": "greetings" },
+    { "native": "Sí", "roman": "see", "english": "yes", "category": "greetings" },
+    { "native": "No", "roman": "noh", "english": "no", "category": "greetings" },
+
+    { "native": "agua", "roman": "AH-gwah", "english": "water", "category": "survival" },
+    { "native": "comida", "roman": "koh-MEE-dah", "english": "food", "category": "survival" },
+    { "native": "baño", "roman": "BAH-nyoh", "english": "toilet", "category": "survival" },
+    { "native": "ayuda", "roman": "ah-YOO-dah", "english": "help", "category": "survival" },
+    { "native": "No entiendo", "roman": "noh en-TYEN-doh", "english": "I don't understand", "category": "survival" },
+    { "native": "¿Habla inglés?", "roman": "AH-blah een-GLES", "english": "do you speak English?", "category": "survival" },
+    { "native": "¿Cuánto cuesta?", "roman": "KWAN-toh KWES-tah", "english": "how much is it?", "category": "survival" },
+    { "native": "¿Dónde está?", "roman": "DON-deh es-TAH", "english": "where is it?", "category": "survival" },
+
+    { "native": "uno", "roman": "OO-noh", "english": "one", "category": "numbers" },
+    { "native": "dos", "roman": "dos", "english": "two", "category": "numbers" },
+    { "native": "tres", "roman": "tres", "english": "three", "category": "numbers" },
+    { "native": "cuatro", "roman": "KWAH-troh", "english": "four", "category": "numbers" },
+    { "native": "cinco", "roman": "SEEN-koh", "english": "five", "category": "numbers" },
+    { "native": "seis", "roman": "says", "english": "six", "category": "numbers" },
+    { "native": "siete", "roman": "SYEH-teh", "english": "seven", "category": "numbers" },
+    { "native": "ocho", "roman": "OH-choh", "english": "eight", "category": "numbers" },
+    { "native": "nueve", "roman": "NWEH-veh", "english": "nine", "category": "numbers" },
+    { "native": "diez", "roman": "dyes", "english": "ten", "category": "numbers" },
+
+    { "native": "izquierda", "roman": "ees-KYER-dah", "english": "left", "category": "directions" },
+    { "native": "derecha", "roman": "deh-REH-chah", "english": "right", "category": "directions" },
+    { "native": "todo recto", "roman": "TOH-doh REK-toh", "english": "straight on", "category": "directions" },
+    { "native": "aquí", "roman": "ah-KEE", "english": "here", "category": "directions" },
+    { "native": "estación", "roman": "es-tah-SYON", "english": "station, stop", "category": "directions" },
+    { "native": "aeropuerto", "roman": "ah-eh-roh-PWER-toh", "english": "airport", "category": "directions" },
+
+    { "native": "la cuenta", "roman": "lah KWEN-tah", "english": "the bill", "category": "food" },
+    { "native": "la carta", "roman": "lah KAR-tah", "english": "menu", "category": "food" },
+    { "native": "vegetariano", "roman": "veh-heh-tah-RYAH-noh", "english": "vegetarian", "category": "food" },
+    { "native": "sin carne", "roman": "seen KAR-neh", "english": "no meat", "category": "food" },
+    { "native": "delicioso", "roman": "deh-lee-SYOH-soh", "english": "delicious", "category": "food" },
+    { "native": "cerveza", "roman": "ser-VEH-sah", "english": "beer", "category": "food" },
+    { "native": "alergia", "roman": "ah-LER-hyah", "english": "allergy", "category": "food" },
+
+    { "native": "dinero", "roman": "dee-NEH-roh", "english": "money", "category": "shopping" },
+    { "native": "efectivo", "roman": "eh-fek-TEE-voh", "english": "cash", "category": "shopping" },
+    { "native": "tarjeta", "roman": "tar-HEH-tah", "english": "bank card", "category": "shopping" },
+    { "native": "caro", "roman": "KAH-roh", "english": "expensive", "category": "shopping" },
+    { "native": "recibo", "roman": "reh-SEE-boh", "english": "receipt", "category": "shopping" },
+
+    { "native": "hoy", "roman": "oy", "english": "today", "category": "time" },
+    { "native": "mañana", "roman": "mah-NYAH-nah", "english": "tomorrow", "category": "time" },
+    { "native": "ahora", "roman": "ah-OH-rah", "english": "now", "category": "time" },
+    { "native": "¿Qué hora es?", "roman": "keh OH-rah es", "english": "what time is it?", "category": "time" },
+
+    { "native": "policía", "roman": "poh-lee-SEE-ah", "english": "police", "category": "emergency" },
+    { "native": "hospital", "roman": "os-pee-TAL", "english": "hospital", "category": "emergency" },
+    { "native": "Estoy perdido", "roman": "es-TOY per-DEE-doh", "english": "I'm lost", "category": "emergency" }
+  ]
+}

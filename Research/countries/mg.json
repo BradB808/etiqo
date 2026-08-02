@@ -1,0 +1,464 @@
+{
+  "id": "mg",
+  "tagline": "Mora mora — the ancestors set the pace, not your watch",
+  "overview": "Madagascar runs on two things a visitor cannot see at first: the razana, the ancestors, who are still full members of the family, and fady, local prohibitions that change from one village to the next. Everything else follows from that — the unhurried rhythm people call mora mora, the deference to elders, the horror of a public scene. It is also an island of extraordinary poverty and extraordinary generosity, and you will be offered far more than people can spare.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 2,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 2
+  },
+  "greeting": {
+    "native": "Manao ahoana",
+    "roman": "Manao ahoana",
+    "english": "Hello",
+    "note": "Run it together as 'man-ow-n', shake hands gently, and add tompoko for anyone older than you."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Malagasy is written in the Latin alphabet, so you can read the greetings straight off the page — and people light up when a vazaha, a foreigner, tries. The single most useful word is tompoko, a gender-neutral sir/madam that turns any blunt sentence into a polite one.",
+      "rules": [
+        {
+          "title": "Put tompoko on the end of everything",
+          "body": "Tompoko — say it 'toom-pook' — works for a man or a woman and is the difference between sounding curt and sounding raised right. 'Misaotra' is thanks; 'Misaotra tompoko' is thanks the way a Malagasy says it. Use it with elders, officials, waiters and anyone older than you, which is most people you will deal with.",
+          "severity": "important",
+          "do": "Tag tompoko onto your hellos, thank-yous and questions, especially with anyone older",
+          "dont": "Don't bark a bare 'Misaotra' and walk off"
+        },
+        {
+          "title": "Salama with friends, Manao ahoana with elders",
+          "body": "'Salama' is the quick everyday hello you will hear all over the highlands. 'Manao ahoana' is the fuller, more respectful version for elders, officials and first meetings, and in Betsileo country you will also hear 'Mbola tsara'. Greet the oldest person present first and work down from there.",
+          "severity": "important",
+          "do": "Greet the eldest person present first, then the rest, before you say anything else",
+          "dont": "Don't greet the youngest or the best English speaker first"
+        },
+        {
+          "title": "Keep the handshake soft",
+          "body": "Malagasy handshakes are gentle and a little longer than you expect; a crushing grip reads as aggression rather than confidence. For extra respect, touch your left hand to your right forearm as you shake. Among friends and family in Antananarivo two kisses on the cheek are normal, but let the Malagasy person start that.",
+          "severity": "good-to-know",
+          "do": "Shake lightly, and cup your left hand under your right forearm for elders",
+          "dont": "Don't launch into cheek kisses with someone you have just met"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Vary — rice — is not a side dish here, it is the meal, eaten three times a day. Everything served with it, from zebu stew to a spoonful of greens, is laoka: the thing that makes the rice go down.",
+      "rules": [
+        {
+          "title": "Take a lot of rice",
+          "body": "A Malagasy plate is a mountain of rice with a modest amount of laoka on top — romazava, zebu simmered with greens, or ravitoto, pounded cassava leaves with pork, if you are lucky. Eating a big helping of rice is the compliment. Picking out the meat and leaving the rice tells your host the rice was no good.",
+          "severity": "important",
+          "do": "Load your plate with rice and use the laoka sparingly, the way everyone else does",
+          "dont": "Don't eat the meat and push the rice aside — it reads as a complaint"
+        },
+        {
+          "title": "Wait for the eldest, eat with your right",
+          "body": "Nobody starts until the oldest person at the table has been served and begun. Cutlery is a spoon in the right hand and a fork in the left to push with, a French inheritance, and the right hand does the serving, passing and paying. Guests are usually served first and given the best piece of meat, so take it.",
+          "severity": "important",
+          "do": "Wait for the eldest to lift a spoon, then say 'Mazotoa homana' and start",
+          "dont": "Don't pass a dish, money or a gift with your left hand"
+        },
+        {
+          "title": "Drink the ranon'ampango",
+          "body": "At the end of a home-cooked meal you will be handed a cloudy, smoky brown water: ranon'ampango, made by boiling water in the pot with the toasted rice crust stuck to the bottom. It is the standard table drink, it is safe because it has been boiled, and refusing it is a small snub. It tastes better than it looks.",
+          "severity": "good-to-know",
+          "do": "Accept the burnt-rice water and drink at least half of it",
+          "dont": "Don't ask for bottled water instead while you are a guest in someone's home"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Malagasy families will give you their best and then apologise for it. The awkward part for a visitor is that their best is often far more than they can afford, so accept graciously and give back practically.",
+      "rules": [
+        {
+          "title": "Ask your host what the local fady are",
+          "body": "Fady are prohibitions, and they are local: a food, a day, a rock, a direction or a word can be fady in one village and unremarkable in the next one down the road. Ask your host or guide before you arrive, then obey without debating it. A fady broken by a guest reflects on the family who brought you.",
+          "severity": "essential",
+          "do": "Ask 'inona ny fady eto?' — what is fady here — before you settle in",
+          "dont": "Don't argue that a fady makes no sense, or test it to see what happens"
+        },
+        {
+          "title": "Bring rice, oil or rum, not flowers",
+          "body": "Household staples are the gift that lands: a sack of rice, cooking oil, sugar, coffee, or a bottle of Dzama rum for the men of the house. In a village, a gift for the household beats a gift for one person, and a small formal offering to the elder or village chief when you arrive is normal practice.",
+          "severity": "important",
+          "do": "Buy rice, oil and sugar at the last town before a village stay",
+          "dont": "Don't bring cut flowers or an expensive gadget one person can't share"
+        },
+        {
+          "title": "Never refuse flat out",
+          "body": "Food and drink pressed on you are a family's honour, not just calories. If you genuinely cannot eat, take a taste, praise it, and say 'efa voky aho' — I am already full — rather than declining at the door. The same applies to invitations: 'maybe another day' lands far better than 'no thanks'.",
+          "severity": "important",
+          "do": "Taste a little, compliment it, and plead a full stomach",
+          "dont": "Don't wave a dish away untouched or announce that you don't eat that"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Malagasy conversation is indirect by design, and the national art form is kabary — formal oratory that circles a subject through proverbs before landing on it. Bluntness reads as violence; patience reads as intelligence.",
+      "rules": [
+        {
+          "title": "Nobody will tell you no",
+          "body": "'Angamba' (maybe), 'rahampitso' (tomorrow) and a long pause are all polite versions of no. If you want a real answer, ask an open question — what would need to happen for this to work — rather than a yes-or-no one, and confirm anything important twice, on different days.",
+          "severity": "important",
+          "do": "Treat 'maybe' and 'tomorrow' as a soft no and re-confirm plans the day before",
+          "dont": "Don't push for a yes; you will get one, and it will mean nothing"
+        },
+        {
+          "title": "Losing your temper loses the argument",
+          "body": "Raising your voice in public creates henatra — shame — for everyone watching, and the Malagasy response is to go quiet and stop helping. Complaints work when they are delivered slowly, calmly and with an apology attached. The person who stays composed gets the refund, the seat or the room.",
+          "severity": "essential",
+          "do": "Drop your voice, smile, and repeat the request calmly a third time",
+          "dont": "Don't shout at staff, police or drivers — you will lose all cooperation"
+        },
+        {
+          "title": "Let the speech get there in its own time",
+          "body": "At a wedding, a famadihana or even a village welcome, an elder may speak for twenty minutes in ohabolana — proverbs — before naming the actual point. Interrupting, checking your phone or asking someone to get to it is genuinely rude. Sit, look attentive, and let the kabary arrive.",
+          "severity": "good-to-know",
+          "do": "Sit through the speeches and applaud at the end, even if you follow none of it",
+          "dont": "Don't look at your watch or your phone while an elder is speaking"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Malagasy people dress carefully — pressed, clean, covered — regardless of income, and neatness reads as respect. The other surprise is the cold: Antananarivo sits at about 1,275 metres and winter nights genuinely bite.",
+      "rules": [
+        {
+          "title": "Cover knees and shoulders off the beach",
+          "body": "Shorts and vests are beach and resort wear. In towns, markets, churches and offices, trousers or a skirt below the knee with a sleeved top are what people expect, and Nosy Be's tourist strip is not a guide to the rest of the country. Topless sunbathing is not done anywhere, hotel beaches included.",
+          "severity": "important",
+          "do": "Keep a light long-sleeved shirt and long trousers or a skirt for town days",
+          "dont": "Don't walk through a town or a market in swimwear or a bikini top"
+        },
+        {
+          "title": "Scruffy reads as disrespectful",
+          "body": "Ironed clothes and clean shoes matter far more here than the label on them. Turning up at an office, a church or a family ceremony in muddy trekking gear is noticed and quietly held against you. For a ceremony, men wear a collared shirt and women a skirt, and Malagasy add a white lamba shawl.",
+          "severity": "good-to-know",
+          "do": "Pack one smart, clean outfit for offices, churches and invitations",
+          "dont": "Don't turn up to a Sunday church service in hiking clothes"
+        },
+        {
+          "title": "Pack for cold in the highlands",
+          "body": "Visitors pack for the tropics and then shiver. Antananarivo, Antsirabe and Fianarantsoa are high enough that May to September mornings drop close to freezing, and almost no building is heated. The coasts — Nosy Be, Toliara, Toamasina — are the tropical Madagascar of the brochures.",
+          "severity": "good-to-know",
+          "do": "Bring a fleece and a warm layer for highland nights, even in the dry season",
+          "dont": "Don't assume an island on the Tropic of Capricorn is warm everywhere"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Business runs in French, on paper, and slowly. Hierarchy is real: the person across the table often cannot decide, and pushing them to will only make them agree and then disappear.",
+      "rules": [
+        {
+          "title": "French is the language of business",
+          "body": "Meetings, contracts, invoices and government paperwork are all in French; English is common only in tourism and among younger people in Antananarivo. Bring a French-speaking colleague or interpreter rather than assuming, and get everything you agree confirmed in writing, in French.",
+          "severity": "important",
+          "do": "Line up a French speaker before your first meeting and have documents in French",
+          "dont": "Don't assume the person across the table is comfortable in English"
+        },
+        {
+          "title": "Build slack into every schedule",
+          "body": "Mora mora — slowly, slowly — is an operating principle, not a cliche. Antananarivo traffic turns a five-kilometre trip into ninety minutes, delestage power cuts stop work without warning, and administrative steps take days longer than promised. Arrive on time yourself, then expect to wait.",
+          "severity": "important",
+          "do": "Book two meetings a day in Tana, not five, and confirm each one that morning",
+          "dont": "Don't build a trip where one delayed meeting collapses the whole week"
+        },
+        {
+          "title": "Address the most senior person",
+          "body": "Titles matter: Monsieur le Directeur, Madame la Directrice. Greet and hand your card to the most senior person first, and route decisions through them rather than the junior actually doing the work. Going over someone's head, or around it, is remembered for a long time.",
+          "severity": "good-to-know",
+          "do": "Greet the senior person first and use their title until invited not to",
+          "dont": "Don't negotiate with a junior then appeal upwards when you dislike the answer"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Outside Antananarivo the country moves by taxi-brousse and cash, and neither runs to your schedule. In the capital most people's day ends at dark, and travellers who plan around that have a much better time.",
+      "rules": [
+        {
+          "title": "The taxi-brousse leaves when it's full",
+          "body": "Bush taxis have no timetable: they go when every seat is sold, which can take an hour or most of a day. Buy your ticket at the station the day before to get a low seat number near the front, take food and water, and treat the stated arrival time as fiction. The fare itself is fixed and posted.",
+          "severity": "important",
+          "do": "Book your taxi-brousse seat a day ahead and pick a number near the front",
+          "dont": "Don't plan a connection that depends on a bush taxi arriving on time"
+        },
+        {
+          "title": "Carry small notes and count the zeros",
+          "body": "Madagascar is a cash economy: ATMs are unreliable outside big towns, cards work only in upmarket hotels, and nobody at a roadside stall can break a 20,000 ariary note. Older people and some rural traders still quote prices in the old francs, five to one ariary, which is why a price can sound five times too high.",
+          "severity": "important",
+          "do": "Stock up on 1,000, 2,000 and 5,000 ariary notes whenever you change money",
+          "dont": "Don't rely on cards or ATMs once you leave Tana and the tourist towns"
+        },
+        {
+          "title": "Ask before you photograph anyone",
+          "body": "Pointing a lens at a person, a market stall or a family tomb without asking causes real offence, and some people will ask for money — agree it or put the camera away. Military sites, police, airports, bridges and the presidential palace are off-limits entirely, and officers do confiscate phones.",
+          "severity": "essential",
+          "do": "Ask 'azafady, afaka maka sary?' and accept no for an answer",
+          "dont": "Don't photograph soldiers, police, airports or government buildings"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "About half the country is Christian and almost everyone, churchgoing or not, keeps a relationship with the razana — the ancestors. The dead are not gone: they are consulted, housed better than the living, and occasionally danced with.",
+      "rules": [
+        {
+          "title": "Fady are not superstition to argue with",
+          "body": "A fady may forbid pork, or working on a Tuesday, or sitting in a particular doorway, or saying a certain word — and as a guest it binds you too. Ask what applies before you arrive, and if you break one by accident, apologise at once and let your host tell you what to do. Never film or joke about one.",
+          "severity": "essential",
+          "do": "Ask about local fady on arrival and follow them without demanding reasons",
+          "dont": "Don't treat a fady as folklore you can politely ignore"
+        },
+        {
+          "title": "Point at a tomb with a bent finger",
+          "body": "Family tombs are the most important buildings in the highlands, often better built than the houses, and pointing at one with a straight finger is fady across much of the country. Curl your index finger and point with the knuckle, or gesture with an open hand. Never climb on, sit on or picnic beside a tomb.",
+          "severity": "essential",
+          "do": "Bend your finger or use an open hand when indicating a tomb",
+          "dont": "Don't jab a straight finger at a tomb, or step onto one for a photo"
+        },
+        {
+          "title": "Famadihana is an invitation, not a show",
+          "body": "In the highlands between roughly June and September, families exhume their ancestors, rewrap them in fresh silk lamba and dance with them: the famadihana, or turning of the bones. It is a joyful and ruinously expensive family party. If you are invited, bring a contribution and join in when asked.",
+          "severity": "important",
+          "do": "Go only with a family invitation, and bring cash or rum toward the costs",
+          "dont": "Don't turn up uninvited or call it morbid in front of your hosts"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a village and a group of adults is sitting outside. Who do you greet first?",
+      "options": [
+        "The person who speaks the best French",
+        "Everyone at once, with a wave and a 'Salama'",
+        "The oldest person there, then the others in turn",
+        "Nobody — you wait to be approached"
+      ],
+      "answer": 2,
+      "explain": "Age sets the order of everything in Madagascar. Greeting the eldest first, with a tompoko attached, buys you the whole room.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "Dinner at a Malagasy home ends and you are handed a cup of cloudy brown water. What is it?",
+      "options": [
+        "Ranon'ampango — water boiled with the toasted rice crust; drink it",
+        "Unfiltered tap water; refuse it politely",
+        "Rum diluted for guests; sip it slowly",
+        "Cold tea, served to signal the meal is over"
+      ],
+      "answer": 0,
+      "explain": "It is the standard drink with a home-cooked meal, it is boiled so it is safe, and turning it down is a small insult to the cook.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You are staying two nights with a family in a highland village. What do you bring?",
+      "options": [
+        "A bunch of flowers for the woman of the house",
+        "A box of chocolates from the airport",
+        "Nothing — paying for your bed is enough",
+        "Rice, cooking oil and sugar for the household"
+      ],
+      "answer": 3,
+      "explain": "Practical staples for the whole household are the gift that means something here; cut flowers carry almost no weight as a house gift.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Your driver says 'angamba' — maybe — about a 6am start tomorrow. What should you assume?",
+      "options": [
+        "It is confirmed; 'maybe' is just modesty",
+        "It is probably a no — find out what is wrong and re-agree it",
+        "He is angling for more money",
+        "He wants you to confirm by text"
+      ],
+      "answer": 1,
+      "explain": "Direct refusals are considered harsh, so 'maybe' and 'tomorrow' are the shapes a no takes. Ask an open question rather than pressing for a yes.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You are flying from Nosy Be up to Antananarivo in July. What is in your bag?",
+      "options": [
+        "Only shorts and t-shirts — it is a tropical island",
+        "A rain jacket; the highlands are wet in July",
+        "A fleece and long trousers; Tana is high and cold in winter",
+        "Formal wear only; the capital is very dressy"
+      ],
+      "answer": 2,
+      "explain": "Antananarivo sits at about 1,275 metres and June-to-September nights approach freezing, in buildings that have no heating.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You have a week of meetings in Antananarivo. How many do you book per day?",
+      "options": [
+        "Two, with the morning left free to confirm them",
+        "Five — you have flown a very long way",
+        "Four, back to back, all in the city centre",
+        "Six, and you cancel whatever does not fit"
+      ],
+      "answer": 0,
+      "explain": "Traffic, delestage power cuts and mora mora scheduling mean a full day usually delivers two real conversations, not five.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "A stallholder in a rural market quotes 50,000 for a basket that should cost 10,000. What is most likely?",
+      "options": [
+        "A straightforward foreigner price; walk away",
+        "She is quoting old francs — five francs to one ariary",
+        "The basket is a much finer grade than you realised",
+        "She has misheard which basket you meant"
+      ],
+      "answer": 1,
+      "explain": "The ariary replaced the franc but plenty of older traders still think in francs, at five to one. Ask 'ariary sa iraimbilanja?' to check.",
+      "difficulty": 3,
+      "category": "publicLife"
+    },
+    {
+      "q": "Your guide points out a family tomb across the field. How do you point it out to your friend?",
+      "options": [
+        "A straight index finger — it is only a direction",
+        "Point with your left hand to keep the right one clean",
+        "Walk over and stand beside it so they can see",
+        "Curl your finger and point with the knuckle"
+      ],
+      "answer": 3,
+      "explain": "Pointing at a tomb with a straight finger is fady across much of Madagascar. Bend the finger, or gesture with an open hand.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "A family invites you to a famadihana in the highlands in August. How do you turn up?",
+      "options": [
+        "With cash or rum as a contribution, ready to dance when invited",
+        "With a camera and a respectful silence throughout",
+        "With flowers for the tomb and dark mourning clothes",
+        "Empty-handed — it is solemn and you watch from the edge"
+      ],
+      "answer": 0,
+      "explain": "The turning of the bones is a costly, joyful family party rather than a funeral. Contributing to the cost and joining the dancing is the point.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "You want a photo of a woman selling vanilla at a roadside stall. What do you do?",
+      "options": [
+        "Take it from the car — she has not noticed",
+        "Photograph the stall but keep her face out of frame",
+        "Ask first, and pay or walk away if she wants money",
+        "Buy something, which counts as permission"
+      ],
+      "answer": 2,
+      "explain": "Photographing people without asking causes real offence, and some will ask for a fee. Agree it or put the camera away.",
+      "difficulty": 2,
+      "category": "publicLife"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Salama",
+      "roman": "Salama",
+      "english": "Hello",
+      "context": "The everyday hello; works with anyone, at any time of day"
+    },
+    {
+      "native": "Misaotra tompoko",
+      "roman": "Misaotra tompoko",
+      "english": "Thank you, sir/madam",
+      "context": "The polite thank-you; tompoko is what makes it warm"
+    },
+    {
+      "native": "Azafady",
+      "roman": "Azafady",
+      "english": "Excuse me / please",
+      "context": "Getting past someone, asking a favour, or a small apology"
+    },
+    {
+      "native": "Miala tsiny",
+      "roman": "Miala tsiny",
+      "english": "I am sorry",
+      "context": "A real apology, for when azafady is not enough"
+    },
+    {
+      "native": "Veloma",
+      "roman": "Veloma",
+      "english": "Goodbye",
+      "context": "Leaving a shop, a house or a conversation"
+    },
+    {
+      "native": "Ohatrinona ity?",
+      "roman": "Ohatrinona ity?",
+      "english": "How much is this?",
+      "context": "Opens every market negotiation; expect a high first number"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Learn tompoko before anything else — it makes every sentence polite",
+    "Carry small ariary notes; ATMs thin out fast outside the big towns",
+    "Ask what is fady before you stay in a village, then simply follow it",
+    "Pack a fleece for Antananarivo — it sits at 1,275 m and winter bites",
+    "Ask before photographing people or tombs; never photograph the military",
+    "Say yes to the burnt-rice water — ranon'ampango is boiled, so it is safe"
+  ],
+  "taboos": [
+    {
+      "title": "Joking about the ancestors",
+      "why": "Calling famadihana macabre or fady superstition insults a family's dead, who are treated as living relatives. There is no recovering the conversation afterwards."
+    },
+    {
+      "title": "Taking sides on Merina and cotier politics",
+      "why": "The split between highland Merina and coastal cotier communities runs through Malagasy politics, land and jobs. Listen, ask, and keep your verdict to yourself."
+    },
+    {
+      "title": "Open same-sex affection in public",
+      "why": "Same-sex activity between adults is legal, but the penal code sets the age of consent at 21 for same-sex acts against 14 otherwise, and social hostility is real. Same-sex couples travel discreetly."
+    },
+    {
+      "title": "Offering cash to police or officials",
+      "why": "Bribery is a criminal offence in Madagascar and turns a small fine into a serious problem. Ask for the written ticket and pay it properly."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Pointing with a straight index finger",
+      "meaning": "Rude generally and fady when aimed at a tomb — bend the finger and point with the knuckle, or use an open hand.",
+      "warning": true
+    },
+    {
+      "gesture": "Handing or receiving with the left hand",
+      "meaning": "Dismissive and unclean. Use the right hand, and add your left under your right forearm to show respect.",
+      "warning": true
+    },
+    {
+      "gesture": "Beckoning palm down, fingers scooping",
+      "meaning": "The normal way to call someone over. The Western palm-up curled finger is how you would call a dog.",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Malagasy's closest linguistic relatives are spoken in Borneo — the first settlers crossed the Indian Ocean by outrigger canoe.",
+    "Roughly 90% of Madagascar's plants and animals live nowhere else on earth, lemurs included.",
+    "Madagascar grows most of the world's natural vanilla, and at harvest SAVA farmers mark individual pods and sleep in the fields to deter thieves.",
+    "The water served with a Malagasy meal is made by boiling the pot with the toasted rice crust still stuck to the bottom."
+  ],
+  "tipping": {
+    "summary": "Not traditional, but guides and drivers rely on it — tip in ariary, in cash, handed over directly",
+    "restaurant": "5-10% at tourist restaurants; round up elsewhere",
+    "taxi": "Not expected — agree the fare before you get in",
+    "hotel": "1,000-2,000 Ar a bag; leave a note for housekeeping",
+    "cafeBar": "Leave the coins; no percentage expected"
+  },
+  "bestPhrase": "Misaotra tompoko (thank you, sir or madam — the tompoko is what makes it Malagasy)"
+}

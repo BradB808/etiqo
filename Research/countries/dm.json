@@ -1,0 +1,464 @@
+{
+  "id": "dm",
+  "tagline": "Say it dom-i-NEE-ka, then greet everybody you pass",
+  "overview": "Dominica is the Caribbean's mountain — 365 rivers, nine live volcanoes, black-sand beaches and almost no resorts — and it runs on courtesy rather than tourism polish. English is official, but Kwéyòl is the badge of identity, the greeting always comes before the request, and the island still measures time as before and after Hurricane Maria in 2017. It is also home to the last organised Kalinago community in the Caribbean, and handling that with care matters more here than anywhere else in the region.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 2,
+    "directness": 3,
+    "personalSpace": 2,
+    "hierarchy": 3,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "Bonjou",
+    "roman": "Bonjou",
+    "english": "Good morning",
+    "note": "Said in Kwéyòl to everyone within earshot — the whole minibus, the whole shop — with a nod or a handshake, and answered before any question is permitted."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Dominica is small enough that everybody is somebody's cousin, and the greeting is how you signal you were raised properly. It is the one thing visitors get wrong that locals will actually mention to each other afterwards.",
+      "rules": [
+        {
+          "title": "Greet the whole bus, not just the driver",
+          "body": "Climbing into a minibus, walking into a shop, a bank or a government office, you say 'Good morning' or 'Good afternoon' to the room and wait for it to come back before you ask for anything. Kwéyòl works even better: 'Bonjou' before midday, 'Bonswè' after. After dark, 'Good night' is a hello rather than a farewell, which trips up visitors nightly.",
+          "severity": "essential",
+          "do": "Greet the room out loud before you ask a question, and use 'Bonjou' if you can",
+          "dont": "Don't board a bus or enter a shop in silence and open with your question"
+        },
+        {
+          "title": "It's dom-i-NEE-ka",
+          "body": "The stress lands on the third syllable — dom-i-NEE-ka — and Dominicans correct it kindly but every single time. This is the Commonwealth of Dominica, an English-speaking island in the Eastern Caribbean, not the Spanish-speaking Dominican Republic a thousand kilometres away. The Kalinago name for the island is Wai'tukubuli, meaning 'tall is her body', and you'll see it on the national trail and hear it in the national song.",
+          "severity": "important",
+          "do": "Put the stress on the third syllable and know it isn't the Dominican Republic",
+          "dont": "Don't say 'do-MIN-ica' or mention Punta Cana as though it's down the road"
+        },
+        {
+          "title": "Mr, Miss and 'Auntie' run long here",
+          "body": "Anyone older than you, or in any official role, is Mr, Mrs or Miss plus surname until they tell you otherwise, and 'Miss' on its own is a perfectly polite way to address a woman whose name you don't know. Older neighbours become Auntie and Uncle regardless of blood. Teachers, nurses and police officers are addressed by title, and first names are given rather than assumed.",
+          "severity": "important",
+          "do": "Use Mr, Mrs or Miss with anyone older until you're invited to drop it",
+          "dont": "Don't first-name an older Dominican on introduction, however friendly the setting"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Dominican food is bush-and-river food — dasheen, breadfruit, green banana, callaloo, river crayfish, smoked herring — and the etiquette here is as much about what you ask for as how you eat it.",
+      "rules": [
+        {
+          "title": "Don't go looking for mountain chicken",
+          "body": "Crapaud, the giant ditch frog known here as mountain chicken, is the national dish on paper and critically endangered in fact — a fungal disease and hunting collapsed the population, and taking them is banned. Asking a restaurant or a guide to find you some marks you as someone who read an old guidebook and didn't check. Order the callaloo soup, the river crayfish or the goat water instead.",
+          "severity": "important",
+          "do": "Ask for callaloo soup, crab backs, goat water or fresh fish instead",
+          "dont": "Don't ask anyone to source mountain chicken — hunting the crapaud is banned"
+        },
+        {
+          "title": "Lunch at midday is the main meal",
+          "body": "The big plate lands between noon and two — provisions (root vegetables), rice, stewed meat or fish, and a mound of it — and small local places genuinely run out and close by mid-afternoon, so eat when Dominicans eat. Sunday lunch after church is the family occasion, and being invited is a real invitation. Breakfast is often cocoa tea, bakes and saltfish rather than anything continental.",
+          "severity": "good-to-know",
+          "do": "Eat your main meal between noon and two, before the local kitchens sell out",
+          "dont": "Don't turn up at a village restaurant at 3pm expecting a full menu"
+        },
+        {
+          "title": "Kubuli, bush rum, and small measures",
+          "body": "Kubuli is the island's own beer and ordering one is a small act of good faith. Bush rum — local rum steeped with bark, herbs, fruit or lapsyèt — sits in jars on every rum shop counter and is very much stronger than it tastes; it's poured in small measures and shared, not knocked back. Rum shops are village living rooms, so greet the room when you walk in and expect to be drawn into the domino game.",
+          "severity": "good-to-know",
+          "do": "Order a Kubuli, take bush rum in small measures and greet the rum shop",
+          "dont": "Don't treat a jar of bush rum like a cocktail — it's far stronger than it looks"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Dominicans give from the garden rather than the shop, and the correct response to a bag of mangoes appearing in your hands is not to argue about it. Hospitality here is practical and unfussy.",
+      "rules": [
+        {
+          "title": "Take what's given, and pass it on later",
+          "body": "You will be handed fruit, a cocoa stick, a bottle of bay rum, a bunch of dasheen or a fish, often by someone who has just met you. Refusing reads as refusing the person, not the item. Take it, say thank you properly, and even the ledger later with something of yours — that's how the exchange is meant to run.",
+          "severity": "important",
+          "do": "Accept what's offered gracefully and find a way to give something back later",
+          "dont": "Don't refuse a gift of food or insist on paying for it on the spot"
+        },
+        {
+          "title": "Every tree belongs to somebody",
+          "body": "That mango, coconut or breadfruit hanging over the road is not wild — someone planted it and someone counts it. Ask before you pick anything, including on trails, and the answer is almost always a cheerful yes plus instructions on which one is ripe. Helping yourself is theft here, not foraging, and it's the sort of thing the whole village hears about by evening.",
+          "severity": "important",
+          "do": "Ask the nearest person before picking any fruit, even from a roadside tree",
+          "dont": "Don't take fruit, cocoa pods or flowers from a tree without asking first"
+        },
+        {
+          "title": "Bring rum, and dress like a visitor should",
+          "body": "Invited to a home, bring rum, wine, something sweet, or something for the children — arriving empty-handed is noticed even when you were told not to bother. Turn up neat rather than in beach clothes; Dominicans dress for occasions and read scruffiness as not taking the invitation seriously. Expect to be fed considerably more than you planned and sent home with something.",
+          "severity": "good-to-know",
+          "do": "Bring a bottle or something sweet, and wear something you'd wear to church",
+          "dont": "Don't arrive at a Dominican home in beachwear or with empty hands"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "English and Kwéyòl sit side by side here, and there's a third register made of a long look and a sucked tooth. Dominicans are warm but not loud with strangers, and the fastest way to slow everything down is to rush it.",
+      "rules": [
+        {
+          "title": "Kwéyòl isn't broken French",
+          "body": "Dominica's Kwéyòl is a full Antillean Creole with its own grammar, spoken alongside English and celebrated on Jounen Kwéyòl in late October, when the whole island turns out in madras. In the northeastern villages of Marigot and Wesley you'll hear Kokoy instead, an English-based creole from Antiguan and Montserratian settlers. Learn a few words sincerely and people will teach you more; perform an accent back at someone and the conversation is over.",
+          "severity": "important",
+          "do": "Ask what a Kwéyòl phrase means and use it plainly if you like the sound of it",
+          "dont": "Don't imitate the accent or answer a Dominican in a put-on Caribbean voice"
+        },
+        {
+          "title": "Maria is recent history, not small talk",
+          "body": "Hurricane Maria hit in September 2017 as a Category 5, killed dozens and damaged or destroyed the overwhelming majority of the island's buildings; people still date events by it and rebuilt many of those houses themselves. If it comes up, listen properly and follow where the person takes it. Don't open with it, don't ask someone to narrate their worst night for your curiosity, and don't compare it to a storm you sat out somewhere else.",
+          "severity": "important",
+          "do": "Let people raise Maria themselves and listen without steering the story",
+          "dont": "Don't ask a stranger to describe the night of the hurricane as an icebreaker"
+        },
+        {
+          "title": "'Just now' means later, and rushing backfires",
+          "body": "'Just now', 'soon come' and 'in a while' all describe an unspecified later, and the bus leaves when it's full rather than when the clock says. Getting visibly impatient in a shop or a government office gets you slow, immaculately polite service and nothing else. Keep your voice down, make any complaint quietly and specifically, and let the conversation take the time it takes.",
+          "severity": "good-to-know",
+          "do": "Build slack into every plan and make complaints quietly and specifically",
+          "dont": "Don't raise your voice or hurry someone along — it costs you the room instantly"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "This is a church-going island where people dress carefully for occasions, plus a rainforest where the wrong shoes are genuinely dangerous. One pattern is a criminal matter.",
+      "rules": [
+        {
+          "title": "Camouflage is illegal here",
+          "body": "Camouflage clothing and accessories are reserved for the military and police in Dominica, and civilians — including visitors — are not permitted to wear or carry them. Items get seized at the airport and the cruise berth, and the offence carries a fine. It covers shorts, t-shirts, caps, backpacks and children's clothes, so check your bags before you fly.",
+          "severity": "essential",
+          "do": "Check every bag for camo print before you travel and leave it at home",
+          "dont": "Don't pack camouflage clothing, hats or rucksacks, including children's items"
+        },
+        {
+          "title": "Swimwear belongs at the water",
+          "body": "Roseau, Portsmouth and the villages are not the beach: cover up before you walk into a shop, a bus or a street, and put a shirt on. Nude and topless bathing aren't accepted anywhere on the island. For church, a funeral or a formal occasion, Dominicans dress up properly and expect the same of you — even in the heat.",
+          "severity": "important",
+          "do": "Throw on a cover-up and shoes before leaving the sand for a shop or street",
+          "dont": "Don't walk through Roseau in swimwear or go topless on any beach here"
+        },
+        {
+          "title": "Dress for the mountain, not the postcard",
+          "body": "Dominica's trails are steep, wet and slick with clay and roots year-round, and the interior gets serious rain even when the coast is bright. Closed shoes with real grip, a rain layer and long trousers are the minimum for the Waitukubuli National Trail, Boiling Lake or Middleham Falls. Flip-flops and a beach dress are how a scenic morning turns into a rescue.",
+          "severity": "good-to-know",
+          "do": "Wear gripped closed shoes and carry a rain layer on any inland walk",
+          "dont": "Don't set off for a waterfall or the Boiling Lake in sandals and beachwear"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Dominica has a population of around seventy thousand, which means the permanent secretary is somebody's neighbour and your reputation arrives before you do. Business is personal here and moves at the pace of the relationship.",
+      "rules": [
+        {
+          "title": "Small island, very long memory",
+          "body": "Everybody in a given sector knows everybody, so a personal introduction is worth more than any cold email, and being short with a receptionist gets back to the person you came to impress before you've left the building. Never run down a competitor or a former partner in conversation. Take the time for family and island talk before the agenda — skipping it reads as cold rather than efficient.",
+          "severity": "essential",
+          "do": "Get a personal introduction and treat everyone in the building identically",
+          "dont": "Don't criticise a competitor or a former partner — it will get back the same day"
+        },
+        {
+          "title": "Be on time; expect to wait",
+          "body": "Turning up punctually is respect and it's noticed, but meetings routinely start late and run long because the conversation matters more than the clock. Dress formally despite the heat, use titles, and bring paper — connectivity is patchy outside Roseau. Follow up on WhatsApp, which does more business here than email does.",
+          "severity": "important",
+          "do": "Arrive on time, dress formally, and follow up on WhatsApp afterwards",
+          "dont": "Don't show visible irritation when a meeting starts thirty minutes late"
+        },
+        {
+          "title": "The calendar closes twice a year",
+          "body": "Mas Domnik, the pre-Lenten carnival in February or March, shuts the country for two days of jump-up and lapo kabwit drumming. Then the whole of late October into early November belongs to Creole season — the World Creole Music Festival, Jounen Kwéyòl and Independence on 3 November. Hurricane season from June to November shapes everything else, and power and internet outages are a normal working hazard.",
+          "severity": "good-to-know",
+          "do": "Schedule around Carnival and the late-October Creole and Independence season",
+          "dont": "Don't expect decisions in the last week of October — the island is celebrating"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Getting around Dominica means buses that leave when full, roads that fold back on themselves every hundred metres, and a permit you are legally required to buy before you drive. The landscape is the main hazard and the main attraction.",
+      "rules": [
+        {
+          "title": "You legally need a visitor's driving permit",
+          "body": "Your home licence is not enough: you must buy a visitor's driving permit, available at the airports, the ferry terminal or the Traffic Department for a small fee, before you drive here. You drive on the left, the roads are narrow, steep, wet and hairpinned with deep drains at the edges, and local drivers take them fast and beep on the blind corners. Hire a 4x4 if you're going inland and don't plan long distances — thirty kilometres can take ninety minutes.",
+          "severity": "essential",
+          "do": "Buy the visitor's driving permit on arrival and keep it with your licence",
+          "dont": "Don't drive on your home licence alone or judge distances by the map"
+        },
+        {
+          "title": "Buses are H-plated and stop early",
+          "body": "Public transport is privately-run minibuses with registration plates starting with H; they have no timetable and leave when full, from stands in Roseau organised by destination. Greet everyone as you board, pay the driver, and call out 'stopping, driver' or knock when you want off. The last runs are early evening, Sunday service is close to nothing, and after that you're on taxis — so don't plan to get back from a village at nine at night.",
+          "severity": "important",
+          "do": "Check the last bus time before you head out to a village for the day",
+          "dont": "Don't rely on buses on a Sunday or after early evening — they simply stop"
+        },
+        {
+          "title": "Site passes, guides and flash floods",
+          "body": "National park sites — Trafalgar Falls, Emerald Pool, Middleham Falls, the Boiling Lake, Cabrits — require a site pass, sold at the sites and worth buying as a weekly if you'll visit several. The Boiling Lake is a six-to-eight-hour round trip through the Valley of Desolation and a licensed guide is required, not optional. And rivers here flash-flood from rain falling in the mountains while you're standing in sunshine, so don't linger in a gorge if the water starts to colour.",
+          "severity": "important",
+          "do": "Buy a site pass, hire a licensed guide for the Boiling Lake, and watch the river",
+          "dont": "Don't hike to the Boiling Lake alone or stay in a gorge when the water turns brown"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Dominica is a Catholic-majority island with large Adventist and Pentecostal communities, a living Kalinago nation on the east coast, and a legal landscape that has shifted recently in ways worth knowing.",
+      "rules": [
+        {
+          "title": "The Kalinago Territory is a community",
+          "body": "Some 3,700 acres on the east coast are home to the last organised Kalinago community in the Caribbean, with an elected Chief and council — the only such territory in the region. Say Kalinago, not Carib: the older name came from Europeans along with the cannibal libel attached to it, and the Territory formally changed its name in 2015. Visit with a local guide or through Kalinago Barana Autê, buy the larouma basketwork directly from the makers, and ask before photographing anyone.",
+          "severity": "essential",
+          "do": "Say Kalinago, go with a local guide, and buy baskets straight from the weavers",
+          "dont": "Don't use the word Carib, or photograph people or homes without asking first"
+        },
+        {
+          "title": "Sunday is quiet and faith isn't a joke",
+          "body": "Church attendance is high, with a Catholic majority alongside substantial Seventh-day Adventist congregations who observe Saturday, and Pentecostal and Methodist churches everywhere. On Sunday shops close, buses barely run and villages are in church in the morning — plan around it rather than being caught out. Dress and behave accordingly anywhere near a service, and leave the jokes about religion at home.",
+          "severity": "important",
+          "do": "Stock up on Saturday and dress properly if you're near a church on Sunday",
+          "dont": "Don't count on shops, buses or restaurants being open on a Sunday"
+        },
+        {
+          "title": "What changed in the law, and what didn't",
+          "body": "Possession of small amounts of cannabis — up to about an ounce, plus a few plants for personal use — was decriminalised in 2020, meaning a fine rather than a criminal record, while selling, trafficking and importing remain serious offences with real prison time. In April 2024 the High Court struck down the colonial-era sections criminalising same-sex intimacy, so same-sex activity is now legal, though there is no recognition of same-sex unions and social attitudes remain conservative. Public affection of any kind is low-key here, for everyone.",
+          "severity": "essential",
+          "do": "Treat cannabis as decriminalised in tiny amounts but every sale as a crime",
+          "dont": "Don't buy from someone on the street, and don't expect legal change to mean social change"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You climb into a minibus in Roseau with eight people already aboard. What comes first?",
+      "options": [
+        "Hand the driver your fare and sit down",
+        "'Good morning' to the whole bus before you take a seat",
+        "Ask the driver whether he passes your stop",
+        "A nod to whoever catches your eye"
+      ],
+      "answer": 1,
+      "explain": "You greet rooms and vehicles here, not individuals. Boarding in silence is the single most reliably noticed visitor misstep on the island.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "A guide offers to find you 'mountain chicken' for dinner as a local speciality. What's the right answer?",
+      "options": [
+        "Yes — it's the national dish and you should try it",
+        "Yes, but only if it's farmed rather than wild",
+        "No thanks — the crapaud is critically endangered and hunting it is banned",
+        "Ask for it at the market in Roseau instead"
+      ],
+      "answer": 2,
+      "explain": "Disease and hunting collapsed the crapaud population and taking them is prohibited. Order goat water, callaloo soup or river crayfish instead.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "A neighbour you met yesterday presses a full bag of mangoes into your hands. What do you do?",
+      "options": [
+        "Insist on paying her something for them",
+        "Take one and hand the rest back",
+        "Politely decline; you can't carry them",
+        "Take them, thank her properly, and find something to give back later"
+      ],
+      "answer": 3,
+      "explain": "Giving from the garden is how relationships are built here, and refusing reads as refusing the person. Paying on the spot turns a gift into a transaction.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "An older man in Portsmouth mentions that his house was different 'before Maria'. How do you respond?",
+      "options": [
+        "Let him lead, listen, and follow wherever he takes it",
+        "Ask him to describe the night of the storm in detail",
+        "Compare it to a hurricane you sat out somewhere else",
+        "Change the subject quickly to spare him"
+      ],
+      "answer": 0,
+      "explain": "Maria in 2017 destroyed most of the island's buildings and is still the reference point for time here. Listening on his terms is respect; interrogating him for the story isn't.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You've packed camouflage-print shorts for hiking in Dominica. What's the problem?",
+      "options": [
+        "Nothing — the ban only covers military-issue uniforms",
+        "You'd need to declare them on arrival",
+        "Camouflage is reserved for military and police; civilians can be fined and items seized",
+        "It's only an issue on the cruise pier, not inland"
+      ],
+      "answer": 2,
+      "explain": "Camouflage clothing and accessories are restricted to the military and police in Dominica, and the rule covers bags and children's clothes as well as adult wear.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You want to close a piece of business in Roseau in the last week of October. What should you know?",
+      "options": [
+        "It's the quietest week of the year — perfect timing",
+        "Only the banks close; ministries work normally",
+        "Hurricane season ends then, so everyone is back at their desk",
+        "It's Creole season — the music festival, Jounen Kwéyòl and Independence week"
+      ],
+      "answer": 3,
+      "explain": "Late October into early November is the World Creole Music Festival, Creole Day and the run-up to Independence on 3 November. Nothing gets decided that week.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You've hired a car at Douglas–Charles Airport using your home driving licence. What else do you need?",
+      "options": [
+        "A visitor's driving permit, bought locally before you drive",
+        "Nothing — your national licence is valid for 90 days",
+        "An International Driving Permit obtained before you travelled",
+        "A letter from the rental company confirming insurance"
+      ],
+      "answer": 0,
+      "explain": "Dominica requires visitors to buy a local driving permit in addition to their own licence, sold at the airports, the ferry terminal and the Traffic Department.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "You fancy hiking to the Boiling Lake tomorrow. What does the trip actually involve?",
+      "options": [
+        "A signposted two-hour loop you can do alone before lunch",
+        "A short walk from the road, no pass or guide needed",
+        "A site pass, a licensed guide, and six to eight hours through the Valley of Desolation",
+        "A permit from the tourist board applied for a week in advance"
+      ],
+      "answer": 2,
+      "explain": "The Boiling Lake is a full-day round trip across volcanic terrain, a licensed guide is required rather than recommended, and national park sites need a site pass.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You're visiting the Kalinago Territory on the east coast. What's the right approach?",
+      "options": [
+        "Drive through slowly and photograph from the car",
+        "Refer to the community as Caribs, as older guidebooks do",
+        "Photograph the craftwork and pay for it at a shop in Roseau",
+        "Go with a local guide, say Kalinago, and ask before photographing anyone"
+      ],
+      "answer": 3,
+      "explain": "This is a living community with its own elected Chief, not an attraction. The name Carib was imposed by Europeans and the Territory formally adopted Kalinago in 2015.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "Someone at a beach bar offers to sell you a small amount of cannabis. Where does the law stand?",
+      "options": [
+        "Fully legal since 2020 — buy away",
+        "Possession of a very small amount is decriminalised, but selling remains a serious offence",
+        "Completely illegal with a mandatory prison sentence for any amount",
+        "Legal only for members of the Rastafarian community"
+      ],
+      "answer": 1,
+      "explain": "Dominica decriminalised possession of small quantities in 2020, turning it into a fine rather than a criminal record. Supply, trafficking and importation still carry prison time.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Bonjou",
+      "roman": "Bonjou",
+      "english": "Good morning",
+      "context": "Kwéyòl greeting before midday; switch to 'Bonswè' after"
+    },
+    {
+      "native": "Sa ka fèt?",
+      "roman": "Sa ka fet",
+      "english": "What's happening? / How's it going?",
+      "context": "The everyday Kwéyòl greeting; answer 'Sa ka maché' — it's going"
+    },
+    {
+      "native": "Mèsi",
+      "roman": "Mesi",
+      "english": "Thank you",
+      "context": "'Mèsi anpil' is thank you very much, and always lands well"
+    },
+    {
+      "native": "Souplé",
+      "roman": "Souple",
+      "english": "Please",
+      "context": "Tacked on to any request in a shop, a bus or a rum shop"
+    },
+    {
+      "native": "Padon",
+      "roman": "Padon",
+      "english": "Excuse me / sorry",
+      "context": "For squeezing past on a packed bus or apologising for a bump"
+    },
+    {
+      "native": "Orevwa",
+      "roman": "Orevwa",
+      "english": "Goodbye",
+      "context": "Said to the room on your way out, same as the greeting"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Say good morning to the whole bus before you sit down",
+    "It's dom-i-NEE-ka, and it isn't the Dominican Republic",
+    "Leave camouflage at home — it's illegal for civilians here",
+    "Buy a visitor's driving permit before you get behind the wheel",
+    "Say Kalinago, not Carib, and ask before photographing anyone",
+    "Site pass for the falls, licensed guide for the Boiling Lake"
+  ],
+  "taboos": [
+    {
+      "title": "Confusing Dominica with the Dominican Republic",
+      "why": "Different island, different language, different currency, a thousand kilometres apart — and people really do book the wrong flight. Talking about Punta Cana resorts to a Dominican here earns a very flat look."
+    },
+    {
+      "title": "Calling Kalinago people 'Caribs'",
+      "why": "The name came from Europeans, along with the cannibal libel bundled into it, and the community formally adopted Kalinago when the Territory was renamed in 2015. Using the old word signals you haven't listened to anyone who lives there."
+    },
+    {
+      "title": "Taking anything out of the national parks",
+      "why": "Orchids, coral, sand and wildlife are protected, and the Sisserou parrot on the national flag is down to a few hundred birds. Wildlife and park offences carry real fines, and locals will report you long before a warden notices."
+    },
+    {
+      "title": "Photographing wrecked houses",
+      "why": "Roofs still missing since Maria in 2017 belong to families who rebuilt what they could with their own hands. Framing someone's damaged home as content is remembered in a country where everyone knows whose house it is."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Sucking the teeth (a 'chups' or 'steups')",
+      "meaning": "A sharp suck of air through the teeth signals contempt, irritation or dismissal. You'll hear it constantly in passing; aiming one at a person is a deliberate insult.",
+      "warning": true
+    },
+    {
+      "gesture": "Jabbing a finger at someone",
+      "meaning": "Pointing directly at a person reads as confrontational. Directions here come with an open hand, a lift of the chin or a purse of the lips instead.",
+      "warning": true
+    },
+    {
+      "gesture": "A short beep of the horn",
+      "meaning": "On these hairpin roads a beep is a greeting, a thank-you or a warning that a car is coming round a blind bend. It is almost never a complaint, so don't take it as one.",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Dominica is usually cited as the only national flag in the world to use the colour purple, in the plumage of the Sisserou parrot at its centre.",
+    "Islanders will tell you the country has 365 rivers, one for every day of the year, and after a week of rain you will not feel like arguing.",
+    "In 2023 Dominica created the world's first sperm whale reserve — several hundred square kilometres of protected water for the whales that live off its west coast all year round.",
+    "Nine potentially active volcanoes sit on an island 29 miles long, and the Boiling Lake at its centre is the second-largest hot spring on earth."
+  ],
+  "tipping": {
+    "summary": "A 10% service charge is often already on the bill — check the bottom before you add more",
+    "restaurant": "10% only if no service charge is printed",
+    "taxi": "Round up; agree the fare before you set off",
+    "hotel": "EC$5 a bag; a little for housekeeping",
+    "cafeBar": "Not expected — small change is plenty"
+  },
+  "bestPhrase": "Sa ka fèt? (what's happening?) — the Kwéyòl greeting that gets you an instant grin, answered with 'Sa ka maché'"
+}

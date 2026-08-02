@@ -1,0 +1,70 @@
+{
+  "code": "azerbaijani",
+  "language": "Azerbaijani",
+  "pronunciationTips": [
+    "ə is the vowel in 'cat' and it is everywhere. Təşəkkür sounds like 'ta-shak-KUR'.",
+    "q is a hard g at the start of a word. x is the throaty kh of Scottish 'loch'. ğ has no sound of its own, it just stretches the vowel before it.",
+    "Dotless ı is the 'uh' in 'sofa'. Dotted i is 'ee'. They are two separate letters, even as capitals I and İ.",
+    "c is j as in 'jam', ç is ch, ş is sh. Stress usually lands on the final syllable."
+  ],
+  "note": "Sağ olun does double duty as goodbye and as thanks. The -ın or -in verb ending is the polite form to use with strangers.",
+  "words": [
+    { "native": "Salam", "roman": "sa-LAM", "english": "hello", "category": "greetings" },
+    { "native": "Sağ olun", "roman": "SAAH o-LOON", "english": "goodbye", "category": "greetings" },
+    { "native": "Zəhmət olmasa", "roman": "zah-MAT ol-ma-SA", "english": "please", "category": "greetings" },
+    { "native": "Təşəkkür edirəm", "roman": "ta-shak-KUR e-dee-RAM", "english": "thank you", "category": "greetings" },
+    { "native": "Bağışlayın", "roman": "ba-uhsh-la-YUHN", "english": "sorry, excuse me", "category": "greetings" },
+    { "native": "Bəli", "roman": "ba-LEE", "english": "yes", "category": "greetings" },
+    { "native": "Xeyr", "roman": "KHAYR", "english": "no", "category": "greetings" },
+
+    { "native": "Su", "roman": "soo", "english": "water", "category": "survival" },
+    { "native": "Yemək", "roman": "ye-MAK", "english": "food", "category": "survival" },
+    { "native": "Tualet", "roman": "too-a-LET", "english": "toilet", "category": "survival" },
+    { "native": "Kömək edin!", "roman": "ko-MAK e-DEEN", "english": "help", "category": "survival" },
+    { "native": "Başa düşmürəm", "roman": "ba-SHA dush-mu-RAM", "english": "I don't understand", "category": "survival" },
+    { "native": "İngiliscə danışırsınız?", "roman": "een-gee-LEES-ja da-nuh-shuhr-suh-NUHZ", "english": "do you speak English", "category": "survival" },
+    { "native": "Bu neçəyədir?", "roman": "boo ne-cha-ya-DEER", "english": "how much is this", "category": "survival" },
+    { "native": "Haradadır?", "roman": "ha-ra-da-DUHR", "english": "where is it", "category": "survival" },
+
+    { "native": "Bir", "roman": "beer", "english": "one", "category": "numbers" },
+    { "native": "İki", "roman": "ee-KEE", "english": "two", "category": "numbers" },
+    { "native": "Üç", "roman": "ooch, lips rounded", "english": "three", "category": "numbers" },
+    { "native": "Dörd", "roman": "dord", "english": "four", "category": "numbers" },
+    { "native": "Beş", "roman": "besh", "english": "five", "category": "numbers" },
+    { "native": "Altı", "roman": "al-TUH", "english": "six", "category": "numbers" },
+    { "native": "Yeddi", "roman": "yed-DEE", "english": "seven", "category": "numbers" },
+    { "native": "Səkkiz", "roman": "sak-KEEZ", "english": "eight", "category": "numbers" },
+    { "native": "Doqquz", "roman": "dog-GOOZ", "english": "nine", "category": "numbers" },
+    { "native": "On", "roman": "on", "english": "ten", "category": "numbers" },
+
+    { "native": "Sol", "roman": "sol", "english": "left", "category": "directions" },
+    { "native": "Sağ", "roman": "saah", "english": "right", "category": "directions" },
+    { "native": "Düz", "roman": "dooz, lips rounded", "english": "straight on", "category": "directions" },
+    { "native": "Burada", "roman": "boo-ra-DA", "english": "here", "category": "directions" },
+    { "native": "Avtovağzal", "roman": "av-to-vaah-ZAL", "english": "bus station", "category": "directions" },
+    { "native": "Hava limanı", "roman": "ha-VA lee-ma-NUH", "english": "airport", "category": "directions" },
+
+    { "native": "Hesab", "roman": "he-SAB", "english": "bill", "category": "food" },
+    { "native": "Menyu", "roman": "men-YOO", "english": "menu", "category": "food" },
+    { "native": "Vegetarian", "roman": "ve-ge-ta-ree-AN", "english": "vegetarian", "category": "food" },
+    { "native": "Ətsiz", "roman": "at-SEEZ", "english": "without meat", "category": "food" },
+    { "native": "Dadlı", "roman": "dad-LUH", "english": "delicious", "category": "food" },
+    { "native": "Çay", "roman": "chai", "english": "tea", "category": "food" },
+    { "native": "Allergiya", "roman": "al-ler-GEE-ya", "english": "allergy", "category": "food" },
+
+    { "native": "Pul", "roman": "pool", "english": "money", "category": "shopping" },
+    { "native": "Nağd", "roman": "naahd", "english": "cash", "category": "shopping" },
+    { "native": "Kart", "roman": "kart", "english": "card", "category": "shopping" },
+    { "native": "Baha", "roman": "ba-HA", "english": "expensive", "category": "shopping" },
+    { "native": "Çek", "roman": "chek", "english": "receipt", "category": "shopping" },
+
+    { "native": "Bu gün", "roman": "boo GUN", "english": "today", "category": "time" },
+    { "native": "Sabah", "roman": "sa-BAH", "english": "tomorrow", "category": "time" },
+    { "native": "İndi", "roman": "een-DEE", "english": "now", "category": "time" },
+    { "native": "Saat neçədir?", "roman": "sa-AT ne-cha-DEER", "english": "what time is it", "category": "time" },
+
+    { "native": "Polis", "roman": "po-LEES", "english": "police", "category": "emergency" },
+    { "native": "Həkim", "roman": "ha-KEEM", "english": "doctor", "category": "emergency" },
+    { "native": "Mən azmışam", "roman": "man az-muh-SHAM", "english": "I'm lost", "category": "emergency" }
+  ]
+}

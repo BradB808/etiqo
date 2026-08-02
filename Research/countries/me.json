@@ -1,0 +1,464 @@
+{
+  "id": "me",
+  "tagline": "Coffee slowly, opinions strongly, honour above all",
+  "overview": "Montenegro is a country of roughly 620,000 people where everyone seems to be related to everyone else, and where the mountains and the coast behave like two different nations sharing one passport. Manners are warm, loud and completely unhurried — 'polako' (slowly) is both a word and a philosophy. Hospitality is treated as a point of personal honour, so expect to be over-fed, over-toasted, and asked your opinion on things you have none about.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 2,
+    "directness": 4,
+    "personalSpace": 2,
+    "hierarchy": 3,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "Dobar dan",
+    "roman": "Dobar dan",
+    "english": "Good day",
+    "note": "A firm handshake with steady eye contact; friends add two or three kisses on alternate cheeks, often with a hand gripping your shoulder."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Montenegrins greet properly and at length — handshake, eye contact, and a real question about your family. 'Dobar dan' carries you from morning until dark, while 'Zdravo' and 'Ćao' are what friends actually use.",
+      "rules": [
+        {
+          "title": "Shake every hand in the room",
+          "body": "On arriving and on leaving you shake hands with everyone present, including the teenagers and the grandfather in the corner. Grip firmly, hold eye contact, and don't rush it. Close friends and most women swap the handshake for two or three cheek kisses, so let them set the pace.",
+          "severity": "important",
+          "do": "Work round the room shaking hands and repeating 'Dobar dan'",
+          "dont": "Don't wave a general hello at the group and sit down"
+        },
+        {
+          "title": "'Kako si?' expects a real answer",
+          "body": "The greeting runs straight into small talk: how you are, how your family is, where you're from, what you make of the country. Health and family come first and a brisk 'fine, thanks' followed by business feels cold. Football, food and the state of the roads are all safe follow-ups.",
+          "severity": "good-to-know",
+          "do": "Ask after their family and expect the conversation to take ten minutes",
+          "dont": "Don't treat the greeting as a formality to get past"
+        },
+        {
+          "title": "Use 'Vi' until you're invited to 'ti'",
+          "body": "With anyone older, in uniform or behind a desk, use the formal 'Vi' and 'gospodine' or 'gospođo' with the surname. Younger Montenegrins drop into first names within minutes, but the offer should come from them. Being over-familiar with an older person is the one thing that genuinely grates.",
+          "severity": "important",
+          "do": "Open with 'Vi', and switch to 'ti' the moment they suggest it",
+          "dont": "Don't first-name an older Montenegrin or an official straight away"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "The kitchen splits at the mountains: njeguški pršut, kajmak, lamb and sheep's cheese inland, grilled fish and olive oil on the coast. Meals are long, portions are frankly hostile, and the coffee afterwards is not optional.",
+      "rules": [
+        {
+          "title": "Rakija opens, coffee closes",
+          "body": "Homemade loza or plum rakija appears before the food, poured from a bottle with no label by a host who made it himself. Touch glasses, say 'Živjeli', and meet each person's eyes as you do. The meal then ends with a tiny strong coffee you're expected to sit over for another hour.",
+          "severity": "important",
+          "do": "Toast with 'Živjeli' and meet each person's eyes as the glasses touch",
+          "dont": "Don't drink your rakija before the host has made the toast"
+        },
+        {
+          "title": "Order lamb 'ispod sača' in the morning",
+          "body": "Meat and potatoes cooked under a metal bell buried in embers takes three to four hours, so mountain konobas want your order hours ahead. It is the dish worth planning a day around, alongside kajmak and pršut from the Njeguši villages on the road above Kotor.",
+          "severity": "good-to-know",
+          "do": "Phone the konoba in the morning to order ispod sača for the evening",
+          "dont": "Don't turn up at eight expecting it to be waiting for you"
+        },
+        {
+          "title": "One bill, and the fight for it is theatre",
+          "body": "Splitting a bill item by item is close to unheard of — whoever did the inviting pays, and the argument about it is part of the evening. Put up a genuine fight, lose gracefully, and invite them next time. The waiter brings a single bill and waits to see who wins.",
+          "severity": "important",
+          "do": "Offer firmly to pay, then let your host win and reciprocate next time",
+          "dont": "Don't get a calculator out and start dividing the total"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "A guest in a Montenegrin house is a matter of family honour, which in practice means the fridge gets emptied in your direction. Shoes come off at the door, always, coast or mountains.",
+      "rules": [
+        {
+          "title": "Shoes off, slippers on",
+          "body": "Shoes come off inside the front door of every home in the country and a pair of papuče appears within seconds. Floors are kept immaculate and nobody will ask you twice — they will simply be standing there holding the slippers until you take them.",
+          "severity": "important",
+          "do": "Slip your shoes off at the door and wear the slippers handed to you",
+          "dont": "Don't insist your shoes are clean and walk through the house"
+        },
+        {
+          "title": "Bring coffee, sweets or odd flowers",
+          "body": "Good coffee, chocolate, wine or something for the children all land well, and a bottle of spirits from your own country is a triumph. If you bring flowers make it an odd number — even-numbered bouquets are what you take to a grave, right across the Balkans.",
+          "severity": "good-to-know",
+          "do": "Take sweets or coffee, and count any bouquet into an odd number",
+          "dont": "Don't hand over an even number of flowers"
+        },
+        {
+          "title": "Slava is the family's own saint's day",
+          "body": "Most Orthodox households keep a krsna slava, an annual feast for the family's patron saint, and the door stays open all day. Guests arrive without a formal invitation, take a spoonful of the boiled sweetened wheat (žito) offered at the door, and bring wine or flowers. If you're asked, go.",
+          "severity": "good-to-know",
+          "do": "Accept the spoonful of žito, bring wine, and stay at least an hour",
+          "dont": "Don't decline the žito — that one spoonful is the whole ritual"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Montenegrins are blunt, loud and very funny, and they get to the joke about their own pride and laziness before you do. Sarcasm is a form of affection; hedging just makes people suspicious.",
+      "rules": [
+        {
+          "title": "Blunt is not rude here",
+          "body": "Opinions arrive with no cushioning at all — about your job, your car, your weight, your country's politics. It isn't hostility, it's simply how conversation works, and the same directness means a compliment is meant literally. Answer in kind and you'll be taken seriously.",
+          "severity": "good-to-know",
+          "do": "Give a straight opinion and take theirs without flinching",
+          "dont": "Don't answer a blunt question with vague diplomatic politeness"
+        },
+        {
+          "title": "The lazy-Montenegrin joke is theirs",
+          "body": "The mock 'Montenegrin commandments' — man is born tired and lives to rest — are a beloved piece of national self-mockery you'll hear within a day of arriving. Laugh, quote them back, enjoy it. The identical line delivered as an outsider's observation lands very differently.",
+          "severity": "good-to-know",
+          "do": "Laugh along whenever a Montenegrin makes the joke first",
+          "dont": "Don't tell Montenegrins they're lazy as though you'd spotted it"
+        },
+        {
+          "title": "Identity is a live wire — just listen",
+          "body": "Whether Montenegrins are a nation distinct from Serbs, whether the language is Montenegrin or Serbian, and which Orthodox church is the legitimate one all split families and swing elections. People will state their view forcefully. Asking questions and taking no side is the entire correct response.",
+          "severity": "essential",
+          "do": "Ask questions, stay neutral, and steer back to food or football",
+          "dont": "Don't offer a verdict on Montenegrin versus Serb identity"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "The coast dresses up — Budva after dark is essentially a catwalk — and the monasteries dress down. In between, ordinary smart-casual European clothing is exactly right.",
+      "rules": [
+        {
+          "title": "Monasteries: knees, shoulders, a wrap",
+          "body": "At Ostrog, Cetinje and Morača men need long trousers and women a skirt or dress below the knee with shoulders covered; wrap skirts usually hang by the entrance for the unprepared. Many women cover their hair inside the church too. Photography of frescoes is often forbidden, so look for the sign before you lift the phone.",
+          "severity": "important",
+          "do": "Keep a scarf and a wrap in the car for monastery stops",
+          "dont": "Don't arrive at Ostrog in shorts and a vest top"
+        },
+        {
+          "title": "Swimwear stays at the water",
+          "body": "Kotor and Budva post signs asking visitors not to walk through the old towns in swimwear, and the municipalities can fine you for ignoring them. Pull on a shirt and shorts for the short walk from the beach into town, and don't go bare-chested anywhere with cobblestones.",
+          "severity": "important",
+          "do": "Cover up before you leave the beach for the old town",
+          "dont": "Don't walk through Kotor's walls in a bikini or shirtless"
+        },
+        {
+          "title": "Evenings are for dressing up",
+          "body": "The evening walk along the promenade in Herceg Novi, Budva or Tivat is a social performance and people dress for it. You need nothing designer, but hiking boots and a technical fleece at a waterfront restaurant will feel conspicuously wrong. One good outfit is enough.",
+          "severity": "good-to-know",
+          "do": "Pack one smart outfit for evenings on the coast",
+          "dont": "Don't turn up to a seafront dinner in full trekking gear"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "This is a country of 620,000 people where a reputation crosses Podgorica in an afternoon. Business gets done between people who already know each other, and the coffee always comes before the agenda.",
+      "rules": [
+        {
+          "title": "'Polako' governs the clock",
+          "body": "Arrive on time yourself, then expect things to start fifteen or twenty minutes late and open with coffee and personal questions. Driving straight to the agenda reads as cold. The real decision is often made afterwards, over a second coffee or a rakija that isn't on any schedule.",
+          "severity": "important",
+          "do": "Be punctual, then let the first twenty minutes be coffee and talk",
+          "dont": "Don't open your laptop before the coffee has arrived"
+        },
+        {
+          "title": "Who introduced you is your CV",
+          "body": "Veze — connections — count for more than credentials in a market this small, and a word from someone trusted opens doors that no cold email ever will. It cuts both ways: one bad falling-out is common knowledge by the weekend, in all three of the towns that matter.",
+          "severity": "important",
+          "do": "Get introduced by a local contact before approaching anyone senior",
+          "dont": "Don't burn a bridge here — everybody knows everybody"
+        },
+        {
+          "title": "The whole country moves to the coast",
+          "body": "From late June to early September the working world thins out, half of Podgorica is in Budva or Bar, and anything needing a signature drifts. Orthodox Christmas on 7 January and the New Year holidays do the same in winter. Spring and autumn are when serious business happens.",
+          "severity": "good-to-know",
+          "do": "Schedule anything important for May, June, September or October",
+          "dont": "Don't expect paperwork to move in August or early January"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Montenegro uses the euro without being in the eurozone, runs on cash the moment you leave a hotel, and offers some of the most demanding driving in Europe on a road built for donkeys.",
+      "rules": [
+        {
+          "title": "Drive the bay road defensively",
+          "body": "The Bay of Kotor road is narrow, blind and full of tour buses, and the Kamenari–Lepetane ferry cuts an hour of it out. Overtaking on blind bends is a local speciality you should not join in with, speed traps are frequent, and the drink-drive limit is low enough to treat as zero.",
+          "severity": "essential",
+          "do": "Take the Kamenari ferry across the bay and drive below the local pace",
+          "dont": "Don't drink anything before driving, and don't copy local overtaking"
+        },
+        {
+          "title": "Cash in euros, in small notes",
+          "body": "Montenegro adopted the euro unilaterally and never joined the eurozone, so the prices look familiar but the banking doesn't. Cards work in hotels and coastal restaurants and fail in mountain konobas, bakeries, markets and buses. Nobody can break a fifty at nine in the morning.",
+          "severity": "good-to-know",
+          "do": "Carry small euro notes and coins for konobas, markets and buses",
+          "dont": "Don't assume a mountain village has an ATM or a card machine"
+        },
+        {
+          "title": "Beaches are concessions, not commons",
+          "body": "Most usable coastline is leased to a bar or hotel that rents sunbeds by the day, and the free public stretches are marked and crowded. Sveti Stefan island is a private resort, which is why the famous photograph is always taken from the road above. National parks like Durmitor charge entry too.",
+          "severity": "good-to-know",
+          "do": "Ask the price of a sunbed and umbrella before you sit down",
+          "dont": "Don't stroll onto Sveti Stefan island expecting public access"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Serbian Orthodoxy shapes most of the calendar, with Catholic communities around Kotor and Muslim communities in the north-east and around Ulcinj. The real taboos in Montenegro are political rather than religious.",
+      "rules": [
+        {
+          "title": "Ostrog is a pilgrimage, not a viewpoint",
+          "body": "The monastery built into a vertical cliff draws Orthodox, Catholic and Muslim pilgrims, some of whom walk the final stretch barefoot. Dress covered, queue quietly for the upper cave chapel, leave the camera down inside it, and step aside for people who came to pray rather than to look.",
+          "severity": "important",
+          "do": "Go early, dress covered, and stay silent in the upper cave chapel",
+          "dont": "Don't photograph pilgrims or the relics inside the chapel"
+        },
+        {
+          "title": "Church politics decide elections here",
+          "body": "The dispute between the Serbian Orthodox Church and the unrecognised Montenegrin Orthodox Church put hundreds of thousands of people into the streets in the 2020 litije processions and helped bring down a government. Whichever side your host is on, you are not qualified to arbitrate.",
+          "severity": "essential",
+          "do": "Let people explain their position and keep yours to yourself",
+          "dont": "Don't tell a Montenegrin which church their monastery belongs to"
+        },
+        {
+          "title": "Njegoš is not up for debate",
+          "body": "Petar II Petrović-Njegoš — prince-bishop, poet, and the face on half the country's walls — is close to sacred, and his mausoleum on Lovćen is a national shrine reached by a long stairway cut through the mountain. The code he stands for, čojstvo i junaštvo (humanity and bravery), is still quoted seriously.",
+          "severity": "good-to-know",
+          "do": "Climb to the Lovćen mausoleum and treat it as a national shrine",
+          "dont": "Don't make jokes about Njegoš or about Montenegrin honour"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a Montenegrin family's living room where six people are sitting. What do you do first?",
+      "options": [
+        "Wave and say 'Ćao' to the room",
+        "Wait to be introduced by your host",
+        "Shake every person's hand, including the teenagers",
+        "Kiss everyone on both cheeks"
+      ],
+      "answer": 2,
+      "explain": "Individual handshakes on arrival and again on leaving are standard, right down to the youngest present. Cheek kisses come later, and only once someone offers them.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "Your host pours rakija and raises his glass. What's the correct move?",
+      "options": [
+        "Touch glasses, say 'Živjeli', and hold his eye as you drink",
+        "Drink immediately so he knows you appreciate it",
+        "Politely wait until the food arrives before drinking",
+        "Say 'Nazdravlje' and knock it back in one"
+      ],
+      "answer": 0,
+      "explain": "'Živjeli' with direct eye contact as the glasses meet is the ritual. Drinking before the toast, or looking away during it, both read as careless.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "Dinner ends and the single bill arrives at a table you were invited to. What happens?",
+      "options": [
+        "Everyone works out what they owe and pays their share",
+        "You quietly pay the whole thing before anyone notices",
+        "You put in cash and leave the rest to your host",
+        "You argue hard to pay, then let your host win"
+      ],
+      "answer": 3,
+      "explain": "The host pays and the fight over it is part of the meal. Genuine resistance then graceful defeat is correct — and you invite them next time.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You're invited to a family's slava. What do you take, and what happens at the door?",
+      "options": [
+        "Nothing — it's a religious rite you shouldn't bring gifts to",
+        "Wine or flowers, and you take a spoonful of žito at the door",
+        "An even-numbered bouquet, presented to the eldest woman",
+        "Chocolates, and you wait to be seated before eating anything"
+      ],
+      "answer": 1,
+      "explain": "A slava is the family's patron saint's day, the house stays open, and the spoonful of sweetened boiled wheat is the ritual welcome. Refusing it is the one real misstep.",
+      "difficulty": 3,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "A Montenegrin jokes that his countrymen are the laziest people in Europe. What's the right reply?",
+      "options": [
+        "Agree enthusiastically and add your own examples",
+        "Politely disagree and praise the country's work ethic",
+        "Laugh with him — it's a well-worn national joke",
+        "Change the subject to avoid embarrassing him"
+      ],
+      "answer": 2,
+      "explain": "The mock 'Montenegrin commandments' are affectionate self-mockery. Enjoying the joke is fine; supplying your own foreign verdict on it is not.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You're driving up to Ostrog Monastery on a hot day in shorts. What do you need?",
+      "options": [
+        "Nothing — Ostrog is used to tourists arriving as they are",
+        "Long trousers or a wrap skirt, and covered shoulders",
+        "A ticket bought in advance from Nikšić",
+        "Only to remove your shoes at the cave chapel"
+      ],
+      "answer": 1,
+      "explain": "Ostrog is a working pilgrimage site. Knees and shoulders must be covered; wraps hang by the door for people who arrive unprepared, but bring your own.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your Podgorica meeting starts twenty minutes late and opens with coffee and family questions. What does it mean?",
+      "options": [
+        "They're stalling because the deal is in trouble",
+        "You've been given a junior contact, not a decision-maker",
+        "They expect you to reschedule for a serious session",
+        "Nothing unusual — the relationship gets built before the business"
+      ],
+      "answer": 3,
+      "explain": "'Polako' applies to meetings too. The coffee and personal talk are the meeting's foundation, and the real decision often follows over a second cup.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You're paying for lunch at a konoba in a Durmitor village. What should be in your pocket?",
+      "options": [
+        "Small euro notes and coins",
+        "A card — Montenegro is almost cashless now",
+        "Serbian dinars, still widely used inland",
+        "Croatian kuna, accepted along the whole coast"
+      ],
+      "answer": 0,
+      "explain": "Montenegro uses the euro unilaterally, but card machines thin out fast outside hotels and coastal restaurants, and nobody can change a fifty first thing.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "At dinner someone asks whether you think Montenegrins are really a separate nation from Serbs. What do you say?",
+      "options": [
+        "Give your honest analysis — they asked for it",
+        "Say the two are obviously the same people",
+        "Say the two are obviously different peoples",
+        "Ask what they think, listen, and don't rule on it"
+      ],
+      "answer": 3,
+      "explain": "Identity and the church question divide families and decide elections here. Curiosity is welcome; a foreigner's verdict is not.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "You've just swum at Budva's town beach and want to walk into the old town for lunch. What do you do?",
+      "options": [
+        "Throw on a shirt and shorts before you leave the sand",
+        "Walk in as you are — it's a beach town",
+        "Go bare-chested but change before you enter a restaurant",
+        "Wrap a towel around your waist for the walk"
+      ],
+      "answer": 0,
+      "explain": "Kotor and Budva both post notices against walking through the old towns in swimwear, and the municipalities can issue fines for it.",
+      "difficulty": 2,
+      "category": "publicLife"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Dobar dan",
+      "roman": "Dobar dan",
+      "english": "Good day",
+      "context": "Your default greeting from mid-morning until dark"
+    },
+    {
+      "native": "Hvala lijepo",
+      "roman": "Hvala lijepo",
+      "english": "Thank you kindly",
+      "context": "Warmer than plain 'hvala' and worth the extra word"
+    },
+    {
+      "native": "Molim",
+      "roman": "Molim",
+      "english": "Please / you're welcome / pardon?",
+      "context": "Triple-duty word, including asking someone to repeat themselves"
+    },
+    {
+      "native": "Izvinite",
+      "roman": "Izvinite",
+      "english": "Excuse me / I'm sorry",
+      "context": "For squeezing past, getting attention, or a real apology"
+    },
+    {
+      "native": "Doviđenja",
+      "roman": "Dovidjenja",
+      "english": "Goodbye",
+      "context": "The polite farewell; friends just say 'ćao'"
+    },
+    {
+      "native": "Živjeli!",
+      "roman": "Zivjeli!",
+      "english": "Cheers! (literally 'may we live')",
+      "context": "Said with eye contact as the rakija glasses touch"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Shake every hand in the room, arriving and leaving",
+    "Shoes off inside the front door of any home",
+    "Toast with 'Živjeli' and hold eye contact",
+    "Carry small euro notes — cards die outside the coast",
+    "Cover knees and shoulders for Ostrog and any monastery",
+    "Indoor smoking is banned but widely ignored — ask for a terrace table"
+  ],
+  "taboos": [
+    {
+      "title": "Refereeing the Orthodox church dispute",
+      "why": "The split between the Serbian and Montenegrin Orthodox churches drove the 2020 processions and helped topple a government. Taking a side in someone's living room will end the evening."
+    },
+    {
+      "title": "Even-numbered bouquets",
+      "why": "Even numbers of flowers are for graves and funerals across the Balkans. Handing your host a dozen roses reads as an accidental death notice."
+    },
+    {
+      "title": "Calling Montenegro 'basically Serbia'",
+      "why": "Independence in 2006 was won by a 55.5% referendum and the question still divides households. Whatever your view of the history, saying this out loud picks a fight."
+    },
+    {
+      "title": "Haggling in a family konoba",
+      "why": "Prices in restaurants and shops are fixed and bargaining over food you've been served insults the household that cooked it. Markets for produce are the only place to negotiate."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Head tilted back with a soft 'tsk'",
+      "meaning": "This is 'no', not disapproval or irritation. Miss it and you'll cheerfully keep pushing something that has already been declined.",
+      "warning": false
+    },
+    {
+      "gesture": "Three raised fingers",
+      "meaning": "The three-finger salute is a Serb nationalist gesture and reads as a political statement here. Order three coffees with your whole hand instead.",
+      "warning": true
+    },
+    {
+      "gesture": "Cheek kisses on greeting",
+      "meaning": "Two or three light kisses between friends and family, three being common in Orthodox households — let the other person start and count.",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Montenegro uses the euro but has never been in the eurozone — it adopted the Deutschmark in 1999 and simply carried on when Germany switched.",
+    "Montenegrins are among the tallest people on earth, which becomes obvious the moment you queue for a bus in Podgorica.",
+    "Cetinje, the old royal capital, is a town of about 14,000 that still has the buildings where Britain, Russia, France and Italy all kept embassies.",
+    "The joke 'Montenegrin commandments' begin with 'man is born tired and lives to rest' — and you'll hear them quoted with total pride."
+  ],
+  "tipping": {
+    "summary": "Round up, or leave about 10% when the service was good — appreciated, never demanded",
+    "restaurant": "10% for a full meal; round up for a snack",
+    "taxi": "Round up to the next euro",
+    "hotel": "1-2 EUR for a porter, a few euros for housekeeping",
+    "cafeBar": "Leave the coins from your change"
+  },
+  "bestPhrase": "Polako (slowly — the national instruction for driving, drinking, working and life)"
+}

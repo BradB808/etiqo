@@ -1,0 +1,688 @@
+{
+  "id": "pl",
+  "tagline": "Say dzień dobry to everyone, and never fake a smile",
+  "overview": "Poland is formal on the surface and unguarded underneath: strangers get Pan and Pani and a straight face, while friends get three kisses, a shot of chilled vodka and your entire life story. Manners here run on respect for age, a Catholic calendar that still shapes the practical week even for people who never go to Mass, and a history that is felt personally rather than studied. Get the greeting right, take your shoes off, and don't mistake warmth for informality.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 4,
+    "directness": 4,
+    "personalSpace": 3,
+    "hierarchy": 3,
+    "expressiveness": 2
+  },
+  "greeting": {
+    "native": "Dzień dobry",
+    "roman": "Dzień dobry",
+    "english": "Good day / hello",
+    "note": "A brief firm handshake with steady eye contact — and step fully through the doorway first, because Poles won't shake hands across a threshold."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Polish greetings are formal on the surface, and the words are non-negotiable even in a corner shop. Warmth arrives later, and when it does it arrives with three kisses and a bottle.",
+      "rules": [
+        {
+          "title": "Dzień dobry opens every door",
+          "body": "Say dzień dobry — good day — as you walk into a shop, a lift, a doctor's waiting room or a shared stairwell, and do widzenia on your way out. Skipping it is the single most common thing visitors get wrong, and Poles read the silence as rudeness rather than shyness. After dark, dobry wieczór takes over.",
+          "severity": "important",
+          "do": "Greet the room entering any shop, lift or waiting area, and say do widzenia leaving",
+          "dont": "Walk in and start talking without a greeting — it reads as rude, not efficient"
+        },
+        {
+          "title": "Pan and Pani until you're invited otherwise",
+          "body": "Polish has a formal register you can't dodge: Pan for a man, Pani for a woman, used with a surname or, in a softer middle gear, with a first name — Pani Anna. Jumping straight to someone's first name is presumptuous, and the switch to informal ty is offered by the older or more senior person, often over a drink. Professional titles double as address: pani doktor, panie profesorze.",
+          "severity": "important",
+          "do": "Use Pan or Pani with anyone older, senior or new until they offer first names",
+          "dont": "Assume a friendly email signature means you can drop the title in person"
+        },
+        {
+          "title": "Firm handshake, and never in a doorway",
+          "body": "Handshakes are brief and firm with real eye contact, and gloves come off first. The one superstition Poles genuinely act on is that you don't shake hands across a threshold — step fully inside or out, or someone will physically move you. Older men may still greet a woman with a slight bow and a hand-kiss; if it happens, let it happen.",
+          "severity": "good-to-know",
+          "do": "Step through the doorway before you offer your hand, and take your glove off",
+          "dont": "Shake hands over a threshold or through a car window — it counts as bad luck"
+        },
+        {
+          "title": "Three kisses, and only for friends",
+          "body": "Cheek kisses in Poland come in threes, alternating sides, and they are reserved for family and established friends. First meetings, including social ones, are handshakes. Wait for the other person to lean in, because nobody expects a foreigner to initiate.",
+          "severity": "good-to-know",
+          "do": "Let a Polish friend start the kisses, then go three, alternating cheeks",
+          "dont": "Offer cheek kisses at a first introduction — it lands as over-familiar"
+        },
+        {
+          "title": "Ask how to say the name, then use it",
+          "body": "Polish names shift shape: surnames take a feminine ending, so Mr Kowalski's wife is Pani Kowalska, and first names change when you address someone — Anna becomes Pani Anno. You are not expected to master the grammar, but asking a person to say their own name once and repeating it back buys you real goodwill.",
+          "severity": "good-to-know",
+          "do": "Ask 'Jak to się wymawia?' and repeat the name back once, properly",
+          "dont": "Anglicise a Polish name into something easier and use that all evening"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Polish hospitality is measured in how full you are when you leave. Soup starts things, vodka punctuates them, and the host will keep serving long after you thought you had finished.",
+      "rules": [
+        {
+          "title": "Smacznego, then wait for the host",
+          "body": "Nobody lifts a fork until the host does, and the table says smacznego — enjoy your meal — before the first bite, sometimes to strangers at the next table. Soup almost always comes first: rosół, żurek or barszcz, and it is a proper course rather than a warm-up you can wave away.",
+          "severity": "important",
+          "do": "Say smacznego to the table, and let the host take the first mouthful",
+          "dont": "Start eating the moment your plate lands, or push the soup aside"
+        },
+        {
+          "title": "Vodka is chilled, neat and shared",
+          "body": "Vodka comes out of the freezer in shot glasses and is drunk in one go after an eye-contact toast of na zdrowie, then chased with food — herring, pickles, dark bread. Nobody sips it and nobody asks for a mixer in company. If you're not drinking, say so early and warmly rather than nursing a full glass all night.",
+          "severity": "good-to-know",
+          "do": "Toast with na zdrowie, meet everyone's eyes, drink it down, then eat something",
+          "dont": "Sip a vodka slowly or ask for cola at a table of traditionalists"
+        },
+        {
+          "title": "Say no twice; they'll serve you anyway",
+          "body": "A Polish host reads one refusal as politeness and a second as modesty, so food keeps arriving until you are visibly defeated. The graceful exit is 'dziękuję, już nie mogę' — thank you, I can't any more — delivered with obvious pleasure at how good it was. Clearing your plate is the compliment; leaving half of it is a review.",
+          "severity": "important",
+          "do": "Finish what's on your plate and praise the specific dish by its name",
+          "dont": "Refuse once and expect that to settle it, or leave food you were served"
+        },
+        {
+          "title": "Dziękuję at the till means keep it",
+          "body": "Handing over money and saying dziękuję is understood as 'keep the change', which is how visitors accidentally leave a twenty percent tip in a taxi. If you want change back, either say nothing or state the amount you intend to pay as you hand over the note. Save the dziękuję for the moment the change is in your hand.",
+          "severity": "important",
+          "do": "Say the number you want to pay, or stay quiet until your change arrives",
+          "dont": "Say dziękuję while handing over cash unless you meant to tip the difference"
+        },
+        {
+          "title": "Milk bars run on a counter, not waiters",
+          "body": "A bar mleczny is a state-subsidised canteen left over from the communist era and still one of the cheapest good meals in Europe — pierogi, naleśniki, kotlet schabowy, soup. You queue, order at the window, pay first, carry your own tray and take the dishes back to the hatch afterwards. Nobody tips and nobody lingers.",
+          "severity": "good-to-know",
+          "do": "Order at the window, pay up front, and return your tray to the hatch",
+          "dont": "Sit down waiting for table service, or leave dirty plates behind you"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "A Polish home is a private place, and being asked into one is a real gesture rather than a casual pleasantry. Bring something, take your shoes off, and expect to be fed well past the point of reason.",
+      "rules": [
+        {
+          "title": "Shoes off, slippers on",
+          "body": "Effectively every Polish home is a shoes-off home, and there will be a pile by the door plus a basket of kapcie — guest slippers — waiting for you. Nobody will ask; they will simply watch what you do. In winter it matters twice over, because the pavements are salted and grey slush follows you inside.",
+          "severity": "important",
+          "do": "Take your shoes off inside the door and put on the slippers offered",
+          "dont": "Keep your shoes on because the host politely said it wasn't necessary"
+        },
+        {
+          "title": "Odd stems, and never chrysanthemums",
+          "body": "Flowers are the standard gift for a hostess, but the counting matters: odd numbers for the living, even numbers for graves. Chrysanthemums are what Poles carry to cemeteries on All Saints' Day, so a bunch of them at a dinner party is a small horror. Five or seven tulips, roses or gerberas is always right.",
+          "severity": "important",
+          "do": "Buy five, seven or nine stems and let the florist wrap them properly",
+          "dont": "Arrive with an even-numbered bouquet, chrysanthemums or funeral lilies"
+        },
+        {
+          "title": "Never turn up empty-handed",
+          "body": "A cake from a good cukiernia, a bottle of wine, decent chocolates or something from your own country all work, and anything for the children in the house earns disproportionate credit. Gifts are usually opened in front of you, so the wrapping counts. Keep it modest, because an extravagant present makes a Polish host uncomfortable rather than delighted.",
+          "severity": "important",
+          "do": "Bring cake, wine or chocolates, plus something small for any children",
+          "dont": "Give something so expensive that the host feels obliged to match it"
+        },
+        {
+          "title": "Name days can matter more than birthdays",
+          "body": "Every Polish calendar prints imieniny — name days — and for older generations they are the bigger occasion, marked with flowers, cake and colleagues drifting into the office. If a Polish friend's name day falls while you're there, a small bunch and 'wszystkiego najlepszego' is a disproportionately good move. Wishing anyone happy birthday early, though, is treated as bad luck.",
+          "severity": "good-to-know",
+          "do": "Check the name-day calendar and mark a colleague's imieniny with flowers",
+          "dont": "Send birthday wishes a day early to save yourself the trouble"
+        },
+        {
+          "title": "Wigilia has rules and an empty chair",
+          "body": "Christmas Eve dinner is the biggest meal of the Polish year: twelve meatless dishes, nothing served until the first star appears, and one extra place laid for an unexpected guest or an absent one. It opens with the opłatek, a thin wafer that everyone breaks with everyone else while exchanging wishes. If you're invited, arrive hungry and taste all twelve.",
+          "severity": "good-to-know",
+          "do": "Break the opłatek wafer with every person at the table and offer a wish",
+          "dont": "Sit in the spare place setting or start eating before the first star"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Poles are more direct than most of Europe and less demonstrative than almost all of it. Public faces are neutral, private ones are enormously warm, and complaining together is a form of intimacy.",
+      "rules": [
+        {
+          "title": "Nobody smiles at strangers here",
+          "body": "A neutral face in public is the Polish default, and an unexplained grin at a stranger reads as odd rather than friendly — the old line is that only fools smile for no reason. It isn't coldness: the same person who ignored you on the tram will feed you for four hours once you've been introduced. Save the smiles for people you actually know.",
+          "severity": "good-to-know",
+          "do": "Keep a neutral face in public and let warmth arrive with the introduction",
+          "dont": "Read an unsmiling shop assistant or official as hostile — it's just neutral"
+        },
+        {
+          "title": "Complaining is how Poles bond",
+          "body": "Narzekanie — a shared, almost affectionate grumble about the weather, the trains, the government and the price of everything — is a social ritual, not a cry for help. The correct move is to add a grievance of your own, not to counter with optimism or, worse, solutions. Answering a Polish complaint with 'look on the bright side' ends the conversation.",
+          "severity": "good-to-know",
+          "do": "Add your own small grievance and let the grumble run its natural course",
+          "dont": "Try to fix the problem or talk them into a sunnier view of it"
+        },
+        {
+          "title": "'Jak się masz?' is a real question",
+          "body": "Ask a Pole how they are and you will find out, in detail, including the back operation. The English habit of asking as a greeting and expecting 'fine' simply doesn't exist here, so only ask if you have five minutes. When someone asks you, a genuine two-sentence answer is much better received than a bright 'great, thanks'.",
+          "severity": "good-to-know",
+          "do": "Answer honestly with a sentence or two about your actual week",
+          "dont": "Use 'how are you?' as a throwaway greeting to someone you barely know"
+        },
+        {
+          "title": "Blunt is not rude",
+          "body": "Poles say no plainly, criticise work directly and will tell you the restaurant you picked is bad. There is no cushioning layer of 'that's interesting' or 'we might consider it'; the honesty is intended as respect for your time. Push back just as directly and you'll be taken more seriously, not less.",
+          "severity": "important",
+          "do": "State your position plainly and disagree out loud when you disagree",
+          "dont": "Read direct criticism as a personal attack or answer it with silence"
+        },
+        {
+          "title": "Personal questions come early",
+          "body": "Once you're past the formal shell, expect questions about your age, your salary, your marital status and why you don't have children yet, often inside one dinner. It's interest rather than intrusion, and a light deflection is completely acceptable. Asking the same things back is normal and generally welcome.",
+          "severity": "good-to-know",
+          "do": "Answer what you're happy to answer and deflect the rest with a joke",
+          "dont": "Treat a question about your salary or divorce as a deliberate insult"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Poles dress carefully and notice when you haven't. Neat, dark and very slightly overdressed is always the safe end of the scale, and winter here is an equipment problem rather than a style choice.",
+      "rules": [
+        {
+          "title": "Poles overdress; you should too",
+          "body": "Neat, dark and pressed is the default for anything that isn't a hike — city centres, restaurants, theatres and offices all skew smarter than in Britain or the US. Sportswear worn outside actual sport carries a specific downmarket read here. Clean shoes matter more than anything else you're wearing.",
+          "severity": "good-to-know",
+          "do": "Pack one smart outfit and keep your shoes clean and unscuffed",
+          "dont": "Wear a tracksuit or gym gear to dinner, a museum or a city centre"
+        },
+        {
+          "title": "Church means shoulders and knees",
+          "body": "Poland's churches are working churches rather than monuments, and somebody is usually praying in them. Cover shoulders and knees, men take hats off at the door, and women do not need to cover their heads. If a Mass is under way, stay at the back, keep quiet and put the camera away entirely.",
+          "severity": "important",
+          "do": "Cover shoulders and knees, remove your hat, and hold back during Mass",
+          "dont": "Walk a camera up the central aisle while a service is happening"
+        },
+        {
+          "title": "Winter is equipment, not fashion",
+          "body": "Poland reaches minus fifteen and stays there, and Poles are unforgiving about visitors in thin jackets and no hat — expect to be told off by complete strangers. Layers, a proper coat, a czapka and boots with grip are the minimum. Buildings are then heated to tropical levels, so plan to peel layers off the moment you're indoors.",
+          "severity": "good-to-know",
+          "do": "Bring a hat, gloves and boots with grip from November through March",
+          "dont": "Rely on one thin jacket and no hat — you'll be cold and gently scolded"
+        },
+        {
+          "title": "Business dress runs conservative",
+          "body": "Law, banking and government in Warsaw still mean suits, dark colours and understatement, and a first meeting is not the moment to be the most casual person in the room. Tech, creative and startup Poland is much looser, with jeans and a shirt entirely normal. Overdress once, then calibrate down after you've seen the office.",
+          "severity": "good-to-know",
+          "do": "Wear a suit or a jacket to a first meeting, then match the room after",
+          "dont": "Turn up to a first client meeting in a hoodie because the sector felt casual"
+        },
+        {
+          "title": "Swimwear stays at the water",
+          "body": "Baltic beaches and the Masurian lakes are relaxed, but swimwear belongs on the sand rather than in promenade cafés or the corner shop. Topless sunbathing is uncommon on general beaches, and there are separate signposted naturist stretches, the best known at Chałupy on the Hel peninsula. Cover up before you walk back into town.",
+          "severity": "good-to-know",
+          "do": "Throw on a shirt and shorts before leaving the beach for a café",
+          "dont": "Wander a seaside town shirtless or in a bikini away from the sand"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Polish business is punctual, formal on first contact and surprisingly blunt once the meeting starts. Hierarchy is real, but so is a national appetite for arguing a point properly.",
+      "rules": [
+        {
+          "title": "Punctuality is literal",
+          "body": "Ten o'clock means ten o'clock, and Polish colleagues will be seated and ready. If you're going to be even five minutes late, call or message before the hour rather than apologising afterwards. Social invitations run looser, but a business meeting, a train and a doctor's appointment do not.",
+          "severity": "important",
+          "do": "Message or call before the start time if you'll be even five minutes late",
+          "dont": "Stroll in seven minutes late and open with a joke about the traffic"
+        },
+        {
+          "title": "Formal in writing, longer than you'd think",
+          "body": "Polish business email opens with 'Szanowny Panie' or 'Szanowna Pani' and closes with 'Z poważaniem'; a simple 'Dzień dobry' is the modern, slightly warmer opener. Sign-offs matter, one-line replies read as curt, and you keep the titles until the other side drops them first. WhatsApp handles logistics, but decisions still travel by email.",
+          "severity": "important",
+          "do": "Open with Szanowny Panie or Dzień dobry and close with Z poważaniem",
+          "dont": "Fire back a one-line reply with no greeting to someone you've just met"
+        },
+        {
+          "title": "Decisions live at the head of the table",
+          "body": "Polish organisations are more hierarchical than their flat-sounding job titles suggest: the senior person opens, closes and decides, and routing around them to a junior contact is a genuine misstep. What surprises visitors is that inside the meeting, juniors will argue hard and well — the debate is real, the decision isn't democratic.",
+          "severity": "important",
+          "do": "Direct the ask to the most senior person and copy them on everything",
+          "dont": "Negotiate the substance with a junior and assume it's therefore agreed"
+        },
+        {
+          "title": "The Polish day starts early",
+          "body": "Offices commonly run eight to four, sometimes seven to three, so a nine-thirty meeting already feels late and a five o'clock one feels like an imposition. Lunch is short and often eaten at the desk. Long weekends around public holidays — early May, Corpus Christi, 11 November — empty the country, so check a Polish calendar before booking flights.",
+          "severity": "good-to-know",
+          "do": "Propose meetings between 9am and 3pm and check Polish public holidays",
+          "dont": "Schedule a late-afternoon call on the Friday of a długi weekend"
+        },
+        {
+          "title": "Ask for a faktura, not a paragon",
+          "body": "A paragon is the till receipt; a faktura is the VAT invoice your finance team will actually accept, and it has to be requested at the moment you pay, with your company name and NIP tax number. Ask afterwards and the answer is usually no. Polish administration is paperwork-heavy and precise, so get the document right first time.",
+          "severity": "good-to-know",
+          "do": "Say 'faktura, proszę' before you pay and have the NIP number ready",
+          "dont": "Walk out with only a paragon and expect to convert it later"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Poland is efficient, near-cashless and heavily rule-based in public, and several of those rules carry on-the-spot fines that catch visitors out. Trams, crossings and open drinks are the usual traps.",
+      "rules": [
+        {
+          "title": "Validate the ticket or meet the kanar",
+          "body": "Trams and buses run on a validate-it-yourself system: buy a ticket from a machine or the Jakdojade app and stamp it in the yellow kasownik as you board. Inspectors, known as kanary, travel in plain clothes, flash a badge mid-journey and write the fine on the spot. Give up your seat to anyone elderly, pregnant or holding a small child.",
+          "severity": "important",
+          "do": "Stamp your paper ticket immediately on boarding, or activate it in the app",
+          "dont": "Ride with an unvalidated ticket in your pocket — that counts as fare-dodging"
+        },
+        {
+          "title": "Cross at the crossing, phone away",
+          "body": "Crossing outside a marked crossing is an offence with a real fine, and since 2021 using a phone while you cross is separately punishable, with penalties running into the hundreds of złoty. Drivers must give way once you step onto a zebra, but they arrive fast and the law assumes mutual attention. Walk, don't scroll.",
+          "severity": "important",
+          "do": "Use marked crossings and put your phone away before you step off the kerb",
+          "dont": "Cut across four lanes mid-block or read messages while you cross"
+        },
+        {
+          "title": "Open drinks in public are illegal",
+          "body": "Drinking alcohol in streets, parks, squares and beaches is banned nationally, with narrow exceptions for licensed terraces and a handful of city-designated zones. Police do enforce it on visitors and the fine is issued on the spot. Buying beer from a shop is easy and legal; opening it before you get home or into a bar is not.",
+          "severity": "essential",
+          "do": "Drink in bars, restaurants, beer gardens or on a licensed terrace only",
+          "dont": "Walk through a Polish city with an open beer, even in a quiet park"
+        },
+        {
+          "title": "Headlights on, all day, all year",
+          "body": "Poland requires dipped headlights day and night, in July as much as in December, and driving without them is an instant fine. The drink-drive limit is 0.2 grams per litre, which in practice means none at all — a single beer can put you over. Some motorway stretches still have manned toll barriers, so keep a card and a little cash.",
+          "severity": "essential",
+          "do": "Switch dipped beams on the moment you start the engine, every single time",
+          "dont": "Drive after even one drink — the limit is effectively zero and it's checked"
+        },
+        {
+          "title": "Cashless country, cash for the toilet",
+          "body": "Poland is one of the most cashless places in Europe: cards and the BLIK phone-code system work almost everywhere, including market stalls and taxis. The exceptions are public toilets at two or three złoty in coins, a few milk bars, and the occasional rural bus. Carry a small handful of change and put everything else on a card.",
+          "severity": "good-to-know",
+          "do": "Keep a few złoty coins for toilets and pay by card everywhere else",
+          "dont": "Change hundreds of euros at an airport kantor before checking card coverage"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Polish history isn't academic here; it is family memory, and it's treated accordingly. The Catholic calendar still shapes the practical week, and politics is polarised enough that listening beats opining.",
+      "rules": [
+        {
+          "title": "Never say 'Polish death camps'",
+          "body": "Auschwitz-Birkenau, Treblinka and Sobibór were German Nazi camps built in German-occupied Poland, and the phrase 'Polish death camps' is heard here as blaming the occupied for the occupier's crimes. Poland passed a law in 2018 targeting the attribution of Nazi crimes to the Polish nation; the criminal penalties were withdrawn within months, but the civil provisions and the public anger both remain.",
+          "severity": "essential",
+          "do": "Say 'German Nazi camps in occupied Poland' whenever the subject comes up",
+          "dont": "Use the phrase 'Polish death camps', even in an obviously innocent sentence"
+        },
+        {
+          "title": "Auschwitz is a cemetery, not a sight",
+          "body": "Around a million people were murdered at Auschwitz-Birkenau, and the memorial is run accordingly: quiet in the blocks, no photography at all in certain rooms, and no posing on the railway tracks. Book a timed entry online well ahead, because summer slots sell out and entry at busy hours requires a guide. Dress as you would for a funeral.",
+          "severity": "essential",
+          "do": "Book a timed slot ahead, stay quiet, and obey every no-photography sign",
+          "dont": "Take smiling selfies on the tracks or at the gate — staff will intervene"
+        },
+        {
+          "title": "LGBTQ+ travellers: legal, not recognised",
+          "body": "Same-sex activity has been legal in Poland since 1932, but same-sex marriage and civil partnerships are not recognised and legal protections are thin. From 2019 around a hundred municipalities passed symbolic anti-LGBT resolutions, many since withdrawn under EU funding pressure. Warsaw, Kraków, Poznań and the Tricity have confident, visible scenes and large Pride marches, while small conservative towns feel very different.",
+          "severity": "essential",
+          "do": "Expect an easy time in the big cities and read the room in small towns",
+          "dont": "Assume legal tolerance means partnership rights or rural comfort"
+        },
+        {
+          "title": "The Catholic calendar still runs the week",
+          "body": "Religious practice is falling fast among younger Poles, yet the calendar remains Catholic in effect: large shops close on Sundays with only a handful of trading Sundays a year, Corpus Christi shuts streets for processions, and on 1 November the whole country goes to the cemeteries and lights millions of candles. Shop on Saturday and expect gridlock around All Saints'.",
+          "severity": "important",
+          "do": "Do your big food shop on Saturday and check which Sundays are trading days",
+          "dont": "Count on a supermarket being open on a Polish Sunday afternoon"
+        },
+        {
+          "title": "Politics and history are live wires",
+          "body": "Poland is sharply polarised, and the fault lines — the near-total abortion ban in force since 2021, the courts, the church, the 2010 Smoleńsk crash — run straight through families. Poles will discuss all of it with you, often bluntly. What lands badly is a visitor arriving with conclusions already formed from foreign headlines.",
+          "severity": "important",
+          "do": "Ask open questions about Polish politics and let people answer at length",
+          "dont": "Lecture a Pole about their abortion law, their church or their government"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a small bakery in Kraków. What comes out of your mouth first?",
+      "options": [
+        "Dzień dobry",
+        "Cześć",
+        "Nothing — go straight to your order",
+        "Na zdrowie"
+      ],
+      "answer": 0,
+      "explain": "Dzień dobry is owed to every shop, lift and waiting room. Cześć is for friends your own age, and silence reads as rudeness rather than efficiency.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "A Polish colleague you've met twice signs her emails 'Anna'. How do you address her out loud?",
+      "options": [
+        "Anna, straight away — she signed it that way",
+        "Her surname on its own",
+        "Pani Anna, until she invites you onto first names",
+        "Madam, to stay on the safe side"
+      ],
+      "answer": 2,
+      "explain": "Pani plus a first name is the polite middle gear. The move to informal ty is offered by the older or more senior person, not assumed from an email signature.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "Soup lands in front of you at a Polish table. What do you say?",
+      "options": [
+        "Na zdrowie",
+        "Smacznego",
+        "Proszę",
+        "Do widzenia"
+      ],
+      "answer": 1,
+      "explain": "Smacznego is the Polish 'enjoy your meal' and precedes the first bite. Na zdrowie is for toasts and sneezes.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "Your bill is 45 zł, you hand over a 50 note and say 'dziękuję'. What have you just done?",
+      "options": [
+        "Asked for a receipt",
+        "Asked them to split the bill",
+        "Simply been polite — nothing more",
+        "Tipped the 5 zł: dziękuję at payment means keep the change"
+      ],
+      "answer": 3,
+      "explain": "Saying thank you as the money leaves your hand is understood as waiving the change. Say the amount you want to pay instead, and save dziękuję for when the change comes back.",
+      "difficulty": 3,
+      "category": "dining"
+    },
+    {
+      "q": "You're invited to dinner at a Polish home. Which bouquet do you bring?",
+      "options": [
+        "A dozen red roses",
+        "Ten white chrysanthemums",
+        "Seven tulips",
+        "Nothing — the bottle of wine is enough"
+      ],
+      "answer": 2,
+      "explain": "Odd numbers are for the living and even numbers are for graves, and chrysanthemums are the flower Poles take to cemeteries on All Saints' Day.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "It's Christmas Eve at a Polish table and one place is set but empty. Why?",
+      "options": [
+        "Someone is stuck in traffic",
+        "It's kept for an unexpected guest or an absent loved one",
+        "It's the host's seat and they eat last",
+        "It's a mistake — take it yourself"
+      ],
+      "answer": 1,
+      "explain": "The spare setting at Wigilia is a standing invitation to whoever might arrive, and a place held for those who can't. Sitting in it is not the idea.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You beam at a stranger on a Warsaw tram. What usually comes back?",
+      "options": [
+        "A big smile in return",
+        "Open offence — smiling is considered rude",
+        "An immediate conversation",
+        "A blank look; strangers here don't trade smiles"
+      ],
+      "answer": 3,
+      "explain": "A neutral public face is the norm and a smile without a reason reads as odd rather than warm. It isn't hostility — the same person is enormously warm once introduced.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "A Polish friend spends ten minutes on the trains, the weather and their landlord. Best response?",
+      "options": [
+        "Join in — shared complaining is how people bond here",
+        "Offer a practical solution to each problem in turn",
+        "Steer the conversation onto something cheerful",
+        "Ask gently whether they might be depressed"
+      ],
+      "answer": 0,
+      "explain": "Narzekanie is a bonding ritual, not a request for help. Adding your own small grievance keeps it going; optimism or solutions shut it down.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "August visit to St Mary's Basilica in Kraków. What do you wear?",
+      "options": [
+        "Whatever is coolest — it's a tourist stop",
+        "Shoulders and knees covered, and hats off for men",
+        "A headscarf if you're a woman",
+        "Head-to-toe black, out of respect"
+      ],
+      "answer": 1,
+      "explain": "Polish churches are working churches with people praying in them. Shoulders and knees covered is the standard; women do not need to cover their heads.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Friday dinner at a decent Warsaw restaurant. What's the safe outfit?",
+      "options": [
+        "Tracksuit and trainers",
+        "Shorts and flip-flops",
+        "Smart-casual: shirt, dark jeans, clean shoes",
+        "Full suit and tie"
+      ],
+      "answer": 2,
+      "explain": "Poles dress up for city evenings and sportswear worn outside sport carries a downmarket read. Smart-casual with clean shoes is right almost everywhere.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your Warsaw meeting is at 10:00 and traffic means you'll arrive at 10:07. What do you do?",
+      "options": [
+        "Nothing — seven minutes is within tolerance",
+        "Arrive at 10:15 so it looks deliberate",
+        "Apologise afterwards with a joke about the traffic",
+        "Message or call before 10:00 to warn them"
+      ],
+      "answer": 3,
+      "explain": "Polish business punctuality is literal, and the courtesy is the warning rather than the apology. Tell them before the hour, not after it.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You need a Polish restaurant receipt your finance team will accept. What do you ask for?",
+      "options": [
+        "A faktura, with your company's NIP number",
+        "A paragon",
+        "A rachunek",
+        "A kwit"
+      ],
+      "answer": 0,
+      "explain": "A paragon is the till receipt; the faktura is the VAT invoice, and it must be requested at the moment of payment with the company's NIP tax number.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "You buy a beer in a Gdańsk shop and start drinking it on the waterfront. Legal?",
+      "options": [
+        "Yes, anywhere outdoors",
+        "Yes, but only after 6pm",
+        "No — public drinking is banned outside licensed or designated spots",
+        "Only if the bottle stays in the bag"
+      ],
+      "answer": 2,
+      "explain": "Poland bans alcohol consumption in public places, with narrow exceptions for licensed terraces and specific municipal zones. Fines are issued on the spot.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "Midday in July, driving a hire car from Kraków to Zakopane. Headlights?",
+      "options": [
+        "Off — it's bright daylight",
+        "On: dipped beams are required day and night, all year round",
+        "Only inside the tunnels",
+        "Only once you leave the city limits"
+      ],
+      "answer": 1,
+      "explain": "Poland requires dipped headlights at all times, in every season. Driving without them earns an immediate fine.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "Which phrase should never leave your mouth in Poland?",
+      "options": [
+        "Nazi German camps in occupied Poland",
+        "The German occupation of Poland",
+        "Auschwitz-Birkenau",
+        "Polish death camps"
+      ],
+      "answer": 3,
+      "explain": "The camps were built and run by Nazi Germany in occupied Poland. The phrase 'Polish death camps' shifts the blame onto the occupied and causes genuine offence.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "A Pole refers to 'the Uprising' and the year 1944. Which one do they mean?",
+      "options": [
+        "The Warsaw Uprising, led by the Home Army",
+        "The Warsaw Ghetto Uprising",
+        "The Poznań protests",
+        "The Gdańsk shipyard strikes"
+      ],
+      "answer": 0,
+      "explain": "The Ghetto Uprising was 1943; the city-wide Warsaw Uprising was 1944. They are separate events with separate fighters, and Poles notice when the two get merged.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Dzień dobry",
+      "roman": "Dzień dobry",
+      "english": "Good day / hello",
+      "context": "Say it entering any shop, lift, waiting room or shared stairwell"
+    },
+    {
+      "native": "Dziękuję",
+      "roman": "Dziękuję",
+      "english": "Thank you",
+      "context": "Careful: said while handing over money it means keep the change"
+    },
+    {
+      "native": "Proszę",
+      "roman": "Proszę",
+      "english": "Please / here you are / you're welcome",
+      "context": "Does the work of three English words; use it constantly"
+    },
+    {
+      "native": "Przepraszam",
+      "roman": "Przepraszam",
+      "english": "Sorry / excuse me",
+      "context": "Squeezing past on a tram, or apologising for anything at all"
+    },
+    {
+      "native": "Do widzenia",
+      "roman": "Do widzenia",
+      "english": "Goodbye",
+      "context": "The proper farewell on leaving a shop, office or waiting room"
+    },
+    {
+      "native": "Cześć",
+      "roman": "Cześć",
+      "english": "Hi / bye (informal)",
+      "context": "Friends and people your own age only, never an elder or a stranger"
+    },
+    {
+      "native": "Na zdrowie",
+      "roman": "Na zdrowie",
+      "english": "Cheers / bless you",
+      "context": "Every vodka toast, and when somebody sneezes"
+    },
+    {
+      "native": "Nie mówię po polsku",
+      "roman": "Nie mówię po polsku",
+      "english": "I don't speak Polish",
+      "context": "Buys instant goodwill before you switch into English"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Say dzień dobry entering any shop, lift or waiting room, do widzenia leaving",
+    "Shoes off inside every home — slippers will be waiting by the door",
+    "Flowers in odd numbers, and never chrysanthemums",
+    "Drinking on the street is illegal and fined on the spot",
+    "Cross only at marked crossings, and put the phone away as you do",
+    "Saying dziękuję as you hand over money means keep the change",
+    "Say 'German Nazi camps in occupied Poland', never 'Polish camps'",
+    "Big shops shut on Sundays — do the food shop on Saturday"
+  ],
+  "taboos": [
+    {
+      "title": "Calling Poland 'Eastern Europe'",
+      "why": "Poles place themselves squarely in Central Europe, and the eastern label carries a Cold War implication of Soviet belonging. It lands as a small, tiring insult rather than a geography error."
+    },
+    {
+      "title": "Seating an unmarried guest at a table corner",
+      "why": "Superstition says they won't marry for seven years. Nobody entirely believes it, and somebody will still quietly move the chair."
+    },
+    {
+      "title": "Confusing the two Warsaw uprisings",
+      "why": "The 1943 Ghetto Uprising and the 1944 Warsaw Uprising were different events with different fighters. Merging them in conversation is a visible sign you haven't done the reading, in a country where both are family history."
+    },
+    {
+      "title": "Handshakes across a threshold",
+      "why": "It is one of the few superstitions Poles still act on. Expect to be pulled bodily through the doorway before anyone will take your hand."
+    },
+    {
+      "title": "Any quantity of cannabis or other drugs",
+      "why": "Possession is a criminal offence in Poland. Prosecutors can drop cases involving tiny personal amounts, but that decision arrives long after you have been detained, searched and processed."
+    },
+    {
+      "title": "Early birthday wishes",
+      "why": "Wishing someone many happy returns before the day itself counts as bad luck, and Poles will genuinely ask you to wait until tomorrow."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Flicking a finger against the side of your neck",
+      "meaning": "An invitation to go and drink vodka — friendly, and never a threat",
+      "warning": false
+    },
+    {
+      "gesture": "Thumb tucked inside a closed fist",
+      "meaning": "Trzymam kciuki, 'I'm holding thumbs for you' — the Polish fingers crossed",
+      "warning": false
+    },
+    {
+      "gesture": "Thumb poked between index and middle finger",
+      "meaning": "The figa: 'you'll get nothing from me', crude and dismissive",
+      "warning": true
+    },
+    {
+      "gesture": "Tapping your forehead or temple",
+      "meaning": "Calling someone an idiot; aimed at a person it starts an argument",
+      "warning": true
+    },
+    {
+      "gesture": "Whistling at a concert or a match",
+      "meaning": "Booing. Here it signals disapproval, never applause",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Maria Skłodowska-Curie named the first element she discovered polonium, after a country that did not appear on the map at the time.",
+    "Malbork, built by the Teutonic Knights on the Nogat river, is the largest castle in the world measured by land area.",
+    "Warsaw's Old Town is a post-war reconstruction, rebuilt so faithfully — partly from eighteenth-century paintings — that UNESCO listed it for the rebuilding itself.",
+    "Easter Monday is a nationwide water fight called śmigus-dyngus, and being soaked by a stranger with a bucket is entirely traditional.",
+    "Polish surnames change ending with gender, so Mr Kowalski goes home to Mrs Kowalska.",
+    "Białowieża on the Belarusian border is Europe's last stretch of primeval lowland forest, and wild European bison still live in it."
+  ],
+  "tipping": {
+    "summary": "Round up or leave about 10% at a sit-down meal — and remember dziękuję at payment means keep it",
+    "restaurant": "10% for table service; state the total you want to pay",
+    "taxi": "Round up a few złoty, or add a tip inside the ride app",
+    "hotel": "5-10 zł a bag; 10-20 zł for housekeeping on a longer stay",
+    "cafeBar": "Leave the coins; nothing at all in a milk bar"
+  },
+  "bestPhrase": "Dzień dobry (good day) — the greeting you owe every shop, lift, stairwell and waiting room in Poland"
+}

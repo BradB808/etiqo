@@ -1,0 +1,688 @@
+{
+  "id": "vn",
+  "tagline": "Age decides the pronoun, and the pronoun decides everything",
+  "overview": "Vietnamese grammar has no neutral word for 'you', so the first thing you do with any stranger is work out whether they are older or younger than you and speak accordingly — the whole culture's respect system is built into that one choice. Underneath the motorbike noise is a careful, face-conscious society where nobody delivers a flat no, nobody raises their voice, and hospitality arrives in quantities you cannot finish. Expect real regional difference too: Hanoi is formal, reserved and proud of its traditions, while Ho Chi Minh City is faster, looser and openly commercial.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 3,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 5,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "Xin chào",
+    "roman": "Xin chao",
+    "english": "Hello",
+    "note": "A smile and a small dip of the head does most of the work; handshakes are normal in cities, and with an elder you offer your right hand while your left touches your own forearm."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Vietnamese makes you place every person you meet on an age ladder before you can say hello properly. Get the pronoun right and you are halfway to being liked.",
+      "rules": [
+        {
+          "title": "There is no neutral word for 'you'",
+          "body": "Vietnamese picks the pronoun by relative age: anh for a man a bit older than you, chị for a woman a bit older, em for anyone younger, cô and chú for your parents' generation, and ông and bà for grandparents. You refer to yourself as em to someone older and anh or chị to someone younger, so the same conversation changes shape depending on who you are talking to. This is why Vietnamese people ask your age within the first minute — it is not nosiness, it is grammar.",
+          "severity": "essential",
+          "do": "Learn anh, chị and em first — they cover nearly every situation you'll meet",
+          "dont": "Don't be thrown when a stranger asks your age; it decides how they speak to you"
+        },
+        {
+          "title": "Xin chào is correct, but a bit textbook",
+          "body": "Every Vietnamese person understands xin chào, but almost nobody says it to a friend — it sounds like a language tape. What you actually hear is chào anh, chào chị or chào em, the greeting with the right pronoun attached. Among friends people often skip the greeting entirely and open with a question instead, like 'have you eaten yet?'",
+          "severity": "good-to-know",
+          "do": "Say 'chào chị' or 'chào anh' and watch the reaction improve",
+          "dont": "Don't worry about mastering the tones — the effort counts more than the accuracy"
+        },
+        {
+          "title": "Two hands, a nod, and a light handshake",
+          "body": "Handshakes are normal in cities and business, but they are lighter than the Western crusher, and with someone senior you offer your right hand while your left touches your own right forearm, with a small bow of the head. Women often just nod and smile rather than shaking. Hugging and cheek kissing are not part of the greeting here and will make most people freeze.",
+          "severity": "important",
+          "do": "Support your right forearm with your left hand when greeting anyone older",
+          "dont": "Don't go in for a hug or a cheek kiss with someone you've just met"
+        },
+        {
+          "title": "Address people by their given name",
+          "body": "Vietnamese names run family name, middle name, given name, so Nguyễn Văn An is addressed as An — with a title in front, as anh An or Mr An, never Mr Nguyễn. This is not informality: something like four in ten Vietnamese share the surname Nguyễn, so it identifies nobody. Business cards printed in English sometimes flip the order, so check which end the given name is at before you speak.",
+          "severity": "important",
+          "do": "Use the last word of the name with a title: chị Hương, anh Minh, Mr An",
+          "dont": "Don't call anyone Mr Nguyễn — it's the surname of roughly 40% of the country"
+        },
+        {
+          "title": "'Ơi' is how you call anyone over",
+          "body": "To get the attention of a waiter, a driver, a shopkeeper or a friend across the room, you say the pronoun plus ơi: anh ơi, chị ơi, em ơi. It is the standard, entirely polite hail, used by everyone from grandmothers to schoolchildren, and it is said loudly without anyone minding. Clicking your fingers, waving cash or shouting 'hello' in English all read as rude.",
+          "severity": "good-to-know",
+          "do": "Call out 'em ơi' or 'chị ơi' to order, pay or ask for anything",
+          "dont": "Don't snap your fingers or wave a banknote to summon staff"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Meals are shared from the middle of the table, eaten quickly, and organised around who is oldest. The rules are few, but they are not negotiable.",
+      "rules": [
+        {
+          "title": "Never stand chopsticks up in rice",
+          "body": "Chopsticks pushed vertically into a bowl of rice look exactly like the incense sticks burned for the dead at a family altar, and the whole table will react. Rest them flat across the rim of your bowl or on the chopstick rest instead. While you're at it, don't use your chopsticks to point at people or to rummage through a shared dish for the best piece.",
+          "severity": "essential",
+          "do": "Lay chopsticks across the top of your bowl whenever you pause",
+          "dont": "Don't leave chopsticks standing in rice — it's the image of a funeral altar"
+        },
+        {
+          "title": "Invite the elders before you lift a bowl",
+          "body": "At a family meal the younger people invite each senior person to eat before anyone touches the food — 'con mời ông bà ăn cơm', child invites grandparents to eat. Wait for the oldest person at the table to start, and expect them or your host to keep dropping food into your bowl, which is affection rather than a comment on your appetite. You hold your rice bowl up near your mouth; leaving it flat on the table and leaning over it looks lazy.",
+          "severity": "important",
+          "do": "Say 'mời' and gesture to the eldest person before you start eating",
+          "dont": "Don't dive into the shared dishes before the senior people have begun"
+        },
+        {
+          "title": "Pour for others, never for yourself",
+          "body": "Beer at a bia hơi or a family lunch is a group activity: you watch everyone else's glass and they watch yours, and topping up your own is faintly antisocial. Toasts come constantly — 'một, hai, ba, dzô!' for one, two, three, cheers, and 'trăm phần trăm' means down it in one. Juniors clink the rim of their glass below an elder's rim as a small mark of respect.",
+          "severity": "good-to-know",
+          "do": "Keep your neighbour's glass filled and let them fill yours",
+          "dont": "Don't feel obliged to match every toast — nursing one glass is accepted"
+        },
+        {
+          "title": "Whoever invited you is paying",
+          "body": "The person who suggested the meal pays for all of it, and so does the oldest or best-paid person at the table, usually after a short, theatrical fight over the bill that you are expected to join and lose. Splitting the bill down the middle is now normal among young people in Ho Chi Minh City but still rare at a family table. To ask for the bill, call out 'anh ơi, tính tiền' or mime writing in the air.",
+          "severity": "important",
+          "do": "Offer to pay, lose gracefully, and invite them out next time to settle it",
+          "dont": "Don't propose splitting the bill when a Vietnamese host has invited you"
+        },
+        {
+          "title": "Breakfast is soup, and it's early",
+          "body": "The best meal of the day is eaten between six and nine in the morning at a street stall on a plastic stool that puts your knees near your ears: phở, bún chả, bánh cuốn or a bánh mì. Lunch runs from about eleven thirty, dinner is early at six or seven, and street kitchens shut when the food runs out rather than at a set hour. Sharing a table with strangers is completely normal and slurping is fine.",
+          "severity": "good-to-know",
+          "do": "Eat where the stools are full of locals and the pot is nearly empty",
+          "dont": "Don't turn up at nine at night expecting the famous breakfast place to be open"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Vietnamese hospitality is generous to the point of being a workout. Your job as a guest is to arrive with something, take your shoes off, and eat more than you planned.",
+      "rules": [
+        {
+          "title": "Shoes come off at the door",
+          "body": "Shoes come off before you enter a home, and there will be a pile of them and usually a rack of plastic slippers at the threshold. The same applies inside pagodas, in many guesthouses, homestays, nail salons and some small shops — the rule is to look down at the doorway before you look up. Socks are fine and nobody minds bare feet.",
+          "severity": "important",
+          "do": "Check the doorstep for a shoe pile and follow it without being asked",
+          "dont": "Don't walk into a Vietnamese home in your shoes, even for one minute"
+        },
+        {
+          "title": "Fruit and tea yes, white flowers no",
+          "body": "A basket of good fresh fruit, nice tea, cakes, imported chocolate or a bottle of whisky are all excellent gifts, and anything from your own country lands even better. Avoid white or yellow chrysanthemums and white flowers generally, which belong at a grave, and skip knives or scissors, which read as cutting the relationship. Wrap in red or gold if you can; black and white wrapping are funeral colours.",
+          "severity": "important",
+          "do": "Take fruit, tea or something distinctive from home, wrapped in red or gold",
+          "dont": "Don't bring white chrysanthemums, sharp objects or a black-wrapped parcel"
+        },
+        {
+          "title": "Hand things over with both hands",
+          "body": "Money, gifts, business cards, a cup of tea and your passport at a hotel desk are all passed with two hands, or with your right hand while your left touches your right forearm. It takes half a second and is one of the clearest signals that you know where you are. Gifts are usually set aside rather than torn open in front of you, so don't read the lack of unwrapping as indifference.",
+          "severity": "important",
+          "do": "Use two hands for every handover, especially with anyone older than you",
+          "dont": "Don't hand money or a card over one-handed while looking somewhere else"
+        },
+        {
+          "title": "The ancestral altar sets the room",
+          "body": "Almost every Vietnamese home has an altar with photographs of the dead, incense, fruit and sometimes cans of drink, usually on the highest shelf in the main room. Don't put your bag, phone or drink on it, don't touch the offerings, and ask before photographing it. If you're sitting on the floor, tuck your legs to one side so the soles of your feet never point at the altar or at another person.",
+          "severity": "important",
+          "do": "Ask before you photograph the family altar, and sit with your feet tucked away",
+          "dont": "Don't point the soles of your feet at the altar, a Buddha image or a person"
+        },
+        {
+          "title": "Refuse twice, then accept",
+          "body": "A Vietnamese host will offer food and drink far past the point you can manage, and one polite refusal is heard as modesty rather than an answer. Decline gently once or twice, then accept a small amount — leaving a little in the bowl signals you've had enough far better than a flat no. If you genuinely can't drink, saying you're driving or on medication is understood and respected.",
+          "severity": "good-to-know",
+          "do": "Accept a small portion of everything rather than refusing outright",
+          "dont": "Don't say a hard no to a host's offer — leave a little food instead"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Nothing important is said at full volume and almost nothing is refused outright. Listen for the hedge rather than waiting for the word no.",
+      "rules": [
+        {
+          "title": "'Yes' often just means 'I'm listening'",
+          "body": "Dạ and vâng are politeness markers as much as agreement, and a direct refusal is avoided because it makes both sides uncomfortable. 'Yes, maybe', 'we will try', 'it's a bit difficult' and a long pause are all versions of no. Ask open questions — 'when could this be ready?' rather than 'can you do it by Friday?' — and you'll get the real answer.",
+          "severity": "important",
+          "do": "Ask how and when rather than yes-or-no questions, and confirm in writing",
+          "dont": "Don't treat an enthusiastic 'yes' as a commitment without checking twice"
+        },
+        {
+          "title": "Raise your voice and you've lost",
+          "body": "Public anger makes the person shouting lose face along with everyone watching, and in Vietnam that ends the negotiation rather than winning it. The traveller who stays calm, keeps smiling and repeats the problem patiently gets the refund; the one who explodes gets a wall. This is true in hotels, with police and in markets alike.",
+          "severity": "important",
+          "do": "Stay smiling and restate the problem calmly as many times as it takes",
+          "dont": "Don't shout, swear or make a scene — it guarantees you get nothing"
+        },
+        {
+          "title": "The smile that means embarrassment",
+          "body": "A Vietnamese smile can mean amusement, but it just as often means 'I'm embarrassed', 'I don't understand', 'I'm sorry' or 'this is awkward'. Someone smiling or even laughing while you complain is not mocking you — they're managing discomfort. Read the eyes and the situation rather than the mouth.",
+          "severity": "good-to-know",
+          "do": "Treat a smile during a difficult moment as apology, not amusement",
+          "dont": "Don't accuse someone of laughing at you when they're smiling nervously"
+        },
+        {
+          "title": "Personal questions are placement, not prying",
+          "body": "Expect to be asked your age, whether you're married, how many children you have, why not, and sometimes what you earn — often within a few minutes. These questions place you in the social order so people know how to address you, and they are asked with warmth rather than judgement. A cheerful vague answer is perfectly acceptable if you'd rather not say.",
+          "severity": "good-to-know",
+          "do": "Answer lightly and ask the same questions back — it's normal small talk",
+          "dont": "Don't bristle at 'how old are you?' — the pronoun system genuinely needs it"
+        },
+        {
+          "title": "Six tones — write the number down",
+          "body": "Vietnamese uses six tones in the north and five in the south, so the same syllable said with a different pitch is a different word, and your carefully practised phrase may simply not land. English is widely spoken by young people in cities and tourism and much less so in the countryside and among older people. For prices, addresses and times, have it written down or typed into a phone — everyone here does the same.",
+          "severity": "good-to-know",
+          "do": "Show numbers and addresses on your phone screen rather than saying them",
+          "dont": "Don't repeat the same word louder when it isn't understood — write it instead"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Everyday dress is casual and neat, but temples, mausoleums and offices all have real thresholds. And nobody here is trying to get a tan.",
+      "rules": [
+        {
+          "title": "Shoulders and knees at pagodas",
+          "body": "Pagodas, temples and communal houses expect covered shoulders and knees from everyone, and shoes off at the inner door. The Ho Chi Minh Mausoleum in Hanoi is the strictest place in the country: no shorts, no vests, no hats, no cameras or phones inside, hands out of pockets, arms uncrossed, no talking, and you keep moving. Carry a light scarf or a pair of long trousers in your bag and you'll never be turned away.",
+          "severity": "essential",
+          "do": "Keep a scarf or long trousers in your daypack for temple stops",
+          "dont": "Don't turn up at the Mausoleum in shorts or a vest — you will be refused"
+        },
+        {
+          "title": "Beachwear stays on the beach",
+          "body": "Bikinis and swim shorts are fine on the sand at Đà Nẵng, Nha Trang or Phú Quốc, but walking through town or into a café in them reads as sloppy rather than scandalous. Topless and nude sunbathing are not legal and not done. Vietnamese swimmers often go into the sea fully clothed, which is worth knowing before you assume the resort dress code is universal.",
+          "severity": "important",
+          "do": "Throw on a shirt or a cover-up the moment you leave the sand",
+          "dont": "Don't sunbathe topless anywhere in Vietnam — it isn't legal or tolerated"
+        },
+        {
+          "title": "Sun protection, not sunbathing",
+          "body": "Pale skin is widely considered attractive, and the standard Vietnamese response to sunshine is full armour: long gloves to the shoulder, a face mask, a hoodie and a wide hat, all worn on a motorbike in thirty-five degrees. Sunbathing for colour looks genuinely odd to most locals. Nobody will comment on your tan, but don't expect a beach in Vietnam to be full of Vietnamese people lying in the sun at midday.",
+          "severity": "good-to-know",
+          "do": "Buy the local sun sleeves and a conical hat — they work better than sunscreen",
+          "dont": "Don't compliment someone on how tanned they look; it isn't taken as praise"
+        },
+        {
+          "title": "Offices dress up despite the heat",
+          "body": "Vietnamese professionals dress neatly and formally even in tropical heat: shirts, trousers and closed shoes for men, sleeves and skirts or trousers for women, with air conditioning cranked to compensate. Shorts and flip-flops in a meeting mark you as a tourist who wandered in. Government offices and banks are the most formal of all.",
+          "severity": "good-to-know",
+          "do": "Wear a light long-sleeved shirt and proper shoes to any meeting",
+          "dont": "Don't show up to a Vietnamese office in shorts, sandals or a vest"
+        },
+        {
+          "title": "The áo dài is a compliment, not a costume",
+          "body": "The áo dài — a fitted tunic over loose trousers — is worn for weddings, Tết, ceremonies and by many schoolgirls and receptionists as a uniform. Foreigners wearing one for a wedding, a photo shoot or Tết are met with genuine delight rather than accusations of appropriation. Tailors in Hội An and Hanoi will make one in a day or two.",
+          "severity": "good-to-know",
+          "do": "Have one made if you're invited to a Vietnamese wedding or celebrating Tết",
+          "dont": "Don't wear an áo dài as a joke or with the trousers left off"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Business here moves at the speed of the relationship, and the seating plan tells you the hierarchy. Expect long meals, karaoke, and a great many Zalo messages.",
+      "rules": [
+        {
+          "title": "Trust first, contract second",
+          "body": "Deals in Vietnam are built over several meetings, meals and often a karaoke night before anyone talks seriously about terms, and trying to close in the first meeting reads as pushy and slightly suspect. Turn up on time — punctuality is expected in business even though social invitations run late — and accept the tea. The relationship you build is what gets your problem solved later when the contract doesn't cover it.",
+          "severity": "important",
+          "do": "Budget several meetings and at least one long dinner before expecting a yes",
+          "dont": "Don't push for a signature at the first meeting or skip the social evening"
+        },
+        {
+          "title": "The quiet older person decides",
+          "body": "Seniority is by age and rank together, and the decision-maker is often the oldest person in the room rather than the one with the best English doing the talking. Greet, hand your card to, and direct your opening remarks at that person first. Juniors will not contradict a boss in front of a visitor, so silence in the room is not agreement — follow up one-to-one afterwards.",
+          "severity": "important",
+          "do": "Identify the most senior person and greet them first, by name and title",
+          "dont": "Don't assume the fluent English speaker in the meeting is the one deciding"
+        },
+        {
+          "title": "Cards with both hands, then read it",
+          "body": "Business cards are exchanged at the start of a meeting, offered and received with two hands and the text facing the recipient. Read the card properly, say the person's title out loud, and place it on the table in front of you for the rest of the meeting. Bring plenty — Vietnamese counterparts hand them out generously — and a Vietnamese translation on the reverse is a genuine advantage.",
+          "severity": "good-to-know",
+          "do": "Receive the card with both hands, read it, and leave it on the table",
+          "dont": "Don't stuff a card in a back pocket or write on it in front of the giver"
+        },
+        {
+          "title": "Zalo is the office, not email",
+          "body": "Zalo is the messaging app almost everyone in Vietnam uses, and it carries far more business than email does — suppliers, colleagues, landlords, drivers and even official notices arrive there. Voice messages are common and replies come at all hours. WhatsApp barely registers, so install Zalo before you arrive if you're working here.",
+          "severity": "good-to-know",
+          "do": "Install Zalo and swap numbers at the end of the first meeting",
+          "dont": "Don't rely on email for anything urgent — it may sit unread for days"
+        },
+        {
+          "title": "The country stops for lunch",
+          "body": "Offices, banks and government departments empty from roughly eleven thirty until one thirty, and a post-lunch nap at the desk or on a folded mat is completely normal rather than a sign of slacking. Don't schedule calls or turn up at a counter in that window. Many local firms also work Saturday mornings, and the whole country closes for a week or more at Tết, when nothing at all gets done.",
+          "severity": "good-to-know",
+          "do": "Keep meetings before 11:30 or after 13:30, and plan around Tết well ahead",
+          "dont": "Don't wake a colleague napping at their desk — it's a normal part of the day"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "The street is where Vietnam actually happens: eating, working, sleeping, selling, and tens of millions of motorbikes. It all works, but only if you move predictably.",
+      "rules": [
+        {
+          "title": "Cross slowly and never stop",
+          "body": "Motorbike traffic does not stop for pedestrians and gaps do not appear, so the technique is to step off the kerb and walk at a slow, absolutely steady pace while the riders calculate a path around you. Stopping halfway, jumping back or sprinting is what causes collisions, because you've become unpredictable. Raise a hand to be visible, keep your eyes on the oncoming flow, and tuck in behind a local if you're nervous.",
+          "severity": "important",
+          "do": "Walk steadily and continuously across, letting the bikes flow around you",
+          "dont": "Don't freeze, run or step backwards once you've started crossing"
+        },
+        {
+          "title": "Zero alcohol on any set of wheels",
+          "body": "Vietnam operates a zero-tolerance blood alcohol limit for everyone driving or riding — car, motorbike, even an electric bicycle — and one beer is enough to be fined. Penalties were raised sharply under Decree 168 in January 2025 and now run into millions of đồng, with vehicle impoundment and licence points on top, and night-time breath-test checkpoints are routine in Hanoi and Ho Chi Minh City. Grab bikes and taxis are cheap, and there are services that will ride your bike home for you.",
+          "severity": "essential",
+          "do": "Take a Grab home after any drink at all — the limit is genuinely zero",
+          "dont": "Don't ride a scooter after one beer; there is no allowance for a small amount"
+        },
+        {
+          "title": "Your licence probably isn't valid",
+          "body": "Vietnam recognises international driving permits issued under the 1968 Vienna Convention, alongside your home licence — but not permits issued under the older 1949 Geneva Convention, which is what the United States and several other countries still issue. Riding without a recognised licence means fines and, far more importantly, void travel insurance if you come off the bike. Helmets are compulsory for rider and passenger, and hospitals here see a great many foreign scooter injuries.",
+          "severity": "essential",
+          "do": "Check your IDP says 1968 Vienna Convention before you rent anything",
+          "dont": "Don't rent a bike on a 1949-convention permit just because the shop allows it"
+        },
+        {
+          "title": "No photos of soldiers, police or borders",
+          "body": "Photographing military installations, border posts, police officers on duty and some government buildings is prohibited, and being a tourist is not a defence — cameras get confiscated and cards get wiped. Ask before photographing individuals, particularly ethnic minority people in Sapa, Hà Giang and the highlands, where a camera in the face is a daily intrusion. If someone poses in traditional dress and then asks for money, that's a transaction, not a scam.",
+          "severity": "essential",
+          "do": "Ask with a gesture and a smile before pointing a camera at anyone",
+          "dont": "Don't photograph soldiers, police, checkpoints or border installations"
+        },
+        {
+          "title": "Public affection, and LGBTQ+ Vietnam",
+          "body": "Holding hands is fine and same-sex friends often walk arm in arm with no romantic meaning at all, but kissing and heavy affection in public are frowned on, especially in the north and in villages. Same-sex relationships are legal and Vietnam is among the more relaxed countries in the region: same-sex wedding ceremonies are no longer prohibited, though marriages are not legally recognised. Hanoi and Ho Chi Minh City have visible scenes and Viet Pride events, while attitudes in rural areas and among older generations are more conservative.",
+          "severity": "essential",
+          "do": "Keep affection low-key in public, whoever you're with",
+          "dont": "Don't expect legal recognition of a same-sex marriage for visas or hospitals"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Vietnam is easy-going about most things and completely immovable on a few. The unbendable ones are Ho Chi Minh, the Party, and the drug laws.",
+      "rules": [
+        {
+          "title": "Uncle Ho, and the flag you can't fly",
+          "body": "Ho Chi Minh — Bác Hồ, Uncle Ho — is revered well beyond party politics, his portrait hangs in schools and offices and his face is on every banknote, so jokes at his expense land very badly and defacing currency is an offence. The yellow flag with three red stripes of the former South Vietnam is a banned political symbol: wearing it, flying it or bringing it into the country can mean confiscation, questioning or worse. Behave at the Mausoleum as the queue around you does — silent, hatless, hands out of pockets.",
+          "severity": "essential",
+          "do": "Treat images of Ho Chi Minh and the national flag with visible respect",
+          "dont": "Don't wear or carry the yellow three-striped flag of the former South Vietnam"
+        },
+        {
+          "title": "Politics is legally risky ground",
+          "body": "Vietnam is a one-party state, and the Penal Code articles on anti-state propaganda and 'abusing democratic freedoms' are used against critics, including online. Foreigners have been detained and deported for joining protests or political activity, and posting criticism of the Party while in the country carries real risk. Ordinary Vietnamese people will happily grumble about traffic, prices and bureaucracy — follow their lead rather than starting the conversation yourself.",
+          "severity": "essential",
+          "do": "Listen more than you opine, and let locals set the political conversation",
+          "dont": "Don't join protests, hand out political material or post criticism of the Party"
+        },
+        {
+          "title": "Drug offences carry the death penalty",
+          "body": "Vietnam has some of the harshest drug laws in the world: trafficking above threshold quantities carries a mandatory death sentence, and foreigners have been sentenced to death and to long prison terms. Even small amounts of cannabis mean detention, heavy fines and deportation, and 'happy' anything offered on a beach or in a bar is a setup as often as it is a sale. There is no tolerant grey zone here of the kind you may be used to elsewhere.",
+          "severity": "essential",
+          "do": "Refuse anything offered on a beach, in a bar or by a driver, every time",
+          "dont": "Don't carry or buy any drug in Vietnam, in any quantity, for any reason"
+        },
+        {
+          "title": "It's called the American War here",
+          "body": "What you may call the Vietnam War is the American War in Vietnam, and museum framing is unapologetically one-sided — go anyway, to the War Remnants Museum and the Củ Chi tunnels, and take it as a perspective rather than an argument. Roughly two-thirds of Vietnamese were born after 1975 and the national mood is strikingly forward-looking; American visitors are among the most warmly received in the country. Ask questions, listen to the answers, and don't offer a foreign verdict on it over dinner.",
+          "severity": "important",
+          "do": "Visit the museums and ask people about their own family's experience",
+          "dont": "Don't lecture anyone about the war or correct the museum captions out loud"
+        },
+        {
+          "title": "Feet low, heads untouched",
+          "body": "The head is the most spiritual part of the body and the feet the least clean, which makes patting anyone on the head — including a delightful toddler — a genuine crossing of a line, and pointing your soles at a person, an altar or a Buddha image an insult. Sit with your legs tucked to one side on the floor, and don't rest your feet on furniture. Stepping over someone sitting on the ground rather than walking around them lands the same way.",
+          "severity": "important",
+          "do": "Tuck your feet under you when sitting and keep your hands off people's heads",
+          "dont": "Don't pat a child's head or point your feet at anyone, an altar or a Buddha"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a Hanoi café and want to get the attention of the young woman behind the counter. What do you say?",
+      "options": [
+        "Snap your fingers and point at the menu on the wall",
+        "Call out 'hello' in English across the room",
+        "'Em ơi!' or 'Chị ơi!' — the pronoun plus ơi",
+        "Wave a banknote until somebody comes over"
+      ],
+      "answer": 2,
+      "explain": "Adding ơi to the right pronoun is how everyone in Vietnam hails staff, friends and family — it's loud, standard and entirely polite.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You're introduced to Nguyễn Văn An, a man about your father's age. How do you address him?",
+      "options": [
+        "Mr Nguyễn, using the family name as you would in Europe",
+        "By his given name with a title — 'chú An' or 'Mr An'",
+        "Văn, the middle name, which functions as a first name",
+        "Just 'anh', since titles are dropped after an introduction"
+      ],
+      "answer": 1,
+      "explain": "Vietnamese names run family, middle, given — but people are addressed by the final given name, because roughly four in ten Vietnamese share the surname Nguyễn.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "You pause halfway through a family dinner in Huế. Where do your chopsticks go?",
+      "options": [
+        "Standing upright in the rice so they don't touch the table",
+        "Crossed on top of the shared serving dish",
+        "Tucked under the rim of your plate, tips hidden",
+        "Laid flat across your rice bowl or on the chopstick rest"
+      ],
+      "answer": 3,
+      "explain": "Chopsticks standing in rice mimic the incense burned for the dead at an ancestral altar — it puts a funeral image in the middle of dinner.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You're at a bia hơi in Hanoi and your glass is half empty. What normally happens?",
+      "options": [
+        "Someone at the table tops you up, and you top up theirs in return",
+        "You refill your own glass whenever you feel like another",
+        "You wait for a waiter to bring a fresh full glass",
+        "You finish it quickly to show the host you're enjoying yourself"
+      ],
+      "answer": 0,
+      "explain": "Pouring is a shared job in Vietnam — you keep an eye on everyone else's glass and they keep an eye on yours. Filling only your own looks self-absorbed.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You're invited to dinner at a Vietnamese colleague's family home. What do you take?",
+      "options": [
+        "A bunch of white chrysanthemums from the flower market",
+        "A basket of fresh fruit or good tea, handed over with both hands",
+        "A set of kitchen knives, practical and clearly useful",
+        "Nothing — guests are expected to arrive empty-handed"
+      ],
+      "answer": 1,
+      "explain": "Fruit, tea, cake or something from your own country are the safe gifts. White chrysanthemums belong at a grave and knives symbolise cutting the relationship.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You're sitting on the floor of a Vietnamese living room near the family's ancestral altar. What do you avoid?",
+      "options": [
+        "Looking at the photographs displayed on the altar",
+        "Accepting a second cup of tea from your host",
+        "Stretching your legs out so your soles face the altar",
+        "Sitting down before the youngest person in the room"
+      ],
+      "answer": 2,
+      "explain": "Feet are considered the lowest and least clean part of the body, and the altar is where the family honours its dead — soles pointed at it is a real insult.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You ask a Vietnamese supplier whether Friday is possible and get 'yes, maybe, we will try'. What have you been told?",
+      "options": [
+        "It's confirmed — 'yes' is the operative word in the sentence",
+        "They didn't understand the question and are guessing",
+        "They want more money for the same delivery date",
+        "It's probably no, phrased so that nobody loses face"
+      ],
+      "answer": 3,
+      "explain": "A flat refusal is avoided because it embarrasses both sides. Hedges, hesitation and 'it's a bit difficult' are the Vietnamese no — ask when instead of whether.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "Your hotel has billed you twice and the receptionist keeps smiling while you explain. What actually works?",
+      "options": [
+        "Stay calm, keep smiling, and restate the problem patiently",
+        "Raise your voice so they understand that it's serious",
+        "Demand the manager immediately and refuse to move",
+        "Assume the smile means they're laughing at you and leave"
+      ],
+      "answer": 0,
+      "explain": "A smile here often signals discomfort or apology rather than amusement, and public anger makes everyone lose face — calm persistence is what gets the refund.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You're visiting the Ho Chi Minh Mausoleum in Hanoi. What do you wear and do?",
+      "options": [
+        "Shorts are fine as long as you stay quiet inside",
+        "A hat and sunglasses, since the outdoor queue is long and hot",
+        "Covered shoulders and knees, no hat, hands out of pockets, silence",
+        "Anything you like — the dress code applies to Vietnamese visitors only"
+      ],
+      "answer": 2,
+      "explain": "The Mausoleum is the strictest site in Vietnam: no shorts or vests, no hats, no phones inside, arms uncrossed, hands out of pockets, and you keep moving.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "It's 34 degrees in Đà Nẵng and you're walking from the beach to a café two streets inland. What do you put on?",
+      "options": [
+        "Nothing — beachwear is normal in Vietnamese coastal towns",
+        "A shirt and shorts or a cover-up; swimwear stays on the sand",
+        "Long sleeves and sun gloves, which are compulsory in daylight",
+        "Anything at all, but only women are expected to cover up"
+      ],
+      "answer": 1,
+      "explain": "Swimwear on the sand is fine; swimwear in a café reads as sloppy. Sun sleeves and masks are a local choice against tanning, not a legal requirement.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You're handed a business card with two hands at a meeting in Ho Chi Minh City. What do you do?",
+      "options": [
+        "Take it with both hands, read it, and set it on the table in front of you",
+        "Take it one-handed and put it straight into your back pocket",
+        "Write your hotel details on the back so you don't lose them",
+        "Hand yours over first, before you look at the one you've been given"
+      ],
+      "answer": 0,
+      "explain": "The card stands in for the person: two hands to receive, a proper look, the title said out loud, and it stays visible on the table for the whole meeting.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You need a fast answer from a Vietnamese supplier. Which channel actually gets one?",
+      "options": [
+        "WhatsApp, which is the regional standard",
+        "A formal email with a read receipt attached",
+        "A LinkedIn message to the company account",
+        "Zalo, which almost everyone in Vietnam uses daily"
+      ],
+      "answer": 3,
+      "explain": "Zalo carries more Vietnamese business than email does — suppliers, colleagues, landlords and drivers all live there, and voice messages are normal.",
+      "difficulty": 1,
+      "category": "businessWork"
+    },
+    {
+      "q": "You need to cross a six-lane road in Ho Chi Minh City and the motorbikes never stop. What do you do?",
+      "options": [
+        "Wait at the kerb for a gap — one always comes eventually",
+        "Step out and walk slowly and steadily; the traffic flows around you",
+        "Run across as fast as you can between waves of bikes",
+        "Hold up a hand and expect the riders to brake for you"
+      ],
+      "answer": 1,
+      "explain": "Riders steer around anything predictable. A steady continuous walk lets them calculate a path; freezing or sprinting is what actually causes collisions.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You've had one beer with dinner and your rented scooter is parked outside. What's the legal position?",
+      "options": [
+        "Under 50mg per 100ml of blood is fine, as it is in much of Europe",
+        "The alcohol limit applies to cars only, not to motorbikes",
+        "Vietnam has a zero-alcohol limit for every driver and rider",
+        "It's legal to ride, but your rental insurance is void"
+      ],
+      "answer": 2,
+      "explain": "Any measurable alcohol is an offence for anyone driving or riding in Vietnam, including electric bikes. Fines rose sharply in 2025 and night checkpoints are routine.",
+      "difficulty": 3,
+      "category": "publicLife"
+    },
+    {
+      "q": "A friend suggests you wear a T-shirt printed with the yellow, three-striped flag of the former South Vietnam. Why is that a bad idea?",
+      "options": [
+        "It's simply dated and marks you out as a tourist",
+        "It's a football club emblem and starts arguments in bars",
+        "It's acceptable in the south but not in Hanoi",
+        "It's a banned political symbol and can bring real trouble"
+      ],
+      "answer": 3,
+      "explain": "The old southern flag is treated as a hostile political symbol in Vietnam — carrying, wearing or displaying it can mean confiscation, questioning or deportation.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "A Vietnamese friend's toddler is adorable and you reach out to pat her on the head. What's the problem?",
+      "options": [
+        "The head is the most spiritual part of the body — you don't touch it",
+        "Nothing at all; it's a normal show of affection in Vietnam",
+        "You should ask the child's own permission before touching her",
+        "It's acceptable with girls but not with boys"
+      ],
+      "answer": 0,
+      "explain": "The head is considered the seat of the spirit and the feet the least clean part of the body — patting a head, even a child's, crosses a line most people won't voice.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Xin chào",
+      "roman": "Sin chow",
+      "english": "Hello",
+      "context": "The safe universal greeting when you can't judge someone's age"
+    },
+    {
+      "native": "Chào anh / Chào chị",
+      "roman": "Chow ang / Chow chee",
+      "english": "Hello (to an older man / older woman)",
+      "context": "Warmer than xin chào and pitched at the right respect level"
+    },
+    {
+      "native": "Cảm ơn",
+      "roman": "Gam uhn",
+      "english": "Thank you",
+      "context": "Add 'nhiều' — cảm ơn nhiều — when you really mean it"
+    },
+    {
+      "native": "Xin lỗi",
+      "roman": "Sin loy",
+      "english": "Sorry / excuse me",
+      "context": "Apology and a way through a crowd, in the same two words"
+    },
+    {
+      "native": "Không, cảm ơn",
+      "roman": "Khong, gam uhn",
+      "english": "No, thank you",
+      "context": "For hawkers, refills and one more bowl you cannot manage"
+    },
+    {
+      "native": "Bao nhiêu tiền?",
+      "roman": "Bao nyew tien?",
+      "english": "How much is it?",
+      "context": "The market question; expect the price typed on a phone screen"
+    },
+    {
+      "native": "Tính tiền",
+      "roman": "Ting tien",
+      "english": "The bill, please",
+      "context": "Call 'anh ơi, tính tiền' or mime writing in the air"
+    },
+    {
+      "native": "Tạm biệt",
+      "roman": "Tam byet",
+      "english": "Goodbye",
+      "context": "Formal farewell; friends simply say chào anh or chào chị again"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Learn anh, chị and em — Vietnamese has no neutral word for 'you'",
+    "Never leave chopsticks standing upright in a bowl of rice",
+    "Shoes off at the door of any home, and at most temples",
+    "Pass money, cards and gifts with two hands, not one",
+    "Cross the road at a slow steady walk — never stop, never run",
+    "Zero alcohol if you're driving or riding anything, including e-bikes",
+    "Cover shoulders and knees for pagodas and the Ho Chi Minh Mausoleum",
+    "Check your notes: the 20,000₫ and 500,000₫ are both blue"
+  ],
+  "taboos": [
+    {
+      "title": "Chopsticks standing upright in rice",
+      "why": "It reproduces the incense burned for the dead at a family altar. The table goes quiet and someone will move them for you."
+    },
+    {
+      "title": "Patting anyone on the head",
+      "why": "The head is the most spiritual part of the body in Vietnamese thinking. Touching it, even affectionately with a child, is a genuine violation."
+    },
+    {
+      "title": "Pointing your feet at people or altars",
+      "why": "Feet are the lowest and least clean part of the body. Soles aimed at a person, an ancestral altar or a Buddha image read as contempt."
+    },
+    {
+      "title": "Making Ho Chi Minh a punchline",
+      "why": "Uncle Ho is revered well beyond party politics and his face is on every banknote. Jokes offend widely, and defacing currency is an offence."
+    },
+    {
+      "title": "Losing your temper in public",
+      "why": "Shouting makes the shouter lose face and ends the negotiation. Staying calm and smiling is what actually gets the problem fixed."
+    },
+    {
+      "title": "White chrysanthemums as a gift",
+      "why": "White and yellow chrysanthemums are grave flowers, and black or white wrapping is for funerals. Stick to fruit, tea and red or gold paper."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Khoanh tay — arms folded across the chest",
+      "meaning": "A child's respectful greeting to an elder, with a small bow of the head. Endearing here, not the closed-off posture it reads as in the West.",
+      "warning": false
+    },
+    {
+      "gesture": "Beckoning palm-down, fingers scooping",
+      "meaning": "The correct way to call someone over. Palm-up with a crooked finger is how you summon an animal and lands as an insult.",
+      "warning": true
+    },
+    {
+      "gesture": "Pointing with the index finger",
+      "meaning": "Aimed at a person it's rude — use a flat open hand or a nod of the chin instead. Pointing at menus and objects is fine.",
+      "warning": true
+    },
+    {
+      "gesture": "Two hands for the handover",
+      "meaning": "Money, cards, gifts and tea are passed with both hands, or the right hand with the left touching your own forearm. It signals respect instantly.",
+      "warning": false
+    },
+    {
+      "gesture": "Clinking your glass below an elder's",
+      "meaning": "At a toast, younger drinkers touch the rim of their glass under the senior person's rim. A small deliberate mark of respect that everyone notices.",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Vietnam is the world's second-largest coffee exporter after Brazil, and Hanoi's own contribution to the art form is coffee whipped with egg yolk.",
+    "Something like four in ten Vietnamese are called Nguyễn, which is exactly why nobody here is addressed by their surname.",
+    "Vietnamese is written in the Latin alphabet — quốc ngữ, a 17th-century missionary invention — making it the odd one out in mainland Southeast Asia.",
+    "There are well over 60 million registered motorbikes in Vietnam for a population of around 100 million people.",
+    "Hang Sơn Đoòng in Quảng Bình is the largest cave passage on earth, with room for a 40-storey building and its own jungle, river and weather.",
+    "'Bánh mì' entered the Oxford English Dictionary in 2011 — a French colonial baguette rebuilt around pâté, pickled carrot and coriander."
+  ],
+  "tipping": {
+    "summary": "Not a Vietnamese custom and never expected, but small notes go a long way in tourism",
+    "restaurant": "Not expected; 5-10% or round up at tourist places",
+    "taxi": "Round up to the nearest 10,000₫; Grab has an in-app tip",
+    "hotel": "20,000-50,000₫ a bag, and the same for housekeeping",
+    "cafeBar": "Nothing expected; leaving the coins is plenty"
+  },
+  "bestPhrase": "Chào anh / Chào chị (chow ang / chow chee) — hello to a man or a woman a little older than you"
+}

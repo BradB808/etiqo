@@ -1,0 +1,464 @@
+{
+  "id": "az",
+  "tagline": "Land of Fire, endless tea, one subject you don't raise",
+  "overview": "Azerbaijan is a Shia-majority country that spent seventy years inside the Soviet Union and came out secular, Turkic-speaking and fiercely proud of both halves of that story. The social operating system is hospitality and seniority: guests are overfed, elders are deferred to, and nothing important gets discussed before the second glass of tea. Baku is cosmopolitan and dresses like Milan; two hours inland the rules tighten considerably.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 2,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "Salam",
+    "roman": "Salam",
+    "english": "Hello",
+    "note": "Say it while shaking hands with every man present; with a woman, wait for her hand or place your right hand on your heart."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Azerbaijani greetings are physical and unhurried: hands are shaken, cheeks are kissed, and nobody gets to the point in the first minute. Age outranks everything else, so watch who walks into the room.",
+      "rules": [
+        {
+          "title": "Shake hands with every man in the room",
+          "body": "Walk into a cafe or an office and you work the room, shaking each man's hand in turn — skipping someone is a small public snub. Friends add a half-hug and a kiss on the cheek. With women, wait: many will offer a hand, but plenty prefer a nod, so let her move first.",
+          "severity": "important",
+          "do": "Go round the whole table shaking hands before you sit down",
+          "dont": "Wave a general hello at a group and take your seat"
+        },
+        {
+          "title": "Use müəllim and xanım, not Mr and Mrs",
+          "body": "The everyday respectful form is a first name plus müəllim for a man or xanım for a woman — Elçin müəllim, Leyla xanım. Müəllim literally means teacher, and it is how you address anyone senior, professional, or simply older than you. Surnames barely feature in spoken Azerbaijani.",
+          "severity": "good-to-know",
+          "do": "Say 'Elçin müəllim' to a boss, a doctor or a driver twice your age",
+          "dont": "Default to bare first names with anyone older than you"
+        },
+        {
+          "title": "Stand up when an elder walks in",
+          "body": "Age is the ranking system here. When someone noticeably older enters, everyone younger stands, and on a crowded Baku metro carriage a seat is surrendered fast and without discussion. Elders are also served tea and food first, and given the floor first.",
+          "severity": "important",
+          "do": "Get to your feet and offer your seat when an older person appears",
+          "dont": "Stay seated and keep talking while an elder is still standing"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Azerbaijani hospitality arrives as a table with no empty space left on it, and çay bookends everything. Alcohol is legal, common and entirely optional.",
+      "rules": [
+        {
+          "title": "Tea comes first, and never stops",
+          "body": "Çay arrives in a pear-shaped armudu glass before you have taken your coat off, with a saucer of cherry or white-cherry jam and cubes of hard sugar. Eat the jam by the spoonful between sips rather than stirring it in, and hold a sugar cube between your teeth if you want to drink it the old way. Refills are automatic, so say sağ olun and leave the last mouthful when you have had enough.",
+          "severity": "good-to-know",
+          "do": "Spoon the jam straight into your mouth and chase it with hot tea",
+          "dont": "Stir the jam into the glass like sugar and drown it"
+        },
+        {
+          "title": "Wait for the toast before you drink",
+          "body": "At any proper meal someone takes charge of the toasting and the glasses move to a rhythm — to the guests, to the host's parents, to the departed, to the children. Drinking your vodka or wine between toasts looks impatient, and toasting yourself is not done. Declining alcohol is easy and unremarkable: say you are driving and nobody pushes.",
+          "severity": "important",
+          "do": "Wait for 'Sağlığınıza', raise your glass and drink with everyone",
+          "dont": "Sip steadily through the meal or propose a toast to yourself"
+        },
+        {
+          "title": "Bread is not a side dish",
+          "body": "Çörək — the tandır flatbread on the table — carries real weight: people swear oaths on it, and it is never binned, dropped on the floor or laid upside down. Leftovers go into a bag hung on a fence or a tree for whoever needs them. Tear it with your hands rather than cutting it.",
+          "severity": "important",
+          "do": "Tear bread by hand and leave leftovers on the table, not the floor",
+          "dont": "Bin uneaten bread or use a piece to wipe the table clean"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Qonaq — guest — is close to a sacred category here, and you will be fed well past the point of comfort. Your job is to arrive with something small and accept graciously.",
+      "rules": [
+        {
+          "title": "Shoes off at the door, always",
+          "body": "Every home has a shoe pile inside the door and a pair of guest slippers waiting for you. Floors are covered in carpets that people sit and eat on, so shoes never come past the threshold, even for a two-minute visit. Socks with holes are the only real hazard.",
+          "severity": "important",
+          "do": "Kick your shoes off inside the door and take the slippers offered",
+          "dont": "Keep your shoes on because you are only staying a minute"
+        },
+        {
+          "title": "Odd numbers of flowers only",
+          "body": "Flowers are a standard house gift, but the count matters: odd numbers for the living, even numbers for graves and funerals. Safer still is a box of pastries, Şəki halva or good fruit, plus something for the children if there are any. Wine or brandy suits a secular Baku household but ask first for a religious one.",
+          "severity": "important",
+          "do": "Buy five or seven stems, or a box of sweets for the whole family",
+          "dont": "Hand over a bunch of six roses or an even-numbered bouquet"
+        },
+        {
+          "title": "Refuse twice, then give in",
+          "body": "Your host will press food, tea and a third helping on you, and a flat first 'no' is heard as politeness rather than a decision. Decline lightly once or twice, then accept a small amount — that is the choreography. Trying to pay for anything as a guest, in a home or a restaurant, will be genuinely resisted.",
+          "severity": "good-to-know",
+          "do": "Take a small second helping and praise the plov by name",
+          "dont": "Reach for the restaurant bill when an Azerbaijani invited you"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Conversation warms up before it gets to the point, and disagreement is softened rather than stated outright. Russian still works with most people over forty; English is the under-thirties' second language.",
+      "rules": [
+        {
+          "title": "'We'll see' usually means no",
+          "body": "A direct refusal is uncomfortable, so a no arrives wrapped: inşallah, let's see, we'll call you, it might be difficult. Nobody is stringing you along — they are declining without embarrassing either of you. Judge by whether someone volunteers a next step and a date, not by the words.",
+          "severity": "important",
+          "do": "Treat a vague answer as a soft no and ask for a concrete next step",
+          "dont": "Take 'inşallah' as a yes and start booking things around it"
+        },
+        {
+          "title": "Personal questions are friendliness",
+          "body": "Within ten minutes you may be asked your age, your salary, whether you are married and why you have no children. It is warmth and curiosity rather than intrusion, and the same questions are fair game back. A vague answer with a smile closes the subject without offence.",
+          "severity": "good-to-know",
+          "do": "Answer roughly, then turn the same question back on them",
+          "dont": "Bristle and say that's private — it reads as cold here"
+        },
+        {
+          "title": "Keep political criticism to yourself",
+          "body": "Criticising the president or the government is not a debating topic here: defamation is a criminal matter, journalists and bloggers have been jailed, and posts made on social media while you are in the country count. Azerbaijanis will steer these conversations themselves; follow their lead and don't push a local into saying something risky in public.",
+          "severity": "essential",
+          "do": "Let locals set the limits of any political conversation",
+          "dont": "Post criticism of the government or the Aliyevs while in country"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Baku dresses up. This is a city of polished shoes, blow-dries and pressed shirts, where looking scruffy reads as not bothering. The regions are more modest again.",
+      "rules": [
+        {
+          "title": "Baku is smarter than you think",
+          "body": "Locals go out looking sharp: fitted clothes, real shoes, hair done, even for an evening walk along the boulevard. Gym gear, flip-flops and beachwear on the street mark you instantly and get you worse service. No suit is needed, but a collar and clean shoes go a long way.",
+          "severity": "good-to-know",
+          "do": "Pack one smart outfit for restaurants and the Old City",
+          "dont": "Wander central Baku in shorts, sliders and a vest"
+        },
+        {
+          "title": "Cover up at mosques",
+          "body": "At Bibi-Heybat, Təzə Pir or any working mosque, women cover their hair and everyone covers knees and shoulders; shoes come off at the carpet line. Headscarves and wrap skirts are usually lent at the door. Ordinary sightseeing needs none of this — headscarves are uncommon on Baku streets.",
+          "severity": "important",
+          "do": "Carry a light scarf so any mosque stop becomes a non-event",
+          "dont": "Walk into a prayer hall in shorts or with bare shoulders"
+        },
+        {
+          "title": "Dress down as you leave the capital",
+          "body": "Şəki, Lənkəran, Naxçıvan and the mountain villages are considerably more conservative than Baku. Women in shorts or strappy tops draw stares there, and covered knees and shoulders is the comfortable default. Caspian beach clubs near Baku are relaxed about swimwear; village shorelines are not.",
+          "severity": "important",
+          "do": "Keep shoulders and knees covered outside Baku and Ganja",
+          "dont": "Wear a bikini on a public beach away from a resort"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Business runs on personal trust and on who outranks whom. Expect tea, small talk and a long approach before anything commercial is said out loud.",
+      "rules": [
+        {
+          "title": "Relationships before terms",
+          "body": "The first meeting is often about deciding whether they like you, not about the deal. Çay appears, you talk about family, Baku, football and your journey, and the commercial substance may only surface at the end or at a second meeting. Driving to the agenda in minute three reads as cold and slightly rude.",
+          "severity": "important",
+          "do": "Budget an unproductive-looking first meeting to build the relationship",
+          "dont": "Open your laptop and start pitching while the tea is being poured"
+        },
+        {
+          "title": "Talk to the person who decides",
+          "body": "Organisations are steeply hierarchical and the senior person in the room makes the call, often after everyone else has stayed quiet. Greet them first, aim your presentation at them, and don't mistake a junior's enthusiasm for approval. Once the top of the chain is convinced, decisions can come suddenly.",
+          "severity": "important",
+          "do": "Identify the most senior person and address your key points to them",
+          "dont": "Negotiate hard with juniors and assume it filters upwards"
+        },
+        {
+          "title": "Be punctual, expect flexibility",
+          "body": "You should arrive on time; your counterparts may not, and a meeting starting twenty minutes late is unremarkable. The week runs Monday to Friday, offices roughly nine to six with a long lunch around one, and August thins out as families head to the regions. Confirm on the morning of the meeting.",
+          "severity": "good-to-know",
+          "do": "Turn up on time and send a same-day confirmation message",
+          "dont": "Show visible irritation when a meeting slips half an hour"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Baku is orderly, cheap to move around and quietly heavily policed. Outside the capital, cash and patience become the two things you need most.",
+      "rules": [
+        {
+          "title": "Get a BakıKart for metro and buses",
+          "body": "Baku's metro and buses take a rechargeable BakıKart bought at any station — no cash on board, no paper tickets. The escalators are long and deep, and people stand on the right and walk on the left. Give up your seat immediately for elders, pregnant women and anyone carrying a child.",
+          "severity": "good-to-know",
+          "do": "Buy and top up a BakıKart on day one; it covers metro and buses",
+          "dont": "Try to pay a bus driver in cash and hold up the whole queue"
+        },
+        {
+          "title": "Don't photograph soldiers or borders",
+          "body": "Military installations, checkpoints, the border zones near Armenia and Iran, and police officers are all off-limits to your camera, and getting caught means at minimum a long conversation and a wiped phone. The Karabakh region requires official permission to visit at all. Everything else — Flame Towers, İçərişəhər, the bazaars — is fair game.",
+          "severity": "essential",
+          "do": "Put the phone away near any checkpoint, uniform or border fence",
+          "dont": "Photograph a soldier, a police car or a military site 'discreetly'"
+        },
+        {
+          "title": "Fix the taxi price before you move",
+          "body": "Bolt and Uber work well in Baku and remove the argument; the purple London-style cabs run on meters. Anywhere else — regional towns, the airport rank, a car that pulls over when you raise a hand — agree the fare out loud in manat before you get in. Shared minibuses between towns leave when full, not on a timetable.",
+          "severity": "good-to-know",
+          "do": "Use Bolt in Baku, and name a price before the door closes elsewhere",
+          "dont": "Get into an unmarked car and settle the fare at the destination"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Azerbaijan is a Shia-majority country that wears its religion lightly and its recent history very heavily. One subject dominates everything else.",
+      "rules": [
+        {
+          "title": "Karabakh is not small talk",
+          "body": "Three decades of war with Armenia over Nagorno-Karabakh ended with Azerbaijan retaking the territory in 2023, and almost every family has a displaced relative or a dead soldier in it. Roadside portraits of the fallen are everywhere. Let Azerbaijanis raise the subject, listen carefully if they do, and never argue the Armenian case.",
+          "severity": "essential",
+          "do": "Listen, ask gently, and accept the account you are given",
+          "dont": "Bring up Armenia, Karabakh or the war to make conversation"
+        },
+        {
+          "title": "Muslim, but not the way you expect",
+          "body": "Around ninety per cent of the country is Muslim and the majority Shia, but seventy Soviet years left a deeply secular society: alcohol is sold openly, headscarves are uncommon in Baku, and Ramadan is fasted by a minority while restaurants stay open. Muharram and Ashura, though, are marked seriously in the regions — dress dark and stay clear of processions.",
+          "severity": "good-to-know",
+          "do": "Take your cue from the household you're in, not from the map",
+          "dont": "Assume Gulf-style rules apply, or that nobody here is observant"
+        },
+        {
+          "title": "LGBTQ+: legal, but not safe to be visible",
+          "body": "Same-sex activity was decriminalised in 2000 and there is no law against it, but there are no protections either, police round-ups of LGBTQ+ people have been documented, and Azerbaijan sits at the bottom of European rights rankings year after year. Same-sex couples should expect to travel as friends in public.",
+          "severity": "essential",
+          "do": "Book twin rooms and keep affection private, as local couples do",
+          "dont": "Assume decriminalised means socially or legally protected"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You arrive late to a Baku cafe where six Azerbaijani men are already sitting. What do you do?",
+      "options": [
+        "Wave hello to the table and sit in the free chair",
+        "Greet only the person who invited you, to avoid interrupting",
+        "Go round the table shaking each man's hand before you sit",
+        "Say salam loudly from the door and wait to be seated"
+      ],
+      "answer": 2,
+      "explain": "Individual handshakes are the greeting; skipping a man because you were in a hurry is read as a deliberate slight.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "Your tea arrives in an armudu glass with a small dish of cherry jam beside it. What is the jam for?",
+      "options": [
+        "Eating by the spoonful between sips of tea",
+        "Stirring into the tea instead of sugar",
+        "Spreading on the bread that comes with it",
+        "Dipping the sugar cubes into before you chew them"
+      ],
+      "answer": 0,
+      "explain": "Azerbaijani tea is drunk unsweetened with jam eaten separately, or with a hard sugar cube held between the teeth. Stirring the jam in is not done.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You are buying flowers for your host in Ganja. How many stems do you ask for?",
+      "options": [
+        "A dozen, to be generous",
+        "Six, as a standard bunch",
+        "Ten, so it looks like a proper bouquet",
+        "Seven — an odd number"
+      ],
+      "answer": 3,
+      "explain": "Odd numbers are for the living and even numbers are taken to graves. A bouquet of six quietly turns your gift into a funeral offering.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Your Baku supplier answers a deadline question with 'inşallah, we will see'. What has just happened?",
+      "options": [
+        "The deadline is agreed and you can plan around it",
+        "You have probably been declined, politely",
+        "They need you to repeat the question more clearly",
+        "They are waiting for you to name a price"
+      ],
+      "answer": 1,
+      "explain": "Direct refusal is avoided because it embarrasses both sides. Judge by whether someone offers a concrete next step and a date, not by the words.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You want to visit Bibi-Heybat Mosque on the coast road out of Baku. What do you wear?",
+      "options": [
+        "Anything — Azerbaijan is secular so mosques are relaxed",
+        "A full abaya, bought before you go",
+        "Knees and shoulders covered, hair covered for women, shoes off",
+        "Smart trousers and shoes, with a hat for the sun"
+      ],
+      "answer": 2,
+      "explain": "Working mosques expect covered knees, shoulders and hair for women and shoes off at the carpet, even though street dress in Baku is entirely European.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "In a Baku meeting the junior manager talks throughout while the director says almost nothing. Who decides?",
+      "options": [
+        "The director — direct your key points at them regardless",
+        "The junior manager, since they clearly own the file",
+        "The team, by consensus after you leave",
+        "Whoever asks the most detailed questions"
+      ],
+      "answer": 0,
+      "explain": "Hierarchy is steep and silence from the senior person is normal. Junior enthusiasm is not approval, and the decision comes from the top of the chain.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "Driving toward the Iranian border you pass a checkpoint with a great mountain backdrop. What now?",
+      "options": [
+        "Photograph it quickly from inside the car",
+        "Ask the soldier to pose for a photo",
+        "Take the shot and delete it if anyone objects",
+        "Put the phone away and photograph the mountains later"
+      ],
+      "answer": 3,
+      "explain": "Checkpoints, border zones, military sites and police are all off-limits. Being caught costs you your photos and, at worst, several hours.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You visited Nagorno-Karabakh from the Armenian side three years ago. What happens when you fly into Baku?",
+      "options": [
+        "Nothing — the 2023 settlement wiped the slate clean",
+        "You are very likely to be refused entry and turned around",
+        "You pay a fine at the airport and continue",
+        "You need to register with the police within 48 hours"
+      ],
+      "answer": 1,
+      "explain": "Azerbaijan blacklists foreigners who entered Karabakh without Baku's permission and refuses them entry, generally permanently. Permission had to be sought in advance.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "Half a tandır loaf is left at the end of a family lunch in Şəki. What should not happen to it?",
+      "options": [
+        "It is wrapped and kept for tomorrow",
+        "It is put in a bag and hung on the gate outside",
+        "It goes in the kitchen bin with the rest of the scraps",
+        "It is torn up and put out for the birds"
+      ],
+      "answer": 2,
+      "explain": "Bread is treated as close to sacred — people swear on it. Leftovers are bagged and left out for someone or something else, never thrown away.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "Ten minutes into meeting you, an Azerbaijani asks what you earn. What's the move?",
+      "options": [
+        "Give a vague answer with a smile and ask them the same",
+        "Say politely that you don't discuss money",
+        "Change the subject to the weather",
+        "Answer precisely — anything less is seen as dishonest"
+      ],
+      "answer": 0,
+      "explain": "Salary, age and marital status are ordinary friendly questions here, not intrusions. Deflect cheerfully and volley it back; refusing outright reads as cold.",
+      "difficulty": 2,
+      "category": "communication"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Salam",
+      "roman": "Salam",
+      "english": "Hello",
+      "context": "Works any time of day, with anyone, in any setting"
+    },
+    {
+      "native": "Sağ olun",
+      "roman": "Sagh olun",
+      "english": "Thank you (polite)",
+      "context": "Also does duty as a warm goodbye — the most useful two words"
+    },
+    {
+      "native": "Zəhmət olmasa",
+      "roman": "Zahmat olmasa",
+      "english": "Please",
+      "context": "Literally 'may it be no trouble' — softens any request"
+    },
+    {
+      "native": "Bağışlayın",
+      "roman": "Baghishlayin",
+      "english": "Sorry / excuse me",
+      "context": "For apologies and for squeezing past people on the metro"
+    },
+    {
+      "native": "Hələlik",
+      "roman": "Halalik",
+      "english": "See you / bye",
+      "context": "The casual goodbye; sağ olun is the polite version"
+    },
+    {
+      "native": "Nə qədərdir?",
+      "roman": "Na qadardir?",
+      "english": "How much is it?",
+      "context": "Bazaar essential — prices come back in manat"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Shoes come off at the door of every home — slippers will appear",
+    "Odd numbers of flowers for the living; even numbers are for graves",
+    "Say sağ olun for thank you — it doubles as goodbye",
+    "Never bin bread; bag it and leave it out for someone else",
+    "Carry cash outside Baku — card acceptance thins out fast",
+    "Don't raise Karabakh or Armenia; let your host go there first"
+  ],
+  "taboos": [
+    {
+      "title": "Visiting Karabakh from the Armenian side",
+      "why": "Anyone who enters Nagorno-Karabakh without Baku's permission goes onto a published blacklist and is refused entry to Azerbaijan, in most cases permanently."
+    },
+    {
+      "title": "Calling dolma or lavash Armenian",
+      "why": "Food is a live front in the cultural argument with Armenia, and claiming a dish for the other side turns a friendly dinner cold within seconds."
+    },
+    {
+      "title": "Showing the soles of your shoes",
+      "why": "Crossing your legs so a shoe points at someone, or putting feet up on a chair or table, reads as contempt — especially toward anyone older than you."
+    },
+    {
+      "title": "Taking an old carpet home undocumented",
+      "why": "Older carpets need a Ministry of Culture export certificate and Baku airport customs do check. Buy from a dealer who supplies the paperwork or your souvenir stays behind."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Tilting the head back with a tongue click",
+      "meaning": "This means no. A single upward flick of the chin with a 'tsk' — easy to misread as a nod of agreement.",
+      "warning": false
+    },
+    {
+      "gesture": "Beckoning with your palm facing up",
+      "meaning": "Reads as calling an animal. Beckon with the palm facing down, fingers scooping toward you.",
+      "warning": true
+    },
+    {
+      "gesture": "Right hand placed on the heart",
+      "meaning": "Sincere thanks, and the correct greeting for a woman who does not shake hands with men.",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Yanar Dağ, a hillside outside Baku, has burned continuously on a natural gas seep for centuries — the nickname Land of Fire is not a metaphor.",
+    "Azerbaijan has roughly 400 mud volcanoes, well over half of all the ones on earth, and they occasionally throw flames hundreds of metres into the air.",
+    "In 1918 the Azerbaijan Democratic Republic gave women the vote — the first majority-Muslim country to do so, and ahead of the United States.",
+    "Baku sits about 28 metres below sea level, which makes it the lowest-lying capital city in the world."
+  ],
+  "tipping": {
+    "summary": "Not a tradition, but Baku restaurants add 10% service — check the bill before adding more",
+    "restaurant": "10% if no service charge is printed on the bill",
+    "taxi": "Round up to the next manat; apps need nothing",
+    "hotel": "1-2 manat a bag; 5 manat for genuine help",
+    "cafeBar": "Leave the coins; tea houses expect nothing"
+  },
+  "bestPhrase": "Sağ olun (thank you — and, conveniently, goodbye as well)"
+}

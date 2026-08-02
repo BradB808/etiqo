@@ -1,0 +1,70 @@
+{
+  "code": "norwegian-bokmal",
+  "language": "Norwegian Bokmål",
+  "pronunciationTips": [
+    "The h in hv is silent. Hva is va and hvor is vor.",
+    "sj, skj and sk before i or y all sound like sh, so stasjon is sta-SHOON.",
+    "kj and tj are a soft breathy sh, close to the h in huge. Kjøtt comes out as hyurt.",
+    "eg in jeg and deg sounds like ai, and a d at the end of a word usually goes silent: god is goo."
+  ],
+  "note": "Norwegian has no everyday word for please. Takk does most of the work, and vær så snill is saved for real requests.",
+  "words": [
+    { "native": "Hei", "roman": "hay", "english": "hello", "category": "greetings" },
+    { "native": "Ha det", "roman": "hah deh", "english": "goodbye", "category": "greetings" },
+    { "native": "Vær så snill", "roman": "VAIR saw SNILL", "english": "please", "category": "greetings" },
+    { "native": "Takk", "roman": "tahk", "english": "thank you", "category": "greetings" },
+    { "native": "Unnskyld", "roman": "OON-shül", "english": "sorry, excuse me", "category": "greetings" },
+    { "native": "Ja", "roman": "yah", "english": "yes", "category": "greetings" },
+    { "native": "Nei", "roman": "nay", "english": "no", "category": "greetings" },
+
+    { "native": "vann", "roman": "vahn", "english": "water", "category": "survival" },
+    { "native": "mat", "roman": "maht", "english": "food", "category": "survival" },
+    { "native": "toalett", "roman": "too-ah-LET", "english": "toilet", "category": "survival" },
+    { "native": "hjelp", "roman": "yelp", "english": "help", "category": "survival" },
+    { "native": "Jeg forstår ikke", "roman": "yai for-STOR IK-keh", "english": "I don't understand", "category": "survival" },
+    { "native": "Snakker du engelsk?", "roman": "SNAH-ker doo ENG-elsk", "english": "do you speak English?", "category": "survival" },
+    { "native": "Hvor mye koster det?", "roman": "vor MEE-eh KOS-ter deh", "english": "how much does it cost?", "category": "survival" },
+    { "native": "Hvor er", "roman": "vor air", "english": "where is", "category": "survival" },
+
+    { "native": "en", "roman": "ehn", "english": "one", "category": "numbers" },
+    { "native": "to", "roman": "too", "english": "two", "category": "numbers" },
+    { "native": "tre", "roman": "treh", "english": "three", "category": "numbers" },
+    { "native": "fire", "roman": "FEE-reh", "english": "four", "category": "numbers" },
+    { "native": "fem", "roman": "fem", "english": "five", "category": "numbers" },
+    { "native": "seks", "roman": "seks", "english": "six", "category": "numbers" },
+    { "native": "sju", "roman": "shoo", "english": "seven", "category": "numbers" },
+    { "native": "åtte", "roman": "OT-teh", "english": "eight", "category": "numbers" },
+    { "native": "ni", "roman": "nee", "english": "nine", "category": "numbers" },
+    { "native": "ti", "roman": "tee", "english": "ten", "category": "numbers" },
+
+    { "native": "venstre", "roman": "VEN-streh", "english": "left", "category": "directions" },
+    { "native": "høyre", "roman": "HOY-reh", "english": "right", "category": "directions" },
+    { "native": "rett fram", "roman": "ret FRAHM", "english": "straight on", "category": "directions" },
+    { "native": "her", "roman": "hair", "english": "here", "category": "directions" },
+    { "native": "stasjon", "roman": "sta-SHOON", "english": "station", "category": "directions" },
+    { "native": "flyplass", "roman": "FLEE-plahs", "english": "airport", "category": "directions" },
+
+    { "native": "regningen", "roman": "RYE-ning-en", "english": "the bill", "category": "food" },
+    { "native": "meny", "roman": "meh-NEE", "english": "menu", "category": "food" },
+    { "native": "vegetarianer", "roman": "veh-geh-tah-ree-AH-ner", "english": "vegetarian", "category": "food" },
+    { "native": "uten kjøtt", "roman": "OO-ten HYURT", "english": "no meat", "category": "food" },
+    { "native": "nydelig", "roman": "NEE-deh-lee", "english": "delicious", "category": "food" },
+    { "native": "kaffe", "roman": "KAF-feh", "english": "coffee", "category": "food" },
+    { "native": "allergi", "roman": "ah-lehr-GEE", "english": "allergy", "category": "food" },
+
+    { "native": "penger", "roman": "PENG-er", "english": "money", "category": "shopping" },
+    { "native": "kontanter", "roman": "kon-TAN-ter", "english": "cash", "category": "shopping" },
+    { "native": "kort", "roman": "kort", "english": "card", "category": "shopping" },
+    { "native": "dyrt", "roman": "deert", "english": "expensive", "category": "shopping" },
+    { "native": "kvittering", "roman": "kvit-TEH-ring", "english": "receipt", "category": "shopping" },
+
+    { "native": "i dag", "roman": "ee DAHG", "english": "today", "category": "time" },
+    { "native": "i morgen", "roman": "ee MOR-en", "english": "tomorrow", "category": "time" },
+    { "native": "nå", "roman": "naw", "english": "now", "category": "time" },
+    { "native": "Hva er klokka?", "roman": "vah air KLOK-kah", "english": "what time is it?", "category": "time" },
+
+    { "native": "politi", "roman": "poo-lee-TEE", "english": "police", "category": "emergency" },
+    { "native": "lege", "roman": "LEH-geh", "english": "doctor", "category": "emergency" },
+    { "native": "Jeg har gått meg bort", "roman": "yai hahr got may boort", "english": "I'm lost", "category": "emergency" }
+  ]
+}

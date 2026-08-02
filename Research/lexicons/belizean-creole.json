@@ -1,0 +1,70 @@
+{
+  "code": "belizean-creole",
+  "language": "Belizean Creole",
+  "pronunciationTips": [
+    "There is no th sound. Three is chree, that is dat, with is wid.",
+    "Words ending in -er come out as -a. Water is waata, doctor is dakta.",
+    "k and g before an a often take a y glide. Girl is gyal, can't is kyaan, card is kyaad.",
+    "Kriol is spelled the way it sounds, so read every letter. Long vowels are doubled or paired: aa, ee, oo, oa, ai."
+  ],
+  "note": "English is Belize's official language and all signage is in it. Kriol is the everyday lingua franca, so a few words buy real goodwill.",
+  "words": [
+    { "native": "Gud maanin", "roman": "gud MAA-nin", "english": "hello", "category": "greetings" },
+    { "native": "Lata", "roman": "LAH-ta", "english": "goodbye", "category": "greetings" },
+    { "native": "Pleez", "roman": "pleez", "english": "please", "category": "greetings" },
+    { "native": "Tenk yu", "roman": "tenk yoo", "english": "thank you", "category": "greetings" },
+    { "native": "Skyooz mi", "roman": "SKYOOZ mee", "english": "excuse me", "category": "greetings" },
+    { "native": "Yes", "roman": "yes", "english": "yes", "category": "greetings" },
+    { "native": "Noh", "roman": "noh", "english": "no", "category": "greetings" },
+
+    { "native": "Waata", "roman": "WAA-ta", "english": "water", "category": "survival" },
+    { "native": "Food", "roman": "food", "english": "food", "category": "survival" },
+    { "native": "Batroom", "roman": "BAT-room", "english": "toilet", "category": "survival" },
+    { "native": "Help mi!", "roman": "help mee", "english": "help", "category": "survival" },
+    { "native": "Ah noh andastan", "roman": "ah noh AN-da-stan", "english": "I don't understand", "category": "survival" },
+    { "native": "Yu taak Inglish?", "roman": "yoo TAAK ING-glish", "english": "do you speak English", "category": "survival" },
+    { "native": "How moch fi dis?", "roman": "how MOCH fi dis", "english": "how much is this", "category": "survival" },
+    { "native": "Weh paat ih deh?", "roman": "weh PAAT ih DEH", "english": "where is it", "category": "survival" },
+
+    { "native": "Wan", "roman": "wan", "english": "one", "category": "numbers" },
+    { "native": "Too", "roman": "too", "english": "two", "category": "numbers" },
+    { "native": "Chree", "roman": "chree", "english": "three", "category": "numbers" },
+    { "native": "Foa", "roman": "foa", "english": "four", "category": "numbers" },
+    { "native": "Faiv", "roman": "faiv", "english": "five", "category": "numbers" },
+    { "native": "Siks", "roman": "siks", "english": "six", "category": "numbers" },
+    { "native": "Seven", "roman": "SE-ven", "english": "seven", "category": "numbers" },
+    { "native": "Ayt", "roman": "ayt", "english": "eight", "category": "numbers" },
+    { "native": "Nain", "roman": "nain", "english": "nine", "category": "numbers" },
+    { "native": "Ten", "roman": "ten", "english": "ten", "category": "numbers" },
+
+    { "native": "Lef", "roman": "lef", "english": "left", "category": "directions" },
+    { "native": "Rait", "roman": "rait", "english": "right", "category": "directions" },
+    { "native": "Chrait", "roman": "chrait", "english": "straight on", "category": "directions" },
+    { "native": "Ya", "roman": "yah", "english": "here", "category": "directions" },
+    { "native": "Bos stap", "roman": "bos stap", "english": "bus stop", "category": "directions" },
+    { "native": "Airpoat", "roman": "AIR-poat", "english": "airport", "category": "directions" },
+
+    { "native": "Bil", "roman": "bil", "english": "bill", "category": "food" },
+    { "native": "Menyu", "roman": "MEN-yoo", "english": "menu", "category": "food" },
+    { "native": "Vegetarian", "roman": "vej-ih-TAIR-yan", "english": "vegetarian", "category": "food" },
+    { "native": "Ah noh eat meat", "roman": "ah noh eet meet", "english": "I don't eat meat", "category": "food" },
+    { "native": "Ih swit!", "roman": "ih SWIT", "english": "delicious", "category": "food" },
+    { "native": "Beer", "roman": "BEE-ya", "english": "beer", "category": "food" },
+    { "native": "Allergy", "roman": "AL-a-jee", "english": "allergy", "category": "food" },
+
+    { "native": "Moni", "roman": "MO-nee", "english": "money", "category": "shopping" },
+    { "native": "Kyash", "roman": "kyash", "english": "cash", "category": "shopping" },
+    { "native": "Kyaad", "roman": "kyaad", "english": "card", "category": "shopping" },
+    { "native": "Expensiv", "roman": "eks-PEN-siv", "english": "expensive", "category": "shopping" },
+    { "native": "Risiit", "roman": "ri-SEET", "english": "receipt", "category": "shopping" },
+
+    { "native": "Tudeh", "roman": "too-DEH", "english": "today", "category": "time" },
+    { "native": "Tumaaro", "roman": "too-MAA-ro", "english": "tomorrow", "category": "time" },
+    { "native": "Rait now", "roman": "rait now", "english": "now", "category": "time" },
+    { "native": "Da weh taim?", "roman": "da weh TAIM", "english": "what time is it", "category": "time" },
+
+    { "native": "Poalis", "roman": "POA-lis", "english": "police", "category": "emergency" },
+    { "native": "Dakta", "roman": "DAK-ta", "english": "doctor", "category": "emergency" },
+    { "native": "Ah lass", "roman": "ah LASS", "english": "I'm lost", "category": "emergency" }
+  ]
+}

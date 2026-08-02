@@ -1,0 +1,688 @@
+{
+  "id": "ng",
+  "tagline": "Greet the elder, mind the pepper, dress like it matters",
+  "overview": "Nigeria is loud, fast, deeply religious and organised almost entirely around respect for age and rank — the word you will use most is 'sir' or 'ma'. It is also several countries in one: a largely Muslim north where alcohol is illegal in twelve states, a Christian south-west and south-east with their own languages and courtesies, and Lagos, which runs on its own hustle and its own English. Get the greeting right, use your right hand, and Nigerians will carry you the rest of the way.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 2,
+    "directness": 4,
+    "personalSpace": 2,
+    "hierarchy": 5,
+    "expressiveness": 5
+  },
+  "greeting": {
+    "native": "How far?",
+    "roman": "How far?",
+    "english": "How's it going?",
+    "note": "Nigerian Pidgin's universal opener, said with a warm unhurried handshake that often finishes with a finger snap between friends."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Nothing in Nigeria starts before the greeting, and the greeting is layered with age: who you greet first, how low you go and which hand you use all carry meaning. English is official, Pidgin is the true national language, and Hausa, Yoruba and Igbo each bring their own courtesies.",
+      "rules": [
+        {
+          "title": "'Sir' and 'ma' are not optional",
+          "body": "Nigerians attach 'sir' and 'ma' to almost everything said to anyone older or senior — waiters, drivers, ministers and your friend's mother all get them. Dropping them doesn't read as friendly informality; it reads as someone who wasn't brought up well. Keep using them even after you're on first-name terms.",
+          "severity": "important",
+          "do": "Say 'Good morning, sir' or 'Good afternoon, ma' before you say anything else",
+          "dont": "Don't assume a casual 'hey' will land as warmth rather than carelessness"
+        },
+        {
+          "title": "Bow, dip or kneel for elders",
+          "body": "Among the Yoruba a young man traditionally prostrates (dobale) and a young woman kneels (ikunle) to greet an elder; a deep bow or a bend at the knee is what visitors are expected to manage. In the north a slight bow with the right hand over the heart works, and among the Igbo a two-handed handshake with a dip of the head does the job. Nobody expects perfection — they notice enormously that you tried.",
+          "severity": "important",
+          "do": "Bend, bow or dip your head when greeting anyone visibly older than you",
+          "dont": "Don't stay bolt upright and stick a hand out at someone's grandmother"
+        },
+        {
+          "title": "The handshake, and the snap at the end",
+          "body": "Nigerian handshakes are warm and unhurried, often held through the first few exchanges of pleasantries. Between friends and peers it can finish with a click — you slide your middle fingers apart and snap them as the hands separate. Wait to be offered it, then follow their lead and enjoy the moment.",
+          "severity": "good-to-know",
+          "do": "Let the other person set the pace and the finish of the handshake",
+          "dont": "Don't force the finger snap on an elder, a cleric or a first business meeting"
+        },
+        {
+          "title": "Uncle, Aunty, Egbon — never the first name",
+          "body": "Anyone a generation above you is 'Uncle' or 'Aunty', related to you or not, and older people in your own generation get 'Brother', 'Sister' or the Yoruba 'Egbon'. Calling your friend's fifty-five-year-old mother by her first name is genuinely shocking. When in doubt, ask what to call someone — the question itself is polite.",
+          "severity": "important",
+          "do": "Default to Uncle, Aunty, sir or ma until you're specifically told otherwise",
+          "dont": "Don't use an elder's first name just because they used yours"
+        },
+        {
+          "title": "Ask after the family before the business",
+          "body": "A Nigerian greeting expands: how are you, how is work, how is the family, how is your mother. Answering 'fine' and moving straight to your question truncates the ritual and makes you seem cold. Learn 'How far?' — the Pidgin opener that works on a market trader, a banker or a taxi driver, answered with 'I dey' or 'I dey kampe'.",
+          "severity": "important",
+          "do": "Ask after their family and their work before you raise what you came for",
+          "dont": "Don't open with your request, however nicely you said good morning first"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Nigerian food is starchy, soupy and seriously peppered, and a great deal of it is eaten with the fingers. Portions are generous to the point of insistence, and the whole business of feeding you is how affection gets expressed.",
+      "rules": [
+        {
+          "title": "How to eat swallow",
+          "body": "Pounded yam, eba, amala and fufu — the family of dough called 'swallow' — is torn off with the fingers of your right hand, rolled into a ball, dented with the thumb and dipped in egusi, okra or ogbono soup. Then you swallow it whole, without chewing; grinding your way through a lump is the visitor's giveaway. Wash your hands in the bowl of water that comes round first.",
+          "severity": "important",
+          "do": "Pinch, roll, dip and swallow — right hand only, and wash before and after",
+          "dont": "Don't chew the swallow or reach for cutlery before you've had a go"
+        },
+        {
+          "title": "'You are invited' — and how to answer",
+          "body": "Nigerians eating in an office, a bus park or a doorway will say 'You are invited' to almost anyone walking past, and it's meant sincerely as a courtesy. You aren't obliged to accept: 'Thank you, enjoy your meal' is a complete and polite answer. Walking past a colleague's lunch in silence, though, is the odd move.",
+          "severity": "good-to-know",
+          "do": "Answer 'Thank you' warmly, and take a token bite if you have the time",
+          "dont": "Don't ignore the offer or treat it as an empty formula"
+        },
+        {
+          "title": "The pepper is not a bluff",
+          "body": "Nigerian heat comes from scotch bonnet — ata rodo — and it is applied without irony to jollof, pepper soup, stews and grilled fish. Ask for 'small pepper' and you will still find it hot. Suya, the skewered street beef, arrives rolled in yaji, a peanut-and-chilli spice mix that is the entire point of it.",
+          "severity": "good-to-know",
+          "do": "Ask for 'small pepper' the first few times, and drink cold malt to cool down",
+          "dont": "Don't order the pepper left out entirely and then pass judgement on the food"
+        },
+        {
+          "title": "Alcohol stops at the Sharia line",
+          "body": "In Lagos, Abuja, Port Harcourt and most of the south, the beer parlour is a social institution — Star, Gulder, palm wine and small chops on the side. In the twelve northern states that adopted Sharia criminal law, including Kano, Sokoto, Zamfara and Kaduna, alcohol is banned and hisbah enforcement squads do seize and destroy stock. Buy, carry and drink accordingly.",
+          "severity": "essential",
+          "do": "Check which state you're in before you buy or carry alcohol in the north",
+          "dont": "Don't take drink into Kano, Sokoto or Zamfara, or drink openly there"
+        },
+        {
+          "title": "Whoever invited, pays",
+          "body": "There is no splitting a bill item by item in most Nigerian company; the person who did the inviting, or the most senior at the table, settles it, and pushing to go halves can read as a slight against their hosting. Offer once, sincerely, then let them win and return the favour later. Cash is still king, and you'll often be asked to transfer when the card machine fails.",
+          "severity": "important",
+          "do": "Offer once, then accept graciously and pick up the next one yourself",
+          "dont": "Don't propose splitting the bill down to the naira with a senior host"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Nigerian hospitality is fast and total: you will be sat down, fed, introduced to everyone in the compound and asked to stay longer. Turning up empty-handed is one of the few things that genuinely lands badly.",
+      "rules": [
+        {
+          "title": "Bring drinks, fruit or something for the kids",
+          "body": "A crate of minerals (soft drinks) or Maltina, a bag of good fruit or a box of pastries all work, and in wealthier Lagos homes a bottle of wine is fine. Anything for the children — sweets, biscuits, small notes — is appreciated more than anything for the adults. Hand the gift over with your right hand, or with both.",
+          "severity": "important",
+          "do": "Take a crate of minerals or malt, plus something small for the children",
+          "dont": "Don't arrive at a family home with nothing at all in your hands"
+        },
+        {
+          "title": "The kola nut is a ceremony, not a snack",
+          "body": "In Igbo homes and at eastern gatherings a kola nut is presented on a saucer to honour a guest — 'he who brings kola brings life'. The oldest man present prays over it, breaks it and shares the lobes; a guest never breaks it himself. Take a piece when it reaches you even if you only nibble it, because the taste is fiercely bitter.",
+          "severity": "important",
+          "do": "Wait for the eldest to bless and break the kola, then take your piece",
+          "dont": "Don't break the kola nut yourself because it was set down in front of you"
+        },
+        {
+          "title": "Say yes to the drink",
+          "body": "Within a minute of sitting down you'll be offered water, then a mineral, then food, whether or not you're hungry. Refusing everything reads as suspicion of the household. Take the water at minimum — in many homes the offer of water is the formal welcome, and waving it away is a real snub.",
+          "severity": "important",
+          "do": "Accept the water even if you accept nothing else on offer",
+          "dont": "Don't turn down every single offer with 'I've just eaten'"
+        },
+        {
+          "title": "Aso ebi means buying the fabric",
+          "body": "If you're invited to a Nigerian wedding or a big owambe party, the hosts often nominate an aso ebi — a specific cloth that guests buy and have tailored so the crowd matches. Being asked to buy it is an inclusion, not a shakedown, and the money helps fund the day. If you can't manage the outfit, at least wear the colours.",
+          "severity": "good-to-know",
+          "do": "Buy the aso ebi if it's offered, or turn up in the party's colours",
+          "dont": "Don't wear white to a wedding or out-dress the couple on their own day"
+        },
+        {
+          "title": "Let the host see you off",
+          "body": "Leaving a Nigerian home is a process: you announce you're going, are told to sit back down, are given food to take away, and are finally walked to your car or the gate. Standing up and heading for the door is abrupt. Build twenty minutes of goodbye into your plans.",
+          "severity": "good-to-know",
+          "do": "Announce your departure early and let the host walk you out to the gate",
+          "dont": "Don't slip away quietly or refuse the food pressed on you at the door"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Nigerian conversation is fast, loud, funny and full of overlapping voices — and none of that is conflict. What it is not is flat: silence, understatement and mumbling all read as sulking or scheming.",
+      "rules": [
+        {
+          "title": "Loud is not angry",
+          "body": "Two Nigerians can appear to be having a furious row over the price of tomatoes and then part as friends. Volume, gesture and repetition are the ordinary register of conversation, particularly in the south. Don't intervene, don't apologise on anyone's behalf, and don't drop your own voice to a whisper in protest.",
+          "severity": "good-to-know",
+          "do": "Match the energy in the room and keep hold of your sense of humour",
+          "dont": "Don't read a loud exchange as a fight or try to calm anyone down"
+        },
+        {
+          "title": "Never contradict an elder head-on",
+          "body": "Nigerians are direct among peers, sometimes startlingly so, but that flattens completely when talking upwards. Publicly correcting your host, your senior colleague or anyone older costs them face and costs you standing. Raise it privately afterwards, or lead with 'sir, please help me understand'.",
+          "severity": "important",
+          "do": "Disagree with seniors privately, and frame it as asking to be helped",
+          "dont": "Don't correct or contradict an older person in front of other people"
+        },
+        {
+          "title": "The Nigerian English decoder",
+          "body": "'I'm coming' means 'I'm leaving but I'll be back'. 'Now now' means immediately, while 'now' can mean sometime today. 'Well done' is a greeting to anyone working, not praise for the work. 'Take heart' is condolence, and 'flash me' means give me a missed call. Learn those five and you'll stop misreading half your conversations.",
+          "severity": "important",
+          "do": "Ask what a phrase means when it doesn't land — nobody minds explaining",
+          "dont": "Don't take 'I'm coming' literally and stand there waiting for a return"
+        },
+        {
+          "title": "'Sorry' is sympathy, not fault",
+          "body": "If you stumble, sneeze, drop something or spill your drink, the nearest Nigerian will say 'sorry' — often 'sorry o' — and they are not accepting blame. It is the standard expression of fellow-feeling for any small misfortune. Say it back when it happens to someone else; it costs nothing and lands warmly.",
+          "severity": "good-to-know",
+          "do": "Say 'sorry' to anyone who trips, spills something or has a rough day",
+          "dont": "Don't answer with 'it wasn't your fault' — you'll only confuse everyone"
+        },
+        {
+          "title": "Expect personal questions",
+          "body": "Within an hour of meeting you a Nigerian may ask your religion, your marital status, whether you have children and roughly what you earn. It's warmth and placement, not intrusion. Answer what you're comfortable with, deflect the rest with a joke, and brace for follow-ups on marriage if you're over thirty and single.",
+          "severity": "good-to-know",
+          "do": "Answer lightly, redirect with humour, and ask the same questions back",
+          "dont": "Don't bristle or announce that the question is inappropriate — it isn't here"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Nigerians dress, and dress deliberately: fabric, tailoring and shoes are read as information about who you are and how seriously to take you. Turning up scruffy is the most common and most avoidable mistake a visitor makes.",
+      "rules": [
+        {
+          "title": "Underdressing is the visible mistake",
+          "body": "For church, an office, a restaurant or anyone's home, Nigerians will be sharper than you expect — pressed shirts, polished shoes, tailored dresses. Lagos in particular treats appearance as information. Travel clothes, hiking sandals and a crumpled T-shirt buy you slower service and less respect than you'd like.",
+          "severity": "important",
+          "do": "Pack one properly smart outfit and shoes you can actually polish",
+          "dont": "Don't wear shorts or flip-flops to an office, a church or a restaurant"
+        },
+        {
+          "title": "Traditional dress is a compliment",
+          "body": "Wearing Nigerian clothing — a kaftan or agbada for men, an ankara dress and gele headwrap for women — is welcomed, and having something made by a local tailor is a two-day, low-cost pleasure. Get help tying a gele, because it is genuinely difficult. Save the big pieces for parties and church rather than the airport.",
+          "severity": "good-to-know",
+          "do": "Have something made by a tailor and wear it to the party you're invited to",
+          "dont": "Don't mix ceremonial pieces at random or treat traditional dress as fancy dress"
+        },
+        {
+          "title": "The north expects modesty",
+          "body": "In Kano, Sokoto, Maiduguri and across the largely Muslim north, women should cover shoulders, arms and legs and carry a scarf for the head near mosques, and men should skip shorts and sleeveless tops. Outside religious buildings this isn't law, but it is a strong expectation and following it visibly changes how you're treated.",
+          "severity": "important",
+          "do": "Wear long sleeves and long trousers or skirts, and keep a scarf handy",
+          "dont": "Don't wear vests, shorts or tight clothing in northern cities"
+        },
+        {
+          "title": "Beachwear belongs on the beach",
+          "body": "Tarkwa Bay, Elegushi and the Lekki beaches are relaxed enough for swimwear, though plenty of Nigerian women swim in shorts and a T-shirt. Nobody walks into a Lagos street, bar or restaurant in a bikini. Cover up the moment you leave the sand.",
+          "severity": "good-to-know",
+          "do": "Throw a shirt and shorts over swimwear before you leave the beach",
+          "dont": "Don't wander through town or into a bar in swimwear"
+        },
+        {
+          "title": "Camouflage is for soldiers only",
+          "body": "Wearing military camouflage print as a civilian is prohibited in Nigeria, and people are regularly stopped, harassed or detained for it — including tourists in camo shorts or with camo rucksacks. The same applies to anything resembling police or army uniform. Leave every camo-patterned item at home.",
+          "severity": "essential",
+          "do": "Leave camouflage clothing, caps and rucksacks out of your luggage entirely",
+          "dont": "Don't wear or carry anything in military print anywhere in Nigeria"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Nigerian business runs on relationships, hierarchy and titles, and moves in bursts: weeks of nothing, then everything at once. WhatsApp, not email, is where the real decisions get made.",
+      "rules": [
+        {
+          "title": "Titles are the whole point",
+          "body": "Business cards here carry a stack: Chief, Alhaji or Alhaja, Dr, Engr, Barr., plus national honours like OON or MFR. Traditional chieftaincy titles are genuine status and are used in professional settings. Greet the most senior person in the room first, use their full title, and read the card properly before you put it away.",
+          "severity": "important",
+          "do": "Greet the most senior person first and use every title on their card",
+          "dont": "Don't shorten 'Chief (Dr.) Adeyemi' to a first name because you've met twice"
+        },
+        {
+          "title": "Build in an hour for Lagos traffic",
+          "body": "The local term is 'go slow' and it can turn a nine-kilometre trip into two hours. Meetings start late and everyone knows why, but you should still be early — being the one who kept the room waiting is a poor first impression even here. Confirm the meeting the same morning, because plans move.",
+          "severity": "important",
+          "do": "Leave absurdly early, confirm that morning, and carry a charged power bank",
+          "dont": "Don't book three meetings in one Lagos day across different parts of the city"
+        },
+        {
+          "title": "Relationship first, contract second",
+          "body": "Expect two or three meetings that produce no decision at all — church, family, football and your impressions of Nigeria come first, and the deal surfaces afterwards. Trying to shortcut to the agenda reads as untrustworthy. Go to the lunch, take the Sunday call, and remember the names of people's children.",
+          "severity": "important",
+          "do": "Invest in the social meetings that appear to accomplish nothing at all",
+          "dont": "Don't push for a decision in the first meeting or decline the hospitality"
+        },
+        {
+          "title": "WhatsApp is the office",
+          "body": "Deals, invoices, documents and staff coordination all run through WhatsApp, and you will be added to groups without being asked. Voice notes are normal and often preferred; a two-minute voice note is not an imposition here. Email exists for formal paperwork, but if you want an answer today, message.",
+          "severity": "good-to-know",
+          "do": "Share a number, expect group adds, and answer voice notes with voice notes",
+          "dont": "Don't send a formal email and then wonder why nobody has replied"
+        },
+        {
+          "title": "Handling a request for 'something'",
+          "body": "Requests for a 'dash', a 'settlement' or 'something for the boys' still surface with some officials, and your own country's anti-bribery law follows you abroad. Stay warm, never lose your temper, ask for the official fee and a receipt, mention that your employer requires documentation, and be willing to come back tomorrow. Patience beats outrage every time.",
+          "severity": "essential",
+          "do": "Ask for the official charge and a receipt, and stay unfailingly polite",
+          "dont": "Don't hand over cash to speed things up, and don't film or threaten anyone"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Lagos alone moves twenty-odd million people a day with almost no rail, so public life is improvised, crowded and surprisingly good-humoured. The two things most likely to get you into real trouble are your camera and your cash.",
+      "rules": [
+        {
+          "title": "Danfo, keke and the traffic economy",
+          "body": "Yellow danfo minibuses and keke napep tricycles run fixed routes with a conductor shouting the destination out of the door, and okada motorbike taxis are banned across much of central Lagos. Ride-hailing apps are the easy option for visitors, and you should agree a price before you get into any unmetered taxi. Keep the doors locked and your phone out of sight in slow traffic.",
+          "severity": "important",
+          "do": "Use ride apps, agree fares up front, and keep your phone off your lap",
+          "dont": "Don't flag an okada in central Lagos or hang an arm out of the window"
+        },
+        {
+          "title": "Never spray, fold or step on naira",
+          "body": "Throwing banknotes over a dancer or a bride — 'spraying' — is a beloved party custom and also an offence under Section 21 of the Central Bank of Nigeria Act, punishable by at least six months' imprisonment or a ₦50,000 fine. The EFCC has prosecuted well-known celebrities for it and courts have handed down jail terms. Pass cash over flat, with your right hand.",
+          "severity": "essential",
+          "do": "Hand notes over flat and clean, and let Nigerians make their own choices",
+          "dont": "Don't throw naira over anyone, stand on notes, or deface them for a photo"
+        },
+        {
+          "title": "Checkpoints: greet, comply, stay calm",
+          "body": "Police and army checkpoints are routine on Nigerian roads. Slow down, wind the window part-way, greet the officer properly, keep your documents and a photocopy of your passport data page to hand, and answer plainly. Never film, never argue, and say out loud what you're reaching for before you reach.",
+          "severity": "essential",
+          "do": "Greet the officer, keep documents ready, and stay unhurried and friendly",
+          "dont": "Don't film a checkpoint, argue, or make sudden movements inside the car"
+        },
+        {
+          "title": "Put the camera away near anything official",
+          "body": "Photographing airports, bridges, government buildings, oil infrastructure, police and soldiers can get you detained, and it happens to tourists regularly. There is no useful appeal to press freedom in the moment. Ask before photographing individuals too, especially in markets and in the north, where some people object on religious grounds.",
+          "severity": "essential",
+          "do": "Ask permission for portraits and keep the phone down anywhere near uniforms",
+          "dont": "Don't photograph bridges, airports, military sites or officers, ever"
+        },
+        {
+          "title": "Dash is the small change of daily life",
+          "body": "A small dash — ₦500 or ₦1,000 — goes to the man who watched your car, the fuel attendant, the porter, the guard who found you a table. It is a tip rather than a bribe, and it is what keeps a hundred tiny services running. Carry low-denomination notes, because nobody ever has change.",
+          "severity": "good-to-know",
+          "do": "Keep a wad of ₦500 and ₦1,000 notes for small dashes through the day",
+          "dont": "Don't hand over a ₦10,000 note and expect anyone to break it for you"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Nigeria is one of the most religiously observant countries on earth, and faith is worn openly rather than kept private. History and ethnicity, by contrast, are handled carefully — and a foreigner's verdict on either is rarely wanted.",
+      "rules": [
+        {
+          "title": "Faith is public, constant and assumed",
+          "body": "Shop names, bus slogans, greetings and board meetings are threaded with 'God willing', 'by His grace' and 'we thank God'. Sundays vanish into church across the south and Friday afternoons empty for Jumu'ah in the north. Being asked which church you attend is small talk, not an interrogation.",
+          "severity": "important",
+          "do": "Answer questions about faith honestly but gently, and respect the calendar",
+          "dont": "Don't mock anyone's religion, prosperity preachers very much included"
+        },
+        {
+          "title": "Ramadan changes the northern day",
+          "body": "During Ramadan in Kano, Sokoto, Maiduguri and across the Muslim north, eating, drinking or smoking in public during daylight is offensive and in some states can attract hisbah attention. Restaurants shut during the day and the city comes alive after sunset. Eat privately, and accept an iftar invitation if one comes — they're given freely.",
+          "severity": "essential",
+          "do": "Eat and drink out of sight during daylight hours in the north in Ramadan",
+          "dont": "Don't swig from a water bottle on a Kano street during fasting hours"
+        },
+        {
+          "title": "Same-sex relationships are criminalised",
+          "body": "The Same-Sex Marriage (Prohibition) Act 2014 carries up to fourteen years for a same-sex marriage or civil union and ten years for a public show of same-sex affection or for running or supporting an LGBTQ+ organisation. In the twelve northern Sharia states, Islamic criminal codes provide for far harsher penalties for men, including death. Arrests and mob violence both occur.",
+          "severity": "essential",
+          "do": "Know the law and be extremely discreet if any of it applies to you",
+          "dont": "Don't assume private is safe, or that cosmopolitan Lagos is an exception"
+        },
+        {
+          "title": "Biafra and ethnicity are not small talk",
+          "body": "The civil war of 1967 to 1970 killed perhaps a million people, and Biafran separatism remains a live and heavily policed issue in the south-east. 'Where are you from?' is a question about state of origin and ethnicity, and it carries weight. Listen, ask questions, and keep your conclusions about Hausa-Fulani, Yoruba and Igbo politics to yourself.",
+          "severity": "important",
+          "do": "Ask people about their own state and listen without offering a verdict",
+          "dont": "Don't opine on Biafra, IPOB, or which ethnic group really runs Nigeria"
+        },
+        {
+          "title": "Never shout 'thief' in a crowd",
+          "body": "Mob justice is a real and lethal phenomenon in Nigerian markets and streets, and an accusation of theft shouted in public can get someone beaten or killed before anybody establishes the facts. If you're robbed, move away, tell a trader or a security guard quietly, and report it at a station. Your outrage is not worth a life.",
+          "severity": "essential",
+          "do": "Report a theft quietly to security or the police, away from the crowd",
+          "dont": "Don't shout 'ole!' or point at a suspected thief in a public place"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You arrive at a Lagos office to meet a 60-year-old manager you've never met. How do you open?",
+      "options": [
+        "'Hey, how's it going?' with a wave",
+        "'Good morning' plus his first name, to seem friendly",
+        "'Good morning, sir' — then wait to be told what else to call him",
+        "A hug and 'my brother', which Nigerians appreciate"
+      ],
+      "answer": 2,
+      "explain": "'Sir' and 'ma' are the baseline for anyone older or senior, and staying formal until invited otherwise costs you nothing.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "At a Yoruba family home in Ibadan, your friend drops to the floor as he greets his grandfather. What's happening?",
+      "options": [
+        "He's prostrating — 'dobale', the traditional greeting to an elder",
+        "He's apologising for arriving so late in the day",
+        "He's beginning a prayer and you should kneel too",
+        "He's looking for something he dropped on the way in"
+      ],
+      "answer": 0,
+      "explain": "Yoruba men prostrate and women kneel to greet elders. Visitors aren't expected to hit the floor, but a deep bow is noticed and appreciated.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "A ball of pounded yam and a bowl of egusi soup arrive with no cutlery. What do you do?",
+      "options": [
+        "Ask for a spoon; visitors are always given one on request",
+        "Break the yam with both hands and pass pieces around the table",
+        "Drink the soup first, then eat the yam on its own afterwards",
+        "Pinch yam with your right hand, dip it in the soup, and swallow it whole"
+      ],
+      "answer": 3,
+      "explain": "Swallow is scooped and swallowed, not chewed, and strictly with the right hand — the left is reserved for the bathroom.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You walk past colleagues eating lunch in Abuja and one says 'You are invited.' What do they mean?",
+      "options": [
+        "They'd like you to settle the bill on your way out",
+        "It's a courtesy offer — thank them, and take a token bite if you have time",
+        "There's a meeting after lunch that you're expected to attend",
+        "They're inviting you to their home later in the week"
+      ],
+      "answer": 1,
+      "explain": "The offer is a sincere reflex of Nigerian politeness. You can decline warmly, but ignoring it entirely is the odd move.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "At an Igbo home in Enugu a kola nut is brought out on a saucer in front of you. What happens next?",
+      "options": [
+        "You break it, since it has been placed before you as the guest",
+        "Everyone takes a lobe straight away, before any prayer is said",
+        "The oldest man present prays over it, breaks it, and shares the lobes",
+        "It's purely decorative and shouldn't be touched at all"
+      ],
+      "answer": 2,
+      "explain": "Kola is a formal welcome — 'he who brings kola brings life' — and only the eldest breaks it. Take your piece when it reaches you.",
+      "difficulty": 3,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You've been invited to Sunday lunch with a family in Port Harcourt. What do you bring?",
+      "options": [
+        "A crate of minerals or malt, plus something small for the children",
+        "Nothing — in Nigeria the invitation itself is considered the gift",
+        "A single bottle of wine, handed over with your left hand",
+        "A large cash gift presented to the head of the household"
+      ],
+      "answer": 0,
+      "explain": "Gifts go to the household rather than to one person, and anything for the children lands harder than anything for the adults.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "A Lagos colleague says 'I'm coming' and immediately walks out of the room. What has he told you?",
+      "options": [
+        "He's on his way over to you right now",
+        "He's leaving but will be back — it's a Nigerian English idiom",
+        "He wants you to follow him out of the room",
+        "He considers the meeting finished"
+      ],
+      "answer": 1,
+      "explain": "'I'm coming' means 'I'll be back'. Its cousin 'now now' means immediately, whereas plain 'now' can mean sometime today.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You trip on a step in a Kano market and a stranger immediately says 'Sorry!'. Why?",
+      "options": [
+        "He blames himself for not warning you about the step",
+        "He's worried you'll complain to the market authority",
+        "He's being sarcastic about your clumsiness",
+        "'Sorry' expresses sympathy here — it isn't an admission of fault"
+      ],
+      "answer": 3,
+      "explain": "Nigerians say sorry for any misfortune, theirs or yours. Answering 'it wasn't your fault' just puzzles everyone.",
+      "difficulty": 1,
+      "category": "communication"
+    },
+    {
+      "q": "You're packing for a work trip to Kano in the north. Which item do you leave at home?",
+      "options": [
+        "A long-sleeved cotton shirt",
+        "A light scarf you can put over your head",
+        "Camouflage-print trousers",
+        "Smart leather shoes for meetings"
+      ],
+      "answer": 2,
+      "explain": "Civilians wearing military camouflage in Nigeria are regularly stopped or detained. The north also expects covered arms and legs.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You're invited to a Lagos wedding and told the aso ebi is turquoise lace. What does that mean?",
+      "options": [
+        "Wear whatever you like, but avoid turquoise on the day",
+        "Buy or have made an outfit from that fabric so the guests match",
+        "Bring a gift wrapped in turquoise, which is the couple's colour",
+        "The bride wears turquoise, so guests should choose another shade"
+      ],
+      "answer": 1,
+      "explain": "Aso ebi is the matching cloth that turns a wedding crowd into a single block of colour. Being asked to buy it is an inclusion.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your host's business card reads 'Chief (Dr.) Emeka Obi, MFR'. How do you address him?",
+      "options": [
+        "'Chief' — traditional and professional titles are used, not first names",
+        "'Emeka', now that you've been introduced in person",
+        "'Mr Obi', which is neutral and safe in any country",
+        "'Doctor Emeka', combining the qualification with the first name"
+      ],
+      "answer": 0,
+      "explain": "Chieftaincy titles are real status in Nigeria and outrank the professional ones on the card. Read the card before pocketing it.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "An official processing your permit in Abuja mentions 'something for the boys'. What's the smart move?",
+      "options": [
+        "Pay it quickly and quietly; it's a normal service charge",
+        "Refuse loudly and threaten to report him to his superior",
+        "Offer double the amount to make the file move faster",
+        "Stay warm, ask for the official fee and a receipt, and come back tomorrow"
+      ],
+      "answer": 3,
+      "explain": "Paperwork, patience and unfailing politeness beat both bribery and outrage — and your home country's anti-bribery law follows you abroad.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "The bridge into Lagos looks spectacular from the car. What do you do with your phone?",
+      "options": [
+        "Shoot through the window; nobody minds a tourist photo",
+        "Ask a nearby police officer to take the photo for you",
+        "Put it away — bridges, airports and government buildings are off-limits",
+        "Take the shot, and delete it if anyone stops you afterwards"
+      ],
+      "answer": 2,
+      "explain": "Photographing infrastructure or anyone in uniform can get you detained in Nigeria, and it happens to visitors more often than you'd think.",
+      "difficulty": 3,
+      "category": "publicLife"
+    },
+    {
+      "q": "At a wedding reception, guests start throwing naira notes over the dancing couple. Do you join in?",
+      "options": [
+        "Yes — it's the highest compliment you can pay the couple",
+        "No — 'spraying' naira is an offence under the Central Bank Act and people have been jailed",
+        "Only if you use crisp new notes rather than old ones",
+        "Only once the DJ formally announces that spraying has begun"
+      ],
+      "answer": 1,
+      "explain": "Spraying is beloved and technically criminal: Section 21 of the CBN Act allows at least six months' imprisonment or a ₦50,000 fine.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "Ten minutes after meeting you, someone in Lagos asks which church you attend. What's going on?",
+      "options": [
+        "They're recruiting you into their congregation",
+        "They're testing whether you can be trusted with money",
+        "They're deliberately trying to provoke you",
+        "It's ordinary small talk — faith is public here, and a gentle honest answer is fine"
+      ],
+      "answer": 3,
+      "explain": "Religion is openly worn in Nigeria and asking about it is placement, not interrogation. A short respectful answer closes it warmly.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "You see someone snatch a phone in a crowded Onitsha market. What should you absolutely not do?",
+      "options": [
+        "Shout 'thief!' — public accusations can trigger mob violence",
+        "Quietly tell a nearby trader what you saw",
+        "Note the details and report it at a police station",
+        "Move yourself away from the crowd first"
+      ],
+      "answer": 0,
+      "explain": "Mob justice is real and fatal in Nigeria. An accusation shouted in a market can kill someone before the facts are ever established.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "How far?",
+      "roman": "How far?",
+      "english": "How's it going?",
+      "context": "Pidgin's universal hello — answer it with 'I dey'"
+    },
+    {
+      "native": "Ẹ káàárọ̀",
+      "roman": "E kaaro",
+      "english": "Good morning",
+      "context": "Yoruba, and worth using anywhere in the south-west"
+    },
+    {
+      "native": "Sannu",
+      "roman": "Sannu",
+      "english": "Hello",
+      "context": "Hausa, and the standard opener across the north"
+    },
+    {
+      "native": "Kedu?",
+      "roman": "Kedu?",
+      "english": "How are you?",
+      "context": "Igbo, for the south-east; reply is 'Ọ dị mma'"
+    },
+    {
+      "native": "Ẹ ṣé",
+      "roman": "E se",
+      "english": "Thank you",
+      "context": "Yoruba; 'na gode' in Hausa, 'daalụ' in Igbo"
+    },
+    {
+      "native": "Abeg",
+      "roman": "Abeg",
+      "english": "Please / I beg you",
+      "context": "Pidgin for please, and for 'oh come on' with a sigh"
+    },
+    {
+      "native": "Pẹ̀lẹ́",
+      "roman": "Pele",
+      "english": "Sorry / take it easy",
+      "context": "Said for any small misfortune, yours or someone else's"
+    },
+    {
+      "native": "Ó dàbọ̀",
+      "roman": "O dabo",
+      "english": "Goodbye",
+      "context": "Yoruba farewell; 'sai anjima' does the job in Hausa"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Say 'Good morning, sir' or 'Good afternoon, ma' before anything else",
+    "Right hand for money, food, gifts and greetings — always",
+    "Carry small naira notes; change is scarce and card machines fail",
+    "Never photograph soldiers, police, airports or bridges",
+    "Alcohol is banned in twelve northern states — check before you carry it",
+    "Add an hour to any Lagos journey and call it 'go slow'",
+    "Don't spray, fold or step on naira notes — it is a criminal offence",
+    "Answer 'How far?' with 'I dey' and watch the room warm to you"
+  ],
+  "taboos": [
+    {
+      "title": "Giving or receiving with the left hand",
+      "why": "The left hand is associated with the toilet, so passing money, food or a gift with it is a pointed insult — even when it's absent-minded."
+    },
+    {
+      "title": "Calling a Nigerian man 'boy'",
+      "why": "It carries the full weight of colonial servitude. 'My brother', 'oga' or simply his name are all safe; 'boy' never is."
+    },
+    {
+      "title": "Announcing that you have no religion",
+      "why": "Faith is assumed here, and declaring none tends to end conversations rather than start them. In the far north it can attract real hostility."
+    },
+    {
+      "title": "Public affection in the northern states",
+      "why": "Kissing or holding hands with the opposite sex in public can draw hisbah attention in Sharia states, and same-sex affection is criminal nationwide."
+    },
+    {
+      "title": "Accusing anyone of theft or witchcraft",
+      "why": "Both accusations can set off mob violence, and people have been killed on nothing more than a shout in a market."
+    },
+    {
+      "title": "Photographing soldiers, police or bridges",
+      "why": "Security infrastructure is off-limits and enforcement is arbitrary. A phone pointed at the wrong building has cost visitors a night in custody."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Open palm pushed forward, fingers spread ('waka')",
+      "meaning": "A serious insult across southern Nigeria, roughly 'to hell with you' — worse the closer it gets to the face.",
+      "warning": true
+    },
+    {
+      "gesture": "Beckoning with one crooked finger",
+      "meaning": "How you would call a dog. Summon people with the whole hand, palm down, fingers scooping toward you.",
+      "warning": true
+    },
+    {
+      "gesture": "Hissing through the teeth ('mtchew')",
+      "meaning": "Loud contempt and dismissal. You'll hear it everywhere; aiming it at a person is a direct provocation.",
+      "warning": true
+    },
+    {
+      "gesture": "The finger snap ending a handshake",
+      "meaning": "Peer-to-peer warmth — you slide your middle fingers apart and click as the hands separate. Let the Nigerian lead it.",
+      "warning": false
+    },
+    {
+      "gesture": "Receiving with both hands, or left supporting right",
+      "meaning": "Respect for the giver, used for gifts, money and cards from anyone older or more senior than you.",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Nollywood releases well over a thousand films a year, putting Nigeria among the largest film industries on earth by sheer volume.",
+    "More than 500 languages are spoken in Nigeria, which is precisely why English ended up as the neutral official one.",
+    "Igbo-Ora in Oyo State calls itself the twin capital of the world, and locals credit a particular variety of yam for the birth rate.",
+    "The rivalry with Ghana over who makes better jollof rice is conducted with total seriousness, right down to an annual World Jollof Rice Day.",
+    "Nigerian names are often whole sentences: Oluwaseun means 'God has done this' in Yoruba, Chukwuemeka 'God has done so much' in Igbo.",
+    "Every December the diaspora comes home for 'Detty December', turning Lagos into a month of concerts, weddings and truly heroic traffic."
+  ],
+  "tipping": {
+    "summary": "Not obligatory, but a small 'dash' oils daily life — keep ₦500 and ₦1,000 notes handy",
+    "restaurant": "10% if no service charge is printed on the bill",
+    "taxi": "Round up; agree the fare before you set off",
+    "hotel": "₦500–1,000 a bag, and the same for housekeeping",
+    "cafeBar": "Round up or leave the coins; nothing expected"
+  },
+  "bestPhrase": "How far? (What's up? — Pidgin's universal hello, and it works on everyone)"
+}

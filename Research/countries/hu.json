@@ -1,0 +1,464 @@
+{
+  "id": "hu",
+  "tagline": "Surname first, lunch at noon, and never clink beer",
+  "overview": "Hungary is formal on the surface and warmly blunt underneath: people use titles and the polite form with strangers, then tell you exactly what they think once you're past it. The language is unrelated to anything around it, the calendar runs on name days and thermal baths, and the main meal of the day is lunch. Master three things — the polite greeting, the toast, and validating your tram ticket — and Budapest becomes a very easy city.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 4,
+    "directness": 4,
+    "personalSpace": 3,
+    "hierarchy": 4,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "Jó napot kívánok",
+    "roman": "Jo napot kivanok",
+    "english": "Good day (formal)",
+    "note": "A firm handshake with direct eye contact; two light cheek kisses, starting on the left cheek, once you're friends."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Hungarians are more formal with strangers than most of Europe and then flip abruptly to first names once a relationship is established. The switch is a deliberate act with its own vocabulary, and it is not yours to initiate.",
+      "rules": [
+        {
+          "title": "The family name comes first",
+          "body": "Hungarians write and say the family name before the given name: Nagy Péter is Mr Nagy. On forms, cards and doorbells the order stays reversed, and many people flip it for foreigners, which is exactly how the confusion starts. Ask which is which rather than guessing, and address him as Nagy úr or Nagy Péter úr.",
+          "severity": "important",
+          "do": "Ask 'which one is the family name?' — Hungarians expect the question",
+          "dont": "Don't assume the first word you hear is a given name"
+        },
+        {
+          "title": "Jó napot for strangers, szia for friends",
+          "body": "'Jó reggelt' before about nine, 'jó napot kívánok' through the day, 'jó estét' from early evening — used with shopkeepers, drivers, doctors and anyone you don't know. 'Szia' is the informal one and works as both hello and goodbye; 'sziasztok' for a group. The formal farewell is 'viszontlátásra', shortened to 'viszlát' in daily use.",
+          "severity": "important",
+          "do": "Say 'jó napot kívánok' entering a shop and 'viszlát' as you leave",
+          "dont": "Don't open with 'szia' to an older stranger or an official"
+        },
+        {
+          "title": "Handshakes for everyone, kisses only for friends",
+          "body": "A firm handshake with eye contact is standard for men and women alike, including on arrival and departure at meetings. Two light cheek kisses, starting on their left cheek, are for friends and family, and men usually shake hands with each other rather than kiss. Take a glove off before shaking hands in winter.",
+          "severity": "good-to-know",
+          "do": "Shake hands with everyone in the room on arrival and again on leaving",
+          "dont": "Don't go in for cheek kisses with someone you've just been introduced to"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Lunch is the serious meal in Hungary and soup is not optional. Meals are generous, paprika-heavy and punctuated by toasts, and the shot of pálinka often arrives before you've taken your coat off.",
+      "rules": [
+        {
+          "title": "Lunch is the main meal — and goulash is a soup",
+          "body": "Ebéd runs roughly 12 to 2 and is the substantial meal: soup first, then a main, often with something sweet after. Gulyás is that soup, thin and paprika-red; the thick stew foreigners call goulash is pörkölt. Dinner is lighter and earlier than in southern Europe, around 7. Breakfast is bread, cold cuts, cheese and peppers.",
+          "severity": "good-to-know",
+          "do": "Order the soup course — skipping it is what marks you as a tourist",
+          "dont": "Don't ask for goulash expecting a stew; ask for pörkölt"
+        },
+        {
+          "title": "Say jó étvágyat, then wait for the host",
+          "body": "'Jó étvágyat' — good appetite — is said at the start of every meal, in homes, canteens and restaurants, and nobody picks up a fork before it. Keep both hands visible above the table and eat with knife and fork, continental style. Second helpings will be pressed on you; one polite refusal will be ignored, so take a little if you're finished.",
+          "severity": "important",
+          "do": "Say 'jó étvágyat' to the table before your first mouthful",
+          "dont": "Don't start eating before your host has spoken and begun"
+        },
+        {
+          "title": "Pálinka first, and always eye contact",
+          "body": "A shot of pálinka, the fruit brandy often distilled by someone's uncle, is a welcome rather than a nightcap, and is knocked back in one. Raise your glass with 'egészségedre' (informal) or 'egészségére' (formal) and hold eye contact through the first sip — looking away is read as evasive. Your glass will be refilled the moment it dips, so leave it part-full if you're finished.",
+          "severity": "important",
+          "do": "Hold eye contact through the toast and say 'egészségedre'",
+          "dont": "Don't sip pálinka slowly or turn one down flat at a first meeting"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Being invited into a Hungarian home means being fed considerably more than you planned. Hosts prepare properly, so arriving empty-handed or leaving early both register.",
+      "rules": [
+        {
+          "title": "Shoes off at the door",
+          "body": "Almost every Hungarian household takes shoes off in the hall, and a pair of guest slippers (papucs) will be produced for you, especially in winter when the streets are salted. Don't argue if a host waves you through in shoes — but offer first. Bring socks you're happy to be seen in.",
+          "severity": "important",
+          "do": "Start taking your shoes off as soon as you're through the door",
+          "dont": "Don't walk into a Hungarian flat in street boots without offering"
+        },
+        {
+          "title": "Odd-numbered flowers, never chrysanthemums",
+          "body": "Flowers are given in odd numbers; chrysanthemums and lilies belong on graves, particularly around All Saints' Day on 1 November, and giving them reads as a funeral tribute. Good wine from Villány or Tokaj, quality chocolates, or something from your own country all work. Red roses mean romance, so choose carefully for a colleague.",
+          "severity": "important",
+          "do": "Take an odd number of flowers, or a bottle of Hungarian wine",
+          "dont": "Don't give chrysanthemums, lilies or an even-numbered bouquet"
+        },
+        {
+          "title": "Name days matter as much as birthdays",
+          "body": "Every day of the Hungarian calendar carries first names, and your névnap is celebrated with flowers, a small gift or a round of drinks at work. Diaries and calendars print the names, so there's no excuse for missing a colleague's. For a woman's name day, flowers are the default; for a man's, a bottle.",
+          "severity": "good-to-know",
+          "do": "Check the calendar and wish colleagues 'boldog névnapot'",
+          "dont": "Don't assume a Hungarian only expects greetings on their birthday"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Hungarians say what they mean, often more bluntly than visitors expect, and treat relentless positivity with suspicion. The formality lives in grammar rather than in tone.",
+      "rules": [
+        {
+          "title": "Ön and te — pick the wrong one and it shows",
+          "body": "Hungarian has a formal address (Ön, or the slightly cooler maga) and an informal one (te), and they change the verb, so there's no hiding behind vagueness. Use the formal form with anyone older, senior, or in an official role until they propose switching — 'tegeződjünk?'. The offer comes from the older or more senior person, never from you.",
+          "severity": "important",
+          "do": "Stay formal until someone says 'tegeződjünk' — then switch immediately",
+          "dont": "Don't propose first names to someone noticeably older than you"
+        },
+        {
+          "title": "Blunt is normal; gloom is a national sport",
+          "body": "Ask a Hungarian how things are and you'll get an honest and often pessimistic answer, complete with what's wrong with the weather, the government and their back. Criticism is delivered straight and isn't meant to wound; American-style enthusiasm can read as insincere. Match the dryness and you'll get on fine.",
+          "severity": "good-to-know",
+          "do": "Take frank criticism at face value and answer just as plainly",
+          "dont": "Don't read complaining as rudeness or as a cry for help"
+        },
+        {
+          "title": "Hungarian is not a Slavic language",
+          "body": "Magyar is Finno-Ugric, a distant relative of Finnish and Estonian and unrelated to Slovak, Serbian or Romanian, and the assumption otherwise is a reliable way to irritate people. Older Hungarians may know German or Russian, the latter from compulsory schooling nobody remembers fondly; under-forties usually speak English. Attempting even two words of Hungarian earns disproportionate goodwill.",
+          "severity": "important",
+          "do": "Learn 'köszönöm' and 'jó napot' — the effort is genuinely appreciated",
+          "dont": "Don't guess with Russian or Slavic words, or call Hungarians Slavs"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Hungarians dress deliberately, and Budapest in particular is a city that puts an outfit together for an evening out. The other wardrobe question is the bath — which has its own kit list.",
+      "rules": [
+        {
+          "title": "Budapest dresses up after dark",
+          "body": "Smart-casual is the floor for dinner, and the Opera House, concert halls and better restaurants pull out proper jackets and dresses. Shorts on adult men are for summer daytime and the Danube bank, not for an evening restaurant. Coats go to the cloakroom (ruhatár) on arrival — keeping yours at the table is considered scruffy.",
+          "severity": "important",
+          "do": "Pack one smart outfit for the opera or a proper dinner",
+          "dont": "Don't wear shorts and trainers to an evening restaurant or a concert"
+        },
+        {
+          "title": "The thermal bath kit list",
+          "body": "Széchenyi, Gellért and Rudas all need a swimsuit, flip-flops and a towel, and the lap-swimming pools require a swimming cap, which you can buy on site. Shower properly before entering, and keep the volume down: the outdoor chess players at Széchenyi have been at that game a long time. Rudas keeps some single-sex days in the old Turkish section.",
+          "severity": "important",
+          "do": "Bring flip-flops and a cap, and shower before getting in",
+          "dont": "Don't jump into the lap pool without a swimming cap"
+        },
+        {
+          "title": "Cover up in churches, layer up in winter",
+          "body": "St Stephen's Basilica, Matthias Church and village churches expect shoulders and knees covered and hats off for men. Winter is properly continental — well below freezing with wind off the Danube — so a real coat, hat and boots matter more than style from December to February. Pavements are salted, which destroys suede.",
+          "severity": "good-to-know",
+          "do": "Carry a scarf that can cover shoulders before entering a church",
+          "dont": "Don't visit in January with only a light jacket and canvas shoes"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Hungarian business is formal, credential-conscious and hierarchical, but personal relationships still decide who gets the benefit of the doubt. Meetings are direct; the deal-making happens over lunch.",
+      "rules": [
+        {
+          "title": "Be there on the minute",
+          "body": "Punctuality is treated as basic professional competence, and arriving ten minutes late without a message is a genuine black mark. Aim to be five minutes early, and note that public transport in Budapest is reliable enough that traffic is not accepted as an excuse. Social invitations are looser, but only by about fifteen minutes.",
+          "severity": "important",
+          "do": "Arrive five minutes early; message immediately if you're delayed",
+          "dont": "Don't blame the traffic for a late arrival in Budapest"
+        },
+        {
+          "title": "Titles, qualifications and formal email",
+          "body": "Degrees and titles carry weight: dr. appears before the name of lawyers and PhDs as well as physicians, and it belongs in the address line. Open emails with 'Tisztelt Nagy Úr!' or 'Tisztelt Asszonyom!' and keep them formal until the relationship warms. Business cards are exchanged without ceremony but should show your qualifications.",
+          "severity": "important",
+          "do": "Use 'Tisztelt' plus the family name and úr or asszony in first emails",
+          "dont": "Don't drop someone's dr. or academic title once you've seen it"
+        },
+        {
+          "title": "Decisions come from the top, over lunch",
+          "body": "Hungarian companies are hierarchical: the senior person decides, and junior colleagues will not contradict them in the room, so read the boss rather than the loudest voice. Serious relationship-building happens over a long lunch or dinner, not in the meeting. Expect a slow August, when much of the country takes its holiday.",
+          "severity": "good-to-know",
+          "do": "Get the decision-maker to the lunch, not just to the meeting",
+          "dont": "Don't schedule anything critical for the second half of August"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Budapest's transport, taxis and traffic laws catch out more visitors than any point of etiquette. All three have simple rules and unforgiving enforcement.",
+      "rules": [
+        {
+          "title": "Validate your ticket the moment you board",
+          "body": "A BKK ticket is worthless until it's been punched or tapped — at the machine on the bus and tram, or at the gate before the metro escalator. Inspectors in high-visibility armbands wait at metro exits and board trams in packs, and the on-the-spot fine is many times the fare. A 24-hour or 72-hour travelcard removes the problem entirely.",
+          "severity": "essential",
+          "do": "Buy a 24- or 72-hour travelcard and stop worrying about punching",
+          "dont": "Don't board with an unvalidated ticket, even for a single stop"
+        },
+        {
+          "title": "Order a taxi, don't hail one",
+          "body": "Fares are regulated and identical across licensed companies, so there is nothing to gain from flagging down a car — and unlicensed drivers at the station and airport are where the overcharging stories come from. Use Bolt, or call Főtaxi or City Taxi; at Budapest Airport, the official taxi desk is the one to use. Pay attention that the meter is running.",
+          "severity": "important",
+          "do": "Book through an app or the official rank at the airport",
+          "dont": "Don't get into an unmarked car offering you a lift outside a station"
+        },
+        {
+          "title": "Zero means zero behind the wheel",
+          "body": "Hungary enforces a 0.00 percent blood alcohol limit for drivers: one beer at lunch is an offence, and penalties include large fines and licence loss. Headlights must be on outside built-up areas day and night, and a motorway vignette (e-matrica) must be bought before you join the motorway, not after. Police checks are frequent and routine.",
+          "severity": "essential",
+          "do": "Buy your e-vignette online before joining the motorway",
+          "dont": "Don't drive after a single drink; the legal limit is literally zero"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Hungary carries its twentieth century close to the surface — Trianon, the Holocaust, 1956 — and the memory shapes conversation more than religion does. There is also one drinking taboo that every Hungarian will test you on.",
+      "rules": [
+        {
+          "title": "Never clink beer glasses",
+          "body": "In 1849 the Habsburgs executed thirteen Hungarian generals at Arad, and the story goes that the Austrians toasted with beer afterwards; Hungarians vowed not to clink beer for 150 years. That period expired in 1999, and plenty of younger people now clink anyway, but a great many still won't, and doing it in an older company is a small scandal. Clink wine and pálinka freely.",
+          "severity": "important",
+          "do": "Raise your beer glass and say 'egészségedre' without touching glasses",
+          "dont": "Don't clink beer glasses, especially with anyone over about forty"
+        },
+        {
+          "title": "Trianon and the borders question",
+          "body": "The 1920 Treaty of Trianon left Hungary with roughly a third of its former territory and large Hungarian-speaking communities in Romania, Slovakia, Serbia and Ukraine, and it remains an emotive subject across the political spectrum. You'll see the pre-1920 map on stickers and car windows. Listen, ask questions, and don't offer a verdict on it or on current Hungarian politics.",
+          "severity": "important",
+          "do": "Ask what Transylvania means to them and let them explain",
+          "dont": "Don't take sides on Trianon or on domestic party politics"
+        },
+        {
+          "title": "LGBTQ+ travellers: legal, but legislated against",
+          "body": "Same-sex activity is legal and registered partnerships have existed since 2009, but marriage is not recognised, the constitution defines family narrowly, and legislation since 2021 restricts the depiction of LGBTQ+ life to minors and has been used to restrict Pride events. Day to day Budapest is relaxed with a visible scene in Districts VI and VII; smaller towns are considerably less so.",
+          "severity": "essential",
+          "do": "Expect an easy time in central Budapest; be more discreet in villages",
+          "dont": "Don't assume the legal position matches western European norms"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You're introduced to 'Kovács Anna' at a Budapest conference. What do you call her?",
+      "options": [
+        "Anna asszony",
+        "Kovács Anna, using her full name every time",
+        "Kovács asszony, or Anna if she invites you to",
+        "Ms Anna"
+      ],
+      "answer": 2,
+      "explain": "Hungarians put the family name first, so Kovács is the surname. First names wait until the more senior person proposes switching.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "You're in a Debrecen pub and your Hungarian friends raise their beers. What do you do?",
+      "options": [
+        "Clink with everyone, starting with the eldest",
+        "Raise your glass, say 'egészségedre', but don't clink",
+        "Clink only with the person who bought the round",
+        "Tap your glass on the table instead of clinking"
+      ],
+      "answer": 1,
+      "explain": "The refusal to clink beer dates to the 1849 executions at Arad. The 150-year vow technically expired in 1999, but many Hungarians still won't.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "You board a tram on Nagykörút with a paper ticket in your pocket. What must you do?",
+      "options": [
+        "Show it to the driver as you get on",
+        "Nothing until an inspector asks to see it",
+        "Sign and date it before boarding",
+        "Punch it in the validator immediately"
+      ],
+      "answer": 3,
+      "explain": "An unvalidated ticket counts as no ticket at all, and inspectors work the trams and metro exits in groups with on-the-spot fines.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You're invited to a Hungarian colleague's flat for dinner. What do you bring?",
+      "options": [
+        "Seven tulips and a bottle of Tokaji",
+        "A dozen chrysanthemums from the market",
+        "A bottle of spirits and nothing else, to keep it simple",
+        "Six red roses, wrapped by the florist"
+      ],
+      "answer": 0,
+      "explain": "Flowers come in odd numbers; chrysanthemums are grave flowers and red roses read as romantic. Hungarian wine is always a safe partner to them.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "A Hungarian colleague answers 'how are you?' with a list of everything that's gone wrong this month. What's going on?",
+      "options": [
+        "He's asking you for help, indirectly",
+        "He's testing whether you'll gossip about him",
+        "This is a normal, honest answer — respond in kind",
+        "He's signalling that he wants to leave the meeting"
+      ],
+      "answer": 2,
+      "explain": "Hungarians answer the question literally and with a dry pessimism that isn't distress. Bright automatic positivity is what reads as odd here.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You order lunch in Szeged and want the thick meat stew, not the soup. What do you ask for?",
+      "options": [
+        "Gulyás",
+        "Pörkölt",
+        "Halászlé",
+        "Lecsó"
+      ],
+      "answer": 1,
+      "explain": "Gulyás is a soup. Pörkölt is the paprika stew that most of the world mistakenly calls goulash.",
+      "difficulty": 3,
+      "category": "dining"
+    },
+    {
+      "q": "You're going into the lap pool at the Gellért Baths. What do you need?",
+      "options": [
+        "Just a swimsuit; caps are only for children",
+        "A swimsuit and a towel, nothing else",
+        "Goggles, which are compulsory in thermal water",
+        "A swimsuit, flip-flops and a swimming cap"
+      ],
+      "answer": 3,
+      "explain": "The swimming pools require a cap, which you can buy at the baths, and you shower before entering. Flip-flops keep you upright on wet marble.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You've had one glass of wine with lunch and need to drive to Eger. What's the legal position?",
+      "options": [
+        "Fine — the limit is 0.05 percent as in most of Europe",
+        "It's an offence; Hungary's drink-drive limit is 0.00",
+        "Legal for the first hour after eating a full meal",
+        "Legal on country roads but not on motorways"
+      ],
+      "answer": 1,
+      "explain": "Hungary allows no alcohol at all in a driver's blood, and roadside checks are routine. Penalties include heavy fines and loss of licence.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "You're emailing a Hungarian lawyer, Dr Szabó Péter, for the first time. How do you open?",
+      "options": [
+        "Hi Peter",
+        "Dear Péter Szabó",
+        "Tisztelt Dr. Szabó Úr!",
+        "Dear Sir"
+      ],
+      "answer": 2,
+      "explain": "Titles and qualifications carry real weight in Hungarian professional life, and 'Tisztelt' plus family name and úr is the standard formal opening.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "Everyone at the table is seated and the food is served. What happens before anyone eats?",
+      "options": [
+        "Someone says 'jó étvágyat'",
+        "The host tastes the dish first",
+        "Glasses are clinked around the table",
+        "The youngest person serves the eldest"
+      ],
+      "answer": 0,
+      "explain": "'Jó étvágyat' opens every Hungarian meal, from a family kitchen to a work canteen, and nobody lifts a fork before it's said.",
+      "difficulty": 1,
+      "category": "dining"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Jó napot kívánok",
+      "roman": "Jo napot kivanok",
+      "english": "Good day (formal hello)",
+      "context": "Entering any shop, office or restaurant during the day"
+    },
+    {
+      "native": "Szia",
+      "roman": "Szia",
+      "english": "Hi / bye (informal)",
+      "context": "With friends and people your own age — works coming and going"
+    },
+    {
+      "native": "Köszönöm",
+      "roman": "Koszonom",
+      "english": "Thank you",
+      "context": "Everywhere; 'köszönöm szépen' for something worth more"
+    },
+    {
+      "native": "Kérem",
+      "roman": "Kerem",
+      "english": "Please / here you are",
+      "context": "Attached to requests, and said when handing something over"
+    },
+    {
+      "native": "Elnézést",
+      "roman": "Elnezest",
+      "english": "Excuse me / sorry",
+      "context": "Getting past on a tram, or apologising for a small mistake"
+    },
+    {
+      "native": "Viszontlátásra",
+      "roman": "Viszontlatasra",
+      "english": "Goodbye (formal)",
+      "context": "Leaving a shop or an office; 'viszlát' is the short version"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Validate your ticket the moment you board — inspectors wait at the exits",
+    "Shoes off inside homes; slippers will appear from somewhere",
+    "Say 'jó étvágyat' before anyone picks up a fork",
+    "Zero alcohol if you're driving — the legal limit really is 0.00",
+    "Flowers in odd numbers, and never chrysanthemums",
+    "Shower before the thermal pool; a cap is needed for lap swimming"
+  ],
+  "taboos": [
+    {
+      "title": "Repeating stereotypes about Roma Hungarians",
+      "why": "Roma are Hungary's largest minority and face documented discrimination in housing, schooling and employment. Repeating the clichés you may hear, or using the word cigány as an insult, marks you out badly."
+    },
+    {
+      "title": "Posing at the Shoes on the Danube",
+      "why": "The iron shoes mark the spot where Arrow Cross militia shot Jewish Hungarians into the river in 1944-45. It is a grave, not a photo backdrop, and locals notice smiling selfies."
+    },
+    {
+      "title": "Stag-party behaviour in District VII",
+      "why": "The ruin bars sit inside a residential neighbourhood with a Jewish history, noise rules are enforced, and drunken groups have made foreigners genuinely unwelcome in some venues. Keep the volume down on the street after midnight."
+    },
+    {
+      "title": "Carrying drugs, including cannabis",
+      "why": "Hungary treats possession as a criminal matter with no distinction for soft drugs, and enforcement at festivals and borders is active. There is no tolerated grey zone."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Counting starting with the thumb",
+      "meaning": "One is the thumb, two is thumb and index, and so on. Hold up an index finger for 'one beer' and you may well get two.",
+      "warning": false
+    },
+    {
+      "gesture": "Slow, synchronised rhythmic clapping",
+      "meaning": "At a concert or theatre this is the audience demanding an encore, not sarcasm. Whistling, by contrast, is booing here rather than approval.",
+      "warning": false
+    },
+    {
+      "gesture": "Tapping a finger against your temple",
+      "meaning": "You're out of your mind. Fine between friends, insulting to a stranger, a driver or a colleague.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Budapest's yellow M1 line opened in 1896 and is the oldest underground railway on the European continent — the original stations are still in daily use.",
+    "The Rubik's Cube was built in 1974 by Ernő Rubik, a Budapest architecture professor, as a teaching model; it reportedly took him about a month to solve his own puzzle.",
+    "Budapest sits on more than a hundred thermal springs and pumps tens of millions of litres of hot mineral water a day, which is why the bath is a social institution rather than a spa treat.",
+    "Hungarian's closest relatives are Finnish and Estonian, hundreds of miles away; it has around eighteen noun cases and no grammatical gender at all."
+  ],
+  "tipping": {
+    "summary": "About 10 percent — but check first, as Budapest restaurants increasingly add a service charge",
+    "restaurant": "10% if no szervízdíj is listed; say the total as you pay",
+    "taxi": "Round up, or about 10% on a longer journey",
+    "hotel": "500-1000 Ft a bag, and similar per night for housekeeping",
+    "cafeBar": "Round up to the next few hundred forint"
+  },
+  "bestPhrase": "Egészségedre! (To your health — the toast you'll need within an hour of arriving)"
+}

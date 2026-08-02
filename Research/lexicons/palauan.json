@@ -1,0 +1,70 @@
+{
+  "code": "palauan",
+  "language": "Palauan",
+  "pronunciationTips": [
+    "ch is a glottal stop, the catch in uh-oh, never the ch of church. Choi (yes) is a catch followed by oy.",
+    "ng is the sound in singer and often starts a word, as in ng diak.",
+    "Double letters are held twice as long. Kall is KAHL-l, not kal.",
+    "An e between consonants is a quick uh, and unstressed vowels almost disappear."
+  ],
+  "note": "Palauan and English are both official. Palauan number words change with what is being counted, and the set here is the general one.",
+  "words": [
+    { "native": "Alii", "roman": "ah-LEE", "english": "hello", "category": "greetings" },
+    { "native": "Mechikung", "roman": "meh-uh-KOONG", "english": "goodbye", "category": "greetings" },
+    { "native": "Adang", "roman": "ah-DAHNG", "english": "please", "category": "greetings" },
+    { "native": "Sulang", "roman": "soo-LAHNG", "english": "thank you", "category": "greetings" },
+    { "native": "Komeng", "roman": "koh-MENG", "english": "sorry, excuse me", "category": "greetings" },
+    { "native": "Choi", "roman": "OY, with a catch before it", "english": "yes", "category": "greetings" },
+    { "native": "Ng diak", "roman": "ng dee-AHK", "english": "no", "category": "greetings" },
+
+    { "native": "ralm", "roman": "rahlm", "english": "water", "category": "survival" },
+    { "native": "kall", "roman": "KAHL-l", "english": "food", "category": "survival" },
+    { "native": "benzio", "roman": "ben-JOH", "english": "toilet", "category": "survival" },
+    { "native": "ngeso", "roman": "ngeh-SOH", "english": "help", "category": "survival" },
+    { "native": "Ng diak kudengei", "roman": "ng dee-AHK koo-deh-NGAY", "english": "I don't understand", "category": "survival" },
+    { "native": "Ke medengei a tekoi er a Merikel?", "roman": "keh meh-deh-NGAY ah teh-KOY er ah meh-REE-kel", "english": "do you speak English?", "category": "survival" },
+    { "native": "Ng tela a cheral?", "roman": "ng TEH-lah ah eh-RAHL", "english": "how much is it?", "category": "survival" },
+    { "native": "Ngar er ker", "roman": "ngar er KER", "english": "where is", "category": "survival" },
+
+    { "native": "ta", "roman": "tah", "english": "one", "category": "numbers" },
+    { "native": "erung", "roman": "eh-ROONG", "english": "two", "category": "numbers" },
+    { "native": "edei", "roman": "eh-DAY", "english": "three", "category": "numbers" },
+    { "native": "euang", "roman": "eh-WAHNG", "english": "four", "category": "numbers" },
+    { "native": "eim", "roman": "aym", "english": "five", "category": "numbers" },
+    { "native": "elolem", "roman": "eh-LOH-lem", "english": "six", "category": "numbers" },
+    { "native": "euid", "roman": "eh-WEED", "english": "seven", "category": "numbers" },
+    { "native": "eai", "roman": "eh-EYE", "english": "eight", "category": "numbers" },
+    { "native": "etiu", "roman": "eh-TEE-oo", "english": "nine", "category": "numbers" },
+    { "native": "teruich", "roman": "teh-ROO-ee, with a catch at the end", "english": "ten", "category": "numbers" },
+
+    { "native": "katur", "roman": "kah-TOOR", "english": "left", "category": "directions" },
+    { "native": "kadikm", "roman": "kah-DEEKM", "english": "right", "category": "directions" },
+    { "native": "melemalt", "roman": "meh-leh-MALT", "english": "straight on", "category": "directions" },
+    { "native": "er tiang", "roman": "er TYAHNG", "english": "here", "category": "directions" },
+    { "native": "kerodel", "roman": "keh-ROH-del", "english": "dock, boat landing", "category": "directions" },
+    { "native": "skozio", "roman": "skoh-ZEE-oh", "english": "airport", "category": "directions" },
+
+    { "native": "ngikel", "roman": "ngee-KEL", "english": "fish", "category": "food" },
+    { "native": "diak a tech", "roman": "dee-AHK ah TEH, with a catch at the end", "english": "no meat", "category": "food" },
+    { "native": "iasai", "roman": "yah-SIGH", "english": "vegetables", "category": "food" },
+    { "native": "choisii", "roman": "oy-SEE, with a catch at the start", "english": "delicious", "category": "food" },
+    { "native": "kohi", "roman": "KOH-hee", "english": "coffee", "category": "food" },
+    { "native": "biang", "roman": "bee-AHNG", "english": "beer", "category": "food" },
+    { "native": "ilumel", "roman": "ee-LOO-mel", "english": "drink, beverage", "category": "food" },
+
+    { "native": "udoud", "roman": "oo-DOWD", "english": "money, cash", "category": "shopping" },
+    { "native": "makit", "roman": "mah-KEET", "english": "market", "category": "shopping" },
+    { "native": "stoang", "roman": "stoh-AHNG", "english": "store", "category": "shopping" },
+    { "native": "meringel", "roman": "meh-REE-ngel", "english": "expensive", "category": "shopping" },
+    { "native": "bebeot", "roman": "beh-beh-OT", "english": "cheap", "category": "shopping" },
+
+    { "native": "elecha el sils", "roman": "eh-LEH-ah el SEELS", "english": "today", "category": "time" },
+    { "native": "klukuk", "roman": "kloo-KOOK", "english": "tomorrow", "category": "time" },
+    { "native": "elechang", "roman": "eh-leh-AHNG", "english": "now", "category": "time" },
+    { "native": "Ng tela el klok?", "roman": "ng TEH-lah el KLOK", "english": "what time is it?", "category": "time" },
+
+    { "native": "bulis", "roman": "boo-LEES", "english": "police", "category": "emergency" },
+    { "native": "osbitar", "roman": "os-bee-TAR", "english": "hospital", "category": "emergency" },
+    { "native": "Ak mechuid", "roman": "ahk meh-oo-EED", "english": "I'm lost", "category": "emergency" }
+  ]
+}

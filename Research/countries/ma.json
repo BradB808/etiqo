@@ -1,0 +1,688 @@
+{
+  "id": "ma",
+  "tagline": "Tea first, business second, hospitality always",
+  "overview": "Morocco runs on hospitality, patience and relationship — a stranger who accepts mint tea is halfway to being a guest, and a guest is close to sacred. It is a Muslim kingdom with a deep Amazigh (Berber) foundation, a French administrative overlay and a very fast, very informal street culture, so the register shifts constantly between the mosque, the ministry and the medina. Read the setting before you set your volume: Marrakech's souks and a family riad in the Rif are not the same country.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 2,
+    "directness": 3,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "السلام عليكم",
+    "roman": "Salam alaykum",
+    "english": "Peace be upon you",
+    "note": "Say it as you enter any shop, taxi or room, and expect a soft handshake often followed by touching your own right hand to your heart."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Greetings in Morocco are long, layered and non-negotiable — skipping them to get straight to the point reads as cold. Expect several rounds of 'how are you' before anyone tells you the price of anything.",
+      "rules": [
+        {
+          "title": "Open with salam, close with your heart",
+          "body": "\"Salam alaykum\" works everywhere, with everyone, all day. After the handshake, many Moroccans touch their right palm to their chest — mirroring it is a small gesture of warmth that locals notice instantly.",
+          "severity": "essential",
+          "do": "Say 'Salam alaykum' entering a shop, then touch your right hand to your heart",
+          "dont": "Don't walk into a shop and immediately ask 'how much?'"
+        },
+        {
+          "title": "Let a woman offer her hand first",
+          "body": "Many Moroccan women, especially observant or older ones, do not shake hands with men. If she keeps her hand at her side and nods or touches her heart, do exactly the same — no offence has been given or taken.",
+          "severity": "essential",
+          "do": "Wait, and mirror whatever she offers — nod, heart-touch, or handshake",
+          "dont": "Don't extend your hand to a woman and leave it hanging"
+        },
+        {
+          "title": "The cheek-kiss is for friends only",
+          "body": "Same-gender friends and relatives kiss cheeks — usually two on one side then one on the other, though counts vary by family and region. It is a familiarity marker, not an introduction; strangers get a handshake.",
+          "severity": "good-to-know",
+          "do": "Follow their lead and let them steer the number of kisses",
+          "dont": "Don't cheek-kiss someone you were introduced to five minutes ago"
+        },
+        {
+          "title": "Ask 'labas?' three times",
+          "body": "\"Labas?\" (all good?) is answered with \"Labas, hamdullah\" — fine, praise God. Nobody expects a real health report; the ritual of asking twice or three times is the point, and cutting it short signals you want something.",
+          "severity": "important",
+          "do": "Answer 'Labas, hamdullah' and ask it straight back",
+          "dont": "Don't answer 'labas?' with an actual account of your week"
+        },
+        {
+          "title": "Use Si, Lalla and first names",
+          "body": "Moroccans use first names far more than surnames. \"Si\" before a man's first name (Si Hassan) and \"Lalla\" before a woman's (Lalla Fatima) are warm, respectful forms — French speakers will also use Monsieur/Madame in offices and hotels.",
+          "severity": "good-to-know",
+          "do": "Address an older man as 'Si' plus his first name",
+          "dont": "Don't assume the surname-first convention you use at home applies"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Moroccan meals are communal, generous, and eaten late by northern-European standards. The tagine or couscous lands in the centre and everyone works their own wedge of it — the geometry of the dish is the etiquette.",
+      "rules": [
+        {
+          "title": "Right hand only, and only your wedge",
+          "body": "Eat with your right hand — the left is reserved for bathroom hygiene and is genuinely unwelcome at the table. From a shared tagine, eat only the triangle directly in front of you; reaching across to grab the best piece of lamb is the classic visitor error.",
+          "severity": "essential",
+          "do": "Use your right hand and stay inside the wedge in front of you",
+          "dont": "Don't pick at the meat in the middle or dive across the dish"
+        },
+        {
+          "title": "Bread is the cutlery",
+          "body": "Khobz, the round flat loaf, is your spoon, fork and mop. Tear a piece with your right hand, pinch the sauce and vegetables with it, and never leave bread on the floor or throw it away — bread carries a real sense of blessing here.",
+          "severity": "important",
+          "do": "Tear khobz into pinching-sized pieces and scoop with it",
+          "dont": "Don't bin leftover bread in front of your host"
+        },
+        {
+          "title": "Refuse twice, accept the third time",
+          "body": "A host will offer food and tea repeatedly and expects a couple of polite refusals before you give in — refusing once and being taken at your word is unusual. Say \"shukran, baraka\" (thank you, enough) when you genuinely mean it.",
+          "severity": "important",
+          "do": "Accept on the second or third offer, then say 'baraka' when full",
+          "dont": "Don't say no once and expect the offer to stop"
+        },
+        {
+          "title": "Mint tea is a ceremony, not a drink",
+          "body": "Atay b'naanaa — gunpowder green tea, fresh mint, generous sugar — is poured from height to aerate it and served in small glasses. Three glasses is the traditional sequence, and accepting at least one is how you accept the person offering.",
+          "severity": "important",
+          "do": "Take at least one glass, hold it by the rim and base to avoid burns",
+          "dont": "Don't wave away tea in a shop as if it were a sales tactic"
+        },
+        {
+          "title": "Eat late, and eat Friday couscous",
+          "body": "Lunch runs 13:00–15:00 and is the big meal; dinner rarely starts before 20:00 and often nearer 21:00. Friday after midday prayers is couscous day across the country — if you are invited to a Friday lunch, clear the afternoon.",
+          "severity": "good-to-know",
+          "do": "Book dinner from 20:00 and treat lunch as the main event",
+          "dont": "Don't turn up hungry at 18:30 expecting a full restaurant service"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Being invited into a Moroccan home is a genuine honour and comes with an almost overwhelming volume of food. Your job as a guest is to eat, praise, and never look like you are in a hurry.",
+      "rules": [
+        {
+          "title": "Bring pastries, sugar or tea — not wine",
+          "body": "A box of Moroccan pastries from a good patisserie, a cone of sugar, or good-quality tea are the classic host gifts. Never bring alcohol unless you know for certain the household drinks — in most homes it would be an embarrassment rather than a treat.",
+          "severity": "essential",
+          "do": "Stop at a patisserie for a kilo box of assorted Moroccan pastries",
+          "dont": "Don't arrive at a Moroccan home with a bottle of wine"
+        },
+        {
+          "title": "Shoes off at the threshold",
+          "body": "Most Moroccan homes are shoe-free, especially in rooms with carpets or where people pray. Watch the pile by the door and follow it; your host will usually hand you slippers or wave you on if it does not matter.",
+          "severity": "important",
+          "do": "Check for shoes by the door and take yours off without being asked",
+          "dont": "Don't walk onto a household prayer rug in any footwear"
+        },
+        {
+          "title": "Say hamdullah and mean it",
+          "body": "Praise the food loudly and often — \"bnin bezzaf\" (delicious) and \"hamdullah\" (praise God) after eating are the currency of a good guest. Moroccan hosts read a quiet guest as an unhappy one.",
+          "severity": "important",
+          "do": "Compliment the cook by name and say 'bnin bezzaf' during the meal",
+          "dont": "Don't eat silently and thank only the person who let you in"
+        },
+        {
+          "title": "Bring something for the children",
+          "body": "In family homes, small gifts for the kids — chocolate, pens, something from your country — land better than anything you could give the adults. It is also the graceful way to reciprocate when a host refuses a gift for themselves.",
+          "severity": "good-to-know",
+          "do": "Pack a few small kid-friendly gifts before you visit any family",
+          "dont": "Don't hand children cash in front of their parents"
+        },
+        {
+          "title": "Never accept 'free' in the medina",
+          "body": "In tourist medinas, a gift pressed into your hand or an unrequested guiding walk usually ends with a firm request for money. Real hospitality has no invoice; if you did not ask for it, decline warmly with \"la, shukran\" and keep walking.",
+          "severity": "important",
+          "do": "Agree any guide's fee out loud, in dirhams, before you follow them",
+          "dont": "Don't take a 'gift' bracelet or let someone lead you 'just to show you'"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Moroccans are warm, funny and highly expressive, but the social surface is polite and indirect — a flat 'no' is often softened into 'inshallah' or a change of subject. Volume is high, and it usually means engagement rather than anger.",
+      "rules": [
+        {
+          "title": "Decode 'inshallah'",
+          "body": "\"Inshallah\" (God willing) genuinely means yes, maybe, and no depending on tone and context. If a plan is answered with a soft inshallah and no follow-up detail, treat it as a polite decline and confirm again later rather than pressing.",
+          "severity": "important",
+          "do": "Confirm arrangements again the day before, cheerfully",
+          "dont": "Don't hear 'inshallah' as a firm commitment and build your day on it"
+        },
+        {
+          "title": "Loud is not angry",
+          "body": "Street arguments in Morocco can be theatrical and are usually over in ninety seconds. Two men shouting across a café are as likely to be discussing a football result as fighting — don't intervene, and don't assume you have caused it.",
+          "severity": "good-to-know",
+          "do": "Stay relaxed and let animated conversation run its course",
+          "dont": "Don't step into a street argument to 'help'"
+        },
+        {
+          "title": "Speak French in offices, Darija in the street",
+          "body": "Moroccan Arabic (Darija) is the everyday language, Tamazight is official and widely spoken in the Rif, Middle Atlas and Souss, and French dominates business, banking and higher education. Spanish is common in Tangier and the north; English is growing fast among under-30s.",
+          "severity": "good-to-know",
+          "do": "Open in French in a bank or office, in Darija in a souk or taxi",
+          "dont": "Don't assume everyone in a rural village speaks Arabic as a first language"
+        },
+        {
+          "title": "Compliment the house, not the person",
+          "body": "Extended personal compliments — especially a man praising a woman's appearance — land badly and can be read as harassment. Praise the food, the home, the city, the children instead; that is where enthusiasm is welcome.",
+          "severity": "important",
+          "do": "Praise the tagine, the riad, the tilework, the town",
+          "dont": "Don't compliment a woman's looks or ask a stranger about her marital status"
+        },
+        {
+          "title": "Bargaining is a conversation",
+          "body": "In souks and with unmetered taxis, prices are opening positions. Ask two or three sellers to calibrate, name a friendly number, smile, and be willing to walk — but once you agree a price, honour it, because reneging is the real rudeness.",
+          "severity": "important",
+          "do": "Learn 'ghali bezzaf' (too expensive) and be ready to walk away smiling",
+          "dont": "Don't haggle hard and then refuse to buy after agreeing a price"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Morocco is more relaxed about dress than most of the region, and Casablanca or Marrakech's Gueliz can look thoroughly European — but rural towns, medinas and religious spaces expect covered shoulders and knees.",
+      "rules": [
+        {
+          "title": "Shoulders and knees in the medina",
+          "body": "In old medinas, small towns and the Atlas, cover shoulders and knees regardless of gender — loose linen beats tight cotton in the heat anyway. Women who dress lightly in Marrakech's souks report noticeably more street comment than those who cover up.",
+          "severity": "important",
+          "do": "Pack loose trousers or a long skirt and a light long-sleeved layer",
+          "dont": "Don't wear a vest top and short shorts into a working medina"
+        },
+        {
+          "title": "Non-Muslims can't enter most mosques",
+          "body": "With rare exceptions — the Hassan II Mosque in Casablanca and the Tin Mal Mosque are the famous ones — active mosques in Morocco are closed to non-Muslims. Madrasas like Ben Youssef and Bou Inania are open and beautiful, and welcome visitors.",
+          "severity": "essential",
+          "do": "Visit Hassan II in Casablanca or the madrasas for the architecture",
+          "dont": "Don't wander into a neighbourhood mosque to look around"
+        },
+        {
+          "title": "Swimwear stays at the pool",
+          "body": "Bikinis are unremarkable at riad pools, resort beaches and in Agadir or Taghazout. Walking through a town in swimwear or going topless anywhere is not — cover up the moment you leave the sand.",
+          "severity": "important",
+          "do": "Throw on a kaftan or shirt the second you're off the beach",
+          "dont": "Don't sunbathe topless, even on a quiet stretch of coast"
+        },
+        {
+          "title": "Business dress is European and sharp",
+          "body": "Moroccan professionals dress well — suits or smart jackets for men, tailored and modest for women, with French labels a visible status marker in Casablanca and Rabat. Underdressing reads as not taking the meeting seriously.",
+          "severity": "important",
+          "do": "Wear a jacket to any first business meeting, even in summer heat",
+          "dont": "Don't turn up to a Casablanca office in shorts and trainers"
+        },
+        {
+          "title": "Hammam has its own dress code",
+          "body": "In a public hammam, everyone keeps underwear on — men wear shorts or briefs, women keep bottoms on — and full nudity is not the norm. Bring flip-flops, a change of underwear and a towel, or rent them at the door.",
+          "severity": "good-to-know",
+          "do": "Keep underwear on and bring flip-flops to a public hammam",
+          "dont": "Don't strip fully in a neighbourhood hammam"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Moroccan business is relationship-first and hierarchical — decisions concentrate at the top, and the person who says yes is usually the oldest person in the room. Nothing meaningful happens before the tea arrives.",
+      "rules": [
+        {
+          "title": "Friday afternoons are quiet",
+          "body": "The working week is Monday to Friday with a long Friday lunch break for jumu'ah prayers, and many offices thin out from around noon; Saturday morning working is still common in some sectors. Government offices shrink their hours substantially during Ramadan.",
+          "severity": "important",
+          "do": "Schedule serious meetings Monday to Thursday morning",
+          "dont": "Don't book a decisive Friday 13:00 meeting and expect a full room"
+        },
+        {
+          "title": "You will wait; be gracious about it",
+          "body": "Meetings start late, run long and are interrupted by phone calls and people walking in — this is normal, not disrespect. Arrive on time yourself, bring something to read, and never make a visible point of the delay.",
+          "severity": "important",
+          "do": "Be punctual yourself and build a two-hour buffer after any meeting",
+          "dont": "Don't tap your watch or mention how long you've been waiting"
+        },
+        {
+          "title": "Greet the room, oldest first",
+          "body": "Shake hands around the whole table in order of seniority before sitting, and greet the most senior person first on entry and on exit. Skipping someone in the room is a bigger error than fumbling the language.",
+          "severity": "essential",
+          "do": "Work round the room and greet the eldest or most senior first",
+          "dont": "Don't sit down while anyone is still unshaken"
+        },
+        {
+          "title": "Cards in French, taken with the right hand",
+          "body": "Print your card with a French side — French remains the language of Moroccan commerce and administration. Offer and receive with the right hand, look at the card properly, and never write on it while the giver can see.",
+          "severity": "good-to-know",
+          "do": "Carry double-sided cards in French and English",
+          "dont": "Don't shove a received card straight into a back pocket"
+        },
+        {
+          "title": "Trust the person, not the email",
+          "body": "Deals here are built face-to-face and maintained on WhatsApp, which is the default business channel for everything from quotes to contract chasing. Expect a written contract in French, and expect the relationship to matter more than its clauses.",
+          "severity": "important",
+          "do": "Get a WhatsApp number and expect voice notes as normal business",
+          "dont": "Don't try to close a deal entirely by email from abroad"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Morocco's public life is fast, crowded and improvisational — grands taxis fill before they leave, medina lanes have no discernible rules, and everything moves a gear slower in Ramadan. Small dirham notes are your best friend.",
+      "rules": [
+        {
+          "title": "Insist on the meter, or agree a price",
+          "body": "In petits taxis (the small city cabs) the meter should be running; if the driver refuses, agree a fare before you get in or take the next one. Grands taxis are shared intercity cars that leave when six passengers have filled them — you can buy the empty seats if you're in a hurry.",
+          "severity": "important",
+          "do": "Say 'contoire, afak' (meter, please) as you get in a petit taxi",
+          "dont": "Don't hand over a 200-dirham note and expect honest change"
+        },
+        {
+          "title": "Never photograph people without asking",
+          "body": "Ask before photographing anyone, and expect Jemaa el-Fna's performers, water sellers and snake charmers to charge — 10 to 20 dirhams is normal and should be agreed first. Photographing military installations, police and the royal palaces is prohibited.",
+          "severity": "essential",
+          "do": "Ask 'mumkin taswira?' and agree a fee with street performers",
+          "dont": "Don't photograph police, checkpoints, palaces or military sites"
+        },
+        {
+          "title": "Carry small notes and tip in coins",
+          "body": "Dirhams are a closed currency — get them in-country, and hoard 20s and 50s because nobody has change. Cafés, guardiens parking your car and petrol attendants all run on 2–10 dirham coins.",
+          "severity": "important",
+          "do": "Break big notes at supermarkets and keep a coin pocket",
+          "dont": "Don't try to buy a 5-dirham juice with a 200-dirham note"
+        },
+        {
+          "title": "Ramadan changes the day",
+          "body": "During Ramadan, cafés and many restaurants close in daylight, offices work reduced hours, and the roads are hectic just before iftar at sunset. Eating, drinking or smoking in the street in daylight is legally an offence for Moroccan Muslims and is deeply rude for anyone else.",
+          "severity": "essential",
+          "do": "Eat discreetly indoors and accept an iftar invitation if offered",
+          "dont": "Don't drink water or smoke openly on the street during Ramadan days"
+        },
+        {
+          "title": "Traffic is negotiated, not regulated",
+          "body": "Mopeds share medina lanes with donkeys and pedestrians, and roundabout priority is often decided by nerve. If you drive, watch for unmarked speed traps on the national roads — the gendarmerie issue on-the-spot fines and expect payment in cash with a receipt.",
+          "severity": "important",
+          "do": "Step aside for mopeds and always ask for a receipt for any fine",
+          "dont": "Don't assume a pedestrian crossing gives you right of way"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Morocco is a Muslim kingdom where Islam and the monarchy are both legally and emotionally protected. Most of what gets visitors into trouble sits at the intersection of the two — plus a penal code that is stricter on paper than daily life suggests.",
+      "rules": [
+        {
+          "title": "Don't criticise the King",
+          "body": "The monarchy is constitutionally protected and insulting the King, the royal family or Morocco's territorial integrity — meaning the Western Sahara question — is a criminal offence that has produced real prison sentences. Moroccans debate plenty in private; visitors should listen, not lead.",
+          "severity": "essential",
+          "do": "Ask questions and listen if a Moroccan raises politics",
+          "dont": "Don't joke about the King or post criticism from a Moroccan SIM"
+        },
+        {
+          "title": "Same-sex acts are criminalised",
+          "body": "Article 489 of the penal code punishes same-sex acts with six months to three years in prison, and it is enforced. There is a quiet queer life in Marrakech, Casablanca and Tangier, but public affection between same-sex couples carries genuine legal and safety risk.",
+          "severity": "essential",
+          "do": "Book a twin room and keep affection entirely private",
+          "dont": "Don't use dating apps carelessly — entrapment cases do happen"
+        },
+        {
+          "title": "Sex outside marriage is technically illegal",
+          "body": "Article 490 criminalises sexual relations between unmarried men and women, with penalties from one month to a year. In practice, riads and hotels almost never ask foreign couples for a marriage certificate, and enforcement falls overwhelmingly on Moroccans — a Moroccan partner carries the real risk.",
+          "severity": "essential",
+          "do": "Know the law exists and be discreet, especially with a local partner",
+          "dont": "Don't assume the rule is dead just because your hotel didn't ask"
+        },
+        {
+          "title": "Cannabis is illegal despite the Rif",
+          "body": "Morocco legalised cannabis cultivation for medical and industrial use in 2021, but recreational possession and use remain a criminal offence. The kif tours and hash offers around Chefchaouen and the Rif are a well-known setup for shakedowns.",
+          "severity": "essential",
+          "do": "Refuse hash offers flatly and move on",
+          "dont": "Don't take a 'plantation tour' or buy from anyone in Chefchaouen"
+        },
+        {
+          "title": "Alcohol is legal but not casual",
+          "body": "Licensed bars, hotels and Carrefour or Marjane supermarkets sell alcohol to over-18s, but it is not sold in most medinas or on Fridays and religious holidays, and public drunkenness is an offence. Drinking is broadly a private, indoor, non-visible activity.",
+          "severity": "important",
+          "do": "Buy from a supermarket alcohol section and drink at your riad or a bar",
+          "dont": "Don't carry an open beer through a medina or drink in a public square"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a small carpet shop in Fes to browse. What comes out of your mouth first?",
+      "options": [
+        "'Salam alaykum' and a smile",
+        "'Combien?' — get the price out of the way",
+        "'Do you speak English?'",
+        "Nothing — browsing quietly is politest"
+      ],
+      "answer": 0,
+      "explain": "Greeting first is close to mandatory in Morocco. Leading with a price question marks you as a transaction rather than a person, which makes both the welcome and the deal worse.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "A shared lamb tagine is set on the table between four of you. How do you eat?",
+      "options": [
+        "Take the best meat first — the guest is served first",
+        "Wait for someone to portion it onto plates",
+        "Right hand, bread, only the wedge in front of you",
+        "Use the fork provided and range across the dish"
+      ],
+      "answer": 2,
+      "explain": "The tagine is divided invisibly into wedges and you eat only yours, with bread and your right hand. The host will usually push the good meat toward you — that is their move, not yours.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You're invited to a Moroccan family's home for dinner. What do you bring?",
+      "options": [
+        "A kilo box of pastries from a patisserie",
+        "A bottle of good red wine",
+        "Nothing — arriving empty-handed is expected",
+        "Flowers, wrapped in white paper"
+      ],
+      "answer": 0,
+      "explain": "Pastries, tea or a sugar cone are the classic gifts. Most Moroccan households don't drink, and turning up with wine puts your host in an awkward position.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You ask a Moroccan contact if they can meet Thursday. They say 'inshallah'. What does that mean?",
+      "options": [
+        "A firm yes — put it in the diary",
+        "They're offended you asked",
+        "They want you to offer money",
+        "Anything from yes to a polite no — confirm again later"
+      ],
+      "answer": 3,
+      "explain": "'Inshallah' spans the full range from enthusiastic yes to a soft decline. Confirming again the day before is normal and nobody finds it pushy.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "It's 38 degrees and you're heading into the Marrakech medina. What do you wear?",
+      "options": [
+        "Vest top and shorts — it's a tourist city",
+        "Loose long trousers and a light long-sleeved top",
+        "Full local dress — a djellaba and headscarf",
+        "Swimwear with a sarong tied over it"
+      ],
+      "answer": 1,
+      "explain": "Covered shoulders and knees in loose fabric is both the respectful and the cooler choice. Dressing up in full local costume isn't expected and can read as costume rather than courtesy.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You arrive for a 10:00 meeting in Casablanca and are kept waiting 40 minutes. What do you do?",
+      "options": [
+        "Mention the delay lightly to make the point",
+        "Leave and reschedule — your time matters too",
+        "Wait pleasantly, accept the tea, say nothing about it",
+        "Start the meeting by asking to compress the agenda"
+      ],
+      "answer": 2,
+      "explain": "Elastic timekeeping is normal and drawing attention to it costs you goodwill. Be punctual yourself, then absorb the wait gracefully and leave a wide buffer afterwards.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "A water seller in Jemaa el-Fna poses cheerfully as you lift your camera. What now?",
+      "options": [
+        "Shoot away — he posed, so it's consent",
+        "Agree a fee of 10–20 dirhams first, then shoot",
+        "Take the photo and tip only if he asks",
+        "Photograph him from a distance instead"
+      ],
+      "answer": 1,
+      "explain": "The costumed performers of Jemaa el-Fna work for photo money and the pose is the pitch. Settling the number before you shoot prevents the very loud negotiation that follows if you don't.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "It's the middle of Ramadan and you're thirsty walking through Rabat at 2pm. What's the move?",
+      "options": [
+        "Drink from your bottle — you're not Muslim",
+        "Drink but face away from people",
+        "Step into a hotel lobby or your riad and drink there",
+        "Ask a passer-by if it's alright"
+      ],
+      "answer": 2,
+      "explain": "Nobody expects visitors to fast, but daylight eating, drinking and smoking in public is an offence for Moroccan Muslims and reads as pointed disrespect from anyone. Hotels and tourist restaurants stay open discreetly.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "A Moroccan woman is introduced to you at a business event and keeps her hand at her side. You should:",
+      "options": [
+        "Offer your hand anyway — it's a business setting",
+        "Nod, touch your heart, and greet her warmly",
+        "Go for a cheek kiss, which is more informal",
+        "Wait for a male colleague to introduce you properly"
+      ],
+      "answer": 1,
+      "explain": "Many observant women don't shake hands with men. Mirroring her — a nod and hand to the heart — is the respectful read, and it costs the interaction nothing.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "Your host has served you a third glass of mint tea and you're genuinely full. What do you say?",
+      "options": [
+        "'La' and cover the glass with your hand",
+        "Nothing — just leave it untouched",
+        "'Shukran, baraka' with a hand on your heart",
+        "'Inshallah later'"
+      ],
+      "answer": 2,
+      "explain": "'Baraka' means enough, and paired with thanks and a heart-touch it declines warmly rather than flatly. A bare 'no' or an abandoned glass reads as displeasure with the hospitality.",
+      "difficulty": 3,
+      "category": "dining"
+    },
+    {
+      "q": "In a Chefchaouen café a friendly man offers to show you a hash farm in the hills. Best response?",
+      "options": [
+        "Go — cultivation was legalised in 2021",
+        "Negotiate the price down first",
+        "Ask to buy a small amount instead",
+        "Decline flatly and leave the conversation"
+      ],
+      "answer": 3,
+      "explain": "Only medical and industrial cultivation was legalised; recreational possession is still a criminal offence, and Rif 'plantation tours' are a well-worn setup for shakedowns and police trouble.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "You get into a petit taxi in Rabat and the driver doesn't start the meter. What do you do?",
+      "options": [
+        "Say 'contoire, afak' or agree a fare before moving",
+        "Say nothing and pay whatever seems fair at the end",
+        "Report the driver to the tourist police",
+        "Offer double to avoid an argument"
+      ],
+      "answer": 0,
+      "explain": "Petits taxis are metered by law and asking for the counter is completely routine. If the driver won't, fix a price before the car moves or take the next one.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You're setting up a first meeting with a Moroccan supplier. What language should your business card be in?",
+      "options": [
+        "Classical Arabic only",
+        "English only — it's the international default",
+        "French, ideally with English on the reverse",
+        "Darija in Latin script"
+      ],
+      "answer": 2,
+      "explain": "French is the working language of Moroccan business, banking and administration. Classical Arabic on a card looks formal but is not what a commercial counterpart actually reads.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "A stranger in the medina walks you to a shop 'just to show you the tannery view'. At the end he wants 150 dirhams. What went wrong?",
+      "options": [
+        "Nothing — that's the standard tannery fee",
+        "You should have tipped him earlier in the walk",
+        "You accepted unrequested guiding without agreeing a price",
+        "You went at the wrong time of day"
+      ],
+      "answer": 2,
+      "explain": "Unrequested guiding is a paid service dressed as hospitality. Agreeing a figure out loud before you follow anyone turns an ambush into an ordinary transaction.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You want to see the inside of a mosque in Morocco. Which one can you actually enter as a non-Muslim?",
+      "options": [
+        "The Koutoubia in Marrakech",
+        "The Hassan II Mosque in Casablanca",
+        "The Kairaouine in Fes",
+        "Any mosque, outside prayer times"
+      ],
+      "answer": 1,
+      "explain": "Active mosques in Morocco are generally closed to non-Muslims; Hassan II in Casablanca runs guided tours and is the famous exception. Madrasas such as Ben Youssef and Bou Inania are open to everyone.",
+      "difficulty": 3,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Over dinner, a Moroccan acquaintance asks what you think of the King. What's the smart reply?",
+      "options": [
+        "Give your honest political critique — they asked",
+        "Compare him unfavourably to your own head of state",
+        "Refuse to discuss politics at all and change the subject",
+        "Say something neutral and ask what they think"
+      ],
+      "answer": 3,
+      "explain": "Insulting the monarchy is a criminal offence in Morocco, and the safe and genuinely more interesting move is to listen. Stonewalling entirely can feel cold — curiosity is the better exit.",
+      "difficulty": 3,
+      "category": "communication"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "السلام عليكم",
+      "roman": "Salam alaykum",
+      "english": "Peace be upon you (hello)",
+      "context": "Entering any shop, taxi, home or office — the universal opener"
+    },
+    {
+      "native": "شكرا بزاف",
+      "roman": "Shukran bezzaf",
+      "english": "Thank you very much",
+      "context": "After a meal, a favour, or any act of hospitality"
+    },
+    {
+      "native": "عافاك",
+      "roman": "Afak",
+      "english": "Please",
+      "context": "Tacked onto any request — 'l-hsab afak' for the bill"
+    },
+    {
+      "native": "سمح ليا",
+      "roman": "Smeh liya",
+      "english": "Excuse me / I'm sorry",
+      "context": "Squeezing past someone in a souk lane or apologising"
+    },
+    {
+      "native": "بسلامة",
+      "roman": "Bslama",
+      "english": "Goodbye",
+      "context": "Leaving a shop, a taxi or a host's home"
+    },
+    {
+      "native": "لا، شكرا",
+      "roman": "La, shukran",
+      "english": "No, thank you",
+      "context": "The polite full stop for any hard sell in the medina"
+    },
+    {
+      "native": "غالي بزاف",
+      "roman": "Ghali bezzaf",
+      "english": "Too expensive",
+      "context": "Your opening move in any souk negotiation"
+    },
+    {
+      "native": "الحمد لله",
+      "roman": "Hamdullah",
+      "english": "Praise God / I'm well",
+      "context": "The standard answer to 'labas?' and after finishing a meal"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Greet with 'salam alaykum' before you ask anything, anywhere",
+    "Eat with your right hand, from the wedge of tagine in front of you",
+    "Hoard 20 and 50 dirham notes — nobody ever has change",
+    "Ask before photographing people; agree a fee with street performers",
+    "Cover shoulders and knees in medinas, small towns and the mountains",
+    "Agree taxi fares or insist on the meter before the car moves",
+    "Never bring alcohol to a Moroccan home unless you know they drink",
+    "During Ramadan, eat, drink and smoke indoors and out of sight"
+  ],
+  "taboos": [
+    {
+      "title": "Insulting the King or the monarchy",
+      "why": "It is a criminal offence with real prison sentences, and it applies to social media posts as much as to conversation. Moroccans may criticise plenty in private; a visitor doing it publicly is a different matter entirely."
+    },
+    {
+      "title": "Eating with the left hand",
+      "why": "The left hand is reserved for bathroom hygiene, so using it to take food from a shared dish is genuinely off-putting. Even left-handers are expected to eat and pass items with the right."
+    },
+    {
+      "title": "Public affection between same-sex couples",
+      "why": "Article 489 criminalises same-sex acts with up to three years in prison, and enforcement is real. Visible affection can attract police attention as well as street hostility."
+    },
+    {
+      "title": "Wandering into a working mosque",
+      "why": "Almost all active mosques are closed to non-Muslims, and walking in causes real distress to worshippers. Hassan II in Casablanca and the historic madrasas are the places to see the architecture."
+    },
+    {
+      "title": "Photographing police or military sites",
+      "why": "It is prohibited and taken seriously, particularly at checkpoints and near the Western Sahara. Expect your phone to be inspected and your images deleted at minimum."
+    },
+    {
+      "title": "Haggling hard then walking away",
+      "why": "Bargaining is expected, but once you name a price and the seller accepts, you have made a deal. Backing out afterwards is read as having wasted someone's time for sport."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Right hand to the heart after a handshake",
+      "meaning": "Sincerity and warmth — the standard, and lovely, close to a Moroccan greeting",
+      "warning": false
+    },
+    {
+      "gesture": "Showing the sole of your shoe",
+      "meaning": "Reads as contempt; crossing an ankle over a knee so the sole faces someone is best avoided",
+      "warning": true
+    },
+    {
+      "gesture": "Fingertips gathered upward, hand shaken slightly",
+      "meaning": "'Wait, slow down, patience' — you'll see it constantly in traffic and markets",
+      "warning": false
+    },
+    {
+      "gesture": "Beckoning with the palm down, fingers sweeping under",
+      "meaning": "The correct 'come here'; the palm-up curled finger used in Europe is rude here",
+      "warning": true
+    },
+    {
+      "gesture": "Handing or receiving anything with the left hand",
+      "meaning": "Unclean by convention — money, food and gifts all move with the right hand",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Fes el-Bali is often called the world's largest car-free urban area — the medina's 9,000-odd lanes are navigated by donkey, handcart and shouted warnings.",
+    "Morocco's cats are semi-official residents: feeding street cats is a small act of charity, and cafés in Fes and Essaouira keep them like unpaid staff.",
+    "The country runs on two clocks — Morocco stays on GMT+1 year-round but drops back an hour for Ramadan, so the whole nation changes time twice a year for religious reasons.",
+    "Chefchaouen's blue walls are barely a century old as a mass phenomenon, and locals will give you three different origin stories — mosquitoes, Jewish refugees, or tourism — usually in one conversation.",
+    "Morocco was the first country to formally recognise the United States, in 1777, and the Tangier American Legation is the only US National Historic Landmark on foreign soil.",
+    "The tanneries of Fes still use a pigeon-droppings-and-lime soak that has barely changed since the 11th century — hence the sprig of mint they hand you at the door."
+  ],
+  "tipping": {
+    "summary": "Tipping is woven into daily life in small coins — frequent and modest rather than percentage-based",
+    "restaurant": "Round up, or 10% in a proper sit-down restaurant",
+    "taxi": "Round up to the nearest 5 or 10 dirhams",
+    "hotel": "20–30 dirhams a bag; 50 a night for riad housekeeping",
+    "cafeBar": "Leave 2–5 dirhams in coins on the saucer"
+  },
+  "bestPhrase": "لا، شكرا (La, shukran) — 'No, thank you': the warm, final, endlessly reusable exit from any hard sell"
+}

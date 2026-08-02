@@ -1,0 +1,70 @@
+{
+  "code": "belarusian",
+  "language": "Belarusian",
+  "pronunciationTips": [
+    "г is an h sound, never a hard g. Дзякуй is 'DZYA-kooy' and грошы is 'HRO-shy'.",
+    "ў is a short w, like the w in 'cow'. Заўтра is 'ZAW-tra'.",
+    "дз and ц are single sounds, the dz of 'adze' and the ts of 'cats'. Never say them as two letters.",
+    "Unstressed о and е soften to an a sound. Вада is 'va-DA', not 'VA-da'."
+  ],
+  "note": "Belarusian is co-official with Russian, but Russian dominates daily speech in the cities. Using Belarusian is warmly received.",
+  "words": [
+    { "native": "Добры дзень", "roman": "DOB-ry dzyen", "english": "hello", "category": "greetings" },
+    { "native": "Да пабачэння", "roman": "da pa-ba-CHEN-nya", "english": "goodbye", "category": "greetings" },
+    { "native": "Калі ласка", "roman": "ka-LEE LAS-ka", "english": "please", "category": "greetings" },
+    { "native": "Дзякуй", "roman": "DZYA-kooy", "english": "thank you", "category": "greetings" },
+    { "native": "Прабачце", "roman": "pra-BACH-tse", "english": "sorry, excuse me", "category": "greetings" },
+    { "native": "Так", "roman": "tak", "english": "yes", "category": "greetings" },
+    { "native": "Не", "roman": "nye", "english": "no", "category": "greetings" },
+
+    { "native": "Вада", "roman": "va-DA", "english": "water", "category": "survival" },
+    { "native": "Ежа", "roman": "YE-zha", "english": "food", "category": "survival" },
+    { "native": "Туалет", "roman": "too-a-LYET", "english": "toilet", "category": "survival" },
+    { "native": "Дапамажыце!", "roman": "da-pa-ma-ZHY-tse", "english": "help", "category": "survival" },
+    { "native": "Я не разумею", "roman": "ya nye ra-zoo-MYE-yoo", "english": "I don't understand", "category": "survival" },
+    { "native": "Вы размаўляеце па-англійску?", "roman": "vy raz-maw-LYA-ye-tse pa an-HLEE-skoo", "english": "do you speak English", "category": "survival" },
+    { "native": "Колькі каштуе?", "roman": "KOL-kee kash-TOO-ye", "english": "how much is it", "category": "survival" },
+    { "native": "Дзе", "roman": "dzye", "english": "where is", "category": "survival" },
+
+    { "native": "Адзін", "roman": "a-DZEEN", "english": "one", "category": "numbers" },
+    { "native": "Два", "roman": "dva", "english": "two", "category": "numbers" },
+    { "native": "Тры", "roman": "try", "english": "three", "category": "numbers" },
+    { "native": "Чатыры", "roman": "cha-TY-ry", "english": "four", "category": "numbers" },
+    { "native": "Пяць", "roman": "pyats", "english": "five", "category": "numbers" },
+    { "native": "Шэсць", "roman": "shests", "english": "six", "category": "numbers" },
+    { "native": "Сем", "roman": "syem", "english": "seven", "category": "numbers" },
+    { "native": "Восем", "roman": "VO-syem", "english": "eight", "category": "numbers" },
+    { "native": "Дзевяць", "roman": "DZYE-vyats", "english": "nine", "category": "numbers" },
+    { "native": "Дзесяць", "roman": "DZYE-syats", "english": "ten", "category": "numbers" },
+
+    { "native": "Налева", "roman": "na-LYE-va", "english": "left", "category": "directions" },
+    { "native": "Направа", "roman": "na-PRA-va", "english": "right", "category": "directions" },
+    { "native": "Прама", "roman": "PRA-ma", "english": "straight on", "category": "directions" },
+    { "native": "Тут", "roman": "toot", "english": "here", "category": "directions" },
+    { "native": "Вакзал", "roman": "vak-ZAL", "english": "station", "category": "directions" },
+    { "native": "Аэрапорт", "roman": "a-e-ra-PORT", "english": "airport", "category": "directions" },
+
+    { "native": "Рахунак", "roman": "ra-HOO-nak", "english": "bill", "category": "food" },
+    { "native": "Меню", "roman": "mye-NYU", "english": "menu", "category": "food" },
+    { "native": "Вегетарыянец", "roman": "vye-hye-ta-ry-YA-nyets", "english": "vegetarian", "category": "food" },
+    { "native": "Без мяса", "roman": "byez MYA-sa", "english": "without meat", "category": "food" },
+    { "native": "Смачна", "roman": "SMACH-na", "english": "delicious", "category": "food" },
+    { "native": "Гарбата", "roman": "har-BA-ta", "english": "tea", "category": "food" },
+    { "native": "Алергія", "roman": "a-lyer-HEE-ya", "english": "allergy", "category": "food" },
+
+    { "native": "Грошы", "roman": "HRO-shy", "english": "money", "category": "shopping" },
+    { "native": "Гатоўка", "roman": "ha-TOW-ka", "english": "cash", "category": "shopping" },
+    { "native": "Картка", "roman": "KART-ka", "english": "card", "category": "shopping" },
+    { "native": "Дорага", "roman": "DO-ra-ha", "english": "expensive", "category": "shopping" },
+    { "native": "Чэк", "roman": "chek", "english": "receipt", "category": "shopping" },
+
+    { "native": "Сёння", "roman": "SYON-nya", "english": "today", "category": "time" },
+    { "native": "Заўтра", "roman": "ZAW-tra", "english": "tomorrow", "category": "time" },
+    { "native": "Зараз", "roman": "ZA-raz", "english": "now", "category": "time" },
+    { "native": "Каторая гадзіна?", "roman": "ka-TO-ra-ya ha-DZEE-na", "english": "what time is it", "category": "time" },
+
+    { "native": "Міліцыя", "roman": "mee-LEE-tsy-ya", "english": "police", "category": "emergency" },
+    { "native": "Доктар", "roman": "DOK-tar", "english": "doctor", "category": "emergency" },
+    { "native": "Я заблукаў", "roman": "ya za-bloo-KAW", "english": "I'm lost", "category": "emergency" }
+  ]
+}

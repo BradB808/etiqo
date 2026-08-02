@@ -1,0 +1,464 @@
+{
+  "id": "ki",
+  "tagline": "Sit low, share freely, and never rush a Sunday",
+  "overview": "Kiribati is 33 coral atolls scattered across an ocean the size of India, where almost nothing rises more than a couple of metres above the sea and almost everything is decided in the maneaba, the great thatched meeting house at the centre of each village. Life is organised around the extended family, the church and the unimwane — the old men whose word settles things — and sharing is not generosity here, it's obligation. Crowded, cash-poor South Tarawa and the quiet outer islands feel like different countries, but the same rules of humility, low posture and patience carry you through both.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 1,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 2
+  },
+  "greeting": {
+    "native": "Mauri",
+    "roman": "Mauri",
+    "english": "Hello (good health to you)",
+    "note": "Said with a smile and usually a handshake; 'Ko na mauri' to one person, 'Kam na mauri' to a group, and a quick raise of the eyebrows means yes."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Gilbertese greetings are short, constant and non-negotiable — you greet everyone you pass, every time. The one thing to get right first is the pronunciation, because 'ti' is said as 's'.",
+      "rules": [
+        {
+          "title": "Mauri, to absolutely everyone",
+          "body": "'Mauri' means health and does the work of hello. Use 'Ko na mauri' for one person and 'Kam na mauri' for a group, then 'Ko uara?' — how are you — answered 'I marurung', I'm well. Walking past someone on the one road across Tarawa without a mauri and a nod reads as arrogance, not shyness.",
+          "severity": "important",
+          "do": "Greet every person you pass, including children and people sitting outside",
+          "dont": "Don't walk through a village staring straight ahead in silence"
+        },
+        {
+          "title": "The country is said Kiri-bas",
+          "body": "In Gilbertese the letters 'ti' are pronounced 's', so Kiribati is 'Kiri-bas', Kiritimati is 'Kirismas' and Betio is 'Beso'. Getting this right in the first sentence tells people you've bothered to learn something. The name itself is simply the local rendering of 'Gilberts', after the islands' colonial name.",
+          "severity": "good-to-know",
+          "do": "Say Kiri-bas, Beso and Kirismas, and let locals correct you cheerfully",
+          "dont": "Don't say 'Kiri-bat-ee' after someone has said it properly in front of you"
+        },
+        {
+          "title": "Speak softly and let the eyebrows answer",
+          "body": "Volume is associated with anger here, so conversations are quiet even when crowded. A quick upward flick of the eyebrows means yes, and you'll get it in place of a word constantly. Long silences in a conversation are comfortable and don't need filling — if you rush to fill them you'll be doing all the talking.",
+          "severity": "good-to-know",
+          "do": "Drop your volume to match the room and watch for the eyebrow yes",
+          "dont": "Don't raise your voice to be heard or to hurry someone along"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Meals happen on a mat on the floor, with hands, and usually with far more people than were originally invited. Fish, rice, breadfruit, pandanus and coconut in every possible form are the backbone.",
+      "rules": [
+        {
+          "title": "Sit on the mat, wait for the blessing",
+          "body": "Food is laid out in the middle and everyone sits cross-legged around it on pandanus mats. Wait for the eldest person or the pastor to bless the meal before anyone touches anything — in a devoutly Christian country this happens at almost every shared meal. Eat with your right hand, and keep your feet tucked away rather than stretched toward the food.",
+          "severity": "important",
+          "do": "Sit cross-legged, wait for the prayer, then eat with your right hand",
+          "dont": "Don't step over the mat or over the food to get to your place"
+        },
+        {
+          "title": "Finish what you're handed",
+          "body": "You will be given a very large plate, often the best of what the household has, and possibly served before the family eats. Refusing it or leaving most of it is a real slight, so take a modest amount if you can and clear it. At a botaki — a feast — expect to be sent home with your leftovers wrapped up, and take them.",
+          "severity": "important",
+          "do": "Eat what you're given and say 'e kang' — it's tasty — when you mean it",
+          "dont": "Don't push a plate away or say you're on a diet; take less and finish it"
+        },
+        {
+          "title": "Sweet toddy yes, sour toddy carefully",
+          "body": "Te karewe is coconut sap cut from the flower stem at dawn and dusk and drunk fresh and sweet — the national drink, and delicious. Left to ferment it becomes sour toddy, which is strong, cheap and behind a good share of the country's social problems. Several islands and villages have their own bylaws restricting or banning alcohol outright, so ask before you bring any ashore.",
+          "severity": "important",
+          "do": "Try fresh sweet toddy at dawn; ask the village rules before bringing alcohol",
+          "dont": "Don't hand out beer or spirits in a village that has voted itself dry"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "The maneaba is the centre of Kiribati life — a soaring thatched hall with eaves low enough to make everyone stoop on the way in, which is entirely the point. Almost every rule of hospitality here starts there.",
+      "rules": [
+        {
+          "title": "In the maneaba, get low and stay low",
+          "body": "Take off your shoes and your hat, stoop under the low eaves, and sit cross-legged on the mats as soon as you're inside. The floor is divided into boti, seating places belonging to particular families, so wait to be shown where to go rather than picking a spot. Never stand upright, and never walk across the middle, while people are seated.",
+          "severity": "essential",
+          "do": "Remove shoes and hat, sit straight down, and wait to be seated by your host",
+          "dont": "Don't stand or stroll about inside a maneaba while elders are sitting down"
+        },
+        {
+          "title": "Ask first, and bring something for the elders",
+          "body": "On the outer islands you ask before entering a village and before using a beach or a path that crosses someone's land. Visiting a maneaba for the first time, the customary offering is a stick of tobacco to be divided among the unimwane; tea, sugar, rice or tinned goods work just as well now. Hand it over to the eldest man present rather than distributing it yourself.",
+          "severity": "important",
+          "do": "Bring tobacco, tea or rice for the unimwane and present it on arrival",
+          "dont": "Don't wander into a village or onto a beach without asking someone first"
+        },
+        {
+          "title": "Bubuti is a request you can't just refuse",
+          "body": "Bubuti is the customary right to ask a relative or neighbour for something — money, food, your sunglasses, your phone — and the near-obligation to hand it over. As a visitor you will be bubuti'd, and it is not begging or a scam; it's the redistribution system that keeps atoll life working. Give something small and cheerful, or decline warmly and impersonally, but never with irritation.",
+          "severity": "important",
+          "do": "Carry small things you're happy to give away, and refuse gently if you must",
+          "dont": "Don't react to a request for your possessions as if you're being robbed"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Nothing here moves through confrontation. Decisions are made by consensus in the maneaba, refusals arrive as silence, and losing your temper costs you far more than whatever you were arguing about.",
+      "rules": [
+        {
+          "title": "Silence and 'maybe' are the word no",
+          "body": "A direct refusal is uncomfortable, so you'll get 'maybe', 'later', a long pause or an agreement that never turns into anything. Read the follow-through, not the answer. If you need something to actually happen, get it agreed in front of others in the maneaba rather than one-to-one, because group agreement is what sticks.",
+          "severity": "important",
+          "do": "Ask open questions and confirm plans through the group, not one person",
+          "dont": "Don't press for a yes or no answer; you'll get a yes and no action"
+        },
+        {
+          "title": "Anger is the one unforgivable move",
+          "body": "Raising your voice, dressing someone down in public or losing patience at a delay causes lasting shame, or maama, and it will follow you around a small island for the rest of your visit. If something has gone wrong, go quiet, wait, and raise it later and privately through the person who introduced you.",
+          "severity": "essential",
+          "do": "Absorb the delay, smile, and take up problems privately and much later",
+          "dont": "Don't shout at, argue with or publicly correct anyone, however justified"
+        },
+        {
+          "title": "Don't lead with the sinking-island line",
+          "body": "Kiribati is genuinely on the front line of sea-level rise and people live with it daily — but they are tired of being introduced to the world only as a disappearing country. Ask about someone's island of origin, their family and their church first. If they want to talk about erosion, king tides or migration, they will, and it will be a much better conversation.",
+          "severity": "important",
+          "do": "Ask which island someone's family is from — it's the key identity question",
+          "dont": "Don't open with climate change or treat the country as a doomed exhibit"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "This is a hot, humid, devoutly Christian country where the thigh is the part of the body that matters. Cover it and almost everything else is relaxed.",
+      "rules": [
+        {
+          "title": "Knees covered, and a lavalava fixes everything",
+          "body": "Women should keep thighs covered in villages — a lavalava, the wrapped cloth sold everywhere, goes over anything in two seconds and solves swimming, walking and visiting all at once. Men wear long shorts or trousers in villages rather than short athletic shorts. Shoulders are less of an issue than legs, which is the opposite of what most visitors expect.",
+          "severity": "important",
+          "do": "Buy a lavalava on day one and wrap it over shorts or swimwear in villages",
+          "dont": "Don't walk through a village in a bikini, or shirtless if you're a man"
+        },
+        {
+          "title": "Swim dressed, and take advice on where",
+          "body": "In front of a village, swim in a T-shirt and shorts; I-Kiribati women swim fully clothed and a swimsuit alone draws an audience. Just as importantly, ask locally before choosing a spot on South Tarawa: parts of the ocean-side beach are used as an open toilet at dawn and dusk, and the lagoon has strong currents through the passages.",
+          "severity": "essential",
+          "do": "Ask a local exactly where and when it's safe and clean to swim",
+          "dont": "Don't assume an empty stretch of beach on South Tarawa is a good swim spot"
+        },
+        {
+          "title": "Dress up for church, and expect to be seen",
+          "body": "Sunday service is the social centre of the week and visitors are welcome and highly visible. Wear your best: a collared shirt for men, a long skirt or dress with covered shoulders for women, and a hat is common. You may be walked to the front, introduced to the congregation and asked to say a few words, so have a sentence ready.",
+          "severity": "good-to-know",
+          "do": "Pack one smart, modest outfit specifically for a Sunday service",
+          "dont": "Don't turn up to church in shorts, or slip out early during the singing"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Work here runs on island time and on consensus, both of which are slower than you have planned for. Offices sit along the single road through South Tarawa, in Bairiki, Betio and Bikenibeu.",
+      "rules": [
+        {
+          "title": "Build a fortnight's worth of slack",
+          "body": "Flights to and between the islands are infrequent and cancelled routinely, inter-island boats leave when they leave, and a meeting starts when enough people have arrived. Never book a tight connection out of Tarawa, and give yourself at least two spare days before an international flight home. Treat every schedule as a hopeful sketch.",
+          "severity": "essential",
+          "do": "Leave two or three buffer days before your flight out of Bonriki",
+          "dont": "Don't book a same-day onward connection from Tarawa to anywhere"
+        },
+        {
+          "title": "Go through the elders, not around them",
+          "body": "Nothing gets done on an island without the unimwane and the island council agreeing to it in the maneaba, and a permission granted privately by one enthusiastic individual can be quietly overturned. Take the time to be introduced, explain what you want in front of the group, and accept that the answer comes after discussion rather than in the meeting.",
+          "severity": "important",
+          "do": "Get your project explained and blessed in the maneaba before you start",
+          "dont": "Don't rely on one person's private yes to speak for the whole village"
+        },
+        {
+          "title": "Government is formal, and offline",
+          "body": "Ministry offices are more formal than the climate suggests — a collared shirt and a printed letter of introduction go a long way, and paperwork moves slowly and physically. Email is unreliable, internet is expensive and patchy, and phone or Facebook Messenger is how people actually reach each other. Offices run roughly 8 to 4, Monday to Friday, and close completely at the weekend.",
+          "severity": "good-to-know",
+          "do": "Bring printed letters, wear a collared shirt, and follow up by phone",
+          "dont": "Don't expect an emailed request to a ministry to be seen, let alone answered"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "South Tarawa is one of the most densely populated places in the Pacific, strung along a single road between a lagoon and an ocean. Everything practical — cash, transport, water — is tighter than it looks.",
+      "rules": [
+        {
+          "title": "Bring Australian dollars in cash",
+          "body": "Kiribati uses the Australian dollar and runs almost entirely on cash. Cards are accepted at a couple of hotels at best, ATMs are few and can be empty or offline for days, and there is no reliable way to fix a shortfall once you're on an outer island. Bring more physical cash than you think you need, in small notes, and split it between bags.",
+          "severity": "essential",
+          "do": "Arrive with enough AUD cash in small notes for the whole trip",
+          "dont": "Don't count on an ATM, a card machine or a bank transfer working"
+        },
+        {
+          "title": "Wave down the minibus",
+          "body": "Shared minibuses run the one road between Betio and Bonriki all day — stick out a hand, squeeze in, pay the flat fare to the conductor when you get off, and expect gospel or island music at volume. They fill completely, and you will end up sitting closer to strangers than you're used to; that's normal and nobody is bothered by it.",
+          "severity": "good-to-know",
+          "do": "Flag a passing minibus and pay the flat fare as you get out",
+          "dont": "Don't wait at a stop expecting a timetable; there isn't one"
+        },
+        {
+          "title": "Ask before the camera, always",
+          "body": "Ask before photographing people, houses, and above all the inside of a maneaba or a church service. Land is the most sensitive thing in Kiribati — every strip is owned, inherited and occasionally disputed — so cutting between houses or across a plot to reach the beach counts as trespass even where there's no fence. Ask, and someone will usually walk you there themselves.",
+          "severity": "important",
+          "do": "Ask permission for photos and for any route that crosses someone's land",
+          "dont": "Don't photograph inside a maneaba or a church without clear permission"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Kiribati is overwhelmingly Christian, split mainly between the Kiribati Uniting Church and the Catholic Church, and the church calendar governs the week. Custom, te katei ni Kiribati, governs almost everything else.",
+      "rules": [
+        {
+          "title": "Sunday belongs to church",
+          "body": "Shops shut, work stops and the villages fill with singing that is worth flying for on its own. Many villages have bylaws restricting swimming, fishing, sport, loud music and even cycling on a Sunday, and they are taken seriously. Don't schedule travel, meetings or anything noisy — go to a service instead, or read quietly and wait it out.",
+          "severity": "essential",
+          "do": "Plan a quiet Sunday, and accept an invitation to a service if you get one",
+          "dont": "Don't swim, fish, play music or run errands in a village on a Sunday"
+        },
+        {
+          "title": "Never let your head be the highest",
+          "body": "Height is status here. If elders are seated you sit too, and when you have to move past seated people you bend low, say 'matauninga' — excuse me — and pass behind rather than in front where you can. Standing over someone, or reaching across above their head, is the everyday way to look arrogant without saying a word.",
+          "severity": "essential",
+          "do": "Stoop low and say 'matauninga' whenever you pass in front of seated people",
+          "dont": "Don't tower over seated elders or step across anyone's outstretched legs"
+        },
+        {
+          "title": "Know the laws before you assume",
+          "body": "Sexual acts between men remain a criminal offence under the Kiribati penal code, carrying long maximum sentences, even though prosecutions are effectively unheard of and small-island discretion is the norm; LGBTQ+ visitors are generally best served by privacy. Drug offences are treated severely, and alcohol is restricted or banned outright by bylaw on several islands.",
+          "severity": "essential",
+          "do": "Check the local alcohol bylaw with your host before bringing any ashore",
+          "dont": "Don't assume Pacific informality means the statute book is relaxed"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "How do I-Kiribati pronounce the name of their own country?",
+      "options": [
+        "Kiri-bat-ee",
+        "Kiri-bas",
+        "Kiri-bah-tee",
+        "Kee-ree-bat"
+      ],
+      "answer": 1,
+      "explain": "In Gilbertese the letters 'ti' are pronounced 's'. The same rule turns Kiritimati into 'Kirismas' and Betio into 'Beso'.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You step into a maneaba and elders are seated on the mats. What do you do first?",
+      "options": [
+        "Stay standing until someone formally invites you in",
+        "Walk to the middle so everyone can see you and introduce yourself",
+        "Shake hands with each elder before choosing a place to sit",
+        "Take off your shoes and hat, and sit down cross-legged straight away"
+      ],
+      "answer": 3,
+      "explain": "Nobody stands while elders sit. Shoes and hat off, get low immediately, and wait to be shown your place — the floor is divided into family boti.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "A man you've just met asks if he can have your sunglasses. What's going on?",
+      "options": [
+        "This is bubuti, a customary request that's part of how sharing works",
+        "It's a straightforward attempt to scam a tourist",
+        "He's testing whether you'll report him to the police",
+        "He's offering to buy them and expects you to name a price"
+      ],
+      "answer": 0,
+      "explain": "Bubuti is the customary right to ask, and the near-obligation to give. Give something small cheerfully, or decline warmly — but never with irritation.",
+      "difficulty": 3,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You need to walk past a row of people sitting on the maneaba floor. What do you do?",
+      "options": [
+        "Step carefully over their legs and keep moving",
+        "Walk straight through the centre of the room, which is kept clear",
+        "Bend low, say 'matauninga', and pass behind them where you can",
+        "Wait at the edge until someone stands up and clears a path"
+      ],
+      "answer": 2,
+      "explain": "Keeping your head below seated people is the core courtesy here. 'Matauninga' is the excuse-me that goes with the stoop, and you never step over legs.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "Your host's plate for you is enormous and you're already full. What's the right move?",
+      "options": [
+        "Explain politely that you eat small portions at home",
+        "Leave most of it and praise the cooking enthusiastically",
+        "Share it out among the children at the table",
+        "Eat it, or take a smaller serving next time and finish that"
+      ],
+      "answer": 3,
+      "explain": "You may be served the best the household has, before the family eats. Leaving most of it is a real slight; taking less up front and clearing it is the way out.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "It's Sunday morning on an outer island and you fancy a swim off the beach. What happens?",
+      "options": [
+        "Nothing — Sunday rules apply only to shops and offices",
+        "Many villages restrict swimming and sport on Sundays by bylaw",
+        "You'll need to pay a small fee to the island council",
+        "It's fine as long as you swim in a T-shirt and shorts"
+      ],
+      "answer": 1,
+      "explain": "Sunday is genuinely observed. Villages commonly restrict swimming, fishing, sport, music and even cycling, and the bylaws are taken seriously.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "Your boat to the outer island hasn't arrived and it's now two days late. What do you do?",
+      "options": [
+        "Complain firmly at the shipping office until you're given a date",
+        "Demand a refund and warn them you'll write it up online",
+        "Wait, keep smiling, and quietly ask your host to check for news",
+        "Charter a private boat and pass the bill to the operator"
+      ],
+      "answer": 2,
+      "explain": "Public anger causes lasting shame and follows you around a small island. Patience is the actual skill, and the buffer days in your plan are the real fix.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "What should a woman wear to walk through a Tarawa village on a 32-degree afternoon?",
+      "options": [
+        "A vest top and shorts — shoulders are the sensitive part, not legs",
+        "A swimsuit with a towel, since the beach is right there",
+        "Anything at all; Kiribati has no dress expectations for visitors",
+        "A lavalava wrapped over shorts, keeping the thighs covered"
+      ],
+      "answer": 3,
+      "explain": "Thighs are what matter in Kiribati, not shoulders — the reverse of most visitors' assumptions. A lavalava wrap solves it in two seconds.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You want village approval for a small project on an outer island. Who has to agree?",
+      "options": [
+        "The unimwane and island council, discussing it in the maneaba",
+        "The village pastor, who holds authority over community matters",
+        "Whichever family owns the land you'll be working on",
+        "The ministry office in Bairiki, which issues written permits"
+      ],
+      "answer": 0,
+      "explain": "Decisions are made by consensus among the old men in the maneaba. A private yes from one keen individual can be quietly overturned later.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "How should you plan to pay for a two-week trip around Kiribati?",
+      "options": [
+        "Card, with cash as a backup for the outer islands",
+        "Australian dollars in cash, in small notes, for the whole trip",
+        "Withdraw from ATMs in Betio as you go",
+        "Mobile money, which is widely used across the Pacific"
+      ],
+      "answer": 1,
+      "explain": "The country runs on Australian dollar cash. Cards work at a couple of hotels at best and ATMs can be empty or offline for days at a time.",
+      "difficulty": 1,
+      "category": "publicLife"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Mauri",
+      "roman": "Mauri",
+      "english": "Hello (health to you)",
+      "context": "The all-purpose greeting; use it with everyone you pass"
+    },
+    {
+      "native": "Ko rabwa",
+      "roman": "Ko rabwa",
+      "english": "Thank you",
+      "context": "To one person; 'Kam bati n rabwa' for thanks to a group"
+    },
+    {
+      "native": "Taiaoka",
+      "roman": "Taiaoka",
+      "english": "Please",
+      "context": "Softens any request, and works for 'go ahead, after you'"
+    },
+    {
+      "native": "Matauninga",
+      "roman": "Matauninga",
+      "english": "Excuse me",
+      "context": "Said while stooping low to pass in front of seated people"
+    },
+    {
+      "native": "Kabara au bure",
+      "roman": "Kabara au bure",
+      "english": "Forgive me / I'm sorry",
+      "context": "For a genuine apology, literally 'release my fault'"
+    },
+    {
+      "native": "Ti a bo",
+      "roman": "Ti a bo",
+      "english": "See you / goodbye",
+      "context": "The everyday parting; pronounced 'see a bo'"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Shoes and hat off before you enter a maneaba or a home",
+    "Never stand while elders are seated — get down onto the mat",
+    "Say 'matauninga' and stoop low when you pass in front of anyone",
+    "Bring Australian dollars in cash; cards and ATMs barely function",
+    "Keep thighs covered in villages — a lavalava wrap solves it",
+    "Leave two spare days before your flight; boats and planes slip"
+  ],
+  "taboos": [
+    {
+      "title": "Standing upright inside a maneaba",
+      "why": "Height signals status, so towering over seated elders in the community's most important building is read as open arrogance and gets talked about for weeks."
+    },
+    {
+      "title": "Touching anyone's head",
+      "why": "The head is the most respected part of the body across Kiribati, so an affectionate pat on a child's hair is uncomfortable rather than sweet."
+    },
+    {
+      "title": "Noise, sport or swimming on a Sunday",
+      "why": "Many villages restrict all of it by bylaw, and breaking it in front of a congregation is the fastest way to be quietly frozen out of village life."
+    },
+    {
+      "title": "Losing your temper in public",
+      "why": "Public anger creates lasting shame — maama — for everyone present, and on an island of a few thousand people the story arrives before you do."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "A quick upward flick of the eyebrows",
+      "meaning": "Yes, or 'I'm listening'. You'll get it instead of a word constantly, so watch faces rather than waiting to hear an answer.",
+      "warning": false
+    },
+    {
+      "gesture": "Bending almost double as you walk past someone",
+      "meaning": "The standard polite passage in a maneaba or a house, usually with 'matauninga'. It looks exaggerated and it isn't.",
+      "warning": false
+    },
+    {
+      "gesture": "Passing an object over someone's head",
+      "meaning": "Offensive, because the head is the most respected part of the body. Go round the person, or ask them to pass it along the line.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Kiribati redrew the international date line in 1995 so the whole country shared one date, which is why its Line Islands are the first place on earth to reach each new year.",
+    "The name is the Gilbertese rendering of 'Gilberts', and because 'ti' is pronounced 's', the country calls itself Kiri-bas — and Christmas Island is Kirismas.",
+    "Its 33 islands add up to only around 800 square kilometres of land, scattered across more than three million square kilometres of ocean.",
+    "Betio, at the western end of South Tarawa, was the site of one of the Pacific war's bloodiest battles in 1943, and Japanese coastal guns still sit rusting on the beach."
+  ],
+  "tipping": {
+    "summary": "Not an I-Kiribati custom — sharing food or a small gift lands far better than money",
+    "restaurant": "Not expected; round up at a Tarawa hotel",
+    "taxi": "Agree the fare first; minibuses are a flat fare",
+    "hotel": "Not expected; a gift for the family works better",
+    "cafeBar": "No tipping culture; leave the coins if you like"
+  },
+  "bestPhrase": "Mauri (Hello, health to you) — say it to every single person you pass and Kiribati opens right up"
+}

@@ -1,0 +1,688 @@
+{
+  "id": "sg",
+  "tagline": "Four cultures, one rulebook — and the rules are enforced",
+  "overview": "Singapore is four cultures sharing one very small island, and it works because everybody follows the same rulebook: unspoken norms about race and religion, and written laws with fines attached. English is the working language so you will never be stuck for words, but you will miss half of what is happening if you don't notice which of the four Singapores you are standing in. Read the room, return your tray, and remember that the things that look like petty rules here are what keeps six million people this close together civil.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 4,
+    "directness": 3,
+    "personalSpace": 3,
+    "hierarchy": 4,
+    "expressiveness": 2
+  },
+  "greeting": {
+    "native": "Selamat pagi",
+    "roman": "Selamat pagi",
+    "english": "Good morning",
+    "note": "English is the working language and 'hi' genuinely works everywhere, but Malay is the national language; the standard first contact is a light handshake with a small nod, not a firm grip."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Everyone speaks English, so the challenge isn't language — it's working out which of Singapore's communities you're greeting, because Chinese, Malay and Indian Singaporeans handle names and touch quite differently.",
+      "rules": [
+        {
+          "title": "Work out which name is the surname",
+          "body": "Chinese Singaporean names put the family name first, so Tan Wei Ming is Mr Tan. Malay names use bin or binte meaning 'son of' and 'daughter of', so Ahmad bin Ismail is Mr Ahmad, not Mr Ismail. Indian Singaporeans may use s/o or d/o the same way, and many people of all three groups also carry an English given name they prefer.",
+          "severity": "important",
+          "do": "Ask 'how should I address you?' if the name structure isn't obvious to you",
+          "dont": "Assume the last word in a Singaporean's name is the family name"
+        },
+        {
+          "title": "Uncle and Auntie are respect, not family",
+          "body": "Anyone a generation older than you — the hawker frying your char kway teow, the taxi driver, the shopkeeper — is Uncle or Auntie. It is warm, universal and expected, and calling a sixty-year-old hawker 'sir' sounds oddly cold. Younger staff in cafes and shops get a plain 'hi' instead.",
+          "severity": "good-to-know",
+          "do": "Call an older hawker, driver or shopkeeper Uncle or Auntie",
+          "dont": "Snap your fingers or shout 'hey' across a hawker centre"
+        },
+        {
+          "title": "Light handshake, and let a Malay woman lead",
+          "body": "Handshakes here are gentle rather than crushing, often with a slight nod. Malay Muslims may greet with the salam — a light touch of both hands followed by bringing the right hand to the heart — and many Malay Muslim women will not shake a man's hand at all. Wait, watch, and mirror what you are offered.",
+          "severity": "important",
+          "do": "Offer a soft handshake and copy the hand-to-heart gesture if it comes",
+          "dont": "Grip hard, or push a handshake on a Malay woman who hasn't offered"
+        },
+        {
+          "title": "Greet the oldest person in the room first",
+          "body": "Seniority by age is quietly powerful across all three communities, so at a family gathering or a client meeting the eldest gets the first greeting and the first handshake. Children are usually prompted to greet visiting adults, and it's polite to acknowledge them back by name. Skipping the grandmother in the corner will be noticed by everyone.",
+          "severity": "good-to-know",
+          "do": "Scan for the oldest person present and greet them before anyone else",
+          "dont": "Work round the room starting with whoever is nearest the door"
+        },
+        {
+          "title": "'Have you eaten?' is a hello",
+          "body": "Singaporeans greet each other by asking about food — 'you makan already?' in Singlish, 'jiak pa buay?' in Hokkien. It functions exactly like 'how are you' and doesn't require a truthful inventory of your lunch. A cheerful 'yes, just now' or 'not yet, you?' is all the answer anyone wants.",
+          "severity": "good-to-know",
+          "do": "Answer 'yes lah, just now' and ask it straight back",
+          "dont": "Explain in detail what you ate and when, as though it were a real question"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Eating is the national pastime and the hawker centre is where it happens, with its own unwritten system of table claims, trays and coffee vocabulary.",
+      "rules": [
+        {
+          "title": "Return your tray — it's the law now",
+          "body": "Since 2021 diners have been legally required to clear their own trays, crockery and litter at hawker centres, coffee shops and food courts. A first offence gets a written warning and a second brings a S$300 composition fine. Look for the return racks and note that halal and non-halal crockery go to separate stations.",
+          "severity": "important",
+          "do": "Carry your tray to the correct return rack and wipe your crumbs off the table",
+          "dont": "Leave your bowls for the cleaning auntie because someone else did"
+        },
+        {
+          "title": "A packet of tissues means the table is taken",
+          "body": "Choping is the national reservation system: you leave a packet of tissues, an umbrella or a name card on a table to claim it while you queue for food. It is honoured absolutely, and moving somebody's tissues to sit down is a genuine provocation. Chope your own seat first, then join the queue.",
+          "severity": "important",
+          "do": "Drop a tissue packet on a free table before you go and order",
+          "dont": "Sweep aside someone's tissues or umbrella and take the seat"
+        },
+        {
+          "title": "Learn to order kopi properly",
+          "body": "At a kopitiam, kopi means coffee with condensed milk, kopi-o is black with sugar, kopi-c uses evaporated milk, kosong means no sugar and peng means iced. Stack them: kopi-o kosong peng is iced black coffee, no sugar. Teh works exactly the same way, and getting it right is the fastest way to make an Uncle grin.",
+          "severity": "good-to-know",
+          "do": "Order in the local shorthand — kopi-o kosong for black coffee, no sugar",
+          "dont": "Ask for a flat white at a kopitiam and expect it to land"
+        },
+        {
+          "title": "Keep halal and non-halal apart",
+          "body": "Halal stalls have their own crockery, their own washing and their own tray return points, and mixing them causes real problems for the stallholder. Don't bring pork or non-halal food to a halal stall's tables, and don't return a halal tray to the general rack. If you're hosting Malay Muslim colleagues, pick a halal-certified venue rather than assuming a vegetarian option will do.",
+          "severity": "important",
+          "do": "Check for the green halal certificate and use that stall's own return point",
+          "dont": "Carry a plate of char siew over to a table beside a halal stall"
+        },
+        {
+          "title": "Right hand for roti and banana leaf",
+          "body": "Malay and Indian meals are often eaten with the fingers of the right hand — mixing rice and curry, tearing roti prata, scooping from a banana leaf. The left hand stays off the food entirely. At a banana leaf restaurant, fold the leaf towards you when you finish to say you enjoyed it; folding it away signals the opposite.",
+          "severity": "important",
+          "do": "Eat with your right hand and fold the banana leaf towards you at the end",
+          "dont": "Tear roti with your left hand or fold the leaf away from you"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Homes are private and precious in a city this dense, so an invitation means something — and what you carry through the door depends entirely on whose home it is.",
+      "rules": [
+        {
+          "title": "Shoes come off at the door",
+          "body": "Almost every Singaporean home is a shoes-off house, and the giveaway is the rack or the neat pile outside the door of the HDB flat. Take yours off outside without being asked, and don't worry about slippers — most hosts don't provide them. Socks with holes in are the only real hazard here.",
+          "severity": "important",
+          "do": "Slip your shoes off outside the door and line them up with the others",
+          "dont": "Walk into a Singaporean home in your outdoor shoes"
+        },
+        {
+          "title": "Check the household before you bring food",
+          "body": "A Malay Muslim home means no alcohol and nothing containing pork or non-halal meat, including many biscuits and cakes. Many Hindu households avoid beef and some are strictly vegetarian. Buddhist families may be vegetarian on particular days. Ask what the family eats, or bring fruit, flowers or a halal-certified box of something sweet and be safe everywhere.",
+          "severity": "essential",
+          "do": "Ask what the household eats, or default to fruit and halal-certified snacks",
+          "dont": "Turn up at a Malay Muslim home with wine or a hamper containing ham"
+        },
+        {
+          "title": "Hongbao at New Year, duit raya at Raya",
+          "body": "At Chinese New Year, married adults give red packets of cash to unmarried people and children — new notes, modest amounts, and never anything involving the number four, which sounds like 'death' in Chinese. Malay Singaporeans do the same with green packets, duit raya, at Hari Raya. Two mandarin oranges are the standard offering when you arrive at a Chinese home over New Year.",
+          "severity": "good-to-know",
+          "do": "Carry crisp new notes in red or green packets during the festive weeks",
+          "dont": "Put S$4 in a packet, or hand over creased notes from your wallet"
+        },
+        {
+          "title": "Open house means you can actually drop in",
+          "body": "During Chinese New Year, Hari Raya Puasa and Deepavali, many families hold open house and genuinely mean it — colleagues, neighbours and friends of friends turn up through the day, eat, and move on. Being invited is normal generosity rather than a special honour. Go, eat something at every house, and stay maybe forty minutes.",
+          "severity": "good-to-know",
+          "do": "Accept an open house invitation and eat at least a little of what's offered",
+          "dont": "Arrive empty-handed at a formal dinner invitation and call it an open house"
+        },
+        {
+          "title": "Never a clock, never four of anything",
+          "body": "Among Chinese Singaporeans a clock is an unwelcome gift because 'giving a clock' sounds like attending a funeral, and sharp objects suggest cutting a relationship. Four of anything echoes the word for death. White or chrysanthemum flowers belong at funerals rather than dinner parties. Gifts are offered with both hands and set aside unopened.",
+          "severity": "important",
+          "do": "Give gifts with both hands and expect them to be opened after you leave",
+          "dont": "Wrap a clock, a knife set or four of anything as a gift"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Singaporeans are efficient and friendly but rarely blunt, and the one subject where the social rules become actual criminal law is race and religion.",
+      "rules": [
+        {
+          "title": "'Will try' almost always means no",
+          "body": "A flat refusal costs face, so you'll get 'we will try our best', 'quite difficult leh', 'let me check and revert' or a long pause instead. None of these is a yes. Read the enthusiasm rather than the words, and give people a clean way to decline so you get an honest answer instead of a warm one.",
+          "severity": "important",
+          "do": "Ask 'is this realistic, or should we look at another option?'",
+          "dont": "Treat 'will try' or 'should be okay' as a firm commitment"
+        },
+        {
+          "title": "Understand Singlish, don't perform it",
+          "body": "Singlish is a real creole with its own grammar: lah softens, leh hedges, meh questions, can and cannot do the work of whole sentences, shiok means delicious or great, sian means fed up. Learning to follow it will double how much you catch. Imitating it as a foreigner, especially the accent, lands as mockery almost every time.",
+          "severity": "good-to-know",
+          "do": "Pick up the vocabulary — can, cannot, shiok, sian, alamak — and use it lightly",
+          "dont": "Put on a Singlish accent for laughs in front of Singaporeans"
+        },
+        {
+          "title": "Losing your temper loses the argument",
+          "body": "Raising your voice in public here does not get you served faster, it gets you written off — and quite possibly filmed and posted to a Facebook page devoted to badly behaved people. Complaints work best calm, specific and addressed to someone with authority. Singaporeans complain constantly, but they do it in writing and in a level voice.",
+          "severity": "important",
+          "do": "Stay level, be specific, and ask for a supervisor if you need escalation",
+          "dont": "Shout at staff or make a public scene to force a resolution"
+        },
+        {
+          "title": "Race jokes are a criminal matter",
+          "body": "Singapore's Chinese, Malay, Indian and Other categories are used openly on forms and in ordinary conversation, so the topic itself isn't taboo. But comments that wound or ridicule a racial or religious group are prosecuted under the Penal Code and the Maintenance of Religious Harmony Act, and people have lost jobs and been charged over social media posts. This is the hardest line in the country.",
+          "severity": "essential",
+          "do": "Ask genuine questions about the different communities with real curiosity",
+          "dont": "Make a joke about any race or religion, online or in a bar"
+        },
+        {
+          "title": "Salary and rent questions are small talk",
+          "body": "How much you earn, what your flat cost, which school your children attend and whether you're married arrive early and without embarrassment. It maps you onto a shared scale rather than probing. Answer with a rough band or a joke if you'd rather not be precise, and feel free to ask the same things back.",
+          "severity": "good-to-know",
+          "do": "Give a vague band or a light joke and ask the same question in return",
+          "dont": "Act offended — the question is placing you, not judging you"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "It is thirty degrees and humid every single day, so dress is practical rather than formal — but religious sites and upmarket venues both have real standards.",
+      "rules": [
+        {
+          "title": "Smart casual, and pack a layer for the aircon",
+          "body": "The outdoor default is light and breathable, and nobody expects a jacket in this climate. Indoors is the opposite problem: offices, malls, cinemas and taxis are air-conditioned to around twenty-two degrees, and Singaporeans carry a cardigan or scarf year-round. A linen shirt outside, something warmer in your bag, covers the whole day.",
+          "severity": "good-to-know",
+          "do": "Carry a light cardigan or scarf for the arctic indoor air-conditioning",
+          "dont": "Dress only for the heat and then shiver through a two-hour meeting"
+        },
+        {
+          "title": "Shoulders, knees and shoes off at temples",
+          "body": "Mosques, Hindu temples and Buddhist temples all expect shoulders and knees covered and shoes left at the entrance. Sultan Mosque lends robes at the door and Sri Mariamman has a shoe rack. Women cover their hair inside mosques. Step over rather than on the threshold at a Hindu temple, and walk clockwise around the inner shrine.",
+          "severity": "important",
+          "do": "Keep a light scarf in your bag and leave your shoes at the temple entrance",
+          "dont": "Turn up at a mosque or temple in shorts and a vest top"
+        },
+        {
+          "title": "A jacket only for banking, law or government",
+          "body": "Business dress in Singapore is a shirt and trousers, usually without a tie and almost never with a jacket unless you're in finance, law, or meeting a ministry. Women wear a blouse and skirt or trousers. Turning up in a full suit in the private sector reads as slightly out of touch rather than impressive.",
+          "severity": "good-to-know",
+          "do": "Wear a pressed shirt and trousers and keep a jacket in the office if unsure",
+          "dont": "Sweat through a three-piece suit to a startup meeting in Tanjong Pagar"
+        },
+        {
+          "title": "Slippers at the hawker centre, not the rooftop",
+          "body": "Flip-flops, shorts and a singlet are perfectly normal at a hawker centre or your neighbourhood mall. Rooftop bars at Marina Bay, clubs at Clarke Quay and higher-end restaurants enforce door policies against slippers, singlets and sometimes shorts. Check before you go out; being turned away at the lift is a very Singaporean humiliation.",
+          "severity": "good-to-know",
+          "do": "Pack closed shoes and a collared shirt if the evening involves a rooftop",
+          "dont": "Show up at a Marina Bay club in flip-flops and expect to get in"
+        },
+        {
+          "title": "Being naked at home in view is an offence",
+          "body": "Walking around your flat naked where you can be seen from outside is a genuine offence under the Miscellaneous Offences Act, punishable by a fine and up to three months in prison. In a city of high-rise blocks facing each other across thirty metres, this matters more than it sounds. Draw the curtains.",
+          "severity": "essential",
+          "do": "Close the blinds before you wander round the apartment undressed",
+          "dont": "Assume the twenty-third floor means nobody across the way can see in"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Singapore works the way it advertises: on time, by the rules, and with a hierarchy that is politer and more powerful than it first appears.",
+      "rules": [
+        {
+          "title": "Five minutes early is on time",
+          "body": "Meetings start when they're scheduled and lateness is read as disorganisation rather than bad luck. Traffic is not an accepted excuse in a city this small with a metro this good. If you're going to be even ten minutes late, message ahead — WhatsApp, not email — and apologise properly when you arrive.",
+          "severity": "important",
+          "do": "Aim to arrive five minutes early and message immediately if you'll be late",
+          "dont": "Roll in ten minutes late blaming traffic; nobody accepts it here"
+        },
+        {
+          "title": "Business cards with both hands",
+          "body": "Cards are offered and received with both hands, text facing the recipient, and you're expected to actually read the card before you set it on the table in front of you. Pocketing it immediately or writing on it is dismissive, especially with older or Chinese counterparts. Bring more cards than you think you'll need.",
+          "severity": "important",
+          "do": "Take the card with both hands, read it, and lay it on the table by you",
+          "dont": "Write a note on someone's card or shove it straight into your back pocket"
+        },
+        {
+          "title": "Never contradict the boss in the room",
+          "body": "Junior staff will not disagree with a senior colleague in front of others, and a room that goes quiet is a room that disagrees with you. Decisions travel up the chain and consensus takes longer than the meeting suggests. If you need a real reaction, ask people one to one afterwards.",
+          "severity": "important",
+          "do": "Follow up privately with the people who stayed quiet in the meeting",
+          "dont": "Push a junior colleague to contradict their manager in front of the room"
+        },
+        {
+          "title": "Never offer a gift to speed things up",
+          "body": "Singapore prosecutes bribery hard and the Corrupt Practices Investigation Bureau pursues the giver as well as the taker, with no de minimis exception. Offering an official, a contractor or a procurement manager anything to move a decision is a criminal offence, not a grey area. Government processes are genuinely fast and genuinely clean — just wait your turn.",
+          "severity": "essential",
+          "do": "Use the official channel and the published timeline for anything regulatory",
+          "dont": "Offer a gift, a favour or a 'small token' to anyone processing your paperwork"
+        },
+        {
+          "title": "WhatsApp is where work actually happens",
+          "body": "Project groups, client updates and last-minute schedule changes all live on WhatsApp, and being left out of the group means being left out entirely. Replies are expected quickly, including in the evenings, though that norm is softening in younger companies. Email is for contracts and anything you might need to point at later.",
+          "severity": "good-to-know",
+          "do": "Ask to be added to the project WhatsApp group on your first day",
+          "dont": "Send a long email and wait a day for a reply that lives on WhatsApp"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "This is a city that runs on rules with prices attached, and the fines are real. None of them are hard to follow once you know they exist.",
+      "rules": [
+        {
+          "title": "No eating or drinking on the MRT",
+          "body": "Nothing is eaten or drunk on trains or buses, sealed bottles included, and the fine runs to S$500. Durian is banned outright, which is why the sign has a picture of one. Finish your bubble tea on the platform, and give up the priority seats without being asked — Singaporeans are quick about this.",
+          "severity": "important",
+          "do": "Finish drinks before the gantry and offer priority seats immediately",
+          "dont": "Sip a sealed water bottle on the train because it seems harmless"
+        },
+        {
+          "title": "Vaping is illegal, possession included",
+          "body": "Buying, carrying or using a vaporiser is an offence under the Tobacco and Vaporisers Control Act, which came into force in May 2026 and raised the maximum fine to S$10,000. Airport transit passengers have been caught out too. Vapes containing etomidate are treated far more seriously again, with prison and caning on the table.",
+          "severity": "essential",
+          "do": "Leave every vape and pod at home, including in checked and transit baggage",
+          "dont": "Assume a vape in your bag is fine as long as you don't use it here"
+        },
+        {
+          "title": "Littering starts at S$300",
+          "body": "Dropping a cigarette butt, a receipt or a tissue is a S$300 fine on the spot, and repeat offenders get a Corrective Work Order — sweeping a public area in a bright vest while people walk past. Spitting is treated the same way. Bins are everywhere, and so, quietly, are enforcement officers in plain clothes.",
+          "severity": "important",
+          "do": "Hold onto rubbish until you find a bin, including cigarette ends",
+          "dont": "Flick a butt into a drain or leave a cup on a bench for someone else"
+        },
+        {
+          "title": "Join the queue and let people off first",
+          "body": "Queueing is close to a civic religion here — for trains, for lifts, for a famous chicken rice stall at eleven in the morning. On the MRT platform there are painted arrows: stand either side of the doors and let everyone off before you board. Cutting in front of people gets you stared at with real intensity.",
+          "severity": "important",
+          "do": "Find the back of the queue, and stand aside at the doors until people are off",
+          "dont": "Slip in at the front because the queue looks informal to you"
+        },
+        {
+          "title": "No public drinking after 10.30pm",
+          "body": "Under the Liquor Control Act it's an offence to drink in any public place between 10.30pm and 7am — parks, void decks, the street outside a bar. Geylang and Little India are designated Liquor Control Zones with even tighter weekend rules. Licensed premises are fine; the pavement outside them is not.",
+          "severity": "essential",
+          "do": "Keep drinking inside licensed premises once it gets past half ten",
+          "dont": "Carry a beer out of a bar and finish it on the street after 10.30pm"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Four major religions share the calendar here and the state guards the balance between them closely. The laws that surprise visitors most are the ones about drugs, vandalism and speech.",
+      "rules": [
+        {
+          "title": "Drug offences can carry the death penalty",
+          "body": "Trafficking above set thresholds — 500g of cannabis, 15g of heroin, 250g of methamphetamine — carries a mandatory death sentence, and Singapore has resumed executions. Consumption alone can bring up to ten years, and citizens and residents can be prosecuted for using drugs abroad. Arrivals are sometimes tested at the airport.",
+          "severity": "essential",
+          "do": "Arrive completely clean and treat every drug law here as absolutely literal",
+          "dont": "Carry anything for anyone, or assume personal quantities are a minor matter"
+        },
+        {
+          "title": "Vandalism still means caning",
+          "body": "Graffiti, stickers and damage to property fall under the Vandalism Act, which carries fines, jail and strokes of the cane — a punishment Singapore has applied to foreigners and still applies today. Overstaying a visa by more than ninety days carries caning for men as well. These are not historical curiosities.",
+          "severity": "essential",
+          "do": "Check your visa dates carefully and leave every wall exactly as you found it",
+          "dont": "Put a sticker on a lamp post or treat the caning laws as a legend"
+        },
+        {
+          "title": "Race and religion are legally protected",
+          "body": "The Maintenance of Religious Harmony Act and the Penal Code criminalise words that wound religious or racial feelings, and prosecutions follow social media posts regularly. Aggressive proselytising to another community is treated the same way. Talking about the differences respectfully is completely normal; disparaging any group is not.",
+          "severity": "essential",
+          "do": "Discuss the communities with curiosity and leave the judgements at home",
+          "dont": "Post anything mocking a race or religion, even to a private group chat"
+        },
+        {
+          "title": "LGBTQ+: legal since 2022, but no marriage",
+          "body": "Section 377A was repealed in November 2022, so sex between men is no longer a crime. At the same time the constitution was amended to shield the man-and-woman definition of marriage from legal challenge, so there is no same-sex marriage or partner recognition. Day to day the city is relaxed, though public affection of any kind stays low-key here.",
+          "severity": "essential",
+          "do": "Travel freely, and know that discretion in public is the local norm for everyone",
+          "dont": "Expect legal recognition of a same-sex marriage for visas or hospital access"
+        },
+        {
+          "title": "Don't step on the roadside offerings",
+          "body": "During the seventh lunar month, the Hungry Ghost Festival, you'll find food, fruit, candles and burning paper money on pavements, at void decks and beside roads. These are offerings to wandering spirits, not litter. Walk around them, don't take the food, and don't kick over the metal burning bins — locals notice immediately.",
+          "severity": "good-to-know",
+          "do": "Step around any roadside offerings and let the burning bins alone",
+          "dont": "Move offerings out of the walkway or help yourself to the fruit"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You meet a colleague introduced as Tan Wei Ming. How do you address him?",
+      "options": [
+        "Mr Wei Ming",
+        "Mr Tan",
+        "Wei Ming Tan",
+        "Mr Ming"
+      ],
+      "answer": 1,
+      "explain": "Chinese Singaporean names put the family name first, so Tan is the surname. Malay names work differently — Ahmad bin Ismail is Mr Ahmad.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You want the attention of the hawker cooking your chicken rice. He's about sixty. What do you call him?",
+      "options": [
+        "Sir",
+        "Boss",
+        "Uncle",
+        "Chef"
+      ],
+      "answer": 2,
+      "explain": "Uncle and Auntie are the standard respectful address for anyone a generation older. It reads as warmth, not familiarity.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "You've finished your laksa at a hawker centre. What happens to the bowl?",
+      "options": [
+        "Leave it — cleaners are employed for exactly this",
+        "Stack it neatly at the end of the table",
+        "Carry it to the tray return rack; it's legally required",
+        "Hand it back to the stall you bought it from"
+      ],
+      "answer": 2,
+      "explain": "Tray return has been mandatory since 2021, with a S$300 fine for a second offence. Halal and non-halal crockery go to separate racks.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You want black coffee with no sugar at a kopitiam. What do you order?",
+      "options": [
+        "Kopi kosong",
+        "Kopi-c",
+        "Teh-o peng",
+        "Kopi-o kosong"
+      ],
+      "answer": 3,
+      "explain": "Kopi comes with condensed milk, -o means black, and kosong means no sugar. Kopi kosong on its own would still arrive with milk.",
+      "difficulty": 3,
+      "category": "dining"
+    },
+    {
+      "q": "You're invited to a Malay Singaporean colleague's home for Hari Raya. What do you bring?",
+      "options": [
+        "A good bottle of wine",
+        "A tin of pork floss biscuits",
+        "A nicely gift-wrapped clock",
+        "Halal-certified cookies or a fruit basket"
+      ],
+      "answer": 3,
+      "explain": "Alcohol and pork are out for a Muslim household, and a clock carries funeral associations in Chinese custom. Halal snacks or fruit are safe anywhere.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "It's Chinese New Year, you're married, and your host's teenage son is in the room. What's expected?",
+      "options": [
+        "A red packet with a modest even amount in new notes",
+        "Nothing at all — you're the guest here",
+        "A red packet containing exactly S$4",
+        "A wrapped present instead of cash"
+      ],
+      "answer": 0,
+      "explain": "Married adults give hongbao to unmarried younger people. Use crisp new notes, keep the amount modest, and avoid the number four.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You ask a Singaporean supplier for a delivery date and get 'we will try our best'. What does that mean?",
+      "options": [
+        "It's confirmed and you can plan around it",
+        "It's probably a no, said politely — press gently for specifics",
+        "They want to renegotiate the price",
+        "They didn't understand the question"
+      ],
+      "answer": 1,
+      "explain": "Direct refusal costs face here. 'Will try', 'quite difficult' and 'let me revert' are all soft nos.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "Someone cuts in front of you in a long queue and you feel your temper going. What's the smart move?",
+      "options": [
+        "Say something calm and short, or let it go",
+        "Shout so the whole queue hears about it",
+        "Film him and post it online",
+        "Push straight back in front of him"
+      ],
+      "answer": 0,
+      "explain": "Public shouting loses you every scrap of sympathy in Singapore, and may well end up on a viral video. Calm and specific wins here.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You're visiting Sultan Mosque in Kampong Glam on a hot afternoon. What do you wear?",
+      "options": [
+        "Shorts and a vest — it's a tourist attraction",
+        "Shoulders and knees covered, shoes off at the door",
+        "A full abaya, which is compulsory for visitors",
+        "Anything you like, but keep your shoes on"
+      ],
+      "answer": 1,
+      "explain": "Cover shoulders and knees and leave your shoes at the entrance. The mosque lends robes at the door if you arrive in shorts.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You're going from a day at the hawker centres to a rooftop bar at Marina Bay. What changes?",
+      "options": [
+        "Nothing — Singapore is casual everywhere",
+        "You'll need a jacket and tie",
+        "Book a table; there's no dress code to worry about",
+        "Swap the slippers and singlet for shoes and a collared shirt"
+      ],
+      "answer": 3,
+      "explain": "Hawker centres are come-as-you-are, but rooftop bars and clubs turn people away at the lift for flip-flops and singlets.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "A Singaporean client hands you her business card across the table. What do you do?",
+      "options": [
+        "Take it with one hand and put it in your pocket",
+        "Take it with both hands, read it, and set it on the table",
+        "Write your mobile number on the back of it",
+        "Say thanks and tuck it into your wallet"
+      ],
+      "answer": 1,
+      "explain": "Cards are received with both hands and given a moment's genuine attention. Writing on one or pocketing it instantly reads as dismissive.",
+      "difficulty": 1,
+      "category": "businessWork"
+    },
+    {
+      "q": "Your permit application is moving slowly, so you offer the officer a small gift to help. What happens?",
+      "options": [
+        "It's a criminal offence and the giver is prosecuted too",
+        "Nothing — it's a normal local courtesy",
+        "It's acceptable below a certain value",
+        "You'll simply be told no and sent away"
+      ],
+      "answer": 0,
+      "explain": "The Corrupt Practices Investigation Bureau pursues bribery aggressively, and the person offering is liable. There is no small-gift exception.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You board the MRT holding an unopened bubble tea. What's the rule?",
+      "options": [
+        "Sealed drinks are fine on the train",
+        "Nothing may be eaten or drunk on board — the fine reaches S$500",
+        "You can drink but not eat",
+        "Only plain water is permitted"
+      ],
+      "answer": 1,
+      "explain": "Nothing is consumed on the MRT, sealed or not, and durian is banned outright. Finish it on the platform.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You've packed your vape for a trip to Singapore. What's the risk?",
+      "options": [
+        "None, as long as you don't use it in public",
+        "You just need to declare it at customs on arrival",
+        "It's only illegal to sell them, not to own one",
+        "Possessing or using a vape is an offence, with fines up to S$10,000"
+      ],
+      "answer": 3,
+      "explain": "Buying, carrying or using a vaporiser is an offence under the Tobacco and Vaporisers Control Act, and transit passengers have been caught out too.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "A friend offers to post you a small amount of cannabis ahead of your trip. What's at stake?",
+      "options": [
+        "A fine and a formal warning",
+        "Deportation on arrival",
+        "Trafficking above set thresholds carries a mandatory death sentence",
+        "Nothing, since it's clearly for personal use"
+      ],
+      "answer": 2,
+      "explain": "Singapore enforces capital punishment for trafficking, with 500g of cannabis crossing the threshold. Consumption alone can bring ten years.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "It's the seventh lunar month and there's food and burning paper on the pavement. What do you do?",
+      "options": [
+        "Move it out of the walkway so nobody trips",
+        "Pose for a photo holding the fruit",
+        "Walk around it, and don't touch or take anything",
+        "Help yourself — it's been left out for anyone"
+      ],
+      "answer": 2,
+      "explain": "During the Hungry Ghost Festival these are offerings to wandering spirits. Stepping on them or taking the food is genuinely disrespectful.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Selamat pagi",
+      "roman": "Selamat pagi",
+      "english": "Hello / good morning",
+      "context": "Malay is the national language — a warm opener, especially with elders"
+    },
+    {
+      "native": "Terima kasih",
+      "roman": "Terima kasih",
+      "english": "Thank you",
+      "context": "Understood by every Singaporean; the reply is sama-sama"
+    },
+    {
+      "native": "谢谢",
+      "roman": "Xiexie",
+      "english": "Thank you (Mandarin)",
+      "context": "For the roughly three in four Singaporeans who are Chinese"
+    },
+    {
+      "native": "வணக்கம்",
+      "roman": "Vanakkam",
+      "english": "Hello (Tamil)",
+      "context": "Little India and Tamil colleagues; palms together at your chest"
+    },
+    {
+      "native": "Maaf",
+      "roman": "Maaf",
+      "english": "Sorry / excuse me",
+      "context": "Squeezing past on a packed MRT, or apologising for a bump"
+    },
+    {
+      "native": "Jumpa lagi",
+      "roman": "Jumpa lagi",
+      "english": "Goodbye / see you again",
+      "context": "Warmer than a plain bye when you leave somebody's home"
+    },
+    {
+      "native": "Kopi-o kosong",
+      "roman": "Kopi-o kosong",
+      "english": "Black coffee, no sugar",
+      "context": "Kopi has condensed milk, -o means black, kosong means no sugar"
+    },
+    {
+      "native": "Can lah",
+      "roman": "Can lah",
+      "english": "Yes, that works",
+      "context": "The all-purpose Singaporean yes; cannot lah is the all-purpose no"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Return your tray at the hawker centre — it's the law, not a favour",
+    "A packet of tissues on a table means it's taken; go and find another",
+    "No eating, drinking or durian on the MRT; the fine reaches S$500",
+    "Vapes are illegal to even carry — leave yours at home",
+    "Tap a contactless bank card straight on the MRT gantry; no ticket needed",
+    "Don't tip: there's already 10% service charge plus 9% GST on the bill",
+    "Shoes come off at the door of almost every home in Singapore",
+    "Check before gifting food: halal for Malay homes, no beef for Hindu ones"
+  ],
+  "taboos": [
+    {
+      "title": "Protesting without a police permit",
+      "why": "Any public assembly needs a permit, and even a single person holding a sign has been charged. Speakers' Corner requires registration and is open only to citizens and permanent residents."
+    },
+    {
+      "title": "Bringing in chewing gum to sell",
+      "why": "Import and sale have been banned since 1992, though small personal quantities pass without trouble. Spitting gum onto the pavement is prosecuted as littering."
+    },
+    {
+      "title": "Standing chopsticks upright in rice",
+      "why": "It mirrors incense sticks burned for the dead and reads as a funeral image at a Chinese table. Lay them across the bowl or on the rest instead."
+    },
+    {
+      "title": "Durian in a hotel room or on the MRT",
+      "why": "Trains ban it outright and hotels charge substantial cleaning fees, because the smell survives everything. Eat it where you buy it, ideally outdoors."
+    },
+    {
+      "title": "Overstaying your visa",
+      "why": "Overstaying beyond ninety days carries jail and, for men, strokes of the cane. Immigration records are precise and there is no informal forgiveness."
+    },
+    {
+      "title": "Patting a child on the head",
+      "why": "Among Malay and Indian Singaporeans the head is the most spiritually significant part of the body, and touching it uninvited is intrusive rather than affectionate."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Beckoning or pointing with your index finger",
+      "meaning": "How you summon an animal. Beckon with the whole hand palm down, and point with your thumb over a closed fist or an open hand",
+      "warning": true
+    },
+    {
+      "gesture": "Standing with your hands on your hips",
+      "meaning": "Reads as anger or a challenge in Malay culture, where it is called bercekak pinggang. Keep your hands loose at your sides",
+      "warning": true
+    },
+    {
+      "gesture": "Passing something with your left hand",
+      "meaning": "The left hand is the unclean one for Malay and Indian Singaporeans. Use your right, or both hands for anything of value",
+      "warning": true
+    },
+    {
+      "gesture": "The salam: a light touch of hands, then palm to your own heart",
+      "meaning": "The Malay Muslim greeting, and the graceful way to greet across genders without a handshake",
+      "warning": false
+    },
+    {
+      "gesture": "Stooping slightly with your right hand lowered as you pass",
+      "meaning": "The local courtesy for crossing in front of someone who is seated or talking — a small bow with the hand angled down",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Singapore has eleven public holidays covering Buddhist, Muslim, Hindu and Christian festivals, and most of the dates move each year because three of the calendars are lunar.",
+    "Hawker culture was inscribed on UNESCO's list of intangible cultural heritage in 2020 — the food court as world heritage.",
+    "Selling chewing gum has been illegal since 1992; nicotine and dental gum returned in 2004, but only from behind a pharmacy counter.",
+    "About eight in ten Singaporeans live in government-built HDB flats, and every block has ethnic quotas designed to keep neighbourhoods mixed.",
+    "The tap water is safe everywhere, and a good share of it is recycled wastewater rebranded as NEWater and handed to visiting heads of state in commemorative bottles.",
+    "Kiasu — Hokkien for 'afraid to lose' — made it into the Oxford English Dictionary, and Singaporeans use it about themselves more than anyone else does."
+  ],
+  "tipping": {
+    "summary": "Genuinely not expected — most bills already carry a 10% service charge plus 9% GST",
+    "restaurant": "Nothing; the 10% service charge is already on the bill",
+    "taxi": "Round up to the nearest dollar if you feel like it",
+    "hotel": "S$2-5 a bag for porters at the higher-end hotels",
+    "cafeBar": "Nothing at hawker centres; loose change at cocktail bars"
+  },
+  "bestPhrase": "Terima kasih (thank you) — Malay, the national language, and understood with a smile by every Singaporean whatever their background"
+}

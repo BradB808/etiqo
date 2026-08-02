@@ -1,0 +1,464 @@
+{
+  "id": "ee",
+  "tagline": "Quiet, punctual, digital — and allergic to small talk",
+  "overview": "Estonia is Nordic in temperament and Finno-Ugric in language: reserved, literal, punctual to the minute, and deeply comfortable with silence that would make a Southern European reach for a joke. Almost everything official happens online with a digital ID card, so the friction in Estonian life is social rather than bureaucratic — nobody will chase you, gush at you or ask how you are unless they want the real answer. Warmth here is slow and genuine rather than fast and performed, and the two places it comes out reliably are the sauna and the choir.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 5,
+    "directness": 4,
+    "personalSpace": 5,
+    "hierarchy": 2,
+    "expressiveness": 1
+  },
+  "greeting": {
+    "native": "Tere",
+    "roman": "Tere",
+    "english": "Hello",
+    "note": "One firm, brief handshake with direct eye contact — no hug, no cheek kiss, no second pump, and glove off first in winter."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Estonian greetings are short, sincere and physically minimal. The unspoken rule is that you don't perform friendliness you don't yet feel — which foreigners often misread as coldness and Estonians consider basic honesty.",
+      "rules": [
+        {
+          "title": "Tere, handshake, done",
+          "body": "'Tere' covers hello all day; 'tere hommikust' is good morning and 'tervist' is a slightly more formal version. Shake hands once, firmly, with eye contact, and stop there. Hugs and cheek kisses are for close friends and family only, and an unexpected one from a stranger will visibly startle an Estonian.",
+          "severity": "important",
+          "do": "Take your glove off, shake once, hold eye contact for a beat",
+          "dont": "Don't go in for a hug, a cheek kiss or a back-slap on first meeting"
+        },
+        {
+          "title": "'How are you' is a real question",
+          "body": "Ask 'Kuidas läheb?' and you will get an actual account of how it is going, including the bad parts. Estonians don't use it as filler, and they don't smile at strangers to signal goodwill — a neutral face on the street or behind a counter is not rudeness, it's the default setting.",
+          "severity": "important",
+          "do": "Ask how someone is only if you have time for the honest answer",
+          "dont": "Don't read an unsmiling face as hostility or bad service"
+        },
+        {
+          "title": "First names fast, 'teie' for elders",
+          "body": "Estonia is flat: you'll be on first-name terms with a manager or a professor within one email. But the language still splits informal 'sina' from formal 'teie', and you use 'teie' with anyone noticeably older, with officials, and with strangers until invited otherwise. Let the older person make the switch.",
+          "severity": "good-to-know",
+          "do": "Use first names in business, and 'teie' with anyone older than you",
+          "dont": "Don't 'sina' an elderly neighbour or a public official you've just met"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Estonian food has quietly become very good — black rye bread, smoked fish, forest mushrooms, curd, and a Tallinn restaurant scene that punches far above the country's size. The table manners are Northern European and unfussy, but bread is treated with something close to reverence.",
+      "rules": [
+        {
+          "title": "Rye bread is not a side dish",
+          "body": "Dark, sour rye 'leib' sits on every table and is a national emotional object; 'sai' is the separate word for white bread, and calling one by the other's name gets corrected. Older Estonians will tell you that if you drop a piece you pick it up and kiss it. Say 'Head isu!' before you start eating.",
+          "severity": "good-to-know",
+          "do": "Say 'Head isu!' before the first bite and take the rye bread seriously",
+          "dont": "Don't leave bread uneaten on the plate or wave it away as filler"
+        },
+        {
+          "title": "Eat early, and check closing time",
+          "body": "Lunch runs roughly noon to two and is often the main hot meal; dinner is 6-7pm, not 9pm. Outside central Tallinn and Tartu, kitchens in small-town restaurants stop taking orders by 8 or 9pm, and Sunday evenings are quiet everywhere. Book ahead for anything decent in Tallinn on a Friday.",
+          "severity": "good-to-know",
+          "do": "Aim for dinner by seven, especially outside Tallinn and Tartu",
+          "dont": "Don't count on finding a hot meal at nine at night in a small town"
+        },
+        {
+          "title": "Terviseks, eye contact, and the 10pm rule",
+          "body": "Toast with 'Terviseks!' and meet each person's eyes as the glasses touch. Shops may only sell alcohol between 10:00 and 22:00, so a 22:05 beer run fails, and drinking alcohol in public places is separately prohibited and fined. The drink-drive limit is effectively zero at 0.02%, so one beer and a car is a criminal matter here.",
+          "severity": "essential",
+          "do": "Buy alcohol before 22:00 and never drive after a single drink",
+          "dont": "Don't drink from a bottle or can in a park, street or on a beach"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Being invited to an Estonian's home is a real signal — it doesn't happen on the first meeting and it isn't casual. Two rituals dominate: the shoes at the door and, if you're lucky, the sauna out the back.",
+      "rules": [
+        {
+          "title": "Shoes off, no exceptions",
+          "body": "Take your shoes off inside the front door of any Estonian home, even for a two-minute delivery, even in summer, even if the host says 'oh, don't worry'. That protest is politeness; the salt, grit and slush of six months of winter is the reason the rule is absolute. Slippers are often offered.",
+          "severity": "essential",
+          "do": "Slip your shoes off at the door before you take your coat off",
+          "dont": "Don't walk into an Estonian home in outdoor shoes, even briefly"
+        },
+        {
+          "title": "Flowers in odd numbers only",
+          "body": "Wine, good chocolate, or something from your own country all work. If you bring flowers, bring an odd number — even-numbered bouquets are for funerals and graves, and every Estonian florist will count them for you. Unwrap them before you hand them over, and don't bring chrysanthemums.",
+          "severity": "important",
+          "do": "Bring three, five or seven stems, unwrapped as you hand them over",
+          "dont": "Don't hand over an even number of flowers, or chrysanthemums at all"
+        },
+        {
+          "title": "The sauna invitation is the real one",
+          "body": "If a family fires up the saun for you, that is the compliment. Wash first, go in naked (mixed groups of non-family sometimes wrap a towel — follow your host), sit quietly, and shut the door fast so you don't waste the leil, the steam. A birch whisk across the back is a kindness rather than an assault, and you're allowed to ask for a gentler one.",
+          "severity": "important",
+          "do": "Shower first, leave your phone outside, and close the sauna door quickly",
+          "dont": "Don't wear swimwear in a private family sauna unless your host does"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Estonians say what they mean, in as few words as possible, at low volume. The three things visitors misjudge are the silences, the flatness of the praise, and how far a raised voice sets you back.",
+      "rules": [
+        {
+          "title": "Let the silence sit",
+          "body": "A ten-second pause in an Estonian conversation is a pause, not a problem, and rushing to fill it marks you as nervous or insincere. There's a self-deprecating national joke that an Estonian introvert looks at his own shoes and an extrovert looks at yours. Ask, wait, and let the answer arrive.",
+          "severity": "important",
+          "do": "Ask your question, then wait — count to five before adding anything",
+          "dont": "Don't talk over a pause or repeat yourself because nobody replied instantly"
+        },
+        {
+          "title": "Understatement is the praise",
+          "body": "'Not bad' and 'quite normal' are genuine compliments; 'väga hea' is high enthusiasm. Gushing about how amazing everything is reads as either insincere or slightly unhinged. Humour is dry, deadpan and delivered without a smile, so assume the joke was a joke before you take offence.",
+          "severity": "good-to-know",
+          "do": "Dial your enthusiasm down two notches and trust flat praise",
+          "dont": "Don't pile on superlatives or expect visible excitement in return"
+        },
+        {
+          "title": "Volume is the giveaway",
+          "body": "Estonians speak quietly in restaurants, on buses and on the phone, and a loud foreign voice is audible three carriages away. Complaints are made calmly and factually and usually get resolved; raising your voice at a counter converts a solvable problem into a closed one and is genuinely embarrassing to witness.",
+          "severity": "important",
+          "do": "Match the room's volume and state problems calmly and specifically",
+          "dont": "Don't take a loud phone call on a bus, tram or in a café"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Estonian dress is practical, dark and weather-led — this is a country where it can be -20°C in February and 30°C in July. Nobody dresses to be looked at, and overdressing draws more attention than underdressing.",
+      "rules": [
+        {
+          "title": "Dress for the weather, not the photo",
+          "body": "Layers, a proper windproof coat, waterproof boots with grip: Tallinn's Old Town cobbles are lethal in ice and unkind to heels. Winter days are short and dark by 3.30pm in December; summer nights barely get dark at all. Estonians will judge your coat more than your outfit.",
+          "severity": "good-to-know",
+          "do": "Bring boots with real grip and a windproof layer for the Baltic wind",
+          "dont": "Don't pack heels or smooth-soled shoes for a winter visit"
+        },
+        {
+          "title": "Smart-casual is the ceiling",
+          "body": "Even banks, ministries and law firms sit at shirt-and-jacket rather than full suit, and the tech sector runs on hoodies and trainers. Turning up in a three-piece suit to an Estonian startup meeting looks like you've misread the country. Clean, dark, understated is always correct.",
+          "severity": "good-to-know",
+          "do": "Default to a dark, neat, understated outfit for almost any occasion",
+          "dont": "Don't overdress for a meeting and assume it signals respect"
+        },
+        {
+          "title": "Nudity has its own rules",
+          "body": "Estonians are entirely relaxed about being naked in a sauna or at a lakeside swim, and it isn't sexual in the slightest. That relaxation does not extend to the street: walking into a shop or café in swimwear, or bare-chested in town, reads as boorish. In Lutheran and Orthodox churches, men take hats off and everyone keeps quiet.",
+          "severity": "good-to-know",
+          "do": "Cover up the moment you leave the sauna, beach or lakeside",
+          "dont": "Don't wander into a Pärnu café in a swimsuit or with no shirt on"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Estonian business is fast, flat and almost entirely digital. The country invented Skype, runs on digital signatures, and has very little patience for hierarchy, hedging or long meetings.",
+      "rules": [
+        {
+          "title": "On time means five minutes early",
+          "body": "A 10:00 meeting starts at 10:00 with the door closed. Arriving at 10:07 without a message is read as saying your time matters more than theirs, and it will be remembered longer than you'd expect. If you're going to be late, send a message with a number of minutes attached — that mostly fixes it.",
+          "severity": "essential",
+          "do": "Arrive five minutes early, and message the moment you know you're late",
+          "dont": "Don't drift in ten minutes late with an apology and no advance warning"
+        },
+        {
+          "title": "Flat hierarchy, short meetings",
+          "body": "You'll call the CEO by her first name, junior staff will disagree with her in the room, and the person with the best argument usually wins. Meetings follow the agenda, run 30-45 minutes, and open with about ninety seconds of small talk. Bring data; Estonians distrust a pitch made entirely of adjectives.",
+          "severity": "important",
+          "do": "Come with numbers, use first names, and stick to the agenda",
+          "dont": "Don't defer to the most senior person or pad the meeting with rapport-building"
+        },
+        {
+          "title": "Everything is signed digitally",
+          "body": "Contracts get signed with an ID-card or Smart-ID digital signature, invoices are electronic, and a company can be registered online in under a day. Nobody phones you unannounced — email or a chat message is the polite channel, and a surprise call is mildly intrusive. Expect a calendar link, not a phone call, to book a meeting.",
+          "severity": "good-to-know",
+          "do": "Handle scheduling and paperwork by email, chat and digital signature",
+          "dont": "Don't ring an Estonian contact out of the blue to 'just quickly discuss'"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Public life is orderly, low-noise and generously spaced. Two Estonian rules genuinely surprise visitors: the reflector on your coat is the law, and there is no such thing as a small drink before driving.",
+      "rules": [
+        {
+          "title": "Wear a reflector after dark",
+          "body": "It is a legal requirement for pedestrians to wear a reflector — a 'helkur' — when walking in unlit areas after dark, and fines run into the hundreds of euros. Every Estonian has one dangling from their coat zip between September and April, they cost a euro or two, and shops and tourist offices hand them out.",
+          "severity": "essential",
+          "do": "Clip a helkur to your coat and use it on any unlit road after dark",
+          "dont": "Don't walk an unlit rural road at night in dark clothes with no reflector"
+        },
+        {
+          "title": "Keep your distance, keep it quiet",
+          "body": "Don't sit next to someone on a bus if other seats are free, don't crowd the person ahead of you in a queue, and don't strike up a conversation with a stranger on public transport unless there's a reason. Validate your ticket on boarding — Tallinn transport is free for registered residents but not for visitors, and inspectors do check.",
+          "severity": "important",
+          "do": "Leave an empty seat between you and a stranger, and validate your ticket",
+          "dont": "Don't sit right next to someone on an otherwise empty bus or bench"
+        },
+        {
+          "title": "Driving here has hard rules",
+          "body": "Headlights stay on day and night all year, and winter tyres are compulsory from 1 December to 1 March. Speed cameras are common and enforcement is unsentimental, so treat posted limits as literal. Cross roads only at marked crossings — jaywalking is fined, and Estonian drivers genuinely do stop for pedestrians who use them.",
+          "severity": "important",
+          "do": "Run headlights all year, fit winter tyres, and cross only at crossings",
+          "dont": "Don't drive on summer tyres in December or cross mid-block in town"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Estonia is one of the least religious countries ever measured, but it is intensely attached to its language, its forest and its independence. The sensitive ground is almost entirely historical and geopolitical.",
+      "rules": [
+        {
+          "title": "Nordic, not Eastern European",
+          "body": "Estonians identify with Finland and Scandinavia, not with the post-Soviet bloc, and 'Baltic' is a geographic label rather than an identity. Estonian is Finno-Ugric — a cousin of Finnish, unrelated to Russian or to Latvian and Lithuanian. Describing Tallinn as a former Soviet city to an Estonian is a fast way to end the warmth.",
+          "severity": "important",
+          "do": "Treat Estonia as a Nordic country with a Finno-Ugric language",
+          "dont": "Don't say 'when Estonia was part of Russia' — it was an occupation"
+        },
+        {
+          "title": "Tread carefully on the Russian question",
+          "body": "Around a quarter of the population is Russian-speaking, and Narva on the eastern border is almost entirely so. The history is contested and painful on both sides — the 2007 riots over moving a Soviet war memorial are still raw. Don't open in Russian by default, don't lecture either community, and don't perform an opinion you haven't earned.",
+          "severity": "essential",
+          "do": "Open in Estonian or English and let people switch if they prefer",
+          "dont": "Don't assume Russian is a safe default language anywhere in Estonia"
+        },
+        {
+          "title": "Singing is the national religion",
+          "body": "Formal faith is minimal, but the Laulupidu song festival and the Singing Revolution that helped end Soviet rule are treated with total seriousness. If you attend, stand when the crowd stands and don't talk through 'Mu isamaa on minu arm'. On the positive side of the ledger: same-sex marriage has been legal since 1 January 2024, the first country in the region to get there.",
+          "severity": "good-to-know",
+          "do": "Take the song festival seriously — it's the closest thing to a national rite",
+          "dont": "Don't chat or film through the anthem-like songs at Laulupidu"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You're introduced to an Estonian colleague's partner at a dinner. What's the right greeting?",
+      "options": [
+        "A warm hug — you're guests in the same home",
+        "One firm handshake with eye contact and 'Tere'",
+        "A light kiss on each cheek, continental style",
+        "A wave from across the room to avoid intruding"
+      ],
+      "answer": 1,
+      "explain": "Estonian greetings are brief, physical contact is minimal, and an unexpected hug from someone new will visibly startle people. One handshake, eye contact, done.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "It's 22:10 on a Friday and you want to grab beers for the flat from the supermarket. What happens?",
+      "options": [
+        "You'll pay a late-night surcharge on alcohol",
+        "You'll need to show ID even if you're clearly over 30",
+        "The alcohol shelves are shut — sales stop at 22:00",
+        "Nothing, but you can't drink it in the hotel lobby"
+      ],
+      "answer": 2,
+      "explain": "Estonian shops may only sell alcohol between 10:00 and 22:00. Bars still serve, but retail is closed — and drinking in public places is separately prohibited and fined.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You're invited to an Estonian family's home for the first time. What do you take?",
+      "options": [
+        "Seven tulips, unwrapped as you hand them over",
+        "A dozen roses, still in the florist's paper",
+        "Nothing — arriving with a gift looks transactional",
+        "A bottle of spirits to open together during the evening"
+      ],
+      "answer": 0,
+      "explain": "Flowers must be in odd numbers — even bouquets are for funerals — and Estonians unwrap them before handing them over. Wine or chocolate work equally well.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You ask a question in a meeting and get eight seconds of complete silence. What's happening?",
+      "options": [
+        "You've offended someone and nobody wants to say so",
+        "They didn't hear you and are waiting for you to repeat it",
+        "The question was too basic to be worth answering",
+        "Someone is thinking — the pause is normal, so wait"
+      ],
+      "answer": 3,
+      "explain": "Estonians are comfortable with long pauses and consider filling them a sign of nerves. Repeating yourself into the silence is the mistake, not the silence itself.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "Your Estonian host fires up the family sauna and hands you a towel. What do you do?",
+      "options": [
+        "Put on swim shorts — nudity would be presumptuous",
+        "Shower first, follow your host's lead on the towel, and shut the door fast",
+        "Take your phone in to photograph the whole experience",
+        "Sit near the door and prop it open to keep the heat bearable"
+      ],
+      "answer": 1,
+      "explain": "The sauna is a genuine honour, not a novelty. Wash first, mirror what your host does, keep the leil in by closing the door quickly, and leave the phone outside.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You're pitching to an Estonian company at 10:00 and arrive at 10:08 with a good excuse. How does it land?",
+      "options": [
+        "Fine — meetings here usually start with coffee anyway",
+        "Badly, and worse because you didn't message ahead",
+        "Nobody notices; Estonians are relaxed about time",
+        "It's expected — arriving exactly on time looks eager"
+      ],
+      "answer": 1,
+      "explain": "Punctuality is close to non-negotiable here, and a silent late arrival reads as valuing your own time above theirs. A message with a number of minutes largely fixes it.",
+      "difficulty": 1,
+      "category": "businessWork"
+    },
+    {
+      "q": "It's November, dark at five, and you're walking along an unlit road to a guesthouse. What do you need?",
+      "options": [
+        "A high-visibility vest, which is compulsory for pedestrians",
+        "Nothing — the law only applies to cyclists here",
+        "A torch, which Estonian law requires after dark",
+        "A reflector on your coat — it's legally required and fined if missing"
+      ],
+      "answer": 3,
+      "explain": "The 'helkur' reflector is a legal requirement for pedestrians in unlit areas after dark, with fines running into the hundreds of euros. They cost a euro or two.",
+      "difficulty": 3,
+      "category": "publicLife"
+    },
+    {
+      "q": "The bus is nearly empty and you'd rather not stand. Where do you sit?",
+      "options": [
+        "Next to the only other passenger, to be sociable",
+        "Directly behind the driver, where it's warmest",
+        "In a row of your own, well away from other passengers",
+        "Anywhere — Estonians don't think about seating"
+      ],
+      "answer": 2,
+      "explain": "Personal space is generous here. Sitting next to someone on an empty bus makes them uncomfortable and is one of the most visible foreign habits in Estonia.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You tell a Tallinn friend how much you like this part of Eastern Europe. Why does the mood shift?",
+      "options": [
+        "Estonians see themselves as Nordic, and the Soviet era as an occupation",
+        "'Europe' is the sensitive word — Estonia debates EU membership",
+        "Tallinn residents dislike being grouped with Tartu and the south",
+        "Nothing shifted — you imagined it, Estonians are just flat"
+      ],
+      "answer": 0,
+      "explain": "Estonia orients toward Finland and Scandinavia, speaks a Finno-Ugric language unrelated to Russian, and treats 1940-1991 as occupation rather than membership.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "You're visiting in February. What footwear do you bring?",
+      "options": [
+        "Smart leather shoes — Tallinn's centre is well cleared",
+        "Trainers, since you'll mostly be indoors or in cafés",
+        "Anything waterproof; grip doesn't matter much on cobbles",
+        "Boots with real grip — Old Town cobbles ice over"
+      ],
+      "answer": 3,
+      "explain": "Estonian dress is led by weather, not appearance, and icy cobblestones are the single most common way visitors hurt themselves in a Baltic winter.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Tere",
+      "roman": "Tere",
+      "english": "Hello",
+      "context": "Works all day; 'tere hommikust' is the proper good morning"
+    },
+    {
+      "native": "Aitäh",
+      "roman": "Aitäh",
+      "english": "Thank you",
+      "context": "The one word to learn — use it at every counter and kiosk"
+    },
+    {
+      "native": "Palun",
+      "roman": "Palun",
+      "english": "Please / here you are / you're welcome",
+      "context": "Triple-duty word: requesting, handing over and answering thanks"
+    },
+    {
+      "native": "Vabandust",
+      "roman": "Vabandust",
+      "english": "Excuse me / sorry",
+      "context": "To squeeze past on a tram or apologise for a genuine mistake"
+    },
+    {
+      "native": "Head aega",
+      "roman": "Head aega",
+      "english": "Goodbye",
+      "context": "Formal farewell; 'nägemist' is the friendlier 'see you'"
+    },
+    {
+      "native": "Terviseks",
+      "roman": "Terviseks",
+      "english": "Cheers / to your health",
+      "context": "Toast with eye contact — also said when someone sneezes"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Shoes off inside the door of every Estonian home, always",
+    "Clip a reflector to your coat — it's the law on unlit roads after dark",
+    "Buy alcohol before 22:00 and never drink it in a public place",
+    "Arrive five minutes early; message immediately if you'll be late",
+    "Leave a seat between you and strangers, and keep your voice down",
+    "Flowers in odd numbers, unwrapped before you hand them over"
+  ],
+  "taboos": [
+    {
+      "title": "Opening a conversation in Russian",
+      "why": "Around a quarter of Estonia is Russian-speaking, but defaulting to Russian with an Estonian speaker touches fifty years of occupation and lands as a political statement."
+    },
+    {
+      "title": "Calling the Soviet era 'part of Russia'",
+      "why": "Estonia treats 1940-1991 as an illegal occupation, a position most of the world formally shared. The phrasing erases the deportations and reads as taking Moscow's side."
+    },
+    {
+      "title": "Loud, drunk stag-party behaviour in Old Town",
+      "why": "Tallinn residents are genuinely tired of it, drinking alcohol in public is illegal and fined, and volume alone marks you out in a country this quiet."
+    },
+    {
+      "title": "Talking through the Song Festival",
+      "why": "Laulupidu and the Singing Revolution are how Estonians got their country back. Chatting or filming through the big communal songs reads as contempt, not curiosity."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Almost no hand movement at all",
+      "meaning": "Estonians speak with their hands still. Big theatrical gestures don't read as passion here — they read as unreliable, so keep your arms down.",
+      "warning": false
+    },
+    {
+      "gesture": "A single nod to a stranger on a trail",
+      "meaning": "On a forest path, in a lift or in a village shop, one nod is a complete and friendly greeting. No words required, and none expected back.",
+      "warning": false
+    },
+    {
+      "gesture": "Arm-grabbing, back-slapping, hugging",
+      "meaning": "Touching someone to make a point reads as genuinely intrusive. Keep a full arm's length and let Estonians close the distance in their own time.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Estonia holds a song festival where over 30,000 singers perform as one choir, and the country literally sang its way out of Soviet rule in the Singing Revolution of 1987-91.",
+    "Estonians vote online in national elections and have done since 2005 — in recent parliamentary elections the majority of votes were cast over the internet.",
+    "Estonians invented kiiking, a sport in which you stand on a giant steel swing and pump it through a full 360-degree loop over the bar.",
+    "More than half the country is forest, and the right to roam means you can legally wander, camp and pick mushrooms and berries on most private land."
+  ],
+  "tipping": {
+    "summary": "Never obligatory — service is included, and 10% is generous rather than expected",
+    "restaurant": "Round up, or 10% for genuinely good service",
+    "taxi": "Round up to the nearest euro; apps handle it anyway",
+    "hotel": "€1-2 a bag if someone carries them; nothing for housekeeping",
+    "cafeBar": "Leave the coins or nothing at all — both are normal"
+  },
+  "bestPhrase": "Aitäh (Thank you) — two syllables that warm up every counter, kiosk and bus driver in Estonia"
+}

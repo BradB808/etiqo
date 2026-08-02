@@ -1,0 +1,464 @@
+{
+  "id": "cv",
+  "tagline": "Morabeza rules — warmth first, hurry never",
+  "overview": "Cabo Verde is a creole country with no indigenous past: the ten islands were empty when Portuguese ships arrived in 1462, and everything since — the language, the music, the food, the faces — was made from the meeting of Europe and West Africa in the middle of the Atlantic. The governing social value is morabeza, a Kriolu word for open, unforced hospitality that has no clean English translation, and its close companion is a genuine indifference to clocks. Islands differ more than you'd expect for a country of half a million people, so advice that fits resort-flat Sal often doesn't fit the mountain villages of Santo Antão.",
+  "cultureProfile": {
+    "formality": 2,
+    "punctuality": 1,
+    "directness": 3,
+    "personalSpace": 2,
+    "hierarchy": 2,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "Tudu dret?",
+    "roman": "Tudu dret?",
+    "english": "All good? (hi)",
+    "note": "Two kisses on the cheek starting from your right, between women and between men and women; men shake hands or half-hug."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Portuguese is the official language of documents, schools and the news, but Kriolu is what everyone actually speaks, and it changes island to island — Badiu on Santiago, Sampadjudu on São Vicente and the northern islands. Any attempt at Kriolu is met with delight.",
+      "rules": [
+        {
+          "title": "Two kisses, right cheek first",
+          "body": "Women greet everyone with two kisses on the cheek — really air-kisses with a light touch — starting on your right. Men shake hands with men, adding a shoulder clasp or a back pat with friends. In a small shop or a bar, this applies to people you've just met, not only to friends.",
+          "severity": "important",
+          "do": "Lean right first and give two light cheek kisses",
+          "dont": "Don't offer a formal handshake to a woman who's already leaning in"
+        },
+        {
+          "title": "Greet the room as you enter",
+          "body": "Walking into a shop, a bar, a doctor's waiting room or an aluguer minibus without a 'bon dia' or 'boa tarde' to everybody present reads as odd and slightly cold. Say it to the space, not to an individual, and you'll usually get a chorus back. Walking past someone on a village path without greeting is worse.",
+          "severity": "important",
+          "do": "Say 'bon dia' or 'boa tarde' out loud as you walk into any room",
+          "dont": "Don't walk past people on a footpath without acknowledging them"
+        },
+        {
+          "title": "Nha and Nho for the elders",
+          "body": "Older people are addressed as 'Nha' plus first name for a woman and 'Nho' plus first name for a man — the Kriolu equivalent of Mrs and Mr, and much warmer than the Portuguese Senhora and Senhor. Everyone else is on first names within a minute. Cabo Verde is refreshingly unhierarchical; the respect goes to age, not to rank.",
+          "severity": "good-to-know",
+          "do": "Use 'Nha Maria' or 'Nho João' for anyone a generation older",
+          "dont": "Don't stand on titles or job status — nobody here is impressed by them"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Cachupa — a slow stew of hominy corn, beans and whatever meat or fish the household has — is the national dish and the national metaphor, and yesterday's leftovers fried up with an egg and sausage as cachupa refogada is the best breakfast in the Atlantic. Everything else is fish: tuna, wahoo, moray, lobster and buzio sea snails.",
+      "rules": [
+        {
+          "title": "Meals run late and slow",
+          "body": "Lunch is the main event, from about half past twelve to two, and it stops the working day. Dinner starts around eight or nine, and many restaurants outside the resorts simply won't serve before seven. Nobody will bring your bill until you ask for it — 'a konta, pur favor' — because rushing you out would be rude.",
+          "severity": "good-to-know",
+          "do": "Eat your big meal at lunch, and ask for the bill when you want it",
+          "dont": "Don't turn up hungry at six expecting dinner outside a hotel"
+        },
+        {
+          "title": "Accept the cachupa",
+          "body": "If you're in a home, you will be offered cachupa, and refusing it is not really available to you — take a small plate and eat some. Every island and household claims its own version, so ask what's in theirs and you'll get twenty minutes of happy argument. 'Cachupa rica' has meat; 'cachupa pobre' is beans and corn alone.",
+          "severity": "important",
+          "do": "Take a plate, eat some, and ask what makes their cachupa different",
+          "dont": "Don't say you've already eaten and decline outright in someone's home"
+        },
+        {
+          "title": "Grogue, ponche and one glass",
+          "body": "Grogue is the sugarcane spirit, at its most serious on Santo Antão, and it arrives before, during or after a meal in a small glass with 'saúde!'. Ponche adds honey, lime or molasses and goes down alarmingly easily. Drinking is constant and sociable but visible drunkenness is not admired — one glass, slowly, is the local pace.",
+          "severity": "good-to-know",
+          "do": "Accept a glass of grogue, toast 'saúde', and sip it",
+          "dont": "Don't knock back shots or push refills on people"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Morabeza means people will feed you, walk you home and put you up on very little acquaintance, and the correct response is to receive it gracefully rather than to insist on paying your way. Islands with scarce resources are generous in a way that costs the host something real.",
+      "rules": [
+        {
+          "title": "Bring something and plan to stay",
+          "body": "A bottle of grogue or wine, pastries from a padaria, or fruit works for any home visit; something for the children always lands. A 'quick visit' will become several hours, coffee and probably food, so don't schedule anything immediately after. Hosts will not let you help in the kitchen; sit down and be a guest.",
+          "severity": "important",
+          "do": "Take grogue, cakes or fruit, and clear your afternoon",
+          "dont": "Don't arrive empty-handed or announce you can only stay ten minutes"
+        },
+        {
+          "title": "Water is the real luxury",
+          "body": "Almost all fresh water here is desalinated or trucked in, and rural households on Santo Antão, Fogo and Brava may collect it by the container. Take short showers, turn taps off, and never leave a hose or a shower running in a private house. A guest who wastes water is remembered for it long after they've gone.",
+          "severity": "important",
+          "do": "Keep showers short and treat tap water as an expensive import",
+          "dont": "Don't run taps, hoses or long showers in anyone's home"
+        },
+        {
+          "title": "Let them refuse your money",
+          "body": "If someone gives you a lift, a coffee or a bag of mangoes, offering cash on the spot can flatten a gesture into a transaction. Accept warmly, then reciprocate later — buy the next round, bring something back from the next island, or send photos. Cabo Verdeans keep an easy running balance and expect you to as well.",
+          "severity": "good-to-know",
+          "do": "Say thank you properly and repay the favour later, in kind",
+          "dont": "Don't push banknotes at someone who has just done you a kindness"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Cabo Verdean conversation is teasing, musical and comfortable with silence, and the emotional register of the whole culture sits somewhere near sodade — the Kriolu word Cesária Évora made famous for longing after what is far away. Almost every family has people abroad, and that shapes what people talk about.",
+      "rules": [
+        {
+          "title": "Kriolu is the heart language",
+          "body": "Speaking Portuguese is fine and universally understood, but it's the register of officialdom and can feel stiff. Learn 'Tudu dret?' for the southern islands and 'Manera?' for São Vicente and the north, plus 'obrigadu' or 'obrigada' depending on your own gender. Cabo Verdeans do not expect it and are visibly pleased when you try.",
+          "severity": "good-to-know",
+          "do": "Open in Kriolu, then let the conversation fall back into Portuguese",
+          "dont": "Don't call Kriolu a dialect of Portuguese — it's its own language"
+        },
+        {
+          "title": "Ask about the family abroad",
+          "body": "There are roughly twice as many Cabo Verdeans outside the country as in it — in Boston, Lisbon, Rotterdam, Dakar and Paris — and every household has someone there. Asking where a family's people are is warm small talk, not prying, and it usually produces photographs. Remittances hold whole villages together, which is why sodade is a national theme and not a poetic flourish.",
+          "severity": "good-to-know",
+          "do": "Ask who in the family is abroad and where — it always opens things up",
+          "dont": "Don't treat emigration as a sad subject; it's a source of pride too"
+        },
+        {
+          "title": "Nothing is solved by shouting",
+          "body": "'No stress' is the closest thing Cabo Verde has to a national motto, and it is not a joke — raising your voice at a ferry desk, a waiter or an official ends whatever cooperation you were about to get. Complaints work delivered slowly, with a greeting first, a smile and repeated visits. Impatience is the trait most likely to mark you as a difficult visitor.",
+          "severity": "important",
+          "do": "Greet, smile, explain the problem quietly, then come back tomorrow",
+          "dont": "Don't raise your voice about a delay — everyone else is delayed too"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Cabo Verdeans dress carefully and go out looking sharp, particularly in Mindelo, which considers itself the country's style capital and is not entirely wrong. The gap between resort dress and town dress is the main thing visitors get wrong.",
+      "rules": [
+        {
+          "title": "Swimwear stops at the sand",
+          "body": "Santa Maria on Sal and Sal Rei on Boa Vista are used to tourists, but walking into a shop, a café or the street shirtless or in a bikini still reads as bad manners. Topless sunbathing is not customary anywhere. Carry a shirt and a wrap and put them on the moment you leave the beach.",
+          "severity": "important",
+          "do": "Throw on a shirt and a wrap before you leave the sand",
+          "dont": "Don't shop, eat or walk through town in swimwear or shirtless"
+        },
+        {
+          "title": "Sunday and the festas mean your best",
+          "body": "The country is heavily Catholic and Sunday Mass is dressed for — shoulders and knees covered, shoes polished, children in white. The same applies at a saint's-day romaria or a funeral, where the whole village turns out. If you're invited to any of it, overdress rather than under.",
+          "severity": "important",
+          "do": "Cover shoulders and knees for church and dress up for any festa",
+          "dont": "Don't wear beach clothes into a church, even to look at the interior"
+        },
+        {
+          "title": "Mindelo dresses to be seen",
+          "body": "A night out in Mindelo or Praia means proper clothes and proper shoes, and turning up to a live-music bar in hiking gear will mark you as somebody who arrived by cruise ship. Conversely, Santo Antão's cobbled ribeira trails demand real boots, sun cover and water — there is essentially no shade on the whole island.",
+          "severity": "good-to-know",
+          "do": "Pack one smart outfit for the evenings and one set of proper hiking shoes",
+          "dont": "Don't show up at a Mindelo music bar in flip-flops and a day pack"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Business here is personal, small-scale and unhurried, with almost no visible hierarchy but a great deal of patience required. Paperwork is in Portuguese; conversation is in Kriolu; and the schedule is a proposal.",
+      "rules": [
+        {
+          "title": "Cabo Verdean time is real",
+          "body": "Meetings start twenty minutes to an hour late as a matter of course, and reacting to it is a bigger error than causing it. Arrive roughly on time yourself and bring something to do. The one exception is a flight — TACV and the international carriers do not run on island time, and airport queues are long.",
+          "severity": "important",
+          "do": "Arrive on time, then expect to wait, and never mention the wait",
+          "dont": "Don't stack three appointments into one day and expect to make them"
+        },
+        {
+          "title": "Never trust a ferry timetable",
+          "body": "Inter-island ferries are cancelled, delayed and re-routed by weather and mechanics with little warning, and the crossing between São Vicente and Santo Antão is the only genuinely dependable one. Build a spare day before any onward flight, and treat internal flights as the reliable — if pricier — option. Book them well ahead; they sell out.",
+          "severity": "essential",
+          "do": "Leave a buffer day before any international flight home",
+          "dont": "Don't plan an island hop that connects same-day with a flight"
+        },
+        {
+          "title": "Hours, lunch and Sunday",
+          "body": "Offices run roughly eight to half past twelve and half past two to half past five, and small shops genuinely close for lunch. Saturday is a half day, Sunday is shut, and public holidays are numerous and taken seriously. Relationships come before contracts: expect coffee, family questions and a second meeting before any decision.",
+          "severity": "good-to-know",
+          "do": "Do business in the morning, and expect a second meeting before a yes",
+          "dont": "Don't plan errands for Sunday or for the two-hour lunch window"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Cabo Verde is one of Africa's safest and most stable countries, with functioning institutions and a well-earned democratic reputation. The practical challenges are logistical rather than dangerous: getting between places, and getting hold of cash.",
+      "rules": [
+        {
+          "title": "The aluguer leaves when it's full",
+          "body": "Aluguers — shared Hiace minibuses and open-backed pickups — are the real public transport, running fixed routes between towns and leaving when every seat is taken, not at a time. Tell the driver your destination as you board and pay at the end. On Santo Antão and Fogo the open-backed rides are half the point of the journey.",
+          "severity": "important",
+          "do": "Ask around the square for your destination and settle in to wait",
+          "dont": "Don't ask an aluguer driver what time he leaves — he genuinely doesn't know"
+        },
+        {
+          "title": "Escudos, euros and empty ATMs",
+          "body": "The escudo is pegged to the euro at about 110 to one, and euros are accepted in the resort areas at rounder, worse rates. Cards work in Sal and Boa Vista hotels and not much else, so carry cash. Vinti4 ATMs run dry over weekends and holidays, especially on the smaller islands — withdraw before you leave a main town.",
+          "severity": "important",
+          "do": "Draw escudos in Praia or Mindelo before heading to a smaller island",
+          "dont": "Don't assume a card will work outside the two resort islands"
+        },
+        {
+          "title": "Music starts when you'd be going home",
+          "body": "Live morna, coladeira and funaná in Mindelo and Praia get going around eleven at night and run until dawn, and the good bands play in small bars rather than hotels. Ask locally rather than booking a 'cultural evening'. Praia's Plateau and Mindelo's waterfront are fine by day; at night, take a taxi and leave the camera and the jewellery in the room.",
+          "severity": "good-to-know",
+          "do": "Go out late and take a taxi back after dark in the two big towns",
+          "dont": "Don't wander Praia's back streets at night with a phone in your hand"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Cabo Verde is around four-fifths Catholic, layered with Nazarene and other evangelical churches and with island traditions like Santiago's tabanka processions. Socially it is unusually liberal for the region: same-sex relations were decriminalised in 2004 and discrimination on grounds of sexual orientation is prohibited in law, though rural areas remain conservative and public affection of any kind is restrained.",
+      "rules": [
+        {
+          "title": "The saints run the calendar",
+          "body": "Each island and town has its festa — the romaria for its patron saint — and it means a morning procession followed by two days of grogue, drumming and dancing that the entire population attends. Mindelo's February carnival is the biggest party in the country. Shops shut, transport stops, and no business gets done; plan around them or join in.",
+          "severity": "good-to-know",
+          "do": "Check the festa calendar and go to one if you can",
+          "dont": "Don't expect banks, offices or ferries to run on a saint's day"
+        },
+        {
+          "title": "It's Cabo Verde, and it's creole",
+          "body": "The government asked in 2013 that the name not be translated, so 'Cabo Verde' is the form used officially and increasingly by Cabo Verdeans themselves. The identity is neither Portuguese nor simply African but creole, made here — treating it as an offshoot of either flattens something people are proud of. Island rivalries, especially Santiago against São Vicente, are teased about constantly; enjoy them but don't join in.",
+          "severity": "important",
+          "do": "Say Cabo Verde, and ask people which island they're from",
+          "dont": "Don't describe the country as 'basically Portugal' or 'basically Africa'"
+        },
+        {
+          "title": "Drugs: the islands are a transit route",
+          "body": "The archipelago sits on a cocaine route between South America and Europe, and Cabo Verde polices it hard — possession is prosecuted, foreigners are searched at island airports and ports, and sentences are real. Cannabis is illegal despite being offered on the Praia and Mindelo waterfronts, and the person offering may not be a private citizen.",
+          "severity": "essential",
+          "do": "Decline politely and walk on if someone offers you anything",
+          "dont": "Don't buy or carry drugs between islands — inter-island bags are checked"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You're introduced to a woman at a bar in Mindelo. What's the standard greeting?",
+      "options": [
+        "A firm handshake and eye contact",
+        "Two light kisses, starting on your right",
+        "A single kiss on the right cheek",
+        "A nod and 'bon dia' from where you're standing"
+      ],
+      "answer": 1,
+      "explain": "Two cheek kisses, right side first, are standard between women and between men and women. Men shake hands with each other, often with a shoulder clasp.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "It's your first night on Santiago and you turn up at a local restaurant at six for dinner. What happens?",
+      "options": [
+        "You get the best table before the rush",
+        "They serve a reduced early-evening menu",
+        "The kitchen is probably not open yet",
+        "You'll be asked to eat at the bar instead"
+      ],
+      "answer": 2,
+      "explain": "Lunch is the main meal here and dinner starts around eight or nine. Outside the resorts, most kitchens don't open before seven.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You're staying with a family in a village on Santo Antão. Which habit will genuinely annoy your hosts?",
+      "options": [
+        "Asking for a second helping of cachupa",
+        "Taking long showers and leaving the tap running",
+        "Going to bed before your hosts do",
+        "Trying to speak Kriolu badly"
+      ],
+      "answer": 1,
+      "explain": "Nearly all the water here is desalinated or trucked in, and rural households may carry it by container. Wasting it is the one thing a generous host won't forgive.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "A neighbour drives you twenty minutes into town for nothing. What's the right response?",
+      "options": [
+        "Push a note into his hand as you get out",
+        "Thank him and buy him a drink another day",
+        "Ask what the taxi fare would have been and pay that",
+        "Insist on filling his tank at the next station"
+      ],
+      "answer": 1,
+      "explain": "Morabeza works on a running balance, not a ledger. Paying cash on the spot turns a kindness into a transaction; reciprocating later keeps the relationship going.",
+      "difficulty": 3,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Which of these will actually get your ferry problem solved fastest?",
+      "options": [
+        "Raising your voice so the queue hears you",
+        "Demanding to speak to a supervisor",
+        "Explaining that you have a flight to catch tomorrow",
+        "Greeting the agent, smiling and asking quietly for help"
+      ],
+      "answer": 3,
+      "explain": "'No stress' is close to a national doctrine, and visible impatience ends cooperation. Politeness plus persistence — and a buffer day — is the working strategy.",
+      "difficulty": 1,
+      "category": "communication"
+    },
+    {
+      "q": "You've spent the morning on the beach at Santa Maria and want a coffee in town. What do you do first?",
+      "options": [
+        "Nothing — beachwear is fine in a resort town",
+        "Ask the café whether swimwear is acceptable",
+        "Change only if you're going somewhere with a menu",
+        "Put on a shirt and a wrap before leaving the sand"
+      ],
+      "answer": 3,
+      "explain": "Even in the resort towns, Cabo Verdeans expect you to cover up off the beach. Shirtless in a shop reads as bad manners rather than as being on holiday.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You want to fly home from Sal on Sunday after a week hopping the islands. What's the safe plan?",
+      "options": [
+        "Take the Saturday ferry and connect straight to the flight",
+        "Book the last inter-island flight on Sunday morning",
+        "Arrive on Sal at least a day before the flight",
+        "Keep the ferry as a backup for the internal flight"
+      ],
+      "answer": 2,
+      "explain": "Inter-island ferries are cancelled and re-routed at short notice by weather and mechanics. A buffer day is the standard local precaution, not paranoia.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You ask an aluguer driver in the square what time he leaves. What's his honest answer?",
+      "options": [
+        "When the last seat is filled",
+        "On the hour, like the timetable says",
+        "Whenever the road up the ribeira reopens",
+        "After he's had lunch, around two"
+      ],
+      "answer": 0,
+      "explain": "Aluguers are shared minibuses and pickups that run fixed routes and depart when full. There is no timetable to be late for.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "You're heading from Praia to a small village on Fogo for three days. What should you sort out first?",
+      "options": [
+        "Download an offline map of the crater rim",
+        "Draw enough escudos in cash before you go",
+        "Buy euros to use as backup currency",
+        "Book a table at the village restaurant"
+      ],
+      "answer": 1,
+      "explain": "Cards work in the Sal and Boa Vista resorts and little else, and Vinti4 ATMs on the smaller islands run dry over weekends. Cash drawn in a main town is the answer.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "Someone on the Mindelo waterfront quietly offers to sell you cannabis. What's the smart move?",
+      "options": [
+        "Buy a small amount — it's tolerated in practice",
+        "Negotiate, then use it only inside your hotel room",
+        "Say no, walk on, and don't take it between islands",
+        "Ask whether it's legal on this island specifically"
+      ],
+      "answer": 2,
+      "explain": "Cabo Verde sits on a major trafficking route and polices drugs hard. Possession is prosecuted, sentences are real, and bags do get checked on inter-island transport.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Bon dia",
+      "roman": "Bon dia",
+      "english": "Good morning / hello",
+      "context": "Say it out loud entering any shop, bar or minibus"
+    },
+    {
+      "native": "Tudu dret?",
+      "roman": "Tudu dret?",
+      "english": "All good? (how are you)",
+      "context": "The everyday opener; 'Manera?' on São Vicente and the north"
+    },
+    {
+      "native": "Obrigadu / Obrigada",
+      "roman": "Obrigadu / Obrigada",
+      "english": "Thank you (said by a man / by a woman)",
+      "context": "The ending changes with your own gender, not the listener's"
+    },
+    {
+      "native": "Pur favor",
+      "roman": "Pur favor",
+      "english": "Please",
+      "context": "'A konta, pur favor' is how you ask for the bill"
+    },
+    {
+      "native": "Diskulpa",
+      "roman": "Diskulpa",
+      "english": "Sorry / excuse me",
+      "context": "To squeeze past, interrupt, or apologise for a small mistake"
+    },
+    {
+      "native": "Ti logu",
+      "roman": "Ti logu",
+      "english": "See you later (goodbye)",
+      "context": "The everyday parting; 'txau' is the quick casual version"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Two cheek kisses, right side first — men shake hands with men",
+    "Say 'bon dia' out loud entering any shop, bar or aluguer",
+    "Leave a buffer day before any flight home — ferries are unreliable",
+    "Draw escudos in a main town; cards fail outside Sal and Boa Vista",
+    "Short showers — almost all the water here is desalinated or trucked",
+    "Cover up the moment you leave the sand, resort town or not"
+  ],
+  "taboos": [
+    {
+      "title": "Eating or buying anything turtle",
+      "why": "Cabo Verde hosts one of the world's biggest loggerhead nesting populations and protects them by law — killing, selling or eating turtle is prosecuted."
+    },
+    {
+      "title": "Talking through a live morna set",
+      "why": "Morna is UNESCO-listed and people go to listen, not to chat over it. Talking through a singer's set marks you as a tourist in the worst way."
+    },
+    {
+      "title": "Photographing people without asking",
+      "why": "Especially children, and especially in villages, where a camera pointed without a word reads as treating people as scenery."
+    },
+    {
+      "title": "Losing your temper over a delay",
+      "why": "Ferries, flights and offices all slip, and shouting about it ends any goodwill you had. Impatience is the fastest way to become the difficult foreigner."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "A short 'psiu' hiss or a flat raised hand",
+      "meaning": "How you flag down an aluguer or catch a waiter's eye. Not remotely rude here — try it.",
+      "warning": false
+    },
+    {
+      "gesture": "Pointing with pursed lips or a lift of the chin",
+      "meaning": "The normal way to indicate a direction or a person. Watch for it, because you'll otherwise miss the answer to your question.",
+      "warning": false
+    },
+    {
+      "gesture": "Beckoning palm-up with one finger",
+      "meaning": "Reads as summoning a child or an animal. Beckon with the whole hand, palm down, fingers sweeping toward you.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "The islands were uninhabited when Portuguese ships arrived in 1462, so every Cabo Verdean descends from someone who came here by sea.",
+    "Cidade Velha on Santiago was the first European colonial town built in the tropics, and is now a UNESCO World Heritage site.",
+    "Roughly twice as many Cabo Verdeans live abroad as at home, which is why sodade — longing for the absent — became the national art form.",
+    "In October 2025 Cabo Verde, population around 525,000, qualified for its first World Cup, topping a group that included eight-time qualifier Cameroon."
+  ],
+  "tipping": {
+    "summary": "Never obligatory, always noticed — 5-10% marks you as a good guest rather than a big spender",
+    "restaurant": "5-10%, or round up at a local place",
+    "taxi": "Round up to the nearest 100 escudos",
+    "hotel": "100-200 escudos a bag; a little for housekeeping",
+    "cafeBar": "Leave the coins on the saucer"
+  },
+  "bestPhrase": "Tudu dret? (All good?) — the Kriolu opener that turns a transaction into a conversation"
+}

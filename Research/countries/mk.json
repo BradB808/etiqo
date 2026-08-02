@@ -1,0 +1,464 @@
+{
+  "id": "mk",
+  "tagline": "Coffee lasts hours, rakija is homemade, names are loaded",
+  "overview": "North Macedonia is a small, mountainous, landlocked country where a cup of coffee is a two-hour social commitment and nobody will let you leave a house hungry. It is also two national stories sharing one passport: a Macedonian Orthodox majority and a large ethnic Albanian population concentrated in the west, alongside Turks, Roma, Vlachs and Serbs, and the advice changes depending on whose living room you're in. Warmth here is loud, direct and physical — and the two things that will get you a cold silence are careless talk about the country's name and careless talk about its language.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 2,
+    "directness": 4,
+    "personalSpace": 2,
+    "hierarchy": 3,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "Здраво",
+    "roman": "Zdravo",
+    "english": "Hello",
+    "note": "A firm handshake with direct eye contact for everyone; close friends and family add two or three light cheek kisses, and observant Muslim men may greet a woman with a hand on the heart instead."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Macedonian is written in Cyrillic and a handful of words will get you a disproportionate amount of goodwill. Which language you open in, though, is a genuine choice in the west of the country.",
+      "rules": [
+        {
+          "title": "Zdravo casually, Dobar den for strangers",
+          "body": "'Здраво' (zdravo) is the everyday hello between people of similar age. With someone older, an official, or anyone behind a counter, use 'добар ден' (dobar den, good day), moving to 'добро утро' in the morning and 'добра вечер' in the evening. Formal address is 'господине' for a man and 'госпоѓо' for a woman, but first names arrive quickly once you've had a coffee together.",
+          "severity": "good-to-know",
+          "do": "Open with 'dobar den' to strangers and 'zdravo' once you're on friendly terms",
+          "dont": "Don't lead with English 'hi' in a village shop or a government office"
+        },
+        {
+          "title": "Greet in the language of the town",
+          "body": "About a quarter of the country is ethnic Albanian, and in Tetovo, Gostivar, Struga, Debar, Kičevo and Skopje's Čair the language of the street is Albanian, which has been co-official nationwide since 2019. 'Përshëndetje' or 'mirëdita' there lands the way 'zdravo' does in Bitola. Assuming everyone speaks Macedonian is the standard visitor misstep.",
+          "severity": "important",
+          "do": "Use 'përshëndetje' and 'faleminderit' in Albanian-majority towns",
+          "dont": "Don't assume the person you're addressing is a Macedonian speaker"
+        },
+        {
+          "title": "Three kisses, or a hand on the heart",
+          "body": "The handshake is universal and firm, including between men and women, and it lasts a beat longer than you're used to. Between friends and relatives it becomes two or three light cheek kisses. In observant Muslim households a man greets a woman by placing his right hand over his heart with a small nod rather than shaking — wait to see whether she offers her hand first.",
+          "severity": "important",
+          "do": "Shake hands with everyone present, including children, on arriving and leaving",
+          "dont": "Don't initiate a handshake with a headscarved woman — wait for her lead"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Food arrives slowly and continuously rather than in courses, drink arrives before it, and the meal has no natural end. Budget three hours for anything described as dinner and do not eat beforehand.",
+      "rules": [
+        {
+          "title": "Coffee is an appointment, not a drink",
+          "body": "'Одиме на кафе' (odime na kafe, let's go for a coffee) means two hours in a kafeana over one macchiato or Turkish coffee, and leaving after twenty minutes reads as a snub. Nobody is in a hurry, waiters will not bring the bill until you ask, and whoever suggested the coffee pays for everyone. Offer once, lose gracefully, and get the next round another day.",
+          "severity": "important",
+          "do": "Clear two hours, order one coffee and let the person who invited you pay",
+          "dont": "Don't drink up and leave in twenty minutes, or try to split the bill"
+        },
+        {
+          "title": "Rakija first, meze forever",
+          "body": "A meal opens with rakija — grape or plum, usually homemade and considerably stronger than the 40% it claims — and a spread of cold meze: ajvar, white sheep's cheese, pindjur, cured meats, šopska salad. You toast with 'на здравје' (na zdravje) making eye contact with everyone, and you sip rather than shoot. The hot food arrives when it arrives.",
+          "severity": "important",
+          "do": "Toast with 'na zdravje', meet everyone's eyes, and sip the rakija slowly",
+          "dont": "Don't knock back homemade rakija like a shot; it will end your evening"
+        },
+        {
+          "title": "Order what the region actually makes",
+          "body": "Тавче гравче (tavče gravče), baked beans in a clay dish, is the national plate; pastrmajlija, a boat of bread under egg and pork or lamb, belongs to Štip; and the Tikveš valley around Kavadarci produces seriously good wine that almost never leaves the country. Around Lake Ohrid, ask whether the trout is the protected endemic species — wild Ohrid trout has been under fishing restrictions, and farmed or imported is the honest order.",
+          "severity": "good-to-know",
+          "do": "Order tavče gravče, a Tikveš red, and pastrmajlija if you're anywhere near Štip",
+          "dont": "Don't order wild Ohrid trout without asking where it came from"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Hospitality here is not a courtesy, it's a competitive sport, and the host wins by feeding you past the point of comfort. An invitation home is normal and generous, and turning up empty-handed is not.",
+      "rules": [
+        {
+          "title": "Shoes off, papuči on",
+          "body": "Shoes come off just inside the door of virtually every home, and a pair of guest slippers — папучи (papuči) — will be produced for you before you've finished taking your coat off. Wear socks without holes. Compliment the house and the coffee; admiring an object too specifically can result in you being given it.",
+          "severity": "important",
+          "do": "Take your shoes off at the door and put on the slippers you're offered",
+          "dont": "Don't walk into a Macedonian home in your street shoes"
+        },
+        {
+          "title": "Odd number of flowers, never even",
+          "body": "Bring good coffee, a box of chocolates, a bottle of decent whisky or wine, or something distinctive from home. If you bring flowers, count them: odd numbers are for the living and even numbers go to graves across the Balkans, and getting it wrong is quietly grim. Something small for the children lands better than anything you bring for the adults.",
+          "severity": "good-to-know",
+          "do": "Bring coffee, chocolate or wine, and an odd number of flowers if any",
+          "dont": "Don't hand over an even-numbered bouquet — that's for the cemetery"
+        },
+        {
+          "title": "Refusing food is a negotiation",
+          "body": "Your plate will be refilled while you're still saying no, and you'll be told you've eaten nothing. Take a second helping, praise something specific, and leave a little on the plate at the end so it doesn't look like you're still hungry. 'Не можам повеќе, благодарам' (ne možam poveḱe, blagodaram) is the phrase, and you will need to deploy it more than once.",
+          "severity": "important",
+          "do": "Accept a second helping and say 'ne možam poveḱe' when you're genuinely done",
+          "dont": "Don't refuse the first offer flatly — it reads as rejecting the household"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Conversation is loud, overlapping, sarcastic and physically close, and none of that means anyone is upset. What people are careful about is history — and there is a lot of it packed into a very small country.",
+      "rules": [
+        {
+          "title": "Volume is not anger",
+          "body": "Balkan conversation runs hot: people interrupt, raise their voices, gesture, and an argument about football or a football referee can sound like it's about to turn physical when it's just Tuesday. Dark humour and self-deprecation are the native register. If you retreat into polite vagueness you'll be read as evasive rather than well-mannered — say what you mean.",
+          "severity": "good-to-know",
+          "do": "Match the energy, interrupt back, and take blunt questions at face value",
+          "dont": "Don't read loud disagreement as hostility, or soften everything into hints"
+        },
+        {
+          "title": "The name and the language are raw",
+          "body": "The country was 'the former Yugoslav Republic of Macedonia' internationally until the 2018 Prespa Agreement with Greece produced the Republic of North Macedonia in 2019 — a deal many people here still resent. Bulgaria then blocked EU accession talks over history and the claim that Macedonian is a Bulgarian dialect, which cuts even deeper. Use the official name in writing, follow the local lead in conversation, and don't open with Alexander the Great.",
+          "severity": "important",
+          "do": "Write 'North Macedonia' and let people describe their own history to you",
+          "dont": "Don't call Macedonian a dialect of Bulgarian, or debate the name deal"
+        },
+        {
+          "title": "Two communities, one country",
+          "body": "Ethnic Macedonians and ethnic Albanians live largely separate social lives, and the 2001 armed conflict ended in the Ohrid Framework Agreement rather than a clean resolution. Ask people about their town, their food and their families instead of sorting them into camps. Never repeat the slur 'Šiptar' for an Albanian — you may hear it, and it is not yours to use.",
+          "severity": "essential",
+          "do": "Take each person as they present themselves and ask about their home town",
+          "dont": "Don't use ethnic slurs you overhear, or make either community the punchline"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Cities here dress considerably better than their income statistics suggest, and the evening promenade is a public event with an implied dress code. Religious sites are the one place with hard rules, and they differ by faith.",
+      "rules": [
+        {
+          "title": "The korzo has a dress code",
+          "body": "The корзо (korzo) — the evening walk up and down the main street, best seen on Bitola's Širok Sokak — is where the town looks at itself, and people dress properly for it. Smart-casual with clean shoes covers you for any restaurant or bar; scruffy hiking gear in a city centre marks you out instantly. Skopje and Bitola dress up; the mountains sensibly don't.",
+          "severity": "good-to-know",
+          "do": "Change into something smart for the evening walk and dinner in town",
+          "dont": "Don't do the korzo in hiking boots and a fleece"
+        },
+        {
+          "title": "Churches and mosques, two rulebooks",
+          "body": "In Orthodox churches — Sveti Jovan Kaneo above Ohrid, Sveti Naum, the frescoed St Panteleimon at Nerezi — cover shoulders and knees, men remove hats, women aren't required to cover their hair though many locals do, and you don't turn your back on the iconostasis as you leave. In mosques such as Skopje's Mustafa Pasha or Tetovo's painted Šarena Džamija, shoes come off, women cover their hair, and you don't walk in during prayer without asking.",
+          "severity": "important",
+          "do": "Carry a scarf: hair covered for mosques, shoulders and knees for churches",
+          "dont": "Don't wander into a mosque mid-prayer or photograph people praying"
+        },
+        {
+          "title": "Lake beaches aren't Mediterranean",
+          "body": "Ohrid, Prespa and Dojran are the country's beaches, and swimwear belongs at the water's edge — walking through Ohrid's old town or into a lakeside restaurant in a bikini or bare-chested draws comment. Topless sunbathing isn't done outside a couple of private resort beaches. Bring something to throw on for the walk back.",
+          "severity": "good-to-know",
+          "do": "Cover up the moment you leave the beach or pool",
+          "dont": "Don't walk through Ohrid old town in swimwear or shirtless"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Business is personal, relationship-first and slower than the meeting schedule implies. Whom you know is not a cynical observation here; it's the operating system, and everyone says so openly.",
+      "rules": [
+        {
+          "title": "Punctual for meetings, elastic for dinner",
+          "body": "Arrive on time for a business meeting; your counterpart may be ten minutes late and won't apologise, and pointing it out gains you nothing. Social invitations run on a different clock entirely — an eight o'clock dinner starts at half past, and turning up at eight finds the host still cooking. Coffee comes before the agenda and refusing it is genuinely odd.",
+          "severity": "important",
+          "do": "Be on time yourself, accept the coffee, and pad your schedule generously",
+          "dont": "Don't arrive dead on time to a social invitation, or flag someone's lateness"
+        },
+        {
+          "title": "Vrska is how things move",
+          "body": "'Врска' (vrska, connection) is openly acknowledged as the way business, paperwork and permits actually progress, and a warm introduction from a mutual contact is worth more than any proposal. The real conversation happens over dinner and rakija after the meeting, and the most senior person in the room makes the decision regardless of who did the talking.",
+          "severity": "important",
+          "do": "Get introduced by someone trusted and expect the deal to close over dinner",
+          "dont": "Don't cold-email and expect a reply, or push for a decision in the meeting"
+        },
+        {
+          "title": "Viber, stamps and the August shutdown",
+          "body": "Offices run roughly 08:00 to 16:00, banks close early, and anything official wants documents, notarised translations and a rubber stamp. Business communication happens on Viber more than email — it is unusually dominant here. The country empties in August, and again around Orthodox Christmas on 7 January and Orthodox Easter, so don't schedule anything critical then.",
+          "severity": "good-to-know",
+          "do": "Get a Viber account before you arrive and budget time for notarised paperwork",
+          "dont": "Don't plan key meetings in August or the week of Orthodox Christmas"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Practically, three things shape a trip here: cash, taxis and — if you're in Skopje in winter — the air. None of them are difficult once you know.",
+      "rules": [
+        {
+          "title": "Change money at a menuvačnica",
+          "body": "The denar is the only legal tender and euros are not generally accepted in shops. Exchange offices — менувачница (menuvačnica), on almost every street — give better rates than banks and take no commission, so use those rather than the airport. Cards work in Skopje supermarkets, hotels and city restaurants; markets, village kafeanas and most taxis are cash. Change your denars back before you fly out.",
+          "severity": "important",
+          "do": "Change cash at a street menuvačnica and keep small denar notes on you",
+          "dont": "Don't expect to pay in euros, or to change denars back once you've left"
+        },
+        {
+          "title": "Metered taxis, and book by phone",
+          "body": "Skopje taxis are genuinely cheap — the flag-drop is around 40 denars and crossing the city costs a couple of euros — but use a dispatched company or an app rather than the cars idling outside the airport and bus station. Insist on the meter before you set off. Intercity travel is by bus from Skopje's main station; the trains exist, and they are slow.",
+          "severity": "important",
+          "do": "Order a taxi by phone or app and check the meter is running",
+          "dont": "Don't take an unmarked car touting for fares at the airport or bus station"
+        },
+        {
+          "title": "Skopje's winter air is a real problem",
+          "body": "From November to February Skopje sits under a temperature inversion in a bowl of hills and regularly posts some of the worst particulate readings in Europe, driven by wood and coal heating. If you have asthma, or you're travelling with small children, check the air quality index each morning, carry an FFP2 mask and plan indoor days. Ohrid, Bitola and the mountains are clear.",
+          "severity": "important",
+          "do": "Check Skopje's air quality daily in winter and carry an FFP2 mask",
+          "dont": "Don't plan long winter walks in the city on a high-pollution day"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Two religious calendars run side by side and both are national holidays. Faith here is more about family ritual and food than doctrine, and you'll be invited into it faster than you expect.",
+      "rules": [
+        {
+          "title": "Two calendars, both official",
+          "body": "The Macedonian Orthodox Church keeps the Julian calendar for fixed feasts, so Christmas falls on 7 January and Old New Year on 13-14 January, when the village of Vevčani stages a masked carnival with pre-Christian roots. The Albanian, Turkish and Bosniak communities mark Ramadan and both Bajrams, all of which are public holidays. In Tetovo or Čair during Ramadan, eating in the street in daylight is noticed.",
+          "severity": "good-to-know",
+          "do": "Check both calendars before you travel and go to Vevčani on 13 January",
+          "dont": "Don't eat or smoke on the street in Albanian-majority towns during Ramadan"
+        },
+        {
+          "title": "Slava outranks a birthday",
+          "body": "Many Macedonian Orthodox families keep a слава (slava), the feast day of the household's patron saint, and it matters more than a birthday. Being invited is a real honour — bring wine or a cake, taste everything offered, and take a piece when the blessed bread is broken and passed around. You don't need to be religious; you do need to accept what's handed to you.",
+          "severity": "good-to-know",
+          "do": "Accept a slava invitation, bring wine, and take a piece of the shared bread",
+          "dont": "Don't decline the food or drink handed to you at a slava"
+        },
+        {
+          "title": "Legal, but not comfortable in public",
+          "body": "Same-sex relations have been legal since 1996 and sexual orientation has been covered by anti-discrimination law since 2020, but there is no partnership recognition, Skopje's small Pride only began in 2019, and attitudes outside the capital remain conservative. Opposite-sex couples holding hands is unremarkable everywhere; anything more demonstrative from anyone draws attention, particularly in smaller towns and religious neighbourhoods.",
+          "severity": "essential",
+          "do": "Keep displays of affection low-key outside Skopje's central bars and cafés",
+          "dont": "Don't assume small-town North Macedonia matches Skopje's few queer spaces"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a bakery in Tetovo. What's the best opening?",
+      "options": [
+        "'Përshëndetje', since Tetovo is Albanian-majority",
+        "'Zdravo', which works identically across the whole country",
+        "'Dobro jutro', because Serbian is widely understood",
+        "English, which avoids picking a side"
+      ],
+      "answer": 0,
+      "explain": "Albanian is co-official and is the street language in Tetovo, Gostivar, Struga, Debar, Kičevo and Skopje's Čair. Getting it right is noticed immediately.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "A colleague says 'ајде на кафе' — let's go for a coffee. How long should you allow?",
+      "options": [
+        "Fifteen minutes, standing at the bar",
+        "Half an hour, then back to the office",
+        "Around two hours, sitting down",
+        "As long as it takes to finish an espresso"
+      ],
+      "answer": 2,
+      "explain": "Coffee is the country's main social institution: one macchiato, two hours of conversation, and the bill only arrives when you ask for it.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "Your host pours you a glass of homemade rakija before the food arrives. What do you do?",
+      "options": [
+        "Down it in one to show you appreciate the effort",
+        "Politely refuse and ask for wine instead",
+        "Wait until the food arrives before touching it",
+        "Toast 'na zdravje' with eye contact and sip it slowly"
+      ],
+      "answer": 3,
+      "explain": "Homemade rakija is far stronger than the bottle admits. You toast with eye contact, you sip, and the meal has hours left to run.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You're invited to a family home for dinner and want to bring flowers. What's the rule?",
+      "options": [
+        "An odd number of stems — even numbers are for graves",
+        "An even number, which is considered more generous",
+        "White flowers only, whatever the count",
+        "Never flowers; only chocolates are acceptable"
+      ],
+      "answer": 0,
+      "explain": "Across the Balkans even-numbered bouquets go to cemeteries. Odd numbers are for the living, and it's the kind of detail hosts notice instantly.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Someone at dinner brings up the 2018 name agreement with Greece. What's the smart move?",
+      "options": [
+        "Explain why the deal was obviously the right compromise",
+        "Ask questions and let them tell you how they see it",
+        "Say you still call the country Macedonia, to be friendly",
+        "Change the subject to Alexander the Great"
+      ],
+      "answer": 1,
+      "explain": "The Prespa Agreement remains genuinely divisive, and the Bulgarian dispute over the language cuts deeper still. Listening earns far more than a verdict.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You're visiting the Šarena Džamija, Tetovo's painted mosque. What do you do at the door?",
+      "options": [
+        "Nothing special — it's a tourist site with an entrance fee",
+        "Cover your shoulders but keep your shoes on the carpet",
+        "Take your shoes off, cover your hair if you're a woman, and avoid prayer times",
+        "Ask to be shown around by an imam before entering"
+      ],
+      "answer": 2,
+      "explain": "Mosques and Orthodox churches have different rules. Shoes off and hair covered for a mosque; shoulders and knees covered, hats off for a church.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your Skopje business contact suggests continuing the discussion over dinner. What does that mean?",
+      "options": [
+        "A social courtesy with no bearing on the deal",
+        "That the meeting went badly and they're softening the blow",
+        "An invitation you can politely decline without cost",
+        "That the actual negotiation happens there, over rakija"
+      ],
+      "answer": 3,
+      "explain": "Business here is relationship-first. The meeting sets the frame; trust, and usually the decision, is built at the table afterwards.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You need denars for a weekend in Ohrid. Where do you get the best rate?",
+      "options": [
+        "A street exchange office, a menuvačnica",
+        "The airport exchange desk on arrival",
+        "A commercial bank branch in the city centre",
+        "Paying in euros and taking the change in denars"
+      ],
+      "answer": 0,
+      "explain": "Menuvačnici are everywhere, take no commission and beat the banks. Euros are not generally accepted in shops, so you'll need denars in hand.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You're planning a Skopje city break in January. What should you check each morning?",
+      "options": [
+        "Whether the Orthodox churches are open to visitors",
+        "The snow forecast for the mountain passes",
+        "The air quality index for the city",
+        "Which day the museums close"
+      ],
+      "answer": 2,
+      "explain": "A winter inversion traps wood and coal smoke over Skopje, producing some of Europe's worst particulate readings. An FFP2 mask and indoor plans help.",
+      "difficulty": 3,
+      "category": "publicLife"
+    },
+    {
+      "q": "A friend invites you to their family's slava. What do you bring, and what do you do?",
+      "options": [
+        "Nothing — it's a religious rite and guests just observe",
+        "Wine or cake, and take a piece of the bread that's passed round",
+        "A birthday-style gift for the head of the household",
+        "Flowers in an even number, as it's a solemn occasion"
+      ],
+      "answer": 1,
+      "explain": "The slava is the household patron saint's feast, ranked above a birthday. You bring something for the table and you accept whatever is handed to you.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Здраво",
+      "roman": "Zdravo",
+      "english": "Hello",
+      "context": "Casual hello; use 'dobar den' with strangers and officials"
+    },
+    {
+      "native": "Благодарам",
+      "roman": "Blagodaram",
+      "english": "Thank you",
+      "context": "The Macedonian word — noticed, unlike defaulting to 'hvala'"
+    },
+    {
+      "native": "Ве молам",
+      "roman": "Ve molam",
+      "english": "Please",
+      "context": "Attach it to any request; also means 'you're welcome'"
+    },
+    {
+      "native": "Извинете",
+      "roman": "Izvinete",
+      "english": "Excuse me / Sorry",
+      "context": "To get past someone, get a waiter, or apologise properly"
+    },
+    {
+      "native": "Довидување",
+      "roman": "Doviduvanje",
+      "english": "Goodbye",
+      "context": "Formal goodbye; 'čao' between friends leaving a kafeana"
+    },
+    {
+      "native": "На здравје",
+      "roman": "Na zdravje",
+      "english": "Cheers / To your health",
+      "context": "The rakija toast — say it while meeting everyone's eyes"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Allow two hours whenever someone says 'let's have a coffee'",
+    "Shoes off at the front door; slippers will appear for you",
+    "Odd number of flowers only — even numbers go to graves",
+    "Say 'blagodaram', not 'hvala' — the difference registers",
+    "Carry denars: euros aren't accepted and menuvačnici beat the banks",
+    "In winter, check Skopje's air quality before planning a day outdoors"
+  ],
+  "taboos": [
+    {
+      "title": "Calling Macedonian a Bulgarian dialect",
+      "why": "The language is the core of national identity here, and Bulgaria's use of that claim to block EU accession talks makes it the rawest subject in the country."
+    },
+    {
+      "title": "Litigating the name agreement",
+      "why": "The 2018 Prespa deal renamed the country and still splits families. Visitors offering a verdict on it are read as tourists with opinions rather than guests."
+    },
+    {
+      "title": "Repeating the slur 'Šiptar'",
+      "why": "It's an ethnic slur for Albanians that you may well overhear. Using it, even quoting it, aligns you with one side of a conflict that ended in 2001 without closure."
+    },
+    {
+      "title": "Refusing everything a host offers",
+      "why": "Food, coffee and rakija are how a household expresses regard. A flat refusal is heard as rejecting the family, not as watching your intake."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "A single upward tilt of the head with a tut",
+      "meaning": "The Balkan and eastern Mediterranean 'no'. It looks like a nod to northern Europeans and is the most common source of crossed wires here.",
+      "warning": false
+    },
+    {
+      "gesture": "Right hand placed over the heart",
+      "meaning": "Sincerity and warmth after a handshake, and the respectful alternative to shaking hands with a woman in an observant Muslim family.",
+      "warning": false
+    },
+    {
+      "gesture": "The fig — thumb pushed between two fingers",
+      "meaning": "Obscene across the Balkans and Turkey, roughly equivalent to a middle finger. Learn to recognise it and never use it, even as a joke about it.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "The clock on Skopje's old railway station is still stopped at 5:17, the moment the 1963 earthquake struck and flattened most of the city; the ruin is now the city museum.",
+    "Mother Teresa was born in Skopje in 1910 and lived there until she was eighteen — there's a memorial house on the street where her family's church stood.",
+    "Lake Ohrid is one of the oldest lakes on earth, somewhere between one and three million years old, and holds more than 200 species found nowhere else.",
+    "The giant bronze warrior on a rearing horse in Skopje's main square is officially titled 'Warrior on a Horse' — everyone knows who it is, and the name was left off for diplomatic reasons."
+  ],
+  "tipping": {
+    "summary": "Nothing is added to the bill — round up, or leave 10% in cash for a meal you enjoyed",
+    "restaurant": "10% in cash, or round up to the next hundred denars",
+    "taxi": "Round up to the nearest 10 or 50 denars",
+    "hotel": "50-100 denars a bag; not expected otherwise",
+    "cafeBar": "Leave the coins from your macchiato on the table"
+  },
+  "bestPhrase": "Благодарам (Blagodaram) — 'thank you', and the word that shows you didn't just default to the Serbian 'hvala' everyone here also understands"
+}

@@ -1,0 +1,70 @@
+{
+  "code": "slovak",
+  "language": "Slovak",
+  "pronunciationTips": [
+    "Stress is always on the first syllable, no matter how long the word.",
+    "Accents (á, í, ý, ó) mark a long vowel, not a stressed one. Hold it, do not hit it.",
+    "c is the ts in cats, j is the y in yes, ch is one letter, the throaty sound in Scottish loch.",
+    "ľ, ď, ť and ň are soft: slip a quick y in after the consonant. ä is just a plain e for most Slovaks."
+  ],
+  "note": "Dobrý deň is the safe default, ahoj and čau are for friends. Past tense marks gender: a woman says Stratila som sa.",
+  "words": [
+    { "native": "Dobrý deň", "roman": "DOH-bree dyen", "english": "hello, good day", "category": "greetings" },
+    { "native": "Dovidenia", "roman": "DOH-vee-deh-nyah", "english": "goodbye", "category": "greetings" },
+    { "native": "Prosím", "roman": "PROH-seem", "english": "please", "category": "greetings" },
+    { "native": "Ďakujem", "roman": "DYAH-koo-yem", "english": "thank you", "category": "greetings" },
+    { "native": "Prepáčte", "roman": "PREH-paach-teh", "english": "sorry, excuse me", "category": "greetings" },
+    { "native": "Áno", "roman": "AA-noh", "english": "yes", "category": "greetings" },
+    { "native": "Nie", "roman": "nyeh", "english": "no", "category": "greetings" },
+
+    { "native": "Voda", "roman": "VOH-dah", "english": "water", "category": "survival" },
+    { "native": "Jedlo", "roman": "YED-loh", "english": "food", "category": "survival" },
+    { "native": "Toaleta", "roman": "TOH-ah-leh-tah", "english": "toilet", "category": "survival" },
+    { "native": "Pomoc", "roman": "POH-mots", "english": "help", "category": "survival" },
+    { "native": "Nerozumiem", "roman": "NEH-roh-zoo-myem", "english": "I don't understand", "category": "survival" },
+    { "native": "Hovoríte po anglicky?", "roman": "HOH-voh-ree-teh poh AHN-glits-kee", "english": "do you speak English?", "category": "survival" },
+    { "native": "Koľko to stojí?", "roman": "KOLY-koh toh STOH-yee", "english": "how much is it?", "category": "survival" },
+    { "native": "Kde je", "roman": "gdeh yeh", "english": "where is", "category": "survival" },
+
+    { "native": "jeden", "roman": "YEH-den", "english": "one", "category": "numbers" },
+    { "native": "dva", "roman": "dvah", "english": "two", "category": "numbers" },
+    { "native": "tri", "roman": "tree", "english": "three", "category": "numbers" },
+    { "native": "štyri", "roman": "SHTIH-ree", "english": "four", "category": "numbers" },
+    { "native": "päť", "roman": "pety", "english": "five", "category": "numbers" },
+    { "native": "šesť", "roman": "shesty", "english": "six", "category": "numbers" },
+    { "native": "sedem", "roman": "SEH-dem", "english": "seven", "category": "numbers" },
+    { "native": "osem", "roman": "OH-sem", "english": "eight", "category": "numbers" },
+    { "native": "deväť", "roman": "DEH-vety", "english": "nine", "category": "numbers" },
+    { "native": "desať", "roman": "DEH-saty", "english": "ten", "category": "numbers" },
+
+    { "native": "vľavo", "roman": "VLYAH-voh", "english": "left", "category": "directions" },
+    { "native": "vpravo", "roman": "VPRAH-voh", "english": "right", "category": "directions" },
+    { "native": "rovno", "roman": "ROHV-noh", "english": "straight on", "category": "directions" },
+    { "native": "tu", "roman": "too", "english": "here", "category": "directions" },
+    { "native": "stanica", "roman": "STAH-nyi-tsah", "english": "station", "category": "directions" },
+    { "native": "letisko", "roman": "LEH-tyis-koh", "english": "airport", "category": "directions" },
+
+    { "native": "účet", "roman": "OO-chet", "english": "the bill", "category": "food" },
+    { "native": "jedálny lístok", "roman": "YEH-daal-nih LEES-tok", "english": "menu", "category": "food" },
+    { "native": "vegetarián", "roman": "VEH-geh-tah-ryaan", "english": "vegetarian", "category": "food" },
+    { "native": "bez mäsa", "roman": "bez MEH-sah", "english": "no meat", "category": "food" },
+    { "native": "výborné", "roman": "VEE-bor-neh", "english": "delicious", "category": "food" },
+    { "native": "pivo", "roman": "PEE-voh", "english": "beer", "category": "food" },
+    { "native": "alergia", "roman": "AH-ler-ghyah", "english": "allergy", "category": "food" },
+
+    { "native": "peniaze", "roman": "PEH-nyah-zeh", "english": "money", "category": "shopping" },
+    { "native": "hotovosť", "roman": "HOH-toh-vosty", "english": "cash", "category": "shopping" },
+    { "native": "karta", "roman": "KAR-tah", "english": "bank card", "category": "shopping" },
+    { "native": "drahé", "roman": "DRAH-heh", "english": "expensive", "category": "shopping" },
+    { "native": "účtenka", "roman": "OOCH-ten-kah", "english": "receipt", "category": "shopping" },
+
+    { "native": "dnes", "roman": "dnes", "english": "today", "category": "time" },
+    { "native": "zajtra", "roman": "ZIGH-trah", "english": "tomorrow", "category": "time" },
+    { "native": "teraz", "roman": "TEH-raz", "english": "now", "category": "time" },
+    { "native": "Koľko je hodín?", "roman": "KOLY-koh yeh HOH-dyeen", "english": "what time is it?", "category": "time" },
+
+    { "native": "polícia", "roman": "POH-lee-tsyah", "english": "police", "category": "emergency" },
+    { "native": "nemocnica", "roman": "NEH-mots-nyi-tsah", "english": "hospital", "category": "emergency" },
+    { "native": "Stratil som sa", "roman": "STRAH-tyil som sah", "english": "I'm lost", "category": "emergency" }
+  ]
+}

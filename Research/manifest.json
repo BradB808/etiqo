@@ -1,0 +1,5140 @@
+[
+  {
+    "id": "af",
+    "cca2": "AF",
+    "cca3": "AFG",
+    "name": "Afghanistan",
+    "officialName": "Islamic Republic of Afghanistan",
+    "capital": "Kabul",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "languages": [
+      "Dari",
+      "Pashto",
+      "Turkmen"
+    ],
+    "currencyCode": "AFN",
+    "currencyName": "Afghan afghani",
+    "currencySymbol": "؋",
+    "demonym": "Afghan",
+    "emojiFlag": "🇦🇫",
+    "callingCode": "+93",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      33,
+      65
+    ]
+  },
+  {
+    "id": "al",
+    "cca2": "AL",
+    "cca3": "ALB",
+    "name": "Albania",
+    "officialName": "Republic of Albania",
+    "capital": "Tirana",
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "languages": [
+      "Albanian"
+    ],
+    "currencyCode": "ALL",
+    "currencyName": "Albanian lek",
+    "currencySymbol": "L",
+    "demonym": "Albanian",
+    "emojiFlag": "🇦🇱",
+    "callingCode": "+355",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      41,
+      20
+    ]
+  },
+  {
+    "id": "dz",
+    "cca2": "DZ",
+    "cca3": "DZA",
+    "name": "Algeria",
+    "officialName": "People's Democratic Republic of Algeria",
+    "capital": "Algiers",
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "languages": [
+      "Arabic"
+    ],
+    "currencyCode": "DZD",
+    "currencyName": "Algerian dinar",
+    "currencySymbol": "د.ج",
+    "demonym": "Algerian",
+    "emojiFlag": "🇩🇿",
+    "callingCode": "+213",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      28,
+      3
+    ]
+  },
+  {
+    "id": "ad",
+    "cca2": "AD",
+    "cca3": "AND",
+    "name": "Andorra",
+    "officialName": "Principality of Andorra",
+    "capital": "Andorra la Vella",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "languages": [
+      "Catalan"
+    ],
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "currencySymbol": "€",
+    "demonym": "Andorran",
+    "emojiFlag": "🇦🇩",
+    "callingCode": "+376",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      42.5,
+      1.5
+    ]
+  },
+  {
+    "id": "ao",
+    "cca2": "AO",
+    "cca3": "AGO",
+    "name": "Angola",
+    "officialName": "Republic of Angola",
+    "capital": "Luanda",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "languages": [
+      "Portuguese"
+    ],
+    "currencyCode": "AOA",
+    "currencyName": "Angolan kwanza",
+    "currencySymbol": "Kz",
+    "demonym": "Angolan",
+    "emojiFlag": "🇦🇴",
+    "callingCode": "+244",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      -12.5,
+      18.5
+    ]
+  },
+  {
+    "id": "ag",
+    "cca2": "AG",
+    "cca3": "ATG",
+    "name": "Antigua and Barbuda",
+    "officialName": "Antigua and Barbuda",
+    "capital": "Saint John's",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "languages": [
+      "English"
+    ],
+    "currencyCode": "XCD",
+    "currencyName": "Eastern Caribbean dollar",
+    "currencySymbol": "$",
+    "demonym": "Antiguan, Barbudan",
+    "emojiFlag": "🇦🇬",
+    "callingCode": "+1268",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      17.05,
+      -61.8
+    ]
+  },
+  {
+    "id": "ar",
+    "cca2": "AR",
+    "cca3": "ARG",
+    "name": "Argentina",
+    "officialName": "Argentine Republic",
+    "capital": "Buenos Aires",
+    "region": "Americas",
+    "subregion": "South America",
+    "languages": [
+      "Guaraní",
+      "Spanish"
+    ],
+    "currencyCode": "ARS",
+    "currencyName": "Argentine peso",
+    "currencySymbol": "$",
+    "demonym": "Argentine",
+    "emojiFlag": "🇦🇷",
+    "callingCode": "+54",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      -34,
+      -64
+    ]
+  },
+  {
+    "id": "am",
+    "cca2": "AM",
+    "cca3": "ARM",
+    "name": "Armenia",
+    "officialName": "Republic of Armenia",
+    "capital": "Yerevan",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "languages": [
+      "Armenian"
+    ],
+    "currencyCode": "AMD",
+    "currencyName": "Armenian dram",
+    "currencySymbol": "֏",
+    "demonym": "Armenian",
+    "emojiFlag": "🇦🇲",
+    "callingCode": "+374",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      40,
+      45
+    ]
+  },
+  {
+    "id": "au",
+    "cca2": "AU",
+    "cca3": "AUS",
+    "name": "Australia",
+    "officialName": "Commonwealth of Australia",
+    "capital": "Canberra",
+    "region": "Oceania",
+    "subregion": "Australia and New Zealand",
+    "languages": [
+      "English"
+    ],
+    "currencyCode": "AUD",
+    "currencyName": "Australian dollar",
+    "currencySymbol": "$",
+    "demonym": "Australian",
+    "emojiFlag": "🇦🇺",
+    "callingCode": "+61",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      -27,
+      133
+    ]
+  },
+  {
+    "id": "at",
+    "cca2": "AT",
+    "cca3": "AUT",
+    "name": "Austria",
+    "officialName": "Republic of Austria",
+    "capital": "Vienna",
+    "region": "Europe",
+    "subregion": "Central Europe",
+    "languages": [
+      "Austro-Bavarian German"
+    ],
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "currencySymbol": "€",
+    "demonym": "Austrian",
+    "emojiFlag": "🇦🇹",
+    "callingCode": "+43",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      47.33333333,
+      13.33333333
+    ]
+  },
+  {
+    "id": "az",
+    "cca2": "AZ",
+    "cca3": "AZE",
+    "name": "Azerbaijan",
+    "officialName": "Republic of Azerbaijan",
+    "capital": "Baku",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "languages": [
+      "Azerbaijani",
+      "Russian"
+    ],
+    "currencyCode": "AZN",
+    "currencyName": "Azerbaijani manat",
+    "currencySymbol": "₼",
+    "demonym": "Azerbaijani",
+    "emojiFlag": "🇦🇿",
+    "callingCode": "+994",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      40.5,
+      47.5
+    ]
+  },
+  {
+    "id": "bs",
+    "cca2": "BS",
+    "cca3": "BHS",
+    "name": "Bahamas",
+    "officialName": "Commonwealth of the Bahamas",
+    "capital": "Nassau",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "languages": [
+      "English"
+    ],
+    "currencyCode": "BSD",
+    "currencyName": "Bahamian dollar",
+    "currencySymbol": "$",
+    "demonym": "Bahamian",
+    "emojiFlag": "🇧🇸",
+    "callingCode": "+1242",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      24.25,
+      -76
+    ]
+  },
+  {
+    "id": "bh",
+    "cca2": "BH",
+    "cca3": "BHR",
+    "name": "Bahrain",
+    "officialName": "Kingdom of Bahrain",
+    "capital": "Manama",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "languages": [
+      "Arabic"
+    ],
+    "currencyCode": "BHD",
+    "currencyName": "Bahraini dinar",
+    "currencySymbol": ".د.ب",
+    "demonym": "Bahraini",
+    "emojiFlag": "🇧🇭",
+    "callingCode": "+973",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      26,
+      50.55
+    ]
+  },
+  {
+    "id": "bd",
+    "cca2": "BD",
+    "cca3": "BGD",
+    "name": "Bangladesh",
+    "officialName": "People's Republic of Bangladesh",
+    "capital": "Dhaka",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "languages": [
+      "Bengali"
+    ],
+    "currencyCode": "BDT",
+    "currencyName": "Bangladeshi taka",
+    "currencySymbol": "৳",
+    "demonym": "Bangladeshi",
+    "emojiFlag": "🇧🇩",
+    "callingCode": "+880",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      24,
+      90
+    ]
+  },
+  {
+    "id": "bb",
+    "cca2": "BB",
+    "cca3": "BRB",
+    "name": "Barbados",
+    "officialName": "Barbados",
+    "capital": "Bridgetown",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "languages": [
+      "English"
+    ],
+    "currencyCode": "BBD",
+    "currencyName": "Barbadian dollar",
+    "currencySymbol": "$",
+    "demonym": "Barbadian",
+    "emojiFlag": "🇧🇧",
+    "callingCode": "+1246",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      13.16666666,
+      -59.53333333
+    ]
+  },
+  {
+    "id": "by",
+    "cca2": "BY",
+    "cca3": "BLR",
+    "name": "Belarus",
+    "officialName": "Republic of Belarus",
+    "capital": "Minsk",
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "languages": [
+      "Belarusian",
+      "Russian"
+    ],
+    "currencyCode": "BYN",
+    "currencyName": "Belarusian ruble",
+    "currencySymbol": "Br",
+    "demonym": "Belarusian",
+    "emojiFlag": "🇧🇾",
+    "callingCode": "+375",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      53,
+      28
+    ]
+  },
+  {
+    "id": "be",
+    "cca2": "BE",
+    "cca3": "BEL",
+    "name": "Belgium",
+    "officialName": "Kingdom of Belgium",
+    "capital": "Brussels",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "languages": [
+      "German",
+      "French",
+      "Dutch"
+    ],
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "currencySymbol": "€",
+    "demonym": "Belgian",
+    "emojiFlag": "🇧🇪",
+    "callingCode": "+32",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      50.83333333,
+      4
+    ]
+  },
+  {
+    "id": "bz",
+    "cca2": "BZ",
+    "cca3": "BLZ",
+    "name": "Belize",
+    "officialName": "Belize",
+    "capital": "Belmopan",
+    "region": "Americas",
+    "subregion": "Central America",
+    "languages": [
+      "Belizean Creole",
+      "English",
+      "Spanish"
+    ],
+    "currencyCode": "BZD",
+    "currencyName": "Belize dollar",
+    "currencySymbol": "$",
+    "demonym": "Belizean",
+    "emojiFlag": "🇧🇿",
+    "callingCode": "+501",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      17.25,
+      -88.75
+    ]
+  },
+  {
+    "id": "bj",
+    "cca2": "BJ",
+    "cca3": "BEN",
+    "name": "Benin",
+    "officialName": "Republic of Benin",
+    "capital": "Porto-Novo",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "languages": [
+      "French"
+    ],
+    "currencyCode": "XOF",
+    "currencyName": "West African CFA franc",
+    "currencySymbol": "Fr",
+    "demonym": "Beninese",
+    "emojiFlag": "🇧🇯",
+    "callingCode": "+229",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      9.5,
+      2.25
+    ]
+  },
+  {
+    "id": "bt",
+    "cca2": "BT",
+    "cca3": "BTN",
+    "name": "Bhutan",
+    "officialName": "Kingdom of Bhutan",
+    "capital": "Thimphu",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "languages": [
+      "Dzongkha"
+    ],
+    "currencyCode": "BTN",
+    "currencyName": "Bhutanese ngultrum",
+    "currencySymbol": "Nu.",
+    "demonym": "Bhutanese",
+    "emojiFlag": "🇧🇹",
+    "callingCode": "+975",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      27.5,
+      90.5
+    ]
+  },
+  {
+    "id": "bo",
+    "cca2": "BO",
+    "cca3": "BOL",
+    "name": "Bolivia",
+    "officialName": "Plurinational State of Bolivia",
+    "capital": "Sucre",
+    "region": "Americas",
+    "subregion": "South America",
+    "languages": [
+      "Aymara",
+      "Guaraní",
+      "Quechua",
+      "Spanish"
+    ],
+    "currencyCode": "BOB",
+    "currencyName": "Bolivian boliviano",
+    "currencySymbol": "Bs.",
+    "demonym": "Bolivian",
+    "emojiFlag": "🇧🇴",
+    "callingCode": "+591",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      -17,
+      -65
+    ]
+  },
+  {
+    "id": "ba",
+    "cca2": "BA",
+    "cca3": "BIH",
+    "name": "Bosnia and Herzegovina",
+    "officialName": "Bosnia and Herzegovina",
+    "capital": "Sarajevo",
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "languages": [
+      "Bosnian",
+      "Croatian",
+      "Serbian"
+    ],
+    "currencyCode": "BAM",
+    "currencyName": "Bosnia and Herzegovina convertible mark",
+    "currencySymbol": "KM",
+    "demonym": "Bosnian, Herzegovinian",
+    "emojiFlag": "🇧🇦",
+    "callingCode": "+387",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      44,
+      18
+    ]
+  },
+  {
+    "id": "bw",
+    "cca2": "BW",
+    "cca3": "BWA",
+    "name": "Botswana",
+    "officialName": "Republic of Botswana",
+    "capital": "Gaborone",
+    "region": "Africa",
+    "subregion": "Southern Africa",
+    "languages": [
+      "English",
+      "Tswana"
+    ],
+    "currencyCode": "BWP",
+    "currencyName": "Botswana pula",
+    "currencySymbol": "P",
+    "demonym": "Motswana",
+    "emojiFlag": "🇧🇼",
+    "callingCode": "+267",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      -22,
+      24
+    ]
+  },
+  {
+    "id": "br",
+    "cca2": "BR",
+    "cca3": "BRA",
+    "name": "Brazil",
+    "officialName": "Federative Republic of Brazil",
+    "capital": "Brasília",
+    "region": "Americas",
+    "subregion": "South America",
+    "languages": [
+      "Portuguese"
+    ],
+    "currencyCode": "BRL",
+    "currencyName": "Brazilian real",
+    "currencySymbol": "R$",
+    "demonym": "Brazilian",
+    "emojiFlag": "🇧🇷",
+    "callingCode": "+55",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      -10,
+      -55
+    ]
+  },
+  {
+    "id": "bn",
+    "cca2": "BN",
+    "cca3": "BRN",
+    "name": "Brunei",
+    "officialName": "Nation of Brunei, Abode of Peace",
+    "capital": "Bandar Seri Begawan",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "languages": [
+      "Malay"
+    ],
+    "currencyCode": "BND",
+    "currencyName": "Brunei dollar",
+    "currencySymbol": "$",
+    "demonym": "Bruneian",
+    "emojiFlag": "🇧🇳",
+    "callingCode": "+673",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      4.5,
+      114.66666666
+    ]
+  },
+  {
+    "id": "bg",
+    "cca2": "BG",
+    "cca3": "BGR",
+    "name": "Bulgaria",
+    "officialName": "Republic of Bulgaria",
+    "capital": "Sofia",
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "languages": [
+      "Bulgarian"
+    ],
+    "currencyCode": "BGN",
+    "currencyName": "Bulgarian lev",
+    "currencySymbol": "лв",
+    "demonym": "Bulgarian",
+    "emojiFlag": "🇧🇬",
+    "callingCode": "+359",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      43,
+      25
+    ]
+  },
+  {
+    "id": "bf",
+    "cca2": "BF",
+    "cca3": "BFA",
+    "name": "Burkina Faso",
+    "officialName": "Burkina Faso",
+    "capital": "Ouagadougou",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "languages": [
+      "French"
+    ],
+    "currencyCode": "XOF",
+    "currencyName": "West African CFA franc",
+    "currencySymbol": "Fr",
+    "demonym": "Burkinabe",
+    "emojiFlag": "🇧🇫",
+    "callingCode": "+226",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      13,
+      -2
+    ]
+  },
+  {
+    "id": "bi",
+    "cca2": "BI",
+    "cca3": "BDI",
+    "name": "Burundi",
+    "officialName": "Republic of Burundi",
+    "capital": "Gitega",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "languages": [
+      "French",
+      "Kirundi"
+    ],
+    "currencyCode": "BIF",
+    "currencyName": "Burundian franc",
+    "currencySymbol": "Fr",
+    "demonym": "Burundian",
+    "emojiFlag": "🇧🇮",
+    "callingCode": "+257",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      -3.5,
+      30
+    ]
+  },
+  {
+    "id": "kh",
+    "cca2": "KH",
+    "cca3": "KHM",
+    "name": "Cambodia",
+    "officialName": "Kingdom of Cambodia",
+    "capital": "Phnom Penh",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "languages": [
+      "Khmer"
+    ],
+    "currencyCode": "KHR",
+    "currencyName": "Cambodian riel",
+    "currencySymbol": "៛",
+    "demonym": "Cambodian",
+    "emojiFlag": "🇰🇭",
+    "callingCode": "+855",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      13,
+      105
+    ]
+  },
+  {
+    "id": "cm",
+    "cca2": "CM",
+    "cca3": "CMR",
+    "name": "Cameroon",
+    "officialName": "Republic of Cameroon",
+    "capital": "Yaoundé",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "languages": [
+      "English",
+      "French"
+    ],
+    "currencyCode": "XAF",
+    "currencyName": "Central African CFA franc",
+    "currencySymbol": "Fr",
+    "demonym": "Cameroonian",
+    "emojiFlag": "🇨🇲",
+    "callingCode": "+237",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      6,
+      12
+    ]
+  },
+  {
+    "id": "ca",
+    "cca2": "CA",
+    "cca3": "CAN",
+    "name": "Canada",
+    "officialName": "Canada",
+    "capital": "Ottawa",
+    "region": "Americas",
+    "subregion": "North America",
+    "languages": [
+      "English",
+      "French"
+    ],
+    "currencyCode": "CAD",
+    "currencyName": "Canadian dollar",
+    "currencySymbol": "$",
+    "demonym": "Canadian",
+    "emojiFlag": "🇨🇦",
+    "callingCode": "+1204",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      60,
+      -95
+    ]
+  },
+  {
+    "id": "cv",
+    "cca2": "CV",
+    "cca3": "CPV",
+    "name": "Cape Verde",
+    "officialName": "Republic of Cabo Verde",
+    "capital": "Praia",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "languages": [
+      "Portuguese"
+    ],
+    "currencyCode": "CVE",
+    "currencyName": "Cape Verdean escudo",
+    "currencySymbol": "Esc",
+    "demonym": "Cape Verdian",
+    "emojiFlag": "🇨🇻",
+    "callingCode": "+238",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      16,
+      -24
+    ]
+  },
+  {
+    "id": "cf",
+    "cca2": "CF",
+    "cca3": "CAF",
+    "name": "Central African Republic",
+    "officialName": "Central African Republic",
+    "capital": "Bangui",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "languages": [
+      "French",
+      "Sango"
+    ],
+    "currencyCode": "XAF",
+    "currencyName": "Central African CFA franc",
+    "currencySymbol": "Fr",
+    "demonym": "Central African",
+    "emojiFlag": "🇨🇫",
+    "callingCode": "+236",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      7,
+      21
+    ]
+  },
+  {
+    "id": "td",
+    "cca2": "TD",
+    "cca3": "TCD",
+    "name": "Chad",
+    "officialName": "Republic of Chad",
+    "capital": "N'Djamena",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "languages": [
+      "Arabic",
+      "French"
+    ],
+    "currencyCode": "XAF",
+    "currencyName": "Central African CFA franc",
+    "currencySymbol": "Fr",
+    "demonym": "Chadian",
+    "emojiFlag": "🇹🇩",
+    "callingCode": "+235",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      15,
+      19
+    ]
+  },
+  {
+    "id": "cl",
+    "cca2": "CL",
+    "cca3": "CHL",
+    "name": "Chile",
+    "officialName": "Republic of Chile",
+    "capital": "Santiago",
+    "region": "Americas",
+    "subregion": "South America",
+    "languages": [
+      "Spanish"
+    ],
+    "currencyCode": "CLP",
+    "currencyName": "Chilean peso",
+    "currencySymbol": "$",
+    "demonym": "Chilean",
+    "emojiFlag": "🇨🇱",
+    "callingCode": "+56",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      -30,
+      -71
+    ]
+  },
+  {
+    "id": "cn",
+    "cca2": "CN",
+    "cca3": "CHN",
+    "name": "China",
+    "officialName": "People's Republic of China",
+    "capital": "Beijing",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "languages": [
+      "Chinese"
+    ],
+    "currencyCode": "CNY",
+    "currencyName": "Chinese yuan",
+    "currencySymbol": "¥",
+    "demonym": "Chinese",
+    "emojiFlag": "🇨🇳",
+    "callingCode": "+86",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      35,
+      105
+    ]
+  },
+  {
+    "id": "co",
+    "cca2": "CO",
+    "cca3": "COL",
+    "name": "Colombia",
+    "officialName": "Republic of Colombia",
+    "capital": "Bogotá",
+    "region": "Americas",
+    "subregion": "South America",
+    "languages": [
+      "Spanish"
+    ],
+    "currencyCode": "COP",
+    "currencyName": "Colombian peso",
+    "currencySymbol": "$",
+    "demonym": "Colombian",
+    "emojiFlag": "🇨🇴",
+    "callingCode": "+57",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      4,
+      -72
+    ]
+  },
+  {
+    "id": "km",
+    "cca2": "KM",
+    "cca3": "COM",
+    "name": "Comoros",
+    "officialName": "Union of the Comoros",
+    "capital": "Moroni",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "languages": [
+      "Arabic",
+      "French",
+      "Comorian"
+    ],
+    "currencyCode": "KMF",
+    "currencyName": "Comorian franc",
+    "currencySymbol": "Fr",
+    "demonym": "Comoran",
+    "emojiFlag": "🇰🇲",
+    "callingCode": "+269",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      -12.16666666,
+      44.25
+    ]
+  },
+  {
+    "id": "cg",
+    "cca2": "CG",
+    "cca3": "COG",
+    "name": "Congo",
+    "officialName": "Republic of the Congo",
+    "capital": "Brazzaville",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "languages": [
+      "French",
+      "Kikongo",
+      "Lingala"
+    ],
+    "currencyCode": "XAF",
+    "currencyName": "Central African CFA franc",
+    "currencySymbol": "Fr",
+    "demonym": "Congolese",
+    "emojiFlag": "🇨🇬",
+    "callingCode": "+242",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      -1,
+      15
+    ]
+  },
+  {
+    "id": "cr",
+    "cca2": "CR",
+    "cca3": "CRI",
+    "name": "Costa Rica",
+    "officialName": "Republic of Costa Rica",
+    "capital": "San José",
+    "region": "Americas",
+    "subregion": "Central America",
+    "languages": [
+      "Spanish"
+    ],
+    "currencyCode": "CRC",
+    "currencyName": "Costa Rican colón",
+    "currencySymbol": "₡",
+    "demonym": "Costa Rican",
+    "emojiFlag": "🇨🇷",
+    "callingCode": "+506",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      10,
+      -84
+    ]
+  },
+  {
+    "id": "hr",
+    "cca2": "HR",
+    "cca3": "HRV",
+    "name": "Croatia",
+    "officialName": "Republic of Croatia",
+    "capital": "Zagreb",
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "languages": [
+      "Croatian"
+    ],
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "currencySymbol": "€",
+    "demonym": "Croatian",
+    "emojiFlag": "🇭🇷",
+    "callingCode": "+385",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      45.16666666,
+      15.5
+    ]
+  },
+  {
+    "id": "cu",
+    "cca2": "CU",
+    "cca3": "CUB",
+    "name": "Cuba",
+    "officialName": "Republic of Cuba",
+    "capital": "Havana",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "languages": [
+      "Spanish"
+    ],
+    "currencyCode": "CUC",
+    "currencyName": "Cuban convertible peso",
+    "currencySymbol": "$",
+    "demonym": "Cuban",
+    "emojiFlag": "🇨🇺",
+    "callingCode": "+53",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      21.5,
+      -80
+    ]
+  },
+  {
+    "id": "cy",
+    "cca2": "CY",
+    "cca3": "CYP",
+    "name": "Cyprus",
+    "officialName": "Republic of Cyprus",
+    "capital": "Nicosia",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "languages": [
+      "Greek",
+      "Turkish"
+    ],
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "currencySymbol": "€",
+    "demonym": "Cypriot",
+    "emojiFlag": "🇨🇾",
+    "callingCode": "+357",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      35,
+      33
+    ]
+  },
+  {
+    "id": "cz",
+    "cca2": "CZ",
+    "cca3": "CZE",
+    "name": "Czechia",
+    "officialName": "Czech Republic",
+    "capital": "Prague",
+    "region": "Europe",
+    "subregion": "Central Europe",
+    "languages": [
+      "Czech",
+      "Slovak"
+    ],
+    "currencyCode": "CZK",
+    "currencyName": "Czech koruna",
+    "currencySymbol": "Kč",
+    "demonym": "Czech",
+    "emojiFlag": "🇨🇿",
+    "callingCode": "+420",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      49.75,
+      15.5
+    ]
+  },
+  {
+    "id": "dk",
+    "cca2": "DK",
+    "cca3": "DNK",
+    "name": "Denmark",
+    "officialName": "Kingdom of Denmark",
+    "capital": "Copenhagen",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "languages": [
+      "Danish"
+    ],
+    "currencyCode": "DKK",
+    "currencyName": "Danish krone",
+    "currencySymbol": "kr",
+    "demonym": "Danish",
+    "emojiFlag": "🇩🇰",
+    "callingCode": "+45",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      56,
+      10
+    ]
+  },
+  {
+    "id": "dj",
+    "cca2": "DJ",
+    "cca3": "DJI",
+    "name": "Djibouti",
+    "officialName": "Republic of Djibouti",
+    "capital": "Djibouti",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "languages": [
+      "Arabic",
+      "French"
+    ],
+    "currencyCode": "DJF",
+    "currencyName": "Djiboutian franc",
+    "currencySymbol": "Fr",
+    "demonym": "Djibouti",
+    "emojiFlag": "🇩🇯",
+    "callingCode": "+253",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      11.5,
+      43
+    ]
+  },
+  {
+    "id": "dm",
+    "cca2": "DM",
+    "cca3": "DMA",
+    "name": "Dominica",
+    "officialName": "Commonwealth of Dominica",
+    "capital": "Roseau",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "languages": [
+      "English"
+    ],
+    "currencyCode": "XCD",
+    "currencyName": "Eastern Caribbean dollar",
+    "currencySymbol": "$",
+    "demonym": "Dominican",
+    "emojiFlag": "🇩🇲",
+    "callingCode": "+1767",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      15.41666666,
+      -61.33333333
+    ]
+  },
+  {
+    "id": "do",
+    "cca2": "DO",
+    "cca3": "DOM",
+    "name": "Dominican Republic",
+    "officialName": "Dominican Republic",
+    "capital": "Santo Domingo",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "languages": [
+      "Spanish"
+    ],
+    "currencyCode": "DOP",
+    "currencyName": "Dominican peso",
+    "currencySymbol": "$",
+    "demonym": "Dominican",
+    "emojiFlag": "🇩🇴",
+    "callingCode": "+1809",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      19,
+      -70.66666666
+    ]
+  },
+  {
+    "id": "cd",
+    "cca2": "CD",
+    "cca3": "COD",
+    "name": "DR Congo",
+    "officialName": "Democratic Republic of the Congo",
+    "capital": "Kinshasa",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "languages": [
+      "French",
+      "Kikongo",
+      "Lingala",
+      "Tshiluba",
+      "Swahili"
+    ],
+    "currencyCode": "CDF",
+    "currencyName": "Congolese franc",
+    "currencySymbol": "FC",
+    "demonym": "Congolese",
+    "emojiFlag": "🇨🇩",
+    "callingCode": "+243",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      0,
+      25
+    ]
+  },
+  {
+    "id": "ec",
+    "cca2": "EC",
+    "cca3": "ECU",
+    "name": "Ecuador",
+    "officialName": "Republic of Ecuador",
+    "capital": "Quito",
+    "region": "Americas",
+    "subregion": "South America",
+    "languages": [
+      "Spanish"
+    ],
+    "currencyCode": "USD",
+    "currencyName": "United States dollar",
+    "currencySymbol": "$",
+    "demonym": "Ecuadorean",
+    "emojiFlag": "🇪🇨",
+    "callingCode": "+593",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      -2,
+      -77.5
+    ]
+  },
+  {
+    "id": "eg",
+    "cca2": "EG",
+    "cca3": "EGY",
+    "name": "Egypt",
+    "officialName": "Arab Republic of Egypt",
+    "capital": "Cairo",
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "languages": [
+      "Arabic"
+    ],
+    "currencyCode": "EGP",
+    "currencyName": "Egyptian pound",
+    "currencySymbol": "£",
+    "demonym": "Egyptian",
+    "emojiFlag": "🇪🇬",
+    "callingCode": "+20",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      27,
+      30
+    ]
+  },
+  {
+    "id": "sv",
+    "cca2": "SV",
+    "cca3": "SLV",
+    "name": "El Salvador",
+    "officialName": "Republic of El Salvador",
+    "capital": "San Salvador",
+    "region": "Americas",
+    "subregion": "Central America",
+    "languages": [
+      "Spanish"
+    ],
+    "currencyCode": "USD",
+    "currencyName": "United States dollar",
+    "currencySymbol": "$",
+    "demonym": "Salvadoran",
+    "emojiFlag": "🇸🇻",
+    "callingCode": "+503",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      13.83333333,
+      -88.91666666
+    ]
+  },
+  {
+    "id": "gq",
+    "cca2": "GQ",
+    "cca3": "GNQ",
+    "name": "Equatorial Guinea",
+    "officialName": "Republic of Equatorial Guinea",
+    "capital": "Malabo",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "languages": [
+      "French",
+      "Portuguese",
+      "Spanish"
+    ],
+    "currencyCode": "XAF",
+    "currencyName": "Central African CFA franc",
+    "currencySymbol": "Fr",
+    "demonym": "Equatorial Guinean",
+    "emojiFlag": "🇬🇶",
+    "callingCode": "+240",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      2,
+      10
+    ]
+  },
+  {
+    "id": "er",
+    "cca2": "ER",
+    "cca3": "ERI",
+    "name": "Eritrea",
+    "officialName": "State of Eritrea",
+    "capital": "Asmara",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "languages": [
+      "Arabic",
+      "English",
+      "Tigrinya"
+    ],
+    "currencyCode": "ERN",
+    "currencyName": "Eritrean nakfa",
+    "currencySymbol": "Nfk",
+    "demonym": "Eritrean",
+    "emojiFlag": "🇪🇷",
+    "callingCode": "+291",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      15,
+      39
+    ]
+  },
+  {
+    "id": "ee",
+    "cca2": "EE",
+    "cca3": "EST",
+    "name": "Estonia",
+    "officialName": "Republic of Estonia",
+    "capital": "Tallinn",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "languages": [
+      "Estonian"
+    ],
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "currencySymbol": "€",
+    "demonym": "Estonian",
+    "emojiFlag": "🇪🇪",
+    "callingCode": "+372",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      59,
+      26
+    ]
+  },
+  {
+    "id": "sz",
+    "cca2": "SZ",
+    "cca3": "SWZ",
+    "name": "Eswatini",
+    "officialName": "Kingdom of Eswatini",
+    "capital": "Lobamba",
+    "region": "Africa",
+    "subregion": "Southern Africa",
+    "languages": [
+      "English",
+      "Swazi"
+    ],
+    "currencyCode": "SZL",
+    "currencyName": "Swazi lilangeni",
+    "currencySymbol": "L",
+    "demonym": "Swazi",
+    "emojiFlag": "🇸🇿",
+    "callingCode": "+268",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      -26.5,
+      31.5
+    ]
+  },
+  {
+    "id": "et",
+    "cca2": "ET",
+    "cca3": "ETH",
+    "name": "Ethiopia",
+    "officialName": "Federal Democratic Republic of Ethiopia",
+    "capital": "Addis Ababa",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "languages": [
+      "Amharic"
+    ],
+    "currencyCode": "ETB",
+    "currencyName": "Ethiopian birr",
+    "currencySymbol": "Br",
+    "demonym": "Ethiopian",
+    "emojiFlag": "🇪🇹",
+    "callingCode": "+251",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      8,
+      38
+    ]
+  },
+  {
+    "id": "fj",
+    "cca2": "FJ",
+    "cca3": "FJI",
+    "name": "Fiji",
+    "officialName": "Republic of Fiji",
+    "capital": "Suva",
+    "region": "Oceania",
+    "subregion": "Melanesia",
+    "languages": [
+      "English",
+      "Fijian",
+      "Fiji Hindi"
+    ],
+    "currencyCode": "FJD",
+    "currencyName": "Fijian dollar",
+    "currencySymbol": "$",
+    "demonym": "Fijian",
+    "emojiFlag": "🇫🇯",
+    "callingCode": "+679",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      -18,
+      175
+    ]
+  },
+  {
+    "id": "fi",
+    "cca2": "FI",
+    "cca3": "FIN",
+    "name": "Finland",
+    "officialName": "Republic of Finland",
+    "capital": "Helsinki",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "languages": [
+      "Finnish",
+      "Swedish"
+    ],
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "currencySymbol": "€",
+    "demonym": "Finnish",
+    "emojiFlag": "🇫🇮",
+    "callingCode": "+358",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      64,
+      26
+    ]
+  },
+  {
+    "id": "fr",
+    "cca2": "FR",
+    "cca3": "FRA",
+    "name": "France",
+    "officialName": "French Republic",
+    "capital": "Paris",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "languages": [
+      "French"
+    ],
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "currencySymbol": "€",
+    "demonym": "French",
+    "emojiFlag": "🇫🇷",
+    "callingCode": "+33",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      46,
+      2
+    ]
+  },
+  {
+    "id": "ga",
+    "cca2": "GA",
+    "cca3": "GAB",
+    "name": "Gabon",
+    "officialName": "Gabonese Republic",
+    "capital": "Libreville",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "languages": [
+      "French"
+    ],
+    "currencyCode": "XAF",
+    "currencyName": "Central African CFA franc",
+    "currencySymbol": "Fr",
+    "demonym": "Gabonese",
+    "emojiFlag": "🇬🇦",
+    "callingCode": "+241",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      -1,
+      11.75
+    ]
+  },
+  {
+    "id": "gm",
+    "cca2": "GM",
+    "cca3": "GMB",
+    "name": "Gambia",
+    "officialName": "Republic of the Gambia",
+    "capital": "Banjul",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "languages": [
+      "English"
+    ],
+    "currencyCode": "GMD",
+    "currencyName": "dalasi",
+    "currencySymbol": "D",
+    "demonym": "Gambian",
+    "emojiFlag": "🇬🇲",
+    "callingCode": "+220",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      13.46666666,
+      -16.56666666
+    ]
+  },
+  {
+    "id": "ge",
+    "cca2": "GE",
+    "cca3": "GEO",
+    "name": "Georgia",
+    "officialName": "Georgia",
+    "capital": "Tbilisi",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "languages": [
+      "Georgian"
+    ],
+    "currencyCode": "GEL",
+    "currencyName": "lari",
+    "currencySymbol": "₾",
+    "demonym": "Georgian",
+    "emojiFlag": "🇬🇪",
+    "callingCode": "+995",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      42,
+      43.5
+    ]
+  },
+  {
+    "id": "de",
+    "cca2": "DE",
+    "cca3": "DEU",
+    "name": "Germany",
+    "officialName": "Federal Republic of Germany",
+    "capital": "Berlin",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "languages": [
+      "German"
+    ],
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "currencySymbol": "€",
+    "demonym": "German",
+    "emojiFlag": "🇩🇪",
+    "callingCode": "+49",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      51,
+      9
+    ]
+  },
+  {
+    "id": "gh",
+    "cca2": "GH",
+    "cca3": "GHA",
+    "name": "Ghana",
+    "officialName": "Republic of Ghana",
+    "capital": "Accra",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "languages": [
+      "English"
+    ],
+    "currencyCode": "GHS",
+    "currencyName": "Ghanaian cedi",
+    "currencySymbol": "₵",
+    "demonym": "Ghanaian",
+    "emojiFlag": "🇬🇭",
+    "callingCode": "+233",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      8,
+      -2
+    ]
+  },
+  {
+    "id": "gr",
+    "cca2": "GR",
+    "cca3": "GRC",
+    "name": "Greece",
+    "officialName": "Hellenic Republic",
+    "capital": "Athens",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "languages": [
+      "Greek"
+    ],
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "currencySymbol": "€",
+    "demonym": "Greek",
+    "emojiFlag": "🇬🇷",
+    "callingCode": "+30",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      39,
+      22
+    ]
+  },
+  {
+    "id": "gd",
+    "cca2": "GD",
+    "cca3": "GRD",
+    "name": "Grenada",
+    "officialName": "Grenada",
+    "capital": "St. George's",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "languages": [
+      "English"
+    ],
+    "currencyCode": "XCD",
+    "currencyName": "Eastern Caribbean dollar",
+    "currencySymbol": "$",
+    "demonym": "Grenadian",
+    "emojiFlag": "🇬🇩",
+    "callingCode": "+1473",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      12.11666666,
+      -61.66666666
+    ]
+  },
+  {
+    "id": "gt",
+    "cca2": "GT",
+    "cca3": "GTM",
+    "name": "Guatemala",
+    "officialName": "Republic of Guatemala",
+    "capital": "Guatemala City",
+    "region": "Americas",
+    "subregion": "Central America",
+    "languages": [
+      "Spanish"
+    ],
+    "currencyCode": "GTQ",
+    "currencyName": "Guatemalan quetzal",
+    "currencySymbol": "Q",
+    "demonym": "Guatemalan",
+    "emojiFlag": "🇬🇹",
+    "callingCode": "+502",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      15.5,
+      -90.25
+    ]
+  },
+  {
+    "id": "gn",
+    "cca2": "GN",
+    "cca3": "GIN",
+    "name": "Guinea",
+    "officialName": "Republic of Guinea",
+    "capital": "Conakry",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "languages": [
+      "French"
+    ],
+    "currencyCode": "GNF",
+    "currencyName": "Guinean franc",
+    "currencySymbol": "Fr",
+    "demonym": "Guinean",
+    "emojiFlag": "🇬🇳",
+    "callingCode": "+224",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      11,
+      -10
+    ]
+  },
+  {
+    "id": "gw",
+    "cca2": "GW",
+    "cca3": "GNB",
+    "name": "Guinea-Bissau",
+    "officialName": "Republic of Guinea-Bissau",
+    "capital": "Bissau",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "languages": [
+      "Portuguese",
+      "Upper Guinea Creole"
+    ],
+    "currencyCode": "XOF",
+    "currencyName": "West African CFA franc",
+    "currencySymbol": "Fr",
+    "demonym": "Guinea-Bissauan",
+    "emojiFlag": "🇬🇼",
+    "callingCode": "+245",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      12,
+      -15
+    ]
+  },
+  {
+    "id": "gy",
+    "cca2": "GY",
+    "cca3": "GUY",
+    "name": "Guyana",
+    "officialName": "Co-operative Republic of Guyana",
+    "capital": "Georgetown",
+    "region": "Americas",
+    "subregion": "South America",
+    "languages": [
+      "English"
+    ],
+    "currencyCode": "GYD",
+    "currencyName": "Guyanese dollar",
+    "currencySymbol": "$",
+    "demonym": "Guyanese",
+    "emojiFlag": "🇬🇾",
+    "callingCode": "+592",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      5,
+      -59
+    ]
+  },
+  {
+    "id": "ht",
+    "cca2": "HT",
+    "cca3": "HTI",
+    "name": "Haiti",
+    "officialName": "Republic of Haiti",
+    "capital": "Port-au-Prince",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "languages": [
+      "French",
+      "Haitian Creole"
+    ],
+    "currencyCode": "HTG",
+    "currencyName": "Haitian gourde",
+    "currencySymbol": "G",
+    "demonym": "Haitian",
+    "emojiFlag": "🇭🇹",
+    "callingCode": "+509",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      19,
+      -72.41666666
+    ]
+  },
+  {
+    "id": "hn",
+    "cca2": "HN",
+    "cca3": "HND",
+    "name": "Honduras",
+    "officialName": "Republic of Honduras",
+    "capital": "Tegucigalpa",
+    "region": "Americas",
+    "subregion": "Central America",
+    "languages": [
+      "Spanish"
+    ],
+    "currencyCode": "HNL",
+    "currencyName": "Honduran lempira",
+    "currencySymbol": "L",
+    "demonym": "Honduran",
+    "emojiFlag": "🇭🇳",
+    "callingCode": "+504",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      15,
+      -86.5
+    ]
+  },
+  {
+    "id": "hk",
+    "cca2": "HK",
+    "cca3": "HKG",
+    "name": "Hong Kong",
+    "officialName": "Hong Kong Special Administrative Region of the People's Republic of China",
+    "capital": "City of Victoria",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "languages": [
+      "English",
+      "Chinese"
+    ],
+    "currencyCode": "HKD",
+    "currencyName": "Hong Kong dollar",
+    "currencySymbol": "$",
+    "demonym": "Hong Konger",
+    "emojiFlag": "🇭🇰",
+    "callingCode": "+852",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      22.267,
+      114.188
+    ]
+  },
+  {
+    "id": "hu",
+    "cca2": "HU",
+    "cca3": "HUN",
+    "name": "Hungary",
+    "officialName": "Hungary",
+    "capital": "Budapest",
+    "region": "Europe",
+    "subregion": "Central Europe",
+    "languages": [
+      "Hungarian"
+    ],
+    "currencyCode": "HUF",
+    "currencyName": "Hungarian forint",
+    "currencySymbol": "Ft",
+    "demonym": "Hungarian",
+    "emojiFlag": "🇭🇺",
+    "callingCode": "+36",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      47,
+      20
+    ]
+  },
+  {
+    "id": "is",
+    "cca2": "IS",
+    "cca3": "ISL",
+    "name": "Iceland",
+    "officialName": "Iceland",
+    "capital": "Reykjavik",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "languages": [
+      "Icelandic"
+    ],
+    "currencyCode": "ISK",
+    "currencyName": "Icelandic króna",
+    "currencySymbol": "kr",
+    "demonym": "Icelander",
+    "emojiFlag": "🇮🇸",
+    "callingCode": "+354",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      65,
+      -18
+    ]
+  },
+  {
+    "id": "in",
+    "cca2": "IN",
+    "cca3": "IND",
+    "name": "India",
+    "officialName": "Republic of India",
+    "capital": "New Delhi",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "languages": [
+      "English",
+      "Hindi",
+      "Tamil"
+    ],
+    "currencyCode": "INR",
+    "currencyName": "Indian rupee",
+    "currencySymbol": "₹",
+    "demonym": "Indian",
+    "emojiFlag": "🇮🇳",
+    "callingCode": "+91",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      20,
+      77
+    ]
+  },
+  {
+    "id": "id",
+    "cca2": "ID",
+    "cca3": "IDN",
+    "name": "Indonesia",
+    "officialName": "Republic of Indonesia",
+    "capital": "Jakarta",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "languages": [
+      "Indonesian"
+    ],
+    "currencyCode": "IDR",
+    "currencyName": "Indonesian rupiah",
+    "currencySymbol": "Rp",
+    "demonym": "Indonesian",
+    "emojiFlag": "🇮🇩",
+    "callingCode": "+62",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      -5,
+      120
+    ]
+  },
+  {
+    "id": "ir",
+    "cca2": "IR",
+    "cca3": "IRN",
+    "name": "Iran",
+    "officialName": "Islamic Republic of Iran",
+    "capital": "Tehran",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "languages": [
+      "Persian (Farsi)"
+    ],
+    "currencyCode": "IRR",
+    "currencyName": "Iranian rial",
+    "currencySymbol": "﷼",
+    "demonym": "Iranian",
+    "emojiFlag": "🇮🇷",
+    "callingCode": "+98",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      32,
+      53
+    ]
+  },
+  {
+    "id": "iq",
+    "cca2": "IQ",
+    "cca3": "IRQ",
+    "name": "Iraq",
+    "officialName": "Republic of Iraq",
+    "capital": "Baghdad",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "languages": [
+      "Arabic",
+      "Aramaic",
+      "Sorani"
+    ],
+    "currencyCode": "IQD",
+    "currencyName": "Iraqi dinar",
+    "currencySymbol": "ع.د",
+    "demonym": "Iraqi",
+    "emojiFlag": "🇮🇶",
+    "callingCode": "+964",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      33,
+      44
+    ]
+  },
+  {
+    "id": "ie",
+    "cca2": "IE",
+    "cca3": "IRL",
+    "name": "Ireland",
+    "officialName": "Republic of Ireland",
+    "capital": "Dublin",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "languages": [
+      "English",
+      "Irish"
+    ],
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "currencySymbol": "€",
+    "demonym": "Irish",
+    "emojiFlag": "🇮🇪",
+    "callingCode": "+353",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      53,
+      -8
+    ]
+  },
+  {
+    "id": "il",
+    "cca2": "IL",
+    "cca3": "ISR",
+    "name": "Israel",
+    "officialName": "State of Israel",
+    "capital": "Jerusalem",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "languages": [
+      "Arabic",
+      "Hebrew"
+    ],
+    "currencyCode": "ILS",
+    "currencyName": "Israeli new shekel",
+    "currencySymbol": "₪",
+    "demonym": "Israeli",
+    "emojiFlag": "🇮🇱",
+    "callingCode": "+972",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      31.47,
+      35.13
+    ]
+  },
+  {
+    "id": "it",
+    "cca2": "IT",
+    "cca3": "ITA",
+    "name": "Italy",
+    "officialName": "Italian Republic",
+    "capital": "Rome",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "languages": [
+      "Italian"
+    ],
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "currencySymbol": "€",
+    "demonym": "Italian",
+    "emojiFlag": "🇮🇹",
+    "callingCode": "+39",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      42.83333333,
+      12.83333333
+    ]
+  },
+  {
+    "id": "ci",
+    "cca2": "CI",
+    "cca3": "CIV",
+    "name": "Ivory Coast",
+    "officialName": "Republic of Côte d'Ivoire",
+    "capital": "Yamoussoukro",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "languages": [
+      "French"
+    ],
+    "currencyCode": "XOF",
+    "currencyName": "West African CFA franc",
+    "currencySymbol": "Fr",
+    "demonym": "Ivorian",
+    "emojiFlag": "🇨🇮",
+    "callingCode": "+225",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      8,
+      -5
+    ]
+  },
+  {
+    "id": "jm",
+    "cca2": "JM",
+    "cca3": "JAM",
+    "name": "Jamaica",
+    "officialName": "Jamaica",
+    "capital": "Kingston",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "languages": [
+      "English",
+      "Jamaican Patois"
+    ],
+    "currencyCode": "JMD",
+    "currencyName": "Jamaican dollar",
+    "currencySymbol": "$",
+    "demonym": "Jamaican",
+    "emojiFlag": "🇯🇲",
+    "callingCode": "+1876",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      18.25,
+      -77.5
+    ]
+  },
+  {
+    "id": "jp",
+    "cca2": "JP",
+    "cca3": "JPN",
+    "name": "Japan",
+    "officialName": "Japan",
+    "capital": "Tokyo",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "languages": [
+      "Japanese"
+    ],
+    "currencyCode": "JPY",
+    "currencyName": "Japanese yen",
+    "currencySymbol": "¥",
+    "demonym": "Japanese",
+    "emojiFlag": "🇯🇵",
+    "callingCode": "+81",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      36,
+      138
+    ]
+  },
+  {
+    "id": "jo",
+    "cca2": "JO",
+    "cca3": "JOR",
+    "name": "Jordan",
+    "officialName": "Hashemite Kingdom of Jordan",
+    "capital": "Amman",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "languages": [
+      "Arabic"
+    ],
+    "currencyCode": "JOD",
+    "currencyName": "Jordanian dinar",
+    "currencySymbol": "د.ا",
+    "demonym": "Jordanian",
+    "emojiFlag": "🇯🇴",
+    "callingCode": "+962",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      31,
+      36
+    ]
+  },
+  {
+    "id": "kz",
+    "cca2": "KZ",
+    "cca3": "KAZ",
+    "name": "Kazakhstan",
+    "officialName": "Republic of Kazakhstan",
+    "capital": "Astana",
+    "region": "Asia",
+    "subregion": "Central Asia",
+    "languages": [
+      "Kazakh",
+      "Russian"
+    ],
+    "currencyCode": "KZT",
+    "currencyName": "Kazakhstani tenge",
+    "currencySymbol": "₸",
+    "demonym": "Kazakhstani",
+    "emojiFlag": "🇰🇿",
+    "callingCode": "+76",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      48,
+      68
+    ]
+  },
+  {
+    "id": "ke",
+    "cca2": "KE",
+    "cca3": "KEN",
+    "name": "Kenya",
+    "officialName": "Republic of Kenya",
+    "capital": "Nairobi",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "languages": [
+      "English",
+      "Swahili"
+    ],
+    "currencyCode": "KES",
+    "currencyName": "Kenyan shilling",
+    "currencySymbol": "Sh",
+    "demonym": "Kenyan",
+    "emojiFlag": "🇰🇪",
+    "callingCode": "+254",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      1,
+      38
+    ]
+  },
+  {
+    "id": "ki",
+    "cca2": "KI",
+    "cca3": "KIR",
+    "name": "Kiribati",
+    "officialName": "Independent and Sovereign Republic of Kiribati",
+    "capital": "South Tarawa",
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "languages": [
+      "English",
+      "Gilbertese"
+    ],
+    "currencyCode": "AUD",
+    "currencyName": "Australian dollar",
+    "currencySymbol": "$",
+    "demonym": "I-Kiribati",
+    "emojiFlag": "🇰🇮",
+    "callingCode": "+686",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      1.41666666,
+      173
+    ]
+  },
+  {
+    "id": "xk",
+    "cca2": "XK",
+    "cca3": "UNK",
+    "name": "Kosovo",
+    "officialName": "Republic of Kosovo",
+    "capital": "Pristina",
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "languages": [
+      "Albanian",
+      "Serbian"
+    ],
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "currencySymbol": "€",
+    "demonym": "Kosovar",
+    "emojiFlag": "🇽🇰",
+    "callingCode": "+383",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      42.666667,
+      21.166667
+    ]
+  },
+  {
+    "id": "kw",
+    "cca2": "KW",
+    "cca3": "KWT",
+    "name": "Kuwait",
+    "officialName": "State of Kuwait",
+    "capital": "Kuwait City",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "languages": [
+      "Arabic"
+    ],
+    "currencyCode": "KWD",
+    "currencyName": "Kuwaiti dinar",
+    "currencySymbol": "د.ك",
+    "demonym": "Kuwaiti",
+    "emojiFlag": "🇰🇼",
+    "callingCode": "+965",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      29.5,
+      45.75
+    ]
+  },
+  {
+    "id": "kg",
+    "cca2": "KG",
+    "cca3": "KGZ",
+    "name": "Kyrgyzstan",
+    "officialName": "Kyrgyz Republic",
+    "capital": "Bishkek",
+    "region": "Asia",
+    "subregion": "Central Asia",
+    "languages": [
+      "Kyrgyz",
+      "Russian"
+    ],
+    "currencyCode": "KGS",
+    "currencyName": "Kyrgyzstani som",
+    "currencySymbol": "с",
+    "demonym": "Kirghiz",
+    "emojiFlag": "🇰🇬",
+    "callingCode": "+996",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      41,
+      75
+    ]
+  },
+  {
+    "id": "la",
+    "cca2": "LA",
+    "cca3": "LAO",
+    "name": "Laos",
+    "officialName": "Lao People's Democratic Republic",
+    "capital": "Vientiane",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "languages": [
+      "Lao"
+    ],
+    "currencyCode": "LAK",
+    "currencyName": "Lao kip",
+    "currencySymbol": "₭",
+    "demonym": "Laotian",
+    "emojiFlag": "🇱🇦",
+    "callingCode": "+856",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      18,
+      105
+    ]
+  },
+  {
+    "id": "lv",
+    "cca2": "LV",
+    "cca3": "LVA",
+    "name": "Latvia",
+    "officialName": "Republic of Latvia",
+    "capital": "Riga",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "languages": [
+      "Latvian"
+    ],
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "currencySymbol": "€",
+    "demonym": "Latvian",
+    "emojiFlag": "🇱🇻",
+    "callingCode": "+371",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      57,
+      25
+    ]
+  },
+  {
+    "id": "lb",
+    "cca2": "LB",
+    "cca3": "LBN",
+    "name": "Lebanon",
+    "officialName": "Lebanese Republic",
+    "capital": "Beirut",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "languages": [
+      "Arabic",
+      "French"
+    ],
+    "currencyCode": "LBP",
+    "currencyName": "Lebanese pound",
+    "currencySymbol": "ل.ل",
+    "demonym": "Lebanese",
+    "emojiFlag": "🇱🇧",
+    "callingCode": "+961",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      33.83333333,
+      35.83333333
+    ]
+  },
+  {
+    "id": "ls",
+    "cca2": "LS",
+    "cca3": "LSO",
+    "name": "Lesotho",
+    "officialName": "Kingdom of Lesotho",
+    "capital": "Maseru",
+    "region": "Africa",
+    "subregion": "Southern Africa",
+    "languages": [
+      "English",
+      "Sotho"
+    ],
+    "currencyCode": "LSL",
+    "currencyName": "Lesotho loti",
+    "currencySymbol": "L",
+    "demonym": "Mosotho",
+    "emojiFlag": "🇱🇸",
+    "callingCode": "+266",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      -29.5,
+      28.5
+    ]
+  },
+  {
+    "id": "lr",
+    "cca2": "LR",
+    "cca3": "LBR",
+    "name": "Liberia",
+    "officialName": "Republic of Liberia",
+    "capital": "Monrovia",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "languages": [
+      "English"
+    ],
+    "currencyCode": "LRD",
+    "currencyName": "Liberian dollar",
+    "currencySymbol": "$",
+    "demonym": "Liberian",
+    "emojiFlag": "🇱🇷",
+    "callingCode": "+231",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      6.5,
+      -9.5
+    ]
+  },
+  {
+    "id": "ly",
+    "cca2": "LY",
+    "cca3": "LBY",
+    "name": "Libya",
+    "officialName": "State of Libya",
+    "capital": "Tripoli",
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "languages": [
+      "Arabic"
+    ],
+    "currencyCode": "LYD",
+    "currencyName": "Libyan dinar",
+    "currencySymbol": "ل.د",
+    "demonym": "Libyan",
+    "emojiFlag": "🇱🇾",
+    "callingCode": "+218",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      25,
+      17
+    ]
+  },
+  {
+    "id": "li",
+    "cca2": "LI",
+    "cca3": "LIE",
+    "name": "Liechtenstein",
+    "officialName": "Principality of Liechtenstein",
+    "capital": "Vaduz",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "languages": [
+      "German"
+    ],
+    "currencyCode": "CHF",
+    "currencyName": "Swiss franc",
+    "currencySymbol": "Fr",
+    "demonym": "Liechtensteiner",
+    "emojiFlag": "🇱🇮",
+    "callingCode": "+423",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      47.26666666,
+      9.53333333
+    ]
+  },
+  {
+    "id": "lt",
+    "cca2": "LT",
+    "cca3": "LTU",
+    "name": "Lithuania",
+    "officialName": "Republic of Lithuania",
+    "capital": "Vilnius",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "languages": [
+      "Lithuanian"
+    ],
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "currencySymbol": "€",
+    "demonym": "Lithuanian",
+    "emojiFlag": "🇱🇹",
+    "callingCode": "+370",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      56,
+      24
+    ]
+  },
+  {
+    "id": "lu",
+    "cca2": "LU",
+    "cca3": "LUX",
+    "name": "Luxembourg",
+    "officialName": "Grand Duchy of Luxembourg",
+    "capital": "Luxembourg",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "languages": [
+      "German",
+      "French",
+      "Luxembourgish"
+    ],
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "currencySymbol": "€",
+    "demonym": "Luxembourger",
+    "emojiFlag": "🇱🇺",
+    "callingCode": "+352",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      49.75,
+      6.16666666
+    ]
+  },
+  {
+    "id": "mo",
+    "cca2": "MO",
+    "cca3": "MAC",
+    "name": "Macau",
+    "officialName": "Macao Special Administrative Region of the People's Republic of China",
+    "capital": "Macau",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "languages": [
+      "Portuguese",
+      "Chinese"
+    ],
+    "currencyCode": "MOP",
+    "currencyName": "Macanese pataca",
+    "currencySymbol": "P",
+    "demonym": "Macanese",
+    "emojiFlag": "🇲🇴",
+    "callingCode": "+853",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      22.16666666,
+      113.55
+    ]
+  },
+  {
+    "id": "mg",
+    "cca2": "MG",
+    "cca3": "MDG",
+    "name": "Madagascar",
+    "officialName": "Republic of Madagascar",
+    "capital": "Antananarivo",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "languages": [
+      "French",
+      "Malagasy"
+    ],
+    "currencyCode": "MGA",
+    "currencyName": "Malagasy ariary",
+    "currencySymbol": "Ar",
+    "demonym": "Malagasy",
+    "emojiFlag": "🇲🇬",
+    "callingCode": "+261",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      -20,
+      47
+    ]
+  },
+  {
+    "id": "mw",
+    "cca2": "MW",
+    "cca3": "MWI",
+    "name": "Malawi",
+    "officialName": "Republic of Malawi",
+    "capital": "Lilongwe",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "languages": [
+      "English",
+      "Chewa"
+    ],
+    "currencyCode": "MWK",
+    "currencyName": "Malawian kwacha",
+    "currencySymbol": "MK",
+    "demonym": "Malawian",
+    "emojiFlag": "🇲🇼",
+    "callingCode": "+265",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      -13.5,
+      34
+    ]
+  },
+  {
+    "id": "my",
+    "cca2": "MY",
+    "cca3": "MYS",
+    "name": "Malaysia",
+    "officialName": "Malaysia",
+    "capital": "Kuala Lumpur",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "languages": [
+      "English",
+      "Malay"
+    ],
+    "currencyCode": "MYR",
+    "currencyName": "Malaysian ringgit",
+    "currencySymbol": "RM",
+    "demonym": "Malaysian",
+    "emojiFlag": "🇲🇾",
+    "callingCode": "+60",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      2.5,
+      112.5
+    ]
+  },
+  {
+    "id": "mv",
+    "cca2": "MV",
+    "cca3": "MDV",
+    "name": "Maldives",
+    "officialName": "Republic of the Maldives",
+    "capital": "Malé",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "languages": [
+      "Maldivian"
+    ],
+    "currencyCode": "MVR",
+    "currencyName": "Maldivian rufiyaa",
+    "currencySymbol": ".ރ",
+    "demonym": "Maldivan",
+    "emojiFlag": "🇲🇻",
+    "callingCode": "+960",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      3.25,
+      73
+    ]
+  },
+  {
+    "id": "ml",
+    "cca2": "ML",
+    "cca3": "MLI",
+    "name": "Mali",
+    "officialName": "Republic of Mali",
+    "capital": "Bamako",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "languages": [
+      "French"
+    ],
+    "currencyCode": "XOF",
+    "currencyName": "West African CFA franc",
+    "currencySymbol": "Fr",
+    "demonym": "Malian",
+    "emojiFlag": "🇲🇱",
+    "callingCode": "+223",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      17,
+      -4
+    ]
+  },
+  {
+    "id": "mt",
+    "cca2": "MT",
+    "cca3": "MLT",
+    "name": "Malta",
+    "officialName": "Republic of Malta",
+    "capital": "Valletta",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "languages": [
+      "English",
+      "Maltese"
+    ],
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "currencySymbol": "€",
+    "demonym": "Maltese",
+    "emojiFlag": "🇲🇹",
+    "callingCode": "+356",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      35.83333333,
+      14.58333333
+    ]
+  },
+  {
+    "id": "mh",
+    "cca2": "MH",
+    "cca3": "MHL",
+    "name": "Marshall Islands",
+    "officialName": "Republic of the Marshall Islands",
+    "capital": "Majuro",
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "languages": [
+      "English",
+      "Marshallese"
+    ],
+    "currencyCode": "USD",
+    "currencyName": "United States dollar",
+    "currencySymbol": "$",
+    "demonym": "Marshallese",
+    "emojiFlag": "🇲🇭",
+    "callingCode": "+692",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      9,
+      168
+    ]
+  },
+  {
+    "id": "mr",
+    "cca2": "MR",
+    "cca3": "MRT",
+    "name": "Mauritania",
+    "officialName": "Islamic Republic of Mauritania",
+    "capital": "Nouakchott",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "languages": [
+      "Arabic"
+    ],
+    "currencyCode": "MRU",
+    "currencyName": "Mauritanian ouguiya",
+    "currencySymbol": "UM",
+    "demonym": "Mauritanian",
+    "emojiFlag": "🇲🇷",
+    "callingCode": "+222",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      20,
+      -12
+    ]
+  },
+  {
+    "id": "mu",
+    "cca2": "MU",
+    "cca3": "MUS",
+    "name": "Mauritius",
+    "officialName": "Republic of Mauritius",
+    "capital": "Port Louis",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "languages": [
+      "English",
+      "French",
+      "Mauritian Creole"
+    ],
+    "currencyCode": "MUR",
+    "currencyName": "Mauritian rupee",
+    "currencySymbol": "₨",
+    "demonym": "Mauritian",
+    "emojiFlag": "🇲🇺",
+    "callingCode": "+230",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      -20.28333333,
+      57.55
+    ]
+  },
+  {
+    "id": "mx",
+    "cca2": "MX",
+    "cca3": "MEX",
+    "name": "Mexico",
+    "officialName": "United Mexican States",
+    "capital": "Mexico City",
+    "region": "Americas",
+    "subregion": "North America",
+    "languages": [
+      "Spanish"
+    ],
+    "currencyCode": "MXN",
+    "currencyName": "Mexican peso",
+    "currencySymbol": "$",
+    "demonym": "Mexican",
+    "emojiFlag": "🇲🇽",
+    "callingCode": "+52",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      23,
+      -102
+    ]
+  },
+  {
+    "id": "fm",
+    "cca2": "FM",
+    "cca3": "FSM",
+    "name": "Micronesia",
+    "officialName": "Federated States of Micronesia",
+    "capital": "Palikir",
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "languages": [
+      "English"
+    ],
+    "currencyCode": "",
+    "currencyName": "",
+    "currencySymbol": "",
+    "demonym": "Micronesian",
+    "emojiFlag": "🇫🇲",
+    "callingCode": "+691",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      6.91666666,
+      158.25
+    ]
+  },
+  {
+    "id": "md",
+    "cca2": "MD",
+    "cca3": "MDA",
+    "name": "Moldova",
+    "officialName": "Republic of Moldova",
+    "capital": "Chișinău",
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "languages": [
+      "Moldavian"
+    ],
+    "currencyCode": "MDL",
+    "currencyName": "Moldovan leu",
+    "currencySymbol": "L",
+    "demonym": "Moldovan",
+    "emojiFlag": "🇲🇩",
+    "callingCode": "+373",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      47,
+      29
+    ]
+  },
+  {
+    "id": "mc",
+    "cca2": "MC",
+    "cca3": "MCO",
+    "name": "Monaco",
+    "officialName": "Principality of Monaco",
+    "capital": "Monaco",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "languages": [
+      "French"
+    ],
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "currencySymbol": "€",
+    "demonym": "Monegasque",
+    "emojiFlag": "🇲🇨",
+    "callingCode": "+377",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      43.73333333,
+      7.4
+    ]
+  },
+  {
+    "id": "mn",
+    "cca2": "MN",
+    "cca3": "MNG",
+    "name": "Mongolia",
+    "officialName": "Mongolia",
+    "capital": "Ulan Bator",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "languages": [
+      "Mongolian"
+    ],
+    "currencyCode": "MNT",
+    "currencyName": "Mongolian tögrög",
+    "currencySymbol": "₮",
+    "demonym": "Mongolian",
+    "emojiFlag": "🇲🇳",
+    "callingCode": "+976",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      46,
+      105
+    ]
+  },
+  {
+    "id": "me",
+    "cca2": "ME",
+    "cca3": "MNE",
+    "name": "Montenegro",
+    "officialName": "Montenegro",
+    "capital": "Podgorica",
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "languages": [
+      "Montenegrin"
+    ],
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "currencySymbol": "€",
+    "demonym": "Montenegrin",
+    "emojiFlag": "🇲🇪",
+    "callingCode": "+382",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      42.5,
+      19.3
+    ]
+  },
+  {
+    "id": "ma",
+    "cca2": "MA",
+    "cca3": "MAR",
+    "name": "Morocco",
+    "officialName": "Kingdom of Morocco",
+    "capital": "Rabat",
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "languages": [
+      "Arabic",
+      "Berber"
+    ],
+    "currencyCode": "MAD",
+    "currencyName": "Moroccan dirham",
+    "currencySymbol": "د.م.",
+    "demonym": "Moroccan",
+    "emojiFlag": "🇲🇦",
+    "callingCode": "+212",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      32,
+      -5
+    ]
+  },
+  {
+    "id": "mz",
+    "cca2": "MZ",
+    "cca3": "MOZ",
+    "name": "Mozambique",
+    "officialName": "Republic of Mozambique",
+    "capital": "Maputo",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "languages": [
+      "Portuguese"
+    ],
+    "currencyCode": "MZN",
+    "currencyName": "Mozambican metical",
+    "currencySymbol": "MT",
+    "demonym": "Mozambican",
+    "emojiFlag": "🇲🇿",
+    "callingCode": "+258",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      -18.25,
+      35
+    ]
+  },
+  {
+    "id": "mm",
+    "cca2": "MM",
+    "cca3": "MMR",
+    "name": "Myanmar",
+    "officialName": "Republic of the Union of Myanmar",
+    "capital": "Naypyidaw",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "languages": [
+      "Burmese"
+    ],
+    "currencyCode": "MMK",
+    "currencyName": "Burmese kyat",
+    "currencySymbol": "Ks",
+    "demonym": "Burmese",
+    "emojiFlag": "🇲🇲",
+    "callingCode": "+95",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      22,
+      98
+    ]
+  },
+  {
+    "id": "na",
+    "cca2": "NA",
+    "cca3": "NAM",
+    "name": "Namibia",
+    "officialName": "Republic of Namibia",
+    "capital": "Windhoek",
+    "region": "Africa",
+    "subregion": "Southern Africa",
+    "languages": [
+      "Afrikaans",
+      "German",
+      "English",
+      "Herero",
+      "Khoekhoe",
+      "Kwangali",
+      "Lozi",
+      "Ndonga",
+      "Tswana"
+    ],
+    "currencyCode": "NAD",
+    "currencyName": "Namibian dollar",
+    "currencySymbol": "$",
+    "demonym": "Namibian",
+    "emojiFlag": "🇳🇦",
+    "callingCode": "+264",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      -22,
+      17
+    ]
+  },
+  {
+    "id": "nr",
+    "cca2": "NR",
+    "cca3": "NRU",
+    "name": "Nauru",
+    "officialName": "Republic of Nauru",
+    "capital": "Yaren",
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "languages": [
+      "English",
+      "Nauru"
+    ],
+    "currencyCode": "AUD",
+    "currencyName": "Australian dollar",
+    "currencySymbol": "$",
+    "demonym": "Nauruan",
+    "emojiFlag": "🇳🇷",
+    "callingCode": "+674",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      -0.53333333,
+      166.91666666
+    ]
+  },
+  {
+    "id": "np",
+    "cca2": "NP",
+    "cca3": "NPL",
+    "name": "Nepal",
+    "officialName": "Federal Democratic Republic of Nepal",
+    "capital": "Kathmandu",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "languages": [
+      "Nepali"
+    ],
+    "currencyCode": "NPR",
+    "currencyName": "Nepalese rupee",
+    "currencySymbol": "₨",
+    "demonym": "Nepalese",
+    "emojiFlag": "🇳🇵",
+    "callingCode": "+977",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      28,
+      84
+    ]
+  },
+  {
+    "id": "nl",
+    "cca2": "NL",
+    "cca3": "NLD",
+    "name": "Netherlands",
+    "officialName": "Kingdom of the Netherlands",
+    "capital": "Amsterdam",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "languages": [
+      "Dutch"
+    ],
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "currencySymbol": "€",
+    "demonym": "Dutch",
+    "emojiFlag": "🇳🇱",
+    "callingCode": "+31",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      52.5,
+      5.75
+    ]
+  },
+  {
+    "id": "nz",
+    "cca2": "NZ",
+    "cca3": "NZL",
+    "name": "New Zealand",
+    "officialName": "New Zealand",
+    "capital": "Wellington",
+    "region": "Oceania",
+    "subregion": "Australia and New Zealand",
+    "languages": [
+      "English",
+      "Māori",
+      "New Zealand Sign Language"
+    ],
+    "currencyCode": "NZD",
+    "currencyName": "New Zealand dollar",
+    "currencySymbol": "$",
+    "demonym": "New Zealander",
+    "emojiFlag": "🇳🇿",
+    "callingCode": "+64",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      -41,
+      174
+    ]
+  },
+  {
+    "id": "ni",
+    "cca2": "NI",
+    "cca3": "NIC",
+    "name": "Nicaragua",
+    "officialName": "Republic of Nicaragua",
+    "capital": "Managua",
+    "region": "Americas",
+    "subregion": "Central America",
+    "languages": [
+      "Spanish"
+    ],
+    "currencyCode": "NIO",
+    "currencyName": "Nicaraguan córdoba",
+    "currencySymbol": "C$",
+    "demonym": "Nicaraguan",
+    "emojiFlag": "🇳🇮",
+    "callingCode": "+505",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      13,
+      -85
+    ]
+  },
+  {
+    "id": "ne",
+    "cca2": "NE",
+    "cca3": "NER",
+    "name": "Niger",
+    "officialName": "Republic of Niger",
+    "capital": "Niamey",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "languages": [
+      "French"
+    ],
+    "currencyCode": "XOF",
+    "currencyName": "West African CFA franc",
+    "currencySymbol": "Fr",
+    "demonym": "Nigerien",
+    "emojiFlag": "🇳🇪",
+    "callingCode": "+227",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      16,
+      8
+    ]
+  },
+  {
+    "id": "ng",
+    "cca2": "NG",
+    "cca3": "NGA",
+    "name": "Nigeria",
+    "officialName": "Federal Republic of Nigeria",
+    "capital": "Abuja",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "languages": [
+      "English"
+    ],
+    "currencyCode": "NGN",
+    "currencyName": "Nigerian naira",
+    "currencySymbol": "₦",
+    "demonym": "Nigerian",
+    "emojiFlag": "🇳🇬",
+    "callingCode": "+234",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      10,
+      8
+    ]
+  },
+  {
+    "id": "kp",
+    "cca2": "KP",
+    "cca3": "PRK",
+    "name": "North Korea",
+    "officialName": "Democratic People's Republic of Korea",
+    "capital": "Pyongyang",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "languages": [
+      "Korean"
+    ],
+    "currencyCode": "KPW",
+    "currencyName": "North Korean won",
+    "currencySymbol": "₩",
+    "demonym": "North Korean",
+    "emojiFlag": "🇰🇵",
+    "callingCode": "+850",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      40,
+      127
+    ]
+  },
+  {
+    "id": "mk",
+    "cca2": "MK",
+    "cca3": "MKD",
+    "name": "North Macedonia",
+    "officialName": "Republic of North Macedonia",
+    "capital": "Skopje",
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "languages": [
+      "Macedonian"
+    ],
+    "currencyCode": "MKD",
+    "currencyName": "denar",
+    "currencySymbol": "den",
+    "demonym": "Macedonian",
+    "emojiFlag": "🇲🇰",
+    "callingCode": "+389",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      41.83333333,
+      22
+    ]
+  },
+  {
+    "id": "no",
+    "cca2": "NO",
+    "cca3": "NOR",
+    "name": "Norway",
+    "officialName": "Kingdom of Norway",
+    "capital": "Oslo",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "languages": [
+      "Norwegian Nynorsk",
+      "Norwegian Bokmål",
+      "Sami"
+    ],
+    "currencyCode": "NOK",
+    "currencyName": "Norwegian krone",
+    "currencySymbol": "kr",
+    "demonym": "Norwegian",
+    "emojiFlag": "🇳🇴",
+    "callingCode": "+47",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      62,
+      10
+    ]
+  },
+  {
+    "id": "om",
+    "cca2": "OM",
+    "cca3": "OMN",
+    "name": "Oman",
+    "officialName": "Sultanate of Oman",
+    "capital": "Muscat",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "languages": [
+      "Arabic"
+    ],
+    "currencyCode": "OMR",
+    "currencyName": "Omani rial",
+    "currencySymbol": "ر.ع.",
+    "demonym": "Omani",
+    "emojiFlag": "🇴🇲",
+    "callingCode": "+968",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      21,
+      57
+    ]
+  },
+  {
+    "id": "pk",
+    "cca2": "PK",
+    "cca3": "PAK",
+    "name": "Pakistan",
+    "officialName": "Islamic Republic of Pakistan",
+    "capital": "Islamabad",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "currencyCode": "PKR",
+    "currencyName": "Pakistani rupee",
+    "currencySymbol": "₨",
+    "demonym": "Pakistani",
+    "emojiFlag": "🇵🇰",
+    "callingCode": "+92",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      30,
+      70
+    ]
+  },
+  {
+    "id": "pw",
+    "cca2": "PW",
+    "cca3": "PLW",
+    "name": "Palau",
+    "officialName": "Republic of Palau",
+    "capital": "Ngerulmud",
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "languages": [
+      "English",
+      "Palauan"
+    ],
+    "currencyCode": "USD",
+    "currencyName": "United States dollar",
+    "currencySymbol": "$",
+    "demonym": "Palauan",
+    "emojiFlag": "🇵🇼",
+    "callingCode": "+680",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      7.5,
+      134.5
+    ]
+  },
+  {
+    "id": "ps",
+    "cca2": "PS",
+    "cca3": "PSE",
+    "name": "Palestine",
+    "officialName": "State of Palestine",
+    "capital": "Ramallah",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "languages": [
+      "Arabic"
+    ],
+    "currencyCode": "EGP",
+    "currencyName": "Egyptian pound",
+    "currencySymbol": "E£",
+    "demonym": "Palestinian",
+    "emojiFlag": "🇵🇸",
+    "callingCode": "+970",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      31.9,
+      35.2
+    ]
+  },
+  {
+    "id": "pa",
+    "cca2": "PA",
+    "cca3": "PAN",
+    "name": "Panama",
+    "officialName": "Republic of Panama",
+    "capital": "Panama City",
+    "region": "Americas",
+    "subregion": "Central America",
+    "languages": [
+      "Spanish"
+    ],
+    "currencyCode": "PAB",
+    "currencyName": "Panamanian balboa",
+    "currencySymbol": "B/.",
+    "demonym": "Panamanian",
+    "emojiFlag": "🇵🇦",
+    "callingCode": "+507",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      9,
+      -80
+    ]
+  },
+  {
+    "id": "pg",
+    "cca2": "PG",
+    "cca3": "PNG",
+    "name": "Papua New Guinea",
+    "officialName": "Independent State of Papua New Guinea",
+    "capital": "Port Moresby",
+    "region": "Oceania",
+    "subregion": "Melanesia",
+    "languages": [
+      "English",
+      "Hiri Motu",
+      "Tok Pisin"
+    ],
+    "currencyCode": "PGK",
+    "currencyName": "Papua New Guinean kina",
+    "currencySymbol": "K",
+    "demonym": "Papua New Guinean",
+    "emojiFlag": "🇵🇬",
+    "callingCode": "+675",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      -6,
+      147
+    ]
+  },
+  {
+    "id": "py",
+    "cca2": "PY",
+    "cca3": "PRY",
+    "name": "Paraguay",
+    "officialName": "Republic of Paraguay",
+    "capital": "Asunción",
+    "region": "Americas",
+    "subregion": "South America",
+    "languages": [
+      "Guaraní",
+      "Spanish"
+    ],
+    "currencyCode": "PYG",
+    "currencyName": "Paraguayan guaraní",
+    "currencySymbol": "₲",
+    "demonym": "Paraguayan",
+    "emojiFlag": "🇵🇾",
+    "callingCode": "+595",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      -23,
+      -58
+    ]
+  },
+  {
+    "id": "pe",
+    "cca2": "PE",
+    "cca3": "PER",
+    "name": "Peru",
+    "officialName": "Republic of Peru",
+    "capital": "Lima",
+    "region": "Americas",
+    "subregion": "South America",
+    "languages": [
+      "Aymara",
+      "Quechua",
+      "Spanish"
+    ],
+    "currencyCode": "PEN",
+    "currencyName": "Peruvian sol",
+    "currencySymbol": "S/.",
+    "demonym": "Peruvian",
+    "emojiFlag": "🇵🇪",
+    "callingCode": "+51",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      -10,
+      -76
+    ]
+  },
+  {
+    "id": "ph",
+    "cca2": "PH",
+    "cca3": "PHL",
+    "name": "Philippines",
+    "officialName": "Republic of the Philippines",
+    "capital": "Manila",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "languages": [
+      "English",
+      "Filipino"
+    ],
+    "currencyCode": "PHP",
+    "currencyName": "Philippine peso",
+    "currencySymbol": "₱",
+    "demonym": "Filipino",
+    "emojiFlag": "🇵🇭",
+    "callingCode": "+63",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      13,
+      122
+    ]
+  },
+  {
+    "id": "pl",
+    "cca2": "PL",
+    "cca3": "POL",
+    "name": "Poland",
+    "officialName": "Republic of Poland",
+    "capital": "Warsaw",
+    "region": "Europe",
+    "subregion": "Central Europe",
+    "languages": [
+      "Polish"
+    ],
+    "currencyCode": "PLN",
+    "currencyName": "Polish złoty",
+    "currencySymbol": "zł",
+    "demonym": "Polish",
+    "emojiFlag": "🇵🇱",
+    "callingCode": "+48",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      52,
+      20
+    ]
+  },
+  {
+    "id": "pt",
+    "cca2": "PT",
+    "cca3": "PRT",
+    "name": "Portugal",
+    "officialName": "Portuguese Republic",
+    "capital": "Lisbon",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "languages": [
+      "Portuguese"
+    ],
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "currencySymbol": "€",
+    "demonym": "Portuguese",
+    "emojiFlag": "🇵🇹",
+    "callingCode": "+351",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      39.5,
+      -8
+    ]
+  },
+  {
+    "id": "pr",
+    "cca2": "PR",
+    "cca3": "PRI",
+    "name": "Puerto Rico",
+    "officialName": "Commonwealth of Puerto Rico",
+    "capital": "San Juan",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "currencyCode": "USD",
+    "currencyName": "United States dollar",
+    "currencySymbol": "$",
+    "demonym": "Puerto Rican",
+    "emojiFlag": "🇵🇷",
+    "callingCode": "+1787",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      18.25,
+      -66.5
+    ]
+  },
+  {
+    "id": "qa",
+    "cca2": "QA",
+    "cca3": "QAT",
+    "name": "Qatar",
+    "officialName": "State of Qatar",
+    "capital": "Doha",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "languages": [
+      "Arabic"
+    ],
+    "currencyCode": "QAR",
+    "currencyName": "Qatari riyal",
+    "currencySymbol": "ر.ق",
+    "demonym": "Qatari",
+    "emojiFlag": "🇶🇦",
+    "callingCode": "+974",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      25.5,
+      51.25
+    ]
+  },
+  {
+    "id": "ro",
+    "cca2": "RO",
+    "cca3": "ROU",
+    "name": "Romania",
+    "officialName": "Romania",
+    "capital": "Bucharest",
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "languages": [
+      "Romanian"
+    ],
+    "currencyCode": "RON",
+    "currencyName": "Romanian leu",
+    "currencySymbol": "lei",
+    "demonym": "Romanian",
+    "emojiFlag": "🇷🇴",
+    "callingCode": "+40",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      46,
+      25
+    ]
+  },
+  {
+    "id": "ru",
+    "cca2": "RU",
+    "cca3": "RUS",
+    "name": "Russia",
+    "officialName": "Russian Federation",
+    "capital": "Moscow",
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "languages": [
+      "Russian"
+    ],
+    "currencyCode": "RUB",
+    "currencyName": "Russian ruble",
+    "currencySymbol": "₽",
+    "demonym": "Russian",
+    "emojiFlag": "🇷🇺",
+    "callingCode": "+73",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      60,
+      100
+    ]
+  },
+  {
+    "id": "rw",
+    "cca2": "RW",
+    "cca3": "RWA",
+    "name": "Rwanda",
+    "officialName": "Republic of Rwanda",
+    "capital": "Kigali",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "languages": [
+      "English",
+      "French",
+      "Kinyarwanda"
+    ],
+    "currencyCode": "RWF",
+    "currencyName": "Rwandan franc",
+    "currencySymbol": "Fr",
+    "demonym": "Rwandan",
+    "emojiFlag": "🇷🇼",
+    "callingCode": "+250",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      -2,
+      30
+    ]
+  },
+  {
+    "id": "kn",
+    "cca2": "KN",
+    "cca3": "KNA",
+    "name": "Saint Kitts and Nevis",
+    "officialName": "Federation of Saint Christopher and Nevis",
+    "capital": "Basseterre",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "languages": [
+      "English"
+    ],
+    "currencyCode": "XCD",
+    "currencyName": "Eastern Caribbean dollar",
+    "currencySymbol": "$",
+    "demonym": "Kittitian or Nevisian",
+    "emojiFlag": "🇰🇳",
+    "callingCode": "+1869",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      17.33333333,
+      -62.75
+    ]
+  },
+  {
+    "id": "lc",
+    "cca2": "LC",
+    "cca3": "LCA",
+    "name": "Saint Lucia",
+    "officialName": "Saint Lucia",
+    "capital": "Castries",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "languages": [
+      "English"
+    ],
+    "currencyCode": "XCD",
+    "currencyName": "Eastern Caribbean dollar",
+    "currencySymbol": "$",
+    "demonym": "Saint Lucian",
+    "emojiFlag": "🇱🇨",
+    "callingCode": "+1758",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      13.88333333,
+      -60.96666666
+    ]
+  },
+  {
+    "id": "vc",
+    "cca2": "VC",
+    "cca3": "VCT",
+    "name": "Saint Vincent and the Grenadines",
+    "officialName": "Saint Vincent and the Grenadines",
+    "capital": "Kingstown",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "languages": [
+      "English"
+    ],
+    "currencyCode": "XCD",
+    "currencyName": "Eastern Caribbean dollar",
+    "currencySymbol": "$",
+    "demonym": "Saint Vincentian",
+    "emojiFlag": "🇻🇨",
+    "callingCode": "+1784",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      13.25,
+      -61.2
+    ]
+  },
+  {
+    "id": "ws",
+    "cca2": "WS",
+    "cca3": "WSM",
+    "name": "Samoa",
+    "officialName": "Independent State of Samoa",
+    "capital": "Apia",
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "languages": [
+      "English",
+      "Samoan"
+    ],
+    "currencyCode": "WST",
+    "currencyName": "Samoan tālā",
+    "currencySymbol": "T",
+    "demonym": "Samoan",
+    "emojiFlag": "🇼🇸",
+    "callingCode": "+685",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      -13.58333333,
+      -172.33333333
+    ]
+  },
+  {
+    "id": "sm",
+    "cca2": "SM",
+    "cca3": "SMR",
+    "name": "San Marino",
+    "officialName": "Most Serene Republic of San Marino",
+    "capital": "City of San Marino",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "languages": [
+      "Italian"
+    ],
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "currencySymbol": "€",
+    "demonym": "Sammarinese",
+    "emojiFlag": "🇸🇲",
+    "callingCode": "+378",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      43.76666666,
+      12.41666666
+    ]
+  },
+  {
+    "id": "st",
+    "cca2": "ST",
+    "cca3": "STP",
+    "name": "São Tomé and Príncipe",
+    "officialName": "Democratic Republic of São Tomé and Príncipe",
+    "capital": "São Tomé",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "languages": [
+      "Portuguese"
+    ],
+    "currencyCode": "STN",
+    "currencyName": "São Tomé and Príncipe dobra",
+    "currencySymbol": "Db",
+    "demonym": "Sao Tomean",
+    "emojiFlag": "🇸🇹",
+    "callingCode": "+239",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      1,
+      7
+    ]
+  },
+  {
+    "id": "sa",
+    "cca2": "SA",
+    "cca3": "SAU",
+    "name": "Saudi Arabia",
+    "officialName": "Kingdom of Saudi Arabia",
+    "capital": "Riyadh",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "languages": [
+      "Arabic"
+    ],
+    "currencyCode": "SAR",
+    "currencyName": "Saudi riyal",
+    "currencySymbol": "ر.س",
+    "demonym": "Saudi Arabian",
+    "emojiFlag": "🇸🇦",
+    "callingCode": "+966",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      25,
+      45
+    ]
+  },
+  {
+    "id": "sn",
+    "cca2": "SN",
+    "cca3": "SEN",
+    "name": "Senegal",
+    "officialName": "Republic of Senegal",
+    "capital": "Dakar",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "languages": [
+      "French"
+    ],
+    "currencyCode": "XOF",
+    "currencyName": "West African CFA franc",
+    "currencySymbol": "Fr",
+    "demonym": "Senegalese",
+    "emojiFlag": "🇸🇳",
+    "callingCode": "+221",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      14,
+      -14
+    ]
+  },
+  {
+    "id": "rs",
+    "cca2": "RS",
+    "cca3": "SRB",
+    "name": "Serbia",
+    "officialName": "Republic of Serbia",
+    "capital": "Belgrade",
+    "region": "Europe",
+    "subregion": "Southeast Europe",
+    "languages": [
+      "Serbian"
+    ],
+    "currencyCode": "RSD",
+    "currencyName": "Serbian dinar",
+    "currencySymbol": "дин.",
+    "demonym": "Serbian",
+    "emojiFlag": "🇷🇸",
+    "callingCode": "+381",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      44,
+      21
+    ]
+  },
+  {
+    "id": "sc",
+    "cca2": "SC",
+    "cca3": "SYC",
+    "name": "Seychelles",
+    "officialName": "Republic of Seychelles",
+    "capital": "Victoria",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "languages": [
+      "Seychellois Creole",
+      "English",
+      "French"
+    ],
+    "currencyCode": "SCR",
+    "currencyName": "Seychellois rupee",
+    "currencySymbol": "₨",
+    "demonym": "Seychellois",
+    "emojiFlag": "🇸🇨",
+    "callingCode": "+248",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      -4.58333333,
+      55.66666666
+    ]
+  },
+  {
+    "id": "sl",
+    "cca2": "SL",
+    "cca3": "SLE",
+    "name": "Sierra Leone",
+    "officialName": "Republic of Sierra Leone",
+    "capital": "Freetown",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "languages": [
+      "English"
+    ],
+    "currencyCode": "SLL",
+    "currencyName": "Sierra Leonean leone",
+    "currencySymbol": "Le",
+    "demonym": "Sierra Leonean",
+    "emojiFlag": "🇸🇱",
+    "callingCode": "+232",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      8.5,
+      -11.5
+    ]
+  },
+  {
+    "id": "sg",
+    "cca2": "SG",
+    "cca3": "SGP",
+    "name": "Singapore",
+    "officialName": "Republic of Singapore",
+    "capital": "Singapore",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "languages": [
+      "English",
+      "Malay",
+      "Tamil",
+      "Chinese"
+    ],
+    "currencyCode": "SGD",
+    "currencyName": "Singapore dollar",
+    "currencySymbol": "$",
+    "demonym": "Singaporean",
+    "emojiFlag": "🇸🇬",
+    "callingCode": "+65",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      1.36666666,
+      103.8
+    ]
+  },
+  {
+    "id": "sk",
+    "cca2": "SK",
+    "cca3": "SVK",
+    "name": "Slovakia",
+    "officialName": "Slovak Republic",
+    "capital": "Bratislava",
+    "region": "Europe",
+    "subregion": "Central Europe",
+    "languages": [
+      "Slovak"
+    ],
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "currencySymbol": "€",
+    "demonym": "Slovak",
+    "emojiFlag": "🇸🇰",
+    "callingCode": "+421",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      48.66666666,
+      19.5
+    ]
+  },
+  {
+    "id": "si",
+    "cca2": "SI",
+    "cca3": "SVN",
+    "name": "Slovenia",
+    "officialName": "Republic of Slovenia",
+    "capital": "Ljubljana",
+    "region": "Europe",
+    "subregion": "Central Europe",
+    "languages": [
+      "Slovene"
+    ],
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "currencySymbol": "€",
+    "demonym": "Slovene",
+    "emojiFlag": "🇸🇮",
+    "callingCode": "+386",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      46.11666666,
+      14.81666666
+    ]
+  },
+  {
+    "id": "sb",
+    "cca2": "SB",
+    "cca3": "SLB",
+    "name": "Solomon Islands",
+    "officialName": "Solomon Islands",
+    "capital": "Honiara",
+    "region": "Oceania",
+    "subregion": "Melanesia",
+    "languages": [
+      "English"
+    ],
+    "currencyCode": "SBD",
+    "currencyName": "Solomon Islands dollar",
+    "currencySymbol": "$",
+    "demonym": "Solomon Islander",
+    "emojiFlag": "🇸🇧",
+    "callingCode": "+677",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      -8,
+      159
+    ]
+  },
+  {
+    "id": "so",
+    "cca2": "SO",
+    "cca3": "SOM",
+    "name": "Somalia",
+    "officialName": "Federal Republic of Somalia",
+    "capital": "Mogadishu",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "languages": [
+      "Arabic",
+      "Somali"
+    ],
+    "currencyCode": "SOS",
+    "currencyName": "Somali shilling",
+    "currencySymbol": "Sh",
+    "demonym": "Somali",
+    "emojiFlag": "🇸🇴",
+    "callingCode": "+252",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      10,
+      49
+    ]
+  },
+  {
+    "id": "za",
+    "cca2": "ZA",
+    "cca3": "ZAF",
+    "name": "South Africa",
+    "officialName": "Republic of South Africa",
+    "capital": "Pretoria",
+    "region": "Africa",
+    "subregion": "Southern Africa",
+    "languages": [
+      "Afrikaans",
+      "English",
+      "Southern Ndebele",
+      "Northern Sotho",
+      "Southern Sotho",
+      "Swazi",
+      "Tswana",
+      "Tsonga",
+      "Venda",
+      "Xhosa",
+      "Zulu"
+    ],
+    "currencyCode": "ZAR",
+    "currencyName": "South African rand",
+    "currencySymbol": "R",
+    "demonym": "South African",
+    "emojiFlag": "🇿🇦",
+    "callingCode": "+27",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      -29,
+      24
+    ]
+  },
+  {
+    "id": "kr",
+    "cca2": "KR",
+    "cca3": "KOR",
+    "name": "South Korea",
+    "officialName": "Republic of Korea",
+    "capital": "Seoul",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "languages": [
+      "Korean"
+    ],
+    "currencyCode": "KRW",
+    "currencyName": "South Korean won",
+    "currencySymbol": "₩",
+    "demonym": "South Korean",
+    "emojiFlag": "🇰🇷",
+    "callingCode": "+82",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      37,
+      127.5
+    ]
+  },
+  {
+    "id": "ss",
+    "cca2": "SS",
+    "cca3": "SSD",
+    "name": "South Sudan",
+    "officialName": "Republic of South Sudan",
+    "capital": "Juba",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "languages": [
+      "English"
+    ],
+    "currencyCode": "SSP",
+    "currencyName": "South Sudanese pound",
+    "currencySymbol": "£",
+    "demonym": "South Sudanese",
+    "emojiFlag": "🇸🇸",
+    "callingCode": "+211",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      7,
+      30
+    ]
+  },
+  {
+    "id": "es",
+    "cca2": "ES",
+    "cca3": "ESP",
+    "name": "Spain",
+    "officialName": "Kingdom of Spain",
+    "capital": "Madrid",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "languages": [
+      "Spanish"
+    ],
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "currencySymbol": "€",
+    "demonym": "Spanish",
+    "emojiFlag": "🇪🇸",
+    "callingCode": "+34",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      40,
+      -4
+    ]
+  },
+  {
+    "id": "lk",
+    "cca2": "LK",
+    "cca3": "LKA",
+    "name": "Sri Lanka",
+    "officialName": "Democratic Socialist Republic of Sri Lanka",
+    "capital": "Colombo",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "languages": [
+      "Sinhala",
+      "Tamil"
+    ],
+    "currencyCode": "LKR",
+    "currencyName": "Sri Lankan rupee",
+    "currencySymbol": "Rs රු",
+    "demonym": "Sri Lankan",
+    "emojiFlag": "🇱🇰",
+    "callingCode": "+94",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      7,
+      81
+    ]
+  },
+  {
+    "id": "sd",
+    "cca2": "SD",
+    "cca3": "SDN",
+    "name": "Sudan",
+    "officialName": "Republic of the Sudan",
+    "capital": "Khartoum",
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "languages": [
+      "Arabic",
+      "English"
+    ],
+    "currencyCode": "SDG",
+    "currencyName": "Sudanese pound",
+    "currencySymbol": "PT",
+    "demonym": "Sudanese",
+    "emojiFlag": "🇸🇩",
+    "callingCode": "+249",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      15,
+      30
+    ]
+  },
+  {
+    "id": "sr",
+    "cca2": "SR",
+    "cca3": "SUR",
+    "name": "Suriname",
+    "officialName": "Republic of Suriname",
+    "capital": "Paramaribo",
+    "region": "Americas",
+    "subregion": "South America",
+    "languages": [
+      "Dutch"
+    ],
+    "currencyCode": "SRD",
+    "currencyName": "Surinamese dollar",
+    "currencySymbol": "$",
+    "demonym": "Surinamer",
+    "emojiFlag": "🇸🇷",
+    "callingCode": "+597",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      4,
+      -56
+    ]
+  },
+  {
+    "id": "se",
+    "cca2": "SE",
+    "cca3": "SWE",
+    "name": "Sweden",
+    "officialName": "Kingdom of Sweden",
+    "capital": "Stockholm",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "languages": [
+      "Swedish"
+    ],
+    "currencyCode": "SEK",
+    "currencyName": "Swedish krona",
+    "currencySymbol": "kr",
+    "demonym": "Swedish",
+    "emojiFlag": "🇸🇪",
+    "callingCode": "+46",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      62,
+      15
+    ]
+  },
+  {
+    "id": "ch",
+    "cca2": "CH",
+    "cca3": "CHE",
+    "name": "Switzerland",
+    "officialName": "Swiss Confederation",
+    "capital": "Bern",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "languages": [
+      "French",
+      "Swiss German",
+      "Italian",
+      "Romansh"
+    ],
+    "currencyCode": "CHF",
+    "currencyName": "Swiss franc",
+    "currencySymbol": "Fr.",
+    "demonym": "Swiss",
+    "emojiFlag": "🇨🇭",
+    "callingCode": "+41",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      47,
+      8
+    ]
+  },
+  {
+    "id": "sy",
+    "cca2": "SY",
+    "cca3": "SYR",
+    "name": "Syria",
+    "officialName": "Syrian Arab Republic",
+    "capital": "Damascus",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "languages": [
+      "Arabic"
+    ],
+    "currencyCode": "SYP",
+    "currencyName": "Syrian pound",
+    "currencySymbol": "£",
+    "demonym": "Syrian",
+    "emojiFlag": "🇸🇾",
+    "callingCode": "+963",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      35,
+      38
+    ]
+  },
+  {
+    "id": "tw",
+    "cca2": "TW",
+    "cca3": "TWN",
+    "name": "Taiwan",
+    "officialName": "Republic of China (Taiwan)",
+    "capital": "Taipei",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "languages": [
+      "Chinese"
+    ],
+    "currencyCode": "TWD",
+    "currencyName": "New Taiwan dollar",
+    "currencySymbol": "$",
+    "demonym": "Taiwanese",
+    "emojiFlag": "🇹🇼",
+    "callingCode": "+886",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      23.5,
+      121
+    ]
+  },
+  {
+    "id": "tj",
+    "cca2": "TJ",
+    "cca3": "TJK",
+    "name": "Tajikistan",
+    "officialName": "Republic of Tajikistan",
+    "capital": "Dushanbe",
+    "region": "Asia",
+    "subregion": "Central Asia",
+    "languages": [
+      "Russian",
+      "Tajik"
+    ],
+    "currencyCode": "TJS",
+    "currencyName": "Tajikistani somoni",
+    "currencySymbol": "ЅМ",
+    "demonym": "Tadzhik",
+    "emojiFlag": "🇹🇯",
+    "callingCode": "+992",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      39,
+      71
+    ]
+  },
+  {
+    "id": "tz",
+    "cca2": "TZ",
+    "cca3": "TZA",
+    "name": "Tanzania",
+    "officialName": "United Republic of Tanzania",
+    "capital": "Dodoma",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "languages": [
+      "English",
+      "Swahili"
+    ],
+    "currencyCode": "TZS",
+    "currencyName": "Tanzanian shilling",
+    "currencySymbol": "Sh",
+    "demonym": "Tanzanian",
+    "emojiFlag": "🇹🇿",
+    "callingCode": "+255",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      -6,
+      35
+    ]
+  },
+  {
+    "id": "th",
+    "cca2": "TH",
+    "cca3": "THA",
+    "name": "Thailand",
+    "officialName": "Kingdom of Thailand",
+    "capital": "Bangkok",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "languages": [
+      "Thai"
+    ],
+    "currencyCode": "THB",
+    "currencyName": "Thai baht",
+    "currencySymbol": "฿",
+    "demonym": "Thai",
+    "emojiFlag": "🇹🇭",
+    "callingCode": "+66",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      15,
+      100
+    ]
+  },
+  {
+    "id": "tl",
+    "cca2": "TL",
+    "cca3": "TLS",
+    "name": "Timor-Leste",
+    "officialName": "Democratic Republic of Timor-Leste",
+    "capital": "Dili",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "languages": [
+      "Portuguese",
+      "Tetum"
+    ],
+    "currencyCode": "USD",
+    "currencyName": "United States dollar",
+    "currencySymbol": "$",
+    "demonym": "East Timorese",
+    "emojiFlag": "🇹🇱",
+    "callingCode": "+670",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      -8.83333333,
+      125.91666666
+    ]
+  },
+  {
+    "id": "tg",
+    "cca2": "TG",
+    "cca3": "TGO",
+    "name": "Togo",
+    "officialName": "Togolese Republic",
+    "capital": "Lomé",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "languages": [
+      "French"
+    ],
+    "currencyCode": "XOF",
+    "currencyName": "West African CFA franc",
+    "currencySymbol": "Fr",
+    "demonym": "Togolese",
+    "emojiFlag": "🇹🇬",
+    "callingCode": "+228",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      8,
+      1.16666666
+    ]
+  },
+  {
+    "id": "to",
+    "cca2": "TO",
+    "cca3": "TON",
+    "name": "Tonga",
+    "officialName": "Kingdom of Tonga",
+    "capital": "Nuku'alofa",
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "languages": [
+      "English",
+      "Tongan"
+    ],
+    "currencyCode": "TOP",
+    "currencyName": "Tongan paʻanga",
+    "currencySymbol": "T$",
+    "demonym": "Tongan",
+    "emojiFlag": "🇹🇴",
+    "callingCode": "+676",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      -20,
+      -175
+    ]
+  },
+  {
+    "id": "tt",
+    "cca2": "TT",
+    "cca3": "TTO",
+    "name": "Trinidad and Tobago",
+    "officialName": "Republic of Trinidad and Tobago",
+    "capital": "Port of Spain",
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "languages": [
+      "English"
+    ],
+    "currencyCode": "TTD",
+    "currencyName": "Trinidad and Tobago dollar",
+    "currencySymbol": "$",
+    "demonym": "Trinidadian",
+    "emojiFlag": "🇹🇹",
+    "callingCode": "+1868",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      11,
+      -61
+    ]
+  },
+  {
+    "id": "tn",
+    "cca2": "TN",
+    "cca3": "TUN",
+    "name": "Tunisia",
+    "officialName": "Tunisian Republic",
+    "capital": "Tunis",
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "languages": [
+      "Arabic"
+    ],
+    "currencyCode": "TND",
+    "currencyName": "Tunisian dinar",
+    "currencySymbol": "د.ت",
+    "demonym": "Tunisian",
+    "emojiFlag": "🇹🇳",
+    "callingCode": "+216",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      34,
+      9
+    ]
+  },
+  {
+    "id": "tr",
+    "cca2": "TR",
+    "cca3": "TUR",
+    "name": "Türkiye",
+    "officialName": "Republic of Türkiye",
+    "capital": "Ankara",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "languages": [
+      "Turkish"
+    ],
+    "currencyCode": "TRY",
+    "currencyName": "Turkish lira",
+    "currencySymbol": "₺",
+    "demonym": "Turkish",
+    "emojiFlag": "🇹🇷",
+    "callingCode": "+90",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      39,
+      35
+    ]
+  },
+  {
+    "id": "tm",
+    "cca2": "TM",
+    "cca3": "TKM",
+    "name": "Turkmenistan",
+    "officialName": "Turkmenistan",
+    "capital": "Ashgabat",
+    "region": "Asia",
+    "subregion": "Central Asia",
+    "languages": [
+      "Russian",
+      "Turkmen"
+    ],
+    "currencyCode": "TMT",
+    "currencyName": "Turkmenistan manat",
+    "currencySymbol": "m",
+    "demonym": "Turkmen",
+    "emojiFlag": "🇹🇲",
+    "callingCode": "+993",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      40,
+      60
+    ]
+  },
+  {
+    "id": "tv",
+    "cca2": "TV",
+    "cca3": "TUV",
+    "name": "Tuvalu",
+    "officialName": "Tuvalu",
+    "capital": "Funafuti",
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "languages": [
+      "English",
+      "Tuvaluan"
+    ],
+    "currencyCode": "AUD",
+    "currencyName": "Australian dollar",
+    "currencySymbol": "$",
+    "demonym": "Tuvaluan",
+    "emojiFlag": "🇹🇻",
+    "callingCode": "+688",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      -8,
+      178
+    ]
+  },
+  {
+    "id": "ug",
+    "cca2": "UG",
+    "cca3": "UGA",
+    "name": "Uganda",
+    "officialName": "Republic of Uganda",
+    "capital": "Kampala",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "languages": [
+      "English",
+      "Swahili"
+    ],
+    "currencyCode": "UGX",
+    "currencyName": "Ugandan shilling",
+    "currencySymbol": "Sh",
+    "demonym": "Ugandan",
+    "emojiFlag": "🇺🇬",
+    "callingCode": "+256",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      1,
+      32
+    ]
+  },
+  {
+    "id": "ua",
+    "cca2": "UA",
+    "cca3": "UKR",
+    "name": "Ukraine",
+    "officialName": "Ukraine",
+    "capital": "Kyiv",
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "languages": [
+      "Ukrainian"
+    ],
+    "currencyCode": "UAH",
+    "currencyName": "Ukrainian hryvnia",
+    "currencySymbol": "₴",
+    "demonym": "Ukrainian",
+    "emojiFlag": "🇺🇦",
+    "callingCode": "+380",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      49,
+      32
+    ]
+  },
+  {
+    "id": "ae",
+    "cca2": "AE",
+    "cca3": "ARE",
+    "name": "United Arab Emirates",
+    "officialName": "United Arab Emirates",
+    "capital": "Abu Dhabi",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "languages": [
+      "Arabic"
+    ],
+    "currencyCode": "AED",
+    "currencyName": "United Arab Emirates dirham",
+    "currencySymbol": "د.إ",
+    "demonym": "Emirati",
+    "emojiFlag": "🇦🇪",
+    "callingCode": "+971",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      24,
+      54
+    ]
+  },
+  {
+    "id": "gb",
+    "cca2": "GB",
+    "cca3": "GBR",
+    "name": "United Kingdom",
+    "officialName": "United Kingdom of Great Britain and Northern Ireland",
+    "capital": "London",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "languages": [
+      "English"
+    ],
+    "currencyCode": "GBP",
+    "currencyName": "British pound",
+    "currencySymbol": "£",
+    "demonym": "British",
+    "emojiFlag": "🇬🇧",
+    "callingCode": "+44",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      54,
+      -2
+    ]
+  },
+  {
+    "id": "us",
+    "cca2": "US",
+    "cca3": "USA",
+    "name": "United States",
+    "officialName": "United States of America",
+    "capital": "Washington D.C.",
+    "region": "Americas",
+    "subregion": "North America",
+    "languages": [
+      "English"
+    ],
+    "currencyCode": "USD",
+    "currencyName": "United States dollar",
+    "currencySymbol": "$",
+    "demonym": "American",
+    "emojiFlag": "🇺🇸",
+    "callingCode": "+1201",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      38,
+      -97
+    ]
+  },
+  {
+    "id": "uy",
+    "cca2": "UY",
+    "cca3": "URY",
+    "name": "Uruguay",
+    "officialName": "Oriental Republic of Uruguay",
+    "capital": "Montevideo",
+    "region": "Americas",
+    "subregion": "South America",
+    "languages": [
+      "Spanish"
+    ],
+    "currencyCode": "UYU",
+    "currencyName": "Uruguayan peso",
+    "currencySymbol": "$",
+    "demonym": "Uruguayan",
+    "emojiFlag": "🇺🇾",
+    "callingCode": "+598",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      -33,
+      -56
+    ]
+  },
+  {
+    "id": "uz",
+    "cca2": "UZ",
+    "cca3": "UZB",
+    "name": "Uzbekistan",
+    "officialName": "Republic of Uzbekistan",
+    "capital": "Tashkent",
+    "region": "Asia",
+    "subregion": "Central Asia",
+    "languages": [
+      "Russian",
+      "Uzbek"
+    ],
+    "currencyCode": "UZS",
+    "currencyName": "Uzbekistani soʻm",
+    "currencySymbol": "so'm",
+    "demonym": "Uzbekistani",
+    "emojiFlag": "🇺🇿",
+    "callingCode": "+998",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      41,
+      64
+    ]
+  },
+  {
+    "id": "vu",
+    "cca2": "VU",
+    "cca3": "VUT",
+    "name": "Vanuatu",
+    "officialName": "Republic of Vanuatu",
+    "capital": "Port Vila",
+    "region": "Oceania",
+    "subregion": "Melanesia",
+    "languages": [
+      "Bislama",
+      "English",
+      "French"
+    ],
+    "currencyCode": "VUV",
+    "currencyName": "Vanuatu vatu",
+    "currencySymbol": "Vt",
+    "demonym": "Ni-Vanuatu",
+    "emojiFlag": "🇻🇺",
+    "callingCode": "+678",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      -16,
+      167
+    ]
+  },
+  {
+    "id": "va",
+    "cca2": "VA",
+    "cca3": "VAT",
+    "name": "Vatican City",
+    "officialName": "Vatican City State",
+    "capital": "Vatican City",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "languages": [
+      "Italian",
+      "Latin"
+    ],
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "currencySymbol": "€",
+    "demonym": "Vatican",
+    "emojiFlag": "🇻🇦",
+    "callingCode": "+3906698",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      41.9,
+      12.45
+    ]
+  },
+  {
+    "id": "ve",
+    "cca2": "VE",
+    "cca3": "VEN",
+    "name": "Venezuela",
+    "officialName": "Bolivarian Republic of Venezuela",
+    "capital": "Caracas",
+    "region": "Americas",
+    "subregion": "South America",
+    "languages": [
+      "Spanish"
+    ],
+    "currencyCode": "VES",
+    "currencyName": "Venezuelan bolívar soberano",
+    "currencySymbol": "Bs.S.",
+    "demonym": "Venezuelan",
+    "emojiFlag": "🇻🇪",
+    "callingCode": "+58",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      8,
+      -66
+    ]
+  },
+  {
+    "id": "vn",
+    "cca2": "VN",
+    "cca3": "VNM",
+    "name": "Vietnam",
+    "officialName": "Socialist Republic of Vietnam",
+    "capital": "Hanoi",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "languages": [
+      "Vietnamese"
+    ],
+    "currencyCode": "VND",
+    "currencyName": "Vietnamese đồng",
+    "currencySymbol": "₫",
+    "demonym": "Vietnamese",
+    "emojiFlag": "🇻🇳",
+    "callingCode": "+84",
+    "tier": "deep",
+    "hasFlagSvg": true,
+    "latlng": [
+      16.16666666,
+      107.83333333
+    ]
+  },
+  {
+    "id": "ye",
+    "cca2": "YE",
+    "cca3": "YEM",
+    "name": "Yemen",
+    "officialName": "Republic of Yemen",
+    "capital": "Sana'a",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "languages": [
+      "Arabic"
+    ],
+    "currencyCode": "YER",
+    "currencyName": "Yemeni rial",
+    "currencySymbol": "﷼",
+    "demonym": "Yemeni",
+    "emojiFlag": "🇾🇪",
+    "callingCode": "+967",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      15,
+      48
+    ]
+  },
+  {
+    "id": "zm",
+    "cca2": "ZM",
+    "cca3": "ZMB",
+    "name": "Zambia",
+    "officialName": "Republic of Zambia",
+    "capital": "Lusaka",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "languages": [
+      "English"
+    ],
+    "currencyCode": "ZMW",
+    "currencyName": "Zambian kwacha",
+    "currencySymbol": "ZK",
+    "demonym": "Zambian",
+    "emojiFlag": "🇿🇲",
+    "callingCode": "+260",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      -15,
+      30
+    ]
+  },
+  {
+    "id": "zw",
+    "cca2": "ZW",
+    "cca3": "ZWE",
+    "name": "Zimbabwe",
+    "officialName": "Republic of Zimbabwe",
+    "capital": "Harare",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "languages": [
+      "Chibarwe",
+      "English",
+      "Kalanga",
+      "Khoisan",
+      "Ndau",
+      "Northern Ndebele",
+      "Chewa",
+      "Shona",
+      "Sotho",
+      "Tonga",
+      "Tswana",
+      "Tsonga",
+      "Venda",
+      "Xhosa",
+      "Zimbabwean Sign Language"
+    ],
+    "currencyCode": "BWP",
+    "currencyName": "Botswana pula",
+    "currencySymbol": "P",
+    "demonym": "Zimbabwean",
+    "emojiFlag": "🇿🇼",
+    "callingCode": "+263",
+    "tier": "core",
+    "hasFlagSvg": true,
+    "latlng": [
+      -20,
+      30
+    ]
+  }
+]

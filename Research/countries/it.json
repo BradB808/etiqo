@@ -1,0 +1,688 @@
+{
+  "id": "it",
+  "tagline": "Bella figura — show up well and the country opens",
+  "overview": "Italy runs on bella figura, the art of presenting yourself well, and on family, town and food as the real units of identity long before 'Italian' comes into it. Warmth arrives at volume, opinions turn up uninvited, and almost everything — lunch, coffee, August — has a schedule you are quietly expected to know. Get the timing and the small courtesies right and doors open remarkably fast.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 2,
+    "directness": 4,
+    "personalSpace": 2,
+    "hierarchy": 3,
+    "expressiveness": 5
+  },
+  "greeting": {
+    "native": "Buongiorno",
+    "roman": "Buongiorno",
+    "english": "Good morning / good day",
+    "note": "Shake hands and hold eye contact with anyone you don't know; with friends it's two air-kisses cheek to cheek, and you let them start the direction so you don't collide."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Italians greet rooms, not just people, and the greeting you choose says exactly how well you know someone. Getting it wrong is the fastest way to sound like you have just landed.",
+      "rules": [
+        {
+          "title": "Buongiorno before anything else",
+          "body": "Walking into a bar, a bakery, a lift, a doctor's waiting room or a small shop without saying buongiorno is genuinely rude, and you will feel the temperature drop. Say it to the room, then order. On the way out, arrivederci, or a warm buona giornata.",
+          "severity": "important",
+          "do": "Say buongiorno on entering and arrivederci on leaving every small space",
+          "dont": "Walk up to a counter and open with your order in English"
+        },
+        {
+          "title": "Ciao is for friends only",
+          "body": "Ciao is informal and belongs to people you already know, children, and anyone who has offered it to you first. With a stranger, a shopkeeper, an older person or a colleague, it is buongiorno until roughly mid-afternoon and buonasera after — Italians switch to buonasera surprisingly early, often from about four o'clock. Salve is the useful neutral option if you cannot tell.",
+          "severity": "important",
+          "do": "Use salve when you're unsure whether it's a ciao or a buongiorno situation",
+          "dont": "Greet a shopkeeper or someone's grandmother with ciao"
+        },
+        {
+          "title": "Let them lead the cheek kiss",
+          "body": "Between friends and family the greeting is two kisses, cheek touching cheek with a kissing sound in the air rather than lips on skin. The direction varies by region and by person, so hesitate a fraction and follow their lead instead of committing and colliding. Men kiss men in families and close friendships, more commonly in the south; with a new acquaintance a handshake is right.",
+          "severity": "good-to-know",
+          "do": "Pause half a beat and let the Italian choose which cheek comes first",
+          "dont": "Kiss a business contact you have just been introduced to"
+        },
+        {
+          "title": "Lei, and the title that comes with it",
+          "body": "Formal address uses Lei rather than tu, and it stays until the other person suggests giving each other the tu — 'diamoci del tu'. Titles do serious work here: anyone with a university degree is Dottore or Dottoressa, engineers are Ingegnere, lawyers Avvocato, teachers Professore. Signore and Signora with a surname is the safe default with anyone older or in any official setting.",
+          "severity": "important",
+          "do": "Start with Lei and Signore/Signora and wait to be offered the tu",
+          "dont": "Use tu with a hotel manager, a police officer or a client on day one"
+        },
+        {
+          "title": "Prego does all the work",
+          "body": "Prego means you're welcome, after you, go ahead, please sit, and can I help you, depending entirely on the situation. When someone thanks you, prego is the answer. When a barista says prego, they are asking what you want.",
+          "severity": "good-to-know",
+          "do": "Answer every grazie with prego and read it as 'go ahead' when offered",
+          "dont": "Stand there confused when a waiter says prego — it means you're up"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Italy has more unwritten food rules than almost anywhere, and most of them are about time and combination rather than manners. Break them and nobody will scold you — they will just quietly reclassify you as a tourist.",
+      "rules": [
+        {
+          "title": "The cappuccino curfew is real",
+          "body": "Milky coffee is a breakfast drink and stops around eleven in the morning; after a meal, Italians take a straight espresso, ordered simply as un caffè. The reasoning is digestive — hot milk on top of a full stomach is considered heavy. Nobody will refuse to make it, but ordering a cappuccino after dinner is the single most reliable tourist tell in the country.",
+          "severity": "good-to-know",
+          "do": "Order un caffè after lunch and dinner, and a cappuccino before eleven",
+          "dont": "Ask for a cappuccino to finish a nine o'clock dinner"
+        },
+        {
+          "title": "Nobody eats dinner at six",
+          "body": "Lunch runs roughly one to two-thirty and dinner from eight to about ten-thirty, later the further south you go — in Naples or Palermo, nine is normal. Kitchens genuinely close in between, and a restaurant with its lights on and menus in six languages at six-thirty is fishing for tourists. Fill the gap with an aperitivo from about seven, where a drink often comes with snacks or a buffet.",
+          "severity": "important",
+          "do": "Book dinner for 20:30 and use aperitivo hour to bridge the gap",
+          "dont": "Turn up hungry at 18:30 expecting a proper kitchen to be open"
+        },
+        {
+          "title": "Courses are a structure, not an order",
+          "body": "A full meal runs antipasto, primo (pasta, rice or soup), secondo (meat or fish) with a separate contorno of vegetables, then dolce, coffee and maybe an amaro. You are absolutely not obliged to order all of it — two courses is normal — but pasta is a course in its own right, not a side dish next to your steak. Bread arrives for mopping sauce at the end, the scarpetta, not for dipping in oil before the food comes.",
+          "severity": "good-to-know",
+          "do": "Order a primo and a secondo, or just one of them, and let it come in order",
+          "dont": "Ask for spaghetti as a side dish alongside your main course"
+        },
+        {
+          "title": "No cheese on the seafood",
+          "body": "Grated parmesan or pecorino on any fish or seafood pasta is a hard no across most of Italy — the dairy is held to bury the delicate flavour. The same instinct rules out cutting spaghetti with a knife, using a spoon to twirl it (that is a children's habit), and asking for chicken on pasta. Ask before you sprinkle anything and you will be fine.",
+          "severity": "important",
+          "do": "Twirl long pasta against the plate with the fork alone",
+          "dont": "Reach for the parmesan when spaghetti alle vongole arrives"
+        },
+        {
+          "title": "Coperto is not a tip",
+          "body": "Most restaurants add a coperto of one to three euros a head for bread and the table setting, and some add a servizio charge on top — neither is a tip, and neither is negotiable. Service is a salaried job here, so tipping is a bonus rather than a duty: rounding up, or leaving five euros after an excellent long meal, is generous. Ask for the bill with 'il conto, per favore' because it will never arrive unprompted, and splitting evenly, alla romana, is the norm.",
+          "severity": "important",
+          "do": "Round up or leave a few euros, and ask for il conto when you're ready",
+          "dont": "Add twenty per cent on top of a bill that already lists coperto and servizio"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Being fed in an Italian home is not a meal, it is an event with a running time. Bring something, eat everything, and clear your afternoon.",
+      "rules": [
+        {
+          "title": "Turn up with pastries or wine",
+          "body": "The standard gifts are a tray of pastries from a good pasticceria, tied with ribbon by the shop, or a decent bottle of wine — ideally not the cheapest supermarket one, and ideally not from your host's own region, which invites comparison. Chocolates or a plant are also safe. Offering to bring a dish is not done unless it has been specifically asked for, because the menu is the host's territory.",
+          "severity": "important",
+          "do": "Buy a ribbon-tied tray of paste from a pasticceria on the way",
+          "dont": "Offer to bring a salad or a dessert you made yourself, uninvited"
+        },
+        {
+          "title": "Never chrysanthemums",
+          "body": "Chrysanthemums are the flower Italians take to graves, especially around All Souls' Day on 2 November, so giving them to a living host reads as a death wish. Red roses are strictly romantic, and yellow ones have a whiff of jealousy about them. If in doubt, hand over wine and skip the florist.",
+          "severity": "important",
+          "do": "Choose mixed seasonal flowers, or a plant, over anything symbolic",
+          "dont": "Arrive with a bunch of chrysanthemums because they looked cheerful"
+        },
+        {
+          "title": "Refuse twice, then take a little",
+          "body": "There will be far more food than anyone can eat and you will be offered seconds, thirds and a piece of everything. A single flat no is heard as politeness rather than as an answer, so expect to decline two or three times before it registers, and take a small extra portion at least once to show the food landed. Announcing that you are on a diet at an Italian table is a genuine mood-killer.",
+          "severity": "good-to-know",
+          "do": "Take a small second helping of something and praise it by name",
+          "dont": "Say you're watching your weight while someone's nonna is serving"
+        },
+        {
+          "title": "Sunday lunch is a four-hour event",
+          "body": "Pranzo della domenica is the sacred family meal, usually starting around one and running until late afternoon through several courses, coffee and an amaro. Being invited to one is a real sign of acceptance, not a casual Sunday plan. Do not eat beforehand, do not book anything after, and do not stand up the moment the plates are cleared.",
+          "severity": "important",
+          "do": "Clear the whole afternoon and stay at the table long after the food ends",
+          "dont": "Leave straight after dessert because you have somewhere to be"
+        },
+        {
+          "title": "Wait for permesso at the door",
+          "body": "Say 'permesso?' as you cross the threshold of someone's home — it is the standard request to come in, and the answer is always avanti or prego. Shoes usually stay on in Italian homes, but glance at the floor and the family's feet, and if slippers appear, take the hint. Compliment the house, and expect a full tour whether you asked for one or not.",
+          "severity": "good-to-know",
+          "do": "Say permesso at the threshold and glance down before deciding on shoes",
+          "dont": "Kick your shoes off in the hallway before anyone suggests it"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Italian conversation is a contact sport played with hands and volume, and its intensity is a measure of interest rather than conflict. Standing back politely will simply mean you never get a turn.",
+      "rules": [
+        {
+          "title": "Interrupting is participating",
+          "body": "Italians talk over each other constantly, finishing sentences and cutting in mid-thought, and none of it is considered rude — it shows you are engaged. A conversation where everyone waits for a gap feels cold and stilted. Two people shouting in a café are, nine times out of ten, discussing where to park.",
+          "severity": "good-to-know",
+          "do": "Jump in with your point rather than waiting for a polite opening",
+          "dont": "Read raised voices as an argument that needs defusing"
+        },
+        {
+          "title": "Your hands are half the sentence",
+          "body": "Italian gesture is a genuine parallel language with hundreds of recognised signs, and it carries emphasis, irony and doubt that the words leave out. Keep your hands visible and expect to be watched as much as heard. You do not need to imitate it, but reading it will tell you when a yes is really a maybe.",
+          "severity": "good-to-know",
+          "do": "Watch people's hands — they'll tell you the mood before the words do",
+          "dont": "Sit on your hands and deliver a flat monotone in a lively conversation"
+        },
+        {
+          "title": "Personal questions are affection",
+          "body": "Within an hour you may be asked whether you are married, why not, what you earn, what you paid for your flat and whether you have eaten enough. This is interest, not intrusion, and vagueness is more offensive than a straight answer. Comments on your appearance, including your weight, are made openly and are meant kindly even when they do not land that way.",
+          "severity": "good-to-know",
+          "do": "Answer plainly and ask the same questions straight back",
+          "dont": "Freeze someone out for asking what your rent is"
+        },
+        {
+          "title": "Campanilismo: the town beats the nation",
+          "body": "Loyalty runs to the town, then the province, then the region, and only then to Italy — campanilismo, literally attachment to your own bell tower. There is no such thing as 'Italian food' to an Italian: there is Ligurian, Roman, Pugliese, and the version from their own village which is the correct one. North-south jokes are made constantly by Italians and are not yours to make.",
+          "severity": "important",
+          "do": "Ask what's local to this town specifically and let them tell you at length",
+          "dont": "Compare a Roman dish to how it's made in Naples, or repeat a southern joke"
+        },
+        {
+          "title": "'Ci sentiamo' is not a plan",
+          "body": "Warmth and commitment are different things, and Italian conversation is full of friendly filler that carries no obligation: 'ci sentiamo' (we'll be in touch), 'magari' (maybe, or if only), 'vediamo' (we'll see), 'boh' (no idea). Enthusiasm in the room does not mean the diary is booked. If you need something to happen, get a date and confirm it in writing.",
+          "severity": "important",
+          "do": "Pin down an actual date and send a message confirming it",
+          "dont": "Treat 'ci sentiamo' or a warm 'magari' as a firm agreement"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Italians dress for the people who will see them, which is everyone, and the standard is higher than you think even for buying bread. Two rules will actually get you turned away: churches and swimwear.",
+      "rules": [
+        {
+          "title": "Bella figura starts at the door",
+          "body": "Looking put together is a social courtesy rather than vanity, and Italians dress a clear notch above the equivalent occasion elsewhere. Sportswear belongs at sport, gym leggings belong at the gym, and cargo shorts and technical hiking gear in a city centre mark you out instantly. You are not expected to be fashionable, only tidy, well-fitting and deliberate.",
+          "severity": "important",
+          "do": "Pack clothes that fit well and iron easily, plus one smart pair of shoes",
+          "dont": "Wander a city centre in gym kit, a bumbag and hiking sandals"
+        },
+        {
+          "title": "Carry a scarf for churches",
+          "body": "Churches require shoulders and knees covered for everyone, and St Peter's, the Duomo in Milan and Florence's cathedral enforce it with staff at the door who will turn you away. A light scarf in your bag solves it for both sexes. Men remove hats inside; women are not required to cover their hair in Catholic churches.",
+          "severity": "essential",
+          "do": "Keep a light scarf in your bag to cover shoulders or knees at short notice",
+          "dont": "Queue an hour for St Peter's in a vest top and shorts"
+        },
+        {
+          "title": "Swimwear stays at the beach",
+          "body": "Walking into a coastal town's streets, shops or bars in a bikini or with a bare chest is not just frowned on — several resort towns have local ordinances with fines running into the hundreds of euros. Sorrento, the Cinque Terre villages and various Sicilian and Sardinian towns all enforce this in summer. Throw on a dress or a shirt the moment you leave the sand.",
+          "severity": "important",
+          "do": "Carry a cover-up and put it on before you leave the beach path",
+          "dont": "Walk into a bar for a granita in just your swimming trunks"
+        },
+        {
+          "title": "Italians dress by calendar, not weather",
+          "body": "There is a widely shared sense of what one wears in which month, and it follows the calendar rather than the thermometer. Puffer jackets and scarves appear in October regardless of a warm afternoon, and sandals before June draw looks. Nothing bad happens if you ignore it, but you will be visibly the only person in shorts.",
+          "severity": "good-to-know",
+          "do": "Take your cue from what people around you are wearing that week",
+          "dont": "Wear shorts in Milan in March and expect to blend in"
+        },
+        {
+          "title": "Your shoes give you away",
+          "body": "Footwear is the first thing Italians read, and worn white trainers, flip-flops in a city and heavy walking shoes with a smart outfit all register immediately. Good leather shoes or clean, minimal trainers cover almost every situation. It genuinely changes how you are spoken to in shops and restaurants.",
+          "severity": "good-to-know",
+          "do": "Bring clean, unbranded leather shoes or minimal white trainers",
+          "dont": "Wear beat-up hiking boots or flip-flops to dinner in a city"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Italian business is relationship-first and hierarchy-aware, and the paperwork behind it is heavier than anywhere else in Western Europe. The calendar has one enormous hole in it that catches out every newcomer.",
+      "rules": [
+        {
+          "title": "Business on time, dinner late",
+          "body": "For meetings, aim to be on time; five to ten minutes late is absorbed without comment, and much beyond that needs a call. Social invitations run the other way — arriving at a dinner party at the stated hour will catch your host in the shower, and fifteen to thirty minutes late is the actual expectation. Trains, ministries and northern offices are far tighter on time than a Neapolitan lunch.",
+          "severity": "important",
+          "do": "Arrive on the hour for work and fifteen to thirty minutes late for dinner",
+          "dont": "Ring a host's doorbell at exactly the time on the invitation"
+        },
+        {
+          "title": "The coffee comes before the contract",
+          "body": "Business here is done between people, not between companies, and the first meeting is largely about deciding whether you are someone worth dealing with. Expect coffee, family questions, football and a tour before anyone opens a folder, and do not steer it back to the agenda. The relationship is the deal's foundation, and it survives changes of job on both sides.",
+          "severity": "important",
+          "do": "Let the small talk run and answer the personal questions properly",
+          "dont": "Open with 'shall we get straight into the numbers?'"
+        },
+        {
+          "title": "Address the most senior person",
+          "body": "Italian firms, especially family-owned ones, are hierarchical, and the decision belongs to the person at the top even when the room debates loudly. Work out who that is, greet them first, and direct your key points to them while including the room. Use their title — Dottore, Ingegnere, Avvocato, Presidente — until told otherwise.",
+          "severity": "important",
+          "do": "Greet the most senior person first and use their professional title",
+          "dont": "Assume the loudest or most fluent English speaker is the decision-maker"
+        },
+        {
+          "title": "Do not schedule anything in August",
+          "body": "Italy substantially shuts for the second and third weeks of August around Ferragosto on the 15th, and in cities like Milan and Rome whole streets of shops, restaurants and offices close with a handwritten sign. Trying to close a deal, get a permit or reach a supplier in that window is futile. Plan around it, and expect a slow restart in the first week of September.",
+          "severity": "essential",
+          "do": "Book meetings before late July or after the first week of September",
+          "dont": "Fly in for a decisive meeting the week of Ferragosto"
+        },
+        {
+          "title": "WhatsApp is the office",
+          "body": "A great deal of Italian business runs through WhatsApp — scheduling, quick approvals, documents and long voice notes at unsociable hours. Email is slower and can sit unread for days, and phone calls are still preferred for anything sensitive. Separately, expect real bureaucracy: originals, stamps, and the marca da bollo revenue stamp on official documents.",
+          "severity": "good-to-know",
+          "do": "Swap WhatsApp numbers at the first meeting and follow up there",
+          "dont": "Rely on email alone and assume silence means the answer is no"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Most trouble visitors get into in Italy is administrative — a camera, an unstamped ticket, a set of steps you sat on. The fines arrive quietly, months later, usually through your car hire company.",
+      "rules": [
+        {
+          "title": "ZTL cameras will find you",
+          "body": "Almost every historic centre is a Zona a Traffico Limitato, marked by a white circle with a red border and a camera above it, and driving in without a permit triggers an automatic fine of roughly eighty to two hundred euros per entry. Satnavs happily route you straight through one, and hotels inside a ZTL must register your plate in advance. The fines reach you months later via the rental company, with an admin fee attached.",
+          "severity": "essential",
+          "do": "Park outside the centre and walk, or give your hotel your plate in advance",
+          "dont": "Follow the satnav through a white-and-red circle because a local car did"
+        },
+        {
+          "title": "Stamp the ticket or pay the fine",
+          "body": "Paper tickets for regional trains and many buses must be validated before you board, in the small green-and-white machines on the platform or by the bus door. An unvalidated ticket counts as no ticket, and inspectors issue on-the-spot fines of fifty euros and up with no interest in your explanation. High-speed tickets with a reserved seat and app tickets do not need stamping.",
+          "severity": "essential",
+          "do": "Stamp any paper regional ticket in the platform machine before boarding",
+          "dont": "Board a regional train with an unstamped ticket in your pocket"
+        },
+        {
+          "title": "Round up; don't tip twenty per cent",
+          "body": "Waiting staff are salaried and tipping is genuinely optional here, so the norm is leaving coins or rounding the bill up rather than calculating a percentage. Taxis get rounded to the next euro or two, hotel porters a euro or two a bag. Leaving a big American-style tip is not offensive, but it is conspicuous and often confusing.",
+          "severity": "good-to-know",
+          "do": "Leave a couple of euros in cash on the table for a good meal",
+          "dont": "Add a percentage line to the card machine and expect it to be understood"
+        },
+        {
+          "title": "Pay at the cassa, keep the scontrino",
+          "body": "In many bars you pay at the till first, then take your receipt to the counter and state your order — try to order first and you will be pointed back to the cassa. Standing at the bar costs a fraction of sitting at a table, where a waiter service price kicks in. Keep every scontrino until you have left the premises; the Guardia di Finanza can, in principle, ask a customer for it outside a shop.",
+          "severity": "important",
+          "do": "Pay at the cassa, put the receipt on the bar and say your order over it",
+          "dont": "Sit at an outside table in a piazza and expect the bar-counter price"
+        },
+        {
+          "title": "Don't sit down to eat on a monument",
+          "body": "Rome, Venice and Florence have all passed decoro urbano ordinances against sitting, lying or eating on monuments, church steps, bridges and fountain rims, and local police enforce them on tourists in particular. Sitting on the Spanish Steps draws a fine, more if you are eating; paddling in a Roman fountain can run to several hundred euros. Find a bench, a wall away from a monument, or a park.",
+          "severity": "essential",
+          "do": "Eat your panino on a bench or in a park, not on a monument's steps",
+          "dont": "Sit on the Spanish Steps with a gelato for the classic photograph"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Italy is culturally Catholic even where it is not devout, and it carries a twentieth century that is still argued about at family tables. A handful of subjects and one raised arm will change a room instantly.",
+      "rules": [
+        {
+          "title": "Churches are working buildings",
+          "body": "Most Italians identify as Catholic while practising very unevenly, but churches are still active places of worship, not exhibits, and mass will be happening while you look around. Keep your voice down, do not walk in front of the altar during a service, and do not photograph people praying. Flash photography is banned in many churches and photography is banned outright in the Sistine Chapel, where guards will shout at you.",
+          "severity": "important",
+          "do": "Lower your voice, sit at the back if a mass has started, and put the flash off",
+          "dont": "Photograph a funeral or a mass in progress as a slice-of-life shot"
+        },
+        {
+          "title": "Cannabis: fines, not freedom",
+          "body": "Possession of a small quantity for personal use is an administrative offence rather than a crime, punished by suspension of your driving licence and passport for up to a year rather than by prosecution. Selling, growing and carrying larger amounts are criminal and taken seriously. So-called cannabis light shops sell low-THC products under a contested legal framework — that framework does not cover recreational cannabis, and it does not cover you.",
+          "severity": "essential",
+          "do": "Assume any recreational cannabis is a licence-and-passport problem",
+          "dont": "Read the cannabis light shops as evidence that the drug is legal"
+        },
+        {
+          "title": "Mafia jokes have a body count",
+          "body": "Organised crime is a live subject in Sicily, Calabria, Campania and Puglia with a real death toll, and prosecutors and journalists still live under protection. Quoting The Godfather at a Sicilian, or joking that a favour must have been arranged, lands as a slur on a whole region. Ask about Falcone and Borsellino, or about the anti-mafia movement, and you will get a serious and generous conversation instead.",
+          "severity": "important",
+          "do": "Treat organised crime as history and politics, not as an accent joke",
+          "dont": "Do a Godfather impression or ask a southerner if they know anyone"
+        },
+        {
+          "title": "Fascist salutes are prosecutable",
+          "body": "Italy's post-war Scelba law criminalises attempts to revive the fascist party and glorification of fascism, and the Mancino law covers fascist gestures used to incite. Straight-arm salutes, Mussolini merchandise and 'jokes' about the regime have led to prosecutions and always to offence. Italy's own reckoning with 1922 to 1945 is genuinely contested, so listen rather than diagnose.",
+          "severity": "essential",
+          "do": "Leave Mussolini souvenirs on the stall and the arm at your side",
+          "dont": "Throw a Roman salute for a photograph anywhere in Italy"
+        },
+        {
+          "title": "LGBTQ+: unions, not marriage",
+          "body": "Same-sex relations are legal and civil unions have been available since 2016, but Italy has no same-sex marriage and no joint adoption rights, and stepchild adoption is granted case by case in the courts. Rome, Milan, Bologna and Turin have open scenes and Pride is well attended; small towns and much of the south are more conservative. Public affection between anyone is fairly restrained outside the big cities, and hate-crime protections remain narrower than in most of Western Europe.",
+          "severity": "important",
+          "do": "Expect big cities to be relaxed and smaller towns to be markedly less so",
+          "dont": "Assume a civil union carries the same legal rights as a marriage here"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a small bar in Rome for a coffee. What's the first thing you say?",
+      "options": [
+        "Nothing — you go straight to your order",
+        "Ciao, to whoever is behind the counter",
+        "Buongiorno to the room, then your order",
+        "Hey, with a wave"
+      ],
+      "answer": 2,
+      "explain": "Greeting the space before you ask for anything is close to compulsory in Italy. Ciao is too familiar for someone you have never met.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You're introduced to a woman in her sixties at a business lunch. How do you address her?",
+      "options": [
+        "Ciao, and her first name",
+        "Signora plus her surname, using Lei",
+        "Her first name, with tu",
+        "Madame plus her first name"
+      ],
+      "answer": 1,
+      "explain": "Lei plus Signora and the surname is the safe default, and switch to Dottoressa if she has a degree. Wait for her to propose the tu.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "It's three in the afternoon and you fancy a cappuccino after lunch. What happens?",
+      "options": [
+        "The bar will refuse to make it",
+        "You'll be charged a tourist surcharge after eleven",
+        "Nobody notices; Italians drink cappuccino all day",
+        "You'll be served, but locals take a straight espresso after a meal"
+      ],
+      "answer": 3,
+      "explain": "Milky coffee is a breakfast drink and is thought too heavy on a full stomach. You will get it, but it is the clearest tourist marker in Italy.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You order spaghetti alle vongole and it arrives. What do you not ask for?",
+      "options": [
+        "A glass of tap water",
+        "More bread for the sauce",
+        "Grated parmesan",
+        "A spoon to help twirl"
+      ],
+      "answer": 2,
+      "explain": "Cheese on seafood pasta is a hard no across most of Italy — the dairy is said to bury the fish. The spoon is merely childish; the cheese is heresy.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You're invited to Sunday lunch at an Italian family's home. What do you bring?",
+      "options": [
+        "A bunch of chrysanthemums from the market",
+        "A ribbon-tied tray of pastries from a pasticceria, or a good bottle of wine",
+        "A dish you cooked yourself to contribute to the table",
+        "Nothing — the host provides everything by definition"
+      ],
+      "answer": 1,
+      "explain": "Pastries or wine are the standard. Chrysanthemums are the flower Italians take to graves, so they read as a death wish rather than a bouquet.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "The nonna is serving you a third helping and you are genuinely full. What do you say?",
+      "options": [
+        "'No thank you, I'm watching my weight'",
+        "Push the plate away and cover it with your napkin",
+        "Take a small portion, name the dish and say you'll burst if you eat more",
+        "Leave the plate untouched so she can see you've stopped"
+      ],
+      "answer": 2,
+      "explain": "One refusal is heard as politeness, not an answer. Taking a token amount and praising it specifically closes the loop without insulting the cook.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Two Italians at the next table are shouting and gesturing wildly. What's happening?",
+      "options": [
+        "Probably a normal conversation — volume and hands are engagement, not anger",
+        "A fight is brewing; move tables",
+        "They're rehearsing for something",
+        "One of them has had far too much wine"
+      ],
+      "answer": 0,
+      "explain": "Italian conversation runs hot by design. Interrupting and raising your voice signal that you care about what is being discussed.",
+      "difficulty": 1,
+      "category": "communication"
+    },
+    {
+      "q": "An Italian contact calls your project 'interessante' and signs off with 'ci sentiamo'. What have you got?",
+      "options": [
+        "A firm commitment to follow up this week",
+        "A warm non-answer — nothing is actually agreed",
+        "A polite rejection",
+        "A request for a written proposal"
+      ],
+      "answer": 1,
+      "explain": "Warmth and commitment are separate things here. Ci sentiamo, magari and vediamo are friendly filler — get a date and confirm it in writing.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You reach St Peter's Basilica in July in shorts and a vest top. What happens?",
+      "options": [
+        "You're waved through; it's effectively a tourist site",
+        "You pay a small modesty surcharge at the door",
+        "You're handed a paper robe at the entrance",
+        "You're turned away for bare shoulders and knees"
+      ],
+      "answer": 3,
+      "explain": "Shoulders and knees must be covered and staff enforce it at the door. A light scarf in your bag saves the whole queue.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You walk from the beach into the centre of an Italian coastal town in your swimsuit. What's the risk?",
+      "options": [
+        "Nothing at all in summer",
+        "Disapproving looks and nothing more",
+        "Several towns have ordinances fining swimwear and bare chests in the streets",
+        "You'll be asked to walk in the road rather than the pavement"
+      ],
+      "answer": 2,
+      "explain": "Sorrento, the Cinque Terre and several Sicilian and Sardinian towns fine beachwear away from the beach, sometimes into the hundreds of euros.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your Italian client proposes a decisive meeting on 14 August. What do you say?",
+      "options": [
+        "Perfect — lock it in",
+        "Ask for seven in the morning to beat the heat",
+        "Move it to the Sunday instead",
+        "Suggest September — Italy shuts down around Ferragosto on 15 August"
+      ],
+      "answer": 3,
+      "explain": "The weeks around Ferragosto empty out offices, shops and whole city streets. Nothing decisive gets done, and the restart is slow in early September.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You're invited to dinner at an Italian friend's flat at 20:30. When do you knock?",
+      "options": [
+        "20:15, to be safely early",
+        "20:30 exactly",
+        "Around 20:45 — social invitations run late",
+        "22:00, once the family has eaten"
+      ],
+      "answer": 2,
+      "explain": "Business punctuality and social punctuality are different systems. Arriving on the dot for dinner tends to catch your host mid-preparation.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "Your satnav is routing you into the centre of Florence past a white sign with a red border and a camera. What is it?",
+      "options": [
+        "A ZTL camera — entering without a permit triggers an automatic fine",
+        "A pedestrian priority sign telling you to slow down",
+        "A residents' parking zone entrance",
+        "A one-way street marker"
+      ],
+      "answer": 0,
+      "explain": "Zona a Traffico Limitato cameras fine every unregistered entry, and the bill reaches you months later via the hire company with an admin fee on top.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You've bought a paper regional train ticket at Naples Centrale. What must you do before boarding?",
+      "options": [
+        "Show it to the platform guard",
+        "Nothing — it's valid from the moment of purchase",
+        "Stamp it in the green-and-white machine on the platform",
+        "Write today's date on it yourself"
+      ],
+      "answer": 2,
+      "explain": "An unvalidated paper ticket counts as no ticket and inspectors fine on the spot. Reserved high-speed and app tickets are the exception.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "You're on the Spanish Steps in Rome with a gelato and you want to sit down. What happens?",
+      "options": [
+        "Nothing — it's the classic Rome photograph",
+        "Sitting there is banned and police issue fines, higher if you're eating",
+        "You need to buy a ticket for the steps first",
+        "You can sit, but not on the top three steps"
+      ],
+      "answer": 1,
+      "explain": "Rome's decoro urbano rules ban sitting or eating on monuments, steps and fountain rims, and enforcement falls squarely on visitors.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "An Italian friend points out that the hotel has no room 17. Why?",
+      "options": [
+        "Seventeen is the unlucky number — XVII rearranges to VIXI, 'I have lived'",
+        "Thirteen is unlucky and 17 sits next to it in the old numbering",
+        "Room 17 is reserved for staff by law",
+        "It's a superstition about the number of apostles"
+      ],
+      "answer": 0,
+      "explain": "Italy's unlucky number is 17, not 13, because the Roman numeral XVII anagrams to VIXI — 'I have lived', which is to say, I am dead.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Buongiorno",
+      "roman": "Buongiorno",
+      "english": "Good morning / good day",
+      "context": "Say it entering any shop, bar or lift; buonasera from late afternoon"
+    },
+    {
+      "native": "Grazie",
+      "roman": "Grazie",
+      "english": "Thank you",
+      "context": "Grazie mille for something that genuinely helped you out"
+    },
+    {
+      "native": "Per favore",
+      "roman": "Per favore",
+      "english": "Please",
+      "context": "Tack it onto any order: 'un caffè, per favore'"
+    },
+    {
+      "native": "Scusi",
+      "roman": "Scusi",
+      "english": "Excuse me (formal)",
+      "context": "Getting attention or squeezing past; scusa with friends"
+    },
+    {
+      "native": "Mi dispiace",
+      "roman": "Mi dispiace",
+      "english": "I'm sorry",
+      "context": "A real apology or sympathy, not just squeezing past someone"
+    },
+    {
+      "native": "Arrivederci",
+      "roman": "Arrivederci",
+      "english": "Goodbye",
+      "context": "Say it leaving any shop or restaurant; ciao only with friends"
+    },
+    {
+      "native": "Prego",
+      "roman": "Prego",
+      "english": "You're welcome / go ahead",
+      "context": "The answer to grazie, and what a barista says to take your order"
+    },
+    {
+      "native": "Il conto, per favore",
+      "roman": "Il conto, per favore",
+      "english": "The bill, please",
+      "context": "It never comes unasked — Italians don't rush a table out"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Say buongiorno walking in and arrivederci walking out, everywhere",
+    "Carry a scarf: churches turn away bare shoulders and knees",
+    "Check the ZTL before you drive anywhere near a historic centre",
+    "Stamp paper regional train tickets in the green machine",
+    "Coffee standing at the bar costs a third of coffee at a table",
+    "Keep your scontrino until you're well clear of the shop",
+    "Ask 'chi e l'ultimo?' instead of hunting for the end of a queue",
+    "Book dinner for 20:30 — kitchens aren't open at 18:30"
+  ],
+  "taboos": [
+    {
+      "title": "Chrysanthemums as a gift",
+      "why": "They are the flower Italians take to graves, especially on 2 November. Handing them to a living host reads as a death wish, however pretty the bunch."
+    },
+    {
+      "title": "Parmesan on seafood pasta",
+      "why": "It is the fastest way to make a Roman or Neapolitan cook visibly wince. The dairy is held to smother the fish, and it is treated as a matter of principle."
+    },
+    {
+      "title": "Joking about the Mafia",
+      "why": "For Sicilians, Calabrians and Neapolitans this is a live subject with a real death toll and judges still under protection, not a film reference."
+    },
+    {
+      "title": "Eating or lounging on monuments",
+      "why": "Rome, Venice and Florence issue on-the-spot fines from around €100 to €500 for sitting, eating or paddling on steps, bridges and fountains."
+    },
+    {
+      "title": "Toasting with water or crossing arms",
+      "why": "Both are read as inviting bad luck at the table, and someone will physically stop your glass. Meet each person's eyes as you clink."
+    },
+    {
+      "title": "Fascist salutes and Mussolini souvenirs",
+      "why": "Italy's Scelba and Mancino laws criminalise glorifying fascism, prosecutions do happen, and the offence caused is deep and immediate."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Fingertips pinched together, hand bobbing up and down",
+      "meaning": "The mano a borsa — 'what are you saying?', 'what do you want?', or pure exasperation",
+      "warning": false
+    },
+    {
+      "gesture": "Index and little finger extended, the corna",
+      "meaning": "Pointed down it wards off bad luck; aimed at a man it calls him a cuckold and starts a fight",
+      "warning": true
+    },
+    {
+      "gesture": "Fingertips brushed forward from under the chin",
+      "meaning": "'I couldn't care less' or 'get lost' — dismissive and rude in most of Italy",
+      "warning": true
+    },
+    {
+      "gesture": "Index finger twisted into the cheek",
+      "meaning": "'Delicious' — the highest possible compliment to a cook, no words needed",
+      "warning": false
+    },
+    {
+      "gesture": "Counting on fingers starting with the thumb",
+      "meaning": "One is the thumb, two is thumb plus index — hold up two fingers your way and you may get three drinks",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Italy has around sixty UNESCO World Heritage sites, more than any other country on earth, and keeps adding to them.",
+    "The unlucky number here is 17, not 13, because the Roman numeral XVII rearranges into VIXI — 'I have lived', meaning I am now dead.",
+    "Italy was only unified in 1861, and millions still speak a regional language at home: Neapolitan, Sicilian, Venetian and Sardinian are separate tongues, not accents.",
+    "Two entirely independent countries sit inside Italy — Vatican City and San Marino — so you can cross an international border on foot in about ten minutes.",
+    "True Neapolitan pizza is governed by a written specification down to the dough and a 60 to 90 second bake in a wood oven at around 480°C.",
+    "The University of Bologna has been running since 1088, making it the oldest continuously operating university in the world."
+  ],
+  "tipping": {
+    "summary": "Tipping is a bonus, not a duty — round up, and remember coperto on the bill is not a tip",
+    "restaurant": "Round up, or leave €5 after a long, excellent meal.",
+    "taxi": "Round up to the next euro or two, no more.",
+    "hotel": "€1-2 a bag; €1-2 a night for housekeeping.",
+    "cafeBar": "Drop the €0.10-0.20 change in the dish at the bar."
+  },
+  "bestPhrase": "Buongiorno (good day) — say it walking into every bar, shop, lift and waiting room"
+}

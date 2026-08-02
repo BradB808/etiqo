@@ -1,0 +1,464 @@
+{
+  "id": "ad",
+  "tagline": "Speak Catalan, drive slowly, declare the whisky",
+  "overview": "Andorra is a Catalan-speaking mountain country wedged between France and Spain, run since 1278 by two co-princes who are both foreigners — the President of France and a Spanish bishop — and it is fiercely, quietly proud of not being a region of either neighbour. Daily life is Catalan in rhythm: late lunches, later dinners, long conversations at the table, and a social world small enough that everyone will know who you had dinner with. It is also a shopping and ski economy, which means a real customs post on the way out and a border queue on Sunday evenings.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 3,
+    "directness": 3,
+    "personalSpace": 3,
+    "hierarchy": 2,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "Bon dia",
+    "roman": "Bon dia",
+    "english": "Good day / Hello",
+    "note": "A handshake for a first meeting; two light cheek kisses socially, your right cheek meeting theirs first, and men shake hands with men unless they're close."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Andorra is the only country in the world with Catalan as its sole official language, and that fact does a lot of quiet identity work. Everyone also speaks Spanish, plenty speak French and Portuguese — but the greeting you choose says something.",
+      "rules": [
+        {
+          "title": "Bon dia goes further than hola",
+          "body": "'Bon dia' in the morning, 'bona tarda' from about two, 'bona nit' in the evening, 'adéu' on the way out. Spanish will be understood and answered everywhere, but opening in Catalan marks you as someone who noticed which country they're in, and it visibly changes the temperature in shops, hotels and mountain restaurants.",
+          "severity": "important",
+          "do": "Open every interaction with 'bon dia' or 'bona tarda' in Catalan",
+          "dont": "Don't default to Spanish just because you can — start in Catalan"
+        },
+        {
+          "title": "Two kisses socially, a handshake at work",
+          "body": "Introductions in a professional setting are a handshake with eye contact. Socially — and immediately, once someone counts as a friend of a friend — it becomes two cheek kisses, with your right cheek meeting theirs first. Men greet men with a handshake, or a handshake plus a shoulder clasp, and only kiss family and close friends.",
+          "severity": "good-to-know",
+          "do": "Shake hands at work; go with two cheek kisses in a social introduction",
+          "dont": "Don't lean in for kisses in a business meeting or a bank"
+        },
+        {
+          "title": "Ask which parish, not which country",
+          "body": "Andorra has seven parishes — Canillo, Encamp, Ordino, La Massana, Andorra la Vella, Sant Julià de Lòria and Escaldes-Engordany — and people identify with theirs the way others identify with a home town. Also worth knowing: only around half the population holds Andorran nationality, with big Spanish, Portuguese and French communities, so don't assume the person serving you is Andorran, or Spanish.",
+          "severity": "good-to-know",
+          "do": "Ask someone which parish they're from — it's the local small talk",
+          "dont": "Don't assume everyone you meet here is an Andorran national"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "The clock is Catalan and the food is Pyrenean: mountain stews, river trout, wild boar and cured pork, eaten late and slowly. The bargain of the day is the menú del dia at lunch.",
+      "rules": [
+        {
+          "title": "Lunch at two, dinner at nine",
+          "body": "Lunch runs roughly 13:30 to 15:30 and is the main meal, and dinner rarely starts before 21:00 — a restaurant that's busy at 19:30 is full of visitors. The exception is the ski resorts, where mountain restaurants serve from midday because the lifts close. Book Sunday lunch; it's a family institution and the good places fill up.",
+          "severity": "important",
+          "do": "Take the menú del dia at lunch and book dinner for 21:00 or later",
+          "dont": "Don't turn up hungry at 19:00 expecting a full dinner service"
+        },
+        {
+          "title": "Order the mountain food",
+          "body": "Trinxat — cabbage, potato and pork belly crushed together and fried — is the national comfort dish, alongside escudella stew, river trout with mountain ham, civet de senglar (wild boar), snails and coca for dessert. Andorra also makes a handful of very good high-altitude wines. Asking for paella in Ordino is like ordering fish and chips in Bavaria.",
+          "severity": "good-to-know",
+          "do": "Order trinxat, river trout or wild boar, and ask for an Andorran wine",
+          "dont": "Don't judge the country by the tourist-menu paella on the main avenue"
+        },
+        {
+          "title": "You assemble the pa amb tomàquet",
+          "body": "Bread arrives with halved tomatoes, olive oil and salt on the side, and you are expected to do the work: rub the cut tomato over the toast, drizzle, salt, eat. Nobody will explain this, and watching a visitor eat plain bread while the tomatoes sit there is a small local pleasure. The same goes for the table wine — you pour for others before yourself.",
+          "severity": "good-to-know",
+          "do": "Rub the cut tomato onto the bread yourself, then oil and salt it",
+          "dont": "Don't leave the tomatoes untouched and eat the bread dry"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Most socialising here happens in restaurants and cafés rather than at home, so a private invitation means considerably more than it would in a bigger country.",
+      "rules": [
+        {
+          "title": "A home invitation is a real step",
+          "body": "Andorrans meet friends out — for a coffee, a long lunch, a drink after the slopes — and homes are kept for family and close friends. If you're invited to someone's flat or borda, take it seriously, arrive ten or fifteen minutes after the stated time rather than early, and don't ask for a tour of the house.",
+          "severity": "important",
+          "do": "Arrive ten minutes late rather than early, and treat the invitation as an honour",
+          "dont": "Don't turn up bang on time, or ask to be shown around the house"
+        },
+        {
+          "title": "Bring cava or something from a pastisseria",
+          "body": "A bottle of cava or good wine, or a boxed dessert from a proper pastisseria, are the reliable gifts — Andorra takes its pastry seriously. Something regional from your own country works well too. Flowers are fine but skip chrysanthemums, which go on graves across Catholic Europe. Shoes stay on; there is no shoe-removal custom here.",
+          "severity": "important",
+          "do": "Bring cava, wine or a proper boxed dessert from a pastisseria",
+          "dont": "Don't bring chrysanthemums, and don't start taking your shoes off"
+        },
+        {
+          "title": "Stay for the sobretaula",
+          "body": "The sobretaula is the long stretch after the plates are cleared when everyone stays at the table with coffee, a digestif and the actual conversation. Leaving as soon as dessert is finished cuts the evening off at the knees. Clear an hour beyond the meal, and let the host be the one who stands up first.",
+          "severity": "good-to-know",
+          "do": "Stay at the table for coffee and conversation long after the food",
+          "dont": "Don't stand up to leave the moment the dessert plates go"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Andorrans are a shade more reserved than their Barcelona neighbours and considerably more discreet, for the simple reason that in a country of 80,000 people, the person you're complaining about is related to the person you're complaining to.",
+      "rules": [
+        {
+          "title": "Catalan is not a dialect of Spanish",
+          "body": "Catalan is a separate Romance language with its own literature and its own long political story, and describing it as a dialect or 'a version of Spanish' is the fastest way to cool a conversation here. Nobody expects you to speak it. Everybody notices if you dismiss it. A handful of words — bon dia, gràcies, si us plau, adéu — is plenty.",
+          "severity": "important",
+          "do": "Use a few Catalan words and treat the language as its own thing",
+          "dont": "Don't call Catalan a dialect, or assume Spanish is the 'real' language"
+        },
+        {
+          "title": "Reputation travels in a country this small",
+          "body": "With 80,000 residents across seven parishes, word gets round in hours. Criticising a hotel, a ski school or a business in a bar is likely to reach the owner by dinner, and grievances are handled quietly and directly rather than aired. Complain to the person concerned, calmly, and you'll usually get it sorted; complain loudly in public and you'll get nothing.",
+          "severity": "important",
+          "do": "Raise a problem quietly and directly with the person responsible",
+          "dont": "Don't badmouth a local business in public — it will get back to them"
+        },
+        {
+          "title": "Mountain understatement beats big talk",
+          "body": "Conversation is warm but not showy, and boasting about money lands particularly badly in a country that's tired of being described as a shopping trolley with a flag. Ask about skiing, hiking, the parish festival, the weather on the passes. Andorrans will talk about their mountains for as long as you'll listen.",
+          "severity": "good-to-know",
+          "do": "Ask about the mountains, the ski season or the parish festa major",
+          "dont": "Don't talk up what you spent, or how cheap you found everything"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Two wardrobes matter here: what works at 2,500 metres and what works on the Meritxell avenue in Andorra la Vella, which is a proper shopping boulevard rather than a resort strip.",
+      "rules": [
+        {
+          "title": "Ski gear on the piste, smart in town",
+          "body": "Andorrans dress well in town and the Spanish and French weekenders dress better. Clumping into a restaurant in Andorra la Vella or Escaldes in salopettes and ski boots marks you out; the locals changed before dinner. Smart-casual and clean shoes will get you anywhere, and there is no need for a tie.",
+          "severity": "good-to-know",
+          "do": "Change out of ski kit before dinner in town",
+          "dont": "Don't wear ski boots or salopettes into a city restaurant"
+        },
+        {
+          "title": "Dress for 1,000 metres, not Barcelona",
+          "body": "Andorra la Vella sits at 1,023 metres, the highest capital in Europe, and the roads over the passes climb past 2,400. Summer days can be hot and the evening will still drop sharply; snow on the high cols into June is not unusual. Bring layers, a windproof and real shoes even for a July shopping trip.",
+          "severity": "important",
+          "do": "Pack layers and a windproof even in midsummer",
+          "dont": "Don't plan a mountain day in shorts and trainers because it's warm below"
+        },
+        {
+          "title": "The Romanesque churches are often locked",
+          "body": "Andorra's real treasures are its little Romanesque churches — Santa Coloma with its round bell tower, Sant Joan de Caselles, Sant Miquel d'Engolasters — and most are kept locked, opening only for services or booked guided visits. Check times before driving up. Cover shoulders and knees, keep your voice down and don't use flash on the frescoes.",
+          "severity": "important",
+          "do": "Book a guided visit in advance and cover shoulders and knees",
+          "dont": "Don't drive up expecting an open church, or use flash inside one"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Andorra's economy runs on tourism, retail, banking and, increasingly, residents who work remotely. It is a small, relationship-driven market where a personal introduction is worth more than a pitch deck.",
+      "rules": [
+        {
+          "title": "Roughly punctual, sacredly long lunches",
+          "body": "Meetings start close to the stated time — Andorra is more punctual than Spain and less exacting than Switzerland — so aim to be on time and don't panic if your counterpart is five minutes behind. Lunch is genuinely long, many smaller shops and offices close from about 13:30 to 16:00, and nothing meaningful happens in that window.",
+          "severity": "important",
+          "do": "Arrive on time and schedule around a two-hour lunch closure",
+          "dont": "Don't book anything between 13:30 and 16:00 outside the main avenue"
+        },
+        {
+          "title": "An introduction beats a cold call",
+          "body": "In a country this small, everyone in a given sector knows everyone else, and a recommendation from a mutual contact opens doors that email will not. Residency, company formation and permits are almost always handled through a gestoria — a local administrative agent — and trying to navigate the paperwork yourself is a false economy.",
+          "severity": "important",
+          "do": "Get introduced by a mutual contact and hire a local gestoria for paperwork",
+          "dont": "Don't try to handle Andorran permits or company registration alone"
+        },
+        {
+          "title": "Catalan for paperwork, Spanish for talking",
+          "body": "Official documents, contracts and government forms are in Catalan, while meetings are commonly conducted in Spanish, and French near the Pas de la Casa border. Get anything legally binding translated properly rather than relying on a Spanish version. Business cards in Catalan and English are a small courtesy that gets noticed.",
+          "severity": "good-to-know",
+          "do": "Have binding documents translated from the Catalan original",
+          "dont": "Don't assume a Spanish translation is the legally operative text"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "The practical shape of an Andorran trip is set by three things: how you get in, how you drive once you're here, and what customs will ask you on the way out.",
+      "rules": [
+        {
+          "title": "No airport, no train, one road in",
+          "body": "Andorra has neither an airport nor a railway. You come by road from La Seu d'Urgell on the Spanish side or through the Envalira tunnel and Pas de la Casa on the French side, usually by coach from Barcelona or Toulouse airports. Sunday evenings and the end of school holidays produce genuine border queues, so leave a large buffer before any flight.",
+          "severity": "essential",
+          "do": "Book the airport coach ahead and allow hours of buffer before a flight",
+          "dont": "Don't schedule a tight connection out of Barcelona on a Sunday evening"
+        },
+        {
+          "title": "The customs post on the way out is real",
+          "body": "Cheap tobacco, alcohol, perfume and electronics are the reason a lot of people come, and the Spanish and French customs posts on the way out are staffed and thorough. Per adult you can take out roughly 300 cigarettes, and either 1.5 litres of spirits over 22%, 3 litres of lower-strength drinks or 5 litres of wine, plus 16 litres of beer. Going over means confiscation and a fine.",
+          "severity": "essential",
+          "do": "Check the current allowance before you shop and keep your receipts",
+          "dont": "Don't load the boot beyond the limit — cars do get pulled over and searched"
+        },
+        {
+          "title": "Nothing here goes above 90 km/h",
+          "body": "There are no motorways and the national maximum is 90 km/h, dropping to 50 in built-up areas, with fixed and mobile speed cameras throughout. Winter tyres or chains are legally required when the signs say so, and mountain weather makes that frequent. The drink-drive limit is 0.5 g/l and lower for newly qualified drivers, and parking in Andorra la Vella means an underground car park, not the street.",
+          "severity": "essential",
+          "do": "Fit winter tyres or carry chains, and park underground in the capital",
+          "dont": "Don't speed on the empty stretches — the cameras are everywhere"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Andorra survived seven centuries between two much larger neighbours by being nobody's province and taking nobody's side, and that instinct still shapes what is comfortable to discuss.",
+      "rules": [
+        {
+          "title": "It's a country, and it has two princes",
+          "body": "Andorra has been sovereign since the paréages of 1278, adopted a written constitution in 1993 and joined the United Nations the same year. Its head of state is shared between the President of France and the Bishop of Urgell in Spain, neither of whom is Andorran. Locals find the arrangement charming; they find visitors calling their country a Spanish province considerably less so.",
+          "severity": "important",
+          "do": "Treat Andorra as the sovereign state it is, and ask about the co-princes",
+          "dont": "Don't call it part of Spain, part of France, or 'basically a duty-free'"
+        },
+        {
+          "title": "Meritxell, Sant Jordi and the calendar",
+          "body": "The national day is 8 September, the feast of Our Lady of Meritxell, and the Catalan calendar shapes the rest — Sant Jordi on 23 April, when people exchange books and roses, the parish festes majors in summer, the caga tió at Christmas. Catholicism still has constitutional weight through the bishop co-prince: same-sex marriage has been legal since 2023, while abortion remains illegal and is a live domestic argument.",
+          "severity": "good-to-know",
+          "do": "Buy a book and a rose on 23 April like everyone else",
+          "dont": "Don't turn the abortion question into dinner-table provocation"
+        },
+        {
+          "title": "Andorra stays neutral, and so should you",
+          "body": "The country balances France against Spain, and its residents include large Spanish, Portuguese and French communities with very different politics — the Catalan independence question in particular splits opinion here and is handled with care. The tax question is similarly touchy: Andorra introduced income tax in 2015 and dismantled banking secrecy, and the 'tax haven' label is both outdated and irritating.",
+          "severity": "important",
+          "do": "Ask about the politics if you're curious, then listen more than you talk",
+          "dont": "Don't push loud opinions on Catalan independence or call it a tax haven"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a bakery in Ordino at nine in the morning. What do you say?",
+      "options": [
+        "Buenos días — Spanish works everywhere here",
+        "Bon dia, in Catalan",
+        "Bonjour, since the French co-prince is head of state",
+        "Nothing; you just point at what you want"
+      ],
+      "answer": 1,
+      "explain": "Catalan is Andorra's only official language and the identity marker that matters. Spanish will be answered politely; Catalan changes the temperature of the exchange.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You want dinner in Andorra la Vella on a Friday. What time do you book?",
+      "options": [
+        "18:30, before the rush",
+        "19:30, as you would at home",
+        "21:00 or later",
+        "23:00, when the locals come out"
+      ],
+      "answer": 2,
+      "explain": "The clock here is Catalan: lunch from about 13:30 and dinner from 21:00. A restaurant packed at 19:30 is full of visitors, not locals.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "Bread arrives at your table with halved tomatoes, olive oil and salt beside it. What now?",
+      "options": [
+        "Rub the cut tomato over the bread yourself, then oil and salt it",
+        "Wait — the waiter comes back to prepare it for you",
+        "Dip the bread in the oil and leave the tomatoes as a garnish",
+        "Eat the tomatoes as a starter and the bread with the main"
+      ],
+      "answer": 0,
+      "explain": "Pa amb tomàquet is assembled by the eater. Nobody will explain it, and the tomatoes sitting untouched is a quiet local tell that you're new here.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You've been invited to an Andorran couple's flat for dinner at eight. What do you do?",
+      "options": [
+        "Arrive at 19:50 with chrysanthemums and take your shoes off at the door",
+        "Arrive exactly at eight with a bottle of spirits from the duty-free",
+        "Arrive at 19:45 and offer to help in the kitchen",
+        "Arrive around 20:10 with cava or a boxed dessert, shoes on"
+      ],
+      "answer": 3,
+      "explain": "Ten minutes late is polite, cava or a proper pastisseria dessert is the standard gift, shoes stay on, and chrysanthemums are for graves.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Chatting to your ski instructor, you joke that Andorra is basically a tax haven with mountains. How does that land?",
+      "options": [
+        "Fine — Andorrans are the first to make that joke",
+        "Badly — it's outdated and locals are tired of it",
+        "Neutrally, unless you say it in Catalan",
+        "It's illegal to describe Andorra that way"
+      ],
+      "answer": 1,
+      "explain": "Andorra introduced income tax in 2015 and ended banking secrecy. The label sticks anyway, and hearing it from visitors wears thin quickly.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You've driven up to see the Romanesque church of Sant Joan de Caselles. What should you have done first?",
+      "options": [
+        "Booked a guided visit — most of these churches are kept locked",
+        "Nothing; they're open daily and free to wander into",
+        "Bought a national heritage pass at the border",
+        "Checked the mass times, since visits only happen during services"
+      ],
+      "answer": 0,
+      "explain": "Andorra's little Romanesque churches are its greatest treasures and most stay locked, opening only for services or pre-booked guided visits.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You need a document signed at a small office in Sant Julià de Lòria. When shouldn't you turn up?",
+      "options": [
+        "Before 09:00, when nothing has opened",
+        "On a Monday, the traditional closing day",
+        "Between 13:30 and 16:00, during the lunch closure",
+        "After 17:00, when everything shuts for the evening"
+      ],
+      "answer": 2,
+      "explain": "Smaller shops and offices close for a genuine two-hour-plus lunch. Nothing meaningful happens in that window, and pushing at it won't help.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You're flying into Barcelona and heading to Andorra. How do you get there?",
+      "options": [
+        "A short connecting flight to Andorra's national airport",
+        "The direct train from Barcelona Sants",
+        "A ferry up the Valira valley in summer only",
+        "By road — a coach or car, since there's no airport or railway"
+      ],
+      "answer": 3,
+      "explain": "Andorra has neither an airport nor a railway. Everyone arrives by road, and Sunday evening border queues can eat hours out of your day.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You've filled the boot with cheap spirits and cigarettes. What should you know before the border?",
+      "options": [
+        "Nothing is checked — Andorra has open borders with Spain and France",
+        "Per adult it's roughly 300 cigarettes and 1.5 litres of strong spirits",
+        "Limits apply only to commercial quantities over 50kg",
+        "You can declare the excess and pay a small duty at the post"
+      ],
+      "answer": 1,
+      "explain": "Andorra sits outside the EU, so the customs posts on both sides are staffed and thorough. Exceeding the allowance means confiscation and a fine.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "Who is Andorra's head of state?",
+      "options": [
+        "Two co-princes: the President of France and the Bishop of Urgell",
+        "An elected president, since the 1993 constitution",
+        "The King of Spain, in a shared arrangement with France",
+        "A Síndic General chosen by the seven parishes"
+      ],
+      "answer": 0,
+      "explain": "The co-principality has run since 1278, and neither head of state is Andorran. It's the constitutional quirk locals are proudest of.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Bon dia",
+      "roman": "Bon dia",
+      "english": "Good day / Hello",
+      "context": "Morning hello; 'bona tarda' from about two, 'bona nit' at night"
+    },
+    {
+      "native": "Gràcies",
+      "roman": "Gràcies",
+      "english": "Thank you",
+      "context": "'Moltes gràcies' when someone has genuinely helped you"
+    },
+    {
+      "native": "Si us plau",
+      "roman": "Si us plau",
+      "english": "Please",
+      "context": "Attach it to every order and request"
+    },
+    {
+      "native": "Perdoni",
+      "roman": "Perdoni",
+      "english": "Excuse me",
+      "context": "To squeeze past, interrupt politely or get a waiter's eye"
+    },
+    {
+      "native": "Ho sento",
+      "roman": "Ho sento",
+      "english": "I'm sorry",
+      "context": "A real apology, rather than a nudge past someone"
+    },
+    {
+      "native": "Adéu",
+      "roman": "Adéu",
+      "english": "Goodbye",
+      "context": "The standard goodbye; 'fins ara' if you'll be back shortly"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Open in Catalan — 'bon dia' costs nothing and is always noticed",
+    "Lunch from 13:30, dinner from 21:00; ski restaurants serve earlier",
+    "Check your tobacco and alcohol allowance before the border queue",
+    "Winter tyres or chains when signed; nothing goes above 90 km/h",
+    "Buy travel insurance — Andorra isn't in the EU and EHIC won't work",
+    "Change out of ski kit before dinner in Andorra la Vella"
+  ],
+  "taboos": [
+    {
+      "title": "Calling Andorra a tax haven",
+      "why": "It introduced income tax in 2015, dismantled banking secrecy and signed transparency agreements. The label persists anyway, and hearing it from visitors is genuinely wearing."
+    },
+    {
+      "title": "Treating it as a region of Spain",
+      "why": "Andorra has been sovereign since 1278 and has sat in the United Nations since 1993. Filing it under Spain or France erases the one thing the country is most proud of."
+    },
+    {
+      "title": "Calling Catalan a dialect",
+      "why": "It's a separate Romance language, the only official one here, and its status was hard-won across the border. Dismissing it will cool a warm conversation instantly."
+    },
+    {
+      "title": "Chancing the customs allowance",
+      "why": "The Spanish and French posts are staffed and cars do get pulled over and searched. Excess tobacco or spirits are confiscated and fined, which wipes out the saving you came for."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Two cheek kisses, right cheeks first",
+      "meaning": "The standard social greeting between women, and between women and men. Men shake hands with men unless they're family or close friends.",
+      "warning": false
+    },
+    {
+      "gesture": "Beckoning with the palm down, fingers scooping",
+      "meaning": "The correct 'come here'. The palm-up crooked finger used in northern Europe reads as summoning an animal.",
+      "warning": false
+    },
+    {
+      "gesture": "The forearm jerk (corte de mangas)",
+      "meaning": "One hand slapped into the crook of the opposite raised arm — the local equivalent of a middle finger, and seriously obscene. Learn to recognise it, never to use it.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Andorra is the only country on earth whose two heads of state are both foreigners — the President of France and a Spanish bishop, an arrangement running since 1278.",
+    "Andorra la Vella is Europe's highest capital at 1,023 metres, and the country has neither an airport nor a railway station.",
+    "Around 80,000 people live in Andorra and roughly eight million visit each year — about a hundred visitors for every resident.",
+    "The Romanesque Virgin of Meritxell, the national patron, was lost when her sanctuary burned in 1972; the statue honoured every 8 September is a faithful replica."
+  ],
+  "tipping": {
+    "summary": "Not expected and never added automatically — round up, or 5-10% for a meal you genuinely enjoyed",
+    "restaurant": "Round up, or 5-10% in cash for good service",
+    "taxi": "Round up to the nearest euro",
+    "hotel": "€1-2 a bag; a few euros for a ski guide or instructor",
+    "cafeBar": "Leave the coins from your coffee on the saucer"
+  },
+  "bestPhrase": "Bon dia (Good day) — two Catalan syllables that tell an Andorran you know exactly which country you're standing in"
+}

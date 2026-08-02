@@ -1,0 +1,688 @@
+{
+  "id": "gr",
+  "tagline": "Filoxenia: you'll be fed before you're asked why you came",
+  "overview": "Greece runs on filoxenía — literally love of the stranger — and it is not an abstract virtue: you will be fed, questioned, argued with and fed again. Life is loud, physical and late, with dinner at nine, family at the centre and the Orthodox calendar shaping the year. Take the hospitality seriously, learn ten words of Greek, and never, ever try to split the bill.",
+  "cultureProfile": {
+    "formality": 2,
+    "punctuality": 2,
+    "directness": 4,
+    "personalSpace": 2,
+    "hierarchy": 3,
+    "expressiveness": 5
+  },
+  "greeting": {
+    "native": "Γεια σας",
+    "roman": "Yia sas",
+    "english": "Hello (polite or to a group)",
+    "note": "A firm handshake with eye contact for strangers; two cheek kisses once you're friends, and a hand on the arm throughout."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Greek greetings are warm, physical and time-specific. Get the right word for the hour and use the polite form until you're told not to, and you'll be treated as a guest rather than a customer.",
+      "rules": [
+        {
+          "title": "Kalimera before noon, kalispera after",
+          "body": "'Kaliméra' (good morning) runs from dawn until roughly midday or early afternoon, then 'kalispéra' (good evening) takes over for the rest of the day. 'Kaliníchta' is only ever used when parting for the night, not on arrival. Get this one right and shopkeepers visibly warm up.",
+          "severity": "important",
+          "do": "Use kaliméra until about 12:00, then switch to kalispéra",
+          "dont": "Don't greet someone arriving in the evening with kaliníchta"
+        },
+        {
+          "title": "Yia sou or yia sas — mind the ending",
+          "body": "'Yia sou' is the informal singular hello and goodbye you use with friends and anyone your own age or younger; 'yia sas' is the polite and plural form for strangers, older people and any group. It doubles as both hello and goodbye. Greeks will forgive you instantly for getting it wrong, but the polite form costs nothing.",
+          "severity": "important",
+          "do": "Default to 'yia sas' with anyone you've just met or a whole table",
+          "dont": "Don't use 'yia sou' with an elderly stranger or a room of people"
+        },
+        {
+          "title": "Kýrie and kyría go with the first name",
+          "body": "Greeks pair the title with the given name rather than the surname — Kýrie Yiánni, Kyría María — which sounds odd translated but is both respectful and warm. Surnames are used in fully formal or official settings. First names alone arrive fast among people of similar age, and often before the end of the first coffee.",
+          "severity": "good-to-know",
+          "do": "Say 'Kyría María' to an older woman you've just been introduced to",
+          "dont": "Don't use a bare surname; it sounds like a schoolteacher taking a register"
+        },
+        {
+          "title": "Two kisses, but shake hands first",
+          "body": "A firm handshake with eye contact is right for a first meeting. Once you're friends it becomes two kisses, one on each cheek, and men often add a shoulder clasp or a solid pat on the back. Greeting the oldest person in the room first is quietly noticed and always appreciated.",
+          "severity": "good-to-know",
+          "do": "Shake hands on first meeting and greet the eldest person first",
+          "dont": "Don't lean in for kisses before the other person offers them"
+        },
+        {
+          "title": "Name days beat birthdays",
+          "body": "Most Greeks are named after a saint and celebrate that saint's feast day, often more than their birthday. The greeting is 'Chrónia pollá' — many years — which also covers birthdays, Christmas, Easter and national holidays. If a friend's name day comes around, the celebrant treats everyone else rather than being treated.",
+          "severity": "good-to-know",
+          "do": "Say 'Chrónia pollá' on a name day, a birthday or any holiday",
+          "dont": "Don't expect the name-day celebrant to let you buy the drinks"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "A Greek meal is one shared plate-covered table, eaten late, argued over cheerfully, and paid for by one person. Ordering your own individual main course is the fastest way to look like you're just passing through.",
+      "rules": [
+        {
+          "title": "Dinner starts at nine",
+          "body": "Lunch is the big meal, eaten around 14:00 to 16:00, and dinner rarely gets going before 21:00 — tavernas fill between 21:00 and 23:00 and stay noisy until late. A restaurant packed at 19:00 is a restaurant full of foreigners. Adjust with a late afternoon coffee or a plate of mezédes to bridge the gap.",
+          "severity": "important",
+          "do": "Book or turn up at 21:00 and expect to still be there at midnight",
+          "dont": "Don't judge a taverna by how empty it looks at seven in the evening"
+        },
+        {
+          "title": "Order for the table, not for yourself",
+          "body": "Food comes as mezédes and shared plates that land in the middle in whatever order the kitchen produces them, and everyone eats from all of it. Ordering one starter and one main just for you breaks the whole logic of the meal. Order fewer dishes than you think, then add more — that's how Greeks do it.",
+          "severity": "important",
+          "do": "Order a spread for the middle and let people pick across everything",
+          "dont": "Don't guard your own plate or order a separate main course each"
+        },
+        {
+          "title": "Never try to split the bill",
+          "body": "One person pays — usually whoever suggested the meal, the eldest, or whoever gets to the till fastest — and producing a calculator to work out shares can genuinely offend. The offer to pay, the kérasma, is about honour rather than money. The correct move is to fight briefly, lose gracefully, and firmly get the next one.",
+          "severity": "important",
+          "do": "Offer to pay, concede if refused, and insist on covering the next round",
+          "dont": "Don't itemise the bill or hand out everyone's share to the cent"
+        },
+        {
+          "title": "Yamas, and sip the ouzo",
+          "body": "Toast with 'yamás' — to our health — clinking glasses and meeting eyes. Ouzo, tsípouro and raki are drunk slowly alongside food and water, never knocked back as shots, and getting visibly drunk in a taverna is embarrassing rather than funny. Expect a free carafe of something and a plate of fruit at the end of a good meal.",
+          "severity": "important",
+          "do": "Sip spirits with food and water, and say 'yamás' before the first one",
+          "dont": "Don't down ouzo as a shot or order it without something to eat"
+        },
+        {
+          "title": "Go and look in the pots",
+          "body": "In traditional family tavernas and mageiriá it is entirely normal to walk into the kitchen, look into the pots and point at what you want — the menu may be out of date and the day's cooking is what matters. Ask 'ti échete símera?' (what do you have today?) and you'll usually be shown rather than told.",
+          "severity": "good-to-know",
+          "do": "Ask what's cooking today and go and look at the trays yourself",
+          "dont": "Don't order from a laminated photo menu with pictures in six languages"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Hospitality here is close to a moral obligation, and it is generous to the point of being hard to refuse. Your job as a guest is to arrive with something, accept what's offered, and never let anyone see you counting.",
+      "rules": [
+        {
+          "title": "Filoxenia means you will be fed",
+          "body": "Coffee, sweets, a plate of something, a drink — refusing outright reads as rejecting the person, not the food. Accept at least a little even if you've just eaten, and if you truly can't, refuse warmly and specifically ('I'd love to, but I've just come from lunch') rather than with a flat no.",
+          "severity": "important",
+          "do": "Accept something small even after a big meal — a coffee always works",
+          "dont": "Don't wave away everything offered; it reads as rejecting the host"
+        },
+        {
+          "title": "Never arrive empty-handed",
+          "body": "A box of sweets from a zacharoplasteío is the classic offering — baklava, kataïfi, or a syrupy cake — along with wine, a good bottle of tsípouro, or flowers. Something from your own country is very welcome. If children live in the house, a small gift for them counts as a gift for the household.",
+          "severity": "important",
+          "do": "Pick up a box of pastries from a proper sweet shop on the way",
+          "dont": "Don't turn up to a Greek home with nothing, even for coffee"
+        },
+        {
+          "title": "Expect to be pressed, then accept",
+          "body": "Greek hosts insist, repeatedly, and a first polite refusal is usually read as manners rather than a real answer. Expect your plate to be refilled without consultation and your glass topped up before it empties. Leaving a little food is fine; scraping the plate clean invites another serving.",
+          "severity": "good-to-know",
+          "do": "Say yes on the second or third offer rather than holding out",
+          "dont": "Don't clear your plate completely unless you want it filled again"
+        },
+        {
+          "title": "Don't praise the baby too hard",
+          "body": "The máti, the evil eye, is taken half-seriously by a lot of people and entirely seriously by some. Heavy praise — especially of babies, health or good fortune — is thought to attract it, which is why you'll hear a soft 'ftou ftou ftou' spitting sound afterwards, or see blue eye charms pinned to prams. Add 'na sas zísei' when admiring a child.",
+          "severity": "good-to-know",
+          "do": "Compliment lightly, and say 'na sas zísei' (may they live for you)",
+          "dont": "Don't pile superlatives onto someone's baby, health or good luck"
+        },
+        {
+          "title": "Shoes usually come off inside",
+          "body": "Many Greek homes, especially newer apartments with tiled or wooden floors, expect shoes off at the door and will have slippers waiting. It isn't universal — some houses don't bother — so glance at the hallway and ask if there's nothing to go on. Nobody will be offended by the question.",
+          "severity": "good-to-know",
+          "do": "Look for shoes by the door and ask at the threshold if unsure",
+          "dont": "Don't stride through a tiled Greek apartment in wet outdoor shoes"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Greek conversation is loud, fast, overlapping and physical, and outsiders routinely mistake enthusiasm for anger. Interruption is participation, and questions you'd consider intrusive at home are simply interest.",
+      "rules": [
+        {
+          "title": "Loud and overlapping isn't a fight",
+          "body": "Volume rises with engagement, people talk over each other, and hands do half the work — a conversation about parking can sound like the opening of a feud. Waiting for a clean gap to speak means never speaking. Jump in, raise your voice a little, and nobody will think you rude.",
+          "severity": "important",
+          "do": "Join in mid-flow and match the energy rather than waiting your turn",
+          "dont": "Don't assume a loud exchange between Greeks means they're angry"
+        },
+        {
+          "title": "'Ne' means yes, and the chin means no",
+          "body": "'Ne' (ναι) means yes, which trips up every visitor on day one, and 'óchi' means no. The everyday no isn't spoken at all: it's a single upward tilt of the head, often with raised eyebrows and a small tut. A downward nod means yes. Miss this and you'll walk away thinking you got an answer you didn't.",
+          "severity": "important",
+          "do": "Watch for the upward chin jerk — that's a no, however friendly it looks",
+          "dont": "Don't hear 'ne' as 'nay' and assume you've been refused"
+        },
+        {
+          "title": "Personal questions arrive early",
+          "body": "Age, marital status, children, what you do, what you pay in rent — these turn up within the first ten minutes and are meant warmly rather than as an interrogation. Deflecting with humour is completely acceptable, and asking the same questions back is the expected next move.",
+          "severity": "good-to-know",
+          "do": "Answer loosely or joke your way past it, then ask the same in return",
+          "dont": "Don't treat a question about your family as an invasion of privacy"
+        },
+        {
+          "title": "Stand closer than feels natural",
+          "body": "Conversational distance is short, and a hand on the arm or shoulder during a story is normal between friends and even between new acquaintances. Backing away to reclaim your bubble is read as coldness. Same-sex friends walking arm in arm is unremarkable and carries no other meaning.",
+          "severity": "good-to-know",
+          "do": "Hold your ground when someone steps in close — it means warmth",
+          "dont": "Don't retreat or stiffen when someone touches your arm mid-sentence"
+        },
+        {
+          "title": "Politics is a contact sport",
+          "body": "Greeks discuss politics openly, passionately and at volume, and the decade of austerity after 2010 left strong opinions about the EU, the IMF and Germany in particular. Opinions will be pushed at you; you're allowed to have your own. Listen properly before offering a verdict on the crisis.",
+          "severity": "important",
+          "do": "Ask how the crisis years actually affected someone's family",
+          "dont": "Don't lecture Greeks about their own economy or debt history"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Greeks dress with more care than the heat suggests, and religious sites apply rules with no flexibility whatsoever. The line between beach and town is sharper than most visitors expect.",
+      "rules": [
+        {
+          "title": "Monasteries have hard rules",
+          "body": "Orthodox monasteries — Meteora, Patmos, the mountain monasteries of Crete — require covered shoulders for everyone, long trousers for men, and a skirt below the knee for women, which many sites lend at the gate. There is no negotiating at the door. Mount Athos goes further: men only, with an advance permit and a strict daily quota.",
+          "severity": "essential",
+          "do": "Carry a long scarf or wrap; Meteora lends skirts but they run out",
+          "dont": "Don't arrive at a monastery in shorts and assume you'll be waved through"
+        },
+        {
+          "title": "Beachwear stays at the beach",
+          "body": "Walking through a town, a supermarket or a taverna in a bikini or bare-chested is rude and, in some island municipalities, actually fined. Greeks change or throw something on the moment they leave the sand. Evenings out are dressier than the daytime suggests, particularly in Athens, Thessaloniki and Mykonos.",
+          "severity": "important",
+          "do": "Throw on a shirt or a dress the moment you leave the beach",
+          "dont": "Don't walk into a shop or a taverna in swimwear or shirtless"
+        },
+        {
+          "title": "No heels at ancient sites",
+          "body": "Stiletto and other sharp heels have been banned at Greek archaeological sites since 2009 because they damage the stone, and the Acropolis marble is polished glass-slick after 2,500 years of footfall. Wear trainers or proper walking sandals with grip, and take a hat and water — there is almost no shade up there.",
+          "severity": "important",
+          "do": "Wear grippy flat shoes, a hat and sunscreen for the Acropolis climb",
+          "dont": "Don't wear sharp heels to an archaeological site — they're prohibited"
+        },
+        {
+          "title": "Topless yes, nude only where marked",
+          "body": "Topless sunbathing is legal and unremarkable on most beaches, though less universal than it was a generation ago. Full nudity is restricted to designated or genuinely secluded nudist beaches, and stripping off on a family beach can bring a public indecency complaint. Watch what the people already there are doing.",
+          "severity": "good-to-know",
+          "do": "Follow the beach you're on — topless is fine on most, nude is not",
+          "dont": "Don't sunbathe nude on a mainstream family beach or near a chapel"
+        },
+        {
+          "title": "Black is the colour of mourning",
+          "body": "In villages and among older generations, widows wear black — sometimes for the rest of their lives — and mourning dress is worn for extended periods after a death. Wearing black casually in Athens is completely normal, but at a funeral or a memorial service dress dark, modest and covered.",
+          "severity": "good-to-know",
+          "do": "Dress in dark, covered clothing for any funeral or memorial service",
+          "dont": "Don't turn up to a village memorial in bright colours or bare arms"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Greek business runs on personal trust, family firms and a bureaucracy that rewards patience and the right contact. The coffee before the meeting is not a delay to the meeting.",
+      "rules": [
+        {
+          "title": "Coffee comes before the contract",
+          "body": "The first meeting is often mostly personal — family, where you're from, what you think of Greece — and that isn't small talk to be got through, it's the actual work of establishing whether you can be trusted. Deals move on relationships here, and the person who rushes to the agenda looks like someone who won't be around long.",
+          "severity": "important",
+          "do": "Take the coffee, answer the personal questions, and let business surface",
+          "dont": "Don't open a first meeting by putting a contract on the table"
+        },
+        {
+          "title": "Meetings start late; you shouldn't",
+          "body": "Time is elastic socially, and a meeting scheduled for 10:00 may genuinely begin at 10:20 — 'sto perípou', roughly, covers a lot. Arrive on time anyway: northern-European punctuality is respected in Athens and Thessaloniki business circles, and being late yourself is not the same as being kept waiting.",
+          "severity": "important",
+          "do": "Be punctual yourself and build slack into the rest of your day",
+          "dont": "Don't show visible irritation when a meeting starts twenty minutes late"
+        },
+        {
+          "title": "The owner decides, in the room",
+          "body": "Greece runs on small and family-owned businesses, and the person whose name is on the door makes the call — often on the spot, without a committee. Identify that person early and address them directly. Going around or over them, or negotiating hard with a junior who can't decide, wastes everyone's week.",
+          "severity": "important",
+          "do": "Find out who actually owns the business and deal with them directly",
+          "dont": "Don't assume the person with the best English is the decision maker"
+        },
+        {
+          "title": "The afternoon and August shutdown",
+          "body": "Many towns still keep split shifts: shops open in the morning, close for the mesiméri rest through the early afternoon, then reopen from around 17:30 to 21:00. The quiet hours are legally protected in residential areas — no drilling or loud music. August, and especially the week around the 15th, empties Athens almost completely.",
+          "severity": "important",
+          "do": "Do business in the morning, and avoid scheduling anything in mid-August",
+          "dont": "Don't phone an office or a home at 15:30 expecting a warm reception"
+        },
+        {
+          "title": "Bureaucracy rewards patience",
+          "body": "Public administration still runs on stamps, signatures and paper originals, though the gov.gr digital system has genuinely improved things. Losing your temper at a counter guarantees the slowest possible outcome; politeness, patience and someone who knows the person behind the desk are the actual tools.",
+          "severity": "good-to-know",
+          "do": "Bring every document, plus photocopies, and stay unfailingly polite",
+          "dont": "Don't raise your voice at an official — it slows everything down"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Greek public life is easy-going about most things and unexpectedly firm about a few: plumbing, receipts, ruins and the wind. All four will affect your trip.",
+      "rules": [
+        {
+          "title": "Paper goes in the bin, not the toilet",
+          "body": "Greek waste pipes are narrow and older buildings block instantly, so used toilet paper goes into the small covered bin beside the toilet. This applies in most homes, tavernas, hotels and on the islands — a few new-build hotels are the exception and will tell you so. Ignoring it produces a genuinely bad afternoon for your host.",
+          "severity": "essential",
+          "do": "Put paper in the lidded bin provided next to the toilet",
+          "dont": "Don't flush toilet paper unless a sign explicitly says you can"
+        },
+        {
+          "title": "Carry cash and take the receipt",
+          "body": "Cards are widely accepted now and legally required to be, but small tavernas, kiosks and island bakeries still prefer cash, and rural ATMs run dry in August. Businesses are obliged to issue an apódeixi, a receipt — take it, because the tax inspectorate does spot-check customers on their way out of restaurants.",
+          "severity": "good-to-know",
+          "do": "Keep cash for kiosks and small tavernas, and pocket the receipt",
+          "dont": "Don't leave a restaurant without the printed receipt you were given"
+        },
+        {
+          "title": "Traffic is assertive and fast",
+          "body": "Greece has one of the higher road-death rates in the EU. Scooters overtake on both sides, pedestrian crossings are treated as suggestions, and on national roads slower cars pull onto the hard shoulder so others can overtake down the middle. Helmets are legally required on scooters and often ignored — wear one anyway.",
+          "severity": "important",
+          "do": "Look both ways twice at crossings and wear a helmet on any scooter",
+          "dont": "Don't step onto a zebra crossing assuming traffic will actually stop"
+        },
+        {
+          "title": "Ferries answer to the wind",
+          "body": "When the meltémi blows hard in July and August, the port authority simply bans sailings and whole island routes stop, sometimes for two days. Nothing you can say at the ticket desk changes it. Always leave a buffer day between your last island and your flight home, and book the bigger ferries in rough weather.",
+          "severity": "important",
+          "do": "Leave a spare day before your flight and check the port authority daily",
+          "dont": "Don't plan an island-hop that connects to a flight the same evening"
+        },
+        {
+          "title": "Don't climb the ruins or fly a drone",
+          "body": "Sitting or climbing on ancient stonework brings fines and occasionally arrest, and guards at the Acropolis and Delphi enforce it constantly. Drones are heavily restricted over archaeological sites and need permits. Photographing military bases, radar installations and border areas is a serious offence — people have been detained for it.",
+          "severity": "essential",
+          "do": "Keep to the marked paths and put the drone away near any ancient site",
+          "dont": "Don't photograph military installations, airfields or border posts"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Orthodoxy shapes the Greek year even for people who never attend a service, and the twentieth century left borders and populations that are still argued about. Both reward listening.",
+      "rules": [
+        {
+          "title": "Orthodoxy runs the calendar",
+          "body": "Easter, not Christmas, is the year's centre: Holy Week empties the cities, the Friday procession fills the streets, and at midnight on Holy Saturday the whole country lights candles and says 'Christós Anésti'. Greek Easter often falls on a different Sunday from the Western one. Fasting periods are widely observed, and menus change accordingly.",
+          "severity": "important",
+          "do": "Check the Orthodox Easter date before booking — the country moves",
+          "dont": "Don't photograph or talk through a service; step outside instead"
+        },
+        {
+          "title": "Turkey, Cyprus and 1922 run deep",
+          "body": "The 1922 expulsion from Asia Minor, the 1974 division of Cyprus and continuing Aegean disputes are living history, and many families descend from refugees. Individual Greeks and Turks get on perfectly well; the politics is separate. Small things carry weight too, which is why coffee here is ellinikós kafés, Greek coffee, and never Turkish.",
+          "severity": "important",
+          "do": "Ask where someone's family came from — many will say Smyrna or Pontus",
+          "dont": "Don't order 'Turkish coffee' or breeze in with opinions on Cyprus"
+        },
+        {
+          "title": "Macedonia is a loaded word",
+          "body": "Macedonia is a large region of northern Greece with Thessaloniki at its centre, and the naming dispute with its northern neighbour — formally settled by the 2018 Prespa Agreement — still stirs strong feeling, as does anything implying Alexander the Great wasn't Greek. Use 'North Macedonia' for the country, and expect the topic to generate heat.",
+          "severity": "important",
+          "do": "Say North Macedonia for the country and Macedonia for the Greek region",
+          "dont": "Don't argue the naming question or Alexander's nationality with locals"
+        },
+        {
+          "title": "Cannabis remains a criminal matter",
+          "body": "Medical cannabis is legal and cultivation is licensed, but recreational possession and use are still criminal offences in Greece. Small personal quantities are treated more leniently than they once were, yet arrest, a night in custody and a court date remain real outcomes, and penalties for supply are severe. There is no tolerated grey area.",
+          "severity": "essential",
+          "do": "Leave it alone entirely, including on the party islands",
+          "dont": "Don't assume a relaxed island atmosphere means relaxed drug policing"
+        },
+        {
+          "title": "Same-sex marriage since 2024",
+          "body": "Greece legalised same-sex civil marriage and adoption in February 2024, becoming the first Orthodox-majority country to do so, over the public objection of the Church. Athens, Thessaloniki, Mykonos and Lesvos have visible, relaxed queer scenes. Villages and older generations are markedly more conservative, and public affection draws attention there.",
+          "severity": "important",
+          "do": "Expect legal equality and an easy time in the cities and on Mykonos",
+          "dont": "Don't assume a mountain village feels the same as central Athens"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "It's 6pm and you walk into a taverna in Athens. What's the right greeting?",
+      "options": [
+        "Kalispéra",
+        "Kaliméra",
+        "Kaliníchta",
+        "Chrónia pollá"
+      ],
+      "answer": 0,
+      "explain": "Kaliméra runs until around midday, then kalispéra takes over. Kaliníchta is only for parting at the end of the night.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You're introduced to María, the taverna owner, who's a generation older than you. What do you call her?",
+      "options": [
+        "María, straight away",
+        "Kyría María",
+        "Her surname alone, with no title",
+        "Despoinís María"
+      ],
+      "answer": 1,
+      "explain": "Greeks attach the title to the first name — Kyría María, Kýrie Yiánni. It sounds odd in English but is both respectful and warm.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "Your Greek friends are booking dinner. What time will the taverna actually fill up?",
+      "options": [
+        "17:00",
+        "19:30",
+        "21:00 or later",
+        "18:30"
+      ],
+      "answer": 2,
+      "explain": "Greeks eat late; tavernas fill from nine and run past midnight. A restaurant busy at seven is a restaurant full of visitors.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "The bill lands after a long dinner with new Greek friends. What do you do?",
+      "options": [
+        "Work out your share to the cent",
+        "Ask the waiter to split it four ways",
+        "Offer to pay, concede if refused, and insist on the next one",
+        "Slip cash under your plate as you leave"
+      ],
+      "answer": 2,
+      "explain": "One person pays the whole table, and splitting can genuinely offend. The way to reciprocate is to take the next meal, not a quarter of this one.",
+      "difficulty": 3,
+      "category": "dining"
+    },
+    {
+      "q": "You've been invited to a Greek home for the first time. What do you take?",
+      "options": [
+        "Nothing — the invitation is the gift",
+        "Cash tucked into a card",
+        "A dish you cooked yourself",
+        "A box of sweets from a zacharoplasteío"
+      ],
+      "answer": 3,
+      "explain": "Pastries from a proper sweet shop are the classic offering, along with wine or something from your own country. Never arrive with empty hands.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You call a Greek friend's newborn beautiful and she makes a soft spitting sound. Why?",
+      "options": [
+        "She disagrees with you",
+        "She's warding off the evil eye after the compliment",
+        "It's a regional greeting used with babies",
+        "She wants you to hold the baby"
+      ],
+      "answer": 1,
+      "explain": "'Ftou ftou ftou' deflects the máti, the evil eye, which heavy praise is thought to attract. It's a blessing, not a rebuke.",
+      "difficulty": 3,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You ask a shopkeeper if he has your size. He jerks his chin upward with a small tut. What does that mean?",
+      "options": [
+        "Yes",
+        "Maybe",
+        "Come here",
+        "No"
+      ],
+      "answer": 3,
+      "explain": "The upward head tilt is the everyday Greek no. A downward nod is yes — and 'ne', which sounds like 'nay', also means yes.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "Two Greeks at the next table are talking loudly over each other at full volume. What's happening?",
+      "options": [
+        "An argument about to turn physical",
+        "A negotiation over a price",
+        "A normal, engaged conversation",
+        "One of them is hard of hearing"
+      ],
+      "answer": 2,
+      "explain": "Volume and interruption signal engagement rather than anger. Waiting for a polite gap in a Greek conversation means never speaking.",
+      "difficulty": 1,
+      "category": "communication"
+    },
+    {
+      "q": "You arrive at the monasteries of Meteora wearing shorts. What happens?",
+      "options": [
+        "Nothing — it's an outdoor site",
+        "You're lent a wrap to cover your knees",
+        "You're fined at the gate",
+        "Only women are affected by the rule"
+      ],
+      "answer": 1,
+      "explain": "Monasteries require covered shoulders, long trousers for men and a below-knee skirt for women. Meteora lends wraps, but they run out in peak season.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Why can't you wear stiletto heels at the Acropolis?",
+      "options": [
+        "The marble is slippery and dangerous",
+        "It's a religious restriction",
+        "There's no rule, only advice",
+        "Sharp heels damage ancient stone and are banned at these sites"
+      ],
+      "answer": 3,
+      "explain": "Greece banned sharp heels at archaeological sites in 2009 to protect the stone. The polished marble is also genuinely treacherous.",
+      "difficulty": 3,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your first meeting with a Greek supplier opens with forty minutes of coffee and family talk. What do you do?",
+      "options": [
+        "Join in — the relationship is the business",
+        "Politely steer back to the agenda",
+        "Ask to reschedule a proper working session",
+        "Start presenting while they talk"
+      ],
+      "answer": 0,
+      "explain": "Trust is built personally before anything commercial happens. Rushing the coffee signals that you won't be around long.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You need an answer from a Greek office at 15:30 in mid-August. What's realistic?",
+      "options": [
+        "Straight through to the decision maker",
+        "A quick reply on WhatsApp",
+        "Very little — it's the afternoon break, in the emptiest month",
+        "A same-day meeting if you push hard"
+      ],
+      "answer": 2,
+      "explain": "The mesiméri break closes many places in the early afternoon, and mid-August, around the 15th, empties Athens almost entirely.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "There's a small lidded bin beside the toilet in your Greek guesthouse. What's it for?",
+      "options": [
+        "Sanitary items only",
+        "Recycling",
+        "Used toilet paper — the pipes are narrow",
+        "Cleaning cloths"
+      ],
+      "answer": 2,
+      "explain": "Greek waste pipes block easily, so paper goes in the bin unless a sign specifically says otherwise. Hosts really will notice.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "Your ferry to Naxos is cancelled the day before your flight home. What's the most likely cause?",
+      "options": [
+        "Strike action",
+        "The meltémi wind is above the safe limit",
+        "A fuel shortage",
+        "Overbooking"
+      ],
+      "answer": 1,
+      "explain": "The port authority bans sailings when the summer meltémi blows hard, sometimes for days. Always leave a buffer day before flying home.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "You order a 'Turkish coffee' in a kafeneío in Thessaloniki. What happens?",
+      "options": [
+        "It arrives with no comment",
+        "Nobody understands what you mean",
+        "You're asked to leave",
+        "You're gently corrected — here it's ellinikós kafés"
+      ],
+      "answer": 3,
+      "explain": "The same coffee is called Greek coffee here, and the naming carries real history from 1922 and Cyprus. The correction is usually good-humoured.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "What's the legal status of same-sex marriage in Greece?",
+      "options": [
+        "Not recognised in any form",
+        "Civil partnerships only",
+        "Legal since 2024 — the first Orthodox-majority country to do it",
+        "Legal only for foreign couples"
+      ],
+      "answer": 2,
+      "explain": "Greece legalised same-sex civil marriage and adoption in February 2024. Attitudes are relaxed in the cities and more conservative in villages.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Γεια σας",
+      "roman": "Yia sas",
+      "english": "Hello (polite)",
+      "context": "Polite hello and goodbye for strangers, elders or a whole group"
+    },
+    {
+      "native": "Καλημέρα",
+      "roman": "Kaliméra",
+      "english": "Good morning",
+      "context": "Used from dawn until about midday, with everyone you pass"
+    },
+    {
+      "native": "Ευχαριστώ",
+      "roman": "Efcharistó",
+      "english": "Thank you",
+      "context": "Say it constantly; 'efcharistó polý' for a bigger thank you"
+    },
+    {
+      "native": "Παρακαλώ",
+      "roman": "Parakaló",
+      "english": "Please / You're welcome",
+      "context": "Doubles as please, you're welcome and 'go ahead'"
+    },
+    {
+      "native": "Συγγνώμη",
+      "roman": "Signómi",
+      "english": "Excuse me / Sorry",
+      "context": "To squeeze past, get attention, or apologise lightly"
+    },
+    {
+      "native": "Με συγχωρείτε",
+      "roman": "Me sinchoríte",
+      "english": "Forgive me / I'm sorry",
+      "context": "A fuller apology, or to interrupt someone politely"
+    },
+    {
+      "native": "Αντίο",
+      "roman": "Andío",
+      "english": "Goodbye",
+      "context": "Formal farewell; 'yia sas' works for both hello and goodbye"
+    },
+    {
+      "native": "Το λογαριασμό, παρακαλώ",
+      "roman": "To logariasmó, parakaló",
+      "english": "The bill, please",
+      "context": "Catch the waiter's eye — nobody will ever rush you out"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Dinner at 21:00 — anywhere full at 19:00 is full of tourists",
+    "Paper goes in the bin beside the toilet, never down the pan",
+    "Cover shoulders and knees for churches and monasteries",
+    "Never split a bill; take turns paying for the whole thing instead",
+    "Say 'yia sas' to the room when you walk into a kafeneío",
+    "Indoor smoking is banned; the terrace is where everyone lights up",
+    "Book Acropolis tickets ahead — entry is timed and capped in summer",
+    "Leave a buffer day before your flight; ferries cancel for wind"
+  ],
+  "taboos": [
+    {
+      "title": "The moutza — palm thrust at someone",
+      "why": "An open palm pushed towards a person's face is the classic Greek insult. Even holding up five fingers to say 'five' can be read that way if the palm faces out."
+    },
+    {
+      "title": "Insisting on splitting the bill",
+      "why": "Paying for the table is a matter of honour, not arithmetic. Itemising the bill can genuinely wound the person who invited you."
+    },
+    {
+      "title": "Ordering 'Turkish coffee'",
+      "why": "Here it's ellinikós kafés, Greek coffee. The naming carries the weight of 1922 and Cyprus, and the correction will be immediate if good-natured."
+    },
+    {
+      "title": "Casual opinions on Macedonia",
+      "why": "The name covers a large Greek region and a neighbouring country, and the dispute still runs hot. Confident outsider verdicts land badly in Thessaloniki especially."
+    },
+    {
+      "title": "Photographing military installations",
+      "why": "Bases, radar sites, airfields and border areas are off-limits, and visitors including plane-spotters have been arrested and held for photographing them."
+    },
+    {
+      "title": "Climbing on ancient stonework",
+      "why": "Sitting or clambering on ruins for a photograph brings fines and occasional arrest, and site guards at the Acropolis and Delphi watch for exactly this."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "The moutza (open palm pushed forward)",
+      "meaning": "A serious insult, roughly 'here, take this'. Hail a taxi or say 'five' with your palm turned inward, not out.",
+      "warning": true
+    },
+    {
+      "gesture": "Head tilted up with a small tut",
+      "meaning": "'No'. A single upward jerk of the chin, sometimes just raised eyebrows. A downward nod means yes.",
+      "warning": false
+    },
+    {
+      "gesture": "'Ftou ftou ftou' — three mock spits",
+      "meaning": "Warding off the evil eye after a compliment or good news. It's protective and affectionate, not disgusted.",
+      "warning": false
+    },
+    {
+      "gesture": "The 'OK' ring sign",
+      "meaning": "Traditionally vulgar in Greece, though younger people read it the international way. A thumbs-up is the safer choice.",
+      "warning": true
+    },
+    {
+      "gesture": "Beckoning palm-down with a scoop",
+      "meaning": "The polite 'come here'. The palm-up curled finger used in North America reads as summoning an animal.",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Easter outranks Christmas here: at midnight on Holy Saturday the whole country lights candles, sets off fireworks and says 'Christós Anésti'.",
+    "Greece has around 6,000 islands and islets, but only about 200 of them are inhabited.",
+    "Name days matter more than birthdays — every Yiánnis in the country celebrates on 7 January, and the celebrant buys the drinks.",
+    "Greek has been written continuously for roughly 3,400 years, the longest documented history of any Indo-European language.",
+    "28 October is Ochi Day, a national holiday celebrating a single word — 'no' — said to Mussolini's ultimatum in 1940.",
+    "The monastic republic of Mount Athos still runs on Byzantine time and the Julian calendar, and has admitted no women for over a thousand years."
+  ],
+  "tipping": {
+    "summary": "Round up or leave 5-10% in cash; service is usually not included in the total",
+    "restaurant": "Leave 5-10% in cash on the table as you go",
+    "taxi": "Round up to the nearest euro",
+    "hotel": "€1-2 per bag; €1-2 a night for housekeeping",
+    "cafeBar": "Leave the small change from your coffee or drink"
+  },
+  "bestPhrase": "Ευχαριστώ πολύ / Efcharistó polý (thank you very much) — the phrase that turns a transaction into a welcome"
+}

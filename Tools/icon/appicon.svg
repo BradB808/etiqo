@@ -1,0 +1,56 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1024" y2="1024">
+      <stop offset="0" stop-color="#9B85FF"/>
+      <stop offset="0.42" stop-color="#6448F5"/>
+      <stop offset="1" stop-color="#2E1F8F"/>
+    </linearGradient>
+    <radialGradient id="sheen" gradientUnits="userSpaceOnUse" cx="266" cy="184" r="768">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="amber" gradientUnits="userSpaceOnUse" x1="120" y1="120" x2="904" y2="904">
+      <stop offset="0" stop-color="#FFD873"/>
+      <stop offset="1" stop-color="#FF9A2E"/>
+    </linearGradient>
+    <linearGradient id="globeFill" gradientUnits="userSpaceOnUse" x1="280" y1="226" x2="760" y2="798">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E4DEFF"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M0 0h1024v1024H0Z" fill="url(#bg)"/>
+  <path d="M0 0h1024v1024H0Z" fill="url(#sheen)"/>
+
+  <!-- orbiting stamp ring -->
+  <g transform="rotate(-24 512 512)">
+    <ellipse cx="512" cy="512" rx="392" ry="392"
+             fill="none" stroke="url(#amber)" stroke-width="26"
+             stroke-linecap="round" stroke-dasharray="46 40" opacity="0.92"/>
+  </g>
+
+  <!-- globe body -->
+  <circle cx="512" cy="512" r="286" fill="url(#globeFill)"/>
+
+  <!-- meridians and latitudes, clipped to the globe -->
+  <clipPath id="globeClip"><circle cx="512" cy="512" r="286"/></clipPath>
+  <g clip-path="url(#globeClip)" fill="none" stroke="#6448F5" stroke-width="26" stroke-linecap="round" opacity="0.9">
+    <ellipse cx="512" cy="512" rx="120" ry="286"/>
+    <path d="M226 428 H798"/>
+    <path d="M226 596 H798"/>
+    <path d="M512 226 V798"/>
+  </g>
+
+  <!-- landmass accent so it reads as a world, not a wireframe -->
+  <g clip-path="url(#globeClip)" fill="#6448F5" opacity="0.16">
+    <path d="M300 380 q90 -46 168 -6 q60 30 30 82 q-36 62 -128 44 q-96 -18 -70 -120 Z"/>
+    <path d="M560 560 q104 -34 150 26 q40 56 -22 106 q-78 62 -140 -6 q-46 -50 12 -126 Z"/>
+  </g>
+
+  <!-- location pin: the "you are here" mark -->
+  <g transform="translate(700 268) scale(1.02)">
+    <path d="M0 0 C46 0 84 38 84 84 C84 140 12 196 0 196 C-12 196 -84 140 -84 84 C-84 38 -46 0 0 0 Z"
+          fill="url(#amber)" stroke="#2E1F8F" stroke-width="18" stroke-linejoin="round"/>
+    <circle cx="0" cy="84" r="30" fill="#2E1F8F"/>
+  </g>
+</svg>

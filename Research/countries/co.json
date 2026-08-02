@@ -1,0 +1,688 @@
+{
+  "id": "co",
+  "tagline": "Warmth first — greet properly before you ask for anything",
+  "overview": "Colombia runs on warmth: greetings, titles and courtesy are the entry ticket to every interaction, and skipping them is the fastest way to be handled like a stranger. Underneath that politeness sits real indirectness, where a soft yes usually means no, and a country that changes character completely between cold, formal Bogota, fashion-conscious Medellin and the loud Caribbean coast. Everyone here knows the country's reputation and is thoroughly tired of it, so lead with coffee, birds, music and cities rather than the other thing.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 2,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "Buenos días",
+    "roman": "Buenos días",
+    "english": "Good morning",
+    "note": "Women greet with one light kiss on the right cheek; men shake hands firmly, adding a shoulder clasp once they know you."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Colombians greet properly, individually and out loud. The greeting isn't a formality here — leaving it out is the offence.",
+      "rules": [
+        {
+          "title": "Greet the room before you say anything else",
+          "body": "Walk into a shop, a lift, a doctor's waiting room or a small office and say 'Buenos días' or 'Buenas tardes' to everyone present. In small towns and along the Caribbean coast people greet strangers on the street too. Launching straight into your question reads as cold, and you will feel the temperature drop.",
+          "severity": "essential",
+          "do": "Say 'Buenas' out loud when you enter a shop, lift or waiting room",
+          "dont": "Don't open with your question — greet first, then ask for what you need"
+        },
+        {
+          "title": "Usted is the default, not tú",
+          "body": "Colombians use 'usted' far more widely than most Spanish speakers — with colleagues, close friends, children, even the dog, especially in Bogotá and the Andean interior. 'Tú' is normal on the Caribbean coast and among younger bogotanos, and 'vos' is the everyday form in Medellín and Cali. Start with usted and follow whatever your companion switches to.",
+          "severity": "important",
+          "do": "Use 'usted' with everyone until they clearly switch to 'tú' or 'vos'",
+          "dont": "Don't assume 'tú' sounds friendlier — inland it can land as presumptuous"
+        },
+        {
+          "title": "One kiss, right cheek, and only with women",
+          "body": "Women greet women and men with a single light cheek-touch on the right side; men shake hands with each other. Two kisses is a European habit that makes you look like you are overdoing it. In a first business meeting a handshake is safe for everyone, so offer your hand and let the other person upgrade it.",
+          "severity": "important",
+          "do": "Offer your hand first and let her lean in for the cheek if she wants to",
+          "dont": "Don't go in for a second kiss — one cheek is the Colombian count"
+        },
+        {
+          "title": "Doctor, ingeniero, don and doña",
+          "body": "Professional titles are used constantly: 'doctor' or 'doctora' is a courtesy for anyone with a degree, a suit or authority — not only physicians — and 'ingeniero', 'arquitecto' and 'abogado' work the same way. For older people, 'don' or 'doña' plus their first name is the warmest form of respect. Get the title right and you are immediately read as someone who knows how things work.",
+          "severity": "good-to-know",
+          "do": "Call an older neighbour 'don Jorge' or 'doña Marta' rather than by name alone",
+          "dont": "Don't first-name a senior person you have just met in a professional setting"
+        },
+        {
+          "title": "Budget fifteen minutes for the goodbye",
+          "body": "Announcing that you are leaving starts the farewell rather than ending the evening — you will be talked at for another quarter of an hour, then hug or kiss everyone again on the way to the door. Slipping out unnoticed suggests something is wrong. 'Que le vaya bien' and 'que esté muy bien' are the standard warm sign-offs.",
+          "severity": "good-to-know",
+          "do": "Start saying goodbye well before you actually want to be out the door",
+          "dont": "Don't leave a party without a round of goodbyes — it worries people"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Lunch anchors the Colombian day and coffee punctuates everything else. Meals are social, unhurried and generous by default.",
+      "rules": [
+        {
+          "title": "Lunch is the real meal, between 12 and 2",
+          "body": "The 'menú del día' or 'corrientazo' — soup, then a plate of rice, beans, plantain, salad and meat or fish, plus a fresh fruit juice — is what most of the country eats at midday, and it costs very little. Dinner is lighter and later, usually 7 to 9pm. Skip lunch to keep working and people will genuinely worry about you.",
+          "severity": "good-to-know",
+          "do": "Order the menú del día at a neighbourhood restaurant for the best value meal",
+          "dont": "Don't expect a big dinner spread — the country front-loads its eating"
+        },
+        {
+          "title": "Say 'buen provecho', keep hands on the table",
+          "body": "You wish your own table 'buen provecho' before starting, and Colombians say it to complete strangers as they pass a table or leave a restaurant — answer with 'gracias, igualmente'. Keep both wrists resting on the table rather than a hand in your lap, and use knife and fork for almost everything. Arepas, empanadas and fried snacks are the hand-food exceptions.",
+          "severity": "important",
+          "do": "Say 'provecho' to the tables you pass on your way out of a restaurant",
+          "dont": "Don't eat chicken or pizza with your hands unless everyone else does"
+        },
+        {
+          "title": "A tinto is coffee, not wine",
+          "body": "'Tinto' means a small cup of black coffee, poured from thermoses by street vendors, offered in every office and refused by nobody. It usually arrives already sweetened, so say 'sin azúcar' if you don't want that. Ordering 'un tinto' at a bar expecting a glass of red is the classic first-week mistake.",
+          "severity": "good-to-know",
+          "do": "Accept the tinto you're offered in an office — it's the handshake of hospitality",
+          "dont": "Don't ask for 'un tinto' expecting a glass of red wine to arrive"
+        },
+        {
+          "title": "Aguardiente arrives as a bottle for the table",
+          "body": "Anise-flavoured aguardiente is bought by the half or full bottle with a stack of tiny plastic cups; whoever holds the bottle pours for everyone and the table drinks the shot together. Say 'salud' and make eye contact. Not drinking is perfectly fine — say you're not drinking tonight — but refusing to take the cup at all reads as refusing the group.",
+          "severity": "important",
+          "do": "Take the cup, say 'salud', and sip it if you don't want the full shot",
+          "dont": "Don't pour only for yourself — the bottle serves the whole table"
+        },
+        {
+          "title": "Whoever invites, pays",
+          "body": "'Yo invito' is a commitment rather than a suggestion, so if a Colombian invited you out, let them pay and return the favour next time instead of fighting over the bill. Among friends splitting is normal and gets called 'hacer una vaca', literally making a cow, where everyone throws cash into the middle. When the bill lands the server will ask out loud whether you want the tip included.",
+          "severity": "important",
+          "do": "Reciprocate with the next meal rather than splitting the bill on the spot",
+          "dont": "Don't insist on paying your share when someone has said 'yo invito'"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Colombian hospitality is warm and slightly relentless: you will be offered food, coffee and the best seat, and the polite move is to accept.",
+      "rules": [
+        {
+          "title": "Bring something, however small",
+          "body": "A bottle of wine or aguardiente, a cake from a good panadería, or flowers for the host all land well. Skip lilies and heavy white arrangements, which read as funeral flowers. If you're staying with a family, something from your own country is remembered far longer than something expensive bought locally.",
+          "severity": "important",
+          "do": "Bring a bakery cake or a bottle of wine when invited to someone's home",
+          "dont": "Don't turn up empty-handed to a family lunch, even a casual one"
+        },
+        {
+          "title": "Shoes stay on indoors",
+          "body": "Unlike much of Asia and northern Europe, Colombian homes have no shoes-off rule, and padding around in socks looks like you have made yourself a little too comfortable. If you spot a rack of shoes by the door, follow suit, but the default is to keep them on. Guests are also not expected to work in the kitchen — you will be waved back to your seat.",
+          "severity": "good-to-know",
+          "do": "Keep your shoes on unless you see everyone else's lined up by the door",
+          "dont": "Don't kick off your shoes at the door and wander around in socks"
+        },
+        {
+          "title": "Refusing food takes three rounds",
+          "body": "'¿Le provoca algo?' is asked as a matter of course, and 'no, gracias' is heard as politeness rather than an answer, so you will be asked again. If you genuinely can't eat, accept a tinto or a glass of juice so the host has something to give you. Turning down everything makes people feel they have failed as hosts.",
+          "severity": "important",
+          "do": "Accept at least a coffee or a juice even if you can't manage a plate of food",
+          "dont": "Don't say 'no, gracias' once and expect that to be the end of it"
+        },
+        {
+          "title": "Compliment the house, not the possessions",
+          "body": "'Está en su casa' is meant literally, and hosts will show you around with pride. Praise the cooking, the view or the family photos rather than admiring a single object closely, because a warm host may well try to give it to you. Compliments about the children are always welcome and always land.",
+          "severity": "good-to-know",
+          "do": "Praise the food and the family — it's the currency of a Colombian visit",
+          "dont": "Don't admire an object too hard unless you're prepared to be handed it"
+        },
+        {
+          "title": "A party at eight means arriving at nine",
+          "body": "For a house party or a birthday, turning up on the dot means catching your host in the shower; thirty to sixty minutes late is the polite window. Business meetings, medical appointments and anything with a ticket are the opposite — go on time for those. If you're unsure, ask whether it's 'hora colombiana o hora inglesa' and people will laugh and tell you straight.",
+          "severity": "important",
+          "do": "Arrive 30 to 60 minutes after the stated time for a house party or birthday",
+          "dont": "Don't apply the late rule to business meetings, flights or doctors"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Colombians are famously courteous, and courtesy shapes the words: refusals arrive dressed up, endearments are everywhere, and teasing is a form of affection.",
+      "rules": [
+        {
+          "title": "'Yes' often means 'I don't want to say no'",
+          "body": "A flat no feels rude here, so refusal comes wrapped: 'lo voy a mirar', 'yo le aviso', 'está difícil', 'más adelante'. If someone promises to call and never does, that was the answer. Ask again in a different way, or ask what would need to happen for it to work, rather than treating a soft yes as a commitment.",
+          "severity": "essential",
+          "do": "Treat 'yo le aviso' and 'está difícil' as a polite no and plan around it",
+          "dont": "Don't push for a hard yes or no — it corners people and gets you nowhere"
+        },
+        {
+          "title": "'Regálame' is how you ask for anything",
+          "body": "Colombians request things using the verb for giving a gift: '¿me regala un tinto?', '¿me regala su nombre?'. It isn't begging, it's the standard polite form, and using it makes you sound instantly local. The reply from any shopkeeper or waiter is 'a la orden', which covers hello, how can I help, and you're welcome all at once.",
+          "severity": "important",
+          "do": "Ask with '¿me regala...?' and answer thanks with 'con mucho gusto'",
+          "dont": "Don't take 'regálame' literally and think you're being offered a freebie"
+        },
+        {
+          "title": "Mi amor from a stranger isn't flirting",
+          "body": "Cashiers, drivers and market vendors will call you 'mi amor', 'mija', 'papito', 'reina' or, especially in Bogotá and Boyacá, 'sumercé', which descends from a colonial 'your mercy'. It's warmth and social lubricant, not a pass. Expect people to stand close and touch your forearm while talking; stepping back reads as coldness.",
+          "severity": "good-to-know",
+          "do": "Let people stand close and touch your arm — it's how warmth is signalled",
+          "dont": "Don't read 'mi amor' from a shopkeeper as a personal advance"
+        },
+        {
+          "title": "Being teased means you're in",
+          "body": "'Mamar gallo' — roughly, winding people up — is close to a national sport, and jokes about your accent, your football team or your inability to dance signal that you have been accepted. Take it lightly and hand some back. Colombian humour is quick and punning, and it is rarely at anyone's real expense.",
+          "severity": "good-to-know",
+          "do": "Laugh along and return the joke — it's how affection gets expressed here",
+          "dont": "Don't take teasing about your Spanish or your dancing as an insult"
+        },
+        {
+          "title": "Let Colombians criticise Colombia",
+          "body": "Locals roast their own politics, traffic and regions ruthlessly, and paisas, rolos, costeños and caleños tease each other endlessly — but a visitor joining in lands very differently. Regional identity is strong and specific, so learn the differences instead of generalising, and keep your own complaints about the country to yourself for a while.",
+          "severity": "important",
+          "do": "Ask people which region they're from — it matters more than you think",
+          "dont": "Don't pile on when a Colombian complains about their own country"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Presentation is treated as a form of respect, and the climate changes completely with altitude — Bogotá and Cartagena need entirely different suitcases.",
+      "rules": [
+        {
+          "title": "Turn up 'bien presentado'",
+          "body": "Clean, pressed, put-together clothing reads as respect for whoever you are meeting, and Colombians dress up for ordinary things: dinner, a flight, a doctor's appointment. Hiking gear, scuffed trainers and crumpled shorts in a city restaurant mark you as a tourist faster than your accent does. Hair, nails and shoes all get noticed.",
+          "severity": "important",
+          "do": "Pack one smart outfit and keep your shoes clean — both get noticed",
+          "dont": "Don't wear zip-off trekking trousers to a city dinner or a meeting"
+        },
+        {
+          "title": "Bogotá is 2,600m and cold, not tropical",
+          "body": "The capital hovers around 14°C all year with sharp afternoon rain, Medellín sits at a genuine spring-like 22°C, and Cartagena is 32°C and humid. Travellers pack for 'South America' and then shiver through Bogotá. Layers and a light waterproof work everywhere in the Andes, and the traditional wool ruana is sold on every corner for a reason.",
+          "severity": "important",
+          "do": "Pack layers and a rain jacket for the Andes and light cotton for the coast",
+          "dont": "Don't assume Colombia is hot — Bogotá is jacket weather every single day"
+        },
+        {
+          "title": "Swimwear stays at the water",
+          "body": "On Caribbean beaches almost anything goes, but in Cartagena's walled city, central Santa Marta or any inland town, shirtless men and bikini tops in the street draw frowns and occasionally fines. Topless sunbathing is not a Colombian norm anywhere. Throw on a shirt, dress or sarong the moment you leave the sand.",
+          "severity": "important",
+          "do": "Cover up with a shirt or sarong before walking into town from the beach",
+          "dont": "Don't wander Cartagena's old city shirtless or in just a bikini top"
+        },
+        {
+          "title": "Cover shoulders and knees in churches",
+          "body": "Colombian churches are working places of worship rather than monuments, and the big ones — the Salt Cathedral at Zipaquirá, Las Lajas, Cartagena's cathedral — expect covered shoulders and knees, with hats off for men. During Semana Santa processions in Popayán or Mompox, dress soberly and stand aside instead of stepping into the route for a photo.",
+          "severity": "important",
+          "do": "Carry a light scarf or shirt to cover up when you step into a church",
+          "dont": "Don't walk into Mass in a vest and shorts, even in hot coastal towns"
+        },
+        {
+          "title": "Suits in Bogotá, guayabera on the coast",
+          "body": "Business dress in the capital is genuinely conservative — dark suit and tie for men, tailored and polished for women — while Medellín and Cali run lighter and more fashion-conscious. On the Caribbean coast the crisp white guayabera counts as formal wear, and a wool suit in Barranquilla just makes you look lost.",
+          "severity": "good-to-know",
+          "do": "Wear a dark suit for Bogotá meetings and a guayabera in Barranquilla",
+          "dont": "Don't dress down for a first meeting — you can always relax later"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Business here runs on relationships and personal trust. The deal follows the friendship, not the other way around.",
+      "rules": [
+        {
+          "title": "The first meeting is about the person",
+          "body": "Expect coffee and questions about your family, your journey and what you make of the country before anyone opens a laptop. Cutting to the agenda reads as cold and faintly suspicious. Colombians do business with people they know, so budget more meetings than you think you need and stay for the lunch afterwards.",
+          "severity": "essential",
+          "do": "Spend the first twenty minutes on coffee and conversation, not the agenda",
+          "dont": "Don't open a first meeting with pricing — you haven't earned that yet"
+        },
+        {
+          "title": "Be on time; expect to wait",
+          "body": "You arrive punctually, and your Colombian counterpart may be fifteen or twenty minutes behind, because Bogotá traffic is a genuine and universally accepted reason. Don't stack meetings back to back across the city, and don't visibly bristle at the delay. Confirm the day before by WhatsApp, since plans firm up late here.",
+          "severity": "important",
+          "do": "Leave a two-hour gap between meetings in different parts of Bogotá",
+          "dont": "Don't make a point of the other person's lateness — it costs you goodwill"
+        },
+        {
+          "title": "WhatsApp is the real business channel",
+          "body": "Contracts arrive by email but decisions get made in WhatsApp groups, and voice notes from senior people are entirely normal — replying to one with a wall of text looks stiff. Save numbers, expect to be added to a group, and know that evening and weekend messages are common though not obligatory.",
+          "severity": "important",
+          "do": "Share your WhatsApp number early and answer voice notes with voice notes",
+          "dont": "Don't rely on email alone — it can sit unread for days"
+        },
+        {
+          "title": "Find out who actually decides",
+          "body": "Colombian companies are hierarchical, and the most senior person in the room may say very little while everyone defers to them; juniors rarely contradict a boss in public. Address that person as 'doctor' or 'doctora' and route your proposal through them. Disagreement is delivered privately and gently, so read the room rather than counting nods.",
+          "severity": "important",
+          "do": "Identify the decision-maker and address your proposal directly to them",
+          "dont": "Don't mistake polite agreement in a meeting for a decision being made"
+        },
+        {
+          "title": "The calendar dies in December",
+          "body": "Colombia has around eighteen public holidays, most shifted to Mondays to create long weekends called 'puentes', so check the calendar before booking anything. From Día de las Velitas on 7 December through to mid-January the country is in novenas, parties and family time, and Semana Santa empties the offices too. Nothing serious gets signed in those windows.",
+          "severity": "good-to-know",
+          "do": "Check the puente calendar before scheduling — Mondays are often holidays",
+          "dont": "Don't plan a decisive negotiation between mid-December and mid-January"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Colombia rewards a bit of street sense. The cities are far safer than their reputation, and the local rule for keeping them that way has a name.",
+      "rules": [
+        {
+          "title": "No dar papaya",
+          "body": "The national safety philosophy translates as 'don't give papaya' — don't hand anyone an easy opportunity. In practice that means phone out of sight on the street, no visible watch or jewellery, bag on your lap rather than hooked on the chair, and no solo wandering down empty streets at night. Never accept a drink, cigarette or sweet from a stranger in a bar; scopolamine robberies are uncommon but real.",
+          "severity": "essential",
+          "do": "Keep your phone in your pocket and your bag on your lap in public",
+          "dont": "Don't accept drinks or food from strangers in bars or on long-distance buses"
+        },
+        {
+          "title": "Book cars, don't flag them down",
+          "body": "Use Uber, DiDi, Cabify or inDrive, or have the restaurant call a taxi, rather than hailing one off the street after dark — that's where the old 'paseo millonario' express-kidnapping risk lives. Ride-hailing sits in a legal grey area, so the convention is to ride in the front seat as though you're a friend of the driver.",
+          "severity": "essential",
+          "do": "Order a car through an app, and sit in the front seat if it's an Uber",
+          "dont": "Don't hail an unmarked taxi on the street, especially late at night"
+        },
+        {
+          "title": "Metro manners in Medellín are serious",
+          "body": "The Medellín Metro is a real source of civic pride, and 'Cultura Metro' means no eating, no drinking, no litter, no music out loud and giving up your seat — locals will correct you. Bogotá's TransMilenio is more of a scrum: have your card loaded, keep your bag in front of you, and use the women-only section if it's offered.",
+          "severity": "important",
+          "do": "Eat and drink nothing on the Medellín Metro, and give up your seat",
+          "dont": "Don't sprawl or play music out loud on public transport anywhere"
+        },
+        {
+          "title": "Carry small notes — nobody has change",
+          "body": "The 50,000 peso note the ATM hands you is unusable in a corner shop, a taxi or an empanada stand, so break it in a supermarket or pharmacy early in the day. Cards work in cities but cash still rules markets, small towns and buses. '¿Tiene sencillo?' means 'anything smaller?', and the answer had better be yes.",
+          "severity": "important",
+          "do": "Break big notes at a supermarket and keep 10,000s and 20,000s on you",
+          "dont": "Don't try to pay a 5,000 peso fare with a 50,000 peso note"
+        },
+        {
+          "title": "Ask before you photograph people",
+          "body": "Street portraits, market vendors and especially Indigenous and Afro-Colombian communities — the palenqueras in their fruit dresses in Cartagena, for example — expect to be asked, and usually expect a few thousand pesos. Photographing police, soldiers, checkpoints or military installations is not permitted and can get your phone inspected. Drones need permission near airports and heritage sites.",
+          "severity": "essential",
+          "do": "Ask '¿una foto, por favor?' and offer a small tip for a posed portrait",
+          "dont": "Don't photograph soldiers, police or checkpoints, even from a distance"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Colombia is warm, largely Catholic, and still processing a very long conflict. Two subjects — drugs and the war — need real care from a visitor.",
+      "rules": [
+        {
+          "title": "Never make the Escobar joke",
+          "body": "Cocaine and Pablo Escobar references are the fastest way to sour a Colombian room, and narco tourism in Medellín is resented by the people who lived through the bombings. Colombians would far rather talk about coffee, emeralds, birds, music and the transformation of their cities. They have heard the other joke ten thousand times.",
+          "severity": "essential",
+          "do": "Ask about coffee, birds, music or the city's transformation instead",
+          "dont": "Don't mention Escobar, Narcos or 'the good stuff', not even ironically"
+        },
+        {
+          "title": "Possession is not the same as buying",
+          "body": "Colombia's courts have decriminalised carrying a small personal amount, but buying, selling and trafficking are crimes, and police stop, search and detain foreigners — Medellín and Cartagena have run very visible crackdowns on tourist drug use. Street dealers often work alongside robbers. Your consulate can do very little for you once you're in the system.",
+          "severity": "essential",
+          "do": "Assume any street purchase is a setup and stay away from it entirely",
+          "dont": "Don't buy drugs — decriminalised possession does not make buying legal"
+        },
+        {
+          "title": "Let the conflict come up on their terms",
+          "body": "Sixty years of armed conflict have touched almost every Colombian family, and millions of people are formally registered as victims. Don't ask whether someone has been kidnapped or displaced, and don't treat the 2016 peace deal as an abstract debate — it splits families along Petro and Uribe lines. Listen if it's raised; never open it yourself.",
+          "severity": "essential",
+          "do": "Listen carefully if someone shares their story, and leave the politics alone",
+          "dont": "Don't quiz people about kidnapping, guerrillas or paramilitaries"
+        },
+        {
+          "title": "The Catholic calendar still runs the year",
+          "body": "Most Colombians are Catholic, with a fast-growing evangelical minority, and faith is visible: crosses in taxis, novenas through December, Semana Santa processions that shut down whole cities such as Popayán and Mompox. Churches are places of prayer before they are sights. Being non-religious is unremarkable here; mocking religion is not.",
+          "severity": "important",
+          "do": "Step aside and stay quiet if a religious procession passes you",
+          "dont": "Don't treat a working church as a photo backdrop during a service"
+        },
+        {
+          "title": "LGBTQ+ rights are strong; attitudes vary",
+          "body": "Colombia is legally among Latin America's most progressive countries: same-sex marriage since 2016, adoption rights, and legal gender change by notary. Bogotá's Chapinero, Medellín and Cartagena have open, visible scenes. In conservative small towns and rural areas, public affection between same-sex couples still draws hostility, so read the setting rather than the statute book.",
+          "severity": "important",
+          "do": "Be as open as you like in Bogotá, Medellín and Cartagena's gay scenes",
+          "dont": "Don't assume rural towns match the cities — attitudes shift sharply"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a small pharmacy in Bogotá to buy paracetamol. What do you do first?",
+      "options": [
+        "Go straight to the counter and ask for paracetamol",
+        "Wave at the pharmacist and browse the shelves quietly",
+        "Say 'Buenos días' to the room, then ask for what you need",
+        "Wait to be greeted before you say anything at all"
+      ],
+      "answer": 2,
+      "explain": "Greeting out loud on entering is close to compulsory in Colombia. Asking before greeting reads as cold and slightly rude.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "A Colombian colleague in Bogotá has just introduced herself. Which form of address is safest?",
+      "options": [
+        "Usted, until she switches to something else",
+        "Tú, because it sounds warmer and more friendly",
+        "Vos, which is used the same way across the country",
+        "Her first name with no pronoun at all"
+      ],
+      "answer": 0,
+      "explain": "Usted is the default in Bogotá and the interior, even between friends. Vos is a Medellín and Cali form, not a national one.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "It's 12:30 in a Medellín neighbourhood and you're hungry. What's the local move?",
+      "options": [
+        "A quick sandwich, since the big meal comes at night",
+        "The menú del día — soup, a full plate and a juice",
+        "Coffee and a pastry now, then a proper dinner at six",
+        "Skip lunch and have a large late breakfast tomorrow"
+      ],
+      "answer": 1,
+      "explain": "Lunch between roughly noon and two is the main meal of the Colombian day, and the menú del día is its standard, cheap form.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "A bottle of aguardiente lands on the table with a stack of little plastic cups. You don't drink. What now?",
+      "options": [
+        "Refuse the cup and explain that you never drink alcohol",
+        "Pour yourself a soft drink and ignore the bottle entirely",
+        "Take the bottle and pour rounds only for the other people",
+        "Accept a cup, say 'salud', and leave it barely touched"
+      ],
+      "answer": 3,
+      "explain": "The shared bottle is about being part of the group rather than the alcohol. Taking the cup keeps you in it; refusing outright reads as refusing the company.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You're invited to a family lunch in Cali at 1pm on a Sunday. What do you bring, and when do you arrive?",
+      "options": [
+        "Nothing, and arrive at one exactly — the food will be ready",
+        "A cake or a bottle of wine, arriving fifteen minutes late",
+        "White lilies for the host, arriving early to help in the kitchen",
+        "A present for each child, arriving whenever you happen to get there"
+      ],
+      "answer": 1,
+      "explain": "A small gift is expected and a modest delay is polite. White lilies read as funeral flowers, and guests aren't expected to work in the kitchen.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Your host has asked three times whether you'd like something to eat. You're genuinely not hungry. Best answer?",
+      "options": [
+        "'No, gracias' each time — they'll understand eventually",
+        "Explain in detail that you ate a very large lunch already",
+        "Accept a tinto or a juice so they have something to give you",
+        "Ask whether you can take a plate home with you for later"
+      ],
+      "answer": 2,
+      "explain": "Refusing everything leaves a Colombian host feeling they've failed. Accepting a coffee or juice solves it for both of you.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You ask a supplier whether they can deliver by Friday. They say 'está difícil, yo le aviso'. What have you been told?",
+      "options": [
+        "It's a polite no — start looking for another option",
+        "It's a yes, pending one small internal approval",
+        "They want you to offer more money for the deadline",
+        "They will confirm on Friday morning either way"
+      ],
+      "answer": 0,
+      "explain": "Flat refusals feel rude in Colombia, so no arrives softened. 'Yo le aviso' with no follow-up call is the answer.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "A Cartagena market vendor calls you 'mi amor' while wrapping your fruit. What's going on?",
+      "options": [
+        "She's flirting and expects you to respond in kind",
+        "She's being sarcastic about a foreigner's Spanish",
+        "She's signalling that the price is open to negotiation",
+        "It's ordinary Colombian warmth, used with everybody"
+      ],
+      "answer": 3,
+      "explain": "'Mi amor', 'reina', 'papito' and 'sumercé' are everyday courtesy words in Colombia, not advances.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You're flying from Cartagena to Bogotá for two days. What goes in the bag?",
+      "options": [
+        "Shorts and sandals — it's all tropical South America",
+        "A jacket and layers; Bogotá averages about 14°C",
+        "Formal wear only, since Bogotá frowns on casual clothes",
+        "Just a rain poncho; Bogotá is hot but extremely wet"
+      ],
+      "answer": 1,
+      "explain": "Bogotá sits at 2,600 metres and stays cool and rainy all year while Cartagena is hot and humid. Colombia's climate follows altitude, not latitude.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You've been swimming at Bocagrande and want to walk into Cartagena's walled city for lunch. What do you do?",
+      "options": [
+        "Go as you are; it's a beach city and nobody minds",
+        "Change into hiking trousers and trekking sandals",
+        "Pull a shirt and shorts or a dress on over your swimwear",
+        "Keep the bikini top on with a smart skirt — that's the local look"
+      ],
+      "answer": 2,
+      "explain": "Swimwear belongs on the sand. Walking through the old city shirtless or in a bikini top is frowned on and occasionally fined.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your Bogotá counterpart arrives twenty minutes late and blames the traffic. What's the right reaction?",
+      "options": [
+        "Mention the delay lightly so it doesn't happen next time",
+        "Shorten the meeting so that your own schedule still works",
+        "Ask to reschedule for a slot they can realistically keep",
+        "Say it's no problem and start with coffee and small talk"
+      ],
+      "answer": 3,
+      "explain": "Bogotá traffic is a universally accepted excuse, and drawing attention to lateness costs you goodwill you will need later.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "After a warm meeting, everyone in the room nods along to your proposal. What should you assume?",
+      "options": [
+        "Nothing is decided until the most senior person says so",
+        "The nods amount to a verbal contract and work can begin",
+        "You should email a signed version the same evening",
+        "The junior staff will push it through on your behalf"
+      ],
+      "answer": 0,
+      "explain": "Colombian companies are hierarchical and juniors rarely contradict a boss in public, so agreement in the room is politeness until the decision-maker confirms.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "It's 11pm in Bogotá and you need to get back to your hotel. What's the safest option?",
+      "options": [
+        "Flag down the first taxi you see on the avenue",
+        "Walk — it's only fifteen minutes through quiet streets",
+        "Order an Uber or DiDi and sit in the front seat",
+        "Ask a stranger at the bar to share a taxi with you"
+      ],
+      "answer": 2,
+      "explain": "Booked cars leave a record, while street taxis at night carry the old 'paseo millonario' risk. Riding up front in an Uber is the local convention.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You want a photo of a palenquera in her fruit dress in Cartagena. What's correct?",
+      "options": [
+        "Take it discreetly from across the plaza — she's in public",
+        "Ask first, and expect to pay a few thousand pesos",
+        "Take the photo, then offer to send it to her on WhatsApp",
+        "Buy a piece of fruit, which entitles you to the photos"
+      ],
+      "answer": 1,
+      "explain": "Posed street portraits in Colombia are a transaction: ask, then tip. Shooting without asking causes real friction.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "Someone at a Medellín bar asks what you know about Colombia. Which answer is worst?",
+      "options": [
+        "Coffee, and that you'd love to visit a finca",
+        "The birdlife, and that you've heard it's world-leading",
+        "The Metro, and how proud people seem of it",
+        "A joke about Escobar and where to find cocaine"
+      ],
+      "answer": 3,
+      "explain": "Medellín lived through the bombings, and narco jokes land as an insult. Colombians would far rather talk about coffee, birds or the city's turnaround.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "A new Colombian friend mentions that their family left their village during the conflict. What do you do?",
+      "options": [
+        "Listen, and let them decide how much more to say",
+        "Ask which armed group was responsible for it",
+        "Change the subject quickly to avoid the discomfort",
+        "Offer your own view on whether the peace deal worked"
+      ],
+      "answer": 0,
+      "explain": "Millions of Colombians are registered conflict victims. Follow their lead rather than probing or turning it into a political debate.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Buenos días",
+      "roman": "Buenos días",
+      "english": "Good morning",
+      "context": "Say it out loud when you walk into any shop, lift or office"
+    },
+    {
+      "native": "Muchas gracias",
+      "roman": "Muchas gracias",
+      "english": "Thank you very much",
+      "context": "The reply you'll get is 'con mucho gusto', not 'de nada'"
+    },
+    {
+      "native": "¿Me regala un tinto, por favor?",
+      "roman": "¿Me regala un tinto, por favor?",
+      "english": "Could I have a black coffee, please?",
+      "context": "The Colombian way to ask for anything politely"
+    },
+    {
+      "native": "Con permiso",
+      "roman": "Con permiso",
+      "english": "Excuse me",
+      "context": "Squeezing past people, or leaving the table mid-meal"
+    },
+    {
+      "native": "Perdón, disculpe",
+      "roman": "Perdón, disculpe",
+      "english": "Sorry, excuse me",
+      "context": "Apologising, or getting a waiter's attention politely"
+    },
+    {
+      "native": "Que le vaya bien",
+      "roman": "Que le vaya bien",
+      "english": "May it go well for you",
+      "context": "The warm Colombian goodbye, used with anyone leaving"
+    },
+    {
+      "native": "A la orden",
+      "roman": "A la orden",
+      "english": "At your service",
+      "context": "What vendors say for hello, can I help, and you're welcome"
+    },
+    {
+      "native": "¡Qué chévere!",
+      "roman": "¡Qué chévere!",
+      "english": "How cool!",
+      "context": "All-purpose enthusiasm; 'bacano' works the same way"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Say 'Buenos días' out loud when you walk into any shop, lift or office",
+    "Use 'usted' with everyone until they switch to 'tú' or 'vos' first",
+    "Carry 10,000 and 20,000 peso notes — nobody can break a 50,000",
+    "Book an Uber or DiDi; don't hail a taxi off the street at night",
+    "Bogotá sits at 2,600m and averages 14°C — pack a jacket, not shorts",
+    "Expect the server to ask if you want the 10% tip; it really is optional",
+    "Skip the Escobar jokes entirely — Colombians are done with that story",
+    "Say 'buen provecho' to strangers as you pass their table on the way out"
+  ],
+  "taboos": [
+    {
+      "title": "Pablo Escobar tours, T-shirts and jokes",
+      "why": "Medellín lived through car bombs and assassinations, and treating that as entertainment reads as contempt for the people who survived it."
+    },
+    {
+      "title": "Asking where to buy cocaine",
+      "why": "It insults your host, and street purchases are routinely linked to robbery and police stings that end with a foreigner in custody."
+    },
+    {
+      "title": "Repeating jokes about Venezuelan migrants",
+      "why": "Colombia hosts millions of Venezuelans and the topic is genuinely raw. Xenophobic remarks from a visitor land very badly."
+    },
+    {
+      "title": "Photographing soldiers, police or checkpoints",
+      "why": "It is not permitted, and you can expect your phone to be searched and your photos deleted at best."
+    },
+    {
+      "title": "Interrogating people about the conflict",
+      "why": "Asking whether someone has been kidnapped or displaced forces a private trauma into a social conversation. Let people volunteer it."
+    },
+    {
+      "title": "Spelling it 'Columbia'",
+      "why": "It's Colombia, after Columbus's Spanish name, and getting it wrong is a small but constant irritant that Colombians notice instantly."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Measuring a person's height with a flat, palm-down hand",
+      "meaning": "That's how you measure an animal — for people, hold the hand vertically, edge outwards",
+      "warning": true
+    },
+    {
+      "gesture": "Pointing at someone with your index finger",
+      "meaning": "Reads as accusatory; Colombians indicate people with pursed lips or a lift of the chin",
+      "warning": true
+    },
+    {
+      "gesture": "Pulling down the skin below one eye",
+      "meaning": "Watch out, be sharp, or 'that person is clever' — a friendly warning",
+      "warning": false
+    },
+    {
+      "gesture": "Tapping or rubbing your elbow",
+      "meaning": "That person is stingy — 'es un codo', literally an elbow",
+      "warning": false
+    },
+    {
+      "gesture": "Wagging your index finger side to side",
+      "meaning": "A perfectly friendly 'no' or 'we don't have it' — not a telling-off",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Colombia has more bird species than any other country on earth — roughly 1,900, about a fifth of the world's total.",
+    "Every Sunday and public holiday Bogotá closes more than 100km of roads for the Ciclovía, and well over a million people walk, run and cycle them.",
+    "The national sport is tejo: you throw a metal disc at packets of gunpowder, and the explosion means you scored.",
+    "The Caño Cristales river in Meta turns red, pink, yellow and green for a few months a year thanks to an aquatic plant found almost nowhere else.",
+    "Medellín's Metrocable gondolas are ordinary public transport built to connect steep hillside barrios, not a tourist ride.",
+    "Barranquilla's Carnival is one of the largest on the planet and has been recognised by UNESCO as intangible cultural heritage."
+  ],
+  "tipping": {
+    "summary": "10% is suggested, asked out loud, and legally voluntary — say yes unless service was poor",
+    "restaurant": "10% propina; the server must ask before adding it",
+    "taxi": "Round up to the nearest 1,000 pesos",
+    "hotel": "2,000–5,000 COP a bag, similar for housekeeping",
+    "cafeBar": "Round up, or 10% for full table service"
+  },
+  "bestPhrase": "¿Me regala un tinto? (Could I have a black coffee? — 'me regala' is how Colombians politely ask for anything)"
+}

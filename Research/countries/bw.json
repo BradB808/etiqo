@@ -1,0 +1,464 @@
+{
+  "id": "bw",
+  "tagline": "Rra and Mma first — nothing happens before the greeting",
+  "overview": "Botswana is quiet, orderly and deeply polite in a way that catches loud visitors off guard: voices stay low, greetings are long, and the person who keeps calm is understood to be in the right. Age and the village assembly, the kgotla, still shape how decisions get made, even in a Gaborone boardroom. It is also a country that runs on cattle, diamonds and elephants, and all three will affect your day in ways you don't expect.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 3,
+    "directness": 2,
+    "personalSpace": 3,
+    "hierarchy": 4,
+    "expressiveness": 2
+  },
+  "greeting": {
+    "native": "Dumela mma / Dumela rra",
+    "roman": "Dumela mma / Dumela rra",
+    "english": "Hello ma'am / Hello sir",
+    "note": "Say it with an unhurried three-part handshake — normal grip, thumbs clasped, back to a normal grip — and never drop the rra or mma."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Setswana greetings are not a formality you can rush; they are the door, and everything you want comes through it. English is official and universal in offices, but the greeting itself is almost always in Setswana.",
+      "rules": [
+        {
+          "title": "Never say Dumela without rra or mma",
+          "body": "'Dumela' on its own sounds abrupt to Batswana ears. It is 'Dumela rra' to a man and 'Dumela mma' to a woman, and the titles keep running through the rest of the conversation — Batswana pepper English sentences with 'yes, mma' and 'thank you, rra'. Use them with everyone, from a cabinet minister to the teenager selling airtime.",
+          "severity": "essential",
+          "do": "Attach rra or mma to every greeting, answer and thank-you, in Setswana or English",
+          "dont": "Don't fire off a bare 'Dumela' or drop the title once you're chatting"
+        },
+        {
+          "title": "Shake hands the Botswana way",
+          "body": "The handshake has three beats: normal grip, slide up to clasp thumbs, slide back to a normal grip. It is unhurried and light, with no crushing. For extra respect, cup your left hand under your right forearm while you shake, which is also how you hand over money, a gift or a document.",
+          "severity": "important",
+          "do": "Follow the grip-thumb-grip rhythm and support your right arm with your left hand",
+          "dont": "Don't deliver a hard, fast, one-pump handshake and pull your hand straight back"
+        },
+        {
+          "title": "The greeting has more than one round",
+          "body": "After 'Dumela' comes 'Le kae?' — how are you — answered 'Re teng', we are here. Then come questions about family, work and your journey. Cutting to business after one line marks you as rude, and in villages you greet everyone you pass on the path, strangers included.",
+          "severity": "important",
+          "do": "Answer 'Re teng', then ask after their family before you say what you want",
+          "dont": "Don't open an interaction with your question, your complaint or your money"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "The staples are bogobe (sorghum or maize porridge), seswaa (beef boiled and pounded to threads with nothing but salt), morogo greens and, in season, phane — mopane worms. Meals are shared, generous, and served earlier than you might expect.",
+      "rules": [
+        {
+          "title": "Eat seswaa and bogobe with your fingers",
+          "body": "At a home, a wedding or a village kitchen you will get stiff bogobe and seswaa with no cutlery. Break off a piece of the porridge with your right hand, roll it into a ball, dent it with your thumb and use it to scoop the meat and gravy. A basin of water usually comes round first — wash when it does.",
+          "severity": "important",
+          "do": "Roll the bogobe in your right hand and use it as your spoon",
+          "dont": "Don't ask for a fork at a village meal or scoop with your left hand"
+        },
+        {
+          "title": "Elders eat first, and you wait",
+          "body": "Food is served by age and standing: the oldest people and any guest of honour get plates before anyone else, and nobody lifts a hand until they have. Many households say a short prayer first. Lunch is the main meal, often around one o'clock, and dinner can land as early as six.",
+          "severity": "important",
+          "do": "Wait for the eldest to be served and for the prayer before you start",
+          "dont": "Don't begin eating just because your own plate arrived first"
+        },
+        {
+          "title": "Alcohol is taxed, timed and taken seriously",
+          "body": "Botswana runs a heavy alcohol levy and real licensing hours, so bottle stores shut early and bars stop serving sooner than you would expect on a Saturday. Drink-driving enforcement is strict and roadblocks are routine. Traditional sorghum beer — chibuku, sold in a carton people call Shake Shake — is shared, shaken and drunk from the container as it goes round.",
+          "severity": "important",
+          "do": "Buy your drinks well before evening and take a taxi if you have been drinking",
+          "dont": "Don't drink in the street or assume a bar will still be serving late"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Batswana hospitality is quiet and total: you get the best chair, you get fed whether or not you are hungry, and you get asked to stay longer. The family yard, the lolwapa, is private space, so how you arrive matters.",
+      "rules": [
+        {
+          "title": "Call 'Ko ko' at the gate",
+          "body": "You do not walk into a Botswana yard uninvited, even when the gate stands open. Stop and call 'Ko ko!' — the spoken version of a knock — then wait to be told to come in. Once inside, greet the oldest person present first and work down the group by age.",
+          "severity": "important",
+          "do": "Call 'Ko ko!' and wait, then greet the eldest person in the yard first",
+          "dont": "Don't wander into a compound or a cattle kraal because nothing is locked"
+        },
+        {
+          "title": "Bring something for the household",
+          "body": "Useful beats decorative here. Meat for the braai, a bag of mealie meal or sorghum, tea, sugar, cooking oil or a crate of soft drinks for the children all land well; cut flowers mean very little. If you have been staying with a family, leave something for the whole household rather than a personal present for one person.",
+          "severity": "good-to-know",
+          "do": "Arrive with meat, mealie meal, tea or sugar for the whole household",
+          "dont": "Don't turn up with cut flowers and expect them to read as a real gift"
+        },
+        {
+          "title": "Refusing food is the real insult",
+          "body": "You will be offered water almost the moment you sit down, then food, then more food. Take at least a little of everything even if you eat slowly, because a flat 'no thank you' is heard as rejecting the household rather than the dish. Say you are full only after you have eaten some.",
+          "severity": "important",
+          "do": "Accept the water and take a small portion of whatever is put in front of you",
+          "dont": "Don't refuse outright or announce that you have already eaten"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Batswana are soft-spoken and conflict-averse, and botho — treating people with dignity — is one of the country's stated national principles and genuinely the yardstick people use. Volume and heat lose you arguments here.",
+      "rules": [
+        {
+          "title": "Keep your voice down and your temper in",
+          "body": "Shouting at a waiter, a clerk or a police officer is the fastest way to be politely ignored for the rest of the day. Batswana read loudness and anger as a failure of botho, and the person who stays calm is understood to be in the right. Repeat your request quietly and it moves faster than any amount of pressure.",
+          "severity": "essential",
+          "do": "Lower your voice when things go wrong and repeat the request calmly",
+          "dont": "Don't raise your voice, bang the counter or demand to see the manager"
+        },
+        {
+          "title": "'We will see' usually means no",
+          "body": "A direct refusal is considered harsh, so no arrives as 'we will see', 'maybe', 'I will try' or a long silence. If you need a firm answer, ask something that cannot be met with a soft yes — 'will it be ready Thursday or Friday?' — and confirm it on WhatsApp afterwards.",
+          "severity": "important",
+          "do": "Offer two concrete options and confirm the answer in writing",
+          "dont": "Don't treat 'I will try' as a commitment or press for a yes on the spot"
+        },
+        {
+          "title": "Learn Botswana English",
+          "body": "English here has its own rhythm: 'Is it?' means 'really?', 'just now' means later today, 'now now' means very soon, and 'sorry' is said to anyone who trips or gets bad news rather than as an apology. 'Ao!' covers surprise, sympathy and mild outrage all at once. Answering 'Ee, mma' — yes, ma'am — never goes wrong.",
+          "severity": "good-to-know",
+          "do": "Say 'sorry' when someone stumbles, and read 'just now' as sometime today",
+          "dont": "Don't hear 'just now' as immediately or 'is it?' as a real question"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Batswana dress carefully and read appearance as respect for the person you are meeting. Scruffy travel clothes stand out here more than almost anywhere else in the region.",
+      "rules": [
+        {
+          "title": "Neat and pressed beats casual",
+          "body": "Ironed shirts, clean shoes and tidy hair are the standard even on modest incomes. Turning up to a government office, a bank or a business meeting in a crumpled t-shirt reads as disrespect for the people you came to see. Safari clothing belongs in the bush, not in a Gaborone office.",
+          "severity": "important",
+          "do": "Keep one clean, pressed outfit for offices, meetings and church",
+          "dont": "Don't wear dusty safari kit or lodge-pool clothes into town"
+        },
+        {
+          "title": "Cover up outside the tourist towns",
+          "body": "In Maun, Kasane and the safari camps shorts and vests are normal. In a village, in a church or around elders, women wear a skirt or dress below the knee and cover their shoulders, and very short shorts on anyone draw real disapproval. A kitenge wrap over shorts solves it in two seconds.",
+          "severity": "important",
+          "do": "Pack a wrap or long skirt for villages, churches and family visits",
+          "dont": "Don't walk through a village in short shorts or a swimsuit cover-up"
+        },
+        {
+          "title": "Funerals and the kgotla have a dress code",
+          "body": "Funerals happen on Saturdays, involve the whole community and are formal: dark, smart clothing, and women almost always wear a headscarf, the doek or tukwi. Men take hats and caps off at the kgotla, at funerals and in church. If you will be with a family for any length of time, bring one dark outfit.",
+          "severity": "good-to-know",
+          "do": "Wear dark, covered clothing to funerals; women should add a headscarf",
+          "dont": "Don't keep a cap on at a funeral, in a church or at the kgotla"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Working life is orderly, hierarchical and consensus-driven — a boardroom version of the kgotla, where everyone is heard and the senior person decides afterwards. Botswana is also one of Africa's cleanest administrations and behaves like it.",
+      "rules": [
+        {
+          "title": "Turn up on time and start with people",
+          "body": "Public offices generally run from around 7:30 in the morning to 4:30, with a lunch hour near one o'clock when they genuinely empty out. Meetings open with greetings and often a prayer, so jumping straight to the agenda feels cold. Be punctual yourself, but expect the meeting to run long.",
+          "severity": "important",
+          "do": "Arrive on time, greet everyone in the room, and avoid the lunch hour",
+          "dont": "Don't schedule anything around one o'clock or open with slide one"
+        },
+        {
+          "title": "Decisions are made by consensus",
+          "body": "The kgotla habit runs deep: everyone with a stake gets heard, objections surface slowly, and nobody senior commits in front of their juniors. Push for a signature in the room and you will get a courteous deferral. Present, let the discussion happen, and follow up a week later.",
+          "severity": "important",
+          "do": "Plan for a second meeting and let the senior person decide in private",
+          "dont": "Don't force a yes in the room or go over someone's boss to get one"
+        },
+        {
+          "title": "Never offer a bribe, not even a small one",
+          "body": "Botswana takes public integrity seriously and has an anti-corruption directorate with real teeth and a real conviction rate. Offering an officer at a roadblock a 'cold drink' to make a problem disappear is a criminal offence and will be treated as one. If you are fined, you pay through the proper channel.",
+          "severity": "essential",
+          "do": "Pay any fine officially and always ask for the receipt",
+          "dont": "Don't offer cash, a cold drink or a favour to any official, ever"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Botswana drives on the left, runs on cash once you leave the cities, and shares its roads with cattle, donkeys and, in the north, elephants. The country's veterinary fences also quietly shape how you move around.",
+      "rules": [
+        {
+          "title": "The roads belong to animals too",
+          "body": "Livestock roam free and are not fenced off the highways, and elephants cross the Nata-Kasane road at dusk. Night driving between towns is genuinely dangerous and most Batswana simply don't do it. If you hit someone's cow, you stop, report it at the nearest police station and expect to compensate the owner.",
+          "severity": "essential",
+          "do": "Finish long drives before dark and slow right down through villages",
+          "dont": "Don't drive between towns at night or swerve hard around livestock"
+        },
+        {
+          "title": "Veterinary gates take your raw meat",
+          "body": "Botswana is cut across by veterinary cordon fences that control foot-and-mouth disease. At the gates you drive through a disinfectant dip, step on a mat and hand over any raw meat or fresh dairy you are carrying. It is not negotiable and hiding a cool box is a poor idea. Buy your braai meat after the fence, not before.",
+          "severity": "important",
+          "do": "Eat or surrender raw meat and milk before a veterinary control gate",
+          "dont": "Don't try to slip a cooler of steaks past the fence"
+        },
+        {
+          "title": "Ask before you photograph anyone",
+          "body": "People are not scenery: ask first and take no gracefully. Do not photograph police, soldiers, border posts, the airport or State House in Gaborone. Drones need written authorisation from the civil aviation authority and are banned outright over the national parks, where anti-poaching units are armed and unamused.",
+          "severity": "essential",
+          "do": "Ask permission for portraits and leave the drone in the bag",
+          "dont": "Don't photograph police, borders or military, or fly a drone in a park"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Botswana is majority Christian with traditional practice woven quietly through it, and its self-image — a stable democracy since 1966 that turned diamond money into schools and clinics — matters a great deal to people here.",
+      "rules": [
+        {
+          "title": "The kgotla is a real court, not a photo op",
+          "body": "Every village has a kgotla, the open assembly ground where the kgosi hears disputes and community business in front of everybody. If you are invited, ask permission before attending, uncover your head, dress smartly, sit where you are shown and never turn your back on the kgosi or speak over someone.",
+          "severity": "important",
+          "do": "Ask permission to attend, take your hat off, and sit where you're placed",
+          "dont": "Don't wander into a kgotla meeting, film it, or interrupt a speaker"
+        },
+        {
+          "title": "Some subjects need a light touch",
+          "body": "Batswana debate the relocation of San communities from the Central Kalahari, the HIV epidemic and the huge treatment programme built around it, and the 2024 change of government freely among themselves — but a visitor arriving with verdicts is not welcome. And Botswana is a country, not a province of South Africa; never imply otherwise.",
+          "severity": "important",
+          "do": "Ask questions about these subjects rather than arriving with conclusions",
+          "dont": "Don't lecture Batswana on the San, on HIV, or on their own politics"
+        },
+        {
+          "title": "Church on Sunday, funerals on Saturday",
+          "body": "Sunday morning belongs to church and much of the country slows to a stop. Funerals are held on Saturdays, are enormous and communal, and an invitation is closer to an obligation — contributing cash toward the costs is completely normal. Plenty of Batswana attend church and also consult a traditional doctor; treat both as ordinary.",
+          "severity": "good-to-know",
+          "do": "Accept a funeral invitation and quietly contribute to the family's costs",
+          "dont": "Don't book meetings on Saturday morning or joke about traditional healers"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk up to a counter in a Gaborone shop. What is the first thing out of your mouth?",
+      "options": [
+        "'How much is this one?'",
+        "'Hello' with a friendly wave",
+        "'Dumela mma' — and then you wait for the reply",
+        "Nothing; you put the item and the money on the counter"
+      ],
+      "answer": 2,
+      "explain": "Greeting comes before business, and 'Dumela' without 'mma' or 'rra' sounds curt. Thirty seconds of greeting buys better service than any amount of insistence.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "A shopkeeper gives you your change with her right hand while her left hand touches her right forearm. What is she doing?",
+      "options": [
+        "Showing respect — copy it whenever you give or receive something",
+        "Signalling that the price was wrong",
+        "Guarding her pocket against pickpockets",
+        "A habit from carrying goods on her arm"
+      ],
+      "answer": 0,
+      "explain": "Supporting your giving arm with the other hand is the Southern African mark of respect. It costs nothing and Batswana notice immediately when a visitor does it.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "You're handed a plate of stiff bogobe and seswaa at a village home, with no cutlery. What now?",
+      "options": [
+        "Ask quietly for a spoon — visitors are always given one",
+        "Roll a ball of bogobe in your right hand, dent it, and scoop the meat",
+        "Scoop with your left hand so your right stays clean for greetings",
+        "Wait for someone to bring the shared serving spoon"
+      ],
+      "answer": 1,
+      "explain": "The bogobe is both your staple and your spoon, and it is a strictly right-handed operation. Wash your hands from the basin that comes round first.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You arrive at a family compound in Serowe. The gate is wide open and you can see people in the yard. What do you do?",
+      "options": [
+        "Walk in and look for the person you came to see",
+        "Sound the car horn twice so they know you're here",
+        "Text from outside and wait in the car",
+        "Call out 'Ko ko!' at the gate and wait to be invited in"
+      ],
+      "answer": 3,
+      "explain": "'Ko ko' is the spoken knock. An open gate is not an invitation, and walking into someone's lolwapa unannounced is a genuine intrusion.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You're invited to Sunday lunch with a family outside Serowe. What do you take?",
+      "options": [
+        "A bouquet and a card for the hostess",
+        "Meat for the braai, or mealie meal, tea and sugar for the household",
+        "A bottle of imported wine",
+        "Nothing — the invitation itself is the gift"
+      ],
+      "answer": 1,
+      "explain": "Gifts here are practical and go to the whole household rather than to one person. Cut flowers carry almost no meaning as a house gift in Botswana.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You ask a supplier in Francistown whether the delivery will arrive Friday. He says, 'We will see.' What has he told you?",
+      "options": [
+        "Probably no — pin it down with two dates and confirm on WhatsApp",
+        "Yes, it will definitely be there Friday",
+        "He needs payment upfront before he can commit",
+        "He is annoyed and wants to end the conversation"
+      ],
+      "answer": 0,
+      "explain": "Flat refusals are considered harsh, so no arrives softly. Offering a choice of two specific dates forces a real answer without any confrontation.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You're taken to a Saturday funeral in a village. What do you wear?",
+      "options": [
+        "Bright colours, to celebrate the life",
+        "Safari clothes — the whole thing is outdoors",
+        "Dark, smart and covered; women usually add a headscarf",
+        "Whatever you'd wear to a nice restaurant"
+      ],
+      "answer": 2,
+      "explain": "Funerals are the biggest community event of the week and are formally dressed. Men also take off hats and caps for the duration.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "At a roadblock outside Kanye an officer says there's a problem with your rental paperwork. What do you do?",
+      "options": [
+        "Offer him something for a cold drink to move things along",
+        "Stay polite, hand over your documents, and pay any fine officially",
+        "Explain loudly that you're a tourist and shouldn't be stopped",
+        "Say you'll sort it out tomorrow and drive on"
+      ],
+      "answer": 1,
+      "explain": "Botswana's anti-corruption enforcement is real, and offering a bribe is itself a criminal offence. Calm politeness resolves almost every roadblock.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "Driving north with a cool box of steaks, you reach a veterinary cordon gate. What happens?",
+      "options": [
+        "You hand over the raw meat and drive through the disinfectant dip",
+        "You hide it under the seat — the gates are a formality",
+        "You refuse; the fences only apply to livestock trucks",
+        "You turn round and find a road without a gate"
+      ],
+      "answer": 0,
+      "explain": "The fences control foot-and-mouth disease and the checks are enforced. Buy your braai meat after the gate rather than before it.",
+      "difficulty": 3,
+      "category": "publicLife"
+    },
+    {
+      "q": "A friend invites you to sit in on a kgotla meeting in his village. What's the right way to behave?",
+      "options": [
+        "Keep your hat on — the sun there is brutal",
+        "Photograph the kgosi so you remember the occasion",
+        "Ask permission first, uncover your head, sit where you're shown, and don't turn your back on the kgosi",
+        "Sit at the very front so you can follow the Setswana"
+      ],
+      "answer": 2,
+      "explain": "The kgotla is a working court and assembly, not a cultural display. Permission, an uncovered head and silence in the right seat are the basics.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Dumela rra / Dumela mma",
+      "roman": "Dumela rra / Dumela mma",
+      "english": "Hello sir / Hello ma'am",
+      "context": "The universal opener; never use 'Dumela' without the title"
+    },
+    {
+      "native": "Le kae?",
+      "roman": "Le kae?",
+      "english": "How are you?",
+      "context": "The second beat of every greeting; answer 'Re teng' when asked"
+    },
+    {
+      "native": "Ke a leboga",
+      "roman": "Ke a leboga",
+      "english": "Thank you",
+      "context": "Add rra or mma to the end and watch the reaction"
+    },
+    {
+      "native": "Tsweetswee",
+      "roman": "Tsweetswee",
+      "english": "Please",
+      "context": "Softens any request, especially to someone older than you"
+    },
+    {
+      "native": "Intshwarele",
+      "roman": "Intshwarele",
+      "english": "Excuse me / forgive me",
+      "context": "To squeeze past, get attention, or apologise for a mistake"
+    },
+    {
+      "native": "Tsamaya sentle / Sala sentle",
+      "roman": "Tsamaya sentle / Sala sentle",
+      "english": "Go well / Stay well",
+      "context": "Goodbye: the one leaving says 'sala', the one staying says 'tsamaya'"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Attach 'rra' or 'mma' to everything, even in English, even with strangers",
+    "Greet first, ask second — and let the handshake run all three of its beats",
+    "Give and take money with your right hand, left hand touching your forearm",
+    "Carry cash and small pula notes; rural Botswana is not a card economy",
+    "Never get out of the vehicle near elephants, and never drive the parks at night",
+    "Expect veterinary fence gates — no raw meat or fresh milk crosses them"
+  ],
+  "taboos": [
+    {
+      "title": "Handing anything over with the left hand",
+      "why": "The left hand is the bathroom hand, so passing money, food or a gift with it is a small, very visible discourtesy that people will not mention but will notice."
+    },
+    {
+      "title": "Photographing police, borders or State House",
+      "why": "Security and government installations are off-limits, and a curious tourist with a long lens can expect their phone to be inspected and their day to get much longer."
+    },
+    {
+      "title": "Losing your temper in public",
+      "why": "Anger reads as a failure of botho and destroys your standing instantly. The staff member you shouted at will become extremely, unhelpfully polite."
+    },
+    {
+      "title": "Buying wildlife curios or crowding elephants",
+      "why": "Trade in ivory and wildlife products carries severe penalties, and stepping out of a vehicle near elephants in Chobe or the Delta gets people killed most years."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Left hand cupped under your right forearm",
+      "meaning": "The standard mark of respect when giving, receiving or shaking hands. Learn it and use it with anyone older or senior.",
+      "warning": false
+    },
+    {
+      "gesture": "Beckoning with your palm up and one finger",
+      "meaning": "That is how you call a dog. Beckon with the whole hand, palm down, fingers scooping toward you.",
+      "warning": true
+    },
+    {
+      "gesture": "Pointing at a person with your index finger",
+      "meaning": "Aggressive and rude. Batswana indicate with an open hand or a small lift of the chin instead.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "The currency is called pula, which also means rain — in a country that is two-thirds Kalahari, money and rain quite deliberately share a word, and 'Pula!' is what crowds shout at the end of speeches.",
+    "Botswana is home to roughly a third of Africa's remaining elephants, around 130,000 of them, which is why road signs warn about them the way other countries warn about deer.",
+    "The Okavango Delta floods in the middle of the dry season, because the water falls as rain in Angola and takes months to crawl across the sand — a river that never reaches the sea.",
+    "In 2024 the party that had governed Botswana since independence in 1966 lost an election, and the handover of power took barely a day."
+  ],
+  "tipping": {
+    "summary": "Not part of daily life, but safari staff tips are a genuine line in your travel budget",
+    "restaurant": "10% in city and tourist restaurants; nothing at a takeaway",
+    "taxi": "Round up to the next 5 pula; agree the fare first",
+    "hotel": "P20-50 a bag; safari camps use a shared staff tip box",
+    "cafeBar": "Round up or leave the coins from your change"
+  },
+  "bestPhrase": "Dumela mma / Dumela rra (Hello ma'am / Hello sir) — never greet a Motswana without the title"
+}

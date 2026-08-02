@@ -1,0 +1,688 @@
+{
+  "id": "cn",
+  "tagline": "Face, guanxi, and a QR code for everything",
+  "overview": "Two things govern social life in China: face (面子, miànzi) — the public dignity of everyone in the room — and guanxi (关系), the web of reciprocal relationships that gets things done. Practically, that means never correcting or embarrassing anyone publicly, deferring visibly to seniority, and accepting that a relationship is built over meals long before it is written into a contract. Layer on a country of enormous internal variety — Shanghai and rural Gansu barely share a rulebook — and a daily life that runs entirely through two payment apps, and you have a place where preparation pays off more than almost anywhere.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 4,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 5,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "你好",
+    "roman": "Nǐ hǎo",
+    "english": "Hello",
+    "note": "A light handshake with a small nod — softer and slightly longer than a Western one; no bowing, and let the most senior person offer their hand first."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Chinese greetings are warm but restrained, and the real information is in rank: who is greeted first, who extends a hand, and which title you use. Get the name order right and you're already ahead of most visitors.",
+      "rules": [
+        {
+          "title": "Handshakes are soft, and rank goes first",
+          "body": "The Chinese handshake is lighter and held a fraction longer than a Western grip, often with a small nod and briefly lowered eyes to someone senior. Let the most senior person in the room extend their hand first, and greet them before anyone else. There is no bowing here — that's Japan and Korea — and no hugging or cheek-kissing with new acquaintances.",
+          "severity": "important",
+          "do": "Greet the most senior person first with a light handshake and a small nod",
+          "dont": "Don't bow, crush their hand, or greet the room in random order"
+        },
+        {
+          "title": "The family name comes first",
+          "body": "Wang Xiaoming is Mr Wang, not Mr Xiaoming — the family name leads. Use surname plus title: Wáng xiānsheng (Mr Wang), Lǐ lǎoshī (Teacher Li), Zhāng zǒng (Director Zhang). Many people you meet in business will offer an English name — use it happily, it exists precisely so foreigners stop mangling theirs.",
+          "severity": "essential",
+          "do": "Say surname plus title — Mr Wang, Director Zhang, Teacher Li",
+          "dont": "Don't jump to someone's given name unless they've explicitly offered it"
+        },
+        {
+          "title": "'Have you eaten?' is just hello",
+          "body": "你吃了吗 (nǐ chī le ma) — have you eaten? — is a standard greeting, especially from older people, and 'yes, thanks, and you?' closes it. It is not an invitation to lunch. Similarly '去哪儿?' (where are you going?) from a neighbour or a shopkeeper is small talk, not surveillance; a vague 'just out' is a complete answer.",
+          "severity": "good-to-know",
+          "do": "Answer 'chī le, xièxie' — eaten, thanks — and ask it back",
+          "dont": "Don't read 'have you eaten?' as an offer of food or a nosy question"
+        },
+        {
+          "title": "Handshakes yes, hugs no",
+          "body": "Physical contact with people you've just met is minimal — no hugging, no back-slapping, no cheek kisses, and be careful with prolonged eye contact toward someone much older or more senior. Once you're friends, though, contact norms invert: same-sex friends walk arm in arm or hand in hand with no romantic implication at all. Follow their lead rather than setting the pace.",
+          "severity": "important",
+          "do": "Keep to handshakes at first meetings and let closeness develop over time",
+          "dont": "Don't hug a Chinese counterpart hello, however friendly the meeting felt"
+        },
+        {
+          "title": "Deflect compliments, don't accept them",
+          "body": "When someone praises your Chinese, your work or your appearance, the graceful reply is to demur: 哪里哪里 (nǎli nǎli, literally 'where, where') or 没有没有 (méiyǒu méiyǒu, 'not at all'). A flat 'thank you, I know' reads as boastful. The same modesty runs the other way: your host will call a lavish banquet 'just a simple meal', and you should praise it anyway.",
+          "severity": "good-to-know",
+          "do": "Wave off praise with 'nǎli nǎli' and return a compliment instead",
+          "dont": "Don't agree enthusiastically when someone compliments you"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "The Chinese table is where relationships are actually built, and it runs on shared dishes, hierarchy and a host who will order far more than anyone can eat. Chopstick habits and toasting order are where visitors most often stumble.",
+      "rules": [
+        {
+          "title": "The host orders, and orders too much",
+          "body": "Dishes are shared from the centre, usually on a lazy Susan, and the host chooses for the table — don't order for yourself unless invited to. Over-ordering is deliberate: a table with food left on it signals generosity, whereas a bare table implies the host was stingy. That said, the government's anti-food-waste push since 2013 has made finishing what you take more virtuous than it used to be, so serve yourself modestly and go back for more.",
+          "severity": "important",
+          "do": "Let the host order, take small portions, and go back for seconds",
+          "dont": "Don't order your own separate dish at a hosted Chinese meal"
+        },
+        {
+          "title": "Chopstick rules that genuinely matter",
+          "body": "Never stand chopsticks upright in a bowl of rice — that's how incense is offered to the dead and it will stop the table. Don't tap your bowl with them, don't spear food, and don't wave them while talking. Use the serving chopsticks (公筷, gōngkuài) if they're on the table, and rest yours on the holder or across the bowl rim when you pause.",
+          "severity": "essential",
+          "do": "Lay chopsticks flat on the rest or across your bowl when pausing",
+          "dont": "Don't plant chopsticks upright in rice — it mimics funeral incense"
+        },
+        {
+          "title": "Toasting follows the hierarchy",
+          "body": "干杯 (gānbēi) means 'dry the glass' and is meant literally; 随意 (suíyì) means drink as you like. Toast the host first, then work around by seniority, and when you clink with someone senior, hold your glass rim below theirs. Baijiu is 50%-plus alcohol and will end your evening early. It is now entirely acceptable to decline — say you're driving, on medication, or just toast with tea — and nobody serious will press you.",
+          "severity": "important",
+          "do": "Clink below a senior person's rim and say 'gānbēi' or 'suíyì'",
+          "dont": "Don't match a baijiu drinker glass for glass to prove a point"
+        },
+        {
+          "title": "The bill is a contest you should lose",
+          "body": "Whoever issued the invitation pays, full stop, and there will be a brief, sincere-looking scuffle over the bill. The correct move is to reach for it, be firmly refused, thank them warmly, and host the next one. Among younger friends, splitting via WeChat (AA制, 'AA zhì') is completely normal. There is no tipping in either case.",
+          "severity": "important",
+          "do": "Make a genuine attempt to pay, lose gracefully, and invite them next time",
+          "dont": "Don't split a hosted business meal, and don't leave a tip"
+        },
+        {
+          "title": "Meals are early, and fast",
+          "body": "Lunch runs 11:30 to 1 — many offices shut entirely for it and staff nap at their desks (午休, wǔxiū) — and dinner starts around 5:30 or 6. Outside the big cities a restaurant may be closing its kitchen by 8:30. Hotpot, barbecue and night-market streets are the late exceptions and run past midnight.",
+          "severity": "good-to-know",
+          "do": "Eat dinner from 6, or head to hotpot and night markets if you want late",
+          "dont": "Don't expect a normal restaurant kitchen to still be open at 9 in a small city"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Gift-giving in China is a language with real vocabulary — some objects carry meanings that make them unusable. Homes are entertained in less than restaurants, so being invited into one is a genuine step up in the relationship.",
+      "rules": [
+        {
+          "title": "The gifts you can never give",
+          "body": "Clocks are out — 送钟 (sòng zhōng, giving a clock) sounds like 送终, attending a funeral. Knives and scissors cut the relationship; umbrellas (伞, sǎn) sound like 散, to separate; white or black wrapping is for funerals; and anything in fours is unlucky because 四 (sì) sounds like 死 (sǐ), death. A green hat is the sharpest of all: a man in one is being publicly told his wife is unfaithful.",
+          "severity": "essential",
+          "do": "Wrap gifts in red or gold and give them in pairs or eights",
+          "dont": "Don't give clocks, knives, umbrellas, green hats or sets of four"
+        },
+        {
+          "title": "Refuse politely before you accept",
+          "body": "Offering and refusing is a ritual on both sides — expect your gift to be declined once or twice before it's taken, and press gently rather than withdrawing it. When you're the recipient, do the same, then accept with both hands. Your gift will very likely be set aside unopened rather than torn open in front of you, which is politeness, not indifference.",
+          "severity": "important",
+          "do": "Offer twice, accept with both hands, and set gifts aside unopened",
+          "dont": "Don't take a first refusal literally, or tear open a gift in front of the giver"
+        },
+        {
+          "title": "Something from home beats something local",
+          "body": "Imported goods carry face: whisky, good chocolate, cosmetics, a branded item from your city or country, or a regional speciality from where you live. Cheap-looking gifts are worse than none. Chinese people do the same thing among themselves with 特产 (tèchǎn) — you're expected to bring a local speciality back from any trip you take.",
+          "severity": "important",
+          "do": "Bring a well-presented speciality from your own country or city",
+          "dont": "Don't hand over something obviously cheap or picked up at the airport"
+        },
+        {
+          "title": "Red envelopes and lucky numbers",
+          "body": "红包 (hóngbāo) — cash in a red envelope — is the standard gift at weddings, Chinese New Year and births, and digital hongbao through WeChat is now just as normal as paper. Give even amounts, build them around 6 and 8 (八 sounds like 发, prosperity), and never around 4. Weddings in particular expect a substantial number; ask a local friend what's appropriate for the circle you're in.",
+          "severity": "important",
+          "do": "Give even amounts featuring 6 or 8, in a red envelope or over WeChat",
+          "dont": "Don't give an amount containing a 4, or an odd number at a wedding"
+        },
+        {
+          "title": "In the home: slippers, fruit and tea",
+          "body": "Shoes come off at the door and guest slippers will be handed to you. Expect a continuous supply of tea, fruit and snacks, and an insistence that you eat more; leaving your cup a little full signals you've had enough, since an empty cup gets refilled. Bring fruit or a fruit basket if you have nothing else, don't wander into bedrooms, and take being invited home as the compliment it is.",
+          "severity": "important",
+          "do": "Swap into the guest slippers and bring a nice box of fruit",
+          "dont": "Don't drain your teacup dry unless you want it refilled again"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Communication here is built around protecting face — everyone's, including yours. Refusals arrive wrapped, criticism is delivered in private, and the loudest thing in the room usually isn't anger.",
+      "rules": [
+        {
+          "title": "Never take face away in public",
+          "body": "Correcting, contradicting or criticising someone in front of others is the single most damaging thing you can do in a Chinese workplace or family, and the damage outlasts the argument. Take the issue aside privately and soften it. The reverse is just as powerful: praising someone in front of their boss, or deferring publicly to a senior person, gives face and buys more cooperation than any argument will.",
+          "severity": "essential",
+          "do": "Raise problems privately and offer public credit generously",
+          "dont": "Don't correct or contradict anyone in front of their colleagues or family"
+        },
+        {
+          "title": "'Inconvenient' means no",
+          "body": "Flat refusal is rare because it costs both sides face. 不方便 (bù fāngbiàn, inconvenient), 有点难 (a bit difficult), 再说吧 (let's talk about it later) and 我们研究一下 (we'll study it) are all no. A drawn-out 'ummm... yes' is also usually no. And 'yes' can simply mean 'I heard you' rather than 'I agree'.",
+          "severity": "essential",
+          "do": "Treat 'a bit difficult' as a refusal and offer an alternative route",
+          "dont": "Don't force someone into an explicit 'no' — it humiliates you both"
+        },
+        {
+          "title": "Volume is not emotion",
+          "body": "Chinese public life is loud — restaurants roar, phone calls happen on speaker, and a conversation that sounds like a furious argument is usually two friends discussing lunch. Don't read volume as anger or rudeness. Meanwhile, silence in a meeting is normal thinking time rather than an awkward gap to fill, so let pauses sit.",
+          "severity": "good-to-know",
+          "do": "Let silences in a meeting run rather than rushing to fill them",
+          "dont": "Don't assume a loud exchange nearby is a fight you should avoid"
+        },
+        {
+          "title": "Personal remarks are not insults",
+          "body": "You may be told you've gained weight, asked your age, salary, marital status or why you have no children, sometimes within ten minutes of meeting. It is genuine interest and a form of care, not an attack, and the direct comment on your body is not meant to wound. Answer vaguely with a smile, or turn it into a joke — nobody will chase you for the number.",
+          "severity": "important",
+          "do": "Laugh off remarks about your weight, age or salary and redirect the question",
+          "dont": "Don't take 'you've got fatter' as an insult or respond with offence"
+        },
+        {
+          "title": "Sarcasm doesn't survive the trip",
+          "body": "Deadpan irony and self-mocking British-style sarcasm mostly land as confusion or as a genuine statement you'll then have to walk back. Chinese humour leans on wordplay, puns and shared references. Self-deprecation is safe and even endearing; teasing a Chinese colleague in front of their peers is not, because it takes face from them in public.",
+          "severity": "important",
+          "do": "Keep jokes literal and self-directed until you know the room",
+          "dont": "Don't use deadpan sarcasm or tease a counterpart in front of colleagues"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Chinese cities are visibly fashion-conscious and being neat is read as respect. The two things that catch visitors out are the sun-avoidance culture and the fact that half the country has no central heating.",
+      "rules": [
+        {
+          "title": "Neat beats stylish, and clean beats both",
+          "body": "Chinese urban dressing is polished — Shanghai in particular is one of the best-dressed cities in Asia — and travel-worn hiking gear reads as poor rather than relaxed. Pressed clothes and clean shoes will materially change how you're treated in shops, hotels and offices. Nobody expects you to be fashionable; they expect you to look like you made an effort.",
+          "severity": "important",
+          "do": "Keep clothes pressed and shoes clean, even for casual sightseeing",
+          "dont": "Don't wander a Chinese city in creased travel gear and scuffed trainers"
+        },
+        {
+          "title": "Modesty rules are milder than you expect",
+          "body": "Shorts, skirts and bare arms are entirely normal in Chinese summers and no religious dress code applies in daily life. Visible cleavage is less common and draws more attention than in the West. In Buddhist and Taoist temples, and especially in mosques in Xi'an, Ningxia or Xinjiang, cover shoulders and knees, take off your hat, and don't step on the raised wooden thresholds in temple doorways.",
+          "severity": "important",
+          "do": "Cover shoulders and knees in temples and step over, not on, thresholds",
+          "dont": "Don't assume a strict national dress code — outside temples there isn't one"
+        },
+        {
+          "title": "Sun is the enemy, not the goal",
+          "body": "Pale skin is widely prized, so you'll see parasols in city streets, long UV sleeves on scooter riders, and full-face swim masks at the beach. Sunbathing to get a tan is uncommon and quietly baffling to many people. Don't mock the parasols — and if you're pale and someone compliments your skin, that's a real compliment.",
+          "severity": "good-to-know",
+          "do": "Take a small umbrella for sun as well as rain — everyone does",
+          "dont": "Don't joke about parasols or face-kinis; the aesthetic is sincere"
+        },
+        {
+          "title": "Business dress by city and sector",
+          "body": "Beijing, state-linked business, finance and law still call for a conservative dark suit for a first meeting. Tech and creative work in Shenzhen, Hangzhou and Chengdu is genuinely casual and a suit there can look stiff. The safe rule is to dress one notch above your host for the first meeting, then calibrate down, and to avoid out-dressing the most senior person in the room.",
+          "severity": "important",
+          "do": "Wear a dark suit to a first Beijing meeting and adjust after you've seen the room",
+          "dont": "Don't turn up more expensively dressed than the most senior person present"
+        },
+        {
+          "title": "The heating line runs through the middle",
+          "body": "Central heating is provided in cities north of the Qinling-Huai line and simply doesn't exist south of it, so Shanghai, Chengdu and Wuhan apartments in January can be colder inside than out. Northern winters are severe — Beijing well below freezing, Harbin around -25°C — but indoors is tropical. Pack thermals for the south and layers you can shed for the north.",
+          "severity": "important",
+          "do": "Pack thermals for a southern Chinese winter — indoors is unheated",
+          "dont": "Don't assume 'south' means warm indoors in a Chinese January"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Chinese business runs on hierarchy, relationships and WeChat, in roughly that order. Deals are made around a table with food on it, and the contract records the relationship rather than replacing it.",
+      "rules": [
+        {
+          "title": "Business cards get both hands",
+          "body": "Present your 名片 (míngpiàn) with both hands, Chinese side facing the recipient, and receive theirs the same way. Read it properly for a few seconds, say the person's title out loud, and place it on the table in front of you for the duration of the meeting. Writing on someone's card, pocketing it instantly, or shoving it into a back pocket is a real insult.",
+          "severity": "essential",
+          "do": "Offer and receive cards with both hands, read them, and lay them on the table",
+          "dont": "Don't write on a card or slide it straight into your back pocket"
+        },
+        {
+          "title": "Seniority sets the room",
+          "body": "The most senior person enters first, sits facing the door, speaks first and last, and is addressed first. Delegations are seated by rank and banquet seating is prescribed, so wait to be shown your chair. Crucially, the person negotiating may not be the person deciding — the real decision happens elsewhere, so identify the decision-maker early and never go around your counterpart to reach them.",
+          "severity": "essential",
+          "do": "Wait to be seated, address the senior person first, and find out who decides",
+          "dont": "Don't contact your counterpart's boss directly to move things along"
+        },
+        {
+          "title": "WeChat is the entire office",
+          "body": "微信 (WeChat) is email, phone, calendar, contract-chasing and payment in one, and business relationships live there rather than in inboxes. You'll add people by scanning a QR code at the end of a meeting. Voice messages are normal and so are replies at 11pm and on Sunday — install it before you travel, because setting it up from outside China is harder than it should be.",
+          "severity": "essential",
+          "do": "Set up WeChat before you fly and scan QR codes to add contacts",
+          "dont": "Don't rely on email for a fast answer from a Chinese counterpart"
+        },
+        {
+          "title": "The relationship precedes the contract",
+          "body": "Guanxi (关系) is the network of reciprocal obligation that makes things happen, and it is built at dinner, over baijiu, and through favours done and returned. The banquet is not a break from the negotiation, it is the negotiation. Expect a signed contract to be treated as a snapshot of the relationship at a moment in time — reopening terms later isn't bad faith to your counterpart, so build in room for it.",
+          "severity": "important",
+          "do": "Accept every dinner invitation and treat it as core business time",
+          "dont": "Don't skip the banquet to 'get straight to the paperwork'"
+        },
+        {
+          "title": "Punctuality, and the two dead weeks",
+          "body": "Be early — Chinese counterparts often arrive well before the stated time, and lateness is read as disrespect for their rank as much as their schedule. Then plan around the calendar: Chinese New Year, which falls between late January and mid-February, shuts the country for one to two weeks and factories for considerably longer, and the National Day Golden Week from 1 to 7 October does the same. Nothing gets decided in either window.",
+          "severity": "essential",
+          "do": "Arrive ten minutes early and schedule around Chinese New Year and 1-7 October",
+          "dont": "Don't book a factory visit for the fortnight around Chinese New Year"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Daily life in China is intensely digital and lightly bureaucratic — your phone is your wallet, your passport is your ID, and half the internet you know doesn't work. Preparing for those three things before you land removes most of the friction.",
+      "rules": [
+        {
+          "title": "Your phone is your wallet",
+          "body": "Alipay (支付宝) and WeChat Pay run almost everything, from taxis to street-food stalls to temple entry, and both now accept foreign cards linked directly in the app. Cash is legal tender and merchants are required to accept it, but many genuinely cannot make change and will look stricken. Set both apps up and verify them before you fly, and get a local eSIM so you're not dependent on hotel wifi.",
+          "severity": "essential",
+          "do": "Link a foreign card to Alipay and WeChat Pay before you arrive",
+          "dont": "Don't plan to run a China trip on cash and a foreign credit card"
+        },
+        {
+          "title": "The internet you know is blocked",
+          "body": "Google (including Maps and Gmail), WhatsApp, Instagram, Facebook, X, YouTube and most Western news sites are inaccessible from mainland China. VPNs occupy a legal grey area — unauthorised ones are against regulations and enforcement against tourists is rare but the services themselves are unreliable, especially around political dates. Download offline maps, install Amap or Baidu Maps and a translation app, and tell people at home you'll be slow to reply.",
+          "severity": "essential",
+          "do": "Download offline maps and install Amap plus a translation app before you land",
+          "dont": "Don't assume Google Maps or WhatsApp will work once you're in the mainland"
+        },
+        {
+          "title": "Carry your passport everywhere",
+          "body": "You need the physical passport to buy train tickets, check into any hotel, buy a SIM card, enter many museums and sites, and register with police if you're staying in a private home. Every metro station has bag scanners and you'll queue through them daily. Hotels must be licensed to take foreign guests, so check before booking somewhere small.",
+          "severity": "essential",
+          "do": "Keep your actual passport on you, not a photo of it, every day",
+          "dont": "Don't book an unlicensed guesthouse — it can't legally register you"
+        },
+        {
+          "title": "No tipping, no haggling in shops",
+          "body": "Tipping is not customary anywhere in mainland China and pressing money on a waiter or driver creates confusion rather than gratitude. Taxis run on the meter and Didi is the local ride app; refuse any driver who wants to negotiate a flat fare. Haggling belongs only in tourist markets and antiques stalls — trying it in a shop, a chain restaurant or a supermarket just looks strange.",
+          "severity": "important",
+          "do": "Use Didi or an insist-on-the-meter taxi, and pay the marked price in shops",
+          "dont": "Don't tip in restaurants or taxis, and don't haggle outside tourist markets"
+        },
+        {
+          "title": "Where not to point a camera",
+          "body": "Photographing military installations, police, border facilities, some government buildings and airport or port security areas is prohibited and can lead to detention, deleted phones or worse — this is one area where the rules are enforced literally. Elsewhere, photography is easy and welcome. Ask before photographing individuals, especially children and especially in ethnic-minority regions, where being treated as scenery is a live grievance.",
+          "severity": "essential",
+          "do": "Ask before photographing people, and put the camera away near anything official",
+          "dont": "Don't photograph soldiers, police, border posts or military installations"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "China is officially atheist, practically syncretic, and politically closed on a defined set of subjects. Knowing which topics are simply not up for discussion with strangers is the most useful thing a visitor can carry.",
+      "rules": [
+        {
+          "title": "The political red lines are real",
+          "body": "Taiwan, Tibet, Tiananmen 1989, Xinjiang and Hong Kong are not debate topics — public criticism of the Communist Party or of China's territorial claims can carry legal consequences, and messaging apps including WeChat are monitored. Chinese friends may raise these privately; follow their lead, keep it private, and never push someone to state a view. Also treat maps as political: Taiwan is shown as part of China on every official map here.",
+          "severity": "essential",
+          "do": "Let Chinese friends raise politics privately and listen without pushing",
+          "dont": "Don't debate Taiwan, Tibet or Tiananmen in public or over WeChat"
+        },
+        {
+          "title": "Numbers and colours carry weight",
+          "body": "四 (sì, four) sounds like 死 (sǐ, death), so buildings skip the fourth and fourteenth floors, hospital wards avoid the number, and flats on those floors sell for less. Eight is prosperity and shows up in prices and phone numbers people pay extra for. Red is celebration and luck; white and black belong to funerals — never wrap a gift in white, and never write a living person's name in red ink, which historically marked the dead.",
+          "severity": "important",
+          "do": "Use red and gold for anything celebratory and build numbers around 8",
+          "dont": "Don't write a Chinese person's name in red ink or gift anything in fours"
+        },
+        {
+          "title": "Ancestors, ghosts and the lunar calendar",
+          "body": "Ancestor veneration is alive and practical: at Qingming in early April families sweep graves and burn offerings, and during the seventh lunar month — Hungry Ghost Festival — you'll see small fires of joss paper on pavements and street corners. Don't step on or over them, don't kick the ash, and don't photograph a family mid-ritual. Mid-Autumn Festival, with mooncakes given as gifts, is the other date that shapes the calendar.",
+          "severity": "important",
+          "do": "Walk around pavement offerings and give them space",
+          "dont": "Don't step over burning joss paper or photograph a family's grave ritual"
+        },
+        {
+          "title": "Religion is practised, and regulated",
+          "body": "Buddhism, Taoism, Islam, Catholicism and Protestantism are practised widely through state-registered venues, and temples are working places of worship as well as tourist sites. Religious activity outside registered venues is restricted, and it is illegal for foreigners to proselytise or distribute religious materials in China — this is a real law with real enforcement, not a formality. Visit, observe, donate if you like, but don't hand anything out.",
+          "severity": "essential",
+          "do": "Visit temples respectfully and donate quietly if you want to",
+          "dont": "Don't preach, run religious meetings, or hand out religious literature"
+        },
+        {
+          "title": "LGBTQ+ status: legal, not protected",
+          "body": "Homosexuality was decriminalised in 1997 and removed from the official list of mental illnesses in 2001, but there is no same-sex marriage, no anti-discrimination protection, and LGBTQ+ organisations, media and campus groups face steady restriction and censorship. Shanghai, Chengdu and Beijing have real scenes; smaller cities and rural areas are far more conservative, and family pressure to marry is intense. Public affection of any kind, gay or straight, is generally low-key.",
+          "severity": "important",
+          "do": "Expect city scenes to be lively and keep public affection understated anywhere",
+          "dont": "Don't assume legal decriminalisation means legal protection or social ease"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You're introduced to Zhang Wei, a company director. What do you call him?",
+      "options": [
+        "Mr Wei, using the personal name",
+        "Wei Zhang, reordering to Western style",
+        "Director Zhang, or Mr Zhang",
+        "Zhang, since he introduced himself that way"
+      ],
+      "answer": 2,
+      "explain": "The family name comes first in Chinese, so Zhang is the surname. Surname plus title is the correct register until you're invited to be less formal.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "A Chinese colleague says your Mandarin is excellent. It isn't. What do you say?",
+      "options": [
+        "\"Thank you, I've worked hard at it\"",
+        "\"Nǎli nǎli\" — waving the compliment off",
+        "\"I know, it's coming along well\"",
+        "Nothing, and change the subject quickly"
+      ],
+      "answer": 1,
+      "explain": "Deflecting praise is the polite reflex here. Accepting a compliment flatly reads as boastful, and 'nǎli nǎli' is exactly the move.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "You pause mid-meal at a Beijing restaurant. Where do the chopsticks go?",
+      "options": [
+        "Upright in the rice bowl so they stay clean",
+        "Crossed on the tablecloth beside your plate",
+        "Held in your left hand while you drink",
+        "Flat on the rest, or across the rim of your bowl"
+      ],
+      "answer": 3,
+      "explain": "Chopsticks standing upright in rice mimic funeral incense and will stop the table cold. Rest them flat on the holder or across the bowl.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "Your host raises a glass of baijiu and says \"gānbēi\". What are you agreeing to?",
+      "options": [
+        "Draining the glass in one",
+        "A sip, at your own pace",
+        "A toast to the company's future",
+        "Buying the next round"
+      ],
+      "answer": 0,
+      "explain": "Gānbēi literally means 'dry the glass'. If you want to sip instead, say 'suíyì' — and declining alcohol entirely is perfectly acceptable now.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You want to thank a Chinese business contact with a gift. Which one works?",
+      "options": [
+        "An elegant desk clock from your city",
+        "A set of four fine drinking glasses",
+        "Good whisky or chocolate from your country",
+        "A quality umbrella in his company's colours"
+      ],
+      "answer": 2,
+      "explain": "Clocks evoke funerals, fours evoke death, and umbrellas sound like separation. A well-presented imported speciality carries face and no bad meanings.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You offer a gift and your host firmly refuses it. What do you do?",
+      "options": [
+        "Put it away — refusing means no here",
+        "Leave it on the table and say nothing more",
+        "Offer again gently; the first refusal is ritual",
+        "Apologise for choosing the wrong thing"
+      ],
+      "answer": 2,
+      "explain": "Offering and refusing is a two-step ritual on both sides. Press gently and it will be accepted with both hands, then usually set aside unopened.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "A supplier says your delivery deadline would be \"a bit difficult\". What have you heard?",
+      "options": [
+        "A negotiating position — push and they'll agree",
+        "A no, delivered so nobody loses face",
+        "A request for more money",
+        "A genuine maybe, pending their schedule"
+      ],
+      "answer": 1,
+      "explain": "'A bit difficult', 'inconvenient' and 'we'll study it' are refusals. Forcing an explicit no costs both sides face and gets you nowhere.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "In a meeting, your Chinese counterpart makes a factual error about your product. What now?",
+      "options": [
+        "Correct it clearly so the room has the facts",
+        "Correct it, but joke about it to soften the blow",
+        "Say nothing ever and let the error stand",
+        "Let it go, then clarify privately afterwards"
+      ],
+      "answer": 3,
+      "explain": "Public correction takes face and the damage outlasts the point. Fix it one-to-one afterwards, or route it through a written follow-up.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "It's January and you're spending a week in Chengdu. What's the packing surprise?",
+      "options": [
+        "Bring thermals — southern buildings have no central heating",
+        "Bring shorts; the south stays mild all winter",
+        "Bring only light layers, since indoors is heated",
+        "Bring a raincoat; the cold is never the issue"
+      ],
+      "answer": 0,
+      "explain": "Central heating is provided only north of the Qinling-Huai line. Shanghai, Chengdu and Wuhan flats in January can feel colder inside than out.",
+      "difficulty": 3,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You're visiting a working Buddhist temple in Hangzhou. What do you get right?",
+      "options": [
+        "Remove your shoes entirely before entering",
+        "Cover shoulders and knees, hat off, step over thresholds",
+        "Dress as you like; no dress code applies in China",
+        "Wear white as a mark of respect to the monks"
+      ],
+      "answer": 1,
+      "explain": "Temples are working places of worship: cover up, remove your hat, and step over the raised wooden threshold rather than onto it.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Someone hands you a business card at a Shanghai meeting. What's the sequence?",
+      "options": [
+        "Take it, thank them, pocket it, carry on",
+        "Take it with one hand and note their name on it",
+        "Both hands, read it, say their title, lay it on the table",
+        "Both hands, then swap immediately to WeChat instead"
+      ],
+      "answer": 2,
+      "explain": "The card stands in for the person: two hands, a genuine read, and it stays visible on the table. Writing on it or pocketing it instantly is an insult.",
+      "difficulty": 1,
+      "category": "businessWork"
+    },
+    {
+      "q": "You're planning a factory visit for early February. What should you check first?",
+      "options": [
+        "Whether Chinese New Year falls in that window",
+        "Whether the Canton Fair is running",
+        "Whether it's within the National Day Golden Week",
+        "Whether the annual audit season has started"
+      ],
+      "answer": 0,
+      "explain": "Chinese New Year lands between late January and mid-February and shuts the country for one to two weeks, with factories closed considerably longer.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You land in Shanghai with a foreign credit card and some cash. What's the problem?",
+      "options": [
+        "Nothing — cards are accepted everywhere now",
+        "Cash is illegal for tourists to use",
+        "Most places want Alipay or WeChat Pay, not your card",
+        "Foreign cards are blocked at Chinese ATMs"
+      ],
+      "answer": 2,
+      "explain": "Daily life runs through Alipay and WeChat Pay. Both now link foreign cards, but set them up and verify them before you fly.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You're checking into a hotel and buying a train ticket the same day. What do you need?",
+      "options": [
+        "A photo of your passport on your phone",
+        "Your physical passport for both",
+        "A Chinese ID number issued on arrival",
+        "Just your booking reference and card"
+      ],
+      "answer": 1,
+      "explain": "The physical passport is required for hotels, train tickets, SIM cards and many attractions. A photo of it won't get you through.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "A hotel has no fourth floor and the lift jumps from 3 to 5. Why?",
+      "options": [
+        "The fourth floor is reserved for staff quarters",
+        "Four is associated with bad luck in business only",
+        "It's a fire-code convention in tall Chinese buildings",
+        "四 (four) sounds like 死 (death), so it's skipped"
+      ],
+      "answer": 3,
+      "explain": "The near-homophone with 'death' means four is avoided in floors, phone numbers and gifts, while eight — which echoes prosperity — commands a premium.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "A Chinese acquaintance asks over WeChat what you think about Taiwan. Best response?",
+      "options": [
+        "Give your honest analysis; they asked directly",
+        "Keep it neutral and move the topic on",
+        "Ask them to state their position first",
+        "Send a news article and let it speak for you"
+      ],
+      "answer": 1,
+      "explain": "WeChat is monitored, and political discussion can create real risk for the Chinese person on the other end more than for you. Stay neutral in writing.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "你好",
+      "roman": "Nǐ hǎo",
+      "english": "Hello",
+      "context": "Universal opener; 您好 (nín hǎo) is the polite version for elders"
+    },
+    {
+      "native": "谢谢",
+      "roman": "Xièxie",
+      "english": "Thank you",
+      "context": "Say it with both hands when receiving anything"
+    },
+    {
+      "native": "请问",
+      "roman": "Qǐngwèn",
+      "english": "Excuse me, may I ask",
+      "context": "The polite way to open any question to a stranger"
+    },
+    {
+      "native": "对不起",
+      "roman": "Duìbuqǐ",
+      "english": "Sorry",
+      "context": "For real apologies; 不好意思 is the lighter everyday version"
+    },
+    {
+      "native": "再见",
+      "roman": "Zàijiàn",
+      "english": "Goodbye",
+      "context": "Leaving a shop, a meeting or a meal"
+    },
+    {
+      "native": "多少钱",
+      "roman": "Duōshao qián",
+      "english": "How much is it?",
+      "context": "Market stalls and taxis; expect the answer on a calculator"
+    },
+    {
+      "native": "太好吃了",
+      "roman": "Tài hǎochī le",
+      "english": "That's delicious",
+      "context": "The fastest way to a Chinese host's heart, at any table"
+    },
+    {
+      "native": "不用了，谢谢",
+      "roman": "Bùyòng le, xièxie",
+      "english": "No thanks, I don't need it",
+      "context": "A firm but polite exit from street touts and hard sells"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Set up Alipay and WeChat Pay before you fly — cash is a last resort",
+    "Carry your physical passport: hotels, trains and SIM cards all need it",
+    "Never stand chopsticks upright in a bowl of rice",
+    "Offer and receive cards, gifts and money with both hands",
+    "Google, WhatsApp and Instagram are blocked — get offline maps first",
+    "Don't tip; nobody expects it and it causes confusion",
+    "Avoid clocks, umbrellas, knives and anything in fours as gifts",
+    "Don't photograph police, soldiers, borders or military sites"
+  ],
+  "taboos": [
+    {
+      "title": "Debating Taiwan, Tibet or Tiananmen",
+      "why": "These are legally sensitive, not merely awkward. Public criticism can carry consequences, and a written exchange on WeChat puts your Chinese friend at more risk than you."
+    },
+    {
+      "title": "Sharing a pear with someone",
+      "why": "分梨 (splitting a pear) sounds exactly like 分离, to separate. Give a whole pear or none at all, especially to a couple or a close friend."
+    },
+    {
+      "title": "Giving a man a green hat",
+      "why": "'Wearing a green hat' means your wife is cheating on you. It is a specific, well-understood humiliation and there is no innocent reading of the gift."
+    },
+    {
+      "title": "Writing a name in red ink",
+      "why": "Red ink on a person's name historically marked the dead or the condemned. Sign cards and write names in black or blue."
+    },
+    {
+      "title": "Making someone lose face publicly",
+      "why": "Correcting or contradicting a person in front of colleagues or family causes damage that long outlasts the point you were making. Take it aside instead."
+    },
+    {
+      "title": "Handing out religious materials",
+      "why": "Proselytising and distributing religious literature by foreigners is illegal in China and enforced. Worship and visit freely; don't hand anything out."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "One-handed numbers six to ten",
+      "meaning": "Prices get signed across a noisy market: thumb-and-pinky is six, pinched fingertips seven, thumb-and-index eight, crossed index fingers ten",
+      "warning": false
+    },
+    {
+      "gesture": "Tapping two fingers on the table",
+      "meaning": "Thanks the person pouring your tea without interrupting the conversation; Cantonese in origin, now understood almost everywhere",
+      "warning": false
+    },
+    {
+      "gesture": "Beckoning with palm down, fingers scooping",
+      "meaning": "The normal 'come here'; the Western palm-up curled finger is how you'd call an animal and lands as rude",
+      "warning": true
+    },
+    {
+      "gesture": "Pointing at a person with one finger",
+      "meaning": "Reads as accusatory and confrontational; gesture with an open hand, palm up, instead",
+      "warning": true
+    },
+    {
+      "gesture": "Applauding back when applauded",
+      "meaning": "If a group claps as you enter or after an introduction, you clap back at them — standing there smiling looks self-satisfied",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "The whole country runs on one time zone, Beijing time, so the sun can rise close to 10am in Kashgar.",
+    "Mandarin and Cantonese are as different in speech as Spanish and Romanian, yet share almost the same written language.",
+    "China's high-speed rail network is longer than every other country's put together — well over 45,000 km of it.",
+    "Buildings skip the fourth floor the way Western ones skip the thirteenth, and flats on floor 4 sell for measurably less.",
+    "Ask for 白开水 (báikāishuǐ) and you'll get a cup of plain boiled water, served warm, in the middle of August.",
+    "The Great Wall isn't one wall but layers built over two thousand years — and no, you can't pick it out from space with the naked eye."
+  ],
+  "tipping": {
+    "summary": "Tipping isn't part of the culture — none expected in restaurants, taxis, bars or salons",
+    "restaurant": "None; only hotels add a service charge",
+    "taxi": "None — use the meter or pay through Didi",
+    "hotel": "None locally; ¥10-20 a bag at international hotels",
+    "cafeBar": "None; tip jars appear only in expat bars"
+  },
+  "bestPhrase": "谢谢 (Xièxie — thank you; say it constantly, and with both hands when you're handed anything)"
+}

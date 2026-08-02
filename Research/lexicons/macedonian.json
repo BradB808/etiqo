@@ -1,0 +1,70 @@
+{
+  "code": "macedonian",
+  "language": "Macedonian",
+  "pronunciationTips": [
+    "Stress usually falls on the third syllable from the end, and on the first in two syllable words. Recent loanwords can keep their foreign stress.",
+    "ј is the y in yes, ц is the ts in cats, ш is sh, ж is the s in measure, ч is ch and џ is the j in jam.",
+    "ќ and ѓ are soft, roughly the t in tune and the d in dune said with the tongue flat against the roof of the mouth.",
+    "Every vowel is short and clean. е is always 'eh' and о is always 'oh', they never glide into a second sound."
+  ],
+  "note": "Past tense marks gender: a woman says се загубив the same way, but adjectives change, so a woman is вегетаријанка, a man вегетаријанец.",
+  "words": [
+    { "native": "Здраво", "roman": "ZDRA-vo", "english": "hello", "category": "greetings" },
+    { "native": "Довидување", "roman": "do-vee-DOO-va-nye", "english": "goodbye", "category": "greetings" },
+    { "native": "Ве молам", "roman": "ve MO-lam", "english": "please", "category": "greetings" },
+    { "native": "Благодарам", "roman": "bla-go-DA-ram", "english": "thank you", "category": "greetings" },
+    { "native": "Извинете", "roman": "iz-vee-NE-te", "english": "excuse me", "category": "greetings" },
+    { "native": "Да", "roman": "da", "english": "yes", "category": "greetings" },
+    { "native": "Не", "roman": "ne", "english": "no", "category": "greetings" },
+
+    { "native": "Вода", "roman": "VO-da", "english": "water", "category": "survival" },
+    { "native": "Храна", "roman": "HRA-na", "english": "food", "category": "survival" },
+    { "native": "Тоалет", "roman": "TO-a-let", "english": "toilet", "category": "survival" },
+    { "native": "Помош", "roman": "PO-mosh", "english": "help", "category": "survival" },
+    { "native": "Не разбирам", "roman": "ne RAZ-bee-ram", "english": "I don't understand", "category": "survival" },
+    { "native": "Зборувате ли англиски?", "roman": "zbo-ROO-va-te lee AN-glees-kee", "english": "do you speak English", "category": "survival" },
+    { "native": "Колку чини?", "roman": "KOL-ku CHEE-nee", "english": "how much", "category": "survival" },
+    { "native": "Каде е?", "roman": "KA-de e", "english": "where is", "category": "survival" },
+
+    { "native": "еден", "roman": "E-den", "english": "one", "category": "numbers" },
+    { "native": "два", "roman": "dva", "english": "two", "category": "numbers" },
+    { "native": "три", "roman": "tree", "english": "three", "category": "numbers" },
+    { "native": "четири", "roman": "CHE-tee-ree", "english": "four", "category": "numbers" },
+    { "native": "пет", "roman": "pet", "english": "five", "category": "numbers" },
+    { "native": "шест", "roman": "shest", "english": "six", "category": "numbers" },
+    { "native": "седум", "roman": "SE-doom", "english": "seven", "category": "numbers" },
+    { "native": "осум", "roman": "O-soom", "english": "eight", "category": "numbers" },
+    { "native": "девет", "roman": "DE-vet", "english": "nine", "category": "numbers" },
+    { "native": "десет", "roman": "DE-set", "english": "ten", "category": "numbers" },
+
+    { "native": "лево", "roman": "LE-vo", "english": "left", "category": "directions" },
+    { "native": "десно", "roman": "DES-no", "english": "right", "category": "directions" },
+    { "native": "право напред", "roman": "PRA-vo NA-pred", "english": "straight on", "category": "directions" },
+    { "native": "тука", "roman": "TOO-ka", "english": "here", "category": "directions" },
+    { "native": "станица", "roman": "STA-nee-tsa", "english": "station", "category": "directions" },
+    { "native": "аеродром", "roman": "a-e-ro-DROM", "english": "airport", "category": "directions" },
+
+    { "native": "сметка", "roman": "SMET-ka", "english": "bill", "category": "food" },
+    { "native": "мени", "roman": "ME-nee", "english": "menu", "category": "food" },
+    { "native": "вегетаријанец", "roman": "ve-ge-ta-ree-YA-nets", "english": "vegetarian", "category": "food" },
+    { "native": "без месо", "roman": "bez ME-so", "english": "no meat", "category": "food" },
+    { "native": "вкусно", "roman": "VKOOS-no", "english": "delicious", "category": "food" },
+    { "native": "кафе", "roman": "KA-fe", "english": "coffee", "category": "food" },
+    { "native": "алергија", "roman": "a-LER-gee-ya", "english": "allergy", "category": "food" },
+
+    { "native": "пари", "roman": "PA-ree", "english": "money", "category": "shopping" },
+    { "native": "готовина", "roman": "go-TO-vee-na", "english": "cash", "category": "shopping" },
+    { "native": "картичка", "roman": "KAR-teech-ka", "english": "card", "category": "shopping" },
+    { "native": "скапо", "roman": "SKA-po", "english": "expensive", "category": "shopping" },
+    { "native": "фискална сметка", "roman": "FEES-kal-na SMET-ka", "english": "receipt", "category": "shopping" },
+
+    { "native": "денес", "roman": "DE-nes", "english": "today", "category": "time" },
+    { "native": "утре", "roman": "OO-tre", "english": "tomorrow", "category": "time" },
+    { "native": "сега", "roman": "SE-ga", "english": "now", "category": "time" },
+    { "native": "Колку е часот?", "roman": "KOL-ku e CHA-sot", "english": "what time is it", "category": "time" },
+
+    { "native": "полиција", "roman": "po-LEE-tsee-ya", "english": "police", "category": "emergency" },
+    { "native": "болница", "roman": "BOL-nee-tsa", "english": "hospital", "category": "emergency" },
+    { "native": "Се загубив", "roman": "se ZA-goo-biv", "english": "I'm lost", "category": "emergency" }
+  ]
+}

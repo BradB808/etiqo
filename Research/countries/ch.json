@@ -1,0 +1,688 @@
+{
+  "id": "ch",
+  "tagline": "Four languages, one shared love of doing it properly",
+  "overview": "Switzerland is not one culture but a working agreement between several: German-speaking cantons in the north and east, French-speaking Romandie in the west, Italian Ticino in the south, and a few Romansh valleys in Graubünden, all bound by direct democracy and a fierce attachment to local independence. What they share is a belief that rules exist because everyone voted for them, that privacy is close to sacred, and that being on time is a form of respect rather than a personality trait. It feels formal and slightly cool at first, and then extremely reliable for the rest of your life.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 5,
+    "directness": 3,
+    "personalSpace": 4,
+    "hierarchy": 3,
+    "expressiveness": 2
+  },
+  "greeting": {
+    "native": "Grüezi",
+    "roman": "Gruezi",
+    "english": "Hello (Swiss German)",
+    "note": "Said with a firm handshake and eye contact when you're introduced, and called out to the room whenever you enter a shop, lift or waiting room — in Romandie it's bonjour, in Ticino buongiorno."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Swiss greeting is a small ceremony performed constantly and taken seriously, and it changes as you cross the country. Grüezi in Zurich, bonjour in Geneva, buongiorno in Lugano — get the language region right and you are already halfway to being liked.",
+      "rules": [
+        {
+          "title": "Greet the room when you walk in",
+          "body": "You say grüezi (or bonjour, or buongiorno) as you enter a bakery, a small shop, a doctor's waiting room, a train compartment and, yes, a lift, and you say adieu or uf Wiederluege on the way out. To a group it's grüezi mitenand. Walking in silently and browsing is the single most common thing foreigners do that reads as rude here.",
+          "severity": "important",
+          "do": "Say grüezi as you cross the threshold of any small shop or shared space",
+          "dont": "Don't walk into a village bakery and start pointing at things in silence"
+        },
+        {
+          "title": "Sie and Herr or Frau until invited",
+          "body": "Strangers, shopkeepers, colleagues and anyone older than you get Sie in German, vous in French, Lei in Italian, plus Herr or Frau and the surname. The switch to du or tu is offered, usually by the older or more senior person, and until it is offered you keep your distance. Swiss people also answer the phone by announcing their surname — 'Müller' — rather than saying hello.",
+          "severity": "important",
+          "do": "Default to Sie or vous with everyone and wait to be invited onto first names",
+          "dont": "Don't jump to first names because the meeting felt friendly — it isn't yours to offer"
+        },
+        {
+          "title": "Shake every hand, coming and going",
+          "body": "At any gathering you go round the room shaking hands individually, including with children, and you do it again when you leave. The handshake is firm, brief, with eye contact and your name. Waving a general hello at a group of eight and sitting down is noticed by all eight of them.",
+          "severity": "important",
+          "do": "Work round the whole room with a handshake and your name, arriving and leaving",
+          "dont": "Don't greet a group with a collective wave and take a seat"
+        },
+        {
+          "title": "Three kisses, right cheek first",
+          "body": "Among friends and family the greeting is three light cheek kisses, starting on the right, and this is standard across the French-speaking cantons and common in German-speaking ones too. It's between women, or between a woman and a man; men greeting men shake hands. Two kisses feels like you stopped halfway, which is a very French thing to do.",
+          "severity": "good-to-know",
+          "do": "Follow their lead, offer your right cheek first, and go to three",
+          "dont": "Don't initiate kisses at a business first meeting — that stays a handshake"
+        },
+        {
+          "title": "Greet everyone you pass on a trail",
+          "body": "On a mountain path, a forest track or a village lane, you greet every single person you pass — grüezi, grüessech, bonjour, salut — and they greet you back. The higher and quieter the trail, the more absolute the rule. It surprises visitors who have just been ignored all week in Zurich main station, where the rule flips completely.",
+          "severity": "good-to-know",
+          "do": "Say grüezi to every walker you meet once you're out of town",
+          "dont": "Don't stride past a hiker looking at your boots — it's the one place silence stings"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Swiss meals run to the clock: lunch from 12:00 to about 13:30 and dinner from 18:30 to around 20:30, with kitchens outside the big cities closing by 21:00 and many restaurants shut on Sunday and Monday. Book, arrive on time, and expect the ritual around the meal to matter as much as the food.",
+      "rules": [
+        {
+          "title": "Nobody eats before 'En Guete'",
+          "body": "Wait until everyone is served and the host says en Guete, bon appétit or buon appetito, and say it back before you pick up your fork. At a restaurant the server will say it to you as the plates land, and diners at neighbouring tables sometimes do too. Starting early is the Swiss equivalent of grabbing.",
+          "severity": "important",
+          "do": "Wait for the whole table to be served, then say en Guete before starting",
+          "dont": "Don't begin eating while someone's plate is still in the kitchen"
+        },
+        {
+          "title": "Fondue has actual rules",
+          "body": "You get one long fork, you spear the bread through the crust, you stir a figure of eight to keep the cheese moving, and you never let your fork touch your mouth before it goes back in the pot. Drink white wine, kirsch or black tea with it and skip the iced water, which Swiss tradition holds will set the cheese in your stomach. Losing your bread in the pot traditionally costs you the next round of drinks, or a swim in the lake if the company is unkind.",
+          "severity": "good-to-know",
+          "do": "Stir in a figure of eight and fight for la religieuse, the crust at the bottom",
+          "dont": "Don't order a cold beer or ice water with fondue, and don't lick your fork"
+        },
+        {
+          "title": "Apéro is its own institution",
+          "body": "The apéro is a pre-dinner drink with nibbles that Swiss people organise deliberately and attend punctually: a work apéro at 17:00, an apéro at a friend's at 18:00. An 'apéro riche' has enough food that it replaces dinner entirely, so don't eat beforehand and don't expect a table. It's the standard way Swiss colleagues socialise without committing to a whole evening.",
+          "severity": "good-to-know",
+          "do": "Turn up at the stated apéro time and stay standing — it's a mingling format",
+          "dont": "Don't skip lunch expecting an apéro riche to be a full sit-down dinner"
+        },
+        {
+          "title": "Toast each person by name",
+          "body": "Glasses go up with Prost, Santé, Salute or Viva, and you clink with each person individually, saying their name and looking straight into their eyes as the glasses touch. You clink around the table one by one rather than in a single mass collision, and you never cross arms with the person next to you. Then you put the glass on the table before you drink.",
+          "severity": "important",
+          "do": "Clink individually, say the name, hold eye contact through the clink",
+          "dont": "Don't reach across someone's arm to clink, and don't drink before you've toasted"
+        },
+        {
+          "title": "Say the total, don't leave coins",
+          "body": "In Switzerland you pay at the table and the server comes with a wallet. Say 'zusammen' or 'getrennt' — together or separately — and Swiss servers will split a bill six ways without blinking. When you pay, state the rounded-up total rather than leaving change behind — for a 46.50 bill you say 'fünfzig' — and since service is legally included, that rounding is the whole of the tip.",
+          "severity": "important",
+          "do": "State the rounded total out loud when handing over your card or notes",
+          "dont": "Don't leave coins on the table and walk out — it isn't how tipping works here"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Being invited into a Swiss home takes time and means something, because Swiss people separate private life from everything else quite deliberately. Once you're in, the expectations are precise and easy to meet.",
+      "rules": [
+        {
+          "title": "Shoes off, slippers on",
+          "body": "In almost every Swiss home you take your shoes off in the hall, and your host will very likely produce a pair of Finken or Pantoffeln — guest slippers — for you. This holds for dinner parties as much as casual visits, so wear socks that can take the exposure. If nobody offers slippers, socks are perfectly fine.",
+          "severity": "important",
+          "do": "Take your shoes off at the door and accept the guest slippers offered",
+          "dont": "Don't keep your shoes on because the invitation felt formal"
+        },
+        {
+          "title": "Not one minute early, not five late",
+          "body": "A Swiss dinner invitation for 19:00 means arriving between 19:00 and 19:05. Early is intrusive because your host is still finishing, and late is disrespectful because the food is timed. If you are genuinely delayed, call rather than text, and give the real arrival time rather than an optimistic one.",
+          "severity": "essential",
+          "do": "Aim to ring the doorbell within five minutes after the stated hour",
+          "dont": "Don't arrive fifteen minutes early to be helpful — nobody wants help yet"
+        },
+        {
+          "title": "Flowers, but check which ones",
+          "body": "Bring flowers, good wine or Swiss chocolate. Flowers should be an odd number and unwrapped when you hand them over, and you skip chrysanthemums and white lilies, which are for graves, and red roses, which say something else entirely. If the host has children, small sweets for them go down extremely well.",
+          "severity": "important",
+          "do": "Take an odd-numbered bunch out of its paper before handing it over",
+          "dont": "Don't bring chrysanthemums, white lilies or a dozen red roses"
+        },
+        {
+          "title": "Arrange the visit; don't drop in",
+          "body": "Swiss friendship is slow and scheduled — an invitation may be arranged three weeks out, and it will happen exactly as arranged. Turning up unannounced at someone's door is close to unheard of, even between neighbours who like each other. The upside is that a Swiss yes is completely reliable, and a Swiss friendship, once made, tends to last decades.",
+          "severity": "important",
+          "do": "Propose dates well ahead and treat the agreed slot as fixed",
+          "dont": "Don't ring an unexpected doorbell or ask to 'swing by later'"
+        },
+        {
+          "title": "On your birthday, you bring the cake",
+          "body": "In Switzerland the birthday person supplies the treats: you bring a cake, a tray of pastries or a bottle of prosecco to the office, and you often buy the first round when friends take you out. Colleagues will not organise it for you, and forgetting is noticed. Also, never congratulate someone on a birthday before the day itself — wishing early is considered to bring bad luck.",
+          "severity": "good-to-know",
+          "do": "Bring cake to the office on your own birthday and buy the first round",
+          "dont": "Don't wish anyone a happy birthday in advance — it's genuinely unlucky here"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Swiss communication is restrained, precise and allergic to exaggeration. People mean what they say and say slightly less than they mean, which is a useful combination once you stop looking for enthusiasm that was never going to come.",
+      "rules": [
+        {
+          "title": "Money and private life stay private",
+          "body": "Asking what someone earns, what their rent is, what their flat cost or how much they have is a real breach of Swiss privacy, and this extends to personal problems, health and family difficulties, which are not discussed even with close colleagues. Discretion here is not coldness; it's the same instinct that built the banking industry. Weather, hiking, food, trains and the next referendum are all safe.",
+          "severity": "important",
+          "do": "Stick to neutral ground until someone opens a personal door themselves",
+          "dont": "Don't ask what a Swiss person earns or pays in rent, even as small talk"
+        },
+        {
+          "title": "'Das ist schwierig' means no",
+          "body": "The Swiss no is quiet: 'das ist schwierig', 'da müsste man schauen', 'c'est un peu compliqué', or a slow intake of breath and a pause. None of these is an invitation to negotiate. Complaints are handled the same way, at one remove — a written note, an email, a word to the building's caretaker — rather than a face-to-face confrontation.",
+          "severity": "important",
+          "do": "Treat 'that would be difficult' as a decline and change your proposal",
+          "dont": "Don't press for a firm no or turn a disagreement into a public argument"
+        },
+        {
+          "title": "Swiss German is not German",
+          "body": "Schwiizerdütsch is a group of spoken dialects that Swiss Germans use for everything from parliament to texting, and it is not mutually intelligible with standard German. They learn Hochdeutsch at school, write in it, and often feel awkward speaking it — so complimenting a Swiss person on their good German lands badly. In Romandie the French is standard, apart from septante, huitante and nonante for seventy, eighty and ninety.",
+          "severity": "important",
+          "do": "Ask which language region you're in and use its greeting, or default to English",
+          "dont": "Don't tell a Swiss German their German is impressive, or assume they're German"
+        },
+        {
+          "title": "Enthusiasm is measured in whole numbers",
+          "body": "Swiss praise is understated: 'nicht schlecht' — not bad — is a genuine compliment, and 'sehr gut' is close to a standing ovation. Big adjectives, superlatives and hard selling produce suspicion rather than excitement. Humour is dry, aimed at situations rather than people, and self-deprecation always works.",
+          "severity": "good-to-know",
+          "do": "Dial your enthusiasm down and let the facts of your proposal do the work",
+          "dont": "Don't oversell — the bigger your adjectives, the less you'll be believed"
+        },
+        {
+          "title": "A Swiss yes is binding",
+          "body": "'Let's have lunch sometime' is not a Swiss sentence. If someone agrees to something, they will do it on the day and at the time agreed, and they expect exactly the same from you. Vague social enthusiasm that never becomes a date reads as dishonest rather than warm, so only offer what you intend to deliver.",
+          "severity": "important",
+          "do": "Only make an offer you'll follow up, then put it in the calendar",
+          "dont": "Don't make loose friendly promises you have no plan to honour"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Swiss dress is neat, quiet and quietly expensive, in the cities and up the mountain alike. Scruffiness reads as carelessness rather than confidence, and gear that isn't up to the job reads as worse.",
+      "rules": [
+        {
+          "title": "Understated, pressed, and never flashy",
+          "body": "The Swiss standard is well-cut, well-maintained and low-key: good shoes, ironed shirts, discreet watches, muted colours. Wealth is real here and is deliberately not displayed, so heavy branding and loud logos read as insecure rather than successful. In Geneva and Lugano the dressing is a shade more Italian and a shade more considered; Bern and Basel are plainer.",
+          "severity": "good-to-know",
+          "do": "Keep your clothes plain, clean and pressed, and your shoes in good repair",
+          "dont": "Don't wear big visible logos assuming they'll signal status"
+        },
+        {
+          "title": "Dress up a level for business",
+          "body": "Zurich and Geneva banking, insurance and law still mean a proper suit and polished shoes; pharma, tech and engineering run smart casual with a jacket for external meetings. When in doubt, be the more formal person in the room for the first meeting and calibrate downwards afterwards. Tidy grooming counts as much as the clothes.",
+          "severity": "important",
+          "do": "Wear a jacket to a first meeting, then match the room from the second onwards",
+          "dont": "Don't turn up to a Zurich finance meeting in an open-necked shirt and trainers"
+        },
+        {
+          "title": "The mountain is not a photo backdrop",
+          "body": "Swiss mountain culture takes equipment seriously: proper boots, layers, waterproofs, water, a paper map and an eye on the weather, because a valley walk turns into snow within a couple of cable-car stops. Turning up on a glacier trail in trainers gets you genuine disapproval, and a rescue helicopter costs thousands unless you carry Rega patron cover. Check the trail markings — white-red-white means mountain path, white-blue-white means alpine and needs experience.",
+          "severity": "essential",
+          "do": "Wear real boots, carry layers, and read the trail's colour markings before starting",
+          "dont": "Don't set off above the treeline in trainers or ignore an afternoon weather warning"
+        },
+        {
+          "title": "Public saunas are textile-free",
+          "body": "Swiss and German-style public saunas are usually mixed and almost always nude, with swimwear actually forbidden inside the cabin for hygiene reasons; you sit on your towel. Wellness complexes will have a separate textile pool area where swimwear is required. Lake and river swimming at the Badis is entirely normal in summer, and topless sunbathing is unremarkable.",
+          "severity": "good-to-know",
+          "do": "Leave your swimsuit in the locker and take two towels into the sauna area",
+          "dont": "Don't wear swimming shorts into a Swiss sauna cabin — you'll be asked to remove them"
+        },
+        {
+          "title": "At Fasnacht, spectators don't dress up",
+          "body": "Basel's Fasnacht, which starts at 4am on the Monday after Ash Wednesday with all the city lights switched off, is not a fancy-dress party. Costumes and masks belong to the cliques who spend all year preparing, they never remove them in public, and onlookers watch in ordinary clothes while buying a Blaggedde badge to fund it. Lucerne's carnival is looser and more costume-friendly, so check which city you're in.",
+          "severity": "good-to-know",
+          "do": "Buy a Blaggedde badge in Basel and watch in normal clothes",
+          "dont": "Don't turn up to Basel Fasnacht in a costume or try to unmask a performer"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Swiss business is precise, prepared and unhurried in the right places. Decisions come slowly because everyone gets consulted, then arrive fully formed and are honoured to the letter.",
+      "rules": [
+        {
+          "title": "Early is on time, on time is late",
+          "body": "Be in the room and seated before the stated start, because the meeting begins at that minute with the agenda that was circulated days earlier. Being five minutes late requires an apology and an explanation; being fifteen minutes late damages the relationship. Meetings also finish when they said they would, so make your point early rather than saving it.",
+          "severity": "essential",
+          "do": "Arrive five minutes before the meeting and have the agenda already read",
+          "dont": "Don't blame traffic — Swiss trains run to the minute and everyone knows it"
+        },
+        {
+          "title": "Bring the detail, not the pitch",
+          "body": "Swiss counterparts expect documentation in advance, precise numbers, and answers to the awkward questions before they ask them. Improvised presentations, round figures and 'I'll get back to you on that' cost you credibility quickly. Quality, reliability and a clean track record persuade here; energy and vision on their own do not.",
+          "severity": "important",
+          "do": "Send full documents ahead and be able to defend every figure in them",
+          "dont": "Don't wing a Swiss meeting or promise something you haven't checked"
+        },
+        {
+          "title": "Consensus first, then it's final",
+          "body": "Swiss organisations decide collegially — the country's own federal government is a seven-member council that shares power between rival parties — and that habit runs down into companies. Expect several rounds of internal consultation, a slower yes than you wanted, and then complete follow-through. The person across the table often genuinely cannot decide alone, so pressuring them just produces a no.",
+          "severity": "important",
+          "do": "Ask who else needs to sign off and build their timeline into your plan",
+          "dont": "Don't apply deadline pressure or try to close in the room"
+        },
+        {
+          "title": "Freundliche Grüsse, never Grüße",
+          "body": "Written Swiss German business style is formal: 'Sehr geehrte Frau Meier' to open and 'Freundliche Grüsse' to close, with academic titles included in the address line. Swiss keyboards have no ß, so German words are written with a double s — Grüsse, Strasse, Fussball — and using ß marks your email as foreign. In French Switzerland the equivalents are 'Madame, Monsieur' and 'Meilleures salutations'.",
+          "severity": "good-to-know",
+          "do": "Write ss instead of ß and keep the salutation formal until told otherwise",
+          "dont": "Don't open a first business email with 'Hi Peter' or a first name"
+        },
+        {
+          "title": "Everything stops in July and at Fasnacht",
+          "body": "Swiss offices run roughly 08:00 to 17:30 with a real lunch break, and the country genuinely closes down in late July and early August, over Christmas and New Year, and around local festivals. Nothing gets decided in Basel during Fasnacht week or in Zurich on Sechseläuten Monday, and many cantons keep public holidays their neighbours don't. Check the cantonal calendar before you book flights.",
+          "severity": "important",
+          "do": "Check the specific canton's holiday calendar before scheduling anything",
+          "dont": "Don't plan a decision-critical trip for late July or the Basel carnival week"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Swiss public life is a set of quietly enforced systems: the timetable, the rubbish bag, the quiet hours, the crossing light. Almost none of it is explained to you, and almost all of it is checked.",
+      "rules": [
+        {
+          "title": "Buy the ticket before you board",
+          "body": "Swiss trains, trams and buses have no barriers, which visitors mistake for an honour system with no consequences. There are no on-board ticket sales on most services, inspectors are frequent, and a first-offence penalty is around 100 francs on top of the fare, with repeat offenders logged nationally. Buy at the machine or in the SBB app before you step on, and validate a paper ticket where the machine asks you to.",
+          "severity": "essential",
+          "do": "Buy in the SBB app or at the platform machine before boarding, every time",
+          "dont": "Don't board planning to pay the conductor — that option mostly doesn't exist"
+        },
+        {
+          "title": "Sunday is a legally quiet day",
+          "body": "Between 22:00 and 07:00 on weekdays, and all day Sunday, Swiss buildings observe Ruhezeit: no drilling, no vacuuming, no lawn mowing, no laundry or tumble drying in shared rooms, and no glass recycling. These are cantonal and building rules and neighbours do enforce them, usually by a note first and the police second. The story that you can't flush a toilet after 10pm is house-rules folklore, but the noise limits are entirely real.",
+          "severity": "essential",
+          "do": "Keep noise down after 22:00 and save laundry and bottles for a weekday",
+          "dont": "Don't run a washing machine or take bottles to the glass bank on a Sunday"
+        },
+        {
+          "title": "The rubbish bag is the wrong bag",
+          "body": "Most communes require household waste in an official taxed bag — the blue Züri-Sack in Zurich, the Bebbi-Sagg in Basel — bought at supermarkets, and everything else must be sorted: PET, aluminium, glass by colour, paper tied in bundles on collection day. Putting general waste out in a supermarket carrier bag earns a fine, and some communes employ inspectors who go through illegally dumped bags to find a name and address inside.",
+          "severity": "important",
+          "do": "Buy the official commune bag and sort PET, glass, paper and aluminium separately",
+          "dont": "Don't put waste out in an ordinary bin bag or leave it out on the wrong day"
+        },
+        {
+          "title": "Cross on green, and only on green",
+          "body": "Drivers stop dead at zebra crossings, so step out confidently once you've made eye contact. But a red pedestrian light is obeyed even at 3am on an empty street, and crossing against it is a fineable offence as well as a social one — you will be tutted at by a stranger. On the road, motorway use requires a vignette sticker, speed cameras are everywhere, and fines are calculated from your income and can run to five or six figures.",
+          "severity": "important",
+          "do": "Wait for the green man however empty the road, and buy a motorway vignette",
+          "dont": "Don't speed 'a little' — Swiss fines scale with your salary and hurt accordingly"
+        },
+        {
+          "title": "Shops shut early, and all of Sunday",
+          "body": "Most shops close around 18:30 or 19:00 on weekdays, 17:00 or 18:00 on Saturdays, and stay shut all day Sunday, with Thursday late opening in many towns. The exceptions are shops inside main railway stations and at petrol stations, which is why Zurich Hauptbahnhof is full of people buying groceries on a Sunday afternoon. Plan your food shopping around it or plan to eat at the station.",
+          "severity": "important",
+          "do": "Do your shopping by Saturday afternoon, or head to a main station on Sunday",
+          "dont": "Don't count on a Sunday supermarket run — outside stations there isn't one"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Switzerland's identity is built on not being any of its large neighbours, on voting about everything, and on keeping a great deal to itself. Respect those three things and you can ask almost anything else.",
+      "rules": [
+        {
+          "title": "Not German, not French, not the EU",
+          "body": "Calling a Swiss person German — or lumping Switzerland in with Germany, France or Italy — is the single most reliable way to irritate someone here. The country is 26 cantons with four national languages, and people identify with their canton first: a Basler and a Zürcher will happily tell you how different they are. Switzerland is also not in the European Union and never has been, though it sits inside Schengen and uses francs, not euros.",
+          "severity": "important",
+          "do": "Ask which canton someone is from — it's the question they actually want",
+          "dont": "Don't say Switzerland is 'basically Germany' or assume it's an EU country"
+        },
+        {
+          "title": "Direct democracy is not a novelty",
+          "body": "Swiss citizens vote roughly four times a year on federal, cantonal and communal questions, from tax rules to army spending to whether farmers should be paid to leave cows' horns on. It genuinely shapes politics, and treating it as a quirky curiosity goes down badly. Political views also don't map neatly onto language regions, so don't assume Romandie is left and the countryside is right.",
+          "severity": "good-to-know",
+          "do": "Ask what's on the next ballot — most people will happily explain it",
+          "dont": "Don't mock a referendum result or describe the system as inefficient"
+        },
+        {
+          "title": "The wartime history is still live",
+          "body": "Swiss neutrality in the Second World War, the treatment of Jewish refugees turned back at the border, the gold trade with the Reichsbank and the decades-long fight over dormant Holocaust-era bank accounts are all matters of genuine national reckoning and continuing debate. Swiss people will discuss it seriously if you ask seriously. Bringing it up as a joke about Nazi gold, or as a jab about tax havens, lands as a cheap shot.",
+          "severity": "important",
+          "do": "Ask about it as history if you're genuinely curious — the debate is open here",
+          "dont": "Don't make Nazi-gold or tax-haven jokes; they aren't funny and don't land"
+        },
+        {
+          "title": "The drug law, plainly",
+          "body": "An adult caught consuming cannabis gets a fixed-penalty fine of 100 francs with no criminal record, and possession of up to 10 grams for personal use is not itself fined; regular or repeat consumption triggers ordinary criminal proceedings and larger fines. Selling, growing or possessing more than 10 grams remains a criminal offence, and hard drugs are prosecuted properly. CBD products under 1% THC are sold legally in kiosks, which confuses visitors — they are not the same thing.",
+          "severity": "essential",
+          "do": "Assume anything above a fixed-penalty amount will be treated as a criminal matter",
+          "dont": "Don't read legal CBD shops or a small fine as a sign cannabis is legal here"
+        },
+        {
+          "title": "Equal by law, discreet by habit",
+          "body": "Same-sex marriage has been legal since July 2022, passed by popular vote, and discrimination on grounds of sexual orientation has been a criminal offence since 2020. Zurich, Geneva, Basel and Lausanne have visible, comfortable queer scenes. Rural and Alpine communities are more conservative, and Swiss public behaviour is undemonstrative for everyone — nobody of any orientation puts on much of a display in public here.",
+          "severity": "important",
+          "do": "Expect legal equality everywhere and social ease in the cities",
+          "dont": "Don't assume a small Alpine village runs on the same attitudes as central Zurich"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a small bakery in a Zurich side street. What's the first thing you do?",
+      "options": [
+        "Nothing, until it's your turn at the counter",
+        "Say 'Hallo' — the German greeting works fine",
+        "Say 'Grüezi' to the room as you come in",
+        "Wait for the baker to greet you first"
+      ],
+      "answer": 2,
+      "explain": "You greet the room on entering any small shop, waiting room or lift in Switzerland. Browsing in silence is the classic foreigner mistake and reads as rude.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "At a party in Lausanne, your colleague's wife leans in to greet you. How many kisses?",
+      "options": [
+        "Three, starting on the right cheek",
+        "Two, starting on the left cheek",
+        "One, on the right cheek",
+        "None — a handshake is correct here"
+      ],
+      "answer": 0,
+      "explain": "Switzerland does three cheek kisses among friends and family, starting on the right. Two feels like you stopped halfway, which is a very French thing to do.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "A cheese fondue arrives at your table. What do you drink with it?",
+      "options": [
+        "Iced water, to cut the richness",
+        "White wine, kirsch or black tea",
+        "A cold lager",
+        "Sparkling water with lemon"
+      ],
+      "answer": 1,
+      "explain": "Swiss tradition holds that cold drinks set the cheese in your stomach. White wine, a shot of kirsch or hot black tea is what actually gets served alongside.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "Your bread falls off the fork into the fondue pot. What's the traditional forfeit?",
+      "options": [
+        "Nothing — you fish it out and carry on",
+        "You have to finish the whole pot",
+        "You pay the entire bill",
+        "You buy the next round of drinks"
+      ],
+      "answer": 3,
+      "explain": "Losing your bread costs you the next round, and in rowdier versions of the tradition a jump in the lake. Spear it through the crust and stir in a figure of eight.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You're buying flowers for a Swiss dinner host. Which bunch do you leave in the shop?",
+      "options": [
+        "Seven tulips",
+        "An odd number of freesias",
+        "Chrysanthemums",
+        "Five peonies from the market"
+      ],
+      "answer": 2,
+      "explain": "Chrysanthemums and white lilies are grave flowers across Switzerland. Bring an odd number of something else, and take the wrapping off before you hand them over.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "It's your birthday and you work in a Swiss office. Who brings the cake?",
+      "options": [
+        "You do — and often the first round of drinks too",
+        "Your team, as a surprise",
+        "Your manager, by tradition",
+        "Nobody; birthdays aren't marked at work"
+      ],
+      "answer": 0,
+      "explain": "In Switzerland the birthday person supplies the treats. And never wish anyone a happy birthday before the day itself — wishing early is considered unlucky.",
+      "difficulty": 3,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "A Swiss partner responds to your proposal with 'das ist schwierig'. What have you been told?",
+      "options": [
+        "It's technically complex but doable",
+        "They want a better price",
+        "They need more time to review it",
+        "It's a no, politely delivered"
+      ],
+      "answer": 3,
+      "explain": "'That would be difficult' is the standard Swiss refusal. It isn't an invitation to negotiate, and pressing for an explicit no forces an unpleasant confrontation.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You tell a colleague from Bern that his German is excellent. Why does it land badly?",
+      "options": [
+        "Compliments on language are taboo in Switzerland",
+        "Swiss German is his real language; standard German is the school one",
+        "He'd genuinely rather you spoke English to him",
+        "Praising a skill in public embarrasses Swiss people"
+      ],
+      "answer": 1,
+      "explain": "Swiss Germans speak dialect for everything and write standard German, which many feel awkward speaking. Praising it implies they're German, which is worse.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You're heading into the sauna at a Swiss thermal spa. What do you wear inside the cabin?",
+      "options": [
+        "Swimming shorts",
+        "A swimsuit and a cap",
+        "Nothing — swimwear is banned in the cabin",
+        "A towel wrapped round you at all times"
+      ],
+      "answer": 2,
+      "explain": "Swiss saunas are usually mixed and textile-free, with swimwear forbidden inside for hygiene. You sit on your towel; the textile pool area is separate.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "It's Basel Fasnacht and the streets are full of masked figures. Should you dress up?",
+      "options": [
+        "Yes — spectators are expected to join in",
+        "No — costumes belong to the cliques; onlookers wear normal clothes",
+        "Yes, but a mask only, never a full costume",
+        "Only after you've bought a Blaggedde badge"
+      ],
+      "answer": 1,
+      "explain": "Basel's Fasnacht is a performance, not a fancy-dress party: only the cliques wear costumes and they never unmask in public. Spectators watch and buy a Blaggedde badge.",
+      "difficulty": 3,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your Swiss meeting is scheduled for 09:00. When should you be in the room?",
+      "options": [
+        "09:05 — a few minutes' grace is normal",
+        "08:45, to demonstrate keenness",
+        "09:00 sharp is a guideline, not a rule",
+        "08:55, seated and ready to start at 09:00"
+      ],
+      "answer": 3,
+      "explain": "The meeting begins at the stated minute with a pre-circulated agenda. Blaming traffic doesn't work in a country whose trains famously run to the minute.",
+      "difficulty": 1,
+      "category": "businessWork"
+    },
+    {
+      "q": "You're signing off a formal email to a Swiss German client. What do you write?",
+      "options": [
+        "Freundliche Grüsse",
+        "Mit freundlichen Grüßen",
+        "Liebe Grüße",
+        "Beste Grüße, Ihr Freund"
+      ],
+      "answer": 0,
+      "explain": "Swiss keyboards have no ß, so it's always a double s: Grüsse, Strasse, Fussball. Using ß instantly marks your email as written by a foreigner.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "It's Sunday morning in a Swiss apartment block. Which of these is fine?",
+      "options": [
+        "Running a load of laundry",
+        "Taking your bottles to the glass bank",
+        "Reading quietly on the balcony",
+        "Vacuuming before your guests arrive"
+      ],
+      "answer": 2,
+      "explain": "Sunday Ruhezeit bans laundry, vacuuming, drilling, mowing and glass recycling in most communes, and neighbours enforce it. Sitting quietly is entirely allowed.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You board a Swiss regional train without a ticket, planning to buy one on board. What happens?",
+      "options": [
+        "The conductor sells you one at a small markup",
+        "You're fined — there are no on-board sales and checks are frequent",
+        "Nothing; the honour system means you can pay at the far end",
+        "You can pay by card at your seat"
+      ],
+      "answer": 1,
+      "explain": "No barriers doesn't mean no enforcement. Most services sell no tickets on board, inspections are frequent, and the first penalty runs around 100 francs plus the fare.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "Which of these will genuinely irritate a Swiss person you've just met?",
+      "options": [
+        "Asking which canton they're from",
+        "Asking what's on the next referendum ballot",
+        "Asking them to explain how raclette works",
+        "Saying Switzerland is 'basically Germany'"
+      ],
+      "answer": 3,
+      "explain": "Swiss identity is built on not being its neighbours, and people identify with their canton first. Asking which canton is the question they actually want.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "An adult is caught smoking a joint on a Swiss street. What's the likely outcome?",
+      "options": [
+        "Nothing — cannabis is legal for adults",
+        "Arrest and a criminal record",
+        "A 100-franc fixed-penalty fine",
+        "A 1,000-franc fine and a court date"
+      ],
+      "answer": 2,
+      "explain": "One-off adult consumption draws a 100-franc fixed penalty with no record. Repeat use triggers criminal proceedings, and selling or growing is a proper offence.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Grüezi",
+      "roman": "Gruezi",
+      "english": "Hello",
+      "context": "Swiss German; say it entering any shop, lift or waiting room"
+    },
+    {
+      "native": "Bonjour",
+      "roman": "Bonjour",
+      "english": "Hello",
+      "context": "The same job in Geneva, Lausanne and the rest of Romandie"
+    },
+    {
+      "native": "Merci vilmal",
+      "roman": "Merci vilmal",
+      "english": "Thank you very much",
+      "context": "Swiss Germans borrowed merci from French and kept it"
+    },
+    {
+      "native": "Bitte",
+      "roman": "Bitte",
+      "english": "Please / you're welcome",
+      "context": "Works both ways; s'il vous plaît in French Switzerland"
+    },
+    {
+      "native": "Exgüsi",
+      "roman": "Exgusi",
+      "english": "Excuse me / sorry",
+      "context": "Swiss German for getting past, interrupting or apologising"
+    },
+    {
+      "native": "Uf Wiederluege",
+      "roman": "Uf Wiederluege",
+      "english": "Goodbye",
+      "context": "Say it on your way out of any shop; adieu also works"
+    },
+    {
+      "native": "En Guete",
+      "roman": "En Guete",
+      "english": "Enjoy your meal",
+      "context": "Nobody picks up a fork until someone has said it"
+    },
+    {
+      "native": "Prost",
+      "roman": "Prost",
+      "english": "Cheers",
+      "context": "Clink individually, eyes up; santé and salute elsewhere"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Say Grüezi or Bonjour whenever you walk into a shop or lift",
+    "Be seated and ready before the meeting's stated start time",
+    "Buy your ticket before boarding — no on-board sales, frequent checks",
+    "No laundry, drilling or glass recycling on a Sunday",
+    "Use the official commune rubbish bag; the wrong one is a fine",
+    "State the rounded-up total when you pay; service is included",
+    "Shops shut around 18:30 on weekdays and all day Sunday",
+    "Shake every hand in the room, arriving and again on leaving"
+  ],
+  "taboos": [
+    {
+      "title": "Calling the Swiss German, French or Italian",
+      "why": "National identity here rests on being none of the above, and people identify with their canton before their country. It's the fastest way to sour a conversation."
+    },
+    {
+      "title": "Noise after 22:00 or any time on Sunday",
+      "why": "Quiet hours are written into building and cantonal rules, and neighbours enforce them with a note first and the police second."
+    },
+    {
+      "title": "Asking what someone earns or paid for their flat",
+      "why": "Financial privacy is close to a national value, and the question reads as genuinely intrusive rather than as friendly curiosity."
+    },
+    {
+      "title": "Rubbish in the wrong bag, or littering",
+      "why": "Communes charge for official bags and some employ inspectors who open dumped rubbish to find a name and issue a fine."
+    },
+    {
+      "title": "Photographing military installations",
+      "why": "Bunkers, depots and army sites are signposted as restricted, and Switzerland's militia army takes photography prohibitions seriously."
+    },
+    {
+      "title": "Nazi-gold and tax-haven jokes",
+      "why": "Wartime neutrality and the dormant-accounts scandal are subjects of live national reckoning here, not a punchline for a visitor."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Tapping your index finger against your temple",
+      "meaning": "Calling someone an idiot — a real insult here, and legally actionable towards a driver in neighbouring countries",
+      "warning": true
+    },
+    {
+      "gesture": "Thumbs up",
+      "meaning": "Plain agreement or thanks, used constantly, including from drivers letting you cross",
+      "warning": false
+    },
+    {
+      "gesture": "Counting on your fingers from the thumb",
+      "meaning": "Thumb is one, so hold up thumb and index for two — the classic index-and-middle 'two' gets you three drinks",
+      "warning": false
+    },
+    {
+      "gesture": "Sounding your car horn",
+      "meaning": "Reads as aggression rather than information; Swiss drivers almost never use it and doing so can draw a fine",
+      "warning": true
+    },
+    {
+      "gesture": "Catching the server's eye and mimicking writing",
+      "meaning": "The polite way to ask for the bill, since staff won't bring it until you signal",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Switzerland has enough nuclear fallout shelter places for its entire population and then some, thanks to a Cold War law that required every new home to have one or pay into a communal shelter.",
+    "There is no such thing as written Swiss German: people speak dialect for everything and write standard German, on a keyboard that doesn't even have the letter ß.",
+    "Swiss citizens vote around four times a year on real questions of government, including a 2018 national referendum on whether farmers should be subsidised to leave the horns on their cows.",
+    "Swiss women only got the federal vote in 1971, and the last canton, Appenzell Innerrhoden, held out until the Federal Supreme Court forced it in 1990.",
+    "Traffic fines are calculated from the offender's income, which is how a speeding ticket in Switzerland has occasionally run into six figures.",
+    "Some communes employ rubbish inspectors who open illegally dumped bags looking for an envelope with a name on it — and then post the fine to that address."
+  ],
+  "tipping": {
+    "summary": "Service has been included by law since 1974 — rounding the bill up is the whole of the tip",
+    "restaurant": "Round up, or add 5–10% for something genuinely special",
+    "taxi": "Round the fare up to the next franc or two",
+    "hotel": "CHF 2–5 for a porter; nothing else expected",
+    "cafeBar": "Leave the small change; nothing needed at the bar"
+  },
+  "bestPhrase": "Grüezi (hello) — say it the second you walk into any shop, lift or waiting room and you're instantly less foreign"
+}

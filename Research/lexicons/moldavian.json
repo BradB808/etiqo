@@ -1,0 +1,70 @@
+{
+  "code": "moldavian",
+  "language": "Moldavian",
+  "pronunciationTips": [
+    "ă is the lazy 'uh' at the end of sofa. â and î are the same sound, a tighter 'uh' made at the back of the mouth.",
+    "ș is sh and ț is ts. Without the little tail they are a plain s and t, and cheap signs often drop the tails.",
+    "c before e or i is ch, so cinci is CHEENCH. Everywhere else c is a hard k.",
+    "Every letter is pronounced, including the final e, which is a short 'eh' rather than silent."
+  ],
+  "note": "The official language is Romanian, called Moldovan until 2023. Russian is still widely spoken in Gagauzia, the north and Transnistria.",
+  "words": [
+    { "native": "Bună ziua", "roman": "BOO-nuh ZEE-wa", "english": "hello", "category": "greetings" },
+    { "native": "La revedere", "roman": "la re-ve-DE-re", "english": "goodbye", "category": "greetings" },
+    { "native": "Vă rog", "roman": "vuh ROG", "english": "please", "category": "greetings" },
+    { "native": "Mulțumesc", "roman": "mool-tsoo-MESK", "english": "thank you", "category": "greetings" },
+    { "native": "Scuzați-mă", "roman": "skoo-ZATS-muh", "english": "excuse me", "category": "greetings" },
+    { "native": "Da", "roman": "da", "english": "yes", "category": "greetings" },
+    { "native": "Nu", "roman": "noo", "english": "no", "category": "greetings" },
+
+    { "native": "Apă", "roman": "A-puh", "english": "water", "category": "survival" },
+    { "native": "Mâncare", "roman": "muhn-KA-re", "english": "food", "category": "survival" },
+    { "native": "Toaletă", "roman": "twa-LE-tuh", "english": "toilet", "category": "survival" },
+    { "native": "Ajutor", "roman": "a-zhoo-TOR", "english": "help", "category": "survival" },
+    { "native": "Nu înțeleg", "roman": "noo uhn-tse-LEG", "english": "I don't understand", "category": "survival" },
+    { "native": "Vorbiți engleză?", "roman": "vor-BEETS en-GLE-zuh", "english": "do you speak English", "category": "survival" },
+    { "native": "Cât costă?", "roman": "kuht KOS-tuh", "english": "how much", "category": "survival" },
+    { "native": "Unde este?", "roman": "OON-de YES-te", "english": "where is", "category": "survival" },
+
+    { "native": "unu", "roman": "OO-noo", "english": "one", "category": "numbers" },
+    { "native": "doi", "roman": "doy", "english": "two", "category": "numbers" },
+    { "native": "trei", "roman": "tray", "english": "three", "category": "numbers" },
+    { "native": "patru", "roman": "PA-troo", "english": "four", "category": "numbers" },
+    { "native": "cinci", "roman": "cheench", "english": "five", "category": "numbers" },
+    { "native": "șase", "roman": "SHA-se", "english": "six", "category": "numbers" },
+    { "native": "șapte", "roman": "SHAP-te", "english": "seven", "category": "numbers" },
+    { "native": "opt", "roman": "opt", "english": "eight", "category": "numbers" },
+    { "native": "nouă", "roman": "NO-wuh", "english": "nine", "category": "numbers" },
+    { "native": "zece", "roman": "ZE-che", "english": "ten", "category": "numbers" },
+
+    { "native": "stânga", "roman": "STUHN-ga", "english": "left", "category": "directions" },
+    { "native": "dreapta", "roman": "DRYAP-ta", "english": "right", "category": "directions" },
+    { "native": "drept înainte", "roman": "drept uh-na-EEN-te", "english": "straight on", "category": "directions" },
+    { "native": "aici", "roman": "a-EECH", "english": "here", "category": "directions" },
+    { "native": "gară", "roman": "GA-ruh", "english": "station", "category": "directions" },
+    { "native": "aeroport", "roman": "a-e-ro-PORT", "english": "airport", "category": "directions" },
+
+    { "native": "nota de plată", "roman": "NO-ta de PLA-tuh", "english": "bill", "category": "food" },
+    { "native": "meniu", "roman": "me-NEW", "english": "menu", "category": "food" },
+    { "native": "vegetarian", "roman": "ve-je-ta-ree-AN", "english": "vegetarian", "category": "food" },
+    { "native": "fără carne", "roman": "FUH-ruh KAR-ne", "english": "no meat", "category": "food" },
+    { "native": "delicios", "roman": "de-lee-CHOS", "english": "delicious", "category": "food" },
+    { "native": "cafea", "roman": "ka-FYA", "english": "coffee", "category": "food" },
+    { "native": "alergie", "roman": "a-ler-JEE-e", "english": "allergy", "category": "food" },
+
+    { "native": "bani", "roman": "BAH-nee", "english": "money", "category": "shopping" },
+    { "native": "numerar", "roman": "noo-me-RAR", "english": "cash", "category": "shopping" },
+    { "native": "card", "roman": "kard", "english": "card", "category": "shopping" },
+    { "native": "scump", "roman": "skoomp", "english": "expensive", "category": "shopping" },
+    { "native": "bon fiscal", "roman": "bon fees-KAL", "english": "receipt", "category": "shopping" },
+
+    { "native": "azi", "roman": "az", "english": "today", "category": "time" },
+    { "native": "mâine", "roman": "MUHY-ne", "english": "tomorrow", "category": "time" },
+    { "native": "acum", "roman": "a-KOOM", "english": "now", "category": "time" },
+    { "native": "Cât e ceasul?", "roman": "kuht ye CHA-sool", "english": "what time is it", "category": "time" },
+
+    { "native": "poliția", "roman": "po-LEE-tsee-a", "english": "police", "category": "emergency" },
+    { "native": "spital", "roman": "spee-TAL", "english": "hospital", "category": "emergency" },
+    { "native": "M-am rătăcit", "roman": "mahm ruh-tuh-CHEET", "english": "I'm lost", "category": "emergency" }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "code": "maldivian",
+  "language": "Maldivian",
+  "pronunciationTips": [
+    "Thaana runs right to left. The small marks above and below the letters are the vowels, so a word without them is only half written.",
+    "dh is a soft d with the tongue on the back of the teeth, never the th of think. lh is an l with the tongue curled back.",
+    "Doubled letters are held twice as long. Shukuriyyaa has a stretched y in the middle.",
+    "A word ending in eh, such as ekeh, stops in a light catch in the throat rather than a full h sound."
+  ],
+  "note": "Dhivehi is the official language. English is widely spoken in Male and the resorts. Assalaamu alaikum is the everyday greeting for everyone.",
+  "words": [
+    { "native": "އައްސަލާމު ޢަލައިކުމް", "roman": "as-sa-LAA-mu a-LAI-kum", "english": "hello", "category": "greetings" },
+    { "native": "ދަނީ", "roman": "dha-NEE", "english": "goodbye", "category": "greetings" },
+    { "native": "އަދޭސްކޮށްފަ", "roman": "a-DHEYS koh-fa", "english": "please", "category": "greetings" },
+    { "native": "ޝުކުރިއްޔާ", "roman": "shu-ku-ree-YAA", "english": "thank you", "category": "greetings" },
+    { "native": "މާފުކުރޭ", "roman": "MAA-fu ku-REY", "english": "excuse me", "category": "greetings" },
+    { "native": "އާން", "roman": "aan", "english": "yes", "category": "greetings" },
+    { "native": "ނޫން", "roman": "noon", "english": "no", "category": "greetings" },
+
+    { "native": "ފެން", "roman": "fen", "english": "water", "category": "survival" },
+    { "native": "ކާނާ", "roman": "KAA-naa", "english": "food", "category": "survival" },
+    { "native": "ފާޚާނާ", "roman": "faa-KHAA-naa", "english": "toilet", "category": "survival" },
+    { "native": "އެހީވެދީ", "roman": "e-HEE ve-dhee", "english": "help", "category": "survival" },
+    { "native": "އަހަންނަކަށް ނޭނގުނު", "roman": "a-han-na-kah NEYN-gu-nu", "english": "I don't understand", "category": "survival" },
+    { "native": "އިނގިރޭސި އެނގޭތަ؟", "roman": "in-gi-REY-si en-GEY-tha", "english": "do you speak English", "category": "survival" },
+    { "native": "ކިހާވަރެއް؟", "roman": "ki-HAA-va-reh", "english": "how much", "category": "survival" },
+    { "native": "ކޮބާ؟", "roman": "ko-BAA", "english": "where is", "category": "survival" },
+
+    { "native": "އެކެއް", "roman": "e-keh", "english": "one", "category": "numbers" },
+    { "native": "ދޭއް", "roman": "dheyh", "english": "two", "category": "numbers" },
+    { "native": "ތިނެއް", "roman": "thi-neh", "english": "three", "category": "numbers" },
+    { "native": "ހަތަރެއް", "roman": "ha-tha-reh", "english": "four", "category": "numbers" },
+    { "native": "ފަހެއް", "roman": "fa-heh", "english": "five", "category": "numbers" },
+    { "native": "ހަޔެއް", "roman": "ha-yeh", "english": "six", "category": "numbers" },
+    { "native": "ހަތެއް", "roman": "ha-theh", "english": "seven", "category": "numbers" },
+    { "native": "އަށެއް", "roman": "a-sheh", "english": "eight", "category": "numbers" },
+    { "native": "ނުވައެއް", "roman": "nu-va-eh", "english": "nine", "category": "numbers" },
+    { "native": "ދިހައެއް", "roman": "dhi-ha-eh", "english": "ten", "category": "numbers" },
+
+    { "native": "ވާތް", "roman": "vaaiy", "english": "left", "category": "directions" },
+    { "native": "ކަނާތް", "roman": "ka-naaiy", "english": "right", "category": "directions" },
+    { "native": "ކުރިއަށް", "roman": "ku-ri-AH", "english": "straight on", "category": "directions" },
+    { "native": "މިތާ", "roman": "mi-THAA", "english": "here", "category": "directions" },
+    { "native": "ފާލަން", "roman": "FAA-lan", "english": "ferry jetty", "category": "directions" },
+    { "native": "ވައިގެ ބަނދަރު", "roman": "vai-ge BAN-dha-ru", "english": "airport", "category": "directions" },
+
+    { "native": "ބިލް", "roman": "bil", "english": "bill", "category": "food" },
+    { "native": "މެނޫ", "roman": "me-NOO", "english": "menu", "category": "food" },
+    { "native": "ތަރުކާރީ", "roman": "tha-ru-KAA-ree", "english": "vegetables", "category": "food" },
+    { "native": "މަސް ނުލާ", "roman": "mas nu-LAA", "english": "no meat", "category": "food" },
+    { "native": "މީރު", "roman": "MEE-ru", "english": "delicious", "category": "food" },
+    { "native": "ސައި", "roman": "sai", "english": "tea", "category": "food" },
+    { "native": "ކުޅި", "roman": "KU-lhi", "english": "spicy", "category": "food" },
+
+    { "native": "ފައިސާ", "roman": "fai-SAA", "english": "money", "category": "shopping" },
+    { "native": "ނަގުދު ފައިސާ", "roman": "na-gu-dhu fai-SAA", "english": "cash", "category": "shopping" },
+    { "native": "ކާޑު", "roman": "KAA-du", "english": "card", "category": "shopping" },
+    { "native": "އަގުބޮޑު", "roman": "a-gu BO-du", "english": "expensive", "category": "shopping" },
+    { "native": "ރަސީދު", "roman": "ra-SEE-dhu", "english": "receipt", "category": "shopping" },
+
+    { "native": "މިއަދު", "roman": "mi-A-dhu", "english": "today", "category": "time" },
+    { "native": "މާދަމާ", "roman": "maa-dha-MAA", "english": "tomorrow", "category": "time" },
+    { "native": "މިހާރު", "roman": "mi-HAA-ru", "english": "now", "category": "time" },
+    { "native": "ގަޑިން ކިހާއިރެއް؟", "roman": "ga-din ki-HAA i-reh", "english": "what time is it", "category": "time" },
+
+    { "native": "ފުލުހުން", "roman": "fu-lu-HUN", "english": "police", "category": "emergency" },
+    { "native": "ހޮސްޕިޓަލް", "roman": "HOS-pi-tal", "english": "hospital", "category": "emergency" },
+    { "native": "މަގު އޮޅިއްޖެ", "roman": "ma-gu o-LHI-jje", "english": "I'm lost", "category": "emergency" }
+  ]
+}

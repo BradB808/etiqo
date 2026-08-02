@@ -1,0 +1,464 @@
+{
+  "id": "ge",
+  "tagline": "A guest is a gift from God — the supra proves it",
+  "overview": "Georgians call their country Sakartvelo, write in an alphabet no other language uses, and have been fermenting wine in buried clay qvevri for eight thousand years — none of which they will let you forget. Hospitality here works like a moral code: the guest is 'a gift from God', the table is run by an elected toastmaster, and your third refusal of food is treated as a stage in the negotiation rather than an answer. Under the warmth sits hard politics — roughly twenty percent of the country has been under Russian control since the 2008 war, and people will tell you about it before dessert.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 2,
+    "directness": 4,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "გამარჯობა",
+    "roman": "Gamarjoba",
+    "english": "Hello",
+    "note": "A firm handshake with steady eye contact; men who know each other add a hug and a kiss on the cheek, and you greet the oldest person in the room first."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Georgian greetings carry a small history lesson and a lot of hierarchy. Two words — gamarjoba and batono — will get you further here than a paragraph of English.",
+      "rules": [
+        {
+          "title": "Gamarjoba is a wish of victory",
+          "body": "Gamarjoba literally means 'victory to you', a leftover from a country that spent most of its history defending itself, and the proper reply is gagimarjos — victory to you too. Use the plural gamarjobat with anyone older or in any official setting. Say it out loud entering a shop, a bakery or a marshrutka; going straight to your question reads as brusque.",
+          "severity": "important",
+          "do": "Say gamarjoba on entering any shop or office, and reply gagimarjos",
+          "dont": "Walk into a village shop and open with your question"
+        },
+        {
+          "title": "Batono and kalbatono carry the respect",
+          "body": "Batono (sir) and kalbatono (madam) go in front of a first name — batono Giorgi, kalbatono Nino — and do all the work a surname would do elsewhere. Georgians even answer the phone with a plain 'batono?'. Use them with anyone older, any official and anyone you have just met, and drop them only when they drop them with you.",
+          "severity": "important",
+          "do": "Put batono or kalbatono in front of the first name of anyone older",
+          "dont": "Use a bare first name with an elder or an official on first meeting"
+        },
+        {
+          "title": "Men hug; women offer the hand first",
+          "body": "Men who know each other shake hands and then pull into a hug with a kiss on the cheek, and it carries no romantic reading at all. With a Georgian woman, wait to see whether a hand comes out — a nod and gamarjoba is entirely correct if it doesn't. Greet the oldest person present before anyone else, and stand up when an elder walks in.",
+          "severity": "important",
+          "do": "Greet the eldest person first and stand when an older person enters",
+          "dont": "Take a Georgian woman's hand before she has offered it"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "A Georgian supra is a governed event, not a dinner: there is a toastmaster, a sequence, and rules about which drink you may raise. Learn three of them and you will be treated as family.",
+      "rules": [
+        {
+          "title": "Never drink between toasts",
+          "body": "The supra is run by an elected tamada, and wine is drunk only when he lifts his glass — quietly sipping in between is the fastest way to mark yourself out. Toasts follow a sequence: peace, the reason for the gathering, parents, the departed, the guests. When the tamada passes you the floor with 'alaverdi', you are expected to take it and speak for a minute.",
+          "severity": "important",
+          "do": "Wait for the tamada, and take the floor when he passes you the alaverdi",
+          "dont": "Sip your wine between toasts because you happen to be thirsty"
+        },
+        {
+          "title": "Toasting with beer is a curse",
+          "body": "Wine and chacha are for toasting; beer is not, and raising a beer to someone's health is a recognised way of wishing them ill. Georgians will laugh and physically stop you. If you are drinking beer, sit the toast out or keep a glass of wine beside it, and note that the toast to the departed is drunk standing, in silence, with no clinking.",
+          "severity": "important",
+          "do": "Keep a glass of wine for the toasts even if you are drinking beer",
+          "dont": "Raise a beer to a Georgian's health or clink during the memorial toast"
+        },
+        {
+          "title": "Khinkali have a technique",
+          "body": "Pick the dumpling up by its doughy topknot, bite a small hole in the side, drink the broth before it escapes, then eat the rest and leave the knot on your plate. A knife and fork empties the broth onto the table and everyone at the table will tell you so. The knots get counted at the end, which is how you learn that you have eaten fifteen.",
+          "severity": "good-to-know",
+          "do": "Hold the knot, bite a hole, drink the broth first, leave the knot behind",
+          "dont": "Attack a khinkali with a knife and fork"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Invitations here are extended fast and meant seriously, and the household's job once you are inside is to overfeed you. Your job is to accept graciously and bring the right thing.",
+      "rules": [
+        {
+          "title": "The guest is a gift from God",
+          "body": "'Stumari ghvtisaa' is an operating principle rather than a slogan: an invitation from someone you met that morning is genuine, and refusing it outright is heard as rejecting the household rather than the sofa. Say yes, eat something, praise it specifically. Clear the afternoon first — leaving after an hour is not really available.",
+          "severity": "important",
+          "do": "Accept the invitation and clear your afternoon before you turn up",
+          "dont": "Decline a Georgian invitation on the grounds that you've only just met"
+        },
+        {
+          "title": "Bring cake, not a bottle of wine",
+          "body": "Nearly every Georgian family either makes wine or has a cousin who does, and they are certain theirs beats anything on a shelf — arriving with a supermarket bottle slightly misses the point. Bring a torte from a good bakery, chocolates, fruit or something from your own country, plus something small for the children. Flowers are welcome in odd numbers only; even numbers go to graves.",
+          "severity": "good-to-know",
+          "do": "Take a cake, fruit or something from home, plus odd-numbered flowers",
+          "dont": "Present Georgian wine to a family that makes its own in the cellar"
+        },
+        {
+          "title": "You will not be allowed to pay",
+          "body": "If a Georgian invited you, the bill is theirs, and wrestling for it reads as mildly insulting rather than generous. Thank them properly and reciprocate on a separate occasion at a place you choose. The same logic covers taxis, entry tickets and the round of chacha that arrived without anyone ordering it.",
+          "severity": "important",
+          "do": "Let your host pay, then invite them out yourself on another day",
+          "dont": "Fight for the bill or insist on splitting it down the middle"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Georgians are loud, funny, quick to argue and quicker to forgive, and they are extremely alert to being mistaken for their neighbours. Two subjects — the name of the country and the language you open in — decide a lot.",
+      "rules": [
+        {
+          "title": "It is Sakartvelo, and it is not Russia",
+          "body": "Georgians call the country Sakartvelo, themselves kartvelebi and the language kartuli, and the campaign to retire the exonym is a live one. Georgian is not Slavic and not Indo-European at all — it uses an alphabet shared with no other language on earth. The joke about Atlanta and peaches has been made roughly four hundred times before you arrived.",
+          "severity": "good-to-know",
+          "do": "Ask about the difference between Sakartvelo and the name Georgia",
+          "dont": "Treat Georgian as a dialect of Russian, or reach for the Atlanta joke"
+        },
+        {
+          "title": "Try English before Russian",
+          "body": "Most Georgians over fifty speak Russian and plenty of under-thirty-fives speak good English, but opening in Russian with a young Tbilisi waiter can land badly given the 2008 war and the occupation. Lead with gamarjoba, then English. In the villages, a translation app and obvious goodwill will carry you the rest of the way.",
+          "severity": "important",
+          "do": "Open with gamarjoba, then English; keep Russian for the older generation",
+          "dont": "Start a conversation in Russian because you assume it will help"
+        },
+        {
+          "title": "Loud disagreement is not a fight",
+          "body": "Georgians argue at volume, interrupt constantly and are toasting each other's health again within the minute — none of it is aggression. Staying quiet and measured can be read as coldness or as having nothing to contribute. Politics, football and whose grandmother makes the better khachapuri are all live material.",
+          "severity": "good-to-know",
+          "do": "Join in, raise your voice a little, and don't wait for a polite gap",
+          "dont": "Read a loud, hand-waving argument as the evening going wrong"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Tbilisi is a city that dresses, the mountains are colder and more conservative than people expect, and Orthodox churches enforce their own code at the door.",
+      "rules": [
+        {
+          "title": "Churches hand you the dress code at the door",
+          "body": "At Sameba, Jvari, Gelati or Svetitskhoveli, women need a headscarf and a skirt below the knee, and wrap skirts and scarves usually hang in a basket at the entrance for you to borrow. Men remove hats, and shorts are not acceptable on anyone. Inside there are no pews — people stand, light thin candles, and avoid turning their back to the altar on the way out.",
+          "severity": "important",
+          "do": "Use the wrap skirt and scarf at the door; men take hats off outside",
+          "dont": "Enter a working church in shorts or with your head uncovered"
+        },
+        {
+          "title": "Tbilisi dresses better than you do",
+          "body": "The capital takes clothes seriously — good shoes, fitted black, a real coat — and hiking gear or gym kit worn around Rustaveli marks you instantly. Many older women wear black continuously, which is extended mourning rather than a style choice. Pack one outfit you would happily wear to dinner somewhere good.",
+          "severity": "good-to-know",
+          "do": "Bring one smart outfit and shoes that aren't trainers for Tbilisi nights",
+          "dont": "Turn up to dinner in Vera or Sololaki in your hiking clothes"
+        },
+        {
+          "title": "The mountains and Adjara change the rules",
+          "body": "Svaneti, Tusheti and Kazbegi are cold, conservative and can hold snow into June, so pack layers and cover up in the villages. Upper Adjara has a substantial Muslim population and mosques with their own expectations, while Batumi on the coast is the most relaxed place in the country about swimwear. Read the village rather than the guidebook.",
+          "severity": "good-to-know",
+          "do": "Cover shoulders and knees in mountain villages and in Adjara's mosques",
+          "dont": "Wear beach clothes inland from Batumi or anywhere in a Svan village"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Georgian business is personal, relationship-led and often decided over a table rather than across one. Tbilisi's tech scene is the fast, flat exception.",
+      "rules": [
+        {
+          "title": "The deal gets closed at the table",
+          "body": "Expect a long lunch or a full supra as part of doing business, with toasts to your family and your country before anything is signed. Turning it down looks like you don't want the relationship, not like you're busy. If you can't drink, say you're driving — the blood-alcohol limit here is effectively zero and that reason is accepted without argument.",
+          "severity": "important",
+          "do": "Accept the invitation and prepare one short toast about your hosts",
+          "dont": "Skip the lunch to save time, or drink at it and then drive"
+        },
+        {
+          "title": "You be punctual; expect flexibility back",
+          "body": "Arrive on time for meetings and government appointments — you are being assessed on it — but don't read a fifteen-minute delay on their side as a snub. Social plans slide much further, and 'let's meet at seven' rarely produces anyone before eight. Tbilisi's IT and outsourcing firms run on international time and are the exception.",
+          "severity": "good-to-know",
+          "do": "Arrive on time yourself and leave a buffer after every appointment",
+          "dont": "Treat a late start as a signal the deal is cooling"
+        },
+        {
+          "title": "Find the person who actually signs",
+          "body": "Georgian organisations are top-heavy: the director decides, and the people across the table may have no authority to agree anything at all. A warm introduction from someone trusted moves faster than months of email. Company registration here is genuinely quick and cheap, which is why so many small foreign businesses are domiciled in Tbilisi.",
+          "severity": "important",
+          "do": "Get a personal introduction and identify the director early on",
+          "dont": "Assume the people you're meeting can approve the deal themselves"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Tbilisi is cheap, safe and easy to move around; the roads between towns are another matter. Cash still runs a large part of daily life outside the capital.",
+      "rules": [
+        {
+          "title": "Metromoney in Tbilisi, Didube for the rest",
+          "body": "A single Metromoney card covers the metro, city buses and the cable cars in Tbilisi, and two people can share one card by tapping twice. Everything intercity runs on marshrutka minibuses out of Didube and Ortachala, which leave when they fill rather than when a timetable says. Pay the driver in cash lari as you get off.",
+          "severity": "good-to-know",
+          "do": "Buy a Metromoney card on arrival and carry small lari for marshrutkas",
+          "dont": "Turn up at Didube expecting a departures board and fixed times"
+        },
+        {
+          "title": "Georgian roads are a contact sport",
+          "body": "Overtaking on blind mountain bends is routine, lane markings are treated as suggestions, and the Tbilisi–Kazbegi highway in winter is not a first driving holiday. Use Bolt or Yandex in the cities rather than flagging a car off the street. The drink-drive limit is effectively zero and enforced with roadside testing.",
+          "severity": "essential",
+          "do": "Use Bolt or Yandex in cities and hire a driver for the mountain roads",
+          "dont": "Have one glass of wine at lunch and then get behind the wheel"
+        },
+        {
+          "title": "Smoking indoors has been illegal since 2018",
+          "body": "Georgia banned smoking in every enclosed public space in 2018 — restaurants, bars, offices, stairwells and public transport — and the fine lands on the venue as well as on you. Terraces and courtyards are where the whole country now smokes. Vaping falls under exactly the same rules.",
+          "severity": "good-to-know",
+          "do": "Step outside to smoke or vape, including in bars and stairwells",
+          "dont": "Light up indoors on the assumption someone would have said something"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Two forces shape what can and cannot be said here: the Orthodox Church, which is the country's most trusted institution, and the Russian occupation of a fifth of the territory.",
+      "rules": [
+        {
+          "title": "The Church is the loudest institution here",
+          "body": "The Georgian Orthodox Church consistently polls as the most trusted body in the country, and you will watch passengers cross themselves three times every time a bus passes a church. Easter, not Christmas, is the centre of the year, and Orthodox Christmas falls on 7 January. Jokes about the Patriarch or about people crossing themselves end conversations.",
+          "severity": "important",
+          "do": "Treat churches as working buildings and keep your voice down inside",
+          "dont": "Joke about the Patriarch or about people crossing themselves on a bus"
+        },
+        {
+          "title": "A fifth of Georgia is occupied",
+          "body": "Abkhazia and South Ossetia have been under Russian control since the 2008 war, around a quarter of a million Georgians are internally displaced, and the administrative boundary lines still creep — villagers are detained for crossing them by accident. Entering either region from the Russian side is illegal under Georgian law and gets you banned from Georgia. Stay well away from the boundary lines.",
+          "severity": "essential",
+          "do": "Keep clear of the administrative boundary lines in Shida Kartli",
+          "dont": "Enter Abkhazia or South Ossetia from the Russian side"
+        },
+        {
+          "title": "Legal since 2000, restricted since 2024",
+          "body": "Same-sex relations were decriminalised in 2000 and employment discrimination was banned in 2014, but a 'family values and protection of minors' package enacted in late 2024 prohibits Pride marches, public display of the rainbow flag, gender-affirming care and depiction of same-sex relationships in media. Tbilisi Pride events were attacked by mobs in 2013, 2021 and 2023. Same-sex couples do travel here, and keep affection private.",
+          "severity": "essential",
+          "do": "Check current advice and keep public affection to yourself countrywide",
+          "dont": "Assume liberal Tbilisi cafés mean public affection is safe outside them"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You're introduced to a Georgian man in his sixties called Giorgi. What do you call him?",
+      "options": [
+        "Just Giorgi — Georgians are informal",
+        "Mr Giorgi, using the English title",
+        "Batono Giorgi",
+        "His surname only, until he says otherwise"
+      ],
+      "answer": 2,
+      "explain": "Batono (sir) and kalbatono (madam) sit in front of a first name and carry all the respect a surname would elsewhere. Georgians even answer the phone with 'batono?'.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "You're drinking beer at a supra when the tamada toasts your health. What do you do?",
+      "options": [
+        "Raise the beer and drink with everyone",
+        "Take a glass of wine for the toast, or sit it out",
+        "Clink your beer against the nearest wine glass",
+        "Propose a counter-toast with the beer"
+      ],
+      "answer": 1,
+      "explain": "Toasting with beer is understood as wishing someone ill. Wine and chacha are the toasting drinks — hold one for the toasts even if beer is what you're actually drinking.",
+      "difficulty": 3,
+      "category": "dining"
+    },
+    {
+      "q": "A plate of khinkali arrives. How do you eat one?",
+      "options": [
+        "Cut it open with a knife and fork and eat the filling",
+        "Eat it whole in one bite, knot included",
+        "Pierce it with a fork and dip it in the sauce",
+        "Hold the knot, bite a hole, drink the broth, leave the knot"
+      ],
+      "answer": 3,
+      "explain": "The topknot is a handle, not food. Bite a small hole first so the broth doesn't end up on the table, then leave the knots on your plate — they get counted at the end.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You're invited to a Georgian family's home for dinner. What do you bring?",
+      "options": [
+        "A cake from a good bakery and something for the kids",
+        "A bottle of well-reviewed Georgian wine",
+        "A dozen roses, nicely wrapped",
+        "Nothing — turning up is enough here"
+      ],
+      "answer": 0,
+      "explain": "Most families make their own wine and rate it above anything you can buy. Cake, fruit or something from your own country lands better, and flowers only in odd numbers.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "A waiter in his twenties in Tbilisi doesn't understand your English. What next?",
+      "options": [
+        "Switch to Russian — everyone here speaks it",
+        "Speak English more slowly and loudly",
+        "Try gamarjoba, then a translation app on your phone",
+        "Ask an older customer to translate from Russian"
+      ],
+      "answer": 2,
+      "explain": "Russian is widely understood but opening with it can land as an insult with younger Georgians after 2008. Lead with Georgian, fall back on English, then your phone.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "It's 35 degrees and you want to see Svetitskhoveli Cathedral in Mtskheta. What do you wear?",
+      "options": [
+        "Shorts and a vest — it's a tourist site as well as a church",
+        "Knees and shoulders covered, plus a headscarf for women",
+        "Anything, but stay near the door and don't go past the nave",
+        "Cover shoulders only; skirts are no longer expected"
+      ],
+      "answer": 1,
+      "explain": "These are working churches: women need a skirt below the knee and a head covering, men remove hats, and nobody wears shorts. Wraps and scarves are usually free at the door.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your Georgian counterpart invites you to a supra the night before signing. You don't drink. What's the move?",
+      "options": [
+        "Decline the whole evening to keep things professional",
+        "Go, and quietly pour your wine into a plant",
+        "Go and drink anyway — refusing would offend",
+        "Go, say you're driving, and prepare one short toast"
+      ],
+      "answer": 3,
+      "explain": "The supra is where the relationship gets made, so attending matters more than drinking. 'I'm driving' is accepted without argument — Georgia's drink-drive limit is effectively zero.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You want to get from Tbilisi to Kazbegi by marshrutka. What should you expect?",
+      "options": [
+        "Leave from Didube; it departs when it's full, and you pay cash",
+        "A fixed timetable from the central railway station",
+        "Online booking with an assigned seat number",
+        "A card reader on board and a printed ticket"
+      ],
+      "answer": 0,
+      "explain": "Intercity minibuses go from Didube and Ortachala and leave when they fill. Carry small lari notes — the Metromoney card only covers transport inside Tbilisi.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "A Georgian friend mentions that their family is from Abkhazia. What's the sensitive response?",
+      "options": [
+        "Ask whether they'd recommend visiting via Sochi",
+        "Explain what you've read about the 2008 war's causes",
+        "Let them say as much or as little as they want to",
+        "Ask which side of the argument they think was right"
+      ],
+      "answer": 2,
+      "explain": "Around a quarter of a million Georgians are displaced from Abkhazia and South Ossetia. Listening beats analysis, and entering from Russia is illegal and gets you banned.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "Your Tbilisi bus passes a church and half the passengers cross themselves three times. What's happening?",
+      "options": [
+        "A local superstition tied to that specific church",
+        "Routine Orthodox practice — the Church is the most trusted institution here",
+        "A memorial for something that happened at that site",
+        "A gesture reserved for the cathedral, not ordinary churches"
+      ],
+      "answer": 1,
+      "explain": "Georgians cross themselves passing any church, and the Orthodox Church polls as the country's most trusted body. Jokes about it, or about the Patriarch, land very badly.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "გამარჯობა",
+      "roman": "Gamarjoba",
+      "english": "Hello",
+      "context": "Use gamarjobat with elders; reply to it with gagimarjos"
+    },
+    {
+      "native": "გმადლობთ",
+      "roman": "Gmadlobt",
+      "english": "Thank you",
+      "context": "The polite form; madloba is the casual version with friends"
+    },
+    {
+      "native": "თუ შეიძლება",
+      "roman": "Tu sheidzleba",
+      "english": "Please / if possible",
+      "context": "Softens any request, from a menu to a marshrutka seat"
+    },
+    {
+      "native": "ბოდიში",
+      "roman": "Bodishi",
+      "english": "Sorry",
+      "context": "For bumping into someone; ukatsravad to get attention"
+    },
+    {
+      "native": "ნახვამდის",
+      "roman": "Nakhvamdis",
+      "english": "Goodbye",
+      "context": "Formal; friends say jer-jerobit or just 'ciao'"
+    },
+    {
+      "native": "გაუმარჯოს",
+      "roman": "Gaumarjos",
+      "english": "Cheers / to victory",
+      "context": "The response to a toast — never said over a beer"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Say gamarjoba out loud entering any shop, office or minibus",
+    "Wait for the tamada before you drink, and never toast with beer",
+    "Take a cake, not wine — the family almost certainly makes its own",
+    "Headscarf and a skirt below the knee for women in every church",
+    "Carry small lari notes; marshrutkas and villages are cash only",
+    "Lead with Georgian or English, not Russian, with anyone under 40"
+  ],
+  "taboos": [
+    {
+      "title": "Calling Georgian a kind of Russian",
+      "why": "Georgian is not Slavic or even Indo-European and has its own unique alphabet. Lumping it in with Russian touches both linguistic pride and a live occupation."
+    },
+    {
+      "title": "Drinking through the memorial toast",
+      "why": "The toast to the departed is taken standing, in silence and without clinking. Talking or clinking through it is the one supra mistake nobody laughs off."
+    },
+    {
+      "title": "Travelling to Abkhazia via Russia",
+      "why": "Entering the occupied territories from the Russian side is illegal under Georgian law and results in prosecution and a ban from re-entering Georgia."
+    },
+    {
+      "title": "Even-numbered bouquets",
+      "why": "Even numbers of flowers are strictly for funerals and graves across the Caucasus. Buy three, five or seven stems for a host and nobody has to explain why."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Crossing yourself three times passing a church",
+      "meaning": "Routine Orthodox practice you'll see on every bus — watch for it and don't comment",
+      "warning": false
+    },
+    {
+      "gesture": "Clinking glasses during a toast to the dead",
+      "meaning": "A serious breach at any Georgian table; that toast is drunk standing and in silence",
+      "warning": true
+    },
+    {
+      "gesture": "A flat hand raised at the roadside",
+      "meaning": "How you stop a marshrutka or a taxi anywhere outside Tbilisi's app coverage",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Georgians have been making wine in buried clay qvevri for roughly 8,000 years, the oldest continuous winemaking tradition anywhere.",
+    "The Georgian folk song Chakrulo was included on the Voyager Golden Record and is currently in interstellar space.",
+    "Tbilisi means 'warm place' — the city is named after the sulphur springs still bubbling under the Abanotubani bathhouses.",
+    "Georgian is written in an alphabet used by no other language, and its three historic scripts are jointly on UNESCO's heritage list."
+  ],
+  "tipping": {
+    "summary": "Tbilisi restaurants often add 10% service; elsewhere round up or leave 10% in cash",
+    "restaurant": "10% if no service charge is printed on the bill",
+    "taxi": "Round up; Bolt and Yandex need nothing extra",
+    "hotel": "5 lari a bag, a little more for housekeeping",
+    "cafeBar": "Leave the coins from your change"
+  },
+  "bestPhrase": "გაუმარჯოს (Gaumarjos) — 'to victory', the toast you'll need within an hour of landing"
+}

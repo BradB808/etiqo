@@ -1,0 +1,464 @@
+{
+  "id": "gq",
+  "tagline": "Spanish in Africa — formal, watchful, and no cameras",
+  "overview": "Equatorial Guinea is the only country in Africa where Spanish is the official language, split between the island capital of Malabo and a mainland, Río Muni, that feels like a different country again. Oil money built glass towers, a coastal motorway and a brand-new capital in the rainforest, while daily life for most people runs on markets, family and the Catholic calendar. Social manners are formal and generous — long greetings, titles, deference to elders — but the political weather is heavy, and a camera pointed at the wrong thing is the single fastest way for a visitor to get into trouble.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 2,
+    "directness": 3,
+    "personalSpace": 2,
+    "hierarchy": 5,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "Buenos días",
+    "roman": "Buenos días",
+    "english": "Good morning",
+    "note": "Shake hands slowly and at length, often with your left hand touching your own right forearm as a mark of respect."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Greetings are unhurried, individual and formal, in Spanish almost everywhere — with Fang, Bubi and the English-based creole Pichi running underneath. Rushing a greeting is the clearest sign you don't know how things work.",
+      "rules": [
+        {
+          "title": "Buenos días, and mean the whole thing",
+          "body": "Greet in Spanish, ask after health and family, and let the answers happen before you say what you came for. '¿Cómo está usted?' and '¿Cómo está la familia?' are not filler; they are the conversation. In Fang you'll also hear 'Mbolo' as hello, and among younger people in Malabo a lot of Pichi.",
+          "severity": "important",
+          "do": "Ask after someone's health and family before raising your actual business",
+          "dont": "Don't open with your question, however short you think it is"
+        },
+        {
+          "title": "The long handshake",
+          "body": "Handshakes are soft, slow and held far longer than most visitors expect, sometimes for the whole opening exchange. Touching your own right forearm with your left hand while you shake is a mark of respect, especially with an elder or an official. You greet every person present, one at a time, oldest first.",
+          "severity": "important",
+          "do": "Let the handshake last, and support your right arm with your left hand",
+          "dont": "Don't pull your hand back early or crush the other person's grip"
+        },
+        {
+          "title": "Usted, don and señor ministro",
+          "body": "'Usted' is the default with everyone you don't know well, and 'tú' is a privilege you wait to be offered. 'Don' or 'doña' plus a first name is the warm formal register; officials get their title in full — 'señor ministro', 'señor director'. Age carries as much weight as rank, and often more.",
+          "severity": "important",
+          "do": "Stay on 'usted' and use full titles with anyone official or older",
+          "dont": "Don't use first names alone with an elder, an official or a new contact"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Cooking here is West African at heart with a Spanish accent: fish, plantain, cassava, malanga and palm oil, plus rice, bread and coffee habits inherited from the colonial period. Lunch is the main meal and the day slows around it.",
+      "rules": [
+        {
+          "title": "Lunch is the day's real meal",
+          "body": "The main meal lands in the early afternoon and offices and shops empty for it; a lot of business simply pauses from around one to three. Fish and seafood are exceptional on Bioko, usually grilled whole with plantain or cassava, and pepper soup is a staple. Dinner is later and lighter.",
+          "severity": "good-to-know",
+          "do": "Eat properly at lunch and expect the working day to pause around it",
+          "dont": "Don't schedule meetings or errands in the early-afternoon lull"
+        },
+        {
+          "title": "Right hand, and wait for the elder",
+          "body": "Where food is eaten by hand — plantain, cassava, fish from a shared dish — it is the right hand only, with a washing bowl coming round first. The eldest person present begins, and a grace is common in Catholic households. Take a modest first helping; being pressed to take more is the whole point.",
+          "severity": "important",
+          "do": "Wash when the bowl comes, wait for the eldest, and eat right-handed",
+          "dont": "Don't reach into a shared dish with your left hand or start early"
+        },
+        {
+          "title": "Palm wine and the toast",
+          "body": "Topé, fresh palm wine, and locally distilled cane spirit are offered with real pride and turning down the first glass reads as standoffish — take a sip even if you leave the rest. Beer is plentiful and drinking is entirely legal and normal. Whoever invited you pays, and offering to split embarrasses them.",
+          "severity": "good-to-know",
+          "do": "Accept a taste of the palm wine and let your host settle the bill",
+          "dont": "Don't refuse the first drink outright or insist on paying your share"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Hospitality is warm and expansive, and households will stretch far beyond what they can afford for a guest. Family obligation is the strongest social force in the country.",
+      "rules": [
+        {
+          "title": "Bring food, drink or something imported",
+          "body": "Almost everything is imported and expensive here, so bringing something practical lands well: good coffee, chocolate, a bottle of Spanish wine or spirits, or fruit and drinks for the table. Something from your own country is a genuinely valued gesture. Present it with your right hand, or both hands, never the left.",
+          "severity": "important",
+          "do": "Bring wine, coffee or a small gift from home and hand it over right-handed",
+          "dont": "Don't turn up empty-handed or offer anything with your left hand"
+        },
+        {
+          "title": "Elders first, always",
+          "body": "In any household the oldest person is greeted first, served first and consulted on anything that matters. If you're introduced to a family, work your way from the eldest down, and address grandparents before parents before children. Sitting down before an elder does is a small but visible slip.",
+          "severity": "important",
+          "do": "Greet and serve the oldest person in the room before anyone else",
+          "dont": "Don't sit or start eating before the elders in the house have"
+        },
+        {
+          "title": "Accept the plate, ask about family",
+          "body": "You will be fed whether or not you're hungry, and refusing everything reads as a judgement on the household. Take a little and praise it. Asking after someone's parents, children and village is the standard way to show you take them seriously, and being asked the same about your own family is a compliment.",
+          "severity": "good-to-know",
+          "do": "Accept a small portion, praise it, and ask about their family and village",
+          "dont": "Don't decline everything or brush off questions about your own family"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "People are warm and talkative in private and extremely careful in public. Understanding where that line sits is the most useful thing you can learn here.",
+      "rules": [
+        {
+          "title": "Politics is not conversation",
+          "body": "President Obiang has governed since 1979, making him the world's longest-serving non-royal head of state, and criticism of the president or his family is not something anyone says out loud to a foreigner. Plainclothes security is a real presence. Don't ask people to comment, don't offer your own view, and don't push when a subject is deflected.",
+          "severity": "essential",
+          "do": "Let people steer conversation and drop any subject the moment it's deflected",
+          "dont": "Don't criticise the president or ask locals what they think of him"
+        },
+        {
+          "title": "Fang and Bubi are not small talk",
+          "body": "The Fang are the majority, mostly on the mainland; the Bubi are indigenous to Bioko, where Malabo sits, and the relationship between them carries real political weight and real historical grievance. Ask about language, food and family by all means. Do not theorise about ethnic politics, and never repeat what one group says about another.",
+          "severity": "essential",
+          "do": "Ask about someone's language and home region with straightforward curiosity",
+          "dont": "Don't speculate about Fang-Bubi politics or repeat what you were told"
+        },
+        {
+          "title": "Indirect, unhurried, face-saving",
+          "body": "A direct no is rare; you'll get 'mañana', 'vamos a ver', or a promise that quietly doesn't happen. Pressing for a hard answer in front of others makes it worse. Follow up privately, in person if you can, and treat a smile plus vagueness as information rather than agreement.",
+          "severity": "important",
+          "do": "Follow up privately and read hedging as a polite no",
+          "dont": "Don't corner someone for a yes or no in front of colleagues"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Equatoguineans dress carefully and formally, and Malabo is more style-conscious than its size suggests. Looking scruffy will cost you respect and, at checkpoints, patience.",
+      "rules": [
+        {
+          "title": "Smart, always, even in the heat",
+          "body": "It is hot and humid year-round and people still wear pressed shirts, tailored dresses and polished shoes. Long trousers are standard for men in town; shorts read as beachwear or childrenswear. For anything official — a ministry, a bank, a meeting — dress a level above what you would at home.",
+          "severity": "important",
+          "do": "Wear long trousers and an ironed shirt in town, and dress up for offices",
+          "dont": "Don't wear shorts, vests or flip-flops around Malabo or Bata"
+        },
+        {
+          "title": "Church clothes are a step up again",
+          "body": "The country is overwhelmingly Catholic and Sunday mass is the week's social centrepiece, with people in their very best. Malabo's cathedral and Bata's churches fill up. Shoulders and knees covered, no hats inside, and be prepared for a service that runs well past an hour.",
+          "severity": "good-to-know",
+          "do": "Dress formally for mass and stay for the whole service if you attend",
+          "dont": "Don't wander into a church in beachwear or leave halfway through"
+        },
+        {
+          "title": "Beaches are for beachwear only",
+          "body": "Swimwear works on Bioko's beaches and at hotel pools and nowhere else. Walking into a shop or along a town street in a bikini or without a shirt causes genuine offence, not just raised eyebrows. Cover up the moment you leave the sand.",
+          "severity": "good-to-know",
+          "do": "Throw on a shirt or a wrap the moment you step off the beach",
+          "dont": "Don't walk through a village or town in swimwear"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "The economy runs on oil and gas and the state sits at the centre of everything. Business is slow, hierarchical, Spanish-language and personal.",
+      "rules": [
+        {
+          "title": "Everything routes through the top",
+          "body": "Decisions are made by the most senior person and delegated authority is thin, so identify who actually signs and invest your time there. Titles matter and are used in full. A local partner or introducer is close to essential — cold approaches to ministries rarely go anywhere.",
+          "severity": "important",
+          "do": "Work through a trusted local introducer and aim high in the hierarchy",
+          "dont": "Don't invest weeks in a contact who can't authorise anything"
+        },
+        {
+          "title": "Bring patience and paperwork",
+          "body": "Permits, registrations and approvals take far longer than quoted, and 'mañana' can mean several weeks. Carry your passport, visa and any authorisation letters with you at all times, plus photocopies. Nothing moves on email; it moves in person and, increasingly, on WhatsApp.",
+          "severity": "important",
+          "do": "Carry your documents and copies everywhere and follow up in person",
+          "dont": "Don't build a schedule that assumes any permit arrives on the promised day"
+        },
+        {
+          "title": "Petty payments are a legal trap",
+          "body": "Requests for a small 'gesto' at checkpoints or counters are common, and travellers get worn down into paying. Your home country's anti-bribery laws follow you here, and companies have been prosecuted over exactly this. Stay polite, be slow, ask for a receipt, and involve your local partner rather than settling it yourself.",
+          "severity": "essential",
+          "do": "Stay friendly, ask for an official receipt, and let a local partner handle it",
+          "dont": "Don't hand cash to an official to make a problem disappear"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Malabo is small, tidy and heavily policed; Bata and the mainland are bigger and busier. Cash, checkpoints and cameras are the three practical facts of daily life.",
+      "rules": [
+        {
+          "title": "Put the camera away near anything official",
+          "body": "Photographing government buildings, the presidential palace, airports, ports, bridges, military sites, police or soldiers can get you detained, and it happens to visitors regularly. Drones require permission and are best left at home entirely. Ask before photographing people, and don't shoot from a car window near a checkpoint.",
+          "severity": "essential",
+          "do": "Ask permission for every photo of a person and keep the phone down elsewhere",
+          "dont": "Don't photograph the palace, airport, port, checkpoints or any uniform"
+        },
+        {
+          "title": "Checkpoints, passport, patience",
+          "body": "Police and military checkpoints are routine on the road out of Malabo and across Río Muni, and you will be asked for documents more than once a day. Carry your passport with the visa and entry stamp, plus photocopies kept separately. Be relaxed and courteous; irritation lengthens every stop.",
+          "severity": "essential",
+          "do": "Keep your passport and visa on you, with copies stored somewhere separate",
+          "dont": "Don't argue, film, or show impatience at a checkpoint"
+        },
+        {
+          "title": "Cash in CFA, and bring euros",
+          "body": "This is a cash economy in Central African CFA francs, which are pegged to the euro, so euros are the easiest currency to bring and change. Cards work at a handful of Malabo hotels and almost nowhere else, and ATMs are scarce and unreliable. Shared taxis run fixed routes for a low flat fare — agree it as you get in.",
+          "severity": "important",
+          "do": "Bring euros in cash to change, and keep small CFA notes for taxis",
+          "dont": "Don't count on ATMs or cards outside a couple of Malabo hotels"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Catholicism sits on top of older Fang and Bubi traditions and both are taken seriously, often by the same people. History here is recent and painful, and treated with care.",
+      "rules": [
+        {
+          "title": "Sunday mass runs the week",
+          "body": "Roughly nine in ten Equatoguineans are Catholic and Sunday morning is not negotiable — offices, shops and social plans all bend around it. Independence Day on 12 October, marking the end of Spanish rule in 1968, is the other fixed point in the calendar. Being invited to mass or a saint's day is a real welcome.",
+          "severity": "good-to-know",
+          "do": "Leave Sunday mornings free and accept an invitation to mass if offered",
+          "dont": "Don't book meetings, drivers or deliveries for Sunday morning"
+        },
+        {
+          "title": "The Macías years are still raw",
+          "body": "Under Francisco Macías Nguema from 1968 to 1979, a huge share of the population was killed or fled into exile, and almost every older family carries a loss. People rarely discuss it with outsiders. Don't raise it casually, don't ask who was on which side, and never treat it as a curiosity.",
+          "severity": "essential",
+          "do": "Let older people decide whether to talk about the 1970s at all",
+          "dont": "Don't ask families directly about the Macías period or who they lost"
+        },
+        {
+          "title": "LGBTQ+: no ban, no acceptance",
+          "body": "Equatorial Guinea has no law criminalising same-sex activity, but there are no protections either, social and church attitudes are strongly hostile, and there have been credible reports of harassment and detention by police. Any public affection between same-sex partners is risky. Discretion is the only practical approach here.",
+          "severity": "essential",
+          "do": "Keep same-sex relationships entirely private throughout the country",
+          "dont": "Don't read the absence of a criminal law as any kind of safety"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Your taxi from Malabo airport passes the presidential palace and it looks spectacular. What do you do?",
+      "options": [
+        "Take a quick photo through the window",
+        "Ask the driver to stop so you can shoot it properly",
+        "Keep the phone in your pocket entirely",
+        "Photograph it, but delete it if anyone objects"
+      ],
+      "answer": 2,
+      "explain": "The palace, airport, port and anything military are off-limits, and being seen photographing them can mean detention. This is the classic visitor mistake here.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You're introduced to a Malabo official who is clearly older than you. How do you greet him?",
+      "options": [
+        "A firm quick handshake and his first name",
+        "A slow handshake, 'usted', and his full title",
+        "A wave and 'hola, qué tal'",
+        "A handshake and straight into your request"
+      ],
+      "answer": 1,
+      "explain": "Greetings are slow and formal, 'usted' is the default, and officials get their title in full. Supporting your right forearm with your left hand adds respect.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "An Equatoguinean colleague deflects when you ask what people think of the government. What now?",
+      "options": [
+        "Ask again more quietly, so nobody overhears",
+        "Share your own view to show you're trustworthy",
+        "Move on and never raise it again",
+        "Ask a different colleague instead"
+      ],
+      "answer": 2,
+      "explain": "Criticism of the president is not something anyone will voice to a visitor, and pushing puts your colleague at risk rather than you.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "It's 1.30pm and you want to visit a ministry office in Bata. Likely outcome?",
+      "options": [
+        "It's the quietest and therefore best time to go",
+        "You'll be seen faster because everyone else is at lunch",
+        "You'll be turned away for being underdressed",
+        "It's the lunch lull — go before one or after three"
+      ],
+      "answer": 3,
+      "explain": "Lunch is the main meal and offices and shops empty around it. Plan errands for the morning or the later afternoon.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You're invited to a family home in Malabo. What do you take, and who do you greet first?",
+      "options": [
+        "Wine or coffee, and greet the oldest person in the room first",
+        "Nothing, and greet whoever invited you",
+        "Cash for the household, given to the youngest adult",
+        "Flowers, and greet the children first to break the ice"
+      ],
+      "answer": 0,
+      "explain": "Imported goods make thoughtful gifts because almost everything is shipped in, and elders are always greeted, served and consulted first.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "At a roadside checkpoint on Bioko a policeman asks for a small payment for a made-up problem. Best response?",
+      "options": [
+        "Pay it quickly — it's only a few thousand francs",
+        "Refuse loudly and demand to speak to his superior",
+        "Film the exchange so you have evidence",
+        "Stay friendly, slow things down, and ask for a receipt"
+      ],
+      "answer": 3,
+      "explain": "Politeness and patience defuse most of these, and your own country's bribery laws follow you abroad. Filming an officer makes everything worse.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "You want to pay for a hotel and a week of taxis. What money do you bring?",
+      "options": [
+        "Euros in cash to change into CFA, plus small CFA notes",
+        "A credit card — Malabo is an oil city with modern banking",
+        "US dollars, which change well everywhere in Africa",
+        "Traveller's cheques as a safe backup"
+      ],
+      "answer": 0,
+      "explain": "The CFA franc is pegged to the euro, so euros change most easily. Cards work at a couple of Malabo hotels and effectively nowhere else.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "You've spent the morning on a Bioko beach and want lunch in the village. What do you do first?",
+      "options": [
+        "Nothing — swimwear is normal in a beach village",
+        "Put on a shirt and cover up before you leave the sand",
+        "Ask a local whether it's acceptable today",
+        "Wrap a towel round your waist and leave it at that"
+      ],
+      "answer": 1,
+      "explain": "Beachwear belongs on the beach. Walking into a village or shop half-dressed causes real offence in a formal, conservative and mostly Catholic country.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Over dinner, a younger Equatoguinean asks what you know about the 1970s here. How do you play it?",
+      "options": [
+        "Give a full account of the Macías period to show interest",
+        "Ask him what his own family went through",
+        "Answer briefly and let him decide how far to take it",
+        "Change the subject to football immediately"
+      ],
+      "answer": 2,
+      "explain": "The Macías years killed or exiled a huge share of the population and almost every family lost someone. Let people set the pace and never ask for their losses.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "Your host pours you a glass of topé, fresh palm wine, and everyone is watching. What do you do?",
+      "options": [
+        "Decline politely — you don't drink during the day",
+        "Take a sip, praise it, and sip slowly after that",
+        "Ask what's in it before you decide",
+        "Drink the whole glass straight down to show respect"
+      ],
+      "answer": 1,
+      "explain": "Palm wine is offered with pride and refusing the first glass reads as standoffish. A taste and a compliment does the job; nobody is counting after that.",
+      "difficulty": 2,
+      "category": "dining"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Buenos días",
+      "roman": "Buenos días",
+      "english": "Good morning / hello",
+      "context": "Opens every encounter; follow it with a question about family"
+    },
+    {
+      "native": "Mbolo",
+      "roman": "Mbolo",
+      "english": "Hello (Fang)",
+      "context": "A warm surprise for Fang speakers on the mainland and in Malabo"
+    },
+    {
+      "native": "Muchas gracias",
+      "roman": "Muchas gracias",
+      "english": "Thank you very much",
+      "context": "Say it slowly and with eye contact; speed reads as insincere"
+    },
+    {
+      "native": "Por favor",
+      "roman": "Por favor",
+      "english": "Please",
+      "context": "Attach it to every request, especially at official counters"
+    },
+    {
+      "native": "Disculpe",
+      "roman": "Disculpe",
+      "english": "Excuse me / sorry",
+      "context": "For getting attention, squeezing past or apologising"
+    },
+    {
+      "native": "Hasta luego",
+      "roman": "Hasta luego",
+      "english": "Goodbye, see you later",
+      "context": "Said to each person as you shake hands on the way out"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Carry your passport, visa and photocopies every single day",
+    "No photos of the palace, airport, port, checkpoints or uniforms",
+    "Greet in Spanish and ask after health and family before business",
+    "Bring euros in cash — cards work almost nowhere outside Malabo hotels",
+    "Long trousers and an ironed shirt in town; swimwear on the beach only",
+    "Never criticise the president or ask locals for their opinion of him"
+  ],
+  "taboos": [
+    {
+      "title": "Criticising the president or his family",
+      "why": "Obiang has ruled since 1979 and criticism is not spoken aloud. Voicing it can endanger the Equatoguinean listening to you far more than it endangers you."
+    },
+    {
+      "title": "Photographing anything official",
+      "why": "Palaces, airports, ports, bridges, checkpoints and uniforms are all off-limits. Visitors are regularly detained, and getting your phone and passport back takes hours."
+    },
+    {
+      "title": "Buying bushmeat in Malabo's markets",
+      "why": "Monkey and pangolin meat is sold openly and is illegal to buy or export. It is also driving Bioko's endemic primates towards extinction, and tourists fuel the demand."
+    },
+    {
+      "title": "Handing anything over left-handed",
+      "why": "The left hand is the bathroom hand. Passing money, food or a gift with it is a small, immediate insult, and it will be noticed at every counter and every table."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Left hand supporting your right forearm",
+      "meaning": "A mark of respect while shaking hands or handing something over, especially to an elder or an official. Copy it.",
+      "warning": false
+    },
+    {
+      "gesture": "Beckoning with a crooked index finger",
+      "meaning": "How you'd summon an animal. Call someone with the whole hand, palm down, fingers scraping towards you.",
+      "warning": true
+    },
+    {
+      "gesture": "Pointing at a person with your index finger",
+      "meaning": "Aggressive and accusatory, particularly towards an elder. Indicate with an open hand or a lift of the chin.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Equatorial Guinea is the only African country with Spanish as an official language, a legacy of nearly two centuries of Spanish rule that ended in 1968.",
+    "The capital sits on an island roughly 200 km from the mainland — and a whole new capital, Ciudad de la Paz, is being carved out of the rainforest to replace it.",
+    "Portuguese became an official language in 2011 to secure membership of the Lusophone community, though the only real Portuguese creole here is Fá d'Ambô, spoken on tiny Annobón.",
+    "The black-sand beaches at Ureca on southern Bioko are among the world's most important leatherback turtle nesting sites."
+  ],
+  "tipping": {
+    "summary": "Not a traditional tipping culture, but the oil economy has created expectations in Malabo",
+    "restaurant": "5-10% in hotel restaurants; nothing in local places",
+    "taxi": "No tip — shared taxis run a fixed low fare",
+    "hotel": "A small CFA note per bag; a little more for a helpful driver",
+    "cafeBar": "Round up or leave the coins"
+  },
+  "bestPhrase": "Buenos días, ¿cómo está usted? (Good morning, how are you? — the unhurried opener that every encounter needs)"
+}

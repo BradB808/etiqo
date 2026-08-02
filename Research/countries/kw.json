@@ -1,0 +1,464 @@
+{
+  "id": "kw",
+  "tagline": "Gahwa first, business later, and not a drop of alcohol",
+  "overview": "Kuwait runs on Islam, family name and hospitality that is almost impossible to refuse politely — you will be greeted at length, given coffee and asked personal questions before anyone gets near the point. It is a small, wealthy, intensely social country where roughly seven in ten residents are foreign workers, so Kuwait City hums in Arabic, Malayalam and Tagalog while the cultural rules stay firmly Kuwaiti. It is also genuinely dry, seriously hot, and still shaped by the seven-month Iraqi occupation that ended in 1991.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 2,
+    "directness": 3,
+    "personalSpace": 2,
+    "hierarchy": 5,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "السلام عليكم",
+    "roman": "As-salamu alaykum",
+    "english": "Peace be upon you",
+    "note": "Men shake with the right hand and often keep hold of it while asking after your health; close friends and relatives press noses together."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Kuwaiti greetings are unhurried, physical and slightly repetitive, and skipping them to get to the point is the fastest way to read as cold. The words come first, then two or three rounds of asking after each other's health and family, and only then does anyone mention business.",
+      "rules": [
+        {
+          "title": "As-salamu alaykum opens every door",
+          "body": "Say it as you walk into a shop, an office, a lift or a diwaniya, and answer 'wa alaykum as-salam' when it is said to you. Men shake with the right hand and often hold on while asking 'shlonik?' more than once; close male friends and relatives touch noses, which you will see but are not expected to copy. Expect a full minute of greeting before anything else happens.",
+          "severity": "important",
+          "do": "Greet the whole room individually, working right to left, before you sit",
+          "dont": "Don't open with your question — greet, ask after health, then talk"
+        },
+        {
+          "title": "Let a woman put her hand out first",
+          "body": "Many Kuwaiti women do not shake hands with men outside their family, and plenty of observant men will not shake a woman's hand either. If no hand appears, place your right palm flat on your chest, nod and smile — it reads as respectful rather than awkward. Nobody minds whichever version you offer, as long as you do not grab first.",
+          "severity": "essential",
+          "do": "Wait a beat; if no hand comes, touch your right hand to your heart",
+          "dont": "Don't reach for a Kuwaiti woman's hand or lean in for a cheek kiss"
+        },
+        {
+          "title": "Abu, Umm and who is a Sheikh",
+          "body": "Kuwaitis go by their given name, and calling a man 'Abu Fahad' — father of Fahad — is warm and respectful once you know his eldest son's name; women become 'Umm' the same way. Family names beginning Al- carry real weight and people notice them instantly. Save 'Sheikh' and 'Sheikha' for members of the Al Sabah ruling family; scattering it around sounds like flattery.",
+          "severity": "good-to-know",
+          "do": "Use given names with Mr or Ms, or Abu and Umm once you know the eldest child",
+          "dont": "Don't call every well-dressed Kuwaiti 'Sheikh' — it is a specific title"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Kuwaiti hospitality is measured in how much food arrives and how hard your host pushes it towards you. Meals run late by European standards, coffee bookends everything, and the shared platter has rules that are easy to get right.",
+      "rules": [
+        {
+          "title": "Right hand into the shared platter",
+          "body": "Machboos arrives as a mountain of spiced rice and meat on one enormous tabsi, often eaten seated on the floor around it. Use your right hand only, take from the wedge directly in front of you rather than roving across the dish, and let your host push the best pieces of lamb your way. Your left hand does not touch food, bread or serving spoons.",
+          "severity": "essential",
+          "do": "Eat from the section of the platter nearest you, using your right hand",
+          "dont": "Don't use your left hand to scoop, pass a dish or hand over bread"
+        },
+        {
+          "title": "Gahwa, and how to stop the refills",
+          "body": "Bitter cardamom coffee is poured from a long-spouted dallah into a tiny handleless finjan, usually with dates alongside. Take the cup in your right hand and drink at least one — refusing outright is a genuine snub. The server keeps refilling until you hold the empty cup out and wiggle it side to side, which means 'thank you, enough'; two or three is normal, six looks greedy.",
+          "severity": "important",
+          "do": "Accept at least one cup, then shake it gently to signal you are done",
+          "dont": "Don't hand the cup back with your left hand or leave it sitting full"
+        },
+        {
+          "title": "Nobody eats dinner at seven",
+          "body": "Lunch at one or two is the main meal and Kuwait genuinely stops for it; a dinner invitation means nine, ten or later, and family restaurants are full of children at eleven at night. During Ramadan the clock inverts completely — iftar at sunset, then ghabga gatherings running past midnight. Turning up hungry at seven means eating alone.",
+          "severity": "good-to-know",
+          "do": "Book dinner for nine and eat something small in the afternoon",
+          "dont": "Don't arrive for a nine o'clock invitation already full of hotel food"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "The diwaniya — a reception room open most evenings for coffee, football and argument — is the beating heart of Kuwaiti social life and has no real equivalent anywhere else in the Gulf. An invitation to one is a genuine compliment and comes with a short list of things to get right.",
+      "rules": [
+        {
+          "title": "Say yes to a diwaniya invitation",
+          "body": "Most Kuwaiti families keep a diwaniya, a majlis-style room with seating around the walls where men drop in from about eight in the evening to drink gahwa and talk politics. Arrive after eight, shake every hand in the room before you sit, and take the seat you are shown rather than the grandest one. People leave when the host stands.",
+          "severity": "important",
+          "do": "Greet every person in the room individually before you take a seat",
+          "dont": "Don't head for the best chair — wait to be placed"
+        },
+        {
+          "title": "Bring sweets, never a bottle",
+          "body": "Good dates, Kuwaiti sweets, quality chocolate, bakhoor or oud, or something distinctive from your own country all land well. Alcohol is illegal and pork is banned outright, so both are out, along with anything gelatine-based you cannot vouch for. Hand the gift over with your right hand and do not expect it to be opened in front of you.",
+          "severity": "important",
+          "do": "Turn up with dates, chocolate or oud, handed over with your right hand",
+          "dont": "Don't bring wine, liqueur chocolates or anything containing pork"
+        },
+        {
+          "title": "Refuse twice, accept the third time",
+          "body": "Offers of food, coffee and second helpings come with theatrical insistence, and one polite 'no thank you' is heard as modesty rather than refusal. Take a little of everything even when you are full, and leave a small amount on the plate — clearing it signals you were not given enough. Praise the food warmly; praise an ornament too warmly and your host may insist you take it home.",
+          "severity": "good-to-know",
+          "do": "Try a bit of every dish and leave a little food on the plate",
+          "dont": "Don't admire an object so hard that your host feels obliged to gift it"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Kuwaitis are warm, loud and happily interruptive, and none of it is aggression. What is indirect here is anything that would require saying a flat no to your face.",
+      "rules": [
+        {
+          "title": "Inshallah often means probably not",
+          "body": "A direct refusal is rude, so 'inshallah', 'bukra' (tomorrow) or a very enthusiastic yes can all be soft ways of declining or deferring. Read the energy rather than the word: real commitment comes with a specific time, a named person and a follow-up message. If it matters, agree the next concrete step before you leave the room.",
+          "severity": "important",
+          "do": "Pin down a date, a name and a next step before you call anything agreed",
+          "dont": "Don't treat 'inshallah, bukra' as a promise and stop chasing"
+        },
+        {
+          "title": "Loud is friendly; angry is fatal",
+          "body": "Conversations overlap, voices rise, and two men apparently shouting across a room are usually enjoying themselves. What does not survive is a foreigner losing their temper at a clerk, a policeman or a shopkeeper — public anger costs you the argument and usually the outcome as well. Stay level, repeat yourself patiently, and ask for a manager instead.",
+          "severity": "important",
+          "do": "Keep your voice steady and let a third person mediate if it stalls",
+          "dont": "Don't shout at an official or wave paperwork in someone's face"
+        },
+        {
+          "title": "The questions you can and can't ask",
+          "body": "Being asked your salary, your religion, your marital status and why you have no children within minutes of meeting is ordinary friendliness in Kuwait. In return, ask about a man's family in general terms but never about his wife by name, and never suggest meeting her. Politics, the ruling family and the status of Kuwait's stateless bidoon population are subjects to listen to, not to open.",
+          "severity": "good-to-know",
+          "do": "Answer personal questions lightly and ask back about family and travel",
+          "dont": "Don't ask a Kuwaiti man about his wife by name or ask to meet her"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Kuwaitis dress immaculately — the white dishdasha is pressed to a knife edge and the abaya is often couture — so scruffiness reads as disrespect rather than as being relaxed. Nobody expects you to cover your hair, but they do expect you to cover up.",
+      "rules": [
+        {
+          "title": "Shoulders and knees, everywhere in public",
+          "body": "Malls, souqs, ministries and hospitals all expect covered shoulders and knees from men and women alike, and several malls post the dress code at the entrance and enforce it. Loose beats tight, and see-through layers do not count as covered. Women need no headscarf outside mosques, but a light scarf in your bag saves you at a shrine or a conservative office.",
+          "severity": "important",
+          "do": "Default to loose trousers or a long skirt with sleeves over the shoulder",
+          "dont": "Don't wear vests, short shorts or gym leggings into a mall or a ministry"
+        },
+        {
+          "title": "Swimwear stays at the beach club",
+          "body": "Bikinis are fine at private beach clubs, hotel pools and resort compounds. On public beaches and along the Gulf Road, modest swimwear or shorts and a T-shirt is the norm, and many Kuwaiti women swim fully dressed. Topless sunbathing is illegal anywhere, and walking into a shop dripping in a swimsuit gets you turned around.",
+          "severity": "important",
+          "do": "Put a shirt and shorts back on the moment you leave the sand",
+          "dont": "Don't sunbathe topless or wander a public beach in a thong bikini"
+        },
+        {
+          "title": "Dress up more than you think",
+          "body": "Kuwait City restaurants, offices and evening invitations skew smart: a jacket for men in business, closed shoes, no beach sandals. Buildings are chilled to arctic temperatures all year, so carry a layer even in a 48-degree August. Grooming and fragrance matter — oud is worn generously by everyone and people notice.",
+          "severity": "good-to-know",
+          "do": "Pack one smart outfit and a light layer for brutal air conditioning",
+          "dont": "Don't turn up to a Kuwaiti dinner in shorts and flip-flops"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Business here is personal before it is contractual, decisions come from the top, and the week runs Sunday to Thursday. Presence and patience beat a sharp deck.",
+      "rules": [
+        {
+          "title": "The week is Sunday to Thursday",
+          "body": "Friday and Saturday are the weekend and Friday morning belongs to prayers, so nothing moves then. Government offices open around 7:30am and empty out by 2:30pm, which makes an afternoon appointment at a ministry a non-starter. During Ramadan official hours shrink further and real productivity moves to the evening.",
+          "severity": "important",
+          "do": "Book ministry business for the morning, Sunday to Thursday",
+          "dont": "Don't propose a Friday meeting or expect an answer over the weekend"
+        },
+        {
+          "title": "Relationships and wasta move things",
+          "body": "The first meeting is coffee, family and mutual acquaintances rather than the proposal, and pushing to the agenda early marks you as someone who will not be around long. Decisions belong to the most senior person present and are rarely made in the room. A trusted introduction — wasta — opens doors that the best written offer will not.",
+          "severity": "important",
+          "do": "Invest the first meeting in the relationship and expect a second one",
+          "dont": "Don't mistake a junior manager's enthusiasm for an actual decision"
+        },
+        {
+          "title": "Cards, titles and WhatsApp",
+          "body": "Offer and receive business cards with your right hand or both hands, with an Arabic side if you can manage it, and use titles — Doctor, Engineer, Sheikh where it genuinely applies. Meetings are interrupted by phone calls and people wandering in, and that is normal rather than a slight. Once you have met, WhatsApp voice notes replace email almost entirely.",
+          "severity": "good-to-know",
+          "do": "Get on WhatsApp and reply to voice notes in kind",
+          "dont": "Don't take offence when your meeting is interrupted three times"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Kuwait is a car country with a ferocious summer, and roughly seven in ten people living here are not citizens, so the street is a genuine mix of nationalities. From May to September life is indoors, air-conditioned and largely nocturnal.",
+      "rules": [
+        {
+          "title": "Driving is the genuine hazard",
+          "body": "Kuwaiti roads are fast, lane discipline is optional and tailgating at 140km/h on the Gulf Road is routine; road deaths are among the highest per head in the region. Drive defensively, stay out of the far-left lane unless you are actually moving, and never get out to argue after a bump — wait for the police, who must attend for an insurance claim.",
+          "severity": "essential",
+          "do": "Keep right, leave a gap, and call the police for any collision",
+          "dont": "Don't gesture, brake-check or confront another driver on the road"
+        },
+        {
+          "title": "Summer runs on night time",
+          "body": "From May to September daytime temperatures sit in the high forties and the city empties into malls, which function as the actual public square. Walking any distance outside at two in the afternoon is a medical event rather than a stroll. Souqs, parks and the corniche come alive after dark and families are out at midnight, so plan sightseeing for early morning or evening.",
+          "severity": "good-to-know",
+          "do": "Do outdoor sights before 9am or after sunset, and drink constantly",
+          "dont": "Don't plan an afternoon walking tour of Kuwait City in July"
+        },
+        {
+          "title": "Photograph places, not people",
+          "body": "Photographing Kuwaiti women or families without permission causes real offence and can bring the police; privacy is taken seriously here. Keep the camera down around oil installations, ports, the airport, military sites, palaces and anywhere near the Iraqi border. Drones need a permit and are tightly controlled.",
+          "severity": "essential",
+          "do": "Ask before photographing anyone, and accept a refusal immediately",
+          "dont": "Don't photograph women, checkpoints, oil terminals or ministries"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Kuwait is a Muslim country where Sunni and Shia communities live side by side, the call to prayer sets the rhythm of the day, and the 1990 Iraqi invasion is inside living memory for every family. The laws below are enforced against visitors as well as residents.",
+      "rules": [
+        {
+          "title": "Alcohol is illegal, with no exceptions",
+          "body": "Kuwait is genuinely dry: no bars, no hotel licences, no duty free on arrival. Importing, selling, possessing, drinking or simply being drunk in public brings fines, prison and deportation for foreigners. Home-distilled spirits do circulate and people have been blinded and killed by methanol in them, so the smart answer is simply no.",
+          "severity": "essential",
+          "do": "Have your last drink in the departure lounge before you fly in",
+          "dont": "Don't carry duty-free bottles, liqueur chocolates or a hip flask through customs"
+        },
+        {
+          "title": "Ramadan daylight rules cover you too",
+          "body": "Eating, drinking — including water — smoking or vaping in public between dawn and sunset during Ramadan is a criminal offence for non-Muslims as well as Muslims, and people are fined and detained for it every year. Most restaurants close during daylight and hotels serve behind screens. The roads turn genuinely dangerous in the half hour before iftar as everyone races home.",
+          "severity": "essential",
+          "do": "Eat and drink indoors and out of sight, and be off the roads before sunset",
+          "dont": "Don't sip from a water bottle in the car or chew gum in the street"
+        },
+        {
+          "title": "Politics and the Emir are off limits",
+          "body": "Insulting the Emir, the ruling family, Islam or other religions is prosecuted under Kuwait's penal and cybercrime laws, and foreigners have been jailed and deported over social media posts written years earlier or from abroad. In 2024 the Emir dissolved the National Assembly and suspended parts of the constitution, which makes political conversation more sensitive rather than less.",
+          "severity": "essential",
+          "do": "Keep political views to private conversations with people you know well",
+          "dont": "Don't post criticism of Kuwait's rulers or of religion on any account"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You're introduced to a Kuwaiti businesswoman at a meeting. What's the safe move?",
+      "options": [
+        "Extend your hand straight away and shake firmly",
+        "Lean in for a light kiss on each cheek",
+        "Wait for her to offer a hand; if none comes, hand to your heart",
+        "Nod without speaking and take your seat"
+      ],
+      "answer": 2,
+      "explain": "Many Kuwaiti women don't shake hands with men outside the family. Letting her lead, then placing your right palm on your chest, is respectful either way.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "Your host keeps refilling your tiny cup of gahwa. How do you signal you've had enough?",
+      "options": [
+        "Turn the cup upside down on the tray",
+        "Hold the empty cup out and wiggle it side to side",
+        "Cover the cup with your left hand",
+        "Leave the last cup full and untouched"
+      ],
+      "answer": 1,
+      "explain": "The small side-to-side shake of the finjan is the accepted 'thank you, enough'. Leaving a cup full or using your left hand both read as a snub.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You've been invited to a Kuwaiti family's home for dinner. What do you take?",
+      "options": [
+        "A bottle of good wine from the duty free",
+        "A tin of imported charcuterie",
+        "Nothing — arriving empty-handed is expected here",
+        "Premium dates, chocolates or something from your own country"
+      ],
+      "answer": 3,
+      "explain": "Alcohol is illegal and pork is banned outright, so both gifts fail badly. Dates, sweets, oud or something local to you are the standard offering.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You ask a contractor when the work will be finished. He says 'inshallah, bukra'. What now?",
+      "options": [
+        "Pin down a specific time and a named person before you leave",
+        "Take it as a firm commitment for tomorrow",
+        "Repeat the question more loudly to get a real answer",
+        "Assume the job has been refused and find someone else"
+      ],
+      "answer": 0,
+      "explain": "Flat refusals are rude here, so 'God willing, tomorrow' can mean anything from tomorrow to never. Agreeing a concrete next step is how you find out which.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "It's 47 degrees and you're heading to The Avenues mall. What do you wear?",
+      "options": [
+        "Gym shorts and a vest — everyone's dressed for the heat",
+        "Loose trousers or a long skirt with sleeves over the shoulder",
+        "A swimsuit with a sarong over the top",
+        "Anything, as long as women cover their hair"
+      ],
+      "answer": 1,
+      "explain": "Kuwaiti malls post and enforce a covered-shoulders-and-knees dress code. Headscarves aren't required outside mosques, but bare shoulders will get you stopped.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You want a meeting at a Kuwaiti ministry. When do you propose it?",
+      "options": [
+        "Friday morning, as the week winds down",
+        "Saturday afternoon, before the week restarts",
+        "Thursday at four, to catch people before the weekend",
+        "Tuesday at nine in the morning"
+      ],
+      "answer": 3,
+      "explain": "The Kuwaiti working week runs Sunday to Thursday and government offices empty out by about 2:30pm, so a mid-week morning is the only reliable slot.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You're photographing the Kuwait Towers and a Kuwaiti family walks into frame. What now?",
+      "options": [
+        "Take the shot — they're in a public place",
+        "Photograph them and offer to send the picture",
+        "Wait for them to pass, or ask permission first",
+        "Use a long lens so nobody notices"
+      ],
+      "answer": 2,
+      "explain": "Photographing Kuwaiti women and families without consent causes genuine offence and can bring the police. Ask, or simply wait for a clear frame.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "It's midday in Ramadan and you're thirsty walking through Kuwait City. What do you do?",
+      "options": [
+        "Wait until you're indoors and out of public view to drink",
+        "Sip discreetly from a bottle inside your bag",
+        "Drink in the car, where nobody can really see",
+        "Drink openly — the rules only bind Muslims"
+      ],
+      "answer": 0,
+      "explain": "Eating, drinking and smoking in public during Ramadan daylight is a criminal offence for everyone, visitors included, and fines and detentions do happen.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "Someone offers to sell you home-made spirits at a compound party. What's the actual risk?",
+      "options": [
+        "None — it's quietly tolerated behind closed doors",
+        "A small fine at most if you're caught with it",
+        "Nothing, because non-Muslims can hold a permit",
+        "Fines, jail and deportation, plus a real methanol risk"
+      ],
+      "answer": 3,
+      "explain": "Kuwait is completely dry — no permits, no hotel bars, no exceptions — and illicit home-distilled alcohol has blinded and killed people here.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "A huge platter of machboos arrives and everyone sits around it on the floor. How do you eat?",
+      "options": [
+        "With your left hand, keeping the right one clean for greeting",
+        "With your right hand, from the part of the platter in front of you",
+        "With a fork, reaching across for the best pieces of meat",
+        "Serve yourself a full plate first, then eat it separately"
+      ],
+      "answer": 1,
+      "explain": "The left hand never touches food in Kuwait, and you take from your own wedge of the dish rather than roving across it. Your host will push the good meat your way.",
+      "difficulty": 3,
+      "category": "dining"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "السلام عليكم",
+      "roman": "As-salamu alaykum",
+      "english": "Hello (peace be upon you)",
+      "context": "The universal greeting; reply 'wa alaykum as-salam'"
+    },
+    {
+      "native": "شكرا",
+      "roman": "Shukran",
+      "english": "Thank you",
+      "context": "'Mashkoor' is the warmer Gulf version, and locals love hearing it"
+    },
+    {
+      "native": "لو سمحت",
+      "roman": "Law samaht",
+      "english": "Please / excuse me",
+      "context": "To a man; say 'law samahti' to a woman"
+    },
+    {
+      "native": "آسف",
+      "roman": "Aasif",
+      "english": "Sorry",
+      "context": "Men say 'aasif', women say 'aasfa'"
+    },
+    {
+      "native": "مع السلامة",
+      "roman": "Ma'a as-salama",
+      "english": "Goodbye",
+      "context": "Literally 'go in safety' — the standard farewell"
+    },
+    {
+      "native": "شلونك؟",
+      "roman": "Shlonik?",
+      "english": "How are you?",
+      "context": "Pure Gulf Arabic; 'shlonich' to a woman, answer 'zain' (good)"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Right hand only for eating, greeting and handing anything over",
+    "Never bring alcohol into Kuwait — no duty free, no hotel bars, no exceptions",
+    "Let Kuwaiti women offer a hand first; otherwise hand on heart and a nod",
+    "Take at least one cup of gahwa, then wiggle the cup to stop the refills",
+    "Shoulders and knees covered in malls, souqs and government offices",
+    "During Ramadan, no eating, drinking or smoking in public until sunset"
+  ],
+  "taboos": [
+    {
+      "title": "Public affection of any kind",
+      "why": "Kissing or lingering hand-holding in public can bring a public-decency charge, even for married couples. Sex between men is criminalised with prison sentences and dating apps have been used in police stings, so LGBTQ+ visitors should assume no legal protection and keep a low profile."
+    },
+    {
+      "title": "Pork, in any form",
+      "why": "Import and sale of pork are banned outright, so there is none to buy and none to bring. Arriving with pork products is a customs problem, and offering a Kuwaiti food you cannot vouch for is a social one."
+    },
+    {
+      "title": "Arriving with undeclared medication",
+      "why": "Codeine, tramadol, strong sleeping pills and anything containing CBD are treated as controlled substances here. Travellers have been detained at Kuwait International over a perfectly legal prescription they could not document, so carry the paperwork and the original packaging."
+    },
+    {
+      "title": "Israeli passports and Israeli goods",
+      "why": "Kuwait does not recognise Israel, refuses entry to Israeli passport holders, and its long-standing boycott law restricts Israeli products. Check your documents before you book rather than at the check-in desk."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Right hand flat on the heart",
+      "meaning": "The all-purpose Gulf gesture of warmth and respect — use it to greet someone of the opposite gender, to say thank you, and to decline a second helping gracefully.",
+      "warning": false
+    },
+    {
+      "gesture": "Showing the sole of your shoe",
+      "meaning": "Crossing your legs so a sole points at someone — or worse, at a Quran or a portrait of the Emir — is a pointed insult. Keep both feet on the floor.",
+      "warning": true
+    },
+    {
+      "gesture": "Chin lift with a 'tsk' tongue click",
+      "meaning": "A quick upward flick of the head with a click of the tongue simply means no. It looks dismissive to outsiders but is the ordinary local negative.",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "The Kuwaiti dinar is the world's highest-valued currency — one dinar buys more than three US dollars, which makes every price tag look suspiciously cheap.",
+    "Kuwait's Mitribah weather station recorded 54 degrees Celsius in 2016, one of the highest air temperatures ever reliably measured on Earth.",
+    "Failaka Island, an hour off the coast, holds the ruins of a Greek temple built by soldiers of Alexander the Great, who named the place Ikaros.",
+    "Retreating Iraqi forces set more than 600 Kuwaiti oil wells alight in 1991; the fires burned for months and turned midday over Kuwait City into darkness."
+  ],
+  "tipping": {
+    "summary": "No obligation anywhere, but valets, supermarket baggers and drivers all live on small dinar notes",
+    "restaurant": "10% if no service charge is already on the bill",
+    "taxi": "Round up to the nearest dinar; nothing on Careem",
+    "hotel": "500 fils a bag; 1-2 KD a night for housekeeping",
+    "cafeBar": "Coins in the jar; nothing expected at a counter"
+  },
+  "bestPhrase": "السلام عليكم As-salamu alaykum (Peace be upon you) — say it first in every room and half of Kuwaiti manners is already done"
+}

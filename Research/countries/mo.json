@@ -1,0 +1,464 @@
+{
+  "id": "mo",
+  "tagline": "Portuguese bones, Cantonese heart, casino nerves",
+  "overview": "Macau is a Special Administrative Region of China where a dense Cantonese city wears four centuries of Portuguese architecture and runs a casino industry that has out-earned the Las Vegas Strip several times over. Daily life follows Cantonese manners — face, seniority, tea-pouring ritual and a deep, practical superstition about luck and numbers — while the street signs, the egg tarts and the baroque churches came from somewhere else entirely. It is small, welcoming and easy to enjoy; what catches visitors out is casino rules and the fact that Macau's laws are its own, matching neither Hong Kong's nor the mainland's.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 4,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "你好",
+    "roman": "Nei hou",
+    "english": "Hello",
+    "note": "A small nod with a light handshake — and say it in Cantonese, 'nei hou', not the Mandarin 'ni hao'."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Macau is a Cantonese city with a Portuguese signature on the paperwork. Greetings are soft, hierarchical and done with two hands more often than one.",
+      "rules": [
+        {
+          "title": "Cantonese first, Mandarin second",
+          "body": "Cantonese is the mother tongue of the overwhelming majority here. Portuguese is co-official but spoken by a very small minority, and English works in casinos, hotels and among younger people. Open with 'nei hou' (hello) or 'jou san' (good morning) rather than the Mandarin equivalents — the difference is noticed and appreciated.",
+          "severity": "important",
+          "do": "Greet in Cantonese: 'nei hou' by day, 'jou san' in the morning",
+          "dont": "Don't assume Mandarin is the default — Macau is a Cantonese city"
+        },
+        {
+          "title": "Surname first, and both hands",
+          "body": "Chinese names put the family name first, so Chan Tai Man is Mr Chan; many people here also carry an English given name they will offer you, and Macanese families use Portuguese surnames. Hand over and receive business cards, gifts, money and documents with both hands, and read a card properly before putting it away.",
+          "severity": "important",
+          "do": "Use both hands for cards, gifts and cash, and read the card first",
+          "dont": "Don't pocket a business card without looking at it"
+        },
+        {
+          "title": "The eldest person is greeted first",
+          "body": "Age carries real weight: greet, introduce, serve and seat the oldest person before anyone else, and let them start eating and leave first. A slight bow of the head with a handshake reads well; a crushing grip and a back slap does not. Contact beyond a handshake is rare between people who have just met.",
+          "severity": "good-to-know",
+          "do": "Greet the eldest or most senior person in the group before anyone else",
+          "dont": "Don't slap backs, hug or grip hands hard at a first meeting"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Eating is the main event here, from morning dim sum to a Macanese fusion cuisine that predates the word fusion by about four hundred years.",
+      "rules": [
+        {
+          "title": "Yum cha, and the two-finger tap",
+          "body": "Dim sum runs from early morning into the afternoon and is a social occasion rather than a meal slot. When someone fills your teacup, tap two fingers on the table beside it to thank them without interrupting the conversation. When the pot runs dry, tip the lid open and rest it on the rim — staff will refill it without being asked.",
+          "severity": "good-to-know",
+          "do": "Tap two fingers when tea is poured, and tilt the lid for a refill",
+          "dont": "Don't pour your own tea first — fill everyone else's cup before yours"
+        },
+        {
+          "title": "Chopstick rules that genuinely matter",
+          "body": "Never stand chopsticks upright in a bowl of rice: it mirrors incense burned for the dead and reads as an omen at the table. Don't tap the bowl with them, don't spear food, and use the serving spoon or the reverse ends for shared dishes. The lazy susan turns clockwise, and you never spin it while someone else is mid-reach.",
+          "severity": "important",
+          "do": "Rest chopsticks on the holder or across the bowl between bites",
+          "dont": "Don't stand chopsticks upright in rice or point them at people"
+        },
+        {
+          "title": "The bill is a contest — and eat the local food",
+          "body": "Whoever invited you will fight to pay, and a token protest from you is part of the ritual before you graciously lose; splitting a formal meal is unusual. Between casino buffets, eat what Macau actually invented: minchi, African chicken, serradura, a pork chop bun, and a Portuguese egg tart in Coloane.",
+          "severity": "good-to-know",
+          "do": "Offer to pay once, lose gracefully, and invite them out next time",
+          "dont": "Don't insist on splitting a formal meal down to the pataca"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Gift-giving here is governed by homophones: what a gift sounds like matters more than what it costs. Get the sound wrong and the thought counts against you.",
+      "rules": [
+        {
+          "title": "The gifts that curse you",
+          "body": "Never give a clock — 'sung zung', giving a clock, sounds exactly like attending a funeral. Also avoid sharp objects (cutting the relationship), umbrellas ('saan', to break up), pears ('lei', separation) and anything in fours. Red and gold wrapping is lucky, white and black are funeral colours, and good tea, fruit, biscuits or quality alcohol are all safe choices.",
+          "severity": "important",
+          "do": "Bring fruit, good tea or biscuits, wrapped in red or gold",
+          "dont": "Don't give a clock, a knife, an umbrella or a set of four of anything"
+        },
+        {
+          "title": "Refuse twice, accept on the third",
+          "body": "A gift is politely declined once or twice before being accepted — that is modesty, not rejection — so offer again rather than withdrawing it. Do the same when something is offered to you. Gifts are usually not opened in front of the giver unless you are invited to, and both hands go on everything.",
+          "severity": "good-to-know",
+          "do": "Offer a gift two or three times before you take no for an answer",
+          "dont": "Don't tear a gift open in front of the person who gave it to you"
+        },
+        {
+          "title": "Lai see at Chinese New Year",
+          "body": "Through the fortnight of Chinese New Year, married people hand red packets — 'lai see' — of cash to children, to unmarried younger colleagues and to service staff who look after them. Use crisp new notes, keep the amount an even number, avoid anything containing a four, and never put coins in. Say 'kung hei fat choi' as you hand it over.",
+          "severity": "good-to-know",
+          "do": "Carry small lai see packets of new notes over Chinese New Year",
+          "dont": "Don't put coins, or an amount containing a four, into a red packet"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Conversation is indirect, face-conscious and full of small linguistic tells. Two of them — the polite no and the two thank-yous — will do most of the work for you.",
+      "rules": [
+        {
+          "title": "Face is the operating system",
+          "body": "Nobody should be made to look wrong, incompetent or poor in front of others. Raise problems privately and quietly with one person, give them a way to fix it without admitting fault, and never raise your voice at a hotel or casino desk — it guarantees the slowest possible version of the answer. Praise in public, correct in private.",
+          "severity": "essential",
+          "do": "Take complaints aside and give the other person a face-saving exit",
+          "dont": "Don't dress anyone down in front of colleagues, staff or customers"
+        },
+        {
+          "title": "'Maybe' is usually no",
+          "body": "A flat refusal is impolite, so no arrives as 'maybe', 'I'll try', 'it might be difficult', a sucked-in breath, or a change of subject. Ask open questions rather than yes-or-no ones, and check understanding by asking someone to explain the plan back to you rather than asking whether they understood.",
+          "severity": "important",
+          "do": "Ask 'how would this work?' rather than 'is this possible?'",
+          "dont": "Don't treat 'I'll try' as agreement — it is usually a polite refusal"
+        },
+        {
+          "title": "Two different thank-yous",
+          "body": "Cantonese splits gratitude. '唔該' (m goi) thanks someone for a service or a favour and doubles as 'excuse me' when you need to get past or catch a waiter's eye; '多謝' (do jeh) thanks someone for a gift, money or a compliment. Using m goi for everything is the classic visitor mix-up and an easy one to get right.",
+          "severity": "good-to-know",
+          "do": "Say 'm goi' for service and 'do jeh' for a gift or a compliment",
+          "dont": "Don't say 'do jeh' to a waiter refilling your water — that's 'm goi'"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "The climate makes most of the decisions — subtropical, humid and air-conditioned to arctic indoors — but casinos and temples both add rules of their own.",
+      "rules": [
+        {
+          "title": "Humid outside, arctic inside",
+          "body": "From May to September it is hot and sticky and everyone dresses light, but casinos, malls and restaurants are air-conditioned to the point of cold, so carry a layer. Evenings out, especially in the Cotai hotels, are noticeably smarter than the daytime street, and shorts and flip-flops in a bank or government office will get you looks.",
+          "severity": "good-to-know",
+          "do": "Carry a light layer — interiors here are aggressively air-conditioned",
+          "dont": "Don't wear beachwear or flip-flops into offices, banks or restaurants"
+        },
+        {
+          "title": "Casino floors have quiet rules",
+          "body": "Main gaming floors have no formal dress code, but singlets, bare chests and slippers get turned away, and VIP rooms and clubs are far stricter. You must be 21 to set foot in a gaming area, ID is checked, and Macau residents in certain jobs are barred by law. Smoking is only permitted in sealed smoking lounges.",
+          "severity": "essential",
+          "do": "Carry ID — 21 is the minimum age to enter a gaming floor at all",
+          "dont": "Don't turn up at a casino in a singlet and slippers and expect entry"
+        },
+        {
+          "title": "Temples and churches, one afternoon apart",
+          "body": "The A-Ma Temple that gave the city its name and the baroque churches of the historic centre sit a short walk from each other, and both expect covered shoulders and knees, hats off and quiet voices. In temples, step over the raised wooden threshold rather than onto it, don't point your feet or a lens at the deity, and leave the offerings alone.",
+          "severity": "important",
+          "do": "Step over temple thresholds and cover shoulders and knees inside",
+          "dont": "Don't photograph people praying or point at a statue of a deity"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Business runs on hierarchy, relationships and meals, and on a calendar dictated by the lunar new year and mainland holiday weeks.",
+      "rules": [
+        {
+          "title": "Cards, hierarchy and who actually decides",
+          "body": "Present your card with both hands, Chinese side facing the recipient, and leave the cards you receive on the table for the length of the meeting. The most senior person is greeted first, speaks first and decides — often after the meeting rather than in it. Bring a Chinese-language version of your materials.",
+          "severity": "important",
+          "do": "Print bilingual cards and hand them over with both hands",
+          "dont": "Don't write on someone's card or push it into a back pocket"
+        },
+        {
+          "title": "Relationships come before contracts",
+          "body": "Deals move through trust built over meals rather than through a strong first pitch. Expect dinners, expect questions about your family and hometown, and expect several meetings before anything commits. Be punctual yourself even when the senior person opposite arrives late — that asymmetry is normal and not a slight.",
+          "severity": "important",
+          "do": "Accept the dinner invitation; that is where the deal actually moves",
+          "dont": "Don't push for a signature at a first meeting — it stalls things"
+        },
+        {
+          "title": "Work the local calendar",
+          "body": "Macau runs on gaming and tourism, so weekends and holidays are the busiest trading days and the quietest for office business. Nothing gets decided during the Chinese New Year fortnight or the mainland Golden Weeks, when the city fills and room rates triple, and the Grand Prix in November closes the peninsula's main roads for days.",
+          "severity": "good-to-know",
+          "do": "Check the lunar calendar and the Golden Weeks before booking a trip",
+          "dont": "Don't schedule meetings during Chinese New Year or Grand Prix week"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "The city is tiny, dense and easy to move around once you know two things: which side the cars come from, and which money you should be spending.",
+      "rules": [
+        {
+          "title": "Patacas, Hong Kong dollars and the quiet loss",
+          "body": "The pataca (MOP) is pegged to the Hong Kong dollar, and HKD is accepted almost everywhere at one-to-one — which quietly costs you a few per cent every time you use it. Casinos deal in HKD. You cannot spend patacas in Hong Kong, so use them up before you leave, and keep cash for taxis and small shops even though QR payments are everywhere.",
+          "severity": "important",
+          "do": "Pay in patacas where you can, and spend them before you leave Macau",
+          "dont": "Don't carry patacas into Hong Kong expecting anyone to take them"
+        },
+        {
+          "title": "Traffic runs on the left",
+          "body": "Macau drives on the left, like Hong Kong and unlike mainland China, so look right first at every kerb — this is the most reliable way a visitor gets hurt here. Peninsula streets are narrow and drivers assertive. Buses are cheap and crowded, the LRT covers Taipa and Cotai, taxis want cash, and the free casino shuttle buses are a genuinely useful network.",
+          "severity": "essential",
+          "do": "Look right before stepping off a kerb, and use the free casino shuttles",
+          "dont": "Don't cross on mainland or continental European road instincts"
+        },
+        {
+          "title": "Phones down on the gaming floor",
+          "body": "Photography and filming are prohibited on casino gaming floors and security will stop you immediately; lobbies, fountains and the fake Venetian canals are fine. Queue properly, stand to the right on escalators, and keep your voice down on the LRT. Dealers get tipped in chips if you are winning; nobody else expects anything.",
+          "severity": "important",
+          "do": "Put the phone away past the tables and photograph the lobbies instead",
+          "dont": "Don't film at a gaming table, even discreetly — you will be stopped"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Two religious calendars run side by side here, and a third set of beliefs — about luck — governs the casino floors. The legal picture is stricter than most visitors expect.",
+      "rules": [
+        {
+          "title": "Luck has rules, and gamblers keep them",
+          "body": "Four sounds like death, so hotel floors and room numbers skip it, while eight sounds like prosperity and costs extra. In a casino, never pat someone on the shoulder or back — it is believed to press their luck away — don't mention or hand over a book, since 'syu' also means to lose, and don't count anyone's winnings for them. Observe it in the room whether or not you believe a word of it.",
+          "severity": "important",
+          "do": "Keep your hands to yourself around anyone who is gambling",
+          "dont": "Don't touch a gambler's shoulder, chips or cards, even as a joke"
+        },
+        {
+          "title": "Two religious calendars, both live",
+          "body": "Macau keeps Chinese and Catholic festivals side by side: A-Ma's birthday and the Feast of the Drunken Dragon fill the streets in spring, the Procession of Our Lady of Fatima walks from São Domingos up to Penha Chapel on 13 May, and Hungry Ghost month brings offerings burned on the pavement. Walk around the little fires and the food left at the kerb, never through them.",
+          "severity": "important",
+          "do": "Step around pavement offerings and burning joss paper in the street",
+          "dont": "Don't kick, step over or crowd kerbside offerings for a photo"
+        },
+        {
+          "title": "The law, said plainly",
+          "body": "E-cigarettes and vapes are banned outright — bringing one in is an offence and travellers are routinely detected and fined at the airport and ferry terminals, so leave them at home. Drug offences carry severe penalties even for small amounts. Same-sex relationships are legal but marriage and partnership are not recognised. A national security law is in force and public political protest is tightly restricted.",
+          "severity": "essential",
+          "do": "Leave every vape and e-cigarette at home — they're illegal to bring in",
+          "dont": "Don't carry drugs of any quantity across the Macau border"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Someone fills your teacup at yum cha. What's the polite response?",
+      "options": [
+        "Say thank you loudly enough for the whole table to hear",
+        "Tap two fingers on the table beside your cup",
+        "Raise your cup and touch it against theirs",
+        "Immediately refill their cup before you drink"
+      ],
+      "answer": 1,
+      "explain": "The two-finger tap thanks the pourer without interrupting the conversation. Tilting the teapot lid open is how you signal you'd like a refill.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You want to thank a Macau business contact with a gift. What do you avoid?",
+      "options": [
+        "A box of good tea in red packaging",
+        "A bottle of decent whisky",
+        "A handsome desk clock in a black box",
+        "A basket of fruit and biscuits"
+      ],
+      "answer": 2,
+      "explain": "Giving a clock sounds like 'attending a funeral' in Cantonese, and black and white are funeral colours. Stick to red or gold wrapping, and no clocks.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You're crossing a street in central Macau. Which way do you look first?",
+      "options": [
+        "Right — Macau drives on the left, like Hong Kong",
+        "Left, as you would in mainland China",
+        "Either; the old town is entirely one-way",
+        "Left, because Portuguese road rules still apply"
+      ],
+      "answer": 0,
+      "explain": "Macau kept left-hand traffic, unlike the mainland. Looking the wrong way at a kerb is the most common way a visitor gets hurt here.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "A friend is on a good run at a baccarat table. How do you congratulate them?",
+      "options": [
+        "Pat them on the shoulder and say well done",
+        "Stack their chips neatly while they play",
+        "Take a quick photo of the winning hand",
+        "Say it quietly, hands to yourself, and photograph nothing"
+      ],
+      "answer": 3,
+      "explain": "Touching a gambler is thought to press their luck away, and photography is banned on gaming floors — security will intervene quickly.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "A waiter refills your water. Which Cantonese thank-you do you use?",
+      "options": [
+        "Do jeh, which is the more respectful of the two",
+        "Either one; Cantonese uses them interchangeably",
+        "M goi, which thanks someone for a service",
+        "Neither; a nod is the only correct response"
+      ],
+      "answer": 2,
+      "explain": "'M goi' thanks someone for a service and doubles as 'excuse me'. 'Do jeh' is for gifts, money and compliments. Mixing them up is the classic tell.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You're handed a business card with both hands at a Macau meeting. What next?",
+      "options": [
+        "Thank them and slide it into your back pocket",
+        "Take it with both hands, read it, and set it on the table",
+        "Write the meeting date on the back so you remember",
+        "Pass it round the table so everyone can see it"
+      ],
+      "answer": 1,
+      "explain": "The card stands in for the person: take it with both hands, read it properly, and leave it on the table for the meeting. Never write on it.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You head for a casino gaming floor in flip-flops and a singlet. What happens?",
+      "options": [
+        "Nothing — main floors have no restrictions at all",
+        "You get in but aren't permitted to place bets",
+        "You'll need to hire a jacket at the entrance",
+        "You're turned away — and you need ID showing you're 21 anyway"
+      ],
+      "answer": 3,
+      "explain": "Main floors are informal, but singlets and slippers get refused, and 21 is the legal minimum age to enter a gaming area at all.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your host insists on paying for a long dinner. What's the right move?",
+      "options": [
+        "Offer once, lose gracefully, and invite them out next time",
+        "Split the bill exactly — it's the fairest outcome",
+        "Accept straight away without offering at all",
+        "Leave cash on the table on your way out to even it up"
+      ],
+      "answer": 0,
+      "explain": "The fight for the bill is a ritual. A token protest is expected, the inviter pays, and you settle the balance by hosting the next meal.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You've packed a vape for a weekend in Macau. What's the risk?",
+      "options": [
+        "None — vaping is legal but limited to smoking lounges",
+        "E-cigarettes are banned outright; bringing one in is an offence",
+        "You can bring the device but not the liquid refills",
+        "They're simply taxed on entry at the airport"
+      ],
+      "answer": 1,
+      "explain": "Macau bans e-cigarettes completely, and travellers are routinely detected and fined at the airport and ferry terminals. Leave them at home.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "You meet a group of Macau colleagues for the first time. Who do you greet first?",
+      "options": [
+        "Whoever is standing closest to the door",
+        "The person who arranged the meeting, regardless of rank",
+        "The eldest or most senior person in the group",
+        "Everyone at once, with a wave to the room"
+      ],
+      "answer": 2,
+      "explain": "Age and rank set the order in which people are greeted, introduced, served and seated. Starting anywhere else reads as carelessness.",
+      "difficulty": 2,
+      "category": "greetings"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "你好",
+      "roman": "Nei hou",
+      "english": "Hello",
+      "context": "All-day hello; 'jou san' is the morning version"
+    },
+    {
+      "native": "多謝",
+      "roman": "Do jeh",
+      "english": "Thank you (for a gift or compliment)",
+      "context": "Use for presents, money, praise — not for table service"
+    },
+    {
+      "native": "唔該",
+      "roman": "M goi",
+      "english": "Please / excuse me / thanks for the service",
+      "context": "The workhorse: getting past, calling a waiter, thanking staff"
+    },
+    {
+      "native": "對唔住",
+      "roman": "Deui m jyu",
+      "english": "Sorry",
+      "context": "A real apology, not just squeezing past someone in a crowd"
+    },
+    {
+      "native": "再見",
+      "roman": "Joi gin",
+      "english": "Goodbye",
+      "context": "Standard farewell leaving a shop, restaurant or meeting"
+    },
+    {
+      "native": "飲勝",
+      "roman": "Yam sing",
+      "english": "Cheers",
+      "context": "The toast at a banquet — raise your glass with both hands"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Greet in Cantonese — 'nei hou', not the Mandarin 'ni hao'",
+    "Look right before crossing: Macau drives on the left",
+    "No photos on casino gaming floors, and you must be 21 to enter",
+    "Leave vapes at home — e-cigarettes are illegal to bring into Macau",
+    "Two hands for cards, gifts and money; never a clock as a present",
+    "Spend your patacas before you go — Hong Kong won't take them"
+  ],
+  "taboos": [
+    {
+      "title": "Calling Macau a country",
+      "why": "It is a Special Administrative Region of China with its own currency, border and legal system. Sovereignty language here is politically live, and getting it wrong makes locals uncomfortable in a way they won't explain to you."
+    },
+    {
+      "title": "Chopsticks standing upright in rice",
+      "why": "It mirrors the incense burned for the dead, and at a family table it reads as inviting bad luck onto the meal. Someone will move them for you."
+    },
+    {
+      "title": "Touching someone who is gambling",
+      "why": "A pat on the shoulder is believed to push a player's luck away. Do it to a stranger mid-hand and you will get a very direct reaction."
+    },
+    {
+      "title": "Pressing a political conversation on a stranger",
+      "why": "A national security law is in force and public protest is tightly restricted. Asking a local to hand you an opinion puts them in a position they did not choose."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Two fingers tapped on the table",
+      "meaning": "Thank you for pouring my tea. It is a courtesy, not a warning, and returning it marks you as someone who has been here before.",
+      "warning": false
+    },
+    {
+      "gesture": "Beckoning with your palm up and one finger",
+      "meaning": "How you call an animal, and insulting to a person. Beckon with your palm facing down and all four fingers scooping toward you.",
+      "warning": true
+    },
+    {
+      "gesture": "Pointing with a single finger",
+      "meaning": "Rude at a person and disrespectful at a temple deity or an altar. Indicate with an open hand, palm up, instead.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Macau shares its gaming revenue with the public: permanent residents receive an annual cash handout under the Wealth Partaking Scheme.",
+    "The Portuguese-style egg tart everyone queues for was reinvented in 1989 in the village of Coloane by an English pharmacist, Andrew Stow.",
+    "Macau is the most densely populated place on earth, and much of Cotai — the strip carrying the biggest casinos — was open water thirty years ago.",
+    "Patuá, the Macanese creole blending Portuguese with Cantonese, Malay and Sinhala, has only a few dozen fluent speakers left and is listed by UNESCO as critically endangered."
+  ],
+  "tipping": {
+    "summary": "Tipping isn't expected — hotels add 10% service and nobody chases more",
+    "restaurant": "10% service is usually on the bill; round up beyond it",
+    "taxi": "Round up to the next pataca — no more expected",
+    "hotel": "MOP 10-20 a bag for a porter; nothing for housekeeping",
+    "cafeBar": "Nothing expected; leave the coins if you like"
+  },
+  "bestPhrase": "唔該 (M goi) — 'excuse me / thank you': it gets you through a crowd, gets you the bill, and thanks anyone who serves you"
+}

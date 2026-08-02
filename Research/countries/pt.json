@@ -1,0 +1,688 @@
+{
+  "id": "pt",
+  "tagline": "Two kisses, one espresso, and never call it Spain",
+  "overview": "Portugal is warm but understated — softer-spoken than Spain, more formal than it first looks, and deeply attached to being neither Spanish nor Brazilian. Politeness runs through titles, greetings tuned to the hour of the day, and a national habit of saying no by never quite saying yes. The country is also more varied than its size suggests: the north is more traditional and more Catholic, Lisbon is cosmopolitan and expensive, and Madeirans and Azoreans will call the mainland 'o continente' with a completely straight face.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 3,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "Bom dia",
+    "roman": "Bom dia",
+    "english": "Good morning / hello",
+    "note": "A handshake with strangers and in business, and two light cheek kisses starting on the right once you're friendly — men greet other men with a handshake or a hug."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Portuguese greetings are precise about the time of day and generous about physical contact. Getting the words right costs nothing; saying nothing at all is what gets noticed.",
+      "rules": [
+        {
+          "title": "Get the time of day right",
+          "body": "Bom dia runs until midday, boa tarde from midday until dark, and boa noite from dusk onwards — and boa noite is a greeting on arrival, not only a farewell. Say it walking into a shop, a lift, a bakery or a doctor's waiting room, and again on your way out. Getting the switch slightly wrong is harmless; saying nothing is what marks you.",
+          "severity": "important",
+          "do": "Greet on entry and exit, and switch to boa tarde the moment it's past noon",
+          "dont": "Walk into a small shop, browse and leave without a word to anyone"
+        },
+        {
+          "title": "Two kisses, right cheek first",
+          "body": "Women greet women and men with two light cheek kisses — beijinhos — starting on the right cheek, while men greet other men with a handshake or a hug and a back-pat between friends. In Lisbon close friends sometimes settle for a single kiss. In business everyone shakes hands, women included, until the relationship warms up.",
+          "severity": "important",
+          "do": "Lead with the right cheek, keep it light, and shake hands at a first meeting",
+          "dont": "Plant an actual wet kiss on a cheek, or kiss a man you've only just met"
+        },
+        {
+          "title": "Skip 'você' and use the name",
+          "body": "Portuguese has a pronoun trap: você looks fine in a textbook and can land as blunt or condescending in the room. The local solution is to drop the pronoun entirely and use the person's name in the third person — 'O João quer um café?' — or o senhor and a senhora with strangers and elders. Tu is for friends, family and children.",
+          "severity": "important",
+          "do": "Say o senhor, a senhora, or use the person's name in the third person",
+          "dont": "Default to você with an older person or someone just introduced to you"
+        },
+        {
+          "title": "Doutor is a title, not a diagnosis",
+          "body": "Anyone with a university degree may be addressed as Doutor or Doutora in formal settings, and engineers and architects get Engenheiro and Arquiteto. It sounds ceremonious from the outside and is completely routine here, especially in the north and in older institutions. Use the title until someone tells you to stop.",
+          "severity": "good-to-know",
+          "do": "Use Doutor, Doutora, Engenheiro or Arquiteto when you know the qualification",
+          "dont": "Correct someone who calls you Doutor — just accept it and carry on"
+        },
+        {
+          "title": "Don't open in Spanish",
+          "body": "Portuguese people understand Spanish perfectly well and are quietly tired of being addressed in it, because it carries a long history of being treated as Spain's smaller annexe. English is widely spoken, particularly under fifty. A mangled bom dia and obrigado will buy you far more goodwill than fluent Castilian.",
+          "severity": "important",
+          "do": "Open in Portuguese if you can and English if you can't — both beat Spanish",
+          "dont": "Say 'hola' or 'gracias' on the assumption that it's close enough"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Eating in Portugal is unhurried, generous and full of small conventions that show up on the bill. Meals run late, fish arrives whole, and nothing on the table is as free as it looks.",
+      "rules": [
+        {
+          "title": "The couvert is not a free gift",
+          "body": "Bread, olives, butter, a plate of cheese or a small dish of sardine paste arrive unasked at the start of almost every meal. This is the couvert, it is charged per item you touch, and a single olive can cost you a couple of euros. If you don't want it, say 'não, obrigado' and let them take it away — nobody is remotely offended.",
+          "severity": "important",
+          "do": "Wave the couvert away if you don't want it, before you touch anything",
+          "dont": "Nibble the bread assuming it's complimentary, then argue about the bill"
+        },
+        {
+          "title": "Coffee is an espresso with three names",
+          "body": "Um café means a small strong espresso; ask for uma bica in Lisbon or um cimbalino in Porto and you'll get a smile with it. Milk versions have their own names: galão in a tall glass, meia de leite in a cup, garoto for an espresso with a splash. Drinking it standing at the counter is faster and, in tourist areas, noticeably cheaper than sitting outside.",
+          "severity": "good-to-know",
+          "do": "Order 'um café' at the counter, drink it in two mouthfuls, pay and go",
+          "dont": "Ask for 'a coffee' expecting a big filter cup — that isn't a thing here"
+        },
+        {
+          "title": "Lunch is late, dinner is later",
+          "body": "Lunch runs roughly half twelve to half two and is often the main meal of the day; dinner starts around half seven and most kitchens are still serving at nine. Turn up at six and you'll find the place empty or shut. The great bargain of Portuguese eating is the lunchtime prato do dia — a full plate, bread, a drink and coffee, frequently under fifteen euros.",
+          "severity": "good-to-know",
+          "do": "Take lunch at 1pm and dinner at 8pm, and order the prato do dia at lunch",
+          "dont": "Book dinner for 6pm and conclude Portuguese restaurants are dead"
+        },
+        {
+          "title": "The fish comes whole and stays whole",
+          "body": "Grilled fish — dourada, robalo, sardinha — arrives with head, tail and bones intact, and you either fillet it yourself or ask the waiter to do it for you. At the June street festivals, sardines are eaten off a slice of bread with your fingers while standing up, and that is the correct method. Bacalhau, salt cod, is the national obsession and appears in a hundred guises.",
+          "severity": "good-to-know",
+          "do": "Ask 'pode arranjar o peixe?' if you'd like the waiter to bone it for you",
+          "dont": "Send a whole grilled fish back to the kitchen because it still has a head"
+        },
+        {
+          "title": "The bill never comes unasked",
+          "body": "No Portuguese waiter will bring the bill until you ask for it, and sitting over an empty table for forty minutes is entirely normal. Catch an eye and say 'a conta, se faz favor'. Splitting is straightforward, cards work almost everywhere, and the multibanco terminal will happily take contactless for a two-euro coffee.",
+          "severity": "important",
+          "do": "Ask for 'a conta, se faz favor' when you're actually ready to leave",
+          "dont": "Sit fuming that the service is slow — nobody here will rush you out"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Portuguese social life happens mostly in cafés and restaurants, so an invitation into a home is a real step up in intimacy. Arrive with something, arrive slightly late, and clear your afternoon.",
+      "rules": [
+        {
+          "title": "Watch the host's feet at the door",
+          "body": "Plenty of Portuguese households take shoes off inside and will hand you slippers; plenty of others, especially older ones, don't bother. There is no fixed national rule, so pause at the door, glance down at what everyone else is wearing, and offer to take yours off. The offer alone is what counts.",
+          "severity": "good-to-know",
+          "do": "Offer to take your shoes off at the door and follow whatever the host does",
+          "dont": "March straight through the flat in outdoor shoes without asking first"
+        },
+        {
+          "title": "Bring pastries, wine or port",
+          "body": "Never arrive empty-handed: a box of pastries from a good pastelaria, a bottle of Douro red, a decent vinho verde or a bottle of port all land well, and something from your own country lands better still. If there are children in the house, a small thing for them earns you a great deal. Gifts are usually opened later rather than in front of you.",
+          "severity": "important",
+          "do": "Pick up a boxed selection of pastries from a pastelaria on the way over",
+          "dont": "Turn up with nothing because the invitation sounded casual on the phone"
+        },
+        {
+          "title": "Fifteen minutes late is polite",
+          "body": "For dinner at a Portuguese home, arriving exactly on time can catch your host still cooking, so ten to twenty minutes after the stated hour is the sweet spot. Business is the opposite: there you arrive punctually and wait patiently for everybody else. Concerts, trains and flights run to the clock as they do anywhere.",
+          "severity": "good-to-know",
+          "do": "Aim to knock ten to twenty minutes after the time you were given",
+          "dont": "Ring the bell five minutes early and stand there while they get changed"
+        },
+        {
+          "title": "Chrysanthemums are for graves",
+          "body": "Flowers are a safe gift with two exceptions: chrysanthemums belong on cemetery graves and white lilies read as funeral flowers. Red carnations carry political weight as the symbol of the 1974 revolution, which makes them lovely on 25 April and strange on a Tuesday. Roses, orchids or a mixed seasonal bunch are always right.",
+          "severity": "good-to-know",
+          "do": "Take roses, orchids or a mixed seasonal bunch to a Portuguese hostess",
+          "dont": "Hand over chrysanthemums or white lilies at a dinner invitation"
+        },
+        {
+          "title": "Sunday lunch takes the whole afternoon",
+          "body": "A Portuguese family lunch starts around one and can still be going at six, working through soup, a main, dessert, fruit, coffee and a digestif with nobody in any hurry at all. Leaving after ninety minutes because you have plans reads as a snub. Clear the day, eat slowly, and accept the second helping you were about to refuse.",
+          "severity": "important",
+          "do": "Block out the whole afternoon and settle in for the long version of lunch",
+          "dont": "Announce at 3pm that you have to get going — it lands as a rejection"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Portuguese conversation is soft-edged, physically close and quieter than its neighbours. Refusals are wrapped rather than stated, and criticism of Portugal is a privilege reserved for the Portuguese.",
+      "rules": [
+        {
+          "title": "'Vamos ver' almost always means no",
+          "body": "An outright no is avoided here in favour of 'vamos ver' (we'll see), 'é complicado', 'talvez', or a long thoughtful pause. Read any of these as a polite decline and stop pushing, or you force an awkwardness nobody wanted. If you genuinely need an answer, ask a gentler question rather than repeating the same one louder.",
+          "severity": "important",
+          "do": "Read vamos ver and é complicado as no, and change the subject gracefully",
+          "dont": "Keep pressing for a yes after a soft deflection — it only hardens the no"
+        },
+        {
+          "title": "Keep your voice down",
+          "body": "Portugal is markedly quieter than Spain or Italy: restaurants hum rather than roar, and a loud table of visitors is noticed from across the room. Trains, buses and hotel corridors are hushed, and residents of Alfama and Bairro Alto have been fighting noisy tourism for years. Pitch yourself a notch below whatever feels normal at home.",
+          "severity": "good-to-know",
+          "do": "Match the volume of the room, especially late at night in old quarters",
+          "dont": "Hold a group conversation across a restaurant at holiday volume"
+        },
+        {
+          "title": "They can criticise Portugal; you can't",
+          "body": "Portuguese self-deprecation about bureaucracy, wages, politics and the general state of the country is constant, affectionate and entirely theirs. Agreeing enthusiastically, or adding items of your own, changes the temperature fast. Listen, sympathise, and volunteer something you genuinely admire instead.",
+          "severity": "important",
+          "do": "Let them run the complaint and answer with something you honestly like",
+          "dont": "Pile in with your own critique of Portuguese bureaucracy or politics"
+        },
+        {
+          "title": "Not Spain, not Brazil",
+          "body": "Portugal spent centuries defining itself against a much larger neighbour, so the comparison — food, language, football, 'basically Spanish' — never arrives as a compliment. European Portuguese also sounds nothing like Brazilian Portuguese, and saying you prefer the Brazilian accent is a needle. Madeirans and Azoreans, for their part, call the mainland 'o continente' and consider themselves distinct from it.",
+          "severity": "important",
+          "do": "Talk about Portugal on its own terms and ask about regional differences",
+          "dont": "Say the food, language or culture is 'basically the same as Spain'"
+        },
+        {
+          "title": "Close talkers, light touch",
+          "body": "Conversational distance is shorter here than in northern Europe, and a hand on your forearm to hold your attention is friendly rather than forward. Eye contact is steady, and a gentle interruption in a lively conversation counts as participation rather than rudeness. Visibly backing away is the thing that reads as cold.",
+          "severity": "good-to-know",
+          "do": "Hold your ground when someone steps in close and keep the eye contact",
+          "dont": "Step backwards or flinch when a Portuguese friend touches your arm"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Portuguese dress is neat, dark and deliberately unshowy, and looking scruffy registers far more than looking overdressed. Two things surprise visitors: swimwear rules with real fines, and how cold the indoors gets.",
+      "rules": [
+        {
+          "title": "Smart, dark and unshowy",
+          "body": "Good shoes, plain colours and nothing loud is the Portuguese template, and appearance carries weight in first impressions. Cities are more formal than the Algarve and the north is more formal than Lisbon. Gym clothes are for the gym, and trainers with an evening outfit read as a tourist uniform.",
+          "severity": "good-to-know",
+          "do": "Pack one smart outfit and shoes that aren't trainers for city evenings",
+          "dont": "Wear a vest, gym shorts and flip-flops around a city centre"
+        },
+        {
+          "title": "Swimwear off the beach can cost you",
+          "body": "Walking into shops, bars or the street in a bikini or bare-chested is frowned on across Portugal and, since a code of conduct came into force in 2025, actually fined in Albufeira — between 300 and 1,500 euros, with public nudity penalised more heavily still. Other Algarve councils have introduced similar rules. Beaches and hotel pool decks are fine; two streets inland is not.",
+          "severity": "essential",
+          "do": "Throw on a shirt and shorts before you leave the sand or the pool deck",
+          "dont": "Wander into an Albufeira supermarket in swimwear — that's a fineable offence"
+        },
+        {
+          "title": "Churches want shoulders and knees",
+          "body": "The cathedrals of Braga, Porto and Lisbon and the sanctuary at Fátima are active places of worship, so shoulders and knees should be covered and men take hats off. Fátima fills with pilgrims on 13 May and 13 October, some approaching the sanctuary on their knees. Photography is fine outside services and thoughtless during them.",
+          "severity": "important",
+          "do": "Carry a light scarf or shirt to cover up before you step inside",
+          "dont": "Photograph pilgrims crossing the square on their knees from a metre away"
+        },
+        {
+          "title": "Business dress leans conservative",
+          "body": "Banking, law and public administration in Lisbon and Porto still mean a suit, and being the most casual person in the room is a poor opening move. Tech and creative offices are far more relaxed. The reliable strategy is to overdress the first meeting and calibrate downwards once you've seen how the place actually looks.",
+          "severity": "good-to-know",
+          "do": "Wear a jacket to the first meeting, then match what you saw in the office",
+          "dont": "Assume a warm climate means a client expects you in short sleeves"
+        },
+        {
+          "title": "Portuguese houses are cold in winter",
+          "body": "Portugal has some of the worst-insulated housing in Europe and central heating is far from standard, so a January flat in Porto can genuinely feel colder than the street outside. Locals wear fleeces and thick socks indoors and treat it as entirely normal. Pack layers for the inside of buildings, not just for the forecast.",
+          "severity": "good-to-know",
+          "do": "Bring warm layers and thick socks for indoor evenings from November to March",
+          "dont": "Pack for the Mediterranean and expect a heated apartment in winter"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Portuguese business runs on relationships, hierarchy and patience. Formality opens the door, coffee builds the trust, and August quietly swallows the calendar.",
+      "rules": [
+        {
+          "title": "Coffee comes before contracts",
+          "body": "The first meeting is often mostly conversation — family, football, where you're staying, whether you've eaten yet. Forcing the agenda inside the first fifteen minutes reads as cold and usually slows the whole thing down. Expect several meetings before anything is actually decided, and treat the small talk as the work.",
+          "severity": "important",
+          "do": "Accept the coffee, do twenty minutes of real conversation, then get to it",
+          "dont": "Open the first meeting with your pricing slide and a hard timeline"
+        },
+        {
+          "title": "You be on time; they may not be",
+          "body": "Arrive at the stated hour and be ready for the meeting to start ten or fifteen minutes late and to run long. Nobody is being careless — the previous conversation simply mattered more than the clock. Build slack into a day of Lisbon meetings and never schedule them back to back across the city.",
+          "severity": "good-to-know",
+          "do": "Arrive punctually yourself and leave a 30-minute buffer between meetings",
+          "dont": "Treat a fifteen-minute late start as a deliberate slight or a bad sign"
+        },
+        {
+          "title": "Respect the chain of command",
+          "body": "Portuguese organisations are hierarchical and titles carry real weight: the senior person speaks for the group and juniors rarely contradict them in front of others. Route decisions through the top and give the boss the visible respect the room expects. Genuine disagreement gets raised privately afterwards, not across the table.",
+          "severity": "important",
+          "do": "Address the senior person first and let them set the meeting's direction",
+          "dont": "Push a junior colleague to overrule their boss in front of everyone"
+        },
+        {
+          "title": "August is a write-off",
+          "body": "Much of Portugal takes August off, offices run on skeleton staff and decisions wait for September. June brings the Santos Populares — Santo António shuts down Lisbon on 12 and 13 June, São João does the same to Porto on 23 and 24 — and Christmas through Epiphany is similarly quiet. Plan launches and negotiations around all of it.",
+          "severity": "good-to-know",
+          "do": "Schedule anything important for September to July and check saints' days",
+          "dont": "Expect a decision in August or during the week of a city's saint festival"
+        },
+        {
+          "title": "Formal email, real work on WhatsApp",
+          "body": "A first email opens 'Exmo. Senhor' or 'Exma. Senhora' and closes 'Com os melhores cumprimentos', and that formality signals respect rather than distance. Once you're actually working together, most of the day-to-day migrates to WhatsApp, including at hours you might consider private. Reply on whichever channel they chose.",
+          "severity": "good-to-know",
+          "do": "Open formally in writing, then follow them onto WhatsApp when invited",
+          "dont": "Send a first approach as a two-line email with no greeting or sign-off"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Portugal is easy to move around and has a handful of specific traps: invisible motorway tolls, numbered queue tickets, crowded trams and the men who guard your parking space. None are dangerous; all are annoying if you don't know.",
+      "rules": [
+        {
+          "title": "Electronic tolls will find your rental",
+          "body": "Several Portuguese motorways have no booths at all — you pass under a gantry and the charge is registered against the number plate. With a hire car you must either take the company's transponder or register a card, or the tolls plus penalties arrive weeks later. Ask about tolls at the rental desk before you drive off, not after.",
+          "severity": "important",
+          "do": "Sort a toll transponder or card registration at the rental counter",
+          "dont": "Drive the A22 or A25 assuming an unmanned motorway means a free one"
+        },
+        {
+          "title": "Take a senha and sit down",
+          "body": "Pharmacies, post offices, banks, ticket offices and government counters all run on numbered tickets from a machine by the door. Standing in a line while everyone else sits marks you instantly, and you'll be served after people who arrived long after you did. Take the ticket first, then work out which service you actually wanted.",
+          "severity": "good-to-know",
+          "do": "Look for the senha machine on the way in and take a number immediately",
+          "dont": "Form a physical queue at the counter while everyone else sits with tickets"
+        },
+        {
+          "title": "Tram 28 is a pickpocket's office",
+          "body": "Lisbon's 28 is a working commuter tram that happens to be beautiful, and the packed tourist runs are prime pickpocket territory — as are the metro at Baixa-Chiado and Rossio and the 15 out to Belém. Keep bags in front of you and phones out of back pockets. Violent crime against visitors is rare; opportunistic theft is not.",
+          "severity": "important",
+          "do": "Wear your bag across your front and board at Martim Moniz early in the day",
+          "dont": "Stand on a packed tram with your phone in a back pocket or an open bag"
+        },
+        {
+          "title": "The arrumador expects a coin",
+          "body": "In Lisbon and Porto an unofficial parking attendant may wave you into a public space and then hover nearby. They have no legal standing, but fifty cents to a euro on your return is the local arrangement, and refusing outright occasionally ends with a scratched door. Use a paid car park if you'd rather not deal with it at all.",
+          "severity": "good-to-know",
+          "do": "Hand over 50 cents to a euro when you come back to the car",
+          "dont": "Pay up front before you've parked, or make a scene about being asked"
+        },
+        {
+          "title": "Decriminalised does not mean legal",
+          "body": "Portugal removed criminal penalties for personal possession in 2001, but possession above a ten-day supply is still a crime, and buying or selling is emphatically illegal. Small amounts get you an administrative referral to a dissuasion commission plus confiscation. The men offering hash on Rua Augusta are mostly selling herbs and bay leaves to tourists anyway.",
+          "severity": "essential",
+          "do": "Say 'não, obrigado' and keep walking past the street dealers in Baixa",
+          "dont": "Assume decriminalisation makes buying drugs from a stranger legal here"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Portugal's dictatorship ended within living memory and its empire is still being argued about. Religion is more cultural than devout, except at Fátima, and fado demands a kind of silence visitors rarely expect.",
+      "rules": [
+        {
+          "title": "The dictatorship is living memory",
+          "body": "Portugal was ruled by the Estado Novo for nearly five decades until the Carnation Revolution of 25 April 1974, and people who were censored, arrested or conscripted into the colonial wars are very much still alive. The twenty-fifth of April is a national holiday with real emotional weight, and 'Grândola, Vila Morena' is its song. Nostalgia for Salazar exists in some quarters, and offering it as an outsider is a serious misjudgement.",
+          "severity": "important",
+          "do": "Ask people what 25 April means to their family and then listen properly",
+          "dont": "Float the idea that things worked better under Salazar"
+        },
+        {
+          "title": "The Discoveries are pride and argument",
+          "body": "The maritime empire is a genuine source of pride and also the subject of a live national argument about slavery, colonialism and the wars in Angola, Mozambique and Guinea-Bissau that ended only in 1974 and 1975. Younger Portuguese and the large Afro-Portuguese community engage with it directly. Curiosity is welcome; a visitor delivering a verdict is not.",
+          "severity": "important",
+          "do": "Ask how the colonial period is taught and remembered in Portugal now",
+          "dont": "Praise or condemn the empire as a settled matter in mixed company"
+        },
+        {
+          "title": "Silence when the fado starts",
+          "body": "In a genuine fado house the lights drop, someone announces 'silêncio, que se vai cantar o fado', and every conversation stops until the song ends. No talking, no cutlery, no flash, and applause only at the end. If you can't sit still through three songs, pick a restaurant instead — walking out mid-song is worse than never going.",
+          "severity": "important",
+          "do": "Stop talking completely from the first note and applaud only at the end",
+          "dont": "Chat through a fado set, or raise a phone with the flash switched on"
+        },
+        {
+          "title": "LGBTQ+ Portugal is legally settled",
+          "body": "Same-sex marriage has been legal since 2010, joint adoption since 2016, and a gender self-determination law has been in place since 2018. Lisbon and Porto have open, visible scenes and well-attended Prides, and public attitudes are relaxed by southern European standards. Small rural towns are quieter and more conservative, but there is no legal risk anywhere in the country.",
+          "severity": "good-to-know",
+          "do": "Travel with the same confidence you would in Spain or the Netherlands",
+          "dont": "Assume a Catholic country means legal barriers here — there aren't any"
+        },
+        {
+          "title": "Catholicism is cultural, and Fátima is huge",
+          "body": "Most Portuguese are nominally Catholic and far fewer attend Mass, but the ritual calendar endures: baptisms, saints' days, processions and, above all, Fátima. On 13 May and 13 October hundreds of thousands converge on the sanctuary, and for weeks beforehand pilgrims walk the hard shoulder of national roads in high-vis vests. Slow down, give them room, and don't shoot them like scenery.",
+          "severity": "important",
+          "do": "Give walking pilgrims a wide berth and ask before photographing anyone",
+          "dont": "Overtake close to a line of Fátima pilgrims or shoot them from the car"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "It's 3pm and you walk into a pharmacy in Porto. What do you say?",
+      "options": [
+        "Bom dia",
+        "Boa tarde",
+        "Boa noite",
+        "Olá, amigo"
+      ],
+      "answer": 1,
+      "explain": "Bom dia stops at midday and boa tarde takes over until dark. Greeting the room on the way in is expected in every shop in Portugal.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You're introduced to a Portuguese woman at a friend's dinner party. What's the greeting?",
+      "options": [
+        "A firm handshake and nothing else",
+        "A single kiss on the left cheek",
+        "A hug and a pat on the back",
+        "Two light cheek kisses, starting on the right"
+      ],
+      "answer": 3,
+      "explain": "In social settings women exchange two beijinhos with women and men, right cheek first. Handshakes are for business and for men greeting men.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "Bread, olives and a small dish of cheese appear before you've ordered anything. What are they?",
+      "options": [
+        "The couvert — you pay for whatever you touch",
+        "A free welcome from the kitchen",
+        "A tasting preview of the menu",
+        "A starter charged to every table regardless"
+      ],
+      "answer": 0,
+      "explain": "The couvert is billed per item eaten, not per table, so untouched dishes cost nothing. Waving it away with 'não, obrigado' is completely normal.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You've finished dinner in Lisbon and want to leave. What happens next?",
+      "options": [
+        "The bill arrives automatically once the plates are cleared",
+        "You pay at the till by the door on your way out",
+        "You ask for 'a conta, se faz favor' — it never comes unasked",
+        "Service is added and you can simply get up and go"
+      ],
+      "answer": 2,
+      "explain": "Bringing the bill unprompted would be rushing you, which no Portuguese waiter will do. You have to ask, and you can sit as long as you like first.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "Dinner at a Portuguese friend's home is at 8pm. When do you knock?",
+      "options": [
+        "7:55, to be safe",
+        "8:00 exactly",
+        "Around 8:15",
+        "Any time after 9:00"
+      ],
+      "answer": 2,
+      "explain": "Ten to twenty minutes after the stated hour is the polite window for a home dinner. Turning up early can catch the host mid-cook or mid-shower.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You want to bring flowers to your Portuguese hosts. Which do you avoid?",
+      "options": [
+        "Chrysanthemums",
+        "Roses",
+        "Tulips",
+        "Sunflowers"
+      ],
+      "answer": 0,
+      "explain": "Chrysanthemums are cemetery flowers in Portugal, and white lilies read as funeral flowers. Roses, orchids or a mixed bunch are safe.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You propose a plan and your Portuguese colleague says 'vamos ver'. What does it mean?",
+      "options": [
+        "Yes, go ahead and start",
+        "Probably no, said politely",
+        "They want more data before deciding",
+        "They didn't follow your English"
+      ],
+      "answer": 1,
+      "explain": "Direct refusals are avoided here. 'Vamos ver', 'é complicado' and a long pause are all soft nos, and pushing harder only makes the no firmer.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "Which remark is most likely to land badly with a Portuguese friend?",
+      "options": [
+        "Portuguese is a hard language to pronounce",
+        "The weather here beats anything at home",
+        "Your food is better than Spanish food",
+        "Lisbon is so cheap compared to where I live"
+      ],
+      "answer": 3,
+      "explain": "Wages are low, housing costs have soared and foreign money is a live grievance in Lisbon and Porto. Cheerful remarks about the bargain you're getting sting.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You're staying in Albufeira and want to nip to the supermarket in your bikini. What's the risk?",
+      "options": [
+        "Nothing at all — it's a beach town",
+        "A fine of 300 to 1,500 euros under the town's code of conduct",
+        "A quiet word from the shop staff",
+        "Refusal of entry to the supermarket only"
+      ],
+      "answer": 1,
+      "explain": "Albufeira's code of conduct, in force since 2025, makes swimwear away from beaches and pool areas a fineable offence, with public nudity penalised more heavily.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Winter evening in a Porto apartment. What surprises most visitors?",
+      "options": [
+        "It's noticeably warmer inside than out",
+        "Central heating comes as standard",
+        "Indoors can be colder than outside — insulation is thin",
+        "Everyone runs the air conditioning on heat"
+      ],
+      "answer": 2,
+      "explain": "Portuguese housing is among the worst-insulated in Europe and central heating is uncommon, so locals wear fleeces indoors all winter. Pack layers for inside.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your 10am meeting in Lisbon — when do you turn up?",
+      "options": [
+        "10:00 sharp, and be ready to wait a little",
+        "10:15, matching the local habit",
+        "09:45, to show that you're keen",
+        "Whenever suits — timing is flexible here"
+      ],
+      "answer": 0,
+      "explain": "Your punctuality is expected even when theirs is elastic. Meetings often start ten or fifteen minutes late and run long, so leave a buffer afterwards.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "How do you open a first formal email to a Portuguese company?",
+      "options": [
+        "Olá!",
+        "Hi there,",
+        "Bom dia, tudo bem?",
+        "Exmo. Senhor / Exma. Senhora"
+      ],
+      "answer": 3,
+      "explain": "First contact in Portuguese business writing is formal, closing with 'Com os melhores cumprimentos'. The informality comes later, usually on WhatsApp.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "You've hired a car and driven a motorway with no toll booths anywhere. What now?",
+      "options": [
+        "Nothing — that motorway was free",
+        "Arrange electronic toll payment or the charge and a fine follow you home",
+        "Pay cash at the next service station",
+        "The rental company always absorbs it"
+      ],
+      "answer": 1,
+      "explain": "Several Portuguese motorways charge by overhead gantry against the number plate. Sort a transponder or card registration at the rental desk before you set off.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "A man waves you into a free parking space in Lisbon and then hangs around. Who is he?",
+      "options": [
+        "A city parking warden checking permits",
+        "A valet who will park the car for you",
+        "An arrumador — hand him 50 cents to a euro",
+        "A scout for the tow-truck company"
+      ],
+      "answer": 2,
+      "explain": "Arrumadores have no official standing but 'watch' public parking spaces for coins. A small payment on your return is the local arrangement.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "Cannabis in Portugal is best described as...",
+      "options": [
+        "Decriminalised in small personal amounts; dealing is still a crime",
+        "Fully legal to buy and smoke",
+        "Legal only inside Lisbon city limits",
+        "Punished with prison for any quantity at all"
+      ],
+      "answer": 0,
+      "explain": "Portugal decriminalised personal possession in 2001, referring small amounts to a dissuasion commission. Buying, selling and larger quantities remain criminal.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "The fado singer at your table's restaurant begins. What do you do?",
+      "options": [
+        "Applaud warmly between the verses",
+        "Film it, flash on, from the front row",
+        "Hum along with the chorus",
+        "Stop talking completely until the song ends"
+      ],
+      "answer": 3,
+      "explain": "Fado is performed in silence — no conversation, no cutlery, no flash — and applause comes only at the end of the song.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Bom dia",
+      "roman": "Bom dia",
+      "english": "Good morning / hello",
+      "context": "Until midday; then boa tarde, and boa noite once it's dark"
+    },
+    {
+      "native": "Obrigado / Obrigada",
+      "roman": "Obrigado / Obrigada",
+      "english": "Thank you (male / female speaker)",
+      "context": "Match it to your own gender, not the person you're thanking"
+    },
+    {
+      "native": "Se faz favor",
+      "roman": "Se faz favor",
+      "english": "Please / excuse me",
+      "context": "How you flag a waiter and how you open any request"
+    },
+    {
+      "native": "Desculpe",
+      "roman": "Desculpe",
+      "english": "Sorry / excuse me",
+      "context": "For bumping into somebody or interrupting politely"
+    },
+    {
+      "native": "Adeus",
+      "roman": "Adeus",
+      "english": "Goodbye",
+      "context": "The final goodbye; até logo if you'll see them again today"
+    },
+    {
+      "native": "A conta, se faz favor",
+      "roman": "A conta, se faz favor",
+      "english": "The bill, please",
+      "context": "Nobody will bring it to your table until you ask"
+    },
+    {
+      "native": "Um café, se faz favor",
+      "roman": "Um café, se faz favor",
+      "english": "An espresso, please",
+      "context": "Order it standing at the counter for the cheaper price"
+    },
+    {
+      "native": "Não falo português",
+      "roman": "Não falo português",
+      "english": "I don't speak Portuguese",
+      "context": "Say it in Portuguese first and the room warms to you"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Bom dia before midday, boa tarde after, boa noite once it's dark",
+    "The bread and olives are not free — send back what you won't eat",
+    "Coffee at the counter costs less than the same coffee at a table",
+    "Swimwear stays at the beach; Albufeira fines you 300 euros or more",
+    "Ask for 'a conta' — the bill never arrives on its own",
+    "Don't open with Spanish; English or broken Portuguese goes further",
+    "Arrive fifteen minutes late to a home dinner, never early",
+    "Silence during fado — no talking, no flash, no clapping mid-song"
+  ],
+  "taboos": [
+    {
+      "title": "Opening a conversation in Spanish",
+      "why": "Portugal has spent centuries insisting it is not a region of Spain, so being addressed in Spanish reads as that assumption arriving in person. English gets a warmer reception than Castilian."
+    },
+    {
+      "title": "Nostalgia for the Salazar years",
+      "why": "The Estado Novo censored, jailed and conscripted people who are still alive to talk about it. Presenting it as an era of order is heard as an insult to their families."
+    },
+    {
+      "title": "Telling Portuguese people how cheap it is",
+      "why": "Wages are low and housing costs in Lisbon and Porto have soared, partly on foreign money. Enthusing about the bargain you're getting lands as tone-deaf."
+    },
+    {
+      "title": "A woman saying 'obrigado'",
+      "why": "The word agrees with the gender of the speaker, not the listener, so a woman always says obrigada. Say it the wrong way and you're understood, and instantly marked as a beginner."
+    },
+    {
+      "title": "Calling any custard tart a Pastel de Belém",
+      "why": "That name belongs to one bakery in Belém working from a nineteenth-century monastery recipe. Everywhere else they are pastéis de nata, and someone will correct you."
+    },
+    {
+      "title": "Assuming a tourada is a Spanish bullfight",
+      "why": "In Portugal the bull is not killed in the ring and a team of forcados takes it on bare-handed. The whole practice is divisive here, so ask before assuming which side someone is on."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Pulling down the skin under one eye",
+      "meaning": "Olho vivo — 'keep your eyes open' or 'I'm onto you', usually friendly",
+      "warning": false
+    },
+    {
+      "gesture": "Flicking your hand so the fingers snap loudly",
+      "meaning": "Loads of it, or very fast, or wow — enthusiasm, not impatience",
+      "warning": false
+    },
+    {
+      "gesture": "Forearm raised, other hand slapping the bicep",
+      "meaning": "The manguito: as rude as the middle finger, and common in traffic",
+      "warning": true
+    },
+    {
+      "gesture": "Fist with the thumb pushed between two fingers",
+      "meaning": "The figa — a good-luck charm here, sold as a pendant, not an insult",
+      "warning": false
+    },
+    {
+      "gesture": "Pointing an index finger straight at a person",
+      "meaning": "Accusatory and blunt; gesture with an open hand instead",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "The Anglo-Portuguese alliance signed at Windsor in 1386 is the oldest active alliance between two countries anywhere in the world.",
+    "Portugal produces roughly half the world's cork, stripped by hand from oaks that are only harvested once every nine years.",
+    "Lisbon's Bertrand, trading since 1732, is recognised as the oldest bookshop in the world still open for business.",
+    "Obrigado and obrigada agree with the gender of the speaker rather than the listener, so a woman thanking a man still says obrigada.",
+    "Portuguese bullfighting does not kill the bull in the ring — a team of forcados takes it head-on with nothing but their hands.",
+    "Nazaré's Praia do Norte holds the record for the largest wave ever surfed, thanks to an underwater canyon deeper than the Grand Canyon."
+  ],
+  "tipping": {
+    "summary": "Tipping is light — round up or leave 5-10% after a proper meal, and nothing at all in cafés",
+    "restaurant": "5-10% for good service; round up in cheaper places",
+    "taxi": "Round up to the nearest euro or two",
+    "hotel": "1-2 euros a bag; a few euros for housekeeping",
+    "cafeBar": "Leave the small coins from your change"
+  },
+  "bestPhrase": "Se faz favor (please / excuse me) — how you flag a waiter, open a request and squeeze past a stranger"
+}

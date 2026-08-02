@@ -1,0 +1,688 @@
+{
+  "id": "id",
+  "tagline": "Soft voice, right hand, and never rush a stranger",
+  "overview": "Indonesia is 280 million people across 17,000 islands and hundreds of ethnic groups, held together by a shared instinct for harmony: keep the surface smooth, never embarrass anyone, and let the awkward thing go unsaid. It's the world's largest Muslim-majority country, but Bali is Hindu, Flores and much of Papua are Christian, and the rules genuinely change from province to province. Move slowly, smile often, and treat every raised voice as a defeat — because here it is one.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 2,
+    "directness": 1,
+    "personalSpace": 2,
+    "hierarchy": 5,
+    "expressiveness": 2
+  },
+  "greeting": {
+    "native": "Selamat pagi",
+    "roman": "Selamat pagi",
+    "english": "Good morning",
+    "note": "A soft, brief handshake with the right hand, then touch your hand to your chest — a crushing grip reads as aggression, not confidence."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Indonesian greetings are gentle, hierarchical and time-specific. Nobody expects you to be fluent, but getting the time of day and the honorific right marks you out immediately.",
+      "rules": [
+        {
+          "title": "Match the selamat to the clock",
+          "body": "Selamat pagi runs until about eleven, selamat siang from eleven to around three, selamat sore from three until dark, and selamat malam after sunset. Getting it right is the single easiest way to delight a stranger, and getting it wrong is charming rather than rude. Halo works any time if you freeze.",
+          "severity": "good-to-know",
+          "do": "Check the time before you speak: pagi, siang, sore, then malam",
+          "dont": "Don't greet someone with selamat malam at two in the afternoon"
+        },
+        {
+          "title": "Handshake soft, then hand to heart",
+          "body": "Indonesian handshakes are light and brief, often with both hands cupping the other person's, and are followed by bringing your right hand to your own chest. That little chest touch is the sincerity marker and it costs nothing. A firm Western grip is read as domineering rather than confident.",
+          "severity": "important",
+          "do": "Shake lightly, then rest your right hand on your chest afterwards",
+          "dont": "Don't squeeze, pump the hand, or slap anyone on the back"
+        },
+        {
+          "title": "Pak and Bu do the heavy lifting",
+          "body": "Address men as Pak (or Bapak) and women as Bu (or Ibu), always followed by the first name, not the surname: Pak Budi, Bu Siti. Mas and Mbak work for younger men and women, including waiters and drivers. Many Indonesians, especially Javanese, have only one name, so don't go hunting for a surname that isn't there.",
+          "severity": "essential",
+          "do": "Say Pak or Bu plus the person's first name, in every setting",
+          "dont": "Don't use a bare first name for anyone older or senior to you"
+        },
+        {
+          "title": "Let the other person offer the hand",
+          "body": "Many devout Muslim women won't shake hands with men, and some men won't shake hands with women; instead they place a hand over the heart and nod. Wait a beat, watch what they do, and mirror it — nobody is offended by a hand on the heart. If a hijab is on, assume the hand-to-heart greeting first.",
+          "severity": "essential",
+          "do": "Pause, see whether a hand comes out, and mirror the hand-to-heart if not",
+          "dont": "Don't stick your hand out to a woman in a hijab and leave it hanging"
+        },
+        {
+          "title": "Use the greeting of the island you're on",
+          "body": "Assalamualaikum, answered with waalaikumsalam, is standard between Muslims across Java and Sumatra. In Bali you'll hear Om swastiastu, palms together at the chest, and returning it is genuinely appreciated. Younger Indonesians increasingly open with the inclusive salam sejahtera or just a cheerful halo.",
+          "severity": "good-to-know",
+          "do": "Return assalamualaikum with waalaikumsalam, and om swastiastu in Bali",
+          "dont": "Don't open with an Islamic greeting in Hindu Bali or Christian Flores"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Indonesians eat early, eat often and eat with the right hand or a spoon and fork. Meals are quiet and unhurried, and the host controls when things start.",
+      "rules": [
+        {
+          "title": "Right hand only, and no knife",
+          "body": "The left hand is the bathroom hand, so it never touches food, never passes a plate and never hands over money. The standard cutlery is a spoon in the right hand and a fork in the left used only to push food onto it; knives barely appear because everything is already bite-sized. Plenty of dishes are eaten with fingers, in which case there's a bowl of water or a sink by the door.",
+          "severity": "essential",
+          "do": "Spoon in the right hand, fork in the left as a pusher, never a knife",
+          "dont": "Don't eat, pass a dish or hand over cash with your left hand"
+        },
+        {
+          "title": "Wait for silakan makan",
+          "body": "Food often sits on the table for a while before anyone touches it, because the host invites you to eat with silakan makan and the eldest or most senior person starts first. The same goes for the drink placed in front of you — wait for silakan minum. Diving in first is the most common foreign misstep at an Indonesian table.",
+          "severity": "important",
+          "do": "Wait for silakan makan, then let the eldest person take the first bite",
+          "dont": "Don't touch your food or drink the moment it arrives in front of you"
+        },
+        {
+          "title": "Padang food arrives uninvited",
+          "body": "Sit down in a rumah makan Padang and a dozen small dishes will be stacked on your table without you ordering a thing — rendang, gulai, sambal, fried lung, jackfruit curry. You're charged only for what you actually eat, so touching a dish commits you to it. Point at what you want, leave the rest untouched, and the count happens at the end.",
+          "severity": "good-to-know",
+          "do": "Eat only from the dishes you want; you pay for exactly what you touch",
+          "dont": "Don't sample everything on the table unless you intend to pay for it"
+        },
+        {
+          "title": "Know whose kitchen you're in",
+          "body": "Most of Indonesia is Muslim and halal, so pork is absent and asking for it is awkward; in Bali, Batak Sumatra, Manado and Chinese-Indonesian restaurants pork is a specialty, and babi guling is Bali's signature dish. During Ramadan, eating, drinking or smoking in public during daylight is disrespectful even though you're not fasting — warungs curtain their windows for a reason.",
+          "severity": "important",
+          "do": "Eat pork where it's normal — Bali, Manado, Batak country — and not elsewhere",
+          "dont": "Don't eat, drink or smoke in the street during Ramadan daylight hours"
+        },
+        {
+          "title": "Be careful what spirits you drink",
+          "body": "Beer and imported spirits are legal but heavily taxed and expensive, and in Aceh alcohol is banned outright under provincial sharia law with public caning as the penalty. The real danger elsewhere is methanol: cheap local arak and bootleg cocktails have killed and blinded tourists in Bali and Lombok. Stick to sealed bottles of Bintang and branded spirits poured in front of you.",
+          "severity": "essential",
+          "do": "Drink sealed beer or branded spirits opened in front of you",
+          "dont": "Don't drink cheap arak, free cocktails or unlabelled spirits anywhere"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Hospitality here is quiet and constant: you'll be offered a seat, a drink and a snack within thirty seconds of walking into anyone's home. Reciprocity runs on small, thoughtful, edible things.",
+      "rules": [
+        {
+          "title": "Shoes off, and mind the doorway",
+          "body": "Shoes come off at the door of every home and every mosque, and there'll be a shelf or a pile to leave them on. Step over the threshold rather than on it in traditional Javanese and Balinese houses. Keep your socks on if you like — nobody is checking, but bare feet are perfectly normal.",
+          "severity": "essential",
+          "do": "Leave your shoes at the door of any home, mosque or prayer room",
+          "dont": "Don't walk in wearing shoes because your host said 'no need'"
+        },
+        {
+          "title": "Bring oleh-oleh from wherever you've been",
+          "body": "Oleh-oleh — a local snack or souvenir brought back from a trip — is close to obligatory. Go to Yogyakarta and you come back with bakpia for the office; go to Bandung and it's brownies or dodol. It's a small, cheap, enormously appreciated gesture, and every airport and bus terminal sells the local specialty in gift boxes for exactly this purpose.",
+          "severity": "important",
+          "do": "Buy the local snack in a gift box for colleagues and hosts after a trip",
+          "dont": "Don't come back from a week away with nothing for the people who hosted you"
+        },
+        {
+          "title": "Hand it over with your right hand",
+          "body": "Give and receive gifts, money, business cards and plates with your right hand, or with both hands for extra respect, and support your right forearm with your left hand for real formality. Gifts are usually set aside and opened later rather than unwrapped in front of you. Modest is better than lavish — an expensive gift can create an obligation your host would rather not carry.",
+          "severity": "important",
+          "do": "Offer with your right hand, or both, and let them open it later",
+          "dont": "Don't hand anything over left-handed or press them to open it now"
+        },
+        {
+          "title": "Skip the wine for a Muslim host",
+          "body": "Alcohol is the wrong gift in most Indonesian homes, and anything featuring pigs or dogs will land badly. Safe choices are good fruit, boxed snacks, tea, or something from your own country. For Chinese-Indonesian hosts, avoid clocks and anything wrapped in white or black.",
+          "severity": "important",
+          "do": "Bring fruit, quality snacks or something distinctive from home",
+          "dont": "Don't gift alcohol, pork products or anything with a pig or dog on it"
+        },
+        {
+          "title": "Refuse with belum, never tidak",
+          "body": "A flat tidak (no) is blunt to the point of rude. Use belum (not yet) or nanti (later), which lets everyone keep face and is how Indonesians decline things that will never happen. When a drink is put in front of you and you truly don't want it, at least take a token sip after the host says silakan — leaving it entirely untouched reads as rejection.",
+          "severity": "important",
+          "do": "Say belum or nanti, smile, and take a token sip of what you're offered",
+          "dont": "Don't say a flat tidak, or leave an offered drink completely untouched"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Indonesian conversation protects everyone's dignity first and transmits information second. The most important skill you can develop is hearing what wasn't said.",
+      "rules": [
+        {
+          "title": "Yes often means 'I heard you'",
+          "body": "Iya, bisa (yes, can) is frequently politeness rather than a commitment, and directly contradicting someone is close to unthinkable. Instead of asking whether something is possible, ask what would need to happen and by when, and ask it privately. A long pause, a smile and a change of subject is your answer.",
+          "severity": "essential",
+          "do": "Ask what the obstacles are, one to one, rather than asking for a yes",
+          "dont": "Don't treat an enthusiastic yes as a firm commitment to a deadline"
+        },
+        {
+          "title": "Whoever raises their voice loses",
+          "body": "Malu — shame or embarrassment — is a genuine social force, and causing someone to lose face in public is far worse than whatever problem you were complaining about. Getting visibly angry marks you as poorly brought up (kasar) and every bystander's sympathy will transfer to the other person instantly. Complain quietly, slowly, smiling, one to one, and you'll get results.",
+          "severity": "essential",
+          "do": "Take the problem aside, speak softly, and keep smiling through it",
+          "dont": "Don't shout at staff, argue publicly, or make anyone look bad in a group"
+        },
+        {
+          "title": "Belum is a whole philosophy",
+          "body": "Belum means 'not yet' and covers everything from a delayed delivery to a life choice someone has no intention of making. Ask an unmarried thirty-five-year-old if they're married and the answer is belum, not tidak, because the door is politely left open. Once you hear belum as 'no, but let's not say so', half the country makes more sense.",
+          "severity": "good-to-know",
+          "do": "Hear belum as a soft no and plan accordingly",
+          "dont": "Don't press for a definitive answer after someone has said belum"
+        },
+        {
+          "title": "'Where are you going?' is just hello",
+          "body": "Mau ke mana? (where are you going?) and sudah makan? (have you eaten?) are greetings, not interrogations, and the correct answer is a vague jalan-jalan — just wandering. Expect the same friendly curiosity about your age, marital status, religion and salary, since everyone's ID card lists a religion and it's simply not a private category here. Vague and cheerful is a complete answer.",
+          "severity": "good-to-know",
+          "do": "Answer mau ke mana with jalan-jalan and a smile, and move on",
+          "dont": "Don't bristle at questions about your religion, age or marital status"
+        },
+        {
+          "title": "A smile can mean discomfort",
+          "body": "Laughter and smiling here cover embarrassment, confusion and bad news as often as they signal amusement — someone smiling while telling you your flight is cancelled is not being flippant. Voices stay low, silences are comfortable, and interrupting is genuinely rude. Slow your speech down and leave space; people will fill it when they're ready.",
+          "severity": "important",
+          "do": "Slow down, lower your volume, and let silences sit without filling them",
+          "dont": "Don't read a nervous laugh as rudeness, or interrupt to speed things up"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Indonesia is more conservative than Bali's beach clubs suggest, and dress codes tighten sharply the further you get from tourist zones. Neat and covered is always the safer read.",
+      "rules": [
+        {
+          "title": "Shoulders and knees, away from the beach",
+          "body": "In Jakarta, Surabaya and Bandung you'll see everything from hijab to sleeveless office wear, but outside big cities visible shoulders, cleavage and thighs attract attention you don't want. Loose long trousers or a maxi skirt and a sleeved top handle every situation, including the heat. Men in singlets and tiny shorts away from the beach read as scruffy rather than relaxed.",
+          "severity": "important",
+          "do": "Keep shoulders and knees covered anywhere that isn't sand or a pool",
+          "dont": "Don't walk into a shop, restaurant or office in a bikini top or singlet"
+        },
+        {
+          "title": "Sarong and sash at every Balinese temple",
+          "body": "Entry to a Balinese pura requires a sarong (kain) tied at the waist and a sash (selendang) knotted over it, for men and women alike, and these are lent or rented at the gate for a few thousand rupiah. Buy your own on day two and you'll use it every day. Signs at many temples ask menstruating women not to enter, and this is taken seriously by the community.",
+          "severity": "essential",
+          "do": "Wear a sarong and sash at every Balinese temple, borrowed or your own",
+          "dont": "Don't enter a temple in shorts or step past a posted entry restriction"
+        },
+        {
+          "title": "Mosques have a supply cupboard",
+          "body": "Women need to cover hair, arms and legs to enter a mosque, and men need long trousers; major mosques like Istiqlal in Jakarta keep robes and headscarves at the door for visitors. Shoes come off, and you don't walk in front of anyone who's praying. Friday midday is the busiest prayer of the week — visit at another time.",
+          "severity": "essential",
+          "do": "Borrow the robe and scarf at the mosque door and take your shoes off",
+          "dont": "Don't tour a mosque during Friday midday prayers or walk in front of worshippers"
+        },
+        {
+          "title": "Aceh runs on different rules",
+          "body": "Aceh province enforces Islamic sharia bylaws that apply to visitors as well as residents: alcohol, gambling, unmarried couples in close proximity and public affection are all punishable, and public caning is a real sentence that has been imposed on non-Muslims. Women should cover their hair in public, and everyone should dress loosely and modestly. This is genuinely a different legal environment from Bali or Jakarta.",
+          "severity": "essential",
+          "do": "Cover your hair and dress loosely in Aceh, and leave alcohol behind",
+          "dont": "Don't assume Bali's or Jakarta's norms travel with you into Aceh"
+        },
+        {
+          "title": "Batik is formal wear",
+          "body": "A good batik shirt is not a souvenir, it's national formal dress — acceptable at weddings, government offices, business dinners and anywhere else you'd wear a suit. Many offices designate Friday as batik day. Buying a proper hand-drawn batik tulis and wearing it to a meeting will earn you more goodwill than any amount of small talk.",
+          "severity": "good-to-know",
+          "do": "Buy a real batik shirt and wear it to formal dinners and meetings",
+          "dont": "Don't treat batik as beachwear or pair a formal batik with shorts"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Indonesian business is hierarchical, consensus-driven and relationship-first. Nothing important is decided by the person you're talking to, and nothing is decided quickly.",
+      "rules": [
+        {
+          "title": "Jam karet is real; be early anyway",
+          "body": "Jam karet — rubber time — is how Indonesians describe their own flexibility with schedules, and social events routinely start an hour late. Business meetings with senior people are far more punctual, and being late as the visitor is remembered. In Jakarta the deciding factor is traffic, not intent: give yourself an hour for a journey that maps say takes twenty minutes.",
+          "severity": "important",
+          "do": "Leave an hour early in Jakarta and treat the map's estimate as fiction",
+          "dont": "Don't complain about lateness or visibly check your watch in a meeting"
+        },
+        {
+          "title": "Decisions climb, then come back",
+          "body": "The most senior person in the room speaks and everyone else defers, so a junior manager will not tell you no and cannot tell you yes. Decisions go up the chain and are made by consensus (musyawarah untuk mufakat), which takes time and can't be accelerated by pressure. Identify the actual decision-maker early and address them as Pak or Bu with their first name.",
+          "severity": "essential",
+          "do": "Find who signs off, meet them, and let the consensus process run",
+          "dont": "Don't correct or contradict a senior person in front of their team"
+        },
+        {
+          "title": "Cards with two hands, read them",
+          "body": "Offer and receive business cards with both hands or the right hand alone, take a real moment to read the card, and leave it on the table in front of you for the meeting. The title on the card is the information you need, because it tells you exactly how much authority you're talking to. Never write on someone's card in front of them.",
+          "severity": "good-to-know",
+          "do": "Take the card with both hands, read the title, set it on the table",
+          "dont": "Don't pocket a card unread or scribble a note on it in front of them"
+        },
+        {
+          "title": "Basa-basi before business",
+          "body": "The first twenty minutes are for basa-basi — small talk about family, your journey, whether you've eaten, what you think of Indonesian food — and cutting it short to get to the agenda is read as cold. Expect several meetings before anything is agreed, and expect coffee at every one. Personal trust in you matters more than the company you represent.",
+          "severity": "important",
+          "do": "Give the first twenty minutes to family, food and travel talk",
+          "dont": "Don't open your laptop and start on the agenda in the first minute"
+        },
+        {
+          "title": "Plan around prayers and Lebaran",
+          "body": "Friday midday prayers block roughly 11:30 to 1:30 for Muslim colleagues, so don't schedule anything then. During Ramadan working hours shorten, energy drops in the afternoon, and you shouldn't eat or drink in front of fasting colleagues. The week around Idul Fitri (Lebaran) shuts the country down completely as tens of millions of people travel home — do not plan a deal, a delivery or a domestic flight through it.",
+          "severity": "important",
+          "do": "Check the Islamic calendar before you book anything in Indonesia",
+          "dont": "Don't schedule meetings on Friday lunchtime or anything at all during Lebaran"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Getting around Indonesia means motorbikes, apps and patience. Public life is crowded but orderly, and quiet competence gets you further than assertiveness.",
+      "rules": [
+        {
+          "title": "The apps run the country",
+          "body": "Gojek and Grab handle taxis, motorbike taxis (ojek), food delivery and errands, and using them removes almost all fare negotiation. Helmets are compulsory for riders and passengers, and police do stop foreigners on scooters — you need an international driving permit with a motorcycle endorsement, or your travel insurance is void. Crossing the road means walking slowly and predictably; traffic flows around you and stopping suddenly is what causes accidents.",
+          "severity": "important",
+          "do": "Install Gojek or Grab on day one and carry a valid motorcycle permit",
+          "dont": "Don't rent a scooter without a licence or ride without a helmet"
+        },
+        {
+          "title": "Count the zeros twice",
+          "body": "The rupiah runs to a lot of zeros — Rp 100,000 is roughly six US dollars, and Rp 10,000 and Rp 100,000 notes look similar in a dim warung. QRIS QR-code payment is now accepted almost everywhere including street stalls, but cash still rules in villages and on small islands. Refuse torn or heavily taped notes, because the next person will refuse them from you.",
+          "severity": "good-to-know",
+          "do": "Say the amount out loud when paying, and use QRIS where you can",
+          "dont": "Don't accept ripped banknotes or assume a card will work outside cities"
+        },
+        {
+          "title": "Bargain in markets, not in shops",
+          "body": "Haggling is expected at markets, art shops and with drivers who aren't on an app, and completely inappropriate in supermarkets, malls, restaurants and warungs where prices are posted. Do it cheerfully, start around half, and be willing to walk away — but grinding a stallholder down over the equivalent of a dollar makes you look small, not shrewd. A smile is worth more than a hard line.",
+          "severity": "good-to-know",
+          "do": "Haggle with humour in markets, and pay the posted price everywhere else",
+          "dont": "Don't try to bargain in a warung, a mall or over a plate of nasi goreng"
+        },
+        {
+          "title": "Ask before the camera comes out",
+          "body": "Ask before photographing people, and especially before photographing anyone praying or a ceremony in progress — Balinese cremations and temple festivals are open to visitors but you stand at the back and never higher than the priest. Don't photograph police or military installations, and parts of Papua require a travel permit before you go at all. Drones need permission and are banned outright at many temples.",
+          "severity": "important",
+          "do": "Ask first, stay at the back of ceremonies, and never stand above a priest",
+          "dont": "Don't photograph police, military sites or a ceremony you've wandered into"
+        },
+        {
+          "title": "Keep affection and volume low",
+          "body": "Kissing and lingering embraces in public are frowned on across the country and prosecutable in Aceh, while friends of the same sex holding hands or linking arms is ordinary and non-romantic. Voices stay quiet on public transport and in shared spaces, and personal space is smaller than you're used to — being pressed against strangers on a full bus isn't an intrusion. Pointing with the index finger and standing with your hands on your hips both read as aggressive.",
+          "severity": "important",
+          "do": "Keep your voice down, your hands off your hips, and affection private",
+          "dont": "Don't kiss a partner in public or point at anyone with your index finger"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Indonesia recognises six official religions and everyone's ID card names one. Faith is a public fact rather than a private opinion, and the law reflects that in ways worth understanding before you arrive.",
+      "rules": [
+        {
+          "title": "Drug penalties are the harshest anywhere",
+          "body": "Indonesia carries the death penalty for drug trafficking and has sentenced and executed foreigners for it, while possession of even small amounts routinely brings years in prison. Bali's nightlife scene is watched and there are recorded cases of visitors being set up. There is no quantity small enough and no story convincing enough to make this worth it.",
+          "severity": "essential",
+          "do": "Refuse, walk away, and keep your own bags packed and zipped",
+          "dont": "Don't buy, carry or hold drugs for anyone in Indonesia under any circumstances"
+        },
+        {
+          "title": "The 2026 criminal code, honestly",
+          "body": "Indonesia's revised criminal code took effect on 2 January 2026 and criminalises sex outside marriage and unmarried cohabitation, with penalties of up to a year in prison. Enforcement is complaint-based — only a spouse, parent or child can bring a case — so tourists are extremely unlikely to be affected, and the government has said so explicitly. Worth knowing about, not worth cancelling your trip over.",
+          "severity": "essential",
+          "do": "Know the law exists and behave with normal discretion in public",
+          "dont": "Don't panic about it, and don't assume every hotel handles it the same way"
+        },
+        {
+          "title": "LGBTQ+ travellers: legal, but variable",
+          "body": "Same-sex relationships are not criminalised under national law, there is no legal recognition of same-sex partnerships, and public and political attitudes have hardened in recent years. Aceh is the exception and prosecutes same-sex intimacy under sharia bylaws, with public caning as the penalty. Bali and parts of Jakarta have quiet scenes; elsewhere, discretion is the practical approach.",
+          "severity": "essential",
+          "do": "Be discreet in public, and treat Aceh as an entirely separate legal zone",
+          "dont": "Don't assume national legality means local acceptance outside big cities"
+        },
+        {
+          "title": "The head is high, the feet are low",
+          "body": "Don't touch anyone's head, including a child's, because it's considered the most spiritually elevated part of the body. Don't point the soles of your feet at people or at shrines, and don't put your feet up on furniture. When you need to pass in front of someone seated, stoop slightly, extend your right hand downwards and say permisi.",
+          "severity": "important",
+          "do": "Stoop and say permisi when passing in front of anyone seated",
+          "dont": "Don't pat a child's head or point your feet towards a person or shrine"
+        },
+        {
+          "title": "Sacred sites are not photo props",
+          "body": "Bali has deported and blacklisted tourists for posing naked or lewdly at temples, on sacred trees and at the summit of Mount Agung, and the province now issues visitor conduct rules alongside its tourist levy. Don't climb on temple gates or shrines, don't enter an inner courtyard uninvited, and don't touch offerings or ritual objects. What reads as a fun photo at home is a genuine desecration here, with consequences.",
+          "severity": "essential",
+          "do": "Read the posted conduct rules at temples and stay outside inner courtyards",
+          "dont": "Don't climb, pose on or strip off at any temple, shrine or sacred mountain"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "It's nine in the morning in Yogyakarta and you're greeting your guide. What do you say?",
+      "options": [
+        "Selamat malam",
+        "Selamat sore",
+        "Selamat siang",
+        "Selamat pagi"
+      ],
+      "answer": 3,
+      "explain": "Pagi covers the morning until about eleven, then siang, sore and malam follow the sun. Getting the right one is the cheapest goodwill available in Indonesia.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You're introduced to Budi Santoso, the director of your host company. How do you address him?",
+      "options": [
+        "Mr Santoso",
+        "Budi, straight off",
+        "Pak Budi",
+        "Santoso, no title"
+      ],
+      "answer": 2,
+      "explain": "Indonesian honorifics attach to the first name, not the surname, so it's Pak Budi. Many Indonesians have only one name in any case.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "The food is on the table at your Javanese host's house, but nobody has moved. What now?",
+      "options": [
+        "Wait until the host says silakan makan",
+        "Serve yourself — you're the guest of honour",
+        "Ask for cutlery to show you're ready",
+        "Start once the food stops steaming"
+      ],
+      "answer": 0,
+      "explain": "The host's invitation opens the meal and the eldest person eats first. The same applies to the drink in front of you — wait for silakan minum.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You sit down in a Padang restaurant and fifteen small dishes arrive that you didn't order. What's happening?",
+      "options": [
+        "You've been charged a set price for the whole spread",
+        "You pay only for the dishes you actually eat",
+        "It's a mistake — send them back",
+        "They're free samples before you order properly"
+      ],
+      "answer": 1,
+      "explain": "Padang restaurants stack the table and count what you've touched at the end. Sample everything and you'll pay for everything.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You've spent a week in Yogyakarta and you're back in the Jakarta office. What's expected of you?",
+      "options": [
+        "Nothing at all",
+        "A round of drinks after work",
+        "A photo album of the trip",
+        "Oleh-oleh — local snacks for the whole office"
+      ],
+      "answer": 3,
+      "explain": "Bringing back the local specialty is near-obligatory, which is why every airport sells regional snacks in gift boxes. Bakpia from Yogyakarta is the classic.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Your Muslim host brings coffee and cake you genuinely don't want. How do you decline?",
+      "options": [
+        "Say belum — not yet — and take a token sip later",
+        "Say tidak; a clear no is kindest",
+        "Explain that you're on a diet",
+        "Leave it untouched and say nothing"
+      ],
+      "answer": 0,
+      "explain": "Belum leaves everyone's dignity intact where a flat tidak doesn't. A token sip after the host says silakan closes the loop politely.",
+      "difficulty": 3,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Your contractor keeps saying 'bisa, bisa' but nothing ever arrives. What's actually going on?",
+      "options": [
+        "He's lying to you deliberately",
+        "He's angling for more money",
+        "Yes can mean 'I heard you' — ask gently what's blocking it",
+        "He hasn't understood your English"
+      ],
+      "answer": 2,
+      "explain": "Direct refusal costs face, so agreement gets offered in its place. Ask privately what would need to happen and by when, rather than asking for a yes.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "A hotel has lost your booking and you raise your voice at the desk. What have you achieved?",
+      "options": [
+        "A refund and a quick apology",
+        "Nothing — you've lost face and their goodwill",
+        "Faster service; assertiveness works here",
+        "The manager, immediately"
+      ],
+      "answer": 1,
+      "explain": "Public anger marks you as kasar, badly brought up, and sympathy transfers instantly to the person you shouted at. Quiet, smiling persistence gets results.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You're heading into a Balinese temple. What do you need?",
+      "options": [
+        "A sarong and a sash tied at the waist",
+        "A hat and closed shoes",
+        "Nothing — Balinese temples are relaxed",
+        "A written permit from the village"
+      ],
+      "answer": 0,
+      "explain": "Sarong and sash are required for everyone, and both are lent or rented at the gate. Signs also ask menstruating women not to enter, and that's taken seriously.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You're travelling to Banda Aceh. What changes?",
+      "options": [
+        "Nothing — Indonesian law is uniform nationwide",
+        "Only the alcohol rules change",
+        "Foreigners are exempt from provincial bylaws",
+        "Sharia bylaws apply: cover up, no alcohol, no public affection"
+      ],
+      "answer": 3,
+      "explain": "Aceh enforces Islamic bylaws on residents and visitors alike, with public caning as a real penalty. It is a genuinely different legal environment from Bali.",
+      "difficulty": 3,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your Jakarta meeting is at 10am and the map says the office is twenty minutes away. When do you leave?",
+      "options": [
+        "9:50, with a little buffer",
+        "Whenever — everyone runs late anyway",
+        "At least an hour early; Jakarta traffic decides everything",
+        "Move the meeting to the afternoon to be safe"
+      ],
+      "answer": 2,
+      "explain": "Jam karet is real socially, but arriving late as the visiting party is remembered. In Jakarta the traffic, not your intent, is what makes you late.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You want to book a meeting with a Jakarta team for Friday at noon. Any problem?",
+      "options": [
+        "No problem — Friday is a normal working day",
+        "Yes — Friday prayers block roughly 11:30 to 1:30",
+        "Yes — offices close all day on Friday",
+        "Yes — Friday is a half day across Indonesia"
+      ],
+      "answer": 1,
+      "explain": "Jumat prayers take Muslim colleagues out of the office in the middle of the day. Schedule around it and you'll never notice the issue.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "Your dinner bill comes to Rp 250,000. Roughly what is that?",
+      "options": [
+        "About fifteen US dollars",
+        "About sixty US dollars",
+        "About a hundred and fifty dollars",
+        "About two dollars"
+      ],
+      "answer": 0,
+      "explain": "The rupiah carries a lot of zeros, so Rp 100,000 is roughly six dollars. Say amounts out loud when paying and you'll stop misreading notes.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You want a photo posing on top of a sacred Balinese temple gate. What's the risk?",
+      "options": [
+        "None — it's a public monument",
+        "A small donation to the temple",
+        "A telling-off from your guide",
+        "Deportation and a blacklist; it has happened to tourists"
+      ],
+      "answer": 3,
+      "explain": "Bali has deported and banned visitors for posing on shrines, sacred trees and Mount Agung. The province publishes conduct rules precisely because of this.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "Someone offers to sell you a small amount of cannabis in Kuta. What's the legal reality?",
+      "options": [
+        "Decriminalised for personal use",
+        "A fine and a warning for tourists",
+        "Years in prison, and trafficking can carry the death penalty",
+        "Legal for foreigners in Bali"
+      ],
+      "answer": 2,
+      "explain": "Indonesia has some of the harshest drug laws on earth and has executed foreign traffickers. Possession alone routinely means years inside.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "A small palm-leaf offering is sitting on the pavement in front of you in Ubud. What do you do?",
+      "options": [
+        "Step over it carefully",
+        "Walk around it",
+        "Move it out of the way first",
+        "Pick it up and hand it to a shopkeeper"
+      ],
+      "answer": 1,
+      "explain": "Canang sari are laid out fresh several times a day as offerings. Stepping on or over one is disrespectful; going around takes two seconds.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Selamat pagi",
+      "roman": "Selamat pagi",
+      "english": "Good morning",
+      "context": "The standard hello until about eleven; then siang, sore, malam"
+    },
+    {
+      "native": "Terima kasih",
+      "roman": "Terima kasih",
+      "english": "Thank you",
+      "context": "The reply is sama-sama; say it with a hand on your chest"
+    },
+    {
+      "native": "Permisi",
+      "roman": "Permisi",
+      "english": "Excuse me",
+      "context": "To pass someone, enter a room, or get a stallholder's attention"
+    },
+    {
+      "native": "Maaf",
+      "roman": "Maaf",
+      "english": "Sorry",
+      "context": "Apology for anything from a bump to a genuine mistake"
+    },
+    {
+      "native": "Sampai jumpa",
+      "roman": "Sampai jumpa",
+      "english": "See you / goodbye",
+      "context": "Warm and standard; dadah is the casual version among friends"
+    },
+    {
+      "native": "Belum",
+      "roman": "Belum",
+      "english": "Not yet",
+      "context": "The polite no — for food, offers and questions you'd rather dodge"
+    },
+    {
+      "native": "Berapa harganya?",
+      "roman": "Berapa harganya?",
+      "english": "How much is it?",
+      "context": "Opens every market negotiation; expect a number, then smile"
+    },
+    {
+      "native": "Enak sekali",
+      "roman": "Enak sekali",
+      "english": "Really delicious",
+      "context": "The compliment that wins any Indonesian host instantly"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Right hand for everything: eating, paying, giving, pointing",
+    "Buy a sarong on day two — every Balinese temple needs one",
+    "Learn Pak and Bu; you'll use them fifty times a day",
+    "Never raise your voice — whoever shouts first has lost",
+    "Bring oleh-oleh snacks back for anyone who hosted you",
+    "Rp 100,000 is about six dollars; count zeros before you pay",
+    "Say belum, not tidak, when you want to decline something",
+    "Aceh runs on sharia law — different rules entirely"
+  ],
+  "taboos": [
+    {
+      "title": "Stepping on a canang sari offering",
+      "why": "Balinese offerings are placed on pavements, doorsteps and dashboards several times a day and are actively sacred. Walking around one costs you two seconds; treading on it is a visible insult."
+    },
+    {
+      "title": "Insulting religion or the state online",
+      "why": "Blasphemy is a criminal offence in Indonesia and the electronic information law has been used against people for social media posts, including foreigners who were deported. Complaining about your visa on Instagram is not the free-speech zone you think it is."
+    },
+    {
+      "title": "Losing your temper in public",
+      "why": "Shouting marks you as kasar, badly brought up, and every bystander's sympathy shifts to the person you shouted at. You'll be helped last and remembered longest."
+    },
+    {
+      "title": "Touching someone's head",
+      "why": "The head is regarded as the most spiritually elevated part of the body, so ruffling a child's hair or patting a friend's head crosses a real line. Even affectionate contact reads as a diminishment."
+    },
+    {
+      "title": "Raising 1965, Papua or Timor-Leste",
+      "why": "The 1965-66 mass killings remain contested and painful, and Papuan independence is an active security issue people can get into trouble for discussing. Foreigners offering opinions on either are not welcome."
+    },
+    {
+      "title": "Treating Bali's rules as Indonesia's",
+      "why": "Bali is Hindu and roughly one and a half per cent of the population. What passes unnoticed in a Canggu beach club will get you fined, caned or deported in Aceh."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Palm-down beckon",
+      "meaning": "Fingers scooping down with the palm facing the ground calls a person over. The palm-up crooked finger is used for animals and is genuinely offensive.",
+      "warning": true
+    },
+    {
+      "gesture": "Pointing with the thumb",
+      "meaning": "Indicate people, directions and objects with your right thumb laid over a closed fist. Jabbing an index finger at someone is rude.",
+      "warning": true
+    },
+    {
+      "gesture": "Hands on hips",
+      "meaning": "Berkacak pinggang reads as anger, arrogance or a challenge — it's the stance of someone about to start a fight, not someone relaxed.",
+      "warning": true
+    },
+    {
+      "gesture": "Stooping past someone seated",
+      "meaning": "Bend at the waist, extend your right hand low in front of you and say permisi as you pass. It's the standard courtesy in any crowded room.",
+      "warning": false
+    },
+    {
+      "gesture": "Hand to the heart",
+      "meaning": "After a handshake, or instead of one, touching your own chest signals sincerity and respect. It's the safe greeting across gender and religious lines.",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Indonesia is the world's largest archipelago — roughly 17,000 islands, of which about 6,000 are inhabited.",
+    "Indonesian was deliberately built from Malay rather than Javanese, the biggest language, so that no single ethnic group would own the national tongue.",
+    "The country sits on the Ring of Fire with around 130 active volcanoes, more than anywhere else on earth.",
+    "Six religions are officially recognised and everyone's ID card names one — religion is a public fact here, not a private question.",
+    "Balinese children are traditionally named by birth order: Wayan, Made, Nyoman and Ketut, and then the cycle simply starts again.",
+    "The mudik exodus home before Idul Fitri moves tens of millions of people in a few days and effectively closes the country for a week."
+  ],
+  "tipping": {
+    "summary": "Not traditional, but normal in tourist areas and hotels — round up or leave 5-10%",
+    "restaurant": "10% service plus tax is often added; round up if not",
+    "taxi": "Round up to the nearest Rp 5,000-10,000",
+    "hotel": "Rp 10,000-20,000 a bag; more at resorts",
+    "cafeBar": "Small change or Rp 5,000 in the jar"
+  },
+  "bestPhrase": "Terima kasih (thank you) — answered with sama-sama, and always worth a hand on your chest"
+}

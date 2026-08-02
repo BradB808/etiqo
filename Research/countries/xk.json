@@ -1,0 +1,464 @@
+{
+  "id": "xk",
+  "tagline": "Coffee is the meeting, and besa is the contract",
+  "overview": "Kosovo is Europe's newest state and one of its youngest societies — a median age around thirty, a capital full of cafés, and a war that ended in 1999 still sitting one conversation below the surface. Hospitality is close to a moral code here, inherited from the Kanun and its idea of besa, the word you keep; a guest is fed, defended and refused nothing. It is Muslim by heritage and thoroughly secular in practice, warmly pro-American, ferociously proud of independence, and home to a Serb minority whose version of the same history is entirely different.",
+  "cultureProfile": {
+    "formality": 2,
+    "punctuality": 2,
+    "directness": 4,
+    "personalSpace": 2,
+    "hierarchy": 3,
+    "expressiveness": 5
+  },
+  "greeting": {
+    "native": "Përshëndetje",
+    "roman": "Përshëndetje",
+    "english": "Hello / greetings",
+    "note": "A firm handshake, often followed by touching your own right hand to your chest; close friends and family swap two cheek kisses."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Albanian greetings are physical, loud and generous with time. There is no version of walking into a room and nodding at everybody collectively.",
+      "rules": [
+        {
+          "title": "Shake hands, then touch your heart",
+          "body": "Handshakes here are firm and go to everyone in the room, including children, and men often add a light touch of their own right hand to their chest afterwards — the visual shorthand for sincerity. Between friends and relatives it becomes two cheek kisses. In conservative rural households, let a woman offer her hand first rather than reaching for it.",
+          "severity": "important",
+          "do": "Greet each person individually and add the hand-to-chest after the shake",
+          "dont": "Don't wave a general hello to a room and sit down"
+        },
+        {
+          "title": "Tung, Përshëndetje or Mirëdita",
+          "body": "'Përshëndetje' is the neutral hello, 'Mirëdita' the good-day version, and 'Tungjatjeta' — literally 'may your life be long' — is the warm traditional one, shortened by everyone under forty to just 'Tung'. 'Si je?' means how are you, answered 'Mirë, faleminderit'. In Serb-majority areas such as Gračanica or north Mitrovica, 'Dobar dan' is the equivalent.",
+          "severity": "good-to-know",
+          "do": "Use 'Tung' with people your own age and 'Mirëdita' with anyone older",
+          "dont": "Don't use Albanian greetings in a Serb village, or Serbian ones in Pristina"
+        },
+        {
+          "title": "Expect the biography questions immediately",
+          "body": "Within two minutes you'll be asked where you're from, what you do, whether you're married and how you find Kosovo. It isn't nosiness, it's how people place you, and returning the questions is the polite move. Use 'Zoti' for Mr and 'Zonja' for Mrs with a surname in formal settings; everyone else goes to first names almost instantly.",
+          "severity": "good-to-know",
+          "do": "Ask the same questions back — where they're from, their family, their work",
+          "dont": "Don't deflect personal questions coolly; it reads as standoffish here"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Kosovo's real national institution is the macchiato. Cafés are the office, the living room and the dating app, and the invitation to one is the basic unit of social life.",
+      "rules": [
+        {
+          "title": "Say yes to the coffee",
+          "body": "'A pimë një kafe?' — shall we have a coffee — is an offer of relationship, not caffeine, and one small macchiato can legitimately occupy two hours. Refusing repeatedly reads as refusing the person. Order a macchiato rather than an American-sized filter coffee, sit outside, and let the conversation take as long as it takes.",
+          "severity": "important",
+          "do": "Accept the coffee invitation and clear two hours for it",
+          "dont": "Don't drink it fast and check your watch; that ends the meeting early"
+        },
+        {
+          "title": "Whoever invited you is paying",
+          "body": "Splitting the bill is not a local habit and the person who suggested the outing settles it, often by quietly paying at the counter before you've noticed. Fighting them off is close to insulting; the correct response is to accept warmly and invite them next time. Among friends the turn simply rotates without anyone counting.",
+          "severity": "important",
+          "do": "Let your host pay and say clearly that the next one is on you",
+          "dont": "Don't propose splitting the bill down the middle at the table"
+        },
+        {
+          "title": "Flija means someone spent a day on you",
+          "body": "Flija is a stack of thin batter layers built up one at a time over hours under a metal saç covered in embers — if it appears, it was made for you. Meals lean on pite, tavë, qebapa, ajvar and homemade raki, and toasts go 'Gëzuar!'. Alcohol is normal in this secular Muslim-majority society, but plenty of observant families don't drink or keep pork, so follow your host rather than assuming either way.",
+          "severity": "good-to-know",
+          "do": "Toast with 'Gëzuar!' and take a second helping of whatever took longest",
+          "dont": "Don't turn up with wine or pork without knowing the household first"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Hospitality in Kosovo carries the weight of the old Kanun code: the house belongs to God and the guest. It means enormous generosity and almost no way to reciprocate on the spot.",
+      "rules": [
+        {
+          "title": "Besa is why you can't win",
+          "body": "Besa is the given word, the promise that must be kept, and it extends to protecting and providing for whoever is under your roof. In practice a Kosovar host will overfeed you, refuse your money, drive you places and be genuinely offended by an attempt to settle up. Accept graciously, thank the household properly, and repay it slowly over time rather than immediately.",
+          "severity": "essential",
+          "do": "Accept the hospitality fully and thank the eldest member of the household",
+          "dont": "Don't try to pay your host back with cash the same day"
+        },
+        {
+          "title": "Shoes off, and bring something small",
+          "body": "Most homes take shoes off at the door and slippers get produced for guests. Bring coffee, good chocolate, a cake, a bottle of decent raki, or flowers for the woman of the house in an odd number — and something for the children, who will be brought out to meet you. Nothing lavish; the gesture is the point.",
+          "severity": "important",
+          "do": "Take your shoes off at the door and hand over sweets or coffee on arrival",
+          "dont": "Don't bring an extravagant gift that obliges an expensive return"
+        },
+        {
+          "title": "How to actually stop eating",
+          "body": "Your plate will keep being refilled and 'no thank you' will be treated as modesty. The exit is to praise the food specifically, put your right hand on your chest and say 'faleminderit, jam ngopur' — thank you, I'm full — and then hold the line pleasantly. Leaving a little on the plate slows the refilling; clearing it completely invites another round.",
+          "severity": "good-to-know",
+          "do": "Say 'jam ngopur' with a hand on your heart, and mean it warmly",
+          "dont": "Don't clear your plate completely unless you actually want more"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Kosovars are direct, animated and loud in a way that surprises visitors from northern Europe. Interruption is a sign of interest, and volume is not temper.",
+      "rules": [
+        {
+          "title": "Loud is engaged, not angry",
+          "body": "Conversation overlaps, people talk over each other and hands are constantly in motion — that's enthusiasm rather than argument. Opinions arrive unhedged and questions come straight at you; the British habit of softening everything gets read as evasive. Say what you think, keep your humour dry and self-directed, and don't wait politely for a gap that isn't coming.",
+          "severity": "good-to-know",
+          "do": "Jump in, state your view plainly, and gesture as much as you like",
+          "dont": "Don't mistake a loud café argument between friends for a real fight"
+        },
+        {
+          "title": "Watch the head, but trust the word",
+          "body": "Albanians traditionally reverse the head gestures — a shake for yes, a small upward tilt for no — and you'll still meet it with older and rural people, sometimes mixed unpredictably with the international version. Don't try to imitate it. Listen for 'po' (yes) and 'jo' (no) and take those as the answer whatever the head is doing.",
+          "severity": "important",
+          "do": "Confirm verbally with 'po?' or 'jo?' if the head and the words disagree",
+          "dont": "Don't assume a headshake means no — you may have just been agreed with"
+        },
+        {
+          "title": "Politics is normal small talk",
+          "body": "People will tell you about the war, the EU, visa liberalisation and Serbia within the first hour, and being asked what you think is a genuine question. Listen far more than you pronounce. Remember there are two accounts in this country: what you hear in a Pristina café and what you hear in Gračanica or north Mitrovica will not be the same story, and neither side wants your verdict.",
+          "severity": "important",
+          "do": "Ask questions, listen properly, and let people tell their own version",
+          "dont": "Don't repeat what an Albanian friend said about Serbs to Serbs, or vice versa"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Pristina is a young, sharply dressed city and appearance is taken seriously — going out means making an effort. Religious sites are the one place with actual rules.",
+      "rules": [
+        {
+          "title": "Dress like you meant it",
+          "body": "Kosovars, especially in Pristina, dress up: fitted clothes, good hair, clean shoes, and a noticeable step up for an evening out. Backpacker fleece and hiking sandals in a city bar mark you out instantly. Weddings — which are vast, hundreds of guests and several days — call for proper formal wear if you're lucky enough to be invited.",
+          "severity": "good-to-know",
+          "do": "Pack one smart outfit and shoes you can actually clean",
+          "dont": "Don't wear hiking gear to a Pristina restaurant or a night out"
+        },
+        {
+          "title": "Mosques and monasteries, two dress codes",
+          "body": "Kosovo is majority Muslim and mostly secular, so most women you see are uncovered — headscarves are more common in Prizren, Gjakova and rural areas. To enter a mosque like Sinan Pasha in Prizren, women cover hair and shoulders, everyone covers legs, and shoes come off. Serbian Orthodox monasteries such as Gračanica and Visoki Dečani want covered shoulders and knees and no shorts.",
+          "severity": "important",
+          "do": "Carry a scarf and long layers if you plan to visit any religious site",
+          "dont": "Don't turn up to a mosque or monastery in shorts and a vest top"
+        },
+        {
+          "title": "Bring ID for Dečani",
+          "body": "Visoki Dečani monastery has been under international peacekeeper protection for years and there is a checkpoint on the approach road — carry your passport, expect to hand over ID and be asked what you're doing there, and don't photograph the guard post. Inside, silence, no photography during services, and no shorts. It is worth every bit of the faff.",
+          "severity": "important",
+          "do": "Take your passport to Dečani and follow the guards' instructions calmly",
+          "dont": "Don't photograph the checkpoint, the soldiers or the vehicles outside"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Business here is personal, relationship-first and conducted substantially in cafés. Connections and family networks move faster than formal processes.",
+      "rules": [
+        {
+          "title": "The first meeting is a macchiato",
+          "body": "Expect the opening session to be a café conversation about your family, your route into the country and your impressions, with the actual proposal arriving late or in the second meeting. Being visibly transactional slows things down. Coming through a mutual contact, ideally someone already trusted by your counterpart, changes the reception entirely.",
+          "severity": "important",
+          "do": "Get introduced by someone they already trust, and start with a coffee",
+          "dont": "Don't open the first meeting with a pitch deck and a timeline"
+        },
+        {
+          "title": "On time for offices, elastic for dinner",
+          "body": "Turn up on time for a government or corporate meeting; a private dinner or a coffee with friends can drift by half an hour without comment. Working hours run roughly 8 to 4 or 9 to 5, Monday to Friday. WhatsApp and Viber carry more real business than email, and a phone call gets answered when an email won't.",
+          "severity": "good-to-know",
+          "do": "Be punctual for offices and follow up on WhatsApp, not by email",
+          "dont": "Don't be annoyed when a social plan starts thirty minutes late"
+        },
+        {
+          "title": "Plan around diaspora August",
+          "body": "Each summer, hundreds of thousands of Kosovars living in Germany, Switzerland and Austria drive home, and in July and August the country fills up: weddings every weekend, prices up, restaurants full, roads jammed with foreign plates. It's a wonderful time to visit and a terrible one to get decisions made, because half the people you need are at a cousin's wedding.",
+          "severity": "good-to-know",
+          "do": "Book accommodation early for July and August, and expect wedding season",
+          "dont": "Don't schedule a crucial round of meetings in the second half of August"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Kosovo is small, walkable and cash-friendly, with one genuinely important logistical trap involving its border with Serbia. Get that right and everything else is easy.",
+      "rules": [
+        {
+          "title": "Enter Serbia first, or leave another way",
+          "body": "Serbia does not treat the Kosovo crossings as international borders, so if you flew into Pristina or arrived from Albania, North Macedonia or Montenegro, you have no Serbian entry stamp and can be refused entry or accused of entering Serbia illegally when you try to cross north. Either enter Serbia first and travel down into Kosovo, or exit Kosovo via Albania, North Macedonia or Montenegro. Enforcement is inconsistent, which is exactly why it catches people out.",
+          "severity": "essential",
+          "do": "Route in through Serbia, or plan to leave via Albania or North Macedonia",
+          "dont": "Don't drive Pristina to Belgrade without a Serbian entry stamp in your passport"
+        },
+        {
+          "title": "Join the xhiro",
+          "body": "From around six in the evening, Pristina walks — Mother Teresa Boulevard fills with families, teenagers and pensioners strolling, greeting and being seen, and every town has its own version. It's the best free thing in the country and the easiest way to feel the place. Walk slowly, greet anyone you know, and don't cut through at speed like you're commuting.",
+          "severity": "good-to-know",
+          "do": "Walk the boulevard at dusk with an ice cream and no destination",
+          "dont": "Don't power-walk through the crowd; the point is the pace"
+        },
+        {
+          "title": "Euros, cash, and smoky cafés",
+          "body": "Kosovo uses the euro although it isn't in the eurozone, and while cards work in Pristina restaurants and hotels, small towns, taxis, markets and bus fares expect cash. Buses to Prizren and Peja are cheap, frequent and the normal way to travel. Indoor smoking is legally restricted but enforcement is patchy, so a busy café can still be thick with it.",
+          "severity": "good-to-know",
+          "do": "Carry small euro notes for buses, markets and taxis outside Pristina",
+          "dont": "Don't count on paying by card once you leave the capital"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Two things define the sensitivities here: the status of the country itself, and a war that ended within living memory for almost every adult you'll meet.",
+      "rules": [
+        {
+          "title": "Kosovo is not a province of Serbia",
+          "body": "Kosovo declared independence in 2008 and is recognised by most, though not all, states; to Kosovo Albanians, describing it as part of Serbia is a direct insult rather than a geopolitical position. Use Albanian place names in Albanian areas — Pristina, Peja, Gjakova, Ferizaj — and be aware that in Serb-majority Gračanica or north Mitrovica the Serbian names and the Serbian view apply instead.",
+          "severity": "essential",
+          "do": "Call it Kosovo, and match place names to whichever community you're with",
+          "dont": "Don't call Kosovo a Serbian province, or fly either flag in the other's area"
+        },
+        {
+          "title": "The war is family, not history",
+          "body": "The 1998-99 conflict displaced most of the population and killed thousands; over a thousand people are still listed as missing, roadside memorials and photographs of the dead are everywhere, and survivors of wartime sexual violence are only recently being publicly recognised. People often volunteer their own stories. Take memorials seriously, don't pose for cheerful photographs at them, and never push someone to relive what happened.",
+          "severity": "essential",
+          "do": "Visit memorials quietly and let people offer their story in their own time",
+          "dont": "Don't joke about the war, NATO or the missing, in any company"
+        },
+        {
+          "title": "Secular Islam, and the limits of it",
+          "body": "Most Kosovars are culturally Muslim and lightly observant — bars are full, Ramadan is kept by a minority, and the old Albanian line that the religion of Albanians is Albanianism still explains a lot. Same-sex sexual activity is legal, anti-discrimination protections exist on paper and Pristina has held Pride marches since 2017, but same-sex partnerships aren't recognised and social attitudes remain conservative outside a young urban circle.",
+          "severity": "important",
+          "do": "Take people's religious practice as you find it rather than assuming",
+          "dont": "Don't assume the legal protections translate into comfort in a small town"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "A Kosovar colleague asks 'A pimë një kafe?'. What is actually being proposed?",
+      "options": [
+        "A quick five-minute break before the real meeting",
+        "A polite way of ending the conversation for today",
+        "A couple of hours in a café — this is the relationship-building",
+        "An offer to buy you a drink because you look tired"
+      ],
+      "answer": 2,
+      "explain": "Coffee is the basic unit of Kosovar social and business life. One macchiato can easily fill two hours, and that time is the point of the meeting.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You flew into Pristina and now want to drive to Belgrade. What's the problem?",
+      "options": [
+        "You have no Serbian entry stamp, so Serbia may refuse you entry",
+        "The crossings are closed to foreign-registered rental cars",
+        "You need a transit visa issued in advance in Pristina",
+        "Nothing — the crossing is a normal EU-style border"
+      ],
+      "answer": 0,
+      "explain": "Serbia doesn't treat Kosovo crossings as international borders. Without a Serbian entry stamp you can be turned back, so enter via Serbia or leave via Albania or North Macedonia.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "Your Kosovar host has paid for dinner again. What's the right response?",
+      "options": [
+        "Insist on splitting it and put cash on the table",
+        "Transfer them your half discreetly the same evening",
+        "Argue until they let you pay for the wine at least",
+        "Accept warmly, thank them, and say the next one is on you"
+      ],
+      "answer": 3,
+      "explain": "Whoever invites, pays — splitting is not a local habit and pushing money at a host cuts against besa. Reciprocity happens next time, not tonight.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You ask an older man in a Gjakova village if the road is open. He shakes his head and says 'po'. What now?",
+      "options": [
+        "The road is closed — the gesture overrides the word",
+        "The road is open — 'po' means yes, and the headshake is the old Albanian yes",
+        "He hasn't understood the question and is being polite",
+        "He's telling you it depends on the weather"
+      ],
+      "answer": 1,
+      "explain": "Albanians traditionally reverse the head gestures, and you'll still meet it with older and rural people. Always trust the words 'po' and 'jo' over the head.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "It's a Saturday evening in Pristina and everyone is walking up and down the boulevard. What is this?",
+      "options": [
+        "A political demonstration; keep well clear of it",
+        "A weekly street market that closes the boulevard to traffic",
+        "The xhiro, the evening stroll — join it and walk slowly",
+        "A wedding procession heading for the main square"
+      ],
+      "answer": 2,
+      "explain": "The xhiro is Kosovo's nightly ritual of walking, greeting and being seen. It's the best free entertainment in the country and everyone takes part.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You're invited to a home in Prizren. What do you take?",
+      "options": [
+        "Sweets or good coffee, plus something small for the children",
+        "An expensive bottle of imported whisky",
+        "Nothing — bringing a gift implies your host can't provide",
+        "Cash in an envelope, as a contribution to the meal"
+      ],
+      "answer": 0,
+      "explain": "Small and thoughtful is right: coffee, chocolate, cake, odd-numbered flowers, something for the kids. An extravagant gift obliges an expensive return.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Which is the single most reliable way to insult a Kosovo Albanian?",
+      "options": [
+        "Preferring Albanian coffee to Turkish coffee",
+        "Saying you found Belgrade more attractive than Pristina",
+        "Turning down a second helping of flija at dinner",
+        "Referring to Kosovo as a province of Serbia"
+      ],
+      "answer": 3,
+      "explain": "Independence, declared in 2008, is the country's founding fact. Describing Kosovo as part of Serbia isn't heard as a political opinion but as a denial of the place itself.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "You've arrived at Visoki Dečani monastery and there's a checkpoint on the road. What do you do?",
+      "options": [
+        "Photograph the guards for your travel blog before going in",
+        "Hand over your passport, answer their questions and leave the camera down",
+        "Turn back — it means the monastery is closed to visitors today",
+        "Explain that you're a tourist and drive past the barrier"
+      ],
+      "answer": 1,
+      "explain": "Dečani has been under international protection for years. ID at the gate is routine, the monastery is genuinely worth it, and photographing the guard post is not welcome.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You need a run of decisions from Kosovar partners. Which fortnight do you avoid?",
+      "options": [
+        "The second half of August, when the diaspora is home for weddings",
+        "The first week of March, at the end of the financial year",
+        "Mid-October, during the university intake",
+        "The week after Orthodox Christmas in January"
+      ],
+      "answer": 0,
+      "explain": "Every summer the German, Swiss and Austrian diaspora drives home. July and August mean weddings, full restaurants and very few decisions getting made.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "You walk into a Pristina office for a meeting with six people. What's expected?",
+      "options": [
+        "A general 'hello everyone' from the doorway",
+        "A handshake with the most senior person only",
+        "Individual handshakes all round, often with a hand to your own chest",
+        "Two cheek kisses with everyone, regardless of how well you know them"
+      ],
+      "answer": 2,
+      "explain": "You greet everyone individually. The light touch of your right hand to your chest after the shake is the Albanian marker of sincerity — cheek kisses are for friends.",
+      "difficulty": 2,
+      "category": "greetings"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Përshëndetje",
+      "roman": "Përshëndetje",
+      "english": "Hello / greetings",
+      "context": "Neutral and safe anywhere; 'Tung' is the casual short form"
+    },
+    {
+      "native": "Faleminderit",
+      "roman": "Faleminderit",
+      "english": "Thank you",
+      "context": "'Faleminderit shumë' when someone has gone out of their way"
+    },
+    {
+      "native": "Ju lutem",
+      "roman": "Ju lutem",
+      "english": "Please / you're welcome",
+      "context": "Works both as please and as the reply to a thank you"
+    },
+    {
+      "native": "Më falni",
+      "roman": "Më falni",
+      "english": "Excuse me / I'm sorry",
+      "context": "To squeeze past, interrupt politely, or apologise"
+    },
+    {
+      "native": "Mirupafshim",
+      "roman": "Mirupafshim",
+      "english": "Goodbye",
+      "context": "The proper parting; friends just say 'Tung' again"
+    },
+    {
+      "native": "Gëzuar!",
+      "roman": "Gëzuar!",
+      "english": "Cheers!",
+      "context": "For every raki toast; make eye contact as glasses meet"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Say yes to the coffee — refusing it refuses the person",
+    "Enter Serbia first, or leave Kosovo via Albania or North Macedonia",
+    "Shoes off at the door; slippers will appear within seconds",
+    "Never describe Kosovo as a province of Serbia",
+    "Carry euro cash outside Pristina — cards stop working fast",
+    "Expect busy cafés to be smoky despite the indoor rules"
+  ],
+  "taboos": [
+    {
+      "title": "Calling Kosovo part of Serbia",
+      "why": "Independence is the country's founding fact for the Albanian majority, and denying it is heard as denying the place and the people, not as a debating point."
+    },
+    {
+      "title": "Joking about the war or the missing",
+      "why": "Over a thousand people are still unaccounted for from 1998-99, and almost every family lost someone; humour about it lands as contempt and ends the friendship."
+    },
+    {
+      "title": "Photographing KFOR troops or checkpoints",
+      "why": "Peacekeeper bases, the Dečani checkpoint and the sensitive area around the Ibar bridge in Mitrovica are not photo subjects, and you may have your phone inspected."
+    },
+    {
+      "title": "Refusing everything a host offers",
+      "why": "Under the old code of besa, feeding a guest is a matter of household honour, so turning down all the food and drink reads as rejecting the family itself."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Right hand touched to your own chest",
+      "meaning": "Sincerity and respect, usually added just after a handshake or when thanking someone. Copy it and you'll be read as someone who gets it.",
+      "warning": false
+    },
+    {
+      "gesture": "A shake of the head",
+      "meaning": "Among older and rural Albanians this can mean yes, with a small upward tilt of the chin for no. Trust 'po' and 'jo' over whatever the head is doing.",
+      "warning": false
+    },
+    {
+      "gesture": "The double-headed eagle — interlocked thumbs, fingers spread",
+      "meaning": "The Albanian eagle, celebratory among Albanians but read as nationalist provocation in Serb areas and at football matches. Not a gesture for a visitor to try out.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Pristina has a Bill Clinton Boulevard with a three-metre statue of him waving, and for years a women's clothing boutique called Hillary stood a few doors down.",
+    "Kosovo has one of the youngest populations in Europe, with a median age hovering around thirty, which is why the capital feels like a permanent student town.",
+    "Rita Ora was born in Pristina and Dua Lipa's family is Kosovar — her father runs Sunny Hill, the festival that takes over the city every summer.",
+    "The NEWBORN monument, unveiled the day independence was declared in 2008, gets repainted in a new design every year on the anniversary."
+  ],
+  "tipping": {
+    "summary": "Round up almost everywhere; 10% for a proper sit-down meal, and nobody will chase you for it",
+    "restaurant": "10% for a full meal; round up for a snack",
+    "taxi": "Round up to the next euro",
+    "hotel": "1-2 euro a bag; not expected in guesthouses",
+    "cafeBar": "Leave the coins from your macchiato"
+  },
+  "bestPhrase": "A pimë një kafe? (Shall we have a coffee?) — the sentence that starts almost every friendship in Kosovo"
+}

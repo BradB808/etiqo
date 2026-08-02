@@ -1,0 +1,688 @@
+{
+  "id": "nz",
+  "tagline": "Yeah, nah — modest by default, outdoors by instinct",
+  "overview": "New Zealand is informal, egalitarian and allergic to self-importance — the prime minister queues for coffee and nobody makes a fuss about it. It is also a bicultural country built on Te Tiriti o Waitangi, so te reo Māori greetings and tikanga (Māori protocol) are part of ordinary public life, not a folkloric add-on. Beneath the easy 'she'll be right' surface sits real seriousness about two things: respecting the land and not acting like you're better than anyone.",
+  "cultureProfile": {
+    "formality": 2,
+    "punctuality": 4,
+    "directness": 3,
+    "personalSpace": 3,
+    "hierarchy": 2,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "Kia ora",
+    "roman": "Kia ora",
+    "english": "Hello / be well",
+    "note": "Said with a nod or a relaxed handshake — it's used by everyone, Māori and Pākehā alike, and doubles as an informal thank you."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "New Zealanders greet casually and use first names immediately, but te reo Māori greetings carry real weight and are used daily by people of every background. Getting the vowels roughly right matters more than knowing many words.",
+      "rules": [
+        {
+          "title": "Kia ora works nearly everywhere",
+          "body": "Kia ora is hello, thanks, cheers and take care all at once, and it is used by everyone from bus drivers to bank staff. 'Tēnā koe' is the more formal version to one person; 'tēnā koutou' addresses three or more.",
+          "severity": "important",
+          "do": "Say 'kia ora' back when a shopkeeper or driver greets you with it",
+          "dont": "Don't treat te reo greetings as something only Māori are entitled to use"
+        },
+        {
+          "title": "Pronounce Māori place names properly",
+          "body": "Māori vowels are consistent: a as in 'car', e as in 'egg', i as in 'week', o as in 'or', u as in 'moo', and 'wh' is usually an f sound — so Whakatāne is 'fah-kah-TAH-neh'. Trying and fumbling is welcomed; not bothering is what gets noticed.",
+          "severity": "important",
+          "do": "Ask a local how to say a place name and repeat it back",
+          "dont": "Don't anglicise Taupō or Whanganui because it's easier"
+        },
+        {
+          "title": "A hongi is offered, not taken",
+          "body": "The hongi presses noses and foreheads together once, sharing the breath of life — it is a formal greeting used at pōwhiri and significant occasions, not a casual hello. Wait to be offered it, then lean in gently and hold briefly.",
+          "severity": "important",
+          "do": "Follow their lead: nose and forehead touch once, eyes lowered",
+          "dont": "Don't initiate a hongi with someone you've just met casually"
+        },
+        {
+          "title": "'How's it going' isn't a question",
+          "body": "'How are you, mate?' or 'how's it going?' is a greeting, and the expected answer is 'good thanks, you?' — an honest medical update will land oddly. First names start immediately, including with your boss, your doctor and the mayor.",
+          "severity": "good-to-know",
+          "do": "Answer 'good thanks, you?' and use first names from the outset",
+          "dont": "Don't call a New Zealander Mr or Mrs after the first thirty seconds"
+        },
+        {
+          "title": "Don't call New Zealanders Australian",
+          "body": "The two countries are close, competitive and genuinely distinct, and mistaking one for the other — or telling a Kiwi their accent sounds Australian — is the reliable way to sour a first conversation. The fish-and-chups joke is also about forty years old.",
+          "severity": "good-to-know",
+          "do": "Ask about the difference — Kiwis will happily explain at length",
+          "dont": "Don't assume New Zealand is a smaller version of Australia"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Eating in New Zealand is casual, early-ish and often outdoors around a barbecue. Coffee is taken extremely seriously, alcohol is shared by rounds, and 'bring a plate' does not mean what you think it means.",
+      "rules": [
+        {
+          "title": "'Bring a plate' means bring food",
+          "body": "If you're invited somewhere and told to bring a plate, you are being asked to bring a dish of food to share — not crockery. A supermarket platter, a salad or a bag of chips and dip all qualify; arriving with an empty plate is the classic newcomer story.",
+          "severity": "important",
+          "do": "Turn up with a shareable dish or platter when asked for a plate",
+          "dont": "Don't arrive holding a literal empty plate"
+        },
+        {
+          "title": "Learn the shout",
+          "body": "In a pub, one person buys drinks for the whole group — that's their shout — and the round rotates. Skipping your turn is remembered far longer than anything you said that evening, so buy early if you plan to leave early.",
+          "severity": "important",
+          "do": "Say 'my shout' and get the round in before you head off",
+          "dont": "Don't accept three rounds and quietly leave before yours"
+        },
+        {
+          "title": "Know your flat white",
+          "body": "New Zealand has a serious café culture and a plausible claim to inventing the flat white — ordering one is the local default, and a 'long black' is espresso poured over hot water. Cafés are the standard venue for informal meetings, and brunch runs long on weekends.",
+          "severity": "good-to-know",
+          "do": "Order a flat white and expect genuinely excellent coffee",
+          "dont": "Don't ask for a filter drip coffee and expect it to exist"
+        },
+        {
+          "title": "BYO is a real category",
+          "body": "Many restaurants are 'BYO', meaning you bring your own wine and pay a small corkage fee per bottle. Licensed places sell alcohol normally; a 'BYO wine only' sign means exactly that, so leave the beer at home.",
+          "severity": "good-to-know",
+          "do": "Check for a BYO sign and bring wine plus a few dollars corkage",
+          "dont": "Don't crack open your own drinks at a fully licensed restaurant"
+        },
+        {
+          "title": "Hāngī is cooked, not staged",
+          "body": "A hāngī is food steamed for hours in an earth oven with hot stones — if you're offered one at a marae or a family gathering, that is a serious act of hospitality and hours of someone's labour. Wait to be seated and served rather than helping yourself.",
+          "severity": "important",
+          "do": "Wait for the karakia (blessing) before anyone starts eating",
+          "dont": "Don't start eating at a marae meal before the blessing is said"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Hospitality in New Zealand is relaxed and contributory — you bring something, you help clear up, you don't stand on ceremony. On a marae, a different and much more structured set of rules applies.",
+      "rules": [
+        {
+          "title": "Shoes off at the door",
+          "body": "Most New Zealand homes are shoe-free, and it is near-universal in Māori and Pasifika households. Look for the pile of jandals by the door and add yours — it also spares your host from mud, sand and the state of the driveway.",
+          "severity": "important",
+          "do": "Take your shoes off at the door without waiting to be asked",
+          "dont": "Don't walk into a Kiwi home in muddy tramping boots"
+        },
+        {
+          "title": "Bring beer, wine or a salad",
+          "body": "The standard house-guest offering is a six-pack, a bottle of wine or a dish for the table — and if it's a barbecue, bring your own meat as well unless told otherwise. Fancy wrapped gifts feel over-formal for a casual invitation.",
+          "severity": "important",
+          "do": "Ask 'what can I bring?' and take the answer literally",
+          "dont": "Don't turn up to a barbecue empty-handed expecting to be catered for"
+        },
+        {
+          "title": "Wait for the karanga on a marae",
+          "body": "You never walk onto a marae uninvited. A pōwhiri begins with the karanga, a call from the host women answered by your group's women, and visitors move forward only once called — take your cue from your host or kaikaranga at every step.",
+          "severity": "essential",
+          "do": "Stay with your group and move only when you're called on",
+          "dont": "Don't wander onto a marae or into a wharenui to look around"
+        },
+        {
+          "title": "Bring a koha",
+          "body": "A koha is a gift or contribution given to hosts, commonly cash in an envelope handed over after the speeches at a marae, or contributed for a community event. There's rarely a fixed amount — ask your host or the group organiser what's appropriate.",
+          "severity": "important",
+          "do": "Ask what koha is expected and hand it over discreetly at the right moment",
+          "dont": "Don't announce the amount you're giving or hand it over publicly"
+        },
+        {
+          "title": "Muck in without being asked",
+          "body": "Kiwi hospitality is not waited-on — you carry plates to the kitchen, you offer to dry, you help fold the trestle table. Sitting still while the host works is read as thinking yourself above the job.",
+          "severity": "good-to-know",
+          "do": "Get up and start clearing plates before anyone suggests it",
+          "dont": "Don't sit through the cleanup being served"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "New Zealanders undersell everything. Enthusiasm is expressed in flat, understated terms, criticism is wrapped in humour, and the single most useful thing you can learn is that 'yeah, nah' means no.",
+      "rules": [
+        {
+          "title": "Decode 'yeah, nah' and 'nah, yeah'",
+          "body": "'Yeah, nah' acknowledges what you said and then declines it — a soft no. 'Nah, yeah' is the reverse, a soft yes. The word that comes second is the one that carries the meaning.",
+          "severity": "important",
+          "do": "Listen for the second word — that's the actual answer",
+          "dont": "Don't hear 'yeah, nah' as agreement and proceed accordingly"
+        },
+        {
+          "title": "Don't be a tall poppy",
+          "body": "Talking up your salary, title or achievements is 'skiting' and gets you cut down fast. The Kiwi way to be impressive is to mention the thing once, briefly, and then move the conversation onto someone else.",
+          "severity": "important",
+          "do": "Understate your accomplishments and ask about theirs",
+          "dont": "Don't open a conversation with your job title and how well it pays"
+        },
+        {
+          "title": "Take the piss, and take it back",
+          "body": "Gentle mockery is how New Zealanders show affection, and being teased means you have been accepted. The correct response is a dry return volley, not offence — and never a defensive lecture.",
+          "severity": "good-to-know",
+          "do": "Give as good as you get with a straight face",
+          "dont": "Don't get visibly offended by being ribbed — it's a compliment"
+        },
+        {
+          "title": "'She'll be right' hides real planning",
+          "body": "The relaxed fatalism is genuine socially but disappears around safety and the outdoors, where Kiwis are thorough and expect you to be too. Sounding blasé about a river crossing or a weather forecast is where the casualness stops.",
+          "severity": "important",
+          "do": "Match their seriousness about weather, tides and track conditions",
+          "dont": "Don't wave off outdoor safety advice as over-caution"
+        },
+        {
+          "title": "Learn the local vocabulary",
+          "body": "Togs are swimwear, jandals are flip-flops, a chilly bin is a cool box, a dairy is the corner shop, tramping is hiking, a bach is a holiday house (a crib if you're south of about Timaru), and 'sweet as' means fine. 'Chur' is thanks.",
+          "severity": "good-to-know",
+          "do": "Ask what a word means — Kiwis enjoy explaining their own slang",
+          "dont": "Don't nod along when someone tells you to bring your togs"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "New Zealand dress is famously relaxed — barefoot in the supermarket is a real and unremarkable sight. The one thing to take seriously is sun protection, because the UV here is genuinely extreme.",
+      "rules": [
+        {
+          "title": "Sun protection is not optional",
+          "body": "New Zealand has some of the highest UV levels on earth and among the world's highest melanoma rates — summer UV can burn exposed skin in under fifteen minutes. Locals live by 'slip, slop, slap and wrap': shirt, sunscreen, hat, sunglasses.",
+          "severity": "essential",
+          "do": "Wear a hat and SPF50 even on overcast days between October and March",
+          "dont": "Don't judge burn risk by how warm it feels — the wind hides it"
+        },
+        {
+          "title": "Barefoot is genuinely normal",
+          "body": "New Zealanders go barefoot into supermarkets, dairies and petrol stations without a second glance, and jandals are legitimate summer footwear almost anywhere casual. Nobody is going to stop you — or copy you if you'd rather not.",
+          "severity": "good-to-know",
+          "do": "Relax about footwear in casual settings — nobody's judging",
+          "dont": "Don't expect the same tolerance in a restaurant or an office"
+        },
+        {
+          "title": "Business dress is smart but low-key",
+          "body": "Wellington and Auckland offices run on smart trousers and a shirt, with jackets for client meetings and law, banking and government being the dressiest sectors. Overdressing draws more comment than dressing down.",
+          "severity": "important",
+          "do": "Aim for smart-casual and add a jacket only if the sector demands it",
+          "dont": "Don't wear a formal suit to a Kiwi tech or creative meeting"
+        },
+        {
+          "title": "Pack four seasons for one day",
+          "body": "The weather changes hourly, especially in Wellington and the South Island, and coastal wind can knock ten degrees off a sunny day. Layers plus a genuine waterproof shell are what locals carry year-round.",
+          "severity": "important",
+          "do": "Carry a waterproof layer even on a clear summer morning",
+          "dont": "Don't set off for a day walk in a cotton hoodie and no shell"
+        },
+        {
+          "title": "Cover up on a marae visit",
+          "body": "For a pōwhiri, dress as you would for a funeral or a formal occasion — tidy, covered shoulders and knees, and dark or subdued colours are the safe read. Shoes come off before you enter the wharenui.",
+          "severity": "important",
+          "do": "Wear tidy, modest clothing and easily removable shoes to a marae",
+          "dont": "Don't turn up to a pōwhiri in shorts, a singlet and jandals"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "New Zealand business is flat, informal and relationship-driven, with a small-country twist: everyone knows everyone, so your reputation arrives before you do. Titles are barely used and hard-sell tactics land badly.",
+      "rules": [
+        {
+          "title": "Be on time, then be relaxed",
+          "body": "Meetings start on schedule and running fifteen minutes late without a text is genuinely rude, but once you're in the room the register is casual — first names, jokes, coffee. Punctuality is the formality; nothing else is.",
+          "severity": "important",
+          "do": "Arrive on the dot and text if you're running even ten minutes behind",
+          "dont": "Don't mistake the casual tone for a casual attitude to the clock"
+        },
+        {
+          "title": "Small country, long memory",
+          "body": "With around five million people, professional networks overlap constantly and reputations travel fast — the person you brush off today knows your next client. Kiwis do business with people they trust, and trust is built slowly and destroyed instantly.",
+          "severity": "important",
+          "do": "Treat every interaction as if the room is connected — it is",
+          "dont": "Don't burn a small supplier and assume nobody will hear about it"
+        },
+        {
+          "title": "Skip the hard sell",
+          "body": "Aggressive negotiation, inflated claims and pressure tactics read as untrustworthy rather than impressive. Understate what you can deliver, then deliver it — over-promising is the fastest route to being quietly dropped.",
+          "severity": "important",
+          "do": "Make modest, specific claims and then exceed them",
+          "dont": "Don't use high-pressure closing tactics in a Kiwi negotiation"
+        },
+        {
+          "title": "Expect te reo in the workplace",
+          "body": "Meetings often open with a mihi or karakia, emails sign off with 'ngā mihi', and organisations use te reo names — this is normal corporate and government practice, not tokenism. Learning to say your own greeting is genuinely appreciated.",
+          "severity": "good-to-know",
+          "do": "Sign off emails with 'Ngā mihi' once you're comfortable with it",
+          "dont": "Don't treat a workplace karakia as an optional bit you can skip"
+        },
+        {
+          "title": "Summer stops in January",
+          "body": "New Zealand effectively closes from just before Christmas until mid-late January — offices run skeleton staff and decisions wait. Trying to launch anything in the first three weeks of January is a well-known way to be ignored.",
+          "severity": "important",
+          "do": "Plan launches and negotiations for February onward",
+          "dont": "Don't schedule an important pitch for early January"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Public life is orderly, quiet and outdoors-focused. The two things that catch visitors out are the driving — narrow, winding and on the left — and the biosecurity rules, which are enforced with instant fines at the border.",
+      "rules": [
+        {
+          "title": "Declare everything at the border",
+          "body": "New Zealand's biosecurity regime is among the world's strictest and failing to declare food, plant material or outdoor gear carries an instant NZ$400 fine, with higher penalties proposed for high-risk items. Declaring costs nothing even if the item is confiscated.",
+          "severity": "essential",
+          "do": "Tick yes on the declaration and show your hiking boots and tent",
+          "dont": "Don't leave an apple or a sandwich in your daypack on arrival"
+        },
+        {
+          "title": "Don't tip — really",
+          "body": "There is no tipping culture in New Zealand: staff are paid a legal minimum wage and service is not tip-dependent. Some tourist restaurants now offer a tip line on the card machine, but locals rarely use it and nobody will chase you.",
+          "severity": "important",
+          "do": "Round up or leave nothing at all — both are completely normal",
+          "dont": "Don't tip 20% out of habit and assume it's expected"
+        },
+        {
+          "title": "Drive left, and halve your speed guess",
+          "body": "Roads are narrow, winding and often single-lane, and Google's estimated times are optimistic on rural routes — a 200 km trip can take four hours. One-lane bridges are common: the smaller arrow on the sign means you give way.",
+          "severity": "essential",
+          "do": "Pull into the marked slow-vehicle bays when cars stack up behind you",
+          "dont": "Don't stop on the road for a photo — use a signposted pull-off"
+        },
+        {
+          "title": "Freedom camping has real rules",
+          "body": "Sleeping in a vehicle outside a campground is legal only in permitted areas and, in most districts, only in a certified self-contained vehicle with a fixed toilet. Councils issue instant fines of several hundred dollars, and the enforcement is not theoretical.",
+          "severity": "essential",
+          "do": "Check the local council rules and use the CamperMate or Rankers apps",
+          "dont": "Don't park up for the night in a non-self-contained van at a beach"
+        },
+        {
+          "title": "Clean your boots, stay on the track",
+          "body": "Kauri dieback disease has closed forest tracks across Northland and Auckland, and boot-cleaning stations at trailheads are compulsory, not decorative. Stay on boardwalks in kauri forest and scrub soil off your gear between regions.",
+          "severity": "important",
+          "do": "Scrub and spray at every cleaning station, in and out",
+          "dont": "Don't step off the boardwalk near kauri roots for a better photo"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "New Zealand is highly secular and socially liberal, and its most serious cultural rules come from tikanga Māori — particularly the concept of tapu, which governs sacred places, food and the human head.",
+      "rules": [
+        {
+          "title": "Heads are tapu — don't touch them",
+          "body": "In tikanga Māori the head is the most sacred part of the body, so touching or patting someone's head, including a child's, is a genuine breach. The same logic keeps hats off dining tables and stops people sitting on tables or pillows.",
+          "severity": "essential",
+          "do": "Keep hats and bags off tables and benches used for food",
+          "dont": "Don't ruffle a child's hair or sit on a table"
+        },
+        {
+          "title": "Some summits are sacred",
+          "body": "Several mountains are ancestors rather than scenery. Climbing the summit cone of Mount Ngauruhoe on the Tongariro Crossing is asked against by local iwi, and standing on the very top of Taranaki Maunga or Aoraki is discouraged for the same reason.",
+          "severity": "important",
+          "do": "Check the DOC page for iwi requests before climbing a peak",
+          "dont": "Don't detour up Ngauruhoe for the Mount Doom photo"
+        },
+        {
+          "title": "The haka is not a party trick",
+          "body": "Haka are performed at funerals, graduations, welcomes and matches, and each has a specific whakapapa and purpose. Watch respectfully and stay quiet; performing an imitation for a laugh reads as mockery, not enthusiasm.",
+          "severity": "important",
+          "do": "Stand still and watch a haka through to its end",
+          "dont": "Don't film a haka at a tangi or attempt your own version"
+        },
+        {
+          "title": "Te Tiriti is live politics",
+          "body": "The 1840 Treaty of Waitangi, its Māori and English versions, and the settlement process are debated intensely and split opinion across the country. Ask questions and expect passionate, informed answers; showing up with a fixed verdict does not go well.",
+          "severity": "important",
+          "do": "Visit Waitangi or Te Papa and ask New Zealanders what they think",
+          "dont": "Don't declare a position on Treaty settlements at a first meeting"
+        },
+        {
+          "title": "Cannabis is still illegal",
+          "body": "The 2020 referendum narrowly rejected legalising recreational cannabis, so possession and supply remain criminal offences even though enforcement for small amounts is often low-key. Medicinal cannabis is legal by prescription only.",
+          "severity": "essential",
+          "do": "Keep any prescribed medicinal cannabis documented and declared",
+          "dont": "Don't assume New Zealand's liberal reputation extends to weed"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "A Kiwi friend invites you to a barbecue and says 'just bring a plate'. What do you take?",
+      "options": [
+        "A plate from your kitchen cupboard",
+        "A dish of food to share with everyone",
+        "Nothing — it's a figure of speech for 'come as you are'",
+        "A bottle of wine and nothing else"
+      ],
+      "answer": 1,
+      "explain": "'Bring a plate' means bring a shared dish — a salad, a platter, chips and dip. Arriving with an empty plate is the great New Zealand newcomer story and it happens constantly.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You land in Auckland with an apple left over from the flight in your bag. What happens if you don't declare it?",
+      "options": [
+        "A verbal warning at the biosecurity desk",
+        "Nothing — fruit from a plane is exempt",
+        "It's confiscated and you're sent through",
+        "An instant NZ$400 fine"
+      ],
+      "answer": 3,
+      "explain": "Undeclared risk goods carry an instant NZ$400 fine, and higher penalties have been proposed for high-risk items. Declaring is always free, even when the item is then confiscated.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You ask a colleague if they can take on an extra project. They reply 'yeah, nah'. What did they say?",
+      "options": [
+        "No, softened",
+        "Yes, enthusiastically",
+        "They need more information",
+        "They're offended by the request"
+      ],
+      "answer": 0,
+      "explain": "In 'yeah, nah' the first word acknowledges you and the second carries the meaning — so it's a soft no. 'Nah, yeah' works the same way in reverse and means yes.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You finish a great dinner in Queenstown. The bill is $90 and the card machine offers a tip option. What do locals do?",
+      "options": [
+        "Add 20%, as in North America",
+        "Add exactly 12.5%",
+        "Skip it, or round up at most",
+        "Leave cash on the table instead"
+      ],
+      "answer": 2,
+      "explain": "New Zealand has no tipping culture — staff are paid a legal minimum wage and nobody expects a percentage. Tip lines appear in tourist areas but locals rarely use them.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You're invited onto a marae for a pōwhiri. When do you walk forward onto the grounds?",
+      "options": [
+        "As soon as you arrive at the gate",
+        "Only after the karanga calls your group on",
+        "When you see the hosts sit down",
+        "Once you've paid your koha"
+      ],
+      "answer": 1,
+      "explain": "The pōwhiri opens with the karanga, a call from the host women answered by yours, and visitors move only when called. Walking on uninvited is a serious breach of tikanga.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You're at a Kiwi family's house and a friend's toddler does something adorable. What do you not do?",
+      "options": [
+        "Compliment the child to the parents",
+        "Get down to their level to talk to them",
+        "Offer them a piece of your food",
+        "Pat them on the head"
+      ],
+      "answer": 3,
+      "explain": "In tikanga Māori the head is tapu — the most sacred part of the body — and touching anyone's head, including a child's, is a real breach. The same logic keeps hats and bags off dining tables.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "You're four beers into a pub evening with five Kiwis and you need to leave soon. What should you have done?",
+      "options": [
+        "Paid for your own drinks all night to keep it simple",
+        "Offered cash to the person who bought the last round",
+        "Bought your shout early, before you planned to leave",
+        "Nothing — rounds are informal and nobody counts"
+      ],
+      "answer": 2,
+      "explain": "The shout rotates through the group and everyone tracks it, even if nobody says so. Getting your round in before you go is the fix — leaving on someone else's shout is remembered.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "A New Zealander greets you with 'Kia ora'. As a visitor, what's the right response?",
+      "options": [
+        "'Kia ora' back",
+        "'Hello' — te reo is only for Māori speakers",
+        "A hongi",
+        "'G'day mate'"
+      ],
+      "answer": 0,
+      "explain": "Kia ora is used across New Zealand society and visitors returning it is welcomed, not appropriative. A hongi is a formal greeting for pōwhiri and significant occasions, not a shop counter.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You need to ask directions to Whakatāne. How do you say it?",
+      "options": [
+        "'Wack-a-tane', roughly as it's spelled",
+        "'Fah-kah-TAH-neh' — wh is an f sound",
+        "'Wah-kah-tah-nay', with a hard w",
+        "Just point at it on the map to be safe"
+      ],
+      "answer": 1,
+      "explain": "Māori vowels are consistent and 'wh' is usually pronounced as f. Having a genuine go is warmly received; not bothering with a place name is what people notice.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "You're walking the Tongariro Alpine Crossing and see a side route up Mount Ngauruhoe. What's the deal?",
+      "options": [
+        "It's a paid permit route through DOC",
+        "It's closed for volcanic activity only",
+        "It's the highlight of the walk — go for it",
+        "Local iwi ask people not to climb it — the summit is sacred"
+      ],
+      "answer": 3,
+      "explain": "Several New Zealand mountains are ancestors rather than scenery, and iwi ask visitors not to summit Ngauruhoe. The same request applies to standing on the very top of Taranaki Maunga and Aoraki.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "At a Wellington networking event, how should you describe your career?",
+      "options": [
+        "Lead with your title, company and headline numbers",
+        "Mention it briefly and turn the question back to them",
+        "Wait until someone asks three times",
+        "Compare your role to a more impressive one you turned down"
+      ],
+      "answer": 1,
+      "explain": "Tall poppy syndrome is real: skiting gets you cut down, while understatement reads as confidence. Say the thing once, lightly, then get curious about the other person.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "It's a cool, cloudy December day in Christchurch and you're spending it outside. What do you need?",
+      "options": [
+        "Nothing special — it's not hot enough to burn",
+        "Sunscreen only if the sun comes out",
+        "A hat and SPF50 regardless of the cloud",
+        "A long-sleeved shirt is enough on its own"
+      ],
+      "answer": 2,
+      "explain": "New Zealand's UV is among the world's highest and summer sun can burn exposed skin in under fifteen minutes, cloud or not. 'Slip, slop, slap and wrap' is a national reflex for good reason.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your Kiwi business contact sends an email signed 'Ngā mihi'. What is it?",
+      "options": [
+        "A te reo sign-off meaning regards or thanks",
+        "The name of their company",
+        "A request for a follow-up meeting",
+        "An automatic signature they didn't choose"
+      ],
+      "answer": 0,
+      "explain": "Te reo is normal in New Zealand workplace communication — 'ngā mihi' closes emails the way 'best regards' does elsewhere, and meetings often open with a mihi or karakia.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You're told to bring a koha to a marae event. What is it and how do you hand it over?",
+      "options": [
+        "A gift of food, presented to the hosts on arrival",
+        "A written speech, read out during the pōwhiri",
+        "A contribution, usually cash, given discreetly after the speeches",
+        "An entry fee paid at the gate before you're called on"
+      ],
+      "answer": 2,
+      "explain": "Koha is a contribution to the hosts, commonly cash in an envelope handed over quietly once the formalities are done. Ask your host what's appropriate — amounts are rarely fixed and never announced.",
+      "difficulty": 3,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You want to pitch a major partnership to a New Zealand company. When do you schedule it?",
+      "options": [
+        "Early January, while everyone's fresh from the break",
+        "February onward, once the summer shutdown ends",
+        "Christmas week, when diaries are empty",
+        "It makes no difference — business runs year-round"
+      ],
+      "answer": 1,
+      "explain": "New Zealand effectively shuts from just before Christmas to mid-late January — it's the southern summer holiday. Anything important launched in early January simply gets missed.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "You're heading to a pōwhiri at a marae. What do you wear?",
+      "options": [
+        "Whatever's comfortable — New Zealand is casual",
+        "Traditional Māori dress, to show respect",
+        "Tidy, modest clothing and shoes you can slip off",
+        "Business formal, including a tie"
+      ],
+      "answer": 2,
+      "explain": "Dress as you would for a formal occasion — covered shoulders and knees, subdued colours — and shoes come off before you enter the wharenui. Wearing Māori dress as a visitor isn't expected.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Kia ora",
+      "roman": "KEE-ah OR-ah",
+      "english": "Hello / be well / thanks",
+      "context": "The universal greeting — works in a shop, an email, anywhere"
+    },
+    {
+      "native": "Tēnā koe",
+      "roman": "TEH-nah kweh",
+      "english": "Hello (formal, to one person)",
+      "context": "Formal greeting; 'tēnā koutou' for three or more people"
+    },
+    {
+      "native": "Kia ora / Ngā mihi",
+      "roman": "KEE-ah OR-ah / NGAH MEE-hee",
+      "english": "Thank you / thanks and regards",
+      "context": "Ngā mihi is the standard warm sign-off on a Kiwi email"
+    },
+    {
+      "native": "Koa",
+      "roman": "KOH-ah",
+      "english": "Please",
+      "context": "Softens a request; most Kiwis simply say 'please' in English"
+    },
+    {
+      "native": "Aroha mai",
+      "roman": "ah-ROH-hah MY",
+      "english": "Sorry / excuse me",
+      "context": "Apologising or asking forgiveness for a small slip"
+    },
+    {
+      "native": "Haere rā",
+      "roman": "HIGH-reh RAH",
+      "english": "Goodbye (to someone leaving)",
+      "context": "Said by the person staying; 'e noho rā' if you're the one going"
+    },
+    {
+      "native": "Ka kite anō",
+      "roman": "kah KEE-teh ah-NAW",
+      "english": "See you again",
+      "context": "The casual sign-off — often shortened to just 'ka kite'"
+    },
+    {
+      "native": "Sweet as",
+      "roman": "Sweet as",
+      "english": "Great / no worries / that's fine",
+      "context": "The all-purpose Kiwi yes — no second half to the phrase"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Declare all food and outdoor gear at the border — NZ$400 instant fine",
+    "Take your shoes off at the door of any home",
+    "Don't tip — round up at most, and never feel obliged",
+    "Buy your round: leaving before your shout is remembered",
+    "Sunscreen and a hat from October to March, cloud or no cloud",
+    "'Bring a plate' means bring food to share, not crockery",
+    "Never touch anyone's head, and keep hats off dining tables",
+    "Wait to be called on before setting foot on a marae"
+  ],
+  "taboos": [
+    {
+      "title": "Touching someone's head",
+      "why": "The head is tapu in tikanga Māori — the most sacred part of a person — so patting hair, including a child's, is a genuine breach rather than a fussy rule. The same principle keeps hats and bags off tables used for food."
+    },
+    {
+      "title": "Sitting on a table or a pillow",
+      "why": "Anything that touches food or heads is kept separate from where you sit, so perching on a table or bench is quietly shocking to many New Zealanders. In a marae or a Māori home it is unmistakably rude."
+    },
+    {
+      "title": "Performing a haka for fun",
+      "why": "Haka carry specific whakapapa and are performed at funerals, welcomes and graduations. An imitation for a laugh reads as mockery of something people perform at their parents' funerals."
+    },
+    {
+      "title": "Calling a New Zealander Australian",
+      "why": "It erases a distinct national identity, and it's the one reliable way to cool a warm conversation. The accent comment lands the same way."
+    },
+    {
+      "title": "Skiting about money or status",
+      "why": "Tall poppy syndrome is genuinely operative — flaunting income, title or connections gets you quietly written off. Understatement is the local marker of confidence."
+    },
+    {
+      "title": "Ignoring boot-cleaning stations",
+      "why": "Kauri dieback is killing an ancient endemic tree and is spread by soil on footwear, which is why stations at trailheads are compulsory. Skipping them is treated as vandalism, not laziness."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Hongi — pressing noses and foreheads",
+      "meaning": "A formal greeting sharing the breath of life; wait to be offered it",
+      "warning": false
+    },
+    {
+      "gesture": "Eyebrow flash — a quick upward flick",
+      "meaning": "'Hey' or 'yes' — a standard silent Kiwi acknowledgement across a room",
+      "warning": false
+    },
+    {
+      "gesture": "Two fingers up, back of hand outward",
+      "meaning": "Strongly offensive here, as in Britain — the palm-out V is peace",
+      "warning": true
+    },
+    {
+      "gesture": "Patting someone on the head",
+      "meaning": "Breaches tapu — the head is sacred, even affectionately with children",
+      "warning": true
+    },
+    {
+      "gesture": "Sticking out the tongue in a haka (whetero)",
+      "meaning": "A performer's challenge with real meaning — never imitate it casually",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "New Zealand had no land mammals other than bats before humans arrived, which is why the birds went flightless and why biosecurity is treated as a national security issue.",
+    "There are roughly five sheep for every person, down from a peak of over twenty to one in the early 1980s.",
+    "Matariki, the Māori new year marked by the rising of the Pleiades, became a public holiday in 2022 — the country's first holiday rooted in te ao Māori.",
+    "New Zealand was the first self-governing country in the world to give women the vote, in 1893.",
+    "The official name of a hill in Hawke's Bay runs to 85 letters — Taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitanatahu.",
+    "Wellington is the world's windiest major city by average wind speed, and locals treat a knocked-over café A-board as ordinary weather."
+  ],
+  "tipping": {
+    "summary": "New Zealand has no tipping culture — staff are paid properly and nothing is expected",
+    "restaurant": "Nothing expected; round up only if the service was great",
+    "taxi": "No tip — round up to the nearest dollar if you like",
+    "hotel": "Not expected at all, including for porters or housekeeping",
+    "cafeBar": "No tip; tip jars exist but locals mostly walk past them"
+  },
+  "bestPhrase": "Kia ora (KEE-ah OR-ah) — 'hello, be well, thanks': one phrase that opens and closes almost any interaction in New Zealand"
+}

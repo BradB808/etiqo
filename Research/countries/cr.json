@@ -1,0 +1,464 @@
+{
+  "id": "cr",
+  "tagline": "Pura vida — the calm is the culture, not the slogan",
+  "overview": "Costa Rica runs on a genuine allergy to confrontation: Ticos are warm, funny and endlessly polite, and they will almost never tell you no to your face, so learning to hear a soft refusal is the single most useful skill you can bring. Daily life is built around lunch, coffee and family rather than hurry, and the country is quietly proud of things its neighbours don't have — no army since 1948, stable elections, and roughly a quarter of its land under protection. Expect the environment to be treated as a national asset rather than scenery, and expect to be judged gently on whether you treat it the same way.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 2,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 3,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "Buenas",
+    "roman": "Buenas",
+    "english": "Hello / Good day",
+    "note": "Women greet with one light kiss on the right cheek; men shake hands, and close friends add a shoulder pat."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Ticos greet quickly, warmly and out loud, and they shorten almost everything. The word you need is one syllable long.",
+      "rules": [
+        {
+          "title": "Buenas works at any hour",
+          "body": "Costa Ricans clip 'buenos días' and 'buenas tardes' down to a single friendly 'buenas', and it works from dawn to midnight. Say it as you walk into a soda, a bus, a pharmacy or a bank queue, and again as you leave. Walking in silently and starting with your question is the fastest way to be treated as a foreigner rather than a guest.",
+          "severity": "important",
+          "do": "Say 'buenas' as you step into any shop, bus or waiting room, then ask your question",
+          "dont": "Don't open with 'excuse me, do you speak English' before greeting the room"
+        },
+        {
+          "title": "Usted first, vos among friends",
+          "body": "Costa Rica uses 'usted' with almost everybody — colleagues, shopkeepers, children, even the family dog — and switching to 'vos' happens only once you're genuinely friendly. Textbook 'tú' is barely used here and instantly marks you as someone who learned Spanish elsewhere. Start with usted and let the other person decide when to loosen it.",
+          "severity": "important",
+          "do": "Default to 'usted' with everyone, including people your own age",
+          "dont": "Don't use 'tú' — Ticos hear it as Spanish-from-a-textbook or as showing off"
+        },
+        {
+          "title": "Pura vida is a whole conversation",
+          "body": "'Pura vida' functions as hello, goodbye, thanks, you're welcome, no problem and I'm fine, depending entirely on tone. Ask a Tico '¿Cómo está?' and the answer is usually 'pura vida'. Use it back — sincerely, not as a punchline about the tourist brochure — and people warm to you immediately.",
+          "severity": "good-to-know",
+          "do": "Answer '¿Cómo está?' with 'pura vida' and you've made a friend in two words",
+          "dont": "Don't over-perform it or use it ironically — it's a real expression, not a slogan"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Costa Rican eating is early, generous and unfussy. The best food is in a soda, the small family restaurant with a handwritten board.",
+      "rules": [
+        {
+          "title": "Lunch is the big one; dinner is early",
+          "body": "Breakfast is gallo pinto — rice and beans with egg, natilla and tortilla — eaten from about 6am. Lunch between noon and 1pm is the main meal, usually a 'casado': rice, beans, salad, fried plantain and a piece of meat or fish on one plate. Dinner is lighter and earlier than most of Latin America, often finished by 7:30pm, and kitchens in small towns close well before nine.",
+          "severity": "good-to-know",
+          "do": "Order the casado at a soda around noon — it's the best-value meal in the country",
+          "dont": "Don't roll up hungry at 9pm in a small town and expect the kitchen to be open"
+        },
+        {
+          "title": "The 10% tip is already on the bill",
+          "body": "A 1972 law requires restaurants and bars to add a 10% 'servicio' to the bill, and 13% IVA is then calculated on top, so your receipt is noticeably higher than the menu prices. That 10% is the tip. Adding another 5% for genuinely great service is a nice gesture, but nobody expects a second full tip, and the bill won't arrive until you ask for 'la cuenta, por favor'.",
+          "severity": "important",
+          "do": "Check the receipt for 'servicio 10%' before deciding whether to add anything",
+          "dont": "Don't double-tip out of habit — the service charge is already legally included"
+        },
+        {
+          "title": "Cafecito at three, from a cloth sock",
+          "body": "Mid-afternoon coffee with something sweet is close to a national appointment, and traditional cafés still brew it through a 'chorreador' — a cloth sock on a wooden stand — rather than a machine. Costa Rica exports its best beans, so ask for a local roast by name if you want the good stuff. Kids and non-coffee drinkers get 'agua dulce', hot water melted with raw cane sugar.",
+          "severity": "good-to-know",
+          "do": "Take the 3pm cafecito with a slice of queque — it's when people actually talk",
+          "dont": "Don't assume the café pours great coffee by default — the top grades get exported"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Tico hospitality is unhurried and food-shaped. You will be offered coffee within four minutes of walking through the door.",
+      "rules": [
+        {
+          "title": "Never arrive empty-handed",
+          "body": "A cake or bread from the panadería, a bottle of Ron Centenario or Cacique guaro, or good local coffee all land well for a family lunch. Something from your own country is remembered far longer than anything you buy at the airport. Flowers are fine; skip heavy white lily arrangements, which read as funeral flowers.",
+          "severity": "important",
+          "do": "Bring a queque from the bakery or a bottle of guaro when invited to a home",
+          "dont": "Don't turn up to a family lunch with nothing, however casual the invitation sounded"
+        },
+        {
+          "title": "Say yes to the cafecito",
+          "body": "Refusing the coffee, the juice and the plate of food all in one visit leaves a Tico host feeling they've failed you, and they will keep offering. If you genuinely can't eat, take the coffee or a glass of fresco natural so there's something to accept. Praise the cooking out loud; complimenting the house is good, but complimenting the food is better.",
+          "severity": "important",
+          "do": "Accept at least a coffee or a fresco even when you're not hungry",
+          "dont": "Don't refuse everything on offer — it reads as rejecting the household, not the food"
+        },
+        {
+          "title": "Hora tica bends parties, not buses",
+          "body": "For a birthday, a barbecue or a house invitation, thirty to sixty minutes after the stated time is normal and arriving on the dot catches your host mid-shower. The opposite is true for buses, flights, medical appointments and anything with a ticket — those leave on time and won't wait. When in doubt, ask whether it's 'hora tica' or 'hora exacta'.",
+          "severity": "important",
+          "do": "Arrive 30–60 minutes after the stated time for anything social at a house",
+          "dont": "Don't apply hora tica to buses or domestic flights — they will leave without you"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "The governing principle here is 'quedar bien' — leaving everybody feeling good. That politeness shapes how information actually reaches you.",
+      "rules": [
+        {
+          "title": "Nobody here will tell you no",
+          "body": "A direct refusal feels aggressive in Costa Rica, so 'no' arrives dressed as 'tal vez', 'vamos a ver', 'yo le aviso' or 'si Dios quiere'. A plan someone stops mentioning is a plan that isn't happening. Ask open questions — 'what would need to happen for this to work?' — instead of pushing for a yes or no, which just corners people into another soft maybe.",
+          "severity": "essential",
+          "do": "Treat 'yo le aviso' or 'vamos a ver' as a polite no and quietly make a backup plan",
+          "dont": "Don't force a straight answer — cornering someone guarantees a comfortable lie"
+        },
+        {
+          "title": "Ahorita does not mean now",
+          "body": "'Ahorita' can mean in five minutes, this afternoon, or never, and 'ya voy' means the person has at least thought about leaving. The diminutive ending that produces it — momentico, chiquitico, ratico — is exactly why Costa Ricans are called Ticos. If timing genuinely matters, ask for a specific hour rather than accepting ahorita as an answer.",
+          "severity": "important",
+          "do": "Ask '¿a qué hora exactamente?' when a time really matters to you",
+          "dont": "Don't plan your afternoon around 'ahorita' — it's a mood, not a time"
+        },
+        {
+          "title": "Whoever raises their voice loses",
+          "body": "Public anger is genuinely shocking here, and the moment you shout at a hotel clerk or a traffic officer you have lost the room and any goodwill attached to it. Complaints work when delivered quietly, with a smile and a 'disculpe, tengo un problemita'. Ticos will go a long way to help someone who stays pleasant, and no way at all for someone making a scene.",
+          "severity": "important",
+          "do": "Keep smiling and say 'disculpe, tengo un problemita' when something goes wrong",
+          "dont": "Don't raise your voice in public — you'll be quietly written off, not obeyed"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Costa Rica is beach-famous but not beach-dressed. It's also two completely different climates, which catches out almost every first-time visitor.",
+      "rules": [
+        {
+          "title": "Neat beats rugged, everywhere",
+          "body": "Ticos dress simply but carefully — clean clothes, tidy hair, presentable shoes — and turning up dishevelled reads as not bothering. Jeans and a decent shirt cover almost every situation in San José. Zip-off trekking trousers, muddy boots and a technical rain shell are for the national park, not for dinner or a meeting.",
+          "severity": "important",
+          "do": "Pack one smart-casual outfit and keep your shoes clean — both get noticed",
+          "dont": "Don't wear full hiking kit to a city restaurant or an office appointment"
+        },
+        {
+          "title": "Two climates, one small country",
+          "body": "The Pacific and Caribbean coasts sit around 30°C and humid, while San José is spring-like and Monteverde, Cerro de la Muerte and the Poás highlands are genuinely cold, windy and wet. In the green season, roughly May to November, expect a hard downpour most afternoons. Layers, a light waterproof and quick-dry shoes cover the whole country; a single beach wardrobe does not.",
+          "severity": "good-to-know",
+          "do": "Pack a fleece and a rain jacket for the highlands even in the dry season",
+          "dont": "Don't assume it's hot everywhere — cloud forest nights drop close to single figures"
+        },
+        {
+          "title": "Cover up off the sand",
+          "body": "Topless and nude sunbathing are not a Costa Rican norm on any public beach, and walking shirtless or in a bikini top through Quepos, Tamarindo town or anywhere in San José marks you as clueless. Throw on a shirt or a sarong the moment you leave the water. Churches expect shoulders and knees covered, and hats off for men.",
+          "severity": "important",
+          "do": "Pull on a shirt or sarong before walking into town from the beach",
+          "dont": "Don't sunbathe topless — it isn't done here, including on the tourist beaches"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Costa Rica has a big services and tech economy and a genuinely educated workforce, but the meeting-room culture is soft-edged and consensus-driven.",
+      "rules": [
+        {
+          "title": "Turn up on time; expect to wait",
+          "body": "You arrive punctually and your Tico counterpart may be fifteen or twenty minutes behind, with San José traffic as the universally accepted reason. Don't stack meetings tightly across the Central Valley, and don't make a point of the delay. Confirm the day before by WhatsApp, which is where most working coordination actually happens.",
+          "severity": "important",
+          "do": "Confirm every appointment by WhatsApp the day before — email alone can sit unread",
+          "dont": "Don't comment on someone's lateness; it costs goodwill you'll need later"
+        },
+        {
+          "title": "Consensus in the room, decision upstairs",
+          "body": "Costa Rican meetings are polite and non-confrontational, and juniors rarely contradict a senior colleague in front of others, so broad agreement in the room is courtesy rather than a decision. Find out who actually signs, and expect objections to reach you afterwards, privately and gently. Pushing for a commitment on the spot usually produces a soft yes and then silence.",
+          "severity": "important",
+          "do": "Identify the real decision-maker and follow up with them one to one",
+          "dont": "Don't read nodding and smiling in a meeting as approval — it's politeness"
+        },
+        {
+          "title": "The calendar dies twice a year",
+          "body": "Semana Santa shuts the country down from Thursday to Sunday: offices close, buses thin out, many bars stop serving and the whole Central Valley drives to the coast. From mid-December — when the aguinaldo, a legally mandated thirteenth month of salary, lands — through to mid-January, nothing serious gets signed. Plan decisive meetings well outside both windows.",
+          "severity": "good-to-know",
+          "do": "Book anything important outside Semana Santa and mid-December to mid-January",
+          "dont": "Don't expect to reach anyone on Holy Thursday or Good Friday — the country stops"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Two things surprise visitors here: nobody uses street addresses, and the wildlife rules are taken very seriously indeed.",
+      "rules": [
+        {
+          "title": "Addresses are landmarks and metres",
+          "body": "Costa Ricans navigate by landmarks and distance: 'de la iglesia católica, 200 metros al sur y 50 este'. One hundred metres means one block regardless of the actual distance, and the landmark may have been demolished decades ago — the San José bus area is still 'la Coca-Cola' after a bottling plant that closed in the 1980s. Get the local formula from your host rather than trusting a street name.",
+          "severity": "important",
+          "do": "Ask for directions as '100 metros' blocks from a named church, park or supermarket",
+          "dont": "Don't rely on a street address — most buildings genuinely don't have one"
+        },
+        {
+          "title": "Do not feed, touch or flash the wildlife",
+          "body": "Feeding wild animals is illegal under Costa Rica's wildlife law, and handing a banana to a monkey or holding a sloth for a photo causes real harm — both are actively campaigned against here. On turtle-nesting beaches like Tortuguero and Ostional, flash photography and phone torches are banned outright and you go with a licensed guide. Locals will call you out, politely but firmly.",
+          "severity": "essential",
+          "do": "Watch from a distance, keep food sealed and use a guide on nesting beaches",
+          "dont": "Don't feed monkeys or coatis, and never pick up a sloth for a photograph"
+        },
+        {
+          "title": "Red taxis, the maría, and small notes",
+          "body": "Official taxis are red with a yellow triangle on the door — orange ones serve the airport — and the meter is called 'la maría'. Ask the driver to turn it on rather than negotiating a price. Uber and DiDi operate in a legal grey area and drivers may ask you to sit in the front. Buses and small shops need small colón notes, so break the ₡20,000 the ATM gives you at a supermarket early.",
+          "severity": "important",
+          "do": "Say 'la maría, por favor' when you get into a red taxi",
+          "dont": "Don't try to pay a ₡1,000 bus fare with a ₡20,000 note — nobody carries change"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Costa Ricans are proud of a very specific national story, and two subjects — their neighbours and their army — need a light touch from a visitor.",
+      "rules": [
+        {
+          "title": "No army since 1948, and they're proud",
+          "body": "Costa Rica abolished its military in 1948 and turned the old army headquarters in San José into the National Museum; 1 December is Army Abolition Day. This is central to how Ticos see themselves, alongside decades of stable elections and a huge protected-areas system. Treat it as a genuine achievement rather than a punchline about a defenceless country.",
+          "severity": "important",
+          "do": "Ask about the abolition of the army — people love explaining it",
+          "dont": "Don't joke about them having no army or lump the country in with its neighbours"
+        },
+        {
+          "title": "Catholic state, marriage equality since 2020",
+          "body": "Roman Catholicism is the official state religion under the constitution, evangelical churches are growing fast, and religious language shows up constantly in ordinary speech — 'si Dios quiere', 'gracias a Dios'. At the same time Costa Rica legalised same-sex marriage in May 2020, the first country in Central America to do so, and San José has a visible, relaxed scene. Rural and evangelical communities remain far more conservative than the capital.",
+          "severity": "important",
+          "do": "Be as open as you like in San José; read the room in small rural towns",
+          "dont": "Don't mock religious expressions — they're woven into everyday Tico speech"
+        },
+        {
+          "title": "Cannabis is medical only",
+          "body": "The 2022 law legalised medicinal cannabis and industrial hemp, but recreational possession and sale remain illegal and police do stop people in beach towns like Tamarindo, Puerto Viejo and Jacó. Costa Rica also prosecutes sex tourism hard, with heavy sentences for anything involving minors and visible campaigns in tourist areas. Your embassy can do very little once you're in the system.",
+          "severity": "essential",
+          "do": "Assume any street offer is either fake, a robbery setup or a police problem",
+          "dont": "Don't buy or carry cannabis — the 2022 law did not legalise recreational use"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a small soda in Alajuela for lunch. What's the first thing out of your mouth?",
+      "options": [
+        "\"¿Hola, tienen menú en inglés?\"",
+        "Nothing — you sit down and wait to be noticed",
+        "\"Buenas\", to the room, before anything else",
+        "\"Pura vida\", shouted cheerfully from the doorway"
+      ],
+      "answer": 2,
+      "explain": "'Buenas' is the all-hours Costa Rican greeting and is close to compulsory on entering anywhere. Leading with your question reads as cold.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "The bill at a San José restaurant is noticeably higher than the menu prices. Why?",
+      "options": [
+        "A legally required 10% servicio, plus 13% IVA on top",
+        "A tourist surcharge applied in the capital's centre",
+        "The waiter has added a tip because you're a foreigner",
+        "Prices on Costa Rican menus are always shown pre-drinks"
+      ],
+      "answer": 0,
+      "explain": "A 1972 law makes the 10% service charge compulsory, and 13% IVA is calculated on top of it. That 10% is the tip — a second one isn't expected.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "A Tico family invites you to a Sunday barbecue at their house at 1pm. When do you arrive, and with what?",
+      "options": [
+        "12:50, with nothing — turning up early is the courtesy",
+        "1pm exactly, with a bunch of white lilies for the host",
+        "3pm, with a bottle of imported wine and an apology",
+        "1:30 or so, with a cake from the bakery or a bottle of guaro"
+      ],
+      "answer": 3,
+      "explain": "Hora tica means half an hour late is polite for anything social, and a bakery cake or a bottle of guaro is the standard gift. White lilies read as funeral flowers.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You ask a contractor if he can finish by Friday. He says \"vamos a ver, yo le aviso\". What have you been told?",
+      "options": [
+        "He needs you to confirm the budget before committing",
+        "It's a polite no — start arranging an alternative",
+        "It's a yes, and he'll call Friday morning to confirm",
+        "He wants you to offer a little more money"
+      ],
+      "answer": 1,
+      "explain": "Costa Ricans avoid flat refusals, so no arrives softened. 'Yo le aviso' followed by silence is the answer.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You're heading from Manuel Antonio up to Monteverde for two nights. What goes in the bag?",
+      "options": [
+        "Nothing extra — the whole country is hot and humid",
+        "Only formal wear; cloud-forest lodges have dress codes",
+        "A fleece and a rain jacket; the cloud forest is cold and wet",
+        "Heavy winter clothing and snow boots for the altitude"
+      ],
+      "answer": 2,
+      "explain": "Costa Rica's climate follows altitude. The coast is around 30°C while Monteverde is windy, misty and can feel close to single figures at night.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Everyone in your San José meeting nods along warmly to your proposal. What should you assume?",
+      "options": [
+        "Politeness — nothing is decided until the senior person confirms",
+        "Agreement, and you can start work on Monday morning",
+        "That the junior staff will push the decision through for you",
+        "That a formal objection is coming in writing tomorrow"
+      ],
+      "answer": 0,
+      "explain": "Tico meeting culture avoids public disagreement, so juniors nod along. Real objections surface later, privately, and only the decision-maker's word counts.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "Your host texts the address as \"del Más x Menos, 200 metros al sur y 50 este\". What does that mean?",
+      "options": [
+        "A postal code, then a distance from the nearest post office",
+        "The name of a street, followed by the building number",
+        "Two hundred metres measured precisely with a phone app",
+        "Two blocks south of that supermarket, then half a block east"
+      ],
+      "answer": 3,
+      "explain": "Costa Rica navigates by landmarks and blocks. '100 metros' means one block regardless of the real distance, and the landmark may no longer exist.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "A troop of white-faced capuchins comes close to your picnic table at Manuel Antonio. What do you do?",
+      "options": [
+        "Seal your food away and keep your distance",
+        "Offer them fruit — it's better for them than crisps",
+        "Let one climb on you and hand your phone to a friend",
+        "Feed them from a distance so they don't come closer"
+      ],
+      "answer": 0,
+      "explain": "Feeding wild animals is illegal in Costa Rica and makes monkeys aggressive and sick. Park staff and locals will pull you up on it.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "Someone in a Jacó bar offers to sell you cannabis. What's the situation?",
+      "options": [
+        "It's fully legal since the 2022 law — no issue at all",
+        "It's legal for tourists but not for Costa Rican residents",
+        "Only medicinal cannabis is legal; buying this is still a crime",
+        "It's decriminalised, so the police won't be interested"
+      ],
+      "answer": 2,
+      "explain": "The 2022 law covers medicinal cannabis and hemp only. Recreational purchase remains illegal and beach towns see regular police attention.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "A Tico proudly tells you Costa Rica has no army. What's the best response?",
+      "options": [
+        "Joke that any neighbour could walk straight in",
+        "Ask how it happened and what the money went into instead",
+        "Point out that they still have an armed police force",
+        "Compare it politely to a neighbouring country's military"
+      ],
+      "answer": 1,
+      "explain": "The 1948 abolition is a cornerstone of Costa Rican identity, and the old barracks is now the National Museum. Curiosity lands well; the joke does not.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Buenas",
+      "roman": "Buenas",
+      "english": "Hello / Good day",
+      "context": "The all-hours greeting; say it entering and leaving anywhere"
+    },
+    {
+      "native": "Muchas gracias",
+      "roman": "Muchas gracias",
+      "english": "Thank you very much",
+      "context": "The reply is 'con mucho gusto', not 'de nada'"
+    },
+    {
+      "native": "Por favor",
+      "roman": "Por favor",
+      "english": "Please",
+      "context": "Attach it to every request; Ticos notice when you don't"
+    },
+    {
+      "native": "Disculpe",
+      "roman": "Disculpe",
+      "english": "Sorry / Excuse me",
+      "context": "Apologising, or opening a complaint without causing a scene"
+    },
+    {
+      "native": "Hasta luego",
+      "roman": "Hasta luego",
+      "english": "See you later",
+      "context": "The standard goodbye, even to people you'll never see again"
+    },
+    {
+      "native": "Pura vida",
+      "roman": "Pura vida",
+      "english": "Pure life",
+      "context": "Hello, thanks, no worries and I'm fine — tone does the work"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Say 'buenas' out loud entering any shop, bus or waiting room",
+    "Use 'usted' with everyone; 'tú' marks you as a foreigner here",
+    "Check the receipt for 'servicio 10%' before adding a second tip",
+    "Arrive 30–60 minutes late to a house party, on time to everything else",
+    "Break big colón notes at a supermarket — buses need small change",
+    "Never feed or handle wildlife; it's illegal and it harms the animals"
+  ],
+  "taboos": [
+    {
+      "title": "Jokes about Nicaraguan migrants",
+      "why": "Costa Rica has a large Nicaraguan community and the subject is genuinely raw. Repeating local jokes about them as a visitor lands as pure prejudice."
+    },
+    {
+      "title": "Treating Costa Rica as generic Central America",
+      "why": "Ticos define themselves against a regional reputation they don't share, and 'banana republic' talk cuts deep in a country proud of its stability."
+    },
+    {
+      "title": "Losing your temper in public",
+      "why": "Shouting at staff or officials is genuinely shocking here. You lose all standing, and the help you needed quietly stops being available."
+    },
+    {
+      "title": "Sloth selfies and monkey feeding",
+      "why": "Both are illegal or actively campaigned against, both cause real harm, and locals and guides will call you out on the spot."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Beckoning with your palm up and one finger",
+      "meaning": "Reads as calling an animal — Ticos beckon palm down, scooping the fingers towards themselves",
+      "warning": true
+    },
+    {
+      "gesture": "Pointing with pursed lips or a lift of the chin",
+      "meaning": "The polite way to indicate a person or direction; an index finger aimed at someone feels accusatory",
+      "warning": false
+    },
+    {
+      "gesture": "Tapping or rubbing your elbow",
+      "meaning": "That person is stingy — 'es un codo', literally an elbow",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Costa Rica abolished its army in 1948 and turned the old military headquarters in San José into the National Museum.",
+    "The country covers about 0.03% of the world's land surface but is home to roughly 5% of its known species.",
+    "Ticos are called Ticos because of the local diminutive ending: momentico, chiquitico, ratico.",
+    "The Nicoya Peninsula is one of the world's handful of Blue Zones, where an unusual number of people live past 90."
+  ],
+  "tipping": {
+    "summary": "The 10% restaurant tip is added by law — anything extra is genuinely optional",
+    "restaurant": "10% servicio already added; add ~5% only for great service",
+    "taxi": "Not expected — round up to the nearest 500 colones",
+    "hotel": "₡500–1,000 a bag; similar per night for housekeeping",
+    "cafeBar": "Round up, or drop the coins in the tip jar"
+  },
+  "bestPhrase": "Pura vida (pure life — hello, thank you, no worries and I'm fine, all in two words)"
+}

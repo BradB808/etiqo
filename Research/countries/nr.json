@@ -1,0 +1,464 @@
+{
+  "id": "nr",
+  "tagline": "One road, twelve tribes, and absolutely no anonymity",
+  "overview": "Nauru is 21 square kilometres and roughly 12,000 people, which means there is no such thing as a stranger for long — you will be placed by who you arrived with, who is hosting you, and which district you are sleeping in. Life runs on kinship (land and clan pass through the mother), on church, and on the shipping and flight schedule, because almost everything on the shelves arrived by boat. English is an official language and does all the practical work, so the effort visitors are judged on is social, not linguistic: turn up, sit down, eat what you are given, and wave at every car you pass.",
+  "cultureProfile": {
+    "formality": 2,
+    "punctuality": 2,
+    "directness": 3,
+    "personalSpace": 2,
+    "hierarchy": 3,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "Ekamawir omo",
+    "roman": "Ekamawir omo",
+    "english": "Hello / welcome",
+    "note": "A relaxed handshake and first names; expect the second question to be which district you are staying in and who you are with."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "English is official and universal, so nobody needs you to speak Nauruan — which is exactly why the two words you do learn land so well. What matters far more is being introduced properly: on an island this size, you are not a person until someone has explained whose guest you are.",
+      "rules": [
+        {
+          "title": "Lead with Ekamawir omo",
+          "body": "'Ekamawir omo' is the Nauruan greeting and it does the work of both hello and welcome. Almost every conversation you have will then continue in English, but opening in Nauruan marks you as someone who bothered to look the place up rather than someone passing through on a work contract.",
+          "severity": "good-to-know",
+          "do": "Open with 'Ekamawir omo', then carry on in English",
+          "dont": "Don't assume Nauruan is a dialect of English — it is unrelated to it"
+        },
+        {
+          "title": "Everyone places you before they meet you",
+          "body": "Nauru has fourteen districts and twelve traditional tribes — the twelve-pointed star on the flag is those tribes — and people locate each other by family and district rather than by job. Volunteering who you are staying with and who invited you shortcuts a lot of quiet speculation.",
+          "severity": "important",
+          "do": "Name your host or the office you're working with when you introduce yourself",
+          "dont": "Don't be vague about why you're on the island; it reads as something to hide"
+        },
+        {
+          "title": "Wave at every car on the ring road",
+          "body": "One 19-kilometre road circles the island, and the raised index finger lifted off the steering wheel is the standard acknowledgement between drivers, walkers and people sitting outside their houses. Doing it costs nothing; not doing it gets noticed and read as stand-offishness within about a day.",
+          "severity": "important",
+          "do": "Lift a finger off the wheel or raise a hand to everyone you pass",
+          "dont": "Don't drive past people staring straight ahead — you will be remembered for it"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Feeding people is the core expression of hospitality here, and portions are generous in a way that has nothing to do with what a household can actually afford. Fresh fish and coconut are local; nearly everything else came off a ship, which shapes both the menu and the prices.",
+      "rules": [
+        {
+          "title": "Take the plate, and take the leftovers",
+          "body": "At a family meal or a church gathering you will be handed a loaded plate whether you asked for one or not, and refusing outright reads as rejecting the household rather than the food. Take some of everything, and accept the container of leftovers pressed on you at the end — sending guests home with food is the point.",
+          "severity": "important",
+          "do": "Accept a plate, eat some of everything, and take the leftovers home",
+          "dont": "Don't say you've already eaten — take a small portion instead"
+        },
+        {
+          "title": "Fresh food arrives by ship, not by magic",
+          "body": "Supermarket stock swings hard around the arrival of the supply ship, and fresh fruit and vegetables can vanish from the island for a fortnight at a time. Locals shop the day a ship lands; visitors who plan a week of salads end up on tinned corned beef and rice like everyone else.",
+          "severity": "good-to-know",
+          "do": "Buy fresh produce the day the supply ship comes in",
+          "dont": "Don't complain about empty shelves to people who live with them permanently"
+        },
+        {
+          "title": "Drinking is easy; the island is small",
+          "body": "Alcohol is legal and sold openly, and the hotel bars are where a good deal of the island's social life happens. The catch is scale: there is one road, no anonymity, and a very short distance between a loud night and a story that follows you around for the rest of your stay.",
+          "severity": "important",
+          "do": "Buy a round, then get a lift home rather than driving the ring road drunk",
+          "dont": "Don't assume a bad night out stays private — nothing does here"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Nauruan hospitality is open-door and unfussy: people will feed you, drive you around, and hand you the good chair. Reciprocity matters more than ceremony, and the most valued gifts are simply the things the island's shops don't reliably stock.",
+      "rules": [
+        {
+          "title": "Bring something the shop doesn't stock",
+          "body": "The best gift off the plane is practical: good coffee, chocolate, decent tools, kids' clothes, phone accessories, anything from the duty-free. Skip anything perishable that biosecurity may take off you at the airport, and hand it over casually rather than making a presentation of it.",
+          "severity": "good-to-know",
+          "do": "Pack a spare bag of useful, non-perishable things to give away",
+          "dont": "Don't bring an expensive showpiece gift — it creates an awkward debt"
+        },
+        {
+          "title": "Shoes off at the door",
+          "body": "Footwear comes off before you step inside a house, and thongs are the default everywhere else, including plenty of offices. If people are sitting on mats or on the floor, sit with them rather than taking the one raised chair unless you are told to.",
+          "severity": "important",
+          "do": "Leave your shoes with everyone else's at the door",
+          "dont": "Don't walk into a Nauruan home in your shoes, even for a minute"
+        },
+        {
+          "title": "Funerals and feasts outrank your plans",
+          "body": "When there is a death, a wedding, or a first-birthday celebration, extended family turns out in full and everything else waits — offices empty, meetings dissolve, and nobody thinks this needs explaining. If you are invited, go; if your appointment is cancelled for one, don't push.",
+          "severity": "important",
+          "do": "Accept invitations to family and church events, and clear the day",
+          "dont": "Don't chase a rescheduled meeting during a family funeral"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Nauruans are warm, dryly funny and considerably less demonstrative than the Polynesian stereotype of the Pacific suggests. Conversation is direct about practicalities and carefully indirect about conflict, because everyone involved is related to everyone else.",
+      "rules": [
+        {
+          "title": "There is no such thing as a private life",
+          "body": "With 12,000 people on one road, everything you say about someone will reach them, usually within a day and usually improved in transit. Complaints about a colleague, a landlord or a driver are best made to their face and quietly, because the alternative is making them publicly.",
+          "severity": "important",
+          "do": "Raise problems privately and directly with the person involved",
+          "dont": "Don't vent about a Nauruan to another Nauruan — they are probably cousins"
+        },
+        {
+          "title": "Don't arrive as an expert on Nauru",
+          "body": "The phosphate boom and collapse and Australia's offshore processing arrangement are the two things outsiders know about Nauru, and both are far more complicated up close than they look from abroad — the processing centre has been a major employer and a source of real internal disagreement. Ask questions, listen, and skip the verdict.",
+          "severity": "important",
+          "do": "Ask people what they think, and let the answer be complicated",
+          "dont": "Don't deliver your opinion on the detention centre to people who work there"
+        },
+        {
+          "title": "News moves by word of mouth, not by website",
+          "body": "Shipping arrivals, funerals, power cuts and community notices circulate through the local radio station, community Facebook pages and whoever you last spoke to — there is no comprehensive official noticeboard to check. Ask your host what is happening this week rather than trying to look it up.",
+          "severity": "good-to-know",
+          "do": "Ask your host or driver what's on — they'll know before any website does",
+          "dont": "Don't rely on online listings to tell you when something is open"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Equatorial heat and humidity make everyday dress extremely relaxed: shorts, t-shirts and thongs, all day, everywhere. The two exceptions are church and government offices, where Nauruans dress up properly and expect the same effort from you.",
+      "rules": [
+        {
+          "title": "Sunday is dress-up day",
+          "body": "Nauru is overwhelmingly Christian and church attendance is a visible, social, well-dressed event: women in good dresses, men in collared shirts and often a tie despite the heat. If you are invited to a service, go, and dress at the level of the person who invited you.",
+          "severity": "important",
+          "do": "Wear a collared shirt or a proper dress to any church service",
+          "dont": "Don't turn up to church in shorts, singlets or beachwear"
+        },
+        {
+          "title": "Swimwear stays at the water",
+          "body": "Swimming happens at the boat harbour and off Anibare Bay, and plenty of Nauruan women swim in shorts and a t-shirt rather than a swimsuit. Cover up the moment you leave the water — walking through a village or into a shop in swimwear is genuinely awkward for everyone.",
+          "severity": "important",
+          "do": "Throw a shirt and shorts on before you walk back along the road",
+          "dont": "Don't sunbathe or wander in a bikini outside the immediate waterline"
+        },
+        {
+          "title": "Offices want a collar, not a singlet",
+          "body": "Government offices and meetings are informal but not casual: an island shirt or a collared short-sleeved shirt with long trousers is the male standard, and thongs on your feet with it are entirely normal. Singlets, gym gear and beach shorts are not.",
+          "severity": "good-to-know",
+          "do": "Pack one island shirt or collared shirt for offices and formal visits",
+          "dont": "Don't turn up to a government office in a singlet and board shorts"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "The government, the phosphate corporation and the processing arrangement are effectively the economy, and the number of people who make decisions is small enough to fit in one room. Access runs through introductions, and the calendar runs on aircraft.",
+      "rules": [
+        {
+          "title": "Get introduced before you get to business",
+          "body": "Cold emails and unannounced office visits go nowhere; a phone call from someone the person already knows opens the door immediately. Once you are in, expect the first twenty minutes to be about family, your flight and the weather before anyone touches the reason you came.",
+          "severity": "important",
+          "do": "Find a mutual contact to make the introduction before you arrive",
+          "dont": "Don't open a first meeting with your agenda — ask about family first"
+        },
+        {
+          "title": "The schedule bends around the plane",
+          "body": "Nauru Airlines operates a limited schedule and there is no alternative route in or out, so a delayed or cancelled flight moves everyone's week, including the people you came to see. Build slack at both ends of your trip and confirm every appointment the morning it happens.",
+          "severity": "important",
+          "do": "Leave spare days either side of your trip and confirm meetings the same day",
+          "dont": "Don't book a tight itinerary that assumes the flight leaves on the printed day"
+        },
+        {
+          "title": "Meetings often open with a prayer",
+          "body": "A short Christian prayer at the start of a formal meeting, workshop or community gathering is ordinary rather than notable. Stand or sit quietly with everyone else; you are not expected to participate, only to not treat it as an interruption.",
+          "severity": "good-to-know",
+          "do": "Stay quiet and still through the opening prayer, whatever you believe",
+          "dont": "Don't check your phone or carry on setting up during the prayer"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "There is one ring road, no traffic lights, an airstrip that the island's main road runs straight past, and a bus service that keeps its own counsel. Nauru is also one of the harder countries on earth to enter casually, so the paperwork matters more than the packing.",
+      "rules": [
+        {
+          "title": "Sort your visa long before you fly",
+          "body": "Nauru requires a visa in advance from almost every nationality, applications are processed by hand and slowly, and you will normally need a confirmed reason for the visit and accommodation booked. Journalists face a separate, expensive and rarely granted media visa, and turning up on the wrong one is a fast way to be put back on the plane.",
+          "severity": "essential",
+          "do": "Apply weeks ahead with a confirmed sponsor, booking and return flight",
+          "dont": "Don't fly in on a tourist visa intending to report or film"
+        },
+        {
+          "title": "Don't photograph the processing centre",
+          "body": "The regional processing facilities, their staff and their vehicles are off limits to cameras, and so are the port, the airport apron and anything with a security fence around it. Photographing people is fine if you ask first — and in a place this small, asking is easy.",
+          "severity": "essential",
+          "do": "Ask before photographing anyone, and keep the camera down near facilities",
+          "dont": "Don't film or photograph the processing centre, the port or security staff"
+        },
+        {
+          "title": "Drive slowly; the road is the whole country",
+          "body": "Speed limits are low and enforced loosely, but dogs, children, motorbikes and people walking share the same strip of tarmac and much of it is unlit at night. Hitching a lift is normal and picking people up is expected, so leave room in the car and stop when someone waves.",
+          "severity": "important",
+          "do": "Keep it slow, drive with headlights on at dusk, and stop for people walking",
+          "dont": "Don't overtake on the ring road or drive it fast after dark"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Nauru is deeply Christian — the Nauru Congregational Church and the Catholic Church between them shape the week — and simultaneously governed by an older logic of clan land inherited through the mother. Both of those show up as practical rules about time and about ground.",
+      "rules": [
+        {
+          "title": "Sunday belongs to church",
+          "body": "Most shops close, offices are shut and families spend the day at services and eating together. Don't schedule anything, don't expect to buy much, and if someone invites you along to church, understand that it is one of the warmest invitations you will get here.",
+          "severity": "important",
+          "do": "Keep Sunday free, and accept an invitation to a service if it comes",
+          "dont": "Don't plan meetings, shopping or business calls for a Sunday"
+        },
+        {
+          "title": "Land is owned in fractions, and it's fraught",
+          "body": "Nauruan land is held by individuals and families in tiny inherited shares, passed down the mother's line, and phosphate royalties made ownership boundaries a permanent source of dispute. Never wander onto Topside, plantations or coastal blocks without asking whose land it is and getting a yes.",
+          "severity": "important",
+          "do": "Ask permission — and ask who to ask — before walking or filming on land",
+          "dont": "Don't treat the mined-out interior as empty public space; it is all owned"
+        },
+        {
+          "title": "Graves are on family land",
+          "body": "Families are frequently buried on their own land, sometimes a few metres from the house, and the graves are tended and decorated rather than tucked away. Don't lean on them, walk over them, or photograph them as scenery without asking the household first.",
+          "severity": "important",
+          "do": "Treat a family grave the way you'd treat their living room",
+          "dont": "Don't photograph or sit on graves you pass beside houses"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You're driving the ring road and pass a car coming the other way. What do you do?",
+      "options": [
+        "Nothing — staring at other drivers is intrusive",
+        "Flash your headlights to warn of hazards ahead",
+        "Lift a finger or a hand off the wheel to acknowledge them",
+        "Sound the horn once as a friendly hello"
+      ],
+      "answer": 2,
+      "explain": "The finger-off-the-wheel wave is the standard acknowledgement on Nauru's single road, and skipping it is read as unfriendliness surprisingly quickly.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "A Nauruan family hands you a heaped plate at a gathering. You've already eaten. What's the move?",
+      "options": [
+        "Take the plate, eat some of everything, accept leftovers to take home",
+        "Politely explain you've eaten and hand the plate back",
+        "Accept it but leave it untouched so nothing is wasted",
+        "Ask for a smaller plate to be made up for you"
+      ],
+      "answer": 0,
+      "explain": "Feeding guests is the core hospitality here, and refusing the plate reads as refusing the household. Taking leftovers home is a compliment, not a burden.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You want to fly to Nauru next month to write a travel article. What's the first problem?",
+      "options": [
+        "There are no flights except from Australia",
+        "Tourist visas are issued on arrival but only for 72 hours",
+        "You must be sponsored by a Nauruan citizen to get any visa",
+        "Journalism needs a separate, expensive media visa that is rarely granted"
+      ],
+      "answer": 3,
+      "explain": "Nauru requires visas in advance from nearly everyone, and media visas carry a large non-refundable fee and are approved sparingly. Arriving on a tourist visa to report is a fast way home.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "You want to hike across Topside, the mined-out interior, to photograph the coral pinnacles. What first?",
+      "options": [
+        "Nothing — it's derelict industrial land and effectively public",
+        "Find out whose land it is and ask that family's permission",
+        "Get a permit from the phosphate corporation",
+        "Go at dawn to avoid disturbing anyone"
+      ],
+      "answer": 1,
+      "explain": "Almost all Nauruan land is held in inherited family fractions, and phosphate royalties made ownership a live issue. Nothing on Nauru is unowned space.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "You've been invited to a Sunday church service in Nauru. What do you wear?",
+      "options": [
+        "Clean shorts and a t-shirt — it's equatorial and informal",
+        "Whatever you'd wear to the office during the week",
+        "A collared shirt with long trousers, or a proper dress",
+        "Swimwear with a cover-up, since the beach is next door"
+      ],
+      "answer": 2,
+      "explain": "Everyday Nauru is extremely casual, but church is the dress-up event of the week — people wear their best despite the heat, and visitors are expected to match.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You're flying in and want to bring a gift for the family hosting you. Best choice?",
+      "options": [
+        "An expensive bottle of spirits from duty free",
+        "Good coffee, chocolate and useful things from duty free",
+        "Fresh fruit and vegetables, since they're scarce there",
+        "Cash in an envelope, which is always practical"
+      ],
+      "answer": 1,
+      "explain": "Almost everything on Nauru is imported, so quality everyday goods are the useful gift. Fresh produce risks being confiscated at biosecurity, and an extravagant gift creates an awkward debt.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "A Nauruan colleague annoys you. Who do you complain to?",
+      "options": [
+        "Their manager, so it's handled through the right channel",
+        "Another Nauruan colleague you get on well with",
+        "The wider office, so the behaviour gets corrected publicly",
+        "The person themselves, quietly and directly"
+      ],
+      "answer": 3,
+      "explain": "On an island of 12,000 people everyone is connected and everything travels. Anything you say about someone will reach them, so say it to them.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "Your formal meeting in Yaren opens with a short Christian prayer. What do you do?",
+      "options": [
+        "Sit or stand quietly with everyone else until it finishes",
+        "Quietly keep setting up your laptop so you don't lose time",
+        "Step outside if you're not religious, to be honest about it",
+        "Join in loudly to show respect for the custom"
+      ],
+      "answer": 0,
+      "explain": "An opening prayer is routine at Nauruan meetings and community events. Nobody expects you to participate — only to treat it as part of the meeting rather than an interruption.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "Why do Nauruans shop hard on particular days rather than steadily through the month?",
+      "options": [
+        "Government pay lands on the same day for everyone",
+        "The supply ship arrives, and fresh stock disappears fast",
+        "Shops discount heavily before the weekly market",
+        "Refrigeration is limited so food is bought daily"
+      ],
+      "answer": 1,
+      "explain": "Nauru imports almost all its food by sea. Fresh produce arrives with the ship and can vanish from the island for a fortnight afterwards, so people buy when it lands.",
+      "difficulty": 3,
+      "category": "publicLife"
+    },
+    {
+      "q": "Walking near a house you notice a decorated grave in the front yard. What's going on?",
+      "options": [
+        "It's a memorial marker; the burial is elsewhere on the island",
+        "It marks a family's original land claim from the phosphate era",
+        "Families are often buried on their own land, close to the house",
+        "It's a shrine to a traditional deity predating Christianity"
+      ],
+      "answer": 2,
+      "explain": "Burial on family land is normal in Nauru and the graves are actively tended. Treat them the way you'd treat the inside of the house — no leaning, sitting or casual photographs.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Ekamawir omo",
+      "roman": "Ekamawir omo",
+      "english": "Hello / welcome",
+      "context": "The Nauruan greeting; the rest of the conversation will be in English"
+    },
+    {
+      "native": "Tubwa",
+      "roman": "Tubwa",
+      "english": "Thank you",
+      "context": "The one word worth getting right — use it for every small kindness"
+    },
+    {
+      "native": "Tarawong",
+      "roman": "Tarawong",
+      "english": "Goodbye",
+      "context": "Parting word; a raised hand does the rest as you drive off"
+    },
+    {
+      "native": "Excuse me",
+      "roman": "Excuse me",
+      "english": "Excuse me / please",
+      "context": "English is official here and carries all everyday politeness"
+    },
+    {
+      "native": "Sorry",
+      "roman": "Sorry",
+      "english": "Sorry",
+      "context": "Apologies happen in English even mid-Nauruan conversation"
+    },
+    {
+      "native": "Where are you from on the island?",
+      "roman": "Where are you from on the island?",
+      "english": "Which district are you from?",
+      "context": "The standard small-talk opener — district and family locate everyone"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Wave at every car and every person you pass on the ring road",
+    "Shoes off at the door of any house",
+    "Keep Sunday clear — shops shut and everyone is at church",
+    "Never photograph the processing centre, port or security staff",
+    "Ask whose land it is before walking across Topside or the coast",
+    "Pack duty-free coffee and chocolate as gifts; the shops rarely have them"
+  ],
+  "taboos": [
+    {
+      "title": "Filming the regional processing centre",
+      "why": "The facilities, their staff and their vehicles are off limits to cameras, and being caught filming them can end your visit and cause real trouble for whoever sponsored you."
+    },
+    {
+      "title": "Walking onto family land uninvited",
+      "why": "Every scrap of Nauru is owned in inherited fractions and the boundaries have been fought over for generations. Wandering across someone's block, especially with a camera, is trespass with history attached."
+    },
+    {
+      "title": "Treating Sunday as an ordinary day",
+      "why": "Church anchors the week for most Nauruan families. Pushing for a meeting, a delivery or a shop to open on a Sunday marks you as someone who has not been paying attention."
+    },
+    {
+      "title": "Jokes about Nauru eating its own island",
+      "why": "The phosphate boom, the collapse of the trust fund and the strip-mined interior are lived history for the families involved, not a punchline. Outsiders making the joke lands very differently from Nauruans making it."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Finger raised off the steering wheel",
+      "meaning": "The universal Nauruan hello between passing drivers and pedestrians. Not a warning, not a complaint — just the island acknowledging itself.",
+      "warning": false
+    },
+    {
+      "gesture": "Quick raise of the eyebrows",
+      "meaning": "'Yes', or 'I'm listening' — a silent affirmative used across the Pacific. Easy to miss entirely if you're waiting for a spoken answer.",
+      "warning": false
+    },
+    {
+      "gesture": "Pointing with pursed lips or a chin lift",
+      "meaning": "How directions and objects get indicated, in place of a finger. Follow the chin, not the hand.",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Angam Day, every 26 October, celebrates the population reaching 1,500 — the number thought necessary for Nauruans to survive as a people, first reached in 1932 after war, disease and forced labour had nearly ended them.",
+    "Nauru is the only country in the world with no official capital; parliament sits at Yaren, which is a district rather than a city.",
+    "Roughly four-fifths of the island's interior was strip-mined for phosphate, leaving a lunar field of coral pinnacles that Nauruans simply call Topside.",
+    "Marcus Stephen won Commonwealth Games gold in weightlifting for Nauru seven times, then became its President — a career path available in very few countries."
+  ],
+  "tipping": {
+    "summary": "Not a tipping culture at all; Australian dollars, cash, and reciprocity instead of gratuities",
+    "restaurant": "Not expected; round up if the service was memorable",
+    "taxi": "Agree the fare first; no tip on top",
+    "hotel": "Not expected; a few dollars for real help is fine",
+    "cafeBar": "Buying the next round is the local version of a tip"
+  },
+  "bestPhrase": "Ekamawir omo (hello — the fastest way to stop being a stranger)"
+}

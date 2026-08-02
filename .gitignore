@@ -1,0 +1,13 @@
+# Xcode build output and derived data
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcworkspace/xcuserdata/
+
+# Fetched flag SVGs — re-downloadable, and the PDFs derived from them are committed.
+# flag_palettes.json is NOT ignored: the SVGs are gone and it cannot be rebuilt without them.
+Research/flags-svg/
+
+# macOS
+.DS_Store

@@ -1,0 +1,70 @@
+{
+  "code": "nauru",
+  "language": "Nauruan",
+  "pronunciationTips": [
+    "ñ is the ng in singer and it can start a word, so ñage is NGAH-geh.",
+    "j is a y sound. Jaran is YAH-ran and ijeiji is ee-YAY-yee.",
+    "q stands for a kw sound, so aiquen is eye-KWEN.",
+    "Spelling was never fully standardised, so the same word turns up with o, ò or õ. Read them all as a plain o."
+  ],
+  "note": "Nauruan is the national language, but nearly every Nauruan also speaks English, which runs government, shops and the airport.",
+  "words": [
+    { "native": "Ekamawir omo", "roman": "eh-kah-MAH-weer OH-moh", "english": "hello", "category": "greetings" },
+    { "native": "Omo yoran", "roman": "OH-moh YOH-ran", "english": "good morning", "category": "greetings" },
+    { "native": "Tarawong", "roman": "tah-rah-WONG", "english": "goodbye", "category": "greetings" },
+    { "native": "Mangada", "roman": "mahn-GAH-dah", "english": "please", "category": "greetings" },
+    { "native": "Tubwa kõr", "roman": "TOOB-wah kor", "english": "thank you", "category": "greetings" },
+    { "native": "Eh", "roman": "eh", "english": "yes", "category": "greetings" },
+    { "native": "Deõ", "roman": "DEH-oh", "english": "no", "category": "greetings" },
+
+    { "native": "ebok", "roman": "eh-BOK", "english": "water", "category": "survival" },
+    { "native": "ijeiji", "roman": "ee-YAY-yee", "english": "food, to eat", "category": "survival" },
+    { "native": "oagun bwiya", "roman": "oh-AH-goon BWEE-yah", "english": "toilet", "category": "survival" },
+    { "native": "ipuõk", "roman": "ee-POO-ok", "english": "help", "category": "survival" },
+    { "native": "Dorerin Ingerand", "roman": "doh-REH-rin ING-eh-rand", "english": "the English language", "category": "survival" },
+    { "native": "Egen pumwen une?", "roman": "EH-gen POOM-wen OO-neh", "english": "how much is this?", "category": "survival" },
+    { "native": "inga", "roman": "ING-ah", "english": "where is", "category": "survival" },
+    { "native": "metur", "roman": "MEH-toor", "english": "hungry", "category": "survival" },
+
+    { "native": "aiquen", "roman": "eye-KWEN", "english": "one", "category": "numbers" },
+    { "native": "aro", "roman": "AH-roh", "english": "two", "category": "numbers" },
+    { "native": "aiju", "roman": "EYE-yoo", "english": "three", "category": "numbers" },
+    { "native": "aeoq", "roman": "ah-EH-okw", "english": "four", "category": "numbers" },
+    { "native": "aijimo", "roman": "eye-YEE-moh", "english": "five", "category": "numbers" },
+    { "native": "año", "roman": "AH-ngoh", "english": "six", "category": "numbers" },
+    { "native": "aeiu", "roman": "ah-EH-ee-oo", "english": "seven", "category": "numbers" },
+    { "native": "aoju", "roman": "ah-OH-yoo", "english": "eight", "category": "numbers" },
+    { "native": "ado", "roman": "AH-doh", "english": "nine", "category": "numbers" },
+    { "native": "ata", "roman": "AH-tah", "english": "ten", "category": "numbers" },
+
+    { "native": "edamauw", "roman": "eh-dah-MOW", "english": "left", "category": "directions" },
+    { "native": "edamarùm", "roman": "eh-dah-MAH-room", "english": "right", "category": "directions" },
+    { "native": "eimwi", "roman": "AIM-wee", "english": "straight on", "category": "directions" },
+    { "native": "ine", "roman": "EE-neh", "english": "here", "category": "directions" },
+    { "native": "emedena", "roman": "eh-meh-DEH-nah", "english": "road, street", "category": "directions" },
+    { "native": "tekawa", "roman": "teh-KAH-wah", "english": "town", "category": "directions" },
+
+    { "native": "duwen", "roman": "DOO-wen", "english": "meat", "category": "food" },
+    { "native": "iū", "roman": "EE-oo", "english": "fish", "category": "food" },
+    { "native": "ebudabud", "roman": "eh-boo-DAH-bood", "english": "vegetables", "category": "food" },
+    { "native": "ereid", "roman": "eh-RAYD", "english": "rice", "category": "food" },
+    { "native": "kabe", "roman": "KAH-beh", "english": "coffee", "category": "food" },
+    { "native": "ekaburoro", "roman": "eh-kah-boo-ROH-roh", "english": "beer", "category": "food" },
+    { "native": "eren", "roman": "EH-ren", "english": "to drink", "category": "food" },
+
+    { "native": "monni", "roman": "MON-nee", "english": "money", "category": "shopping" },
+    { "native": "ekorob", "roman": "eh-KOH-rob", "english": "card, ticket", "category": "shopping" },
+    { "native": "ouwak pumwen", "roman": "OH-wak POOM-wen", "english": "expensive", "category": "shopping" },
+    { "native": "baida", "roman": "BYE-dah", "english": "open", "category": "shopping" },
+    { "native": "jimwa", "roman": "YIM-wah", "english": "closed", "category": "shopping" },
+
+    { "native": "ñabumine", "roman": "ngah-boo-MEE-neh", "english": "today", "category": "time" },
+    { "native": "jaran", "roman": "YAH-ran", "english": "tomorrow", "category": "time" },
+    { "native": "ñage", "roman": "NGAH-geh", "english": "now", "category": "time" },
+    { "native": "ijoran", "roman": "ee-YOH-ran", "english": "morning", "category": "time" },
+
+    { "native": "boritiman", "roman": "boh-ree-tee-MAHN", "english": "police officer", "category": "emergency" },
+    { "native": "ewak in arak", "roman": "EH-wak in AH-rak", "english": "hospital", "category": "emergency" },
+    { "native": "dogida", "roman": "doh-GEE-dah", "english": "doctor", "category": "emergency" }
+  ]
+}

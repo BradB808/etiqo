@@ -1,0 +1,464 @@
+{
+  "id": "mm",
+  "tagline": "Shoes off, voice down, politics never out loud",
+  "overview": "Myanmar runs on Theravada Buddhism, on hierarchy by age, and on an almost physical dislike of confrontation — gentleness and a smile get you further here than anywhere in the region. Since the 2021 coup it is also a country where an ordinary opinion can cost a local their freedom, so the most important cultural rule is knowing which conversations not to start. Check your government's travel advice before you go: large areas are conflict zones or require permits, and the situation changes fast.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 3,
+    "directness": 1,
+    "personalSpace": 3,
+    "hierarchy": 5,
+    "expressiveness": 2
+  },
+  "greeting": {
+    "native": "မင်္ဂလာပါ",
+    "roman": "Mingalaba",
+    "english": "Hello (literally 'auspiciousness to you')",
+    "note": "Say it with a small nod and a smile; a slight bow rather than a handshake, and never a hug, a kiss or a back-slap."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Greetings here are verbal and gentle rather than physical. 'Mingalaba' is slightly formal — it's what schoolchildren chant — but it's exactly right coming from a foreigner, and it will be met with delight.",
+      "rules": [
+        {
+          "title": "Nod, don't grab",
+          "body": "The traditional greeting involves no touching at all: a small bow of the head with your hands at your sides or lightly together. Handshakes are normal in Yangon business settings, but let the other person offer first, and especially let a woman offer first. Hugging and cheek-kissing are not done.",
+          "severity": "important",
+          "do": "Say 'mingalaba' with a small bow and wait for a hand to be offered",
+          "dont": "Don't hug, kiss or slap the back of someone you've just met"
+        },
+        {
+          "title": "There are no surnames — use the whole name",
+          "body": "Burmese names aren't split into first and family names, so they can never be shortened. Add the honorific instead: U for an older or senior man, Daw for an older or senior woman, Ko and Ma for peers, Saya or Sayama for a teacher. Daw Aung San Suu Kyi is never 'Ms Suu Kyi'.",
+          "severity": "essential",
+          "do": "Use U, Daw, Ko or Ma with the person's full name, every time",
+          "dont": "Don't shorten a Burmese name or invent a surname from part of it"
+        },
+        {
+          "title": "Monks are greeted on their own terms",
+          "body": "You don't shake a monk's hand or call him by name — 'Bhante' or 'Sayadaw' is how he's addressed, and you sit or stand lower than he does. Women must never touch a monk or pass anything into his hands: put the item down, or place it on the cloth he holds out for exactly this purpose.",
+          "severity": "essential",
+          "do": "Keep your head lower than a monk's and place offerings down, not into hands",
+          "dont": "Don't offer a monk your hand, and women shouldn't touch a monk at all"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Rice is so central that 'have you eaten rice yet?' is a standard greeting. Curries arrive all at once with a crowd of free side dishes, and the teashop — not the restaurant — is where the country actually socialises.",
+      "rules": [
+        {
+          "title": "Spoon in the right hand, fork in the left",
+          "body": "The spoon does the eating and the fork just pushes food onto it; chopsticks only appear with noodle dishes. If you're eating by hand, as is common with rice in family homes, it's the right hand only and just the fingertips. Serve yourself small amounts and go back rather than loading the plate.",
+          "severity": "important",
+          "do": "Eat from the spoon in your right hand and use the fork only to push",
+          "dont": "Don't eat with your left hand or put the fork in your mouth"
+        },
+        {
+          "title": "The eldest eats first, always",
+          "body": "Nobody starts until the oldest person at the table has been served and has begun, and the best portions are offered upward by age. Fill others' glasses before your own. In a family home you may be offered the choicest piece as the guest — take it, and thank the cook directly.",
+          "severity": "important",
+          "do": "Wait for the eldest to start, and serve them before yourself",
+          "dont": "Don't take the first or the best portion because you're the guest"
+        },
+        {
+          "title": "Teashops run on their own etiquette",
+          "body": "Sweet milky tea is ordered by strength — 'cho seint' for less sweet — and the snacks already on your table are charged for only if you eat them. Calling a waiter with a loud kissing sound is completely normal in a teashop and rude absolutely everywhere else. Sit long; that's the point of the place.",
+          "severity": "good-to-know",
+          "do": "Order tea by sweetness and pay only for the plated snacks you touch",
+          "dont": "Don't use the teashop kissing sound to summon anyone outside one"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Homes and religious buildings share one rule: what's on your feet stays outside. Hospitality is quiet and generous, and refusing everything is more awkward than accepting a little.",
+      "rules": [
+        {
+          "title": "Shoes and socks off, from the bottom step",
+          "body": "At a pagoda the whole compound is barefoot territory, starting at the foot of the entrance stairway — not at the shrine door — and socks come off too. No exception is made for foreigners, monks' assistants or the very hot marble at midday. Go early or late, and carry wipes.",
+          "severity": "essential",
+          "do": "Remove shoes and socks at the base of any pagoda stairway and in homes",
+          "dont": "Don't keep socks on inside a pagoda compound or a private house"
+        },
+        {
+          "title": "Right hand to give, left hand on the elbow",
+          "body": "Money, gifts, business cards and food are passed with the right hand while the left hand touches your own right elbow or forearm — the classic Burmese gesture of respect. Two hands together works too. Handing something over with the left hand alone is genuinely rude.",
+          "severity": "important",
+          "do": "Pass everything with your right hand, left hand touching your right elbow",
+          "dont": "Don't hand money, cards or gifts over with your left hand"
+        },
+        {
+          "title": "Bring fruit or cake, and sit low",
+          "body": "Visiting a home, bring fruit, sweets or a cake for the household and something small for the children — alcohol only if you know they drink. Once inside, sit lower than any elder present, keep your feet tucked away behind you, and never step over someone's legs or over food on the floor.",
+          "severity": "important",
+          "do": "Take fruit or cake, and sit lower than the elders in the room",
+          "dont": "Don't step over anyone's outstretched legs or over food on a mat"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Conversation is soft, indirect and heavily governed by 'ah-nar-de' — the reluctance to impose, embarrass or make anyone lose face. A smile can mean amusement, apology or acute discomfort, so read the situation, not the face.",
+      "rules": [
+        {
+          "title": "'Ah-nar-de' means yes can mean no",
+          "body": "People will avoid refusing you, contradicting you or delivering bad news, because doing so feels like an imposition. Ask open questions rather than yes-or-no ones, always offer an easy exit ('if it's difficult, no problem at all'), and confirm arrangements twice in different words.",
+          "severity": "important",
+          "do": "Offer an easy way to decline and check important answers a second time",
+          "dont": "Don't treat an agreeable yes as a firm commitment"
+        },
+        {
+          "title": "Anger loses you everything",
+          "body": "Raising your voice, pointing, or visibly losing patience is deeply embarrassing to everyone watching and permanently marks you as someone with no self-control. The person you shouted at will smile — and will also stop helping you. Slow down, smile back, and repeat the request gently.",
+          "severity": "essential",
+          "do": "Keep your voice low and your face calm, however slow things are",
+          "dont": "Don't shout, point or make a scene in public, ever"
+        },
+        {
+          "title": "Don't ask locals about politics",
+          "body": "Since the 2021 coup, criticising the military has been criminalised and people have been jailed over social media posts and private remarks. Asking someone what they think about the government puts them at risk, not you. Don't record political conversations, don't post identifiable photos of people, and let anyone who wants to talk raise it themselves.",
+          "severity": "essential",
+          "do": "Let locals raise politics, in private, entirely on their own terms",
+          "dont": "Don't ask people their political views or post their photos online"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Modesty is the default for everyone, and religious sites enforce it without exception. Traditional dress is still everyday dress here, not a costume for festivals.",
+      "rules": [
+        {
+          "title": "Shoulders and knees at every religious site",
+          "body": "No shorts, no short skirts, no sleeveless tops and no see-through leggings — for men as well as women. Shwedagon and the bigger pagodas turn people away or make them buy a longyi at the gate. Nobody minds you being warm; they mind you arriving dressed for a beach.",
+          "severity": "essential",
+          "do": "Keep shoulders and knees covered at pagodas, monasteries and shrines",
+          "dont": "Don't turn up at a pagoda in shorts, vest tops or gym leggings"
+        },
+        {
+          "title": "The longyi is real clothing, worn daily",
+          "body": "Men wear the paso knotted at the front and women the htamein folded and tucked at the side; both are cool, cheap and universally approved of on visitors. Buy one and ask the shopkeeper to teach you the knot. Bear in mind it comes undone if you sit carelessly, which everyone finds funnier than you will.",
+          "severity": "good-to-know",
+          "do": "Buy a longyi and get the shop to show you how to tie it properly",
+          "dont": "Don't treat the longyi as fancy dress or wear it half-tied"
+        },
+        {
+          "title": "Nothing of a woman's hangs above head height",
+          "body": "Traditional belief holds that a man's hpon — spiritual standing — is diminished by passing beneath women's lower garments. In practice, women's longyis are washed separately and hung low, and laundry never hangs over a doorway or walkway. It costs you nothing to follow the local pattern.",
+          "severity": "good-to-know",
+          "do": "Hang laundry low and never above a doorway someone walks through",
+          "dont": "Don't drape clothes over a balcony rail above a public path"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Business is hierarchical, relationship-first and slow, and sanctions and banking restrictions make the practicalities harder than the manners. Viber and Facebook Messenger do more work than email.",
+      "rules": [
+        {
+          "title": "Speak to the most senior person",
+          "body": "Address the eldest or highest-ranking person present, hand over business cards with the right hand and the left touching your elbow, and read the card you receive before putting it away. Nobody will contradict a senior in the room, so the honest conversation happens afterwards and privately.",
+          "severity": "important",
+          "do": "Direct questions to the most senior person and follow up privately",
+          "dont": "Don't put a senior person on the spot in front of their juniors"
+        },
+        {
+          "title": "Astrologers set the calendar",
+          "body": "Openings, signings, weddings and moves are timed to auspicious days by an astrologer, and dates can shift on that basis. Full-moon days are public holidays, no weddings happen during Buddhist Lent from around July to October, and the country simply closes for a week at Thingyan in mid-April.",
+          "severity": "good-to-know",
+          "do": "Confirm dates well ahead and expect auspicious timing to override yours",
+          "dont": "Don't schedule anything important around mid-April or a full-moon day"
+        },
+        {
+          "title": "Assume nothing digital is private",
+          "body": "A 2025 cybersecurity law criminalises unauthorised VPN use, phones are sometimes checked at checkpoints, and internet shutdowns are common in conflict-affected areas. Keep work on devices you can afford to hand over, don't store anything that could implicate a local contact, and use Viber or Messenger for day-to-day contact.",
+          "severity": "essential",
+          "do": "Travel with a clean phone and keep local contacts' details off it",
+          "dont": "Don't leave political messages or contacts on a device at a checkpoint"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Since the coup, the practicalities have changed more than the manners: banking barely works for foreigners, some regions are closed, and checkpoints are part of ordinary travel.",
+      "rules": [
+        {
+          "title": "Bring pristine US dollars",
+          "body": "International cards and ATMs are largely unusable for foreigners, so you need cash. Bring crisp, unfolded, unmarked US$100 notes — anything torn, stamped or scribbled on gets refused outright — and change them at a licensed counter. Kyat notes come in bricks; carry a bag.",
+          "severity": "essential",
+          "do": "Bring flawless US$100 bills and budget your whole trip in cash",
+          "dont": "Don't rely on ATMs, or bring dollars that are creased, marked or torn"
+        },
+        {
+          "title": "Checkpoints, curfews and closed areas",
+          "body": "Large parts of Shan, Kachin, Rakhine, Chin and Karen states are conflict-affected or need permits, curfews apply in some towns, and vehicle checkpoints are routine. Keep your passport and hotel details with you, answer questions politely and briefly, and don't film or photograph the checkpoint.",
+          "severity": "essential",
+          "do": "Check which townships are open, carry your passport, answer calmly",
+          "dont": "Don't film soldiers, checkpoints or police, even from a moving car"
+        },
+        {
+          "title": "You must stay in licensed accommodation",
+          "body": "Foreigners are required to sleep in registered hotels and guesthouses, and the paperwork is passed to the authorities. Accepting a kind invitation to stay in a family's house without it being registered with the ward office creates problems for your hosts, not for you.",
+          "severity": "essential",
+          "do": "Stay in licensed guesthouses and let hosts decide what's safe for them",
+          "dont": "Don't sleep at a friend's house without the household registering it"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Around nine in ten people are Theravada Buddhist, with the nats — pre-Buddhist spirits — quietly accommodated alongside. Buddhist imagery is protected by law as well as custom, and foreigners have gone to prison for getting it wrong.",
+      "rules": [
+        {
+          "title": "Buddha images are not decoration",
+          "body": "Insulting religion carries prison sentences, and foreigners have been jailed and deported over a Buddha image used in a bar advert and over Buddha tattoos. Cover any Buddha tattoo, don't wear Buddha prints, never turn your back to an image for a selfie, and don't climb on stupas. Exporting antique Buddha images is also illegal.",
+          "severity": "essential",
+          "do": "Cover Buddha tattoos and keep images out of jokes, adverts and selfies",
+          "dont": "Don't pose with your back to a Buddha or climb on a stupa for a photo"
+        },
+        {
+          "title": "Feet low, heads untouched",
+          "body": "Feet are the lowest and least clean part of the body: never point your soles at a person, a monk or a Buddha image, don't cross your legs in a shrine, and tuck your feet behind you when sitting on the floor. The head is the highest, so don't pat anyone on the head — not even a child.",
+          "severity": "essential",
+          "do": "Sit with your feet tucked back and away from any image or person",
+          "dont": "Don't point your feet at anyone or touch an adult's or child's head"
+        },
+        {
+          "title": "The name of the country is political",
+          "body": "'Myanmar' and 'Burma' are both used, and which one someone picks often signals where they stand — many exiles and some governments still say Burma, while most people inside the country say Myanmar. Follow whatever your host uses. The Rohingya crisis and ethnic conflicts are subjects to leave entirely alone with strangers.",
+          "severity": "important",
+          "do": "Use whichever name your host uses and don't correct anyone's choice",
+          "dont": "Don't raise the Rohingya or ethnic conflicts with people you've just met"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You're introduced to an older businessman named Aung Myint. How do you address him?",
+      "options": [
+        "Mr Myint",
+        "U Aung Myint",
+        "Aung",
+        "Mr Aung Myint"
+      ],
+      "answer": 1,
+      "explain": "Burmese names have no surnames and are never shortened. 'U' is the honorific for an older or senior man, placed in front of the whole name.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "You reach the bottom of the stairway up to Shwedagon Pagoda. What comes off?",
+      "options": [
+        "Shoes at the shrine entrance at the top",
+        "Nothing — foreigners are exempt from the barefoot rule",
+        "Shoes here, socks at the top of the stairs",
+        "Shoes and socks, right here at the bottom step"
+      ],
+      "answer": 3,
+      "explain": "The entire pagoda compound is barefoot ground, starting at the foot of the stairway. Socks count as footwear, and there are no exceptions for visitors.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "A woman wants to hand a donation to a monk collecting alms. What's correct?",
+      "options": [
+        "Place it in his bowl or on the cloth he offers, without touching him",
+        "Pass it directly into his hand with both of hers",
+        "Ask a man standing nearby to pass it for her",
+        "Bow first, then put it into his hand with the right hand only"
+      ],
+      "answer": 0,
+      "explain": "Monks in Myanmar don't take anything directly from a woman's hand. The bowl, or the cloth he holds out, exists precisely to solve this.",
+      "difficulty": 3,
+      "category": "greetings"
+    },
+    {
+      "q": "Lunch is served in a family home and you're the guest of honour. When do you start eating?",
+      "options": [
+        "Immediately — the guest is expected to begin",
+        "After the eldest person has been served and has started",
+        "As soon as the host says 'sa ba' once",
+        "When the youngest child has been given food"
+      ],
+      "answer": 1,
+      "explain": "Age outranks everything at a Burmese table, guest status included. Wait for the eldest, and serve them before you serve yourself.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "In a Yangon teashop you need the waiter's attention. What's normal here?",
+      "options": [
+        "Snap your fingers above your head",
+        "Stand up and walk to the counter",
+        "Make a loud kissing sound",
+        "Call out 'saya' across the room"
+      ],
+      "answer": 2,
+      "explain": "The kissing sound is standard teashop practice and nobody blinks. Use it anywhere other than a teashop or restaurant and it's crude.",
+      "difficulty": 3,
+      "category": "dining"
+    },
+    {
+      "q": "A taxi driver asks what you think of the military government. What do you say?",
+      "options": [
+        "Give an honest opinion — he asked first",
+        "Say you support the resistance, quietly",
+        "Argue the other side to see what he says",
+        "Deflect warmly and change the subject"
+      ],
+      "answer": 3,
+      "explain": "Criticism of the military is criminalised and people have been jailed for remarks and posts. Your answer risks his freedom far more than yours.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You're climbing to a hilltop pagoda near Bagan on a 38-degree afternoon. What do you wear?",
+      "options": [
+        "Shorts and a T-shirt — nobody minds outside Yangon",
+        "Leggings and a sleeveless top, with a scarf for the shrine",
+        "Long trousers or a longyi, with your shoulders covered",
+        "Whatever's coolest, then borrow a shawl at the entrance"
+      ],
+      "answer": 2,
+      "explain": "Knees and shoulders covered applies to men as well as women at every religious site, and leggings don't count. A longyi at the gate costs almost nothing.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You have a small Buddha tattoo on your calf. What should you do in Myanmar?",
+      "options": [
+        "Nothing — it shows respect for the religion",
+        "Explain its meaning if anyone asks",
+        "Keep it covered for the whole trip",
+        "Cover it only inside pagodas"
+      ],
+      "answer": 2,
+      "explain": "Foreigners have been detained and deported over Buddha tattoos and Buddha imagery used casually. Long trousers for the trip is the cheap solution.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "How should you plan to pay for a two-week trip around Myanmar?",
+      "options": [
+        "Crisp, unmarked US$100 notes changed at licensed counters",
+        "A credit card, with cash as a backup",
+        "ATM withdrawals in kyat as you go",
+        "Mobile payment apps linked to your home bank"
+      ],
+      "answer": 0,
+      "explain": "Foreign cards and ATMs are largely unusable, and dollar notes that are torn, folded or written on get rejected outright by money changers.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "Your partner meeting is set for the 12th, then moved to the 15th with no explanation. Why, most likely?",
+      "options": [
+        "A negotiating tactic to unsettle you",
+        "The senior decision-maker is unavailable",
+        "An astrologer identified the 15th as the auspicious day",
+        "A public holiday you weren't told about"
+      ],
+      "answer": 2,
+      "explain": "Auspicious dates chosen by an astrologer routinely determine signings, openings and moves — and they quietly outrank your calendar.",
+      "difficulty": 3,
+      "category": "businessWork"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "မင်္ဂလာပါ",
+      "roman": "Mingalaba",
+      "english": "Hello",
+      "context": "Works at any hour, with a small bow and a smile"
+    },
+    {
+      "native": "ကျေးဇူးတင်ပါတယ်",
+      "roman": "Kyay-zu tin ba de",
+      "english": "Thank you",
+      "context": "The full polite form; worth learning properly"
+    },
+    {
+      "native": "ကျေးဇူးပြု၍",
+      "roman": "Kyay-zu pyu ywe",
+      "english": "Please",
+      "context": "Goes in front of a request, like 'kindly'"
+    },
+    {
+      "native": "တောင်းပန်ပါတယ်",
+      "roman": "Taung-ban ba de",
+      "english": "I'm sorry / I apologise",
+      "context": "For real apologies rather than squeezing past someone"
+    },
+    {
+      "native": "သွားတော့မယ်",
+      "roman": "Thwa daw me",
+      "english": "I'll be going now (goodbye)",
+      "context": "The natural way to take your leave of a household"
+    },
+    {
+      "native": "ဘယ်လောက်လဲ",
+      "roman": "Beh lauk le",
+      "english": "How much is it?",
+      "context": "Markets, taxis and teashops — say it with a smile"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Shoes and socks off at the bottom of every pagoda stairway",
+    "Give and receive with the right hand, left hand on your elbow",
+    "Never point your feet at a person, a monk or a Buddha image",
+    "Bring flawless US$100 notes — cards mostly don't work",
+    "Don't ask locals about politics; the risk is theirs, not yours",
+    "Cover shoulders and knees at every religious site, men included"
+  ],
+  "taboos": [
+    {
+      "title": "Buddha imagery used casually",
+      "why": "Foreigners have been jailed and deported over a Buddha image in a bar advert and over Buddha tattoos. Insulting religion is a criminal offence, not a matter of taste."
+    },
+    {
+      "title": "Photographing soldiers or checkpoints",
+      "why": "Your phone can be searched and your images used against you or whoever appears in them. Detention over a single photo is a realistic outcome."
+    },
+    {
+      "title": "Touching someone's head",
+      "why": "The head is the most spiritually elevated part of the body. Ruffling a child's hair, meant warmly, still reads as a small violation to the parents watching."
+    },
+    {
+      "title": "Posting identifiable photos of locals",
+      "why": "A face, a location and a caption can be enough to bring trouble to someone who was simply kind to you. Ask before you post, not just before you shoot."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Loud kissing sound",
+      "meaning": "The standard way to call a waiter in a teashop or restaurant, and only there. Directed at a person anywhere else it's crude and insulting.",
+      "warning": false
+    },
+    {
+      "gesture": "Soles of the feet showing",
+      "meaning": "Crossing your legs so a sole faces someone, or stretching your feet toward a shrine, is a serious insult. Tuck your feet behind you when seated.",
+      "warning": true
+    },
+    {
+      "gesture": "Beckoning palm-up",
+      "meaning": "An upturned hand with a crooked finger is how you'd call an animal. Beckon with your palm down and fingers scooping toward you instead.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "The traditional Burmese week has eight days — Wednesday splits into morning and afternoon — and your birth day decides your planet, your animal sign and which corner of the pagoda you pray at.",
+    "Myanmar is one of the few places on earth that eats tea rather than drinks it: lahpet thoke is a salad of fermented tea leaves, crunchy beans, garlic and tomato.",
+    "The capital moved overnight in 2005 to purpose-built Naypyidaw, which has a twenty-lane highway that is almost always empty.",
+    "The tip of Shwedagon Pagoda is studded with thousands of diamonds, topped by a single stone of about 76 carats that catches the sun at dawn."
+  ],
+  "tipping": {
+    "summary": "Not traditional, genuinely appreciated in tourism — small kyat notes, handed over discreetly",
+    "restaurant": "Round up, or 5% at a smarter restaurant",
+    "taxi": "No tip; agree the fare before getting in",
+    "hotel": "1,000-2,000 kyat for a porter",
+    "cafeBar": "Leave the small change on the table"
+  },
+  "bestPhrase": "Mingalaba (hello — say it with a small bow and watch the room warm up)"
+}

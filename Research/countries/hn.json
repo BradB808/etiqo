@@ -1,0 +1,464 @@
+{
+  "id": "hn",
+  "tagline": "Formal words, warm hands, and everything is ahorita",
+  "overview": "Honduras runs on courtesy and personal connection: you greet everyone, you use titles, and you never quite say no outright. Life is organised around family, faith and the long midday lunch, and a stranger who is polite and a little patient is treated remarkably well. Learn to say 'va pues', accept the coffee you are offered, and keep your valuables out of sight in the cities.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 2,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "Buenos días",
+    "roman": "Buenos dias",
+    "english": "Good morning",
+    "note": "A firm handshake and eye contact with men; with women who already know you, a light kiss or cheek-touch on the right cheek."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Hondurans greet more formally than the relaxed tropical setting suggests, and they greet everybody — not just the person they came to see. Getting the pronoun and the title right instantly marks you as someone who was raised properly.",
+      "rules": [
+        {
+          "title": "Start with usted, wait to be offered vos",
+          "body": "Honduras is a voseo country: friends and family say 'vos' ('¿vos venís?') rather than 'tú', which sounds bookish here. But you start with 'usted' for anyone older, senior, or newly met, and switch only when they switch or say 'podés tutearme'. Older Hondurans often keep using usted with each other for decades.",
+          "severity": "important",
+          "do": "Use usted until the other person drops it first",
+          "dont": "Don't open with vos to an older person or a shopkeeper you've just met"
+        },
+        {
+          "title": "Titles do the heavy lifting",
+          "body": "Anyone with a degree is addressed by their title: Licenciado or Licenciada for a graduate, Ingeniero for an engineer, Doctor for a physician or PhD, Profe for a teacher. Older neighbours and respected elders get Don or Doña plus their first name. Using the title in the first sentence is the single fastest way to be taken seriously.",
+          "severity": "important",
+          "do": "Say 'Buenos días, Licenciada' or 'Doña Marta' rather than a bare name",
+          "dont": "Don't use a first name alone with someone senior until invited to"
+        },
+        {
+          "title": "Greet the whole room, one by one",
+          "body": "Walking into an office, a waiting room or a family kitchen without acknowledging everyone is genuinely rude. A general 'Buenas' works as you enter, then handshakes or a cheek greeting around the group, and the same performance in reverse when you leave. Skipping the goodbye round is remembered longer than the hello.",
+          "severity": "important",
+          "do": "Say 'Buenas' on entering and shake hands around the room before sitting",
+          "dont": "Don't slip out of a gathering without saying goodbye to each person"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "The midday meal is the anchor of the Honduran day, and food is offered generously and often. Eating is relaxed about utensils but firm about the small verbal courtesies around the table.",
+      "rules": [
+        {
+          "title": "Almuerzo at noon is the real meal",
+          "body": "Lunch runs roughly 12 to 1.30 and is the biggest plate of the day: rice, beans, plantain, a piece of meat and a stack of tortillas. Offices empty, shops shut, and a business lunch will be long. Dinner around 7 is lighter, and breakfast is early and substantial, often a baleada eaten standing up on the way to work.",
+          "severity": "good-to-know",
+          "do": "Schedule meetings before noon or after 2pm",
+          "dont": "Don't expect a restaurant kitchen to be at full speed at 3pm"
+        },
+        {
+          "title": "Buen provecho, every single time",
+          "body": "You say 'buen provecho' when you sit down to eat, when you pass a table of people eating, and when you leave a room where food is being served. Strangers say it to strangers in a comedor. Not saying it feels, to Hondurans, like walking past someone without looking at them.",
+          "severity": "important",
+          "do": "Say 'buen provecho' as you pass anyone eating, even people you don't know",
+          "dont": "Don't start eating before your host has said it or begun"
+        },
+        {
+          "title": "Whoever invites, pays",
+          "body": "The person who proposed the meal settles the whole bill, and splitting it item by item feels cold. Offer to pay once, accept graciously if you are overruled, and return the favour next time. To ask for the bill, catch the server's eye and mime signing in the air, or say 'la cuenta, por favor'.",
+          "severity": "important",
+          "do": "Reciprocate on the next occasion instead of insisting on splitting",
+          "dont": "Don't pull out a calculator to divide the bill in front of Honduran hosts"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Honduran hospitality is real and often exceeds what a household can comfortably afford, which is exactly why you accept it. Homes are opened readily, and the guest's job is to eat, praise the cook and not stand on ceremony.",
+      "rules": [
+        {
+          "title": "Never refuse the coffee",
+          "body": "Coffee, a cold Coca-Cola or a plate of something will arrive within minutes of you sitting down, and 'no thank you' is heard as rejecting the household rather than declining a drink. Take it, even if you only sip. Honduras grows more coffee than any of its neighbours and people are proud of what is in the cup.",
+          "severity": "essential",
+          "do": "Accept whatever is offered and say 'está muy rico'",
+          "dont": "Don't wave away food or drink in a Honduran home, however full you are"
+        },
+        {
+          "title": "Bring something edible and shareable",
+          "body": "A cake or bread from a good panadería, a two-litre bottle of soda, or a bottle of Flor de Caña rum is the right register for a house visit. If there are children, sweets for them land better than anything for the adults. Keep it modest: an expensive gift creates an obligation the family may struggle to repay.",
+          "severity": "good-to-know",
+          "do": "Bring pan dulce, soda or rum, plus something small for the kids",
+          "dont": "Don't arrive with a luxury gift that outclasses the household"
+        },
+        {
+          "title": "Confirm the invitation the day before",
+          "body": "'Vení a la casa' is a sincere invitation but rarely a scheduled one, and a plan made a week ago is assumed to be reconfirmed by WhatsApp. Message the day before or the same morning to fix a time, and expect the visit to run long. Shoes stay on indoors; there is no shoe-removal ritual here.",
+          "severity": "good-to-know",
+          "do": "Send a WhatsApp the morning of the visit to confirm the time",
+          "dont": "Don't treat an unconfirmed invitation as a fixed appointment"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Hondurans are warm, jokey and physically close in conversation, and almost never blunt. The information you need is usually wrapped in softeners, so you have to listen for what is not being said.",
+      "rules": [
+        {
+          "title": "Fíjese que… means no",
+          "body": "A direct 'no' is considered harsh, so refusals arrive as explanations: 'fíjese que…' (the thing is…), 'está un poco difícil', or an enthusiastic 'sí, cómo no' that never turns into action. Take the softener seriously rather than pushing for a firm answer. If you need a yes or no, ask a gentle follow-up rather than demanding commitment.",
+          "severity": "important",
+          "do": "Read 'fíjese que' and 'está difícil' as a polite refusal",
+          "dont": "Don't press someone into an explicit no; you'll embarrass you both"
+        },
+        {
+          "title": "Ahorita is not now",
+          "body": "'Ahorita' means anything from five minutes to tomorrow, 'al ratito' means a while, and 'ya voy' can be said from another town. This is not dishonesty; it is a language that avoids hard commitments. If timing genuinely matters, ask for a clock time and confirm it again on the day.",
+          "severity": "important",
+          "do": "Ask '¿a qué hora exactamente?' when a time actually matters",
+          "dont": "Don't build a tight schedule around the word ahorita"
+        },
+        {
+          "title": "Personal questions are friendliness",
+          "body": "Within minutes you will be asked whether you are married, how many children you have, how old you are and where your family is. It is warmth, not interrogation, and a cheerful vague answer is perfectly acceptable. Asking the same back is the correct move; asking about someone's income or their politics is not.",
+          "severity": "good-to-know",
+          "do": "Ask about their family and children in return — it builds trust fast",
+          "dont": "Don't bristle at questions about your marital status or your age"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Honduras is hot, but Hondurans do not dress like it is a holiday. Clean, pressed and put-together reads as respectable; scruffy reads as someone who did not think the occasion mattered.",
+      "rules": [
+        {
+          "title": "Neat beats casual, always",
+          "body": "Ironed shirts, closed shoes and tidy hair are the baseline in Tegucigalpa and San Pedro Sula, even in serious heat. Shorts on adult men are for the coast, the Bay Islands and the weekend, not for a city office or a government building. Guayaberas are a legitimate smart option for men in the hot lowlands.",
+          "severity": "important",
+          "do": "Pack one pressed shirt and closed shoes for offices and dinners",
+          "dont": "Don't wear beachwear or flip-flops into a bank, church or ministry"
+        },
+        {
+          "title": "Cover up for church and for villages",
+          "body": "Shoulders and knees covered for Mass and for the Basílica de Suyapa, hats off inside, and no visible swimwear anywhere except the beach itself. Rural Lenca and Garífuna communities are more conservative than the beach towns, so dial the outfit up when you leave the coast.",
+          "severity": "important",
+          "do": "Carry a light shirt or scarf to cover shoulders before entering a church",
+          "dont": "Don't walk through a village or town centre in a bikini top or bare chest"
+        },
+        {
+          "title": "Leave the good watch in the safe",
+          "body": "Visible jewellery, a big camera round the neck and a phone in your hand are the main things that attract street robbery in Tegucigalpa and San Pedro Sula. Carry a cheap phone for the street, keep cards and cash in separate pockets, and hand over anything demanded without argument. Robberies here are usually about the object, not you.",
+          "severity": "essential",
+          "do": "Wear nothing on the street you'd be upset to lose",
+          "dont": "Don't resist or chase if someone takes your bag or phone"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Business here is personal before it is contractual, and hierarchical once it is. Deals move at the speed of trust, and trust is built over coffee and a shared lunch rather than over email.",
+      "rules": [
+        {
+          "title": "Arrive on time; expect to wait",
+          "body": "You are expected to be punctual as a foreigner and as a sign of respect, but the meeting may start twenty or thirty minutes late and nobody will apologise much. Bring something to read and do not visibly fume. Government offices in Tegucigalpa run slower than private business in San Pedro Sula, which is the country's commercial engine.",
+          "severity": "important",
+          "do": "Turn up on the dot, and pad an hour of slack after every meeting",
+          "dont": "Don't make pointed remarks about the delay when your counterpart arrives"
+        },
+        {
+          "title": "Relationship first, agenda second",
+          "body": "The first ten or fifteen minutes are family, football and coffee, and cutting them short to get to the numbers reads as cold and slightly untrustworthy. Expect several meetings before anything is decided, and expect the decision to be made by the most senior person in the room regardless of who has been doing the talking.",
+          "severity": "important",
+          "do": "Let the small talk run its course before opening your folder",
+          "dont": "Don't negotiate hard with a junior who has no authority to agree"
+        },
+        {
+          "title": "WhatsApp is the office",
+          "body": "Contracts may be formal but the working day happens on WhatsApp, including with clients, ministries and suppliers, often as voice notes rather than typed messages. Replies to formal email can be slow; a WhatsApp gets answered. Business hours are roughly 8 to 5 with a real lunch break, and many shops open Saturday mornings.",
+          "severity": "good-to-know",
+          "do": "Ask for a WhatsApp number at the first meeting and use it",
+          "dont": "Don't assume silence on email means you've been refused"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Getting around Honduras is cash-based, informal and sociable, and the practical rules matter more than the polite ones. A little planning around transport and money removes most of the friction of a trip.",
+      "rules": [
+        {
+          "title": "Know your bus: rapidito, directo, or ferry",
+          "body": "City transport is the rapidito minibus, paid in cash to the driver or helper as you board, with '¡Parada!' shouted when you want off. Between cities, pay for the executive services such as Hedman Alas or the direct lines rather than the cheapest chicken bus, and avoid intercity travel after dark. To the Bay Islands, the Galaxy Wave and Utila ferries leave from La Ceiba.",
+          "severity": "important",
+          "do": "Book the direct executive bus and travel between cities in daylight",
+          "dont": "Don't take intercity buses or unmarked taxis at night"
+        },
+        {
+          "title": "Ask before you photograph anyone",
+          "body": "A smile and '¿Puedo tomarle una foto?' turns a suspicious moment into a warm one, especially in Lenca markets and Garífuna villages where people are tired of being photographed as scenery. Never photograph soldiers, police, checkpoints or prison walls. Children should never be photographed without a parent's explicit yes.",
+          "severity": "essential",
+          "do": "Ask permission first, and show people the photo afterwards",
+          "dont": "Don't point a camera at police, military or any checkpoint"
+        },
+        {
+          "title": "Carry lempiras in small notes",
+          "body": "Cards work in city supermarkets, malls and hotels but not in pulperías, buses, markets or most of the countryside, and nobody ever has change for a 500 lempira note. Break big notes at supermarkets and keep a stack of 20s and 50s. Some Bay Islands and border businesses will quote in US dollars; you can pay in lempiras almost everywhere else.",
+          "severity": "important",
+          "do": "Keep a pocket of 20 and 50 lempira notes for buses and pulperías",
+          "dont": "Don't rely on ATMs outside cities, or on cards outside malls and hotels"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Honduras is visibly religious, split between a long Catholic tradition and fast-growing evangelical churches, and the calendar bends around both. A handful of laws and sensitivities are worth knowing before you arrive.",
+      "rules": [
+        {
+          "title": "Ley seca: the country goes dry",
+          "body": "During Semana Santa — especially Good Friday — and across national election weekends, municipalities and the national authorities impose a ley seca banning the sale and consumption of alcohol, with fines running into thousands of lempiras. Bars shut, supermarkets rope off the beer aisle, and enforcement is real. Dates shift by year and by municipality, so check locally.",
+          "severity": "essential",
+          "do": "Check for a ley seca before Holy Week and any election weekend",
+          "dont": "Don't assume a hotel bar can serve you during a declared dry period"
+        },
+        {
+          "title": "Faith is public, and it is mixed",
+          "body": "Roughly half the country is Catholic and a large and growing share is evangelical, and both are woven into ordinary speech: 'si Dios quiere', 'primero Dios', a blessing at the end of a call. The Virgin of Suyapa, a six-centimetre wooden figure in Tegucigalpa, is the national patron and her feast on 3 February fills the city. Treat all of it straight-faced.",
+          "severity": "important",
+          "do": "Answer 'si Dios quiere' with a nod; it's a conversational full stop",
+          "dont": "Don't make jokes about churches, pastors or the Virgin of Suyapa"
+        },
+        {
+          "title": "LGBTQ+ travellers: legal, but read the room",
+          "body": "Same-sex relationships are not criminalised in Honduras, but same-sex marriage is constitutionally prohibited and there is no legal recognition of partnerships. Violence and discrimination against LGBTQ+ people, and against trans women in particular, are well documented by human rights bodies. Tegucigalpa and San Pedro Sula have small scenes; public affection outside them attracts real hostility.",
+          "severity": "essential",
+          "do": "Be discreet in public and ask locally which venues are welcoming",
+          "dont": "Don't assume the tolerance of a Roatán resort extends to a mainland town"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You're introduced to a Honduran woman in her sixties at a family lunch. How do you address her?",
+      "options": [
+        "By her first name straight away — it's friendlier",
+        "As 'vos' to show you've learned local Spanish",
+        "As 'Doña' plus her first name, using usted",
+        "As 'señorita' regardless of her age"
+      ],
+      "answer": 2,
+      "explain": "Doña plus the first name, with usted, is the standard mark of respect for an older woman. Vos is reserved for people who have invited you to use it.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You walk past a table of strangers eating in a small comedor in Copán. What do you say?",
+      "options": [
+        "'Buen provecho' as you pass",
+        "Nothing — it would be intrusive",
+        "'Con permiso' and nothing else",
+        "'Salud' with a nod"
+      ],
+      "answer": 0,
+      "explain": "Buen provecho is said to anyone eating, stranger or not. Staying silent reads as ignoring them entirely.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "A Honduran colleague says he'll send the documents 'ahorita'. What should you plan for?",
+      "options": [
+        "They're already in your inbox",
+        "Anything from an hour to tomorrow — confirm a real time",
+        "He is politely refusing and won't send them",
+        "He needs you to pay before he sends them"
+      ],
+      "answer": 1,
+      "explain": "Ahorita is elastic and sincere, not a refusal. If a deadline matters, agree an actual clock time and reconfirm on the day.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You're visiting a family home in Santa Rosa de Copán and the grandmother brings you coffee and a plate. You're not hungry. What do you do?",
+      "options": [
+        "Politely decline and explain you've just eaten",
+        "Accept the coffee but push the plate away",
+        "Offer to pay for it instead",
+        "Accept both, taste them, and praise the coffee"
+      ],
+      "answer": 3,
+      "explain": "Refusing what a household offers is heard as rejecting the household. Accepting and tasting, even a little, is the whole courtesy.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "It's Good Friday and you want a beer with dinner in Tegucigalpa. What's likely?",
+      "options": [
+        "Only imported beer is available on religious holidays",
+        "Bars close but shops sell alcohol as normal",
+        "A ley seca is in force and no alcohol is sold at all",
+        "Alcohol is served only after evening Mass ends"
+      ],
+      "answer": 2,
+      "explain": "Municipal and national dry laws are declared over Holy Week and election weekends, banning both sale and consumption, with real fines.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "You're meeting a potential supplier in San Pedro Sula. The first fifteen minutes are family and football. What do you do?",
+      "options": [
+        "Join in properly before turning to business",
+        "Politely redirect to the agenda to respect their time",
+        "Hand over your proposal to speed things up",
+        "Ask to reschedule for a less social occasion"
+      ],
+      "answer": 0,
+      "explain": "Trust is the deal here. Cutting the personal opening short signals that you see the relationship as merely transactional.",
+      "difficulty": 1,
+      "category": "businessWork"
+    },
+    {
+      "q": "You want a photograph of a Garífuna drumming group in Triunfo de la Cruz. What's the right move?",
+      "options": [
+        "Photograph from a distance so nobody is disturbed",
+        "Ask permission first, then show them the shot",
+        "Take the photo and offer money afterwards",
+        "Only photograph the instruments, not people"
+      ],
+      "answer": 1,
+      "explain": "Asking first turns you from spectator into guest, and Garífuna communities are weary of being photographed as scenery.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You're going to a government office in Tegucigalpa on a 33-degree day. What do you wear?",
+      "options": [
+        "Shorts and a t-shirt — the heat is understood",
+        "Whatever you hiked in; nobody notices",
+        "A swimsuit cover-up and sandals",
+        "Long trousers and a pressed shirt or blouse"
+      ],
+      "answer": 3,
+      "explain": "Hondurans dress neatly regardless of temperature, and offices read shorts as not taking the occasion seriously.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You ask a Honduran friend to help you move house Saturday. He says 'fíjese que ese día está un poco difícil'. What has he said?",
+      "options": [
+        "He'll come but will arrive late",
+        "He wants you to ask him again more firmly",
+        "He's saying no, politely",
+        "He's asking to be paid for the day"
+      ],
+      "answer": 2,
+      "explain": "'Fíjese que' followed by a difficulty is the standard soft refusal. Pushing for an explicit no puts both of you in an awkward spot.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You invited two Honduran colleagues to dinner. The bill arrives. What happens?",
+      "options": [
+        "You split it three ways as agreed beforehand",
+        "The most senior person present pays automatically",
+        "Everyone pays for exactly what they ordered",
+        "You pay the whole bill because you invited them"
+      ],
+      "answer": 3,
+      "explain": "Whoever proposes the meal settles it. Reciprocity comes on the next occasion rather than by dividing the bill.",
+      "difficulty": 2,
+      "category": "dining"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Buenos días",
+      "roman": "Buenos dias",
+      "english": "Good morning",
+      "context": "Opening any interaction before noon; 'buenas' works all day"
+    },
+    {
+      "native": "Gracias",
+      "roman": "Gracias",
+      "english": "Thank you",
+      "context": "Constantly; 'muchas gracias' for anything above small change"
+    },
+    {
+      "native": "Por favor",
+      "roman": "Por favor",
+      "english": "Please",
+      "context": "Attach to every request, including with waiters and drivers"
+    },
+    {
+      "native": "Disculpe",
+      "roman": "Disculpe",
+      "english": "Excuse me / sorry",
+      "context": "Getting attention, squeezing past, or apologising for anything"
+    },
+    {
+      "native": "Va pues",
+      "roman": "Va pues",
+      "english": "Alright then / OK",
+      "context": "Agreeing, ending a call, or signing off — the Honduran full stop"
+    },
+    {
+      "native": "Que le vaya bien",
+      "roman": "Que le vaya bien",
+      "english": "May it go well for you (goodbye)",
+      "context": "Warm goodbye to a shopkeeper, driver or host as you leave"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Say 'buenas' when you enter anywhere, and goodbye to each person as you go",
+    "Use usted and a title until you're invited to use vos",
+    "Eat baleadas and tortillas with your hands — no cutlery needed",
+    "Carry 20s and 50s; pulperías and buses can't change a 500",
+    "Ask before photographing people; never photograph police or soldiers",
+    "Buying or exporting pre-Columbian artefacts from Copán is illegal"
+  ],
+  "taboos": [
+    {
+      "title": "Joking about maras, narcos or kidnapping",
+      "why": "Many families have been directly affected by extortion or violence, and a foreigner treating it as an anecdote is genuinely wounding. Let locals raise the subject if they want to."
+    },
+    {
+      "title": "Photographing police, soldiers or checkpoints",
+      "why": "Military police staff roadblocks across the country and reading it as a security threat is entirely within their discretion. At best your phone is inspected, at worst you're detained."
+    },
+    {
+      "title": "Carrying drugs of any quantity",
+      "why": "Honduras enforces drug laws hard because of its position on the trafficking route, pre-trial detention is long, and your embassy cannot get you out. Even small amounts of cannabis are illegal."
+    },
+    {
+      "title": "Using 'indio' as a put-down",
+      "why": "Used as an insult it carries the full weight of colonial contempt toward Lenca, Tolupán, Miskito and other Indigenous peoples. Say 'indígena' or, better, name the specific people."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Beckoning with the palm facing down",
+      "meaning": "Come here — the fingers scoop toward you and it looks like waving goodbye to a foreigner. A curled index finger, the way Europeans beckon, is how you'd summon a dog.",
+      "warning": false
+    },
+    {
+      "gesture": "Index finger wagged side to side",
+      "meaning": "No, or don't do that. Used freely by market vendors and parents, and it isn't rude — it's simply how 'no' is signalled without saying it.",
+      "warning": false
+    },
+    {
+      "gesture": "Two fingers as horns behind someone's head",
+      "meaning": "Cuernos — an accusation that their partner is cheating on them. Hilarious among close friends, a serious insult to anyone else.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "The currency is named after Lempira, the Lenca war leader who fought the Spanish in the 1530s — his face is on the one-lempira note.",
+    "Honduras grows more coffee than any other Central American country, and most of the good stuff comes from smallholders in Copán, Ocotepeque and Marcala.",
+    "Every year in Yoro, locals report fish appearing on the ground after a heavy storm — the Lluvia de Peces has its own festival.",
+    "The Bay Islands sit on the Mesoamerican Barrier Reef, the second-largest reef system on earth, and Utila is one of the cheapest places anywhere to qualify as a diver."
+  ],
+  "tipping": {
+    "summary": "Around 10 percent in restaurants — but check whether 'servicio' is already on the bill first",
+    "restaurant": "10% if no service charge is listed; leave it in cash",
+    "taxi": "Not expected; agree the fare first, then round up",
+    "hotel": "L20-40 per bag; L50 a night for housekeeping in good hotels",
+    "cafeBar": "Leave the loose coins; nothing more is expected"
+  },
+  "bestPhrase": "Va pues (alright then — the all-purpose Honduran yes, goodbye and full stop)"
+}

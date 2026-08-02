@@ -1,0 +1,464 @@
+{
+  "id": "gy",
+  "tagline": "Caribbean at heart, South American on the map",
+  "overview": "Guyana is South America's only English-speaking country and it doesn't consider itself South American at all — it plays cricket for the West Indies, hosts the CARICOM headquarters in Georgetown and thinks of itself as Caribbean to the bone. Its motto is 'One People, One Nation, One Destiny' and the reality is six of them: Indo-Guyanese, Afro-Guyanese, nine Indigenous nations, plus Portuguese, Chinese and mixed families, with Diwali, Phagwah, Eid, Emancipation Day and Christmas all on the public calendar and everyone turning up to all of them. Ninety percent of people live on a narrow coastal strip below sea level while the interior is rainforest, savannah and waterfalls almost nobody visits — and since the 2015 oil find, the whole place has been changing at speed.",
+  "cultureProfile": {
+    "formality": 2,
+    "punctuality": 2,
+    "directness": 4,
+    "personalSpace": 2,
+    "hierarchy": 2,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "Wuh happenin', banna?",
+    "roman": "Wuh happenin', banna?",
+    "english": "What's happening, friend?",
+    "note": "That's the casual version between friends; with anyone else you still open with 'Good morning' or 'Good afternoon' to the whole shop, minibus or waiting room before you say another word."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Guyanese greeting is Caribbean: verbal, compulsory and aimed at the room rather than the person. Walking into a space silently is the single fastest way to be marked as rude.",
+      "rules": [
+        {
+          "title": "Greet the room, not the person",
+          "body": "Entering a shop, an office, a minibus or a waiting room, you say 'Good morning' or 'Good afternoon' out loud to everyone in it before you ask for anything. 'Good night' is a greeting here as well as a farewell — you say it when you arrive after dark. Skipping the greeting and going straight to your question reads as arrogance, and you'll feel the temperature drop.",
+          "severity": "essential",
+          "do": "Say 'Good morning' or 'Good afternoon' aloud as you walk into any space",
+          "dont": "Don't walk into a shop or minibus and open with your question"
+        },
+        {
+          "title": "Handshakes, bounces and 'banna'",
+          "body": "A handshake works everywhere; between men who know each other it becomes a fist bump — a 'bounce'. Friends and family hug, and women often exchange a cheek kiss. 'Banna' means mate and gets used constantly, and older people you aren't related to are still 'Auntie' and 'Uncle', which is affection rather than presumption.",
+          "severity": "good-to-know",
+          "do": "Call older people Auntie or Uncle, and return a fist bump with a fist bump",
+          "dont": "Don't first-name someone visibly older than you without being invited"
+        },
+        {
+          "title": "Don't guess anyone's background",
+          "body": "Guyana is roughly two-fifths Indo-Guyanese and a third Afro-Guyanese, with Indigenous, Portuguese, Chinese and heavily mixed families throughout, and none of it maps neatly onto religion or name. A Muslim Guyanese may be Indo- or Afro-Guyanese; a Persaud may be Hindu or Christian. Ask people what they celebrate rather than assuming, and never guess out loud.",
+          "severity": "important",
+          "do": "Ask what someone celebrates instead of assuming from their name or face",
+          "dont": "Don't announce guesses about anyone's race, religion or 'where they're really from'"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Guyanese food is the whole country on a plate: cassareep and pepperpot from the Indigenous nations, curry and roti from India, cook-up rice and metemgee from West Africa, garlic pork from Madeira, chow mein from China.",
+      "rules": [
+        {
+          "title": "Seven curry, on a lily leaf, with your hand",
+          "body": "At a Hindu wedding or a puja you'll be served seven vegetarian curries on a water lily leaf and expected to eat with your right hand — no cutlery, no meat, no alcohol at the ceremony itself. Fold the leaf towards you when you're finished as the sign you've had enough. It is one of the great Guyanese experiences and refusing the food outright would be a real slight.",
+          "severity": "important",
+          "do": "Eat seven curry off the leaf with your right hand and fold it when you're done",
+          "dont": "Don't ask for cutlery, meat or a drink at a puja or a Hindu wedding"
+        },
+        {
+          "title": "Pepperpot at Christmas, cook-up on Saturday",
+          "body": "Pepperpot — meat stewed slowly in cassareep, the black cassava reduction that preserves it — is the national dish and appears on Christmas morning with plait bread, having sat on the stove for days. Cook-up rice is the Saturday one-pot; metemgee, garlic pork, bake and saltfish and dhal puri fill the rest of the week. If you're handed a plate, eat it; Guyanese feed visitors as a matter of course and refusing looks like judgement.",
+          "severity": "good-to-know",
+          "do": "Say yes to a plate, and try pepperpot with plait bread if it's Christmas",
+          "dont": "Don't decline food outright — take a small plate if you're not hungry"
+        },
+        {
+          "title": "Rum shops run on rounds",
+          "body": "Rum is the national drink and El Dorado from Demerara is genuinely world-class; at a rum shop you buy a bottle, a bucket of ice and chasers for the table rather than individual drinks, and everyone works through it together. The round is a social contract — if you drink on someone else's bottle, buy the next one. Banks is the beer, drink-driving enforcement exists, and taxis are cheap enough that there's no excuse.",
+          "severity": "good-to-know",
+          "do": "Buy the next bottle if you've been drinking off someone else's",
+          "dont": "Don't drive after a rum shop session — take a taxi you know"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Guyanese hospitality is generous and slightly insistent — you will be fed, offered a drink, and asked to stay. The country's festivals are the clearest expression of it: everybody celebrates everybody's holidays.",
+      "rules": [
+        {
+          "title": "Every festival is everyone's festival",
+          "body": "At Diwali, Hindu families send trays of sweets and parsad to Christian and Muslim neighbours; at Eid, sweetmeats go the other way; Christmas means new curtains, sorrel drink and black cake for whoever walks in. Turning up when invited matters far more than sharing the religion, and bringing a small box of sweets, pastries or fruit is always right. Never refuse food that's been sent to your house.",
+          "severity": "important",
+          "do": "Accept festival invitations and bring sweets, pastries or fruit with you",
+          "dont": "Don't refuse food sent over by neighbours at Diwali, Eid or Christmas"
+        },
+        {
+          "title": "Shoes off, and mind the mandir",
+          "body": "Many Guyanese homes — particularly Indo-Guyanese ones — are shoes-off at the door, so watch what your host does and follow. Shoes always come off at a mandir or masjid, women cover their heads in a masjid, and you sit on the floor rather than towering over people. Don't step over anyone's legs or point your feet at a shrine.",
+          "severity": "important",
+          "do": "Take your shoes off at the door and at any mandir or masjid",
+          "dont": "Don't point the soles of your feet at a shrine or step over someone's legs"
+        },
+        {
+          "title": "Weddings run for days, and you're welcome",
+          "body": "A Hindu wedding has a maticoor night beforehand with drumming, cooking and dancing; Afro-Guyanese families hold a queh-queh, a raucous call-and-response pre-wedding night, and both are far more fun than the ceremony. Invitations from someone you've only just met are genuine, not politeness. Bring cash in a card if you're close to the family, dress properly, and expect to be fed twice.",
+          "severity": "good-to-know",
+          "do": "Say yes to a maticoor or queh-queh invitation and dress for it",
+          "dont": "Don't treat a wedding invitation from a new acquaintance as a formality"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Guyanese talk is fast, funny, blunt and full of Creolese. People say what they think, tease relentlessly, and expect you to take it and hand it back.",
+      "rules": [
+        {
+          "title": "Creolese is a language, not bad English",
+          "body": "Guyanese Creolese has its own grammar and vocabulary — 'gaff' is to chat, 'lime' is to hang out, 'backdam' is the land out back, 'cheese on bread!' is genuine surprise — and everyone switches into standard English with you effortlessly. Enjoy it, learn a few words, but don't perform an accent back at people; imitation lands as mockery. 'Just now' means anywhere from five minutes to this evening.",
+          "severity": "important",
+          "do": "Pick up a few Creolese words and use them straight, without the accent",
+          "dont": "Don't imitate the accent or call Creolese 'broken English'"
+        },
+        {
+          "title": "Blunt is affectionate",
+          "body": "Guyanese will comment on your weight, your haircut, your sunburn and your spending within ten minutes of meeting you, and it is teasing rather than an attack. The right response is to laugh and give it back — being visibly wounded is the awkward outcome. Direct questions get direct answers here, so you can ask for what you want without the three layers of hedging.",
+          "severity": "good-to-know",
+          "do": "Take the teasing, return it, and ask for what you want plainly",
+          "dont": "Don't take a comment on your appearance as an insult"
+        },
+        {
+          "title": "Race and party politics are one subject",
+          "body": "Guyanese politics has run along ethnic lines for decades, with the PPP/C and the PNC-led opposition drawing heavily on Indo- and Afro-Guyanese support respectively, and elections have produced serious tension and violence in living memory. Guyanese discuss it constantly and with feeling; a visitor picking a side, or repeating a stereotype they heard from one community, does real damage. Listen, ask questions, don't adjudicate.",
+          "severity": "essential",
+          "do": "Ask questions about politics and leave the conclusions to Guyanese",
+          "dont": "Don't take sides between the parties or repeat one group's line about another"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Guyanese dress carefully and notice sloppiness. It's hot and humid all year, but heat is not accepted as an excuse for turning up looking like you've just got off a boat.",
+      "rules": [
+        {
+          "title": "Neat beats casual, always",
+          "body": "For an office, a restaurant, a government building or church, that means covered shoulders, long trousers or a proper skirt and actual shoes — slippers, meaning flip-flops, are for the yard. Some ministries and banks will turn you away in shorts or a sleeveless top. Guyanese dress up to go into town, and travellers in stained hiking gear read as scruffy rather than adventurous.",
+          "severity": "important",
+          "do": "Wear proper shoes and covered shoulders for offices, banks and restaurants",
+          "dont": "Don't wear flip-flops, shorts or a vest into a ministry, bank or church"
+        },
+        {
+          "title": "Mandir, masjid and church rules",
+          "body": "Shoes come off at a mandir and a masjid; women cover their heads in a masjid and many cover in a mandir too; shoulders and knees stay covered in all three. Sunday church in Guyana is a dress-up occasion — hats, suits, the good shoes. Carry a light scarf in your bag and you're covered for all of it.",
+          "severity": "important",
+          "do": "Carry a scarf, cover shoulders and knees, and remove shoes at temples and mosques",
+          "dont": "Don't walk into a mandir or masjid in shorts or with shoes on"
+        },
+        {
+          "title": "The seawall is for liming, not swimming",
+          "body": "Georgetown's Atlantic is brown, silty and tidal, and the seawall is where people go in the evening to lime, eat, drink and hear music — not to sunbathe. Swimwear belongs at a resort pool, a river beach or an interior lodge, not on the wall. For Phagwah in spring, wear clothes you never want to see again: you will be soaked in coloured abeer and powder, and dodging it is the only real insult.",
+          "severity": "good-to-know",
+          "do": "Wear write-off clothes at Phagwah and expect to be covered in colour",
+          "dont": "Don't sunbathe or wear swimwear along the Georgetown seawall"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Georgetown works on relationships, WhatsApp and a very Caribbean sense of time — except in the oil sector, which runs on Houston hours. Knowing which one you're in is half the job.",
+      "rules": [
+        {
+          "title": "Two clocks run at once",
+          "body": "Social time is elastic and 'just now' means later, but oil-sector and government meetings start when they say they will and lateness is judged. Confirm the morning of, allow for Georgetown traffic and the Demerara crossing, which regularly eats an hour, and never assume a 15-minute journey stays 15 minutes. Arrive on time and be gracious if others don't.",
+          "severity": "important",
+          "do": "Confirm on the day, arrive on time and budget an hour for city crossings",
+          "dont": "Don't schedule back-to-back meetings on opposite sides of the Demerara"
+        },
+        {
+          "title": "Relationships close deals, paper confirms them",
+          "body": "Hierarchy is fairly flat and you'll be on first names quickly, but nothing moves without personal trust and being seen — a coffee, a lime, an introduction from someone known. Follow every conversation with a written summary on email or WhatsApp, because verbal agreements drift. Titles still matter with senior public servants: use them until told otherwise.",
+          "severity": "important",
+          "do": "Build the relationship first, then confirm everything in writing",
+          "dont": "Don't rely on a verbal agreement or skip the introduction from a mutual contact"
+        },
+        {
+          "title": "WhatsApp runs it, and oil made it pricey",
+          "body": "WhatsApp is where business actually happens — quotes, invoices, scheduling, voice notes — and email is for the formal record. Since the offshore oil find, Georgetown prices and rents have gone up sharply and foreigners get quoted accordingly, so ask a local what a fair price is before you agree. Negotiate cheerfully; hard-nosed haggling reads as mean rather than shrewd.",
+          "severity": "good-to-know",
+          "do": "Check prices with a local first, then negotiate lightly and with humour",
+          "dont": "Don't accept the first quote or haggle aggressively over small money"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Nine in ten Guyanese live on the coastal strip and get around by minibus. The interior is a different country entirely, and getting into it involves permits, small planes and dirt roads.",
+      "rules": [
+        {
+          "title": "Minibuses: numbered routes and 'one stop'",
+          "body": "Minibuses run numbered routes from Stabroek Market, the conductor takes your cash, and the music is loud enough to reorganise your internal organs. To get off you call 'One stop, driver!' or 'Bus stop!' a little before you want to stop, not as you pass it. Greet the bus when you get in, keep your phone out of sight near the door, and don't take minibuses late at night.",
+          "severity": "important",
+          "do": "Call 'one stop, driver' before your corner and pay the conductor in cash",
+          "dont": "Don't ride minibuses after dark or flash a phone by the open door"
+        },
+        {
+          "title": "Georgetown after dark takes care",
+          "body": "Robbery and phone-snatching are real problems in Georgetown, including in daylight around Stabroek Market, and walking at night — especially along the seawall or empty streets — is not something locals do either. Use a taxi company your hotel or friends actually use rather than flagging one down, keep jewellery and phones away, and carry only the cash you need. Guyanese will tell you frankly which streets to avoid; believe them.",
+          "severity": "essential",
+          "do": "Book taxis through a known company and travel by car after dark",
+          "dont": "Don't walk around Georgetown at night or wear obvious jewellery in the market"
+        },
+        {
+          "title": "The interior needs permission",
+          "body": "Visiting an Amerindian village means getting permission — a permit from the Ministry of Amerindian Affairs and the agreement of the village toshao, the elected leader — and this is a legal requirement, not a courtesy. Many villages set their own rules, including bans on bringing in alcohol, and those rules hold. Hire local guides, ask before photographing anyone, and expect flights and dirt roads rather than schedules.",
+          "severity": "essential",
+          "do": "Arrange a permit and the toshao's agreement before visiting any Amerindian village",
+          "dont": "Don't turn up unannounced or carry alcohol into a village that bans it"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Guyana is Christian, Hindu and Muslim on the public calendar, with Indigenous cosmologies in the interior and a persistent belief in spirits underneath all of it. People are more religious than the easy-going surface suggests.",
+      "rules": [
+        {
+          "title": "Essequibo is not a debating point",
+          "body": "Venezuela claims about two-thirds of Guyana's territory — everything west of the Essequibo River — and the dispute is before the International Court of Justice. Guyanese of every party, race and generation are united on this and the mood around it is genuinely raw. Playing devil's advocate, or being casually even-handed, will not be read as intellectual curiosity.",
+          "severity": "essential",
+          "do": "Treat the Essequibo as settled fact in conversation and let Guyanese talk",
+          "dont": "Don't argue Venezuela's case or joke about the border, even lightly"
+        },
+        {
+          "title": "Jumbies, obeah and Kanaima are taken seriously",
+          "body": "Jumbie stories — Ol' Higue, Moongazer, Baccoo — are told with a wink and half-believed, obeah remains illegal on the statute books and quietly practised, and the Kanaima of Amerindian belief is not folklore to be laughed at in the interior. People will tell you these stories; enjoy them, ask questions, and don't announce that none of it is real. Never mock someone's protective practice or a shrine.",
+          "severity": "important",
+          "do": "Listen to jumbie and Kanaima stories with genuine interest and ask questions",
+          "dont": "Don't ridicule obeah or spirit beliefs, particularly in the interior"
+        },
+        {
+          "title": "The laws travellers get wrong",
+          "body": "Same-sex acts between men remain criminalised under Guyana's colonial-era buggery and gross indecency provisions — the only country in South America where this is still true — though prosecutions are essentially unheard of and the law criminalising cross-dressing was struck down as unconstitutional in 2018. Cannabis is still illegal: since a 2021 amendment, small amounts draw counselling or community service rather than automatic jail, but possession remains a criminal offence and trafficking sentences are severe.",
+          "severity": "essential",
+          "do": "Know same-sex acts are still criminalised on paper and keep affection private",
+          "dont": "Don't carry cannabis — possession is still a criminal offence here"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a small shop in Georgetown to buy a phone card. What comes out of your mouth first?",
+      "options": [
+        "'Good morning' — said out loud to everyone in the shop",
+        "'Sorry to bother you'",
+        "Your request, politely phrased",
+        "Nothing; you wait to be served"
+      ],
+      "answer": 0,
+      "explain": "Greeting the whole room is compulsory in Guyana, and going straight to your request reads as arrogance. 'Good night' works the same way after dark — as a hello.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You're seated at a Hindu wedding and seven curries are ladled onto a large green leaf in front of you. What now?",
+      "options": [
+        "Ask for a fork and a plate",
+        "Wait for the meat course before starting",
+        "Eat with your right hand and fold the leaf towards you when you're full",
+        "Pour a drink first and toast the couple"
+      ],
+      "answer": 2,
+      "explain": "Seven curry is served on a water lily leaf and eaten by hand; folding the leaf towards you signals you've had enough. There's no meat and no alcohol at the ceremony.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "Someone hands you a bottle of El Dorado, ice and chasers at a rum shop table. What's expected of you?",
+      "options": [
+        "Pay for your own glasses at the end",
+        "Buy the next bottle for the table",
+        "Drink and thank them; that's the whole transaction",
+        "Bring a bottle to their house another day"
+      ],
+      "answer": 1,
+      "explain": "Rum shops run on shared bottles, not individual drinks, and the round is a social contract. Drinking off someone's bottle without returning the favour gets noticed.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "A Hindu neighbour sends over a tray of sweets at Diwali and you're not Hindu. What do you do?",
+      "options": [
+        "Politely return it — it's meant for the family's own faith",
+        "Accept it, and send something back at Christmas or Eid",
+        "Accept but explain you don't celebrate Diwali",
+        "Offer to pay for the ingredients"
+      ],
+      "answer": 1,
+      "explain": "Guyanese festivals cross religious lines by design — everyone feeds everyone. Refusing food sent to your house is one of the few genuinely rude moves here.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Your new Guyanese colleague immediately teases you about how much weight you've put on. What's happening?",
+      "options": [
+        "A veiled complaint about your habits",
+        "A genuine health concern, awkwardly delivered",
+        "A test of whether you'll lose your temper",
+        "Ordinary affectionate bluntness — laugh and give it back"
+      ],
+      "answer": 3,
+      "explain": "Guyanese talk is direct and teasing is how people show they're comfortable with you. Getting visibly wounded is the only awkward outcome.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "It's Phagwah morning and you've been invited to a street celebration. What do you wear?",
+      "options": [
+        "Clothes you're willing to throw away afterwards",
+        "White, and stay at the edges to keep it clean",
+        "Smart casual — it's still a religious festival",
+        "A raincoat, so the powder doesn't stick"
+      ],
+      "answer": 0,
+      "explain": "Phagwah means coloured powder and sprayed abeer, and being drenched is the entire point. Dodging it politely is the closest thing to an insult on the day.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "A Georgetown contact tells you he'll send the numbers 'just now'. What should you expect?",
+      "options": [
+        "Within a couple of minutes",
+        "Sometime later today, possibly this evening",
+        "He's declining, politely",
+        "Tomorrow morning, first thing"
+      ],
+      "answer": 1,
+      "explain": "'Just now' in Guyanese Creolese stretches from five minutes to this evening. Confirm on the day and always ask for a written follow-up.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You're on a packed minibus and your corner is coming up. How do you get off?",
+      "options": [
+        "Tap the driver on the shoulder as you reach it",
+        "Press the button by the window",
+        "Call 'One stop, driver!' shortly before the corner",
+        "Wait for the conductor to ask where you're going"
+      ],
+      "answer": 2,
+      "explain": "You call it out a little in advance — 'one stop, driver' or 'bus stop' — and pay the conductor in cash. Shouting as you pass the corner gets you a long walk back.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You want to visit an Amerindian village in the Rupununi. What do you need?",
+      "options": [
+        "Nothing beyond a guide and a way of getting there",
+        "A tourist visa endorsement at the airport",
+        "Only the toshao's verbal agreement on arrival",
+        "A Ministry of Amerindian Affairs permit and the village toshao's agreement"
+      ],
+      "answer": 3,
+      "explain": "Entering Amerindian land requires a permit and the elected toshao's consent — it's a legal requirement. Villages also set their own rules, including alcohol bans.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "At dinner, someone half-jokingly asks whether Venezuela might have a point about the Essequibo. What's the smart move?",
+      "options": [
+        "Offer a balanced summary of both countries' claims",
+        "Don't take the bait — Guyanese are united on this and it isn't a debate",
+        "Agree with whoever seems most senior at the table",
+        "Say the ICJ will sort it out and change the subject loudly"
+      ],
+      "answer": 1,
+      "explain": "Venezuela claims two-thirds of the country and feeling about it is raw across every party and community. Even-handedness from a visitor reads as siding against Guyana.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Good mawnin",
+      "roman": "Good morning",
+      "english": "Good morning",
+      "context": "Said to the whole shop, bus or office before anything else"
+    },
+    {
+      "native": "Cheese on bread!",
+      "roman": "Cheese on bread!",
+      "english": "Good grief! / Wow!",
+      "context": "The great Guyanese exclamation of surprise or exasperation"
+    },
+    {
+      "native": "Tank yuh",
+      "roman": "Thank you",
+      "english": "Thank you",
+      "context": "Creolese drops the 'th'; 'much appreciated' works too"
+    },
+    {
+      "native": "Excuse meh",
+      "roman": "Excuse me",
+      "english": "Excuse me / please",
+      "context": "For squeezing through Stabroek Market or a full minibus"
+    },
+    {
+      "native": "Sorry, eh",
+      "roman": "Sorry, eh",
+      "english": "Sorry",
+      "context": "The 'eh' softens it — used for bumps, delays and bad news"
+    },
+    {
+      "native": "Later, banna — tek care",
+      "roman": "Later, banna — take care",
+      "english": "See you later, take care",
+      "context": "Standard friendly sign-off; 'banna' means mate"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Greet the room out loud before you ask anyone for anything",
+    "Say 'one stop, driver' before your corner, not as you pass it",
+    "Wear throwaway clothes at Phagwah — you will be covered in colour",
+    "Don't walk Georgetown after dark; use a taxi company you know",
+    "Get a permit and the toshao's agreement before visiting Amerindian villages",
+    "Carry cash — ATMs are scarce once you leave the coastal strip"
+  ],
+  "taboos": [
+    {
+      "title": "Leading with Jonestown",
+      "why": "The 1978 mass deaths at Jonestown were an American cult that leased land in Guyana, and Guyanese had nothing to do with it. Bringing it up as your first association is exhausting for them and tells them exactly how little you know."
+    },
+    {
+      "title": "Repeating ethnic slurs you hear locally",
+      "why": "Guyanese use blunt racial shorthand about each other that carries a century of political history behind it. In a foreigner's mouth the same words are simply racist, and the room will go cold."
+    },
+    {
+      "title": "Bringing alcohol into a dry village",
+      "why": "Many Amerindian communities have voted their own bans on alcohol coming in, and enforcement is by the village council. Ignoring it can end your visit and damage the guide who brought you."
+    },
+    {
+      "title": "Confusing Guyana with Ghana or an island",
+      "why": "It's a mainland South American country of rainforest and savannah, and Guyanese hear the mix-up constantly. Getting it right in the first sentence buys you a surprising amount of goodwill."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Sucking your teeth (steups)",
+      "meaning": "A sharp sucked-in hiss of contempt or exasperation. If you hear one aimed at you, you've annoyed someone; don't return it.",
+      "warning": true
+    },
+    {
+      "gesture": "Cut-eye",
+      "meaning": "A slow, deliberate look away from someone — a wordless dismissal that is genuinely insulting between Guyanese.",
+      "warning": true
+    },
+    {
+      "gesture": "The bounce (fist bump)",
+      "meaning": "The standard greeting between men who know each other, and increasingly everyone. Meet it with a fist, not a handshake.",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Georgetown sits below sea level behind a Dutch-built seawall, and the sluice gates that drain the city are still called kokers, three centuries after the Dutch left.",
+    "Kaieteur Falls drops 226 metres in a single uninterrupted plunge — roughly five times the height of Niagara — and you can usually walk to the unfenced lip with almost nobody else there.",
+    "St George's Cathedral in Georgetown is one of the tallest freestanding wooden buildings in the world, built from local greenheart timber.",
+    "Guyana is the only English-speaking country in South America, and it plays cricket for the West Indies and football in the CONCACAF region rather than with its neighbours."
+  ],
+  "tipping": {
+    "summary": "10% in Georgetown restaurants, nothing on a minibus — check whether service is already on the bill",
+    "restaurant": "10% if no service charge has been added",
+    "taxi": "Agree the fare first, then round it up",
+    "hotel": "GY$500–1,000 a bag; a little for housekeeping",
+    "cafeBar": "Coins in the jar, or buy the barman one"
+  },
+  "bestPhrase": "Good mawnin (the compulsory out-loud greeting to everyone in the room before you say anything else)"
+}

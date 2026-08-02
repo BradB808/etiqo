@@ -1,0 +1,688 @@
+{
+  "id": "no",
+  "tagline": "Say little, arrive on time, never act above anyone",
+  "overview": "Norway runs on a quiet, stubborn equality: nobody has a title, nobody brags, and the person who cleans the office calls the chief executive by their first name. Trust is the default currency — people leave prams outside cafés and pay for the honesty-box strawberries — and the reward for that trust is that you are expected to be exactly on time, exactly as good as your word, and no louder than necessary. The other half of the culture happens outdoors, in weather most nations would call a reason to stay in.",
+  "cultureProfile": {
+    "formality": 2,
+    "punctuality": 5,
+    "directness": 4,
+    "personalSpace": 5,
+    "hierarchy": 1,
+    "expressiveness": 2
+  },
+  "greeting": {
+    "native": "Hei",
+    "roman": "Hei",
+    "english": "Hi",
+    "note": "One brief, firm handshake with direct eye contact, then hands back to your sides — no hugs, no cheek kisses, no second round."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Norwegian greetings are short, level and first-name from the very first second — the formal 'De' died out decades ago and titles barely exist. The warmth is real, it is just delivered at low volume.",
+      "rules": [
+        {
+          "title": "'Hei' and a first name, that's the whole thing",
+          "body": "Norwegians introduce themselves with a first name only and use first names for everyone: the CEO, the doctor, their children's teacher, the prime minister. There is no Norwegian equivalent of Mr or Ms in everyday use. Calling someone 'Mr Hansen' will get you a puzzled look and a correction.",
+          "severity": "important",
+          "do": "Say 'Hei, jeg heter…' with your first name and use theirs straight back",
+          "dont": "Don't use Mr, Ms, Doctor or any job title when addressing a Norwegian"
+        },
+        {
+          "title": "Do the round at a gathering",
+          "body": "Arriving at a dinner or a party, you work round the room shaking every hand and saying your own first name to each person — including people you will never speak to again. It takes two minutes and skipping it makes you the stranger all evening. Do the same, briefly, on the way out.",
+          "severity": "important",
+          "do": "Shake every hand in the room and say your own name each time",
+          "dont": "Don't wave a general hello from the doorway and sit down"
+        },
+        {
+          "title": "One handshake, and then hands off",
+          "body": "The Norwegian greeting is a single firm handshake with eye contact — three seconds, maximum. Cheek kisses are not done, hugs are for actual friends, and touching an acquaintance's arm mid-conversation reads as oddly intimate. Physical warmth arrives later, if it arrives.",
+          "severity": "important",
+          "do": "Shake once, hold eye contact, then keep a comfortable arm's length",
+          "dont": "Don't go in for a hug or cheek kiss with someone you've just met"
+        },
+        {
+          "title": "'Takk for sist' means you remember them",
+          "body": "When you meet someone for the second time — days or months later — the standard opener is 'takk for sist', literally thanks for last time. It acknowledges the previous meeting and is used for everything from a dinner party to a two-minute chat. Norwegians notice warmly when a foreigner produces it.",
+          "severity": "good-to-know",
+          "do": "Open with 'Takk for sist' the next time you see someone",
+          "dont": "Don't say it to someone you've genuinely never met — it will confuse them"
+        },
+        {
+          "title": "Greet on the mountain, not in the lift",
+          "body": "In an Oslo lift, on a bus or in a supermarket queue, strangers do not greet each other, and starting a conversation reads as slightly alarming. On a hiking trail, cross-country ski track or rural road, the exact opposite applies: you nod and say 'hei' to every single person you pass, and 'god tur' is the standard send-off.",
+          "severity": "good-to-know",
+          "do": "Say 'hei' to everyone you pass on a trail and 'god tur' as they go",
+          "dont": "Don't strike up small talk with a stranger on public transport"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Norwegian eating is early, plain and punctual: an open-sandwich lunch bolted at eleven and a proper hot dinner while much of Europe is still working. Alcohol is expensive, state-controlled, and taken seriously in both directions.",
+      "rules": [
+        {
+          "title": "Middag is at four in the afternoon",
+          "body": "The main hot meal, middag, lands around 16:00 to 17:00 in Norwegian homes — soon after people get in from work. Lunch is a fast affair around 11:00, usually a matpakke of open sandwiches eaten at your desk in fifteen minutes. If you are invited to dinner at five, that is not an early sitting, that is dinner.",
+          "severity": "important",
+          "do": "Eat a real lunch by 11:30 and expect a home dinner invitation for 16:00-17:00",
+          "dont": "Don't turn up hungry expecting a Norwegian family to eat at eight"
+        },
+        {
+          "title": "'Vær så god' starts it, 'takk for maten' ends it",
+          "body": "Nobody touches the food until the host says 'vær så god'. At the end of every meal in a Norwegian home — even a Tuesday dinner with the kids — each person says 'takk for maten' to whoever cooked. It is not optional politeness, it is the closing bracket of the meal, and children are taught it before they can read.",
+          "severity": "essential",
+          "do": "Wait for 'vær så god', and say 'takk for maten' before you leave the table",
+          "dont": "Don't start eating first or leave the table without thanking the cook"
+        },
+        {
+          "title": "Skål means look them in the eye",
+          "body": "When someone raises a glass and says 'skål', you meet the eyes of each person round the table, drink, and meet their eyes again before you put the glass down. The host, or whoever is being honoured, gets the first skål. Toasting with an empty glass or staring at the tablecloth is the visible foreigner move.",
+          "severity": "important",
+          "do": "Make eye contact before and after you drink on every skål",
+          "dont": "Don't drink before the host's first toast at a formal dinner"
+        },
+        {
+          "title": "Anything strong comes from Vinmonopolet",
+          "body": "Supermarkets sell only beer and cider up to 4.7% and stop at 20:00 on weekdays and 18:00 on Saturdays, with no sales at all on Sundays or public holidays. Wine and spirits come solely from Vinmonopolet, the state monopoly, typically open around 10:00 to 18:00 on weekdays and closing early on Saturdays. Plan Friday afternoon or go without.",
+          "severity": "essential",
+          "do": "Buy wine and spirits at Vinmonopolet before it closes on Saturday afternoon",
+          "dont": "Don't count on buying beer after 20:00 or anything alcoholic on a Sunday"
+        },
+        {
+          "title": "Vorspiel first, and everyone pays their own",
+          "body": "Because bar prices are eye-watering, a Norwegian night out starts with a vorspiel at somebody's flat and often ends with a nachspiel at another. Nobody buys rounds for the table and nobody expects it; you pay for yourself and settle up on Vipps, the phone-number payment app everyone uses. Offering to buy the whole table drinks confuses people rather than impressing them.",
+          "severity": "good-to-know",
+          "do": "Bring your own bottle to the vorspiel and pay your own way after",
+          "dont": "Don't start buying rounds — Norwegians split precisely and expect to"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "A Norwegian invitation into a home is a genuine step forward in a friendship and comes with clear mechanics: shoes off, exactly on time, something in your hand. Spontaneity is not part of the format.",
+      "rules": [
+        {
+          "title": "Shoes come off at the door",
+          "body": "Every Norwegian home, without exception, is a shoes-off house — a habit built on slush, snow and salt for half the year and simply never dropped for the other half. Take them off inside the door without being asked. If you are worried about socks, bring a decent pair or ask whether the host would like you to bring indoor shoes.",
+          "severity": "essential",
+          "do": "Slip your shoes off inside the door before anyone has to mention it",
+          "dont": "Don't wear shoes past the hallway, even for a two-minute visit"
+        },
+        {
+          "title": "On time means at the time",
+          "body": "If dinner is at 18:00, you knock at 18:00 — not 17:50, when the host is still cooking, and not 18:20. Norwegians will genuinely wait in the car outside rather than ring the bell early. If you are running more than five minutes late, send a message; being unexplainedly late is the rudest thing you can do to a Norwegian host.",
+          "severity": "essential",
+          "do": "Arrive within five minutes of the stated time, and message if you're delayed",
+          "dont": "Don't turn up early — the host is not ready and will not pretend to be"
+        },
+        {
+          "title": "Bring wine, flowers or chocolate",
+          "body": "Something small in your hand at the door is expected: a bottle of wine, a bunch of flowers, decent chocolate, or good coffee. Hand it over as you take your shoes off. Given alcohol prices, a bottle from Vinmonopolet is genuinely appreciated, and the host may well open it that evening.",
+          "severity": "important",
+          "do": "Hand over wine, flowers or chocolate as you come through the door",
+          "dont": "Don't arrive empty-handed at a dinner invitation"
+        },
+        {
+          "title": "Never just drop by",
+          "body": "Turning up at a Norwegian home unannounced is genuinely stressful for the person inside, however close you are. Visits are arranged in advance, often days ahead, by message. Even neighbours ask first. This is not coldness — it is a culture that treats your home as fully off duty.",
+          "severity": "important",
+          "do": "Message ahead and agree a time, even for a quick coffee",
+          "dont": "Don't ring a Norwegian doorbell without warning and expect a welcome"
+        },
+        {
+          "title": "Hytte rules: bring bedding, chop wood",
+          "body": "Being invited to someone's hytte — the family cabin — is a real honour and comes with a chore list. Bring your own bedding or sleeping bag and a towel unless told otherwise, expect an outhouse and no shower at older cabins, take a turn at the wood and the washing up, and leave the place cleaner and better stocked than you found it.",
+          "severity": "important",
+          "do": "Pack a sleeping bag and towel, and volunteer for wood, water and dishes",
+          "dont": "Don't sit and be waited on at a hytte, or leave without cleaning up"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Norwegians say what they mean in as few words as possible, then stop — and the silence that follows is not awkward for them. Self-promotion is the one register that genuinely grates.",
+      "rules": [
+        {
+          "title": "Janteloven: don't stand above the crowd",
+          "body": "The Law of Jante is the informal code that you should not think you are better, cleverer or more important than anyone else. In practice: don't lead with your job title, your salary or your achievements, and let good things about yourself emerge sideways. Norwegians are quietly proud of a great deal — they simply do not announce it.",
+          "severity": "important",
+          "do": "Understate your achievements and let others discover them",
+          "dont": "Don't open with your title, your salary or a list of what you've done"
+        },
+        {
+          "title": "Let the silence sit",
+          "body": "A Norwegian pause is thinking time, not a gap you are supposed to fill. Rushing in to rescue a conversation makes you seem nervous and slightly exhausting. Ask your question, then wait — the answer is coming, and it will be more considered than the one you would have got by prompting.",
+          "severity": "important",
+          "do": "Ask, then wait — count to five before you say anything else",
+          "dont": "Don't fill every pause with chat or repeat the question louder"
+        },
+        {
+          "title": "There is barely a word for 'please'",
+          "body": "Norwegian has 'vær så snill', but it carries a pleading weight and is not sprinkled through requests the way English uses please. Politeness is carried by 'takk' afterwards and by phrasing — 'kan jeg få en kaffe, takk'. A Norwegian speaking English may therefore sound abrupt to you; they are not being rude, the word is simply not in the machinery.",
+          "severity": "good-to-know",
+          "do": "Use 'takk' generously and phrase requests as 'kan jeg få…, takk'",
+          "dont": "Don't read a missing 'please' in someone's English as rudeness"
+        },
+        {
+          "title": "The understatement decoder",
+          "body": "'Ikke så verst' — not so bad — means it was excellent. 'Det går bra' means anything from fine to genuinely delighted. A Norwegian who says a plan is 'litt vanskelig', a bit difficult, is telling you it will not happen. Praise is real but arrives at about a third of the volume you might expect.",
+          "severity": "important",
+          "do": "Read 'ikke så verst' as high praise and 'a bit difficult' as no",
+          "dont": "Don't push for enthusiasm — you have already been given it"
+        },
+        {
+          "title": "Keep the volume down",
+          "body": "Norwegian public space is quiet: low voices on trains, no phone calls on speaker, no carrying conversations across a restaurant. Visitors who are simply talking at their normal volume can be the loudest thing in the room without realising it. Watch how far your voice is travelling and pull it in a notch.",
+          "severity": "important",
+          "do": "Pitch your voice for the person opposite you and nobody else",
+          "dont": "Don't take speakerphone calls or laugh across a quiet carriage"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Norwegian dress is technical, understated and weather-driven — a country where a good shell jacket outranks a good suit almost everywhere. The exceptions are the days when the bunad comes out.",
+      "rules": [
+        {
+          "title": "Dress for the weather, not the forecast",
+          "body": "The national saying is that there is no bad weather, only bad clothing, and Norwegians mean it operationally: wool base layer, fleece, waterproof shell, proper boots, and you are fine in almost anything. Turning up to a planned walk in jeans and trainers because it looked sunny is the classic visitor error, and someone will lend you a jumper while thinking less of you.",
+          "severity": "important",
+          "do": "Pack a wool base layer, a fleece and a proper waterproof shell",
+          "dont": "Don't rely on cotton, jeans or an umbrella in Norwegian rain and wind"
+        },
+        {
+          "title": "Understated beats expensive",
+          "body": "Visible wealth is faintly embarrassing here. Big logos, obvious designer labels and flashy watches read as insecurity rather than success, and quality that only you can identify is the local ideal. A plain wool jumper and good boots will get you further socially than anything with a label on the outside.",
+          "severity": "good-to-know",
+          "do": "Choose plain, well-made clothes over anything branded or showy",
+          "dont": "Don't wear conspicuous designer labels or talk about what things cost"
+        },
+        {
+          "title": "Business dress is genuinely casual",
+          "body": "Most Norwegian offices run on smart knitwear, chinos and clean trainers, and a suit and tie in a normal meeting can make you look like you are trying to out-rank the room. Banking, law and formal government settings are dressier. If in doubt, one notch below what you would wear at home is about right.",
+          "severity": "important",
+          "do": "Wear smart-casual and save the suit for finance, law or the ministry",
+          "dont": "Don't assume a suit and tie signals respect — it can signal distance"
+        },
+        {
+          "title": "The bunad is not a costume",
+          "body": "The bunad is a regional folk outfit, hand-embroidered, often costing tens of thousands of kroner, and frequently inherited. Norwegians wear it on 17 May, at weddings, christenings and confirmations. Admiring one and asking which region it comes from is welcome; buying a cheap imitation and wearing it as fancy dress is not.",
+          "severity": "important",
+          "do": "Ask which valley or region a bunad comes from — people love explaining",
+          "dont": "Don't wear a replica bunad or treat it as a novelty outfit"
+        },
+        {
+          "title": "Shower naked before you swim",
+          "body": "At every Norwegian public pool and most hotel pools, you must shower thoroughly with soap and without a swimsuit before entering the water. Changing rooms are communal and nobody is looking. Attendants do check, and slipping through in your costume is the one thing guaranteed to get you told off in a country that rarely tells anyone off.",
+          "severity": "important",
+          "do": "Strip, soap and shower properly before you put your swimsuit on",
+          "dont": "Don't shower in your swimwear or skip it because you feel exposed"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Norwegian working life is flat, consensual and finished by four. Decisions take longer than you expect because everyone genuinely gets a say, and then they stick.",
+      "rules": [
+        {
+          "title": "Meetings start and end on the minute",
+          "body": "A 09:00 meeting begins at 09:00 with everyone seated, and a meeting booked until 10:00 ends at 10:00 whether or not you are finished. Arriving five minutes late without a message is read as saying your time matters more than theirs. Send the agenda in advance and expect people to have read it.",
+          "severity": "essential",
+          "do": "Be seated two minutes early with the agenda already read",
+          "dont": "Don't run over the booked end time or arrive late without messaging"
+        },
+        {
+          "title": "The boss is not the decision",
+          "body": "Norwegian organisations are among the flattest anywhere: juniors challenge senior people openly, the manager's job is to build agreement rather than issue instructions, and a decision made without consulting the team is a decision that will quietly fail. Expect several rounds of discussion, then very fast execution once everyone is on board.",
+          "severity": "important",
+          "do": "Get the whole team bought in — consensus is the actual decision mechanism",
+          "dont": "Don't try to close a deal by winning over the most senior person alone"
+        },
+        {
+          "title": "The office empties at four",
+          "body": "Norwegian working hours are roughly 08:00 to 16:00, and at four people leave — for the kindergarten run, the ski track, the gym — with no apology and no stigma. Fathers leave for childcare as visibly as mothers. Emails sent at 19:00 will be answered tomorrow, and staying late signals poor planning rather than commitment.",
+          "severity": "important",
+          "do": "Schedule calls between 09:00 and 15:00 and let people go at four",
+          "dont": "Don't read a 16:00 departure as a lack of commitment"
+        },
+        {
+          "title": "July is closed",
+          "body": "Norwegians take five weeks of holiday and a great many take three consecutive weeks in July — the fellesferie. Projects stall, decision-makers vanish to the hytte and nobody checks email. Easter week is similar, with much of the country on a mountain. Plan your timelines around both or lose a month.",
+          "severity": "important",
+          "do": "Get decisions made before late June and after mid-August",
+          "dont": "Don't launch anything in July or expect replies during Easter week"
+        },
+        {
+          "title": "Say yes to the dugnad",
+          "body": "Dugnad is unpaid collective work — the housing block's spring clean-up, the sports club's kiosk shift, the office move. Being invited is being treated as one of the group, and quietly skipping it is noticed for a long time. Turn up, bring gloves, and accept the coffee and buns at the end.",
+          "severity": "good-to-know",
+          "do": "Show up to the dugnad with work gloves and stay for the coffee",
+          "dont": "Don't offer to pay someone else to do your share of a dugnad"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Public Norway is orderly, near-cashless and built around giving each other room. Nature is genuinely open to you, with a short list of rules that Norwegians expect you to know.",
+      "rules": [
+        {
+          "title": "Leave a seat between you and a stranger",
+          "body": "On a bus, in a waiting room or at a cinema, Norwegians fill every other seat first and only sit directly beside a stranger when the space runs out. Sitting down next to someone with the whole row free reads as faintly threatening. The same instinct governs queues, where people stand a good arm's length back.",
+          "severity": "important",
+          "do": "Take a seat with a gap either side while any are free",
+          "dont": "Don't sit right next to a stranger on an empty bus or stand on their heels"
+        },
+        {
+          "title": "Take a number — the invisible queue",
+          "body": "In pharmacies, bakeries, post offices, cheese counters and government offices there is a little dispenser of paper tickets by the door, the kølapp. Take one immediately on arrival; there will be no visible line and nobody will tell you. Standing patiently at the counter without a number means you will simply never be served.",
+          "severity": "important",
+          "do": "Look for the ticket dispenser the moment you walk in and take a number",
+          "dont": "Don't join what looks like a line — find the kølapp machine first"
+        },
+        {
+          "title": "Cards and Vipps, not cash",
+          "body": "Norway is close to cashless: cards work for a 20-kroner coffee, many shops and buses no longer take notes at all, and Norwegians settle debts between themselves on Vipps by phone number. Bring a card with no foreign transaction fee rather than kroner. Also learn 'pant' — the deposit of a couple of kroner on every bottle and can, refunded at supermarket machines.",
+          "severity": "important",
+          "do": "Pay by card everywhere and return your bottles to a pant machine",
+          "dont": "Don't change large amounts of cash — you'll struggle to spend it"
+        },
+        {
+          "title": "Allemannsretten: roam, but properly",
+          "body": "The right to roam lets anyone walk, ski, swim and camp on uncultivated land, including private land. The conditions are firm: pitch at least 150 metres from the nearest house or cabin, stay no more than two nights in one spot unless you are far into the mountains, take everything out with you, and light no open fire in or near woodland between 15 April and 15 September.",
+          "severity": "essential",
+          "do": "Camp 150m from any dwelling, move on after two nights, leave no trace",
+          "dont": "Don't light a fire near forest between mid-April and mid-September"
+        },
+        {
+          "title": "Driving: lights on, drink nothing",
+          "body": "Headlights are legally required day and night, all year. The blood alcohol limit is 0.02% — effectively one drink is already too many, and penalties include fines calculated from your income plus possible prison. Toll roads read your plate automatically and bill the rental company, speed enforcement is heavy, and mountain passes close without much warning in winter.",
+          "severity": "essential",
+          "do": "Drive with headlights on always and do not drink anything before driving",
+          "dont": "Don't have one beer with lunch and drive — the limit is near zero"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Norway is highly secular in practice, with the Church of Norway sitting lightly over a mostly non-observant population. The sensitivities that remain are about Indigenous rights, one very recent atrocity, and being told what to think by visitors.",
+      "rules": [
+        {
+          "title": "Say Sámi, never 'Lapp'",
+          "body": "The Sámi are the Indigenous people of Sápmi, across northern Norway, Sweden, Finland and Russia, with their own languages, parliament at Karasjok and a history of state-driven Norwegianisation that ran into the twentieth century. 'Lapp' is an outdated exonym and lands badly. Sámi culture is living, not folklore — reindeer herding is a modern industry, and joik is not a tourist song.",
+          "severity": "essential",
+          "do": "Use 'Sámi' and treat Sápmi as a living culture, not a heritage display",
+          "dont": "Don't say 'Lapp', wear a copied gákti, or photograph herders without asking"
+        },
+        {
+          "title": "22 July is not a talking point",
+          "body": "On 22 July 2011 a far-right terrorist bombed central Oslo and murdered teenagers at a summer camp on Utøya, killing 77 people in total. In a country this small, almost everyone is one or two steps from someone affected. Norwegians will raise it if they want to; do not bring it up for discussion, and never name the perpetrator.",
+          "severity": "essential",
+          "do": "Let Norwegians raise 22 July themselves and listen if they do",
+          "dont": "Don't ask about it as a curiosity or repeat the attacker's name"
+        },
+        {
+          "title": "Whaling: ask, don't lecture",
+          "body": "Norway objected to the international moratorium and still hunts minke whales commercially, and seal hunting has a long coastal history. Many Norwegians see this as sustainable local food production and are extremely tired of foreigners arriving with a verdict. You are welcome to disagree and to not eat it; delivering a lecture at someone's dinner table will end the conversation.",
+          "severity": "important",
+          "do": "Ask how people see it and listen before you say what you think",
+          "dont": "Don't open with a moral position on whaling, sealing or oil"
+        },
+        {
+          "title": "Drugs are still illegal here",
+          "body": "Norway's parliament voted down decriminalisation in 2021, and possession of cannabis and other drugs remains a criminal matter, with fines, charges and consequences for future visas. Enforcement is real, if usually proportionate for small amounts. Alcohol and, in the north, snus are the legal vices; nothing else is quietly tolerated.",
+          "severity": "essential",
+          "do": "Assume any drug possession is a criminal offence, including cannabis",
+          "dont": "Don't assume Nordic liberalism extends to drug laws — it does not"
+        },
+        {
+          "title": "LGBTQ+ Norway is legally unremarkable",
+          "body": "Same-sex marriage has been legal since 2009, discrimination protections are strong, hate speech law covers sexual orientation and gender identity, and Oslo Pride is a mainstream civic event. Public affection draws no attention in cities and very little anywhere. Norway is one of the safer countries in the world to travel as an LGBTQ+ visitor.",
+          "severity": "good-to-know",
+          "do": "Travel as yourself — same-sex couples are legally and socially unremarkable",
+          "dont": "Don't expect the caution that other destinations require"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You're introduced to the head of a Norwegian company. Her card says Kristin Berg. How do you address her?",
+      "options": [
+        "'Kristin' — first names are used for everyone here",
+        "'Ms Berg', until she offers her first name",
+        "'Director Berg', using her job title",
+        "'Fru Berg', the Norwegian equivalent of Mrs"
+      ],
+      "answer": 0,
+      "explain": "Norwegians use first names for everyone from the cleaner to the prime minister. Titles read as distance, not respect.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You're hiking near Bergen and pass a stranger on the trail. What do you do?",
+      "options": [
+        "Nothing — Norwegians don't greet strangers",
+        "Stop and introduce yourself with a handshake",
+        "Say 'hei' or nod, and 'god tur' as they pass",
+        "Step off the path and look away until they've gone"
+      ],
+      "answer": 2,
+      "explain": "Trails invert the city rule: you greet everyone you pass. In an Oslo lift, the same greeting would be faintly alarming.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "Norwegian friends invite you for middag at their home. What time will you be eating?",
+      "options": [
+        "Around 20:00, after everyone's home and settled",
+        "Around 16:00 or 17:00, soon after they finish work",
+        "Around 13:00 — middag is the Norwegian word for lunch",
+        "Whenever people arrive; there's no set time"
+      ],
+      "answer": 1,
+      "explain": "Middag is the hot main meal and lands in the late afternoon. Lunch is a fast open-sandwich matpakke around 11:00.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "Which of these will actually get you into legal trouble in Norway?",
+      "options": [
+        "Pitching a tent on uncultivated private land for one night",
+        "Two men holding hands on a street in central Oslo",
+        "Having one beer with lunch and then driving to the fjord",
+        "Buying a bottle of spirits at Vinmonopolet on a Friday"
+      ],
+      "answer": 2,
+      "explain": "The blood alcohol limit is 0.02%, so one drink already puts you over. The other three are entirely legal — roaming is a right and same-sex couples have full equality.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "You've finished a family dinner in a Norwegian home. What do you say before leaving the table?",
+      "options": [
+        "'Skål', raising your glass one final time",
+        "'Vær så god', which closes the meal",
+        "'Takk for maten' to whoever cooked",
+        "Nothing — thanking for food is considered excessive"
+      ],
+      "answer": 2,
+      "explain": "'Takk for maten' is said after every meal in every Norwegian home, by adults and children alike. It's the closing bracket of the meal.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "Dinner at a Norwegian home is at 18:00 and you arrive at your host's street at 17:45. What now?",
+      "options": [
+        "Ring the bell — early is polite everywhere",
+        "Wait in the car or walk a block, and ring at 18:00",
+        "Ring and offer to help with the cooking",
+        "Message to ask if you can come up early"
+      ],
+      "answer": 1,
+      "explain": "Norwegians genuinely wait outside rather than arrive early. Eighteen hundred means eighteen hundred, not before and not after.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You're spending a weekend at a friend's family hytte. What should you pack?",
+      "options": [
+        "Just clothes — cabins are fully equipped like hotels",
+        "A gift for the cabin and nothing else practical",
+        "Formal clothes for dinner, as cabins are traditional",
+        "A sleeping bag or bedding, a towel, and work gloves"
+      ],
+      "answer": 3,
+      "explain": "Guests bring their own bedding and towel and take a turn at wood, water and washing up. Older cabins often have an outhouse and no shower.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You mention over dinner how much you earn and what your job title is. How does that land?",
+      "options": [
+        "Badly — Janteloven means you don't put yourself above the room",
+        "Well; Norwegians are direct and appreciate financial openness",
+        "Neutrally, since income data is public here anyway",
+        "It's the expected way to establish your standing in a group"
+      ],
+      "answer": 0,
+      "explain": "The Law of Jante says don't think you're better than anyone else. Let your achievements emerge sideways, if at all.",
+      "difficulty": 1,
+      "category": "communication"
+    },
+    {
+      "q": "You pitch a plan and your Norwegian colleague says it might be 'litt vanskelig'. What does he mean?",
+      "options": [
+        "He needs a little more budget to make it work",
+        "He's mildly interested and wants a second meeting",
+        "It's not going to happen — that's a polite no",
+        "He wants you to simplify the presentation"
+      ],
+      "answer": 2,
+      "explain": "Norwegian understatement runs both ways: 'a bit difficult' is a refusal, and 'ikke så verst' — not so bad — is high praise.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You're in Karasjok and want to ask about the region's Indigenous people. What do you call them?",
+      "options": [
+        "Lapps, the traditional Norwegian term",
+        "The Sámi, whose parliament sits in this town",
+        "Laplanders, which is the neutral English word",
+        "Northern Norwegians — the distinction is only historical"
+      ],
+      "answer": 1,
+      "explain": "'Lapp' is an outdated exonym attached to a long era of forced Norwegianisation. Sámi culture is living and modern, not folklore.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "You're going to a normal Monday meeting at an Oslo tech company. What do you wear?",
+      "options": [
+        "A dark suit and tie to show you're taking it seriously",
+        "Smart knitwear or a shirt, chinos and clean shoes",
+        "Full outdoor gear, since Norwegians dress for weather",
+        "Anything with a visible designer label, which signals success"
+      ],
+      "answer": 1,
+      "explain": "Most Norwegian offices are genuinely smart-casual, and a suit can read as trying to out-rank the room. Save it for law, finance or a ministry.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "At a Norwegian public swimming pool, what are you required to do before entering the water?",
+      "options": [
+        "Rinse your feet in the footbath at the poolside",
+        "Wear the pool's own regulation swimming cap",
+        "Shower thoroughly with soap and no swimsuit on",
+        "Sign the health declaration at reception"
+      ],
+      "answer": 2,
+      "explain": "A naked soap shower before swimming is the rule at Norwegian pools, changing rooms are communal, and attendants do check.",
+      "difficulty": 3,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your Norwegian project team goes quiet for three weeks from the start of July. Why?",
+      "options": [
+        "The fellesferie — most of the country takes July off",
+        "A national shutdown of business internet infrastructure",
+        "They're annoyed at the pace and have stopped responding",
+        "Norwegian law bans commercial email during summer"
+      ],
+      "answer": 0,
+      "explain": "Norwegians take five weeks' holiday and many take three straight weeks in July. Get decisions made before late June or after mid-August.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You want to close a deal fast, so you take the most senior person to a long lunch. What have you missed?",
+      "options": [
+        "Nothing — hierarchy here works exactly as it does elsewhere",
+        "The lunch should have been dinner, which carries more weight",
+        "You should have brought a gift to the lunch",
+        "Norwegian decisions are built by team consensus, not by the boss"
+      ],
+      "answer": 3,
+      "explain": "Norwegian organisations are exceptionally flat. A decision the team hasn't bought into will quietly fail, no matter who signed off.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You walk into a pharmacy in Trondheim. Six people are standing around, no line. What do you do?",
+      "options": [
+        "Take a paper ticket from the kølapp machine by the door",
+        "Go straight to the counter, since there's no queue",
+        "Ask who was last and stand behind them",
+        "Wait by the door until someone waves you forward"
+      ],
+      "answer": 0,
+      "explain": "The queue is invisible and runs on numbered tickets. Without a kølapp you will simply never be called.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "You want to wild camp beside a fjord in July. Which of these is against the rules?",
+      "options": [
+        "Pitching your tent on uncultivated private land",
+        "Staying two nights in the same spot before moving on",
+        "Swimming and picking berries as you go",
+        "Lighting a small campfire at the edge of the forest"
+      ],
+      "answer": 3,
+      "explain": "Allemannsretten allows all the rest, but open fires in or near woodland are banned from 15 April to 15 September.",
+      "difficulty": 3,
+      "category": "publicLife"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Hei",
+      "roman": "Hei",
+      "english": "Hi / hello",
+      "context": "The all-purpose greeting for anyone, any time, any formality"
+    },
+    {
+      "native": "Tusen takk",
+      "roman": "Tusen takk",
+      "english": "Thank you very much",
+      "context": "Literally a thousand thanks; the everyday polite thank you"
+    },
+    {
+      "native": "Unnskyld",
+      "roman": "Unnskyld",
+      "english": "Excuse me / sorry",
+      "context": "To squeeze past, get attention, or apologise for something you did"
+    },
+    {
+      "native": "Vær så snill",
+      "roman": "Vaer saa snill",
+      "english": "Please",
+      "context": "Used sparingly and earnestly — 'takk' usually does the work instead"
+    },
+    {
+      "native": "Ha det bra",
+      "roman": "Ha det bra",
+      "english": "Goodbye",
+      "context": "Shortened to 'ha det' among friends, said with a small wave"
+    },
+    {
+      "native": "Skål",
+      "roman": "Skaal",
+      "english": "Cheers",
+      "context": "Meet everyone's eyes before you drink and again after"
+    },
+    {
+      "native": "Takk for maten",
+      "roman": "Takk for maten",
+      "english": "Thanks for the food",
+      "context": "Said to the cook at the end of every single meal in a home"
+    },
+    {
+      "native": "Takk for sist",
+      "roman": "Takk for sist",
+      "english": "Thanks for last time",
+      "context": "The standard opener when you meet someone for a second time"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Shoes off inside the door of every home, every time",
+    "Arrive at the stated time — not early, and message if you're late",
+    "Say 'takk for maten' to whoever cooked, at the end of every meal",
+    "First names only; there are no titles and no formal 'you'",
+    "Buy wine and spirits at Vinmonopolet before it shuts on Saturday",
+    "Take a kølapp ticket the second you walk into any counter service",
+    "Camp 150m from any house, two nights max, and carry everything out",
+    "Headlights on day and night, and zero alcohol before you drive"
+  ],
+  "taboos": [
+    {
+      "title": "Boasting about money, rank or achievements",
+      "why": "Janteloven runs deep: putting yourself above the group reads as insecurity and will cool a Norwegian room faster than anything else you can do."
+    },
+    {
+      "title": "Wearing shoes into someone's home",
+      "why": "It is universal and non-negotiable here, and walking past the hallway in outdoor shoes marks you as either oblivious or deliberately rude."
+    },
+    {
+      "title": "Turning up at a Norwegian home unannounced",
+      "why": "Home is fully off duty, so an unexpected doorbell is genuinely stressful rather than a nice surprise, even between close friends."
+    },
+    {
+      "title": "Calling the Sámi 'Lapps'",
+      "why": "It is an outdated exonym attached to a long history of forced Norwegianisation, and it lands as a slur rather than an old-fashioned word."
+    },
+    {
+      "title": "Raising 22 July for discussion",
+      "why": "The 2011 attacks killed 77 people in a country of five million, so almost everyone is a step or two from someone who was affected."
+    },
+    {
+      "title": "Driving after a single drink",
+      "why": "The blood alcohol limit is 0.02%, and penalties scale with your income and can include prison — one beer genuinely puts you over."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "The inhaled 'ja' (a sharp gasped yes)",
+      "meaning": "Agreement, said on an in-breath. It sounds like alarm to outsiders; it just means yes.",
+      "warning": false
+    },
+    {
+      "gesture": "Eye contact through a skål",
+      "meaning": "Look at each person before drinking and again after. Skipping it is the visible foreigner move.",
+      "warning": false
+    },
+    {
+      "gesture": "Standing within arm's reach of a stranger",
+      "meaning": "Reads as crowding. Norwegians leave a metre in queues and a spare seat on buses.",
+      "warning": true
+    },
+    {
+      "gesture": "Touching an acquaintance's arm while talking",
+      "meaning": "Unexpectedly intimate here. Physical contact is reserved for real friends and family.",
+      "warning": true
+    },
+    {
+      "gesture": "A nod and 'hei' to everyone on a trail",
+      "meaning": "Standard outdoor courtesy. Not greeting people on a mountain path is the rude option.",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Every Norwegian's income and tax is public and searchable — though since 2014 you can see who has been looking you up.",
+    "Norway's sovereign wealth fund owns well over one percent of all listed shares on the planet, funded by oil it barely burns at home.",
+    "The vast majority of new cars sold in Norway are fully electric, helped by decades of tax breaks, free tolls and bus-lane access.",
+    "Slow TV is a genuine national genre: state broadcaster NRK once aired a 134-hour coastal cruise in real time and a huge share of the country watched.",
+    "Brown cheese is so full of caramelised sugar that a tanker of it caught fire in a tunnel in 2013 and burned for days.",
+    "The Norwegian King's Guard has knighted a king penguin at Edinburgh Zoo and keeps promoting him up the ranks."
+  ],
+  "tipping": {
+    "summary": "Service is included and staff are properly paid — round up if you enjoyed it, nothing more",
+    "restaurant": "Round up, or 5-10% for service you actually noticed",
+    "taxi": "Round up to the nearest ten kroner",
+    "hotel": "Nothing expected; 20-50 kr for real help with bags",
+    "cafeBar": "Nothing at the counter; the tip jar is optional"
+  },
+  "bestPhrase": "Takk for maten (Thanks for the food) — say it after every meal in a Norwegian home"
+}

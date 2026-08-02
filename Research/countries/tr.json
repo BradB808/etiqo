@@ -1,0 +1,688 @@
+{
+  "id": "tr",
+  "tagline": "Take the tea — hospitality here is closer to a duty",
+  "overview": "Türkiye sits on the hinge between Europe and the Middle East and behaves like both: loud, physically affectionate, quick to argue, and far more formal about respect for elders than an Istanbul rooftop bar suggests. Hospitality is close to a moral obligation — a guest is fed, watered, driven places and refused nothing, and your job as a visitor is mostly to accept graciously and reciprocate later. The country is also genuinely split between secular coastal cities and conservative Anatolian ones, so read the street you're actually standing in rather than the country on the map.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 2,
+    "directness": 4,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 5
+  },
+  "greeting": {
+    "native": "Merhaba",
+    "roman": "Merhaba",
+    "english": "Hello",
+    "note": "A firm handshake with everyone present; friends touch cheeks on both sides, and you kiss an elder's right hand and press it to your forehead."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Turkish greetings are physical, thorough and slightly ceremonial — you acknowledge every single person in a room, and you signal age difference in the way you do it. Skipping someone is the mistake people remember.",
+      "rules": [
+        {
+          "title": "Shake every hand in the room",
+          "body": "On arriving and again on leaving, go around and shake hands with everyone present, starting with the oldest person. Leaving someone out — the quiet person in the corner, the assistant, the friend's father — is read as a deliberate snub rather than an oversight. Men shake men's hands as a matter of course; with a woman, particularly one wearing a headscarf, wait for her to offer first.",
+          "severity": "important",
+          "do": "Work round the whole room from the eldest person down, arriving and leaving",
+          "dont": "Wave a general hello to the group and sit down"
+        },
+        {
+          "title": "Bey and Hanım follow the first name",
+          "body": "The Turkish honorifics attach to the given name, not the surname: Ahmet Bey, Ayşe Hanım. It's the sweet spot between formal and warm, and it's what you use with colleagues, shopkeepers and anyone you've just met. Doctors, teachers and most professionals get Hocam, roughly 'my teacher', which is affectionate and respectful at once.",
+          "severity": "important",
+          "do": "Say Ahmet Bey or Ayşe Hanım until you're invited to drop it",
+          "dont": "Attach Bey or Hanım to a surname — it goes with the first name"
+        },
+        {
+          "title": "Abi and abla for anyone slightly older",
+          "body": "Turkish assigns everyone a family role. Abi (older brother) and abla (older sister) are used for waiters, taxi drivers, shopkeepers and near-strangers a few years your senior, and they turn a transaction into a relationship instantly. Amca (uncle) and teyze (aunt) do the same for people a generation up.",
+          "severity": "good-to-know",
+          "do": "Call the waiter abi or the shopkeeper abla and watch the service change",
+          "dont": "Snap your fingers or shout garson to get a waiter's attention"
+        },
+        {
+          "title": "Kiss an elder's hand at bayram",
+          "body": "El öpme is the formal mark of respect to grandparents, parents and older relatives, especially during the Eid holidays: take their right hand, kiss the back of it, then touch it lightly to your forehead. Older people may also press money or sweets into a younger person's hand afterwards. If an elder offers their hand at bayram, this is what they're expecting.",
+          "severity": "good-to-know",
+          "do": "Kiss the back of an elder's right hand and touch it to your forehead",
+          "dont": "Pull an elder into a hug at a family gathering before they've offered"
+        },
+        {
+          "title": "Hoş geldiniz needs hoş bulduk",
+          "body": "Every host, hotel receptionist, restaurant owner and family member says hoş geldiniz — 'you have come well' — and the correct reply is hoş bulduk, 'we have found it well'. Almost no visitor knows it, so producing it gets you a delighted double-take and, frequently, a free glass of tea.",
+          "severity": "good-to-know",
+          "do": "Answer hoş geldiniz with hoş bulduk every single time",
+          "dont": "Just say teşekkürler — it's the wrong half of a fixed pair"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Turkish eating is slow, shared and generously over-catered, and tea punctuates everything. The two rituals to understand are the endless glass of çay and the theatre of fighting over the bill.",
+      "rules": [
+        {
+          "title": "Say yes to çay, and keep saying yes",
+          "body": "Tea arrives in small tulip-shaped glasses held by the rim, with two sugar cubes on the saucer, and it is offered in carpet shops, offices, barbers and building sites. Accepting is not a commitment to buy anything — refusing is the part that ends the conversation. When you genuinely want to stop, lay the spoon across the top of the glass and say teşekkürler.",
+          "severity": "important",
+          "do": "Accept the first glass and hold it by the rim, not the body",
+          "dont": "Refuse tea in a shop to avoid feeling obliged — it just reads as cold"
+        },
+        {
+          "title": "Turkish breakfast is a two-hour commitment",
+          "body": "Kahvaltı is a full table event: white cheeses, olives, tomato and cucumber, honey with clotted kaymak, eggs with sucuk, bread and unlimited tea, and on a weekend it can run from ten until one. Don't plan anything for immediately afterwards, and don't try to shortcut it with a coffee to go, which barely exists outside chain cafés.",
+          "severity": "good-to-know",
+          "do": "Block out the whole morning for a proper weekend kahvaltı",
+          "dont": "Ask for the bill an hour in — the pace is the point"
+        },
+        {
+          "title": "Rakı is a meal, not a shot",
+          "body": "A rakı sofrası is a three-hour sequence: cold meze first, then hot meze, then grilled fish, with the aniseed spirit topped up with water and ice until it turns cloudy — aslan sütü, lion's milk. It is sipped continuously alongside food and conversation, never knocked back. Ordering rakı without meze marks you out immediately.",
+          "severity": "good-to-know",
+          "do": "Order meze to share and sip rakı slowly across the whole evening",
+          "dont": "Down rakı as a shot or drink it on an empty stomach"
+        },
+        {
+          "title": "The bill is fought over, not split",
+          "body": "Whoever issued the invitation pays the whole thing, and splitting evenly is called Alman usulü — German style — which tells you how it's regarded among friends. Reach for the bill and argue for it with real energy, then lose gracefully and insist on hosting the next round. Slipping away to pay before the bill even lands is the highest form of the game.",
+          "severity": "important",
+          "do": "Argue hard for the bill, then let your host win and invite them next",
+          "dont": "Get your calculator out to work out who had the extra beer"
+        },
+        {
+          "title": "Elinize sağlık to whoever cooked",
+          "body": "Literally 'health to your hands', this is what you say to the person who made the food, at home or in a small lokanta, and it's worth more than any compliment about the recipe. Afiyet olsun is the reply and also means 'enjoy your meal'. Expect your plate to be refilled without consultation — leaving a small amount signals you're genuinely finished.",
+          "severity": "important",
+          "do": "Say elinize sağlık to the cook before you leave the table",
+          "dont": "Clear your plate completely if you can't face another helping"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "In Turkish tradition a guest is Tanrı misafiri, a guest sent by God, and hosts will over-provide to the point of embarrassment. Your side of the bargain is to arrive with something, take your shoes off, and not be difficult to feed.",
+      "rules": [
+        {
+          "title": "Shoes off, slippers on",
+          "body": "Shoes come off inside every Turkish home without exception, and a pair of terlik — house slippers — will be produced for you, often a spare set kept for guests. Wear them; padding around in socks reads as slightly odd, and refusing them because your feet are fine misses the point of the gesture.",
+          "severity": "essential",
+          "do": "Slip your shoes off at the door and put on the slippers offered",
+          "dont": "Keep your shoes on because you're only staying ten minutes"
+        },
+        {
+          "title": "Baklava or chocolate, not wine",
+          "body": "A box from a named pastry shop is the classic gift — Karaköy Güllüoğlu baklava, Hacı Bekir lokum, good chocolate, or flowers for the woman of the house. Alcohol is a genuine gamble: plenty of households drink, plenty don't, and turning up with a bottle to an observant family is awkward for everyone. Bring something for the children if there are any.",
+          "severity": "important",
+          "do": "Bring boxed sweets from a named pastane, plus something for the kids",
+          "dont": "Bring wine or rakı unless you already know the household drinks"
+        },
+        {
+          "title": "The first refusal doesn't count",
+          "body": "Offers of food, tea and second helpings are made repeatedly, and a polite first no is assumed to be modesty rather than an answer, so it will simply be repeated with more force. If you actually don't want more, say so warmly at least twice and put your hand briefly over your heart — that combination reads as sincere rather than dismissive.",
+          "severity": "good-to-know",
+          "do": "Refuse warmly twice with a hand on your heart if you're genuinely full",
+          "dont": "Assume one soft no has closed the subject — it hasn't"
+        },
+        {
+          "title": "Hold your hands out for the kolonya",
+          "body": "Lemon cologne appears constantly: poured into guests' cupped hands on arrival and departure, passed down intercity buses, offered at funerals and hospital visits. Hold both hands out, rub it in, and pat some onto your face and the back of your neck. Refusing it is a small rejection of the hospitality itself.",
+          "severity": "good-to-know",
+          "do": "Cup both hands, rub the kolonya in, and pat your neck",
+          "dont": "Wave the bottle away or wipe it off on a napkin afterwards"
+        },
+        {
+          "title": "Say maşallah when you admire something",
+          "body": "A bare compliment — on a baby, a new car, someone's health or their home — is thought to attract nazar, the evil eye. Adding maşallah neutralises it and shows you know what you're doing. The blue glass nazar boncuğu you'll see on walls, cars, prams and shopfronts is the physical version of the same insurance.",
+          "severity": "important",
+          "do": "Add maşallah when you compliment a baby, a home or someone's success",
+          "dont": "Gush repeatedly over a child's looks without saying maşallah"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Turks are direct, loud and physically demonstrative, and they will ask you things a northern European would consider intrusive within ten minutes. The one area where you should hold back rather than join in is politics.",
+      "rules": [
+        {
+          "title": "The Turkish no is a chin lift and a click",
+          "body": "To say no, a Turk lifts the chin and head upwards, raises the eyebrows and makes a soft tsk with the tongue — sometimes with the eyes closed for a beat. To a visitor it looks uncannily like a nod, which is how tourists end up standing outside shops that just told them no. A single downward nod means yes; a head shake side to side means 'I don't understand'.",
+          "severity": "important",
+          "do": "Read the upward chin flick and tongue click as a definite no",
+          "dont": "Take the upward head movement as agreement and press on"
+        },
+        {
+          "title": "Loud is warm, not angry",
+          "body": "Turkish conversation runs at volume, with overlapping speech, hands in motion and vigorous disagreement, and none of it means the evening is going badly. Interrupting is a form of engagement rather than rudeness, and the quiet person at the table is assumed to be unwell or unhappy. Match the energy rather than going quieter to compensate.",
+          "severity": "good-to-know",
+          "do": "Jump in, raise your voice and argue — it reads as being present",
+          "dont": "Interpret two people shouting over each other as a fight"
+        },
+        {
+          "title": "İnşallah can be a soft no",
+          "body": "'God willing' is attached to anything unconfirmed, and depending on tone it ranges from genuine intent to a graceful way of not committing. Yarın, tomorrow, is similarly elastic. Neither is dishonesty — the alternative is a flat refusal, which would be rude. Follow up warmly and specifically, and judge by what actually happens rather than what was said.",
+          "severity": "important",
+          "do": "Confirm times and dates in writing and follow up cheerfully",
+          "dont": "Bank on a promise made with an inşallah and no specific time"
+        },
+        {
+          "title": "Listen on politics, don't broadcast",
+          "body": "Turks discuss politics constantly and will ask what you think within an hour of meeting you. The country is genuinely polarised, and there is a legal edge: insulting the President is a criminal offence under Article 299 and has produced thousands of prosecutions, including of foreign nationals, and Article 301 covers denigrating the Turkish nation and state institutions. Ask questions, listen properly, and don't post opinions online while you're in the country.",
+          "severity": "essential",
+          "do": "Ask what they think, listen, and keep your own verdict to yourself",
+          "dont": "Post a hot take about Turkish politics on social media from Türkiye"
+        },
+        {
+          "title": "Personal questions are affection",
+          "body": "Are you married, why not, how much do you earn, how much was your flat, when are you having children — these come fast, from taxi drivers as readily as from friends, and they're a way of placing you and taking an interest. Vague, cheerful answers are perfectly acceptable, and turning the question straight back is exactly what a Turk would do.",
+          "severity": "good-to-know",
+          "do": "Give a laughing, non-specific answer and ask them the same thing",
+          "dont": "Treat a salary or marriage question as an intrusion worth objecting to"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "There is no single Turkish dress code — Kadıköy and Konya are different countries in this respect. What travels everywhere is that Turks dress carefully and notice whether you have.",
+      "rules": [
+        {
+          "title": "Read the neighbourhood, not the country",
+          "body": "Beyoğlu, Kadıköy, Alsancak and the Aegean resorts look and dress like southern Europe. Fatih, Konya, Şanlıurfa and much of central and southeastern Anatolia are visibly more conservative, with more headscarves and far fewer bare legs. The same shorts that are invisible in Bodrum make you the most looked-at person on a street in Diyarbakır.",
+          "severity": "important",
+          "do": "Pack long trousers and sleeves for Anatolia and the southeast",
+          "dont": "Assume Istanbul's dress norms apply to the whole country"
+        },
+        {
+          "title": "Carry a scarf for mosques",
+          "body": "Women cover their hair, everyone covers shoulders and knees, and shoes come off and go on a rack or into a plastic bag you carry. The big tourist mosques lend headscarves and wraps at the door; a neighbourhood mosque will not, so a light scarf in your bag makes any mosque visitable on the spot. You'll be on cold stone in socks, so bring some.",
+          "severity": "essential",
+          "do": "Keep a scarf in your bag and wear socks on mosque days",
+          "dont": "Rely on borrowing a headscarf at a small neighbourhood mosque"
+        },
+        {
+          "title": "Beachwear stays at the beach",
+          "body": "Turkish beaches are relaxed but not topless — going topless on a public beach is not done and will attract attention rather than indifference. Walking through a resort town in a bikini is unremarkable in Bodrum or Çeşme and conspicuous in the back streets of a working town. Cover up for the walk to lunch.",
+          "severity": "important",
+          "do": "Throw a dress or shirt over swimwear the moment you leave the sand",
+          "dont": "Sunbathe topless on a public Turkish beach"
+        },
+        {
+          "title": "In the hamam, the peştemal stays on",
+          "body": "Public hamams are either separated by sex or run on different hours for men and women, and the thin cotton peştemal wrap stays on throughout — full nudity is for the private changing cubicle only. You'll be laid on the hot marble göbek taşı and scrubbed hard by an attendant; tip them directly at the end, in cash.",
+          "severity": "good-to-know",
+          "do": "Keep the peştemal on and tip your attendant in cash afterwards",
+          "dont": "Strip off completely in the main hamam chamber"
+        },
+        {
+          "title": "Turks dress up, and they check your shoes",
+          "body": "Grooming standards are high across income levels — hair, shoes and a pressed shirt are taken seriously, and visibly scruffy tourists get visibly worse tables and service. Smart-casual will get you into rooftop bars in Istanbul that will politely lose your reservation if you turn up in hiking sandals and a technical T-shirt.",
+          "severity": "good-to-know",
+          "do": "Bring one smart outfit and shoes that aren't trainers",
+          "dont": "Wear hiking gear to dinner in Istanbul and expect the good table"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Turkish business is relationship-first and hierarchical, with a warm surface and a slow core. Nothing is decided by the person who is being friendliest to you.",
+      "rules": [
+        {
+          "title": "Tea first, business second",
+          "body": "The first fifteen to thirty minutes of a Turkish meeting are about your flight, the traffic, your family and possibly the football, over tea that will be refilled without asking. This is not throat-clearing before the real meeting — it is how trust is established, and cutting to the agenda in minute two reads as cold and faintly insulting.",
+          "severity": "important",
+          "do": "Let them open the business topic once the second tea arrives",
+          "dont": "Open your laptop and start on slide one in the first five minutes"
+        },
+        {
+          "title": "The decision lives at the top",
+          "body": "Turkish companies, including large modern ones, are hierarchical, and the person who can actually approve something is often the quietest in the room. Direct your key points respectfully to the most senior person present, and expect junior colleagues not to contradict them. Negotiating hard with someone who has no authority wastes everyone's afternoon.",
+          "severity": "important",
+          "do": "Establish early who signs, and address your case to them",
+          "dont": "Push a junior manager for a commitment they can't make"
+        },
+        {
+          "title": "Be punctual; be patient",
+          "body": "You should arrive on time — that's how you're judged — but Istanbul traffic is genuinely unpredictable, and a counterpart arriving twenty minutes late with an apology and no drama is entirely normal. Meetings overrun, get interrupted by phone calls and visitors, and rarely finish with a decision. Build slack into your day rather than into your temper.",
+          "severity": "important",
+          "do": "Arrive on time and leave a two-hour gap before your next meeting",
+          "dont": "Show visible irritation when a meeting starts late or gets interrupted"
+        },
+        {
+          "title": "WhatsApp is the business channel",
+          "body": "Contracts, photographs of documents, price lists and long voice notes all arrive by WhatsApp, and expecting a formal email thread will make you feel ignored. Messages come at 23:00 and on Sundays. Email is used for the paper trail once something is already agreed on the phone.",
+          "severity": "good-to-know",
+          "do": "Swap WhatsApp numbers at the first meeting and reply the same day",
+          "dont": "Insist on email-only communication and wonder why it's gone quiet"
+        },
+        {
+          "title": "Relationships outlast the contract",
+          "body": "Turkish business partners invest in the person, not the company — you'll be taken to long lunches, invited home, asked about your mother — and that relationship follows your counterpart when they change jobs. Repeat visits matter more than a polished proposal, and disappearing for six months after signing undoes a lot of work.",
+          "severity": "important",
+          "do": "Visit in person more than once and stay in touch between deals",
+          "dont": "Treat a signed contract as the end of the relationship-building"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Turkish cities are cheap to move around and easy once you have the right card and the right app. The friction points are taxis, bazaar pricing and knowing where a camera is genuinely unwelcome.",
+      "rules": [
+        {
+          "title": "Insist on the meter or use the app",
+          "body": "Istanbul taxi drivers may refuse short fares, decline the meter or take a scenic route, so say taksimetre lütfen as you get in and get out if it isn't switched on. BiTaksi and Uber both dispatch licensed yellow taxis and remove the argument entirely. Carry small notes — 'I have no change' is a well-worn tactic on a 500 lira note.",
+          "severity": "important",
+          "do": "Use BiTaksi or Uber, or say taksimetre lütfen before you sit down",
+          "dont": "Accept a flat quote to a tourist destination or hand over a big note"
+        },
+        {
+          "title": "Istanbulkart does everything",
+          "body": "One card covers the metro, tram, funicular, buses, the Marmaray and the Bosphorus ferries, at a fraction of the single-ticket price, and it can be shared between two people on most services. Buy it at a kiosk or station machine and top it up as you go. The commuter ferries are ordinary public transport and cost a fraction of the tourist cruises.",
+          "severity": "good-to-know",
+          "do": "Buy an Istanbulkart at the airport and use the commuter ferries",
+          "dont": "Pay single fares or book a Bosphorus cruise before trying the ferry"
+        },
+        {
+          "title": "Bargain in the bazaar, nowhere else",
+          "body": "The Grand Bazaar, carpet and leather shops and street markets all expect a negotiation, opened at roughly double what the seller will take; supermarkets, chains and boutiques do not, and haggling there is simply strange. Your only real leverage is leaving. Be wary of the friendly stranger who strikes up a conversation and happens to know a shop — that's a commission arrangement, not a coincidence.",
+          "severity": "good-to-know",
+          "do": "Counter at about half, stay cheerful, and be genuinely ready to walk",
+          "dont": "Follow a friendly stranger to his cousin's carpet shop"
+        },
+        {
+          "title": "Alcohol is legal, taxed and clock-limited",
+          "body": "Shops cannot sell alcohol between 22:00 and 06:00, advertising is banned, and tax makes a bottle of spirits startlingly expensive. Drinking is entirely ordinary in Beyoğlu, Kadıköy, İzmir and the coastal resorts and much less visible in central Anatolia, where some towns have very few licensed venues at all. Drink-driving limits are low and enforced with roadside checks.",
+          "severity": "important",
+          "do": "Buy from a tekel shop before 22:00 if you want a drink at home",
+          "dont": "Assume every town has bars — many in central Anatolia effectively don't"
+        },
+        {
+          "title": "No photos of police, soldiers or military sites",
+          "body": "Photographing military installations, checkpoints, police operations and some government buildings is illegal and taken seriously, particularly near the eastern and southeastern borders. Steer clear of demonstrations entirely — foreigners have been detained and deported for being present. Ask before photographing individuals, especially women and children in conservative areas.",
+          "severity": "essential",
+          "do": "Put the camera away near checkpoints, protests and military property",
+          "dont": "Photograph riot police or a demonstration because it looks dramatic"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Türkiye is a secular republic with an overwhelmingly Muslim population and a fierce, legally protected reverence for its founder. Two subjects here are matters of criminal law rather than manners.",
+      "rules": [
+        {
+          "title": "Never joke about Atatürk",
+          "body": "Law 5816 makes insulting the memory of Mustafa Kemal Atatürk a criminal offence punishable by up to three years, and damaging a statue or portrait carries more. His image hangs in every classroom, office and shop, and at 09:05 on 10 November — the minute of his death — sirens sound nationwide, traffic stops, drivers get out of their cars and the entire country stands still. Stand with them.",
+          "severity": "essential",
+          "do": "Stand silently if the 10 November sirens sound around you",
+          "dont": "Make a joke about Atatürk's portrait, even to someone secular"
+        },
+        {
+          "title": "Three subjects to listen on, not lecture on",
+          "body": "The events of 1915 and the Armenian question, the Kurdish conflict and the PKK, and Cyprus are all live, painful and legally sensitive; the Turkish state contests the framing used internationally for 1915, and Article 301 has been used against people for public statements. As a guest you lose nothing by asking what someone was taught and listening, and you can lose a great deal by holding forth.",
+          "severity": "essential",
+          "do": "Ask what they were taught and listen without offering a verdict",
+          "dont": "Lecture a Turkish table about 1915 or the Kurdish question"
+        },
+        {
+          "title": "Ramadan changes the rhythm",
+          "body": "During Ramadan most Istanbul restaurants stay open through the day and plenty of people don't fast, but in conservative towns eating, drinking or smoking in the street in daylight is pointed and best avoided. Iftar at sunset is announced by a cannon and a call to prayer, tables are laid in public squares, and strangers are routinely invited — accept if you're asked, it's the warmest meal of the year.",
+          "severity": "important",
+          "do": "Accept an iftar invitation and arrive just before the sunset call",
+          "dont": "Eat, drink or smoke in the street at midday in a conservative town"
+        },
+        {
+          "title": "Mosque manners",
+          "body": "Avoid visiting during the five daily prayers and especially Friday noon, when the big mosques fill. Once inside, never walk in front of someone who is praying — go behind them — keep your voice down, don't photograph worshippers' faces, and don't point the soles of your feet towards the mihrab if you sit on the carpet. Leave a small note in the donation box.",
+          "severity": "important",
+          "do": "Time your visit between prayers and walk behind anyone praying",
+          "dont": "Photograph people mid-prayer or cross the prayer lines in front of them"
+        },
+        {
+          "title": "LGBTQ+: legal, unprotected, discreet",
+          "body": "Same-sex relations have never been criminalised in Türkiye — they were legalised in Ottoman law in 1858 — but there is no anti-discrimination protection, no legal recognition of same-sex partnerships, and Istanbul Pride has been banned every year since 2015 with police dispersing participants. A quiet scene exists in a handful of Istanbul and İzmir neighbourhoods; outside them, public affection between same-sex couples attracts real hostility.",
+          "severity": "essential",
+          "do": "Be discreet outside the few Istanbul and İzmir neighbourhoods",
+          "dont": "Assume legality means social or legal protection — it doesn't"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a small Ankara office where six people are working. What do you do first?",
+      "options": [
+        "Wave hello to the room and sit where you're pointed",
+        "Go round and shake every hand, starting with the eldest",
+        "Shake hands only with the person you came to see",
+        "Kiss everyone on both cheeks"
+      ],
+      "answer": 1,
+      "explain": "Everyone present gets acknowledged individually, oldest first. Missing someone out is read as a deliberate slight rather than an oversight.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "It's the Eid holiday and your friend's 78-year-old father greets you at the door. What's the respectful move?",
+      "options": [
+        "A firm handshake with steady eye contact",
+        "A hug and a kiss on both cheeks",
+        "A slight bow with your hand on your heart",
+        "Kiss the back of his right hand and touch it to your forehead"
+      ],
+      "answer": 3,
+      "explain": "El öpme is the standard bayram greeting to elders. The handshake is fine any other day, but at Eid this is what an older man is expecting.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "A carpet shop owner brings you tea while you browse. What does accepting mean?",
+      "options": [
+        "Nothing binding — it's ordinary hospitality, and refusing is the rude part",
+        "You've effectively committed to buying something",
+        "The tea will appear on your bill at the end",
+        "You're expected to buy him one back afterwards"
+      ],
+      "answer": 0,
+      "explain": "Tea is offered everywhere from carpet shops to building sites and carries no obligation. Turning it down is the move that actually damages the conversation.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You've spent four hours over meze and rakı with new Turkish friends. The bill arrives. What do you do?",
+      "options": [
+        "Suggest splitting it evenly and reach for your card",
+        "Ask the waiter to divide it by what each person ordered",
+        "Reach for it and argue for it, then let your host win",
+        "Pay extra because you drank more than the others"
+      ],
+      "answer": 2,
+      "explain": "The host pays, and the argument over the bill is the ritual that shows you wanted to. Splitting evenly is Alman usulü — German style — and reads as cold among friends.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You're invited to a Turkish family's home in Bursa for the first time. What do you bring?",
+      "options": [
+        "A good bottle of Turkish wine",
+        "Nothing — arriving with a gift implies they can't provide",
+        "A box of baklava or chocolates from a named pastry shop",
+        "Cash in an envelope for the children"
+      ],
+      "answer": 2,
+      "explain": "Boxed sweets from a proper pastane are the standard, admired gift. Alcohol is a gamble in a household you don't know, and envelopes of cash belong to bayram, not first visits.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "As you leave, your host tips a lemon-scented liquid into your cupped hands. What is it and what do you do?",
+      "options": [
+        "Rosewater for luck — flick it over your shoulder",
+        "Kolonya — rub your hands together and pat it on your face and neck",
+        "A digestive tonic — drink it",
+        "Scented oil for your hands — wipe it off politely on a napkin"
+      ],
+      "answer": 1,
+      "explain": "Kolonya is poured for guests on arrival and departure, on long-distance buses and at funerals. Holding your hands out for it is part of the exchange.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You ask a shopkeeper whether he has your size. He lifts his chin, raises his eyebrows and clicks his tongue. What has he told you?",
+      "options": [
+        "Yes, he'll go and check",
+        "He didn't understand the question",
+        "Maybe, if you're willing to wait",
+        "No, he doesn't have it"
+      ],
+      "answer": 3,
+      "explain": "The upward chin flick with a tongue click is a definite no. To foreign eyes it looks like a nod, which is why tourists keep waiting for stock that doesn't exist.",
+      "difficulty": 1,
+      "category": "communication"
+    },
+    {
+      "q": "Over dinner, a Turkish friend asks what you think of the current President. What's the wise response?",
+      "options": [
+        "Ask what they think and listen — insulting the President is a prosecutable offence here",
+        "Give your honest verdict; Turks respect directness above all",
+        "Refuse to discuss politics at all and change the subject sharply",
+        "Save your opinion for a social media post later that night"
+      ],
+      "answer": 0,
+      "explain": "Article 299 has produced thousands of prosecutions for insulting the President, foreign nationals included. Curiosity costs nothing; a public verdict can cost a lot.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You're in Bodrum and walking off the beach into town for lunch. What do you do?",
+      "options": [
+        "Nothing — beachwear is normal all along the Turkish coast",
+        "Go topless if it's hot; Turkish beach towns are relaxed about it",
+        "Pull a dress or a shirt over your swimwear before you leave the sand",
+        "Change into long trousers and sleeves regardless of the heat"
+      ],
+      "answer": 2,
+      "explain": "Turkish resorts are relaxed but not that relaxed: topless isn't done on public beaches, and swimwear in shops and restaurants reads as thoughtless rather than carefree.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You're a woman planning to step into a small neighbourhood mosque in Konya. What do you need?",
+      "options": [
+        "Nothing — headscarves are only expected at the big tourist mosques",
+        "A scarf for your hair, covered shoulders and knees, and shoes off — small mosques don't lend wraps",
+        "A full-length abaya, which the mosque will provide at the door",
+        "Only to take your shoes off; hair covering is optional in secular Türkiye"
+      ],
+      "answer": 1,
+      "explain": "Sultanahmet and the other tourist mosques lend scarves; a neighbourhood mosque won't. A light scarf in your bag makes any mosque visitable on the spot.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your Istanbul meeting opens with twenty minutes about football, the traffic and your family. What's going on?",
+      "options": [
+        "They're stalling because they aren't prepared",
+        "They're testing whether you'll take charge of the agenda",
+        "It's a language problem — they're warming up their English",
+        "This is the meeting: relationship comes before agenda here"
+      ],
+      "answer": 3,
+      "explain": "Trust is built before business is discussed. Opening your laptop in minute two reads as cold and is the fastest way to slow a Turkish deal down.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "Your Turkish counterpart says he'll send the revised contract tonight. Where will it arrive?",
+      "options": [
+        "On WhatsApp, quite possibly as a photograph, at 22:30",
+        "In a formal email with a signed PDF attached",
+        "By courier some time the following week",
+        "In a shared cloud folder with version control"
+      ],
+      "answer": 0,
+      "explain": "WhatsApp is the working channel for Turkish business, voice notes and document photos included. Email is mostly the paper trail after the fact.",
+      "difficulty": 1,
+      "category": "businessWork"
+    },
+    {
+      "q": "An Istanbul taxi driver waves off the meter and quotes you a flat 800 lira to Sultanahmet. What do you do?",
+      "options": [
+        "Agree now and argue about it at the destination",
+        "Say taksimetre lütfen, and if he refuses, get out and open BiTaksi",
+        "Pay half up front to lock in the price",
+        "Report him to the police on the spot"
+      ],
+      "answer": 1,
+      "explain": "The meter is always cheaper than the quote, and BiTaksi or Uber dispatch the same licensed yellow taxis without the negotiation.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "It's 22:30 in İzmir and you want to buy a beer from a corner shop. What happens?",
+      "options": [
+        "You can buy it but you can't drink it on the street",
+        "The shop sells it with a late-night surcharge added",
+        "Shop sales of alcohol stop at 22:00 — you'll need a licensed bar",
+        "Alcohol is sold to foreigners only on production of a passport"
+      ],
+      "answer": 2,
+      "explain": "Retail alcohol sales are banned nationwide between 22:00 and 06:00. Licensed bars and restaurants carry on serving; the corner shop's fridge is locked.",
+      "difficulty": 3,
+      "category": "publicLife"
+    },
+    {
+      "q": "At 09:05 on 10 November, sirens sound across the city and every car stops in the road. What do you do?",
+      "options": [
+        "Stand still and stay silent until they stop",
+        "Carry on walking — it's a traffic alert",
+        "Sound your horn along with the other drivers",
+        "Applaud with the crowd once the sirens finish"
+      ],
+      "answer": 0,
+      "explain": "That's the minute of Atatürk's death in 1938, and the entire country halts for it — drivers get out and stand beside their cars. Join them.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "At dinner, a Turk asks what you think about 1915 and the Armenians. What's the honest and sensible move?",
+      "options": [
+        "State the international scholarly position firmly, whatever the reaction",
+        "Say nothing happened at all, to keep the peace",
+        "Say you'd rather hear what they were taught, ask questions, and leave it there",
+        "Deflect immediately by praising Turkish food"
+      ],
+      "answer": 2,
+      "explain": "Article 301 has been used against people for public statements on 1915, and the subject is genuinely painful on all sides. Listening is both safer and more useful than a verdict from a visitor.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Merhaba",
+      "roman": "Merhaba",
+      "english": "Hello",
+      "context": "The all-purpose greeting for shops, offices and strangers"
+    },
+    {
+      "native": "Teşekkür ederim",
+      "roman": "Tesekkur ederim",
+      "english": "Thank you",
+      "context": "Teşekkürler or the borrowed 'mersi' both work informally"
+    },
+    {
+      "native": "Lütfen",
+      "roman": "Lutfen",
+      "english": "Please",
+      "context": "Tack it onto any request: 'bir çay, lütfen'"
+    },
+    {
+      "native": "Affedersiniz",
+      "roman": "Affedersiniz",
+      "english": "Excuse me / Sorry",
+      "context": "Getting past someone, or opening a question to a stranger"
+    },
+    {
+      "native": "Güle güle",
+      "roman": "Gule gule",
+      "english": "Goodbye",
+      "context": "Said by the one staying; the one leaving says hoşça kalın"
+    },
+    {
+      "native": "Hoş bulduk",
+      "roman": "Hos bulduk",
+      "english": "We have found it well",
+      "context": "The required reply to hoş geldiniz — nobody expects you to know it"
+    },
+    {
+      "native": "Kolay gelsin",
+      "roman": "Kolay gelsin",
+      "english": "May it come easy",
+      "context": "Say it to anyone working — drivers, cooks, cleaners, builders"
+    },
+    {
+      "native": "Elinize sağlık",
+      "roman": "Elinize saglik",
+      "english": "Health to your hands",
+      "context": "The compliment you pay whoever cooked the meal"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Take the tea — refusing ends the conversation before it starts",
+    "Shoes off inside every home; wear the slippers you're handed",
+    "Ahmet Bey, Ayşe Hanım — the title goes after the first name",
+    "A chin lift with a tongue click means no, not yes",
+    "Carry a scarf and wear socks on any mosque day",
+    "Answer hoş geldiniz with hoş bulduk, every time",
+    "Never joke about Atatürk — it is a criminal offence here",
+    "Fight for the bill, lose gracefully, and invite them next time"
+  ],
+  "taboos": [
+    {
+      "title": "Joking about Atatürk",
+      "why": "Insulting his memory is a criminal offence under Law 5816, carrying up to three years. Even Turks who disagree about everything else will not laugh."
+    },
+    {
+      "title": "Lecturing Turks about 1915",
+      "why": "The framing used internationally is legally contested in Türkiye, and public statements have led to prosecutions under Article 301. Asking is welcome; pronouncing is not."
+    },
+    {
+      "title": "The OK ring gesture",
+      "why": "Thumb and forefinger in a circle is a crude insult here, historically an accusation about someone's sexuality. Use a thumbs up instead."
+    },
+    {
+      "title": "Blowing your nose at the table",
+      "why": "Genuinely disgusting to Turkish sensibilities, and it will stop the conversation. Excuse yourself and go to the bathroom, however streaming your cold."
+    },
+    {
+      "title": "Insulting the President online",
+      "why": "Article 299 has produced thousands of prosecutions, foreign nationals included. A post written in Türkiye is a post written under Turkish law."
+    },
+    {
+      "title": "Flatly refusing a host's food",
+      "why": "Feeding a guest is close to a moral duty, so an outright no is heard as a rejection of the person. Take a small amount and praise it instead."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Chin lifted up with a tongue click",
+      "meaning": "No. The head goes up and back, not side to side — the single most misread gesture in the country.",
+      "warning": false
+    },
+    {
+      "gesture": "Hand placed on the heart after a greeting",
+      "meaning": "Sincerity and warmth — used with a nod when shaking hands, thanking someone, or declining politely.",
+      "warning": false
+    },
+    {
+      "gesture": "The OK ring (thumb to forefinger)",
+      "meaning": "A crude insult, not 'fine'. Aimed at someone it reads as a slur about their sexuality.",
+      "warning": true
+    },
+    {
+      "gesture": "The fig (thumb pushed between index and middle finger)",
+      "meaning": "Obscene — the local equivalent of the middle finger, and occasionally used by children who don't know better.",
+      "warning": true
+    },
+    {
+      "gesture": "Beckoning palm down, fingers scooping",
+      "meaning": "Come here. The palm-up finger curl used in Britain is for animals and reads as contemptuous.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "In 2022 the country formally asked the UN to be called Türkiye in every language, partly to stop sharing a name with the bird.",
+    "Turks drink more tea per person than any other nation on earth, in glasses so small the whole thing is barely three mouthfuls.",
+    "Turkish coffee is on UNESCO's heritage list, and the grounds left in the cup are read for fortunes after it's upturned on the saucer to cool.",
+    "The alphabet was swapped from Arabic to Latin script in a matter of months in 1928, with Atatürk personally touring the country with a blackboard.",
+    "Santa Claus was Turkish: St Nicholas was bishop of Myra, near modern Demre on the Mediterranean coast, and his church is still standing.",
+    "Türkiye grows around seventy percent of the world's hazelnuts, almost all of them on the Black Sea coast — most chocolate spread starts here."
+  ],
+  "tipping": {
+    "summary": "Round up everywhere and leave about 10% in cash — card machines rarely offer a tip line",
+    "restaurant": "10% in cash on the table, even if service is on the bill",
+    "taxi": "Round up to the nearest 10 lira; no percentage expected",
+    "hotel": "50 lira for a porter; the same per day for housekeeping",
+    "cafeBar": "Leave the coins; nothing at all at a street çay ocağı"
+  },
+  "bestPhrase": "Kolay gelsin (may it come easy) — said to anyone who is working, and it never fails to land"
+}

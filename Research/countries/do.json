@@ -1,0 +1,464 @@
+{
+  "id": "do",
+  "tagline": "Dress sharp, greet loudly, and 'ahorita' means later",
+  "overview": "The Dominican Republic is warm, loud, physically close and far more attentive to appearance than its all-inclusive reputation suggests — people with very little still turn out pressed, polished and perfumed. Daily life runs on family, the colmado on the corner, baseball and music played at structural volume, and almost everything is negotiated through relationships rather than rules. Two assumptions trip visitors up more than any others: that scruffy is fine, and that 'ahorita' means now.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 2,
+    "directness": 3,
+    "personalSpace": 1,
+    "hierarchy": 3,
+    "expressiveness": 5
+  },
+  "greeting": {
+    "native": "¿Qué lo que?",
+    "roman": "Que lo que",
+    "english": "What's up? / How's it going?",
+    "note": "Comes with a single kiss on the right cheek between women, or between a man and a woman once introduced, and a handshake with a shoulder clasp or a fist bump between men."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Dominicans greet constantly, physically and at volume, and the absence of a greeting registers as a small act of hostility. Nobody here walks into a room without announcing themselves.",
+      "rules": [
+        {
+          "title": "Say 'Buenas' to the room, every time",
+          "body": "Entering a waiting room, a colmado, a lift, a small restaurant or a bus, you say 'Buenos días', 'Buenas tardes' or simply 'Buenas' out loud to whoever is there — and you say goodbye on the way out too. Doing this in a doctor's waiting room feels odd to visitors and is completely standard here. Skipping it is read as cold rather than shy.",
+          "severity": "essential",
+          "do": "Say 'Buenas' aloud when you walk in and 'que estén bien' when you leave",
+          "dont": "Don't enter a shop, lift or waiting room without greeting the people in it"
+        },
+        {
+          "title": "One kiss, right cheek, eldest person first",
+          "body": "Women kiss women, and men and women kiss each other, once on the right cheek — really a cheek-touch and an air kiss. Men shake hands with a clasp of the shoulder, or bump fists among friends. Going in for a second kiss French-style, or standing back and waving to avoid contact, both read as awkward. Greet the oldest person in the room first and work down; it's noticed instantly.",
+          "severity": "important",
+          "do": "Offer one cheek kiss and greet the oldest person present before anyone else",
+          "dont": "Don't go for two kisses, and don't skip physical contact to keep your distance"
+        },
+        {
+          "title": "'Usted', Don, Doña — and your new nickname",
+          "body": "Use 'usted' with elders, officials and anyone senior until they switch you to 'tú'; respected older people are Don or Doña plus their first name. In return, expect to be handed a nickname within a week based on how you look — flaco, gordo, rubio, chino, moreno — which is affection here rather than commentary, and arguing with it just gets you a worse one.",
+          "severity": "important",
+          "do": "Start with usted, and take a nickname about your looks as friendliness",
+          "dont": "Don't use tú with an elderly stranger or a police officer on first contact"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "The Dominican table is generous, midday-centred and communal, and two of its rules — how beer arrives and what the 10% on the bill actually is — catch out almost every visitor.",
+      "rules": [
+        {
+          "title": "La comida at midday is the main meal",
+          "body": "Lunch between noon and two is the big one: la bandera dominicana — white rice, red beans, stewed chicken or beef, salad and often tostones. Dinner is lighter and later, and breakfast is mangú, mashed green plantain, with 'los tres golpes' of fried cheese, salami and egg. Sancocho, the thick many-meat stew, is for Sundays, rain, hangovers and occasions, and being invited to one is a real invitation.",
+          "severity": "good-to-know",
+          "do": "Take your main meal at midday and say yes if you're invited to a sancocho",
+          "dont": "Don't expect a big evening meal at 6pm — the kitchen peaks at lunchtime"
+        },
+        {
+          "title": "The beer belongs to the table",
+          "body": "Order a Presidente 'grande' and it arrives in a foam sleeve, frosted, 'vestida de novia' — dressed as a bride — with small plastic cups for everyone, and you pour for the others before yourself. Ordering your own individual bottle and drinking it alone reads as antisocial. Rum comes as a 'servicio': a bottle, a bucket of ice and mixers, set on the table for the group.",
+          "severity": "important",
+          "do": "Order one big bottle for the table and pour for everyone else first",
+          "dont": "Don't order a personal beer and nurse it — beer here is shared, and it must be freezing"
+        },
+        {
+          "title": "That 10% on the bill isn't your tip",
+          "body": "Restaurant bills carry 18% ITBIS tax plus a legally mandated 10% service charge, and that 10% is pooled and shared rather than going to your server. Dominicans who are happy with the service leave another 5-10% in cash on the table. Read the bottom of the bill before you decide, and carry small peso notes because nobody has change for a big one.",
+          "severity": "important",
+          "do": "Check the bill for the 10% legal charge, then leave 5-10% cash for the server",
+          "dont": "Don't assume the printed 10% reached your waiter — it goes into a pool"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Dominican hospitality is immediate and slightly overwhelming: you will be fed, given coffee and asked about your mother within ten minutes of arriving. Refusing is the difficult part.",
+      "rules": [
+        {
+          "title": "You will be fed, and 'no gracias' won't work",
+          "body": "Turning down food or coffee in a Dominican home reads as turning down the household, and the offer will simply be repeated until you give in. Take at least a small plate, eat some of it, and use 'estoy lleno, gracias, estaba buenísimo' as your exit line. Expect to be sent home with a container of whatever was cooked.",
+          "severity": "important",
+          "do": "Accept a small plate, eat some, and praise the cooking specifically",
+          "dont": "Don't refuse food or coffee outright — take a little rather than saying no"
+        },
+        {
+          "title": "Bring something, and bring it for the kids",
+          "body": "A bottle of rum, wine, a cake or pastries all work, and if there are children in the house, sweets for them count more than anything you brought for the adults. Something from your own country is better received than anything expensive bought locally. Don't hand over money, and don't bring something visibly cheap — presentation matters here.",
+          "severity": "important",
+          "do": "Bring rum, wine or a cake, plus something small for the children",
+          "dont": "Don't offer cash instead of a gift, or arrive at a family home empty-handed"
+        },
+        {
+          "title": "Coffee is a ritual, not a drink",
+          "body": "Dominican coffee is small, strong and very sweet, poured from a thermos into a tiny cup, and it appears in homes, offices, shops and mechanics' yards at any hour of the day. Accepting it is how you accept the conversation that comes with it. Turning it down because it's four in the afternoon misses the point entirely.",
+          "severity": "good-to-know",
+          "do": "Take the little cup whenever it's offered, however late in the day",
+          "dont": "Don't ask for it black and unsweetened as if correcting them — just drink it"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Conversation here is fast, loud, overlapping and physically close, and almost nothing is said in a flat 'no'. Dominican Spanish drops its final s and runs on slang that changes yearly.",
+      "rules": [
+        {
+          "title": "'Ahorita' means later, not now",
+          "body": "'Ahora' means now; 'ahorita' means in a while, and could be an hour or this evening. 'Ya vengo' — I'm coming — is compatible with not appearing at all today, and 'un chin' means a little bit. Pin down actual clock times for anything that matters, then confirm again on the morning, cheerfully, without making it a complaint.",
+          "severity": "important",
+          "do": "Agree a specific hour and re-confirm the same morning, warmly",
+          "dont": "Don't hear 'ahorita' as 'right now' and then sit waiting for two hours"
+        },
+        {
+          "title": "Nobody wants to hand you a no",
+          "body": "A Dominican will usually say yes, or 'vamos a ver', rather than disappoint you in the moment, so read the enthusiasm and the follow-through rather than the word. Ask open questions — 'when could this realistically happen?' — instead of yes-or-no ones, and you'll get far more accurate answers. A vague yes that never gets a date is a no.",
+          "severity": "important",
+          "do": "Ask open questions and treat a yes with no date attached as a soft no",
+          "dont": "Don't press someone into a flat refusal — it embarrasses them and gains you nothing"
+        },
+        {
+          "title": "Loud isn't angry; hissing isn't rude",
+          "body": "Conversations run at volume, people interrupt as a form of participation, and standing within arm's reach with a hand on your arm is warmth rather than pressure. A short 'psst' is the normal way to get a waiter's or a friend's attention across a room and carries no insult. What does damage you is visible anger: the person who loses their temper first loses the argument and the audience.",
+          "severity": "good-to-know",
+          "do": "Match the energy, let people interrupt, and keep your temper whatever happens",
+          "dont": "Don't take being hissed at as rudeness, or raise your voice in a dispute"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Dominicans present themselves immaculately regardless of income or temperature, and grooming carries real social weight. Turning up crumpled says something here that it doesn't say at home.",
+      "rules": [
+        {
+          "title": "Scruffy reads worse than poor",
+          "body": "Clothes are ironed, shoes are cleaned, hair is done and perfume is worn, in 34-degree heat, by people who queue for water. Arriving at a restaurant, an office, a church or a family home in board shorts, flip-flops and a crumpled t-shirt is read as disrespect rather than as being on holiday. A collared shirt and closed shoes cost you nothing and change how you're treated all day.",
+          "severity": "important",
+          "do": "Iron the shirt, clean the shoes, and dress up rather than down for anything social",
+          "dont": "Don't wear flip-flops and beach shorts to a restaurant, church or someone's home"
+        },
+        {
+          "title": "Swimwear at the beach; shorts can bar you",
+          "body": "Swimwear stays at the beach or the pool — cover up before walking into a shop, a street or a supermarket. Government offices, courts and some banks apply dress codes and turn away men in shorts, vests or sandals, so if you have any official business, wear long trousers and a shirt with a collar. Topless bathing is not done on public Dominican beaches.",
+          "severity": "essential",
+          "do": "Wear long trousers and a collared shirt to any government office or bank",
+          "dont": "Don't turn up at a ministry in shorts — you'll be sent away at the door"
+        },
+        {
+          "title": "Hair is an institution, not small talk",
+          "body": "The salón is a weekly fixture and a social hub, and commenting warmly on someone's hair or a new look is completely normal. The vocabulary around hair and skin tone here — 'pelo bueno', 'indio', 'trigueño' — carries a long and contested history tied to the Trujillo era and the border with Haiti. It is a subject to listen to rather than to have opinions about after ten days.",
+          "severity": "good-to-know",
+          "do": "Compliment a new hairstyle freely; it's normal and welcome here",
+          "dont": "Don't lecture a Dominican on the politics of the words they use about their own hair"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Dominican business is personal, hierarchical and conducted substantially on WhatsApp. Nothing important is agreed with someone you haven't eaten with.",
+      "rules": [
+        {
+          "title": "Coffee and family first, agenda second",
+          "body": "Expect ten minutes of coffee, family questions and baseball before anything on your list gets discussed, and don't try to shortcut it — going straight to the numbers reads as cold and slightly insulting. A personal introduction or a local partner is worth more than the proposal itself. Address the most senior person present, use professional titles (licenciado, ingeniero, doctor) with the surname, and never correct someone senior in front of their team.",
+          "severity": "important",
+          "do": "Let the small talk run, then address the most senior person by title and surname",
+          "dont": "Don't open with the agenda or contradict a senior person in front of their staff"
+        },
+        {
+          "title": "You be punctual; don't expect it back",
+          "body": "Arrive on time — your punctuality is read as respect — and expect your counterpart fifteen to thirty minutes later without apology, because traffic in Santo Domingo genuinely is that bad. Social invitations run one to two hours late by design; turning up at eight for an eight o'clock party means helping set out chairs. Deadlines need friendly, repeated follow-up, and WhatsApp does more business here than email.",
+          "severity": "important",
+          "do": "Turn up on time, follow up on WhatsApp, and add slack to every deadline",
+          "dont": "Don't show irritation at a late start or arrive on the hour for a house party"
+        },
+        {
+          "title": "The calendar vanishes twice a year",
+          "body": "Semana Santa — Holy Week, Thursday to Sunday — empties the entire country onto the beaches and rivers and nothing at all gets decided; it's also the season for habichuelas con dulce, a sweet bean dessert eaten at no other time. The Christmas season starts in November and doesn't really end until Día de la Altagracia on 21 January. Carnival Sundays through February and Independence Day on 27 February take out most of that month too.",
+          "severity": "good-to-know",
+          "do": "Plan around Semana Santa, the long Christmas season and February's carnival",
+          "dont": "Don't expect anyone to sign anything during Holy Week — the country is at the river"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "The Dominican Republic's public life is generous, noisy and cash-based, and its single genuine danger is the road. The colmado on the corner is the country's real social infrastructure.",
+      "rules": [
+        {
+          "title": "The roads are the real risk here",
+          "body": "The DR has one of the highest road-death rates in the Americas, driven overwhelmingly by motorcycles: motoconcho taxis rarely carry a spare helmet, guaguas overload and stop anywhere, lane markings are decorative and traffic lights are treated as a suggestion after dark. Use Uber in Santo Domingo and Santiago, agree fares before you set off elsewhere, and don't rent a scooter no matter how confident you are at home.",
+          "severity": "essential",
+          "do": "Use Uber or a registered taxi at night and wear a helmet if you must take a moto",
+          "dont": "Don't rent a scooter or take a motoconcho on a highway or after dark"
+        },
+        {
+          "title": "The colmado, small bills, and bottled water",
+          "body": "The colmado is shop, bar, delivery service and neighbourhood switchboard, will sell you a single egg or cigarette and will send a kid on a moto with your order. Carry small peso notes — nobody has change for a 2,000 — and expect card acceptance to fall away fast outside tourist zones. Paying in US dollars costs you money at the exchange rate they'll offer. Tap water isn't for drinking; everyone buys the big blue botellón.",
+          "severity": "important",
+          "do": "Carry small peso notes, pay in pesos, and drink only bottled or filtered water",
+          "dont": "Don't drink tap water or assume your card works outside the resort strip"
+        },
+        {
+          "title": "Noise, blackouts and standing close",
+          "body": "Music from colmados, cars and neighbours is played at a volume that would end friendships elsewhere, and asking anyone to turn it down marks you as the problem on the street. Power cuts, apagones, are routine; most decent buildings run an inverter or generator, so ask before you book. Queues are loose and people stand close — hold your position or you'll be politely absorbed.",
+          "severity": "good-to-know",
+          "do": "Check your accommodation has an inverter, and pack earplugs for the merengue",
+          "dont": "Don't ask a colmado to turn the music down — it will not go well for you"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "The Dominican Republic is Catholic by tradition, increasingly evangelical in practice, and deeply serious about a national history that most visitors get backwards. One legal area here is genuinely unforgiving.",
+      "rules": [
+        {
+          "title": "Drug penalties are severe and slow",
+          "body": "The DR is a major transit country and enforcement is aggressive: possession of even small quantities can mean lengthy pre-trial detention with limited prospect of bail, and trafficking charges carry very long sentences. Never carry a bag or a package for anyone, including someone you've met at a resort or the airport. Being a foreign tourist is not a mitigating factor here — if anything, the opposite.",
+          "severity": "essential",
+          "do": "Pack your own bags, keep them with you, and refuse to carry anything for anyone",
+          "dont": "Don't buy drugs at a resort or beach — pre-trial detention here runs for months"
+        },
+        {
+          "title": "Independence was from Haiti, not Spain",
+          "body": "27 February 1844 marks Dominican independence from Haiti, which had governed the whole island for 22 years; 16 August is Restoration Day, marking the later war against Spain. Getting this backwards is the classic visitor error. Relations with Haiti, migration and citizenship are the most charged subject in Dominican politics, opinions across the country vary enormously, and a visitor who arrives with a verdict after a fortnight will simply be shut out of the conversation.",
+          "severity": "essential",
+          "do": "Know the 1844 date and what it commemorates, and listen far more than you speak",
+          "dont": "Don't deliver a moral judgement on Dominican-Haitian relations to people who live it"
+        },
+        {
+          "title": "Faith, feast days, and where the law stands",
+          "body": "Catholicism remains the majority faith alongside a large and fast-growing evangelical presence; Our Lady of Altagracia on 21 January is a national holiday and Higüey fills with pilgrims, and Semana Santa is observed nationwide. Same-sex sexual activity is legal and has never been criminalised in the DR, but there are no anti-discrimination protections, no legal recognition of same-sex unions, and attitudes are conservative — public affection between same-sex couples draws attention outside Santo Domingo's Zona Colonial and the resort areas.",
+          "severity": "important",
+          "do": "Treat religious holidays as full national shutdowns and dress properly for churches",
+          "dont": "Don't assume legal status means social acceptance outside the capital and resorts"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a small clinic waiting room in Santiago with six people sitting there. What do you do?",
+      "options": [
+        "Take a seat quietly so you don't disturb anyone",
+        "Nod at whoever looks up",
+        "Say 'Buenas' out loud to the room",
+        "Go straight to the reception desk"
+      ],
+      "answer": 2,
+      "explain": "Dominicans greet rooms, including waiting rooms and lifts, and say goodbye on the way out. Sitting down in silence reads as cold rather than considerate.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "The waiter brings one large frosted bottle of Presidente and four small plastic cups. What now?",
+      "options": [
+        "Pour for everyone else first, then yourself — the bottle is for the table",
+        "Keep the bottle and ask for three more",
+        "Pour your own and pass the bottle on",
+        "Ask for a proper glass instead of the plastic cup"
+      ],
+      "answer": 0,
+      "explain": "Beer here is a shared round: one 'grande' kept icy in its foam sleeve, poured out for the group. Ordering your own individual bottle reads as antisocial.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "Your bill in Santo Domingo shows the food, 18% ITBIS and a separate 10% line. What's the right move?",
+      "options": [
+        "Nothing extra — the 10% is your tip and it's generous",
+        "Ask for the 10% to be removed since service was slow",
+        "Add 20% on top to be safe",
+        "Leave another 5-10% in cash — the printed 10% is a legal charge that gets pooled"
+      ],
+      "answer": 3,
+      "explain": "The 10% service charge is required by law and shared out rather than going to your server, so Dominicans who were looked after well leave a cash tip on top.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "It's four in the afternoon and your host insists on making you coffee. You're not thirsty. What do you say?",
+      "options": [
+        "Ask for water instead so you don't cause trouble",
+        "Take the little cup — the coffee is the conversation",
+        "Explain politely that you don't drink coffee after lunch",
+        "Say yes but leave it untouched"
+      ],
+      "answer": 1,
+      "explain": "Dominican coffee arrives small, strong and sweet at any hour, and accepting it is how you accept the visit. Declining reads as declining the household, not the drink.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "The electrician says he'll be there 'ahorita'. When should you expect him?",
+      "options": [
+        "Within about five minutes",
+        "Tomorrow morning, most likely",
+        "Sometime later today — pin down an actual hour if it matters",
+        "He's telling you politely that he isn't coming"
+      ],
+      "answer": 2,
+      "explain": "'Ahora' means now; 'ahorita' means in a while. Agree a clock time and confirm again that morning, cheerfully, rather than sitting waiting.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You need to sort out paperwork at a government office in Santo Domingo in August. What do you wear?",
+      "options": [
+        "Shorts and a polo shirt — it's 34 degrees",
+        "Long trousers and a collared shirt with closed shoes",
+        "Whatever's clean; nobody checks",
+        "Beach clothes with a light jacket over the top"
+      ],
+      "answer": 1,
+      "explain": "Government offices, courts and some banks enforce dress codes and turn men away in shorts or sandals. Dominicans dress carefully in heat as a matter of course.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You want to close a deal during Semana Santa. How is that going to go?",
+      "options": [
+        "Fine — only Good Friday is a public holiday",
+        "Fine in Santo Domingo; only the countryside empties",
+        "You'll get faster answers because the office is quiet",
+        "Badly — the whole country is at the beach or the river from Thursday to Sunday"
+      ],
+      "answer": 3,
+      "explain": "Holy Week is the biggest national shutdown of the year. Combine it with the Christmas season running from November to 21 January when you're planning a calendar.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "You need to cross Santo Domingo at eleven at night. What's the sensible option?",
+      "options": [
+        "Uber or a registered taxi",
+        "A motoconcho — they're quickest through the traffic",
+        "A guagua, since they run late",
+        "Walking, if it's only twenty minutes"
+      ],
+      "answer": 0,
+      "explain": "The DR has one of the highest road-death rates in the Americas and motorcycles account for most of it. Motoconchos rarely carry a spare helmet.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "A Dominican colleague mentions Independence Day on 27 February. Independence from whom?",
+      "options": [
+        "Spain",
+        "Haiti",
+        "France",
+        "The United States"
+      ],
+      "answer": 1,
+      "explain": "27 February 1844 marks independence from Haiti, which governed the whole island for 22 years. Restoration Day on 16 August marks the later war against Spain.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "Someone friendly at your hotel asks you to take a small wrapped package to the airport for a relative. What do you do?",
+      "options": [
+        "Take it, but open it first to check",
+        "Take it and hand it in at the airline desk",
+        "Refuse — drug penalties here are severe and pre-trial detention runs for months",
+        "Take it only if it fits in your hand luggage"
+      ],
+      "answer": 2,
+      "explain": "The DR is a major transit country with aggressive enforcement and limited bail for drug offences. Never carry anything for anyone, however plausible the story.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Buenas",
+      "roman": "Buenas",
+      "english": "Hello (any time of day)",
+      "context": "Said out loud to the whole room as you walk in anywhere"
+    },
+    {
+      "native": "Gracias",
+      "roman": "Gracias",
+      "english": "Thank you",
+      "context": "'Mil gracias' when someone has really gone out of their way"
+    },
+    {
+      "native": "Por favor",
+      "roman": "Por favor",
+      "english": "Please",
+      "context": "Attach it to every request, however small the ask"
+    },
+    {
+      "native": "Permiso",
+      "roman": "Permiso",
+      "english": "Excuse me / may I pass",
+      "context": "For squeezing past on a guagua or stepping into someone's home"
+    },
+    {
+      "native": "Lo siento",
+      "roman": "Lo siento",
+      "english": "I'm sorry",
+      "context": "For a real apology; 'disculpe' is the lighter everyday version"
+    },
+    {
+      "native": "Nos vemos",
+      "roman": "Nos vemos",
+      "english": "See you / goodbye",
+      "context": "The warm everyday goodbye; 'adiós' sounds oddly final here"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Say 'Buenas' to the room before you say anything else",
+    "'Ahorita' means later — only 'ahora' means now",
+    "Iron the shirt: scruffy reads as disrespect here, not as casual",
+    "Leave 5-10% cash on top of the legally added 10% service charge",
+    "Beer comes as one big bottle for the table — pour for others first",
+    "Skip the scooter and the motoconcho; the roads are the real risk"
+  ],
+  "taboos": [
+    {
+      "title": "Photographing people without asking",
+      "why": "Pointing a camera into a barrio reads as poverty tourism, and photographing children draws immediate and entirely justified suspicion in a country that has fought hard against sexual exploitation of minors. Ask first, every time."
+    },
+    {
+      "title": "Sex tourism and its legal edges",
+      "why": "Sex tourism has a visible presence around Sosúa and Boca Chica. Prostitution itself isn't criminalised, but pimping and trafficking are, and offences involving anyone under 18 carry very long sentences that the DR prosecutes energetically — including against foreigners."
+    },
+    {
+      "title": "Relabelling how someone describes themselves",
+      "why": "Dominican vocabulary for skin tone — indio, moreno, trigueño — carries a long history tied to the Trujillo era and the border. Correcting a Dominican on how they describe their own colour is heard as a lecture, not as solidarity."
+    },
+    {
+      "title": "Joking about Trujillo",
+      "why": "The 1930-61 dictatorship killed tens of thousands, including in the 1937 massacre of Haitians on the border, and the Mirabal sisters' murder is commemorated worldwide every 25 November. Families on every side of it are still here; it isn't a punchline."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Pointing with your lips",
+      "meaning": "Dominicans indicate direction with a purse of the lips or a jut of the chin rather than a finger. Watch for it, or you'll miss the answer to the question you just asked.",
+      "warning": false
+    },
+    {
+      "gesture": "Wrinkling the nose",
+      "meaning": "A quick scrunch of the nose means 'what?' or 'I don't follow'. It's a complete sentence and expects you to repeat yourself, not to take offence.",
+      "warning": false
+    },
+    {
+      "gesture": "Beckoning with your palm up",
+      "meaning": "Curling one finger with the palm up is how you'd call a child or a dog. Beckon with the whole hand, palm facing down, fingers waving towards you.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "The Dominican flag is the only national flag in the world to feature a Bible, open at the Gospel of John: 'and the truth shall set you free'.",
+    "Larimar, a pale blue stone, has been found in exactly one place on earth — a mountainside in Barahona province in the south-west.",
+    "Santo Domingo's Zona Colonial holds the first cathedral, the first university and the first paved street in the Americas, all within a few blocks of each other.",
+    "Merengue and bachata are both on UNESCO's intangible heritage list, and both were born here — bachata was dismissed as music of the barrios for decades before the world caught up."
+  ],
+  "tipping": {
+    "summary": "A 10% service charge is added by law — leave another 5-10% in cash for the server",
+    "restaurant": "10% is on the bill; add 5-10% cash for the waiter",
+    "taxi": "Round up; agree the fare if there's no meter",
+    "hotel": "RD$100-200 a bag; a little daily for housekeeping",
+    "cafeBar": "Round up or leave the coins on the counter"
+  },
+  "bestPhrase": "¿Qué lo que? (what's up?) — the greeting that instantly marks you as someone who has actually been here; answer 'todo bien'"
+}

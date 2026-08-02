@@ -1,0 +1,688 @@
+{
+  "id": "ie",
+  "tagline": "Slagging is affection — take the joke, give one back",
+  "overview": "Ireland runs on conversation: you're expected to talk, to be talked to, and to take a slagging without flinching. It's informal and first-name from the start with almost no deference to rank, but visible self-importance is the one genuine social sin, and self-deprecation is the currency that buys you in. Modern Ireland is also younger, more secular, more multicultural and considerably more expensive than the postcard version, so arrive with the country as it is rather than as it was.",
+  "cultureProfile": {
+    "formality": 2,
+    "punctuality": 3,
+    "directness": 2,
+    "personalSpace": 3,
+    "hierarchy": 2,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "Dia duit",
+    "roman": "Dee-ah gwit",
+    "english": "Hello (literally 'God be with you')",
+    "note": "You'll hear it in Gaeltacht areas and on signs, but the everyday greeting is 'How's it going?', which isn't a question — the answer is 'Grand, yourself?'"
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Irish greetings are casual, verbal and immediate: no titles, no ceremony, and a conversation started before you've finished sitting down. The trick is knowing which questions actually want answers.",
+      "rules": [
+        {
+          "title": "'How are you?' is not a question",
+          "body": "How's it going, how're ya, what's the craic, and in Cork and Kerry simply 'well?' are all greetings rather than enquiries. The correct response is 'grand, yourself?' or 'not too bad', delivered while you keep walking or sit down. Launching into an actual account of your morning is the classic visitor mistake and produces visible panic.",
+          "severity": "important",
+          "do": "Answer 'grand, yourself?' and ask it straight back",
+          "dont": "Don't give a real update on your health when someone asks how you are"
+        },
+        {
+          "title": "First names, from the first second",
+          "body": "Ireland is about as flat as Europe gets socially: you'll first-name your boss, your landlord, your surgeon and the Taoiseach. Titles are used in writing and almost nowhere else, and calling someone 'sir' will be heard as sarcasm or as a sign you're in trouble with the law. If someone has a doctorate they'll go out of their way not to mention it.",
+          "severity": "important",
+          "do": "Use first names immediately with everyone, at every level",
+          "dont": "Don't call anyone sir or ma'am, or lead with someone's job title"
+        },
+        {
+          "title": "Handshake yes, cheek kiss no",
+          "body": "A handshake covers strangers, introductions and business, and among friends a hug or nothing at all is normal. The continental two-cheek kiss is not a native gesture and attempting it produces a small collision, though returned Irish emigrants and Dubliners of a certain type will go for it. Physical greeting is brief; the conversation is where the warmth is.",
+          "severity": "good-to-know",
+          "do": "Shake hands on introduction and let friends set the hugging pace",
+          "dont": "Don't go in for cheek kisses unless the other person clearly starts it"
+        },
+        {
+          "title": "'Where are you from?' means your parish",
+          "body": "Ask an Irish person where they're from and you'll get a county, a town and often a townland, and within ninety seconds you'll both have found a mutual acquaintance. County identity is real and tied up with GAA allegiance, which explains a startling amount of banter between strangers. Naming a specific town rather than 'Ireland' or 'America' gets you a much better conversation.",
+          "severity": "good-to-know",
+          "do": "Name your actual town and ask which county someone is from",
+          "dont": "Don't lump Dublin, Cork and Galway together as interchangeable"
+        },
+        {
+          "title": "A little Irish goes a long way",
+          "body": "Dia duit (hello), go raibh maith agat (thank you) and sláinte (cheers) are welcomed everywhere, and in the Gaeltacht areas of Connemara, west Kerry and Donegal, Irish is a living daily language rather than a museum piece. Most Irish people studied it for fourteen years and are quietly self-conscious about how little they retained, so praise the language and don't quiz anyone on it. Never call it Gaelic — it's Irish, or Gaeilge.",
+          "severity": "good-to-know",
+          "do": "Try go raibh maith agat and say sláinte before the first sip",
+          "dont": "Don't call the language Gaelic or test someone's school Irish"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "The important table in Ireland is often a bar counter, and its rules are unwritten but absolutely enforced. Food has quietly become world-class; the drinking customs are the ones that will trip you up.",
+      "rules": [
+        {
+          "title": "Buy your round",
+          "body": "In a group, one person buys drinks for everyone in turn, and the rotation keeps going until people leave. You must buy yours, even if the round costs more than the drinks you've had, and slipping away before your turn is remembered for years. If you can't keep pace, say so early and buy the first round rather than quietly opting out.",
+          "severity": "essential",
+          "do": "Get your round in early, and buy for everyone in the group",
+          "dont": "Don't buy only your own drink or leave before your round comes up"
+        },
+        {
+          "title": "Order at the bar and wait for it",
+          "body": "Traditional pubs have no table service — you go to the counter, catch the barman's eye and wait your turn, because he's keeping a mental queue and he knows exactly who came in when. Waving money, clicking or shouting your order moves you backwards in that queue. A pint of Guinness is poured in two stages and needs roughly two minutes to settle, so a half-full glass on the counter is not abandoned, it's working.",
+          "severity": "important",
+          "do": "Order and pay at the bar, and let a settling pint finish settling",
+          "dont": "Don't wave cash, snap your fingers, or grab a half-poured pint"
+        },
+        {
+          "title": "The drink-drive limit is brutally low",
+          "body": "The general limit is 50mg of alcohol per 100ml of blood and just 20mg for learner, novice and professional drivers, which for many people means a single drink is over the line. Garda checkpoints are routine, including on rural roads on Sunday afternoons, and disqualification is automatic. In the countryside this is precisely why designated drivers and pub taxis exist.",
+          "severity": "essential",
+          "do": "Nominate a driver or book a taxi before the first drink is poured",
+          "dont": "Don't have 'just the one' and drive — the limit is lower than you think"
+        },
+        {
+          "title": "Dinner might mean lunch",
+          "body": "In rural and older usage, dinner is the hot meal in the middle of the day and the evening meal is tea, so 'come for your dinner at one' is not a mistake. Supper is a late snack, and a full Irish breakfast — rashers, sausages, black and white pudding, egg, grilled tomato — is a weekend or hangover event, not a daily habit. If you're unsure what time you're being invited for, ask; nobody will mind.",
+          "severity": "good-to-know",
+          "do": "Ask what time dinner or tea is if the invitation is ambiguous",
+          "dont": "Don't assume dinner means evening when you're invited to a rural home"
+        },
+        {
+          "title": "Fight for the bill, then split it",
+          "body": "When the bill lands in a restaurant, expect a genuine tussle over who pays, and making a real attempt is part of the ritual even when you lose. Among friends, bills get split evenly rather than itemised, and calculating your exact share down to the cent marks you out as mean. Whoever issued the invitation usually wins the argument.",
+          "severity": "good-to-know",
+          "do": "Make a real offer to pay, then split evenly if the group does",
+          "dont": "Don't work out your precise share to the last cent in front of everyone"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Irish hospitality is generous and slightly relentless, and refusing it politely is a skill you'll need. The kettle goes on before you've taken your coat off.",
+      "rules": [
+        {
+          "title": "Say yes to the tea",
+          "body": "You'll be offered tea within a minute of entering an Irish home, and refusing once means you'll be asked at least twice more — 'ah you will, you will'. The path of least resistance and most goodwill is to accept, because making tea is how a host expresses welcome and refusing it declines the welcome rather than the beverage. There will be biscuits, and they'll be the good ones if you're a guest.",
+          "severity": "important",
+          "do": "Accept the tea, take a biscuit, and let your host feel like a host",
+          "dont": "Don't refuse three times and expect the offer to actually stop"
+        },
+        {
+          "title": "Never arrive empty-handed",
+          "body": "Wine, a box of chocolates, good bread or flowers all work for dinner at someone's home, and a few cans or a bottle is standard for a house party. It will be waved off — 'ah, you shouldn't have' — and that's the expected response rather than a hint you shouldn't have. If you're staying the night, your host will refuse money outright, so buy the drinks or the groceries instead.",
+          "severity": "important",
+          "do": "Bring wine, chocolates or flowers, and expect it to be waved off",
+          "dont": "Don't offer cash to someone who's put you up — buy the round instead"
+        },
+        {
+          "title": "Shoes: take your cue from the host",
+          "body": "Unlike much of northern Europe, there's no fixed rule about shoes in Irish homes, and plenty of people keep them on. Watch what your host does, glance at whether there are shoes by the door, and offer to take yours off in a newer or carpeted house. Offering and being told 'ah you're grand' costs you nothing.",
+          "severity": "good-to-know",
+          "do": "Offer to take your shoes off and follow whatever your host does",
+          "dont": "Don't assume shoes always come off, or always stay on, in Ireland"
+        },
+        {
+          "title": "The refusal dance has three steps",
+          "body": "'Ah you're grand' and 'no bother' are the standard responses to any offer of help, food or money, and they are frequently not a real no. If you're offering, offer twice more before accepting the refusal; if you're refusing, expect to be pressed and give a warm reason rather than a flat no. This is why an Irish goodbye at the front door can take twenty minutes.",
+          "severity": "important",
+          "do": "Offer three times before you take a refusal at face value",
+          "dont": "Don't take the first 'ah you're grand' as a settled answer"
+        },
+        {
+          "title": "You sit in the kitchen",
+          "body": "In most Irish homes the kitchen is where visitors are put, and the front room — the good room — is kept for Christmas, funerals and anyone official. Being brought into the kitchen is the friendly outcome. In rural areas neighbours still call in unannounced and let themselves as far as the back door, though in cities almost nobody drops in without a text first.",
+          "severity": "good-to-know",
+          "do": "Take the kitchen chair you're offered — it means you're not a stranger",
+          "dont": "Don't wander into the good room or drop in on city friends unannounced"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Irish conversation is fast, overlapping, ironic and deeply allergic to earnestness. Almost nothing is stated at full strength, in either direction.",
+      "rules": [
+        {
+          "title": "Slagging means you're accepted",
+          "body": "Mockery is the primary language of Irish affection: your accent, your haircut, your football team and your terrible sense of direction will all be worked over, cheerfully and in public. Being slagged means you're in; being treated with careful politeness means you're still an outsider. Take it without visible hurt and give some back, aiming at yourself as much as at anyone else.",
+          "severity": "essential",
+          "do": "Laugh, take the hit, and return fire with something self-deprecating",
+          "dont": "Don't get visibly wounded or respond earnestly to a joke at your expense"
+        },
+        {
+          "title": "Everything is understated",
+          "body": "'Not too bad' means excellent, 'grand' spans anything from fine to superb, 'I might' means probably not, 'we'll see' means no, and 'ah here' means genuine outrage. 'Sure look' ends a conversation that has run out of road. Learn to scale everything up a notch and you'll stop misreading how well things are actually going.",
+          "severity": "important",
+          "do": "Read 'not too bad' as great and 'I'll try' as a soft no",
+          "dont": "Don't take Irish understatement literally, in praise or in complaint"
+        },
+        {
+          "title": "Never talk yourself up",
+          "body": "Announcing your salary, your house price, your title or your achievements is the fastest way to lose an Irish room, and there's a well-worn national instinct for cutting down anyone who seems pleased with themselves. Let your work come out sideways, downplayed, ideally through someone else. The person quietly running a large company will describe themselves as 'working away'.",
+          "severity": "essential",
+          "do": "Undersell yourself and let your competence show up on its own",
+          "dont": "Don't lead with your title, your salary or what you've achieved"
+        },
+        {
+          "title": "Nobody says no, they say maybe",
+          "body": "Irish people avoid flat refusals: 'I'll try and make it', 'I'll let you know', 'sure we'll see how the week goes' are all polite noes. Sorry is used constantly as a way of getting past you, getting your attention or acknowledging that you exist, and carries no apology at all. Ask for a specific commitment if you actually need one.",
+          "severity": "important",
+          "do": "Ask 'is that a yes?' warmly when you genuinely need certainty",
+          "dont": "Don't build plans on 'I'll try and make it' — it usually means no"
+        },
+        {
+          "title": "The chat is the point",
+          "body": "Conversations overlap, people finish each other's sentences, and silence is treated as a problem to be solved rather than a comfortable pause. Small talk about the weather is a real ritual opening, not filler, and craic — the fun, the atmosphere, the banter — is a genuine measure of whether an evening was worth attending. Being a good listener with nothing to say still counts as being hard work.",
+          "severity": "good-to-know",
+          "do": "Open with the weather, keep talking, and enjoy people interrupting you",
+          "dont": "Don't let silences build or wait for a perfect gap to start speaking"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Day-to-day Ireland is casual and weather-driven, but a night out is dressed up to a degree that surprises visitors. The gap between the two is bigger than you'd expect.",
+      "rules": [
+        {
+          "title": "Layers and a rain jacket, not an umbrella",
+          "body": "Irish rain arrives horizontally on an Atlantic wind that destroys umbrellas within a week, and four seasons in an afternoon is a genuine forecast rather than a joke. A waterproof jacket with a hood plus layers you can strip off indoors handles almost everything. Waterproof shoes matter more than a warm coat, because it's rarely truly cold and almost always wet.",
+          "severity": "good-to-know",
+          "do": "Pack a hooded rain jacket, layers, and shoes that survive puddles",
+          "dont": "Don't rely on an umbrella or pack for a single predictable temperature"
+        },
+        {
+          "title": "Nights out are dressed up",
+          "body": "Ireland goes out properly: dresses, heels, shirts and good shoes, and this is more pronounced outside Dublin than in it. Turning up to a bar in hiking gear or a fleece marks you instantly as a tourist. The daytime, by contrast, is entirely casual, and jeans will take you into almost any restaurant.",
+          "severity": "good-to-know",
+          "do": "Pack one smart outfit and a pair of shoes that aren't trainers",
+          "dont": "Don't head out at night in outdoor gear, a fleece or hiking boots"
+        },
+        {
+          "title": "Pub door policies are real",
+          "body": "Many late bars, clubs and hotel bars refuse entry in tracksuits, sportswear and runners, and the 'no runners' sign on the door is enforced by a bouncer who has heard every argument. This is stricter in provincial towns than in Dublin's tourist streets. Arguing with a doorman never works, so change your shoes instead.",
+          "severity": "important",
+          "do": "Wear proper shoes if you plan to be out after eleven",
+          "dont": "Don't try to get into a late bar in a tracksuit or trainers"
+        },
+        {
+          "title": "Churches are relaxed; occasions are not",
+          "body": "Irish churches have no dress code and you can walk into most cathedrals in whatever you're wearing, though men traditionally remove hats inside. Funerals, weddings and christenings are the opposite: people dress formally and turn out in numbers, and funerals in particular are enormous community events that visitors are welcome at. If you're invited to one, dress as you would for a formal occasion at home.",
+          "severity": "good-to-know",
+          "do": "Dress properly for a funeral or wedding, casually for a church visit",
+          "dont": "Don't wear a hat inside a church or turn up to a funeral in casual gear"
+        },
+        {
+          "title": "Go easy on the green",
+          "body": "Head-to-toe green with a leprechaun hat outside Saint Patrick's Day marks you as a tourist in the most affectionate possible way, and Irish people will find it funny rather than offensive. A GAA jersey is a different matter — wearing the wrong county's colours in the wrong pub starts a long, enjoyable argument rather than a fight. Aran jumpers are genuinely worn; the shamrock deely-boppers are not.",
+          "severity": "good-to-know",
+          "do": "Buy an Aran jumper or a county jersey and expect commentary on it",
+          "dont": "Don't wear leprechaun costumes outside Paddy's Day and expect to blend in"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Irish workplaces are informal, chatty and flat, with a heavy overlay of American multinational culture in tech and pharma. Relationships are everything in a country of five million people where everyone is two degrees apart.",
+      "rules": [
+        {
+          "title": "Punctual for business, late for parties",
+          "body": "Turn up on time for meetings, restaurant bookings and appointments — Irish professional life runs to the clock and lateness is noticed even if nobody mentions it. Social invitations are the opposite: arriving at a house party at the stated time means catching your host in the shower, and twenty to thirty minutes late is the polite window. A pub arrangement for eight means anywhere between eight and nine.",
+          "severity": "important",
+          "do": "Be on time for work and half an hour late to a house party",
+          "dont": "Don't arrive at a home social event at the exact time you were given"
+        },
+        {
+          "title": "There's no hierarchy on display",
+          "body": "Senior people are approachable, first-named and expected to muck in, and treating a manager with visible deference makes everyone uncomfortable. Meetings are conversational, humour is used constantly including by the person chairing, and juniors will disagree with the boss in the room. Announcing your seniority is the fastest way to lose the room's respect.",
+          "severity": "important",
+          "do": "Speak to everyone the same way regardless of their level",
+          "dont": "Don't pull rank, name-drop your title, or expect deference from juniors"
+        },
+        {
+          "title": "The first ten minutes aren't business",
+          "body": "Meetings open with weather, sport, traffic, holidays and a bit of slagging before anyone touches the agenda, and cutting that short reads as cold and slightly rude. This is relationship-building rather than time-wasting, and it's where the actual trust gets built. Follow-up over coffee or lunch is now as common as the pub, and nobody will think less of you for not drinking.",
+          "severity": "important",
+          "do": "Let the small talk run its course before opening the agenda",
+          "dont": "Don't jump straight into slides in the first minute of a meeting"
+        },
+        {
+          "title": "It's a very small country",
+          "body": "With around five million people, the professional world is tiny — your interviewer knows your last manager, and burning a bridge in Dublin will follow you to Cork. Introductions and personal recommendations carry serious weight, and a warm word from a mutual contact will open doors that a cold email never will. Be decent to everyone on the way through, because you will meet them again.",
+          "severity": "essential",
+          "do": "Ask for warm introductions and leave every job on good terms",
+          "dont": "Don't burn a bridge or badmouth a former employer — it will get back"
+        },
+        {
+          "title": "August and December disappear",
+          "body": "Half the country is on holidays in August and decision-making effectively stops, and from mid-December to early January the same thing happens again with added Christmas parties. Emails are warm and chatty, opening with 'hope you're well' and signing off 'thanks a million' or 'cheers'. If something's genuinely urgent, pick up the phone — Irish business still prefers a call to a fifth email.",
+          "severity": "good-to-know",
+          "do": "Ring rather than email when something is actually urgent",
+          "dont": "Don't expect decisions in August or between mid-December and January"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Ireland is friendly in public in a way that catches visitors off guard — strangers talk to you, and not talking back reads as coldness. The practical systems, meanwhile, have a few local quirks worth knowing.",
+      "rules": [
+        {
+          "title": "Flag the bus down or it won't stop",
+          "body": "Buses in Dublin and across rural Ireland won't stop unless you put your hand out, even if you're standing at the stop looking hopeful, and you ring the bell in good time to get off. In Dublin get a Leap card, which is far cheaper than cash fares and works on bus, Luas and DART. Rural bus services can be a few a day, so check the timetable rather than assuming.",
+          "severity": "important",
+          "do": "Stick your arm out as the bus approaches and ring the bell to get off",
+          "dont": "Don't stand at the stop and expect a bus to pull in on its own"
+        },
+        {
+          "title": "Left side, narrow roads, and the finger wave",
+          "body": "You drive on the left, distances and speeds are in kilometres in the Republic and miles the moment you cross into Northern Ireland, and rural roads are genuinely single track with hedges at both edges. Oncoming drivers lift one or two fingers off the steering wheel in greeting and you're expected to lift one back. Pull into a gateway to let someone pass; they'll flash the hazards at you in thanks.",
+          "severity": "important",
+          "do": "Lift a finger off the wheel to oncoming drivers on country roads",
+          "dont": "Don't assume speed limits stay in km/h once you cross into the North"
+        },
+        {
+          "title": "Smoking happens outside",
+          "body": "Ireland banned smoking in all workplaces including pubs in 2004, the first country in the world to do so, and every pub has a smoking area out the back that has become a social institution in its own right. Vaping indoors is at the venue's discretion and generally not welcome. Lighting up inside anywhere is not a grey area.",
+          "severity": "important",
+          "do": "Head to the beer garden for a smoke and enjoy the conversation there",
+          "dont": "Don't smoke or vape inside a pub, restaurant, taxi or workplace"
+        },
+        {
+          "title": "There's no right to roam",
+          "body": "Unlike Scotland or Scandinavia, Ireland has no general right of public access to private land, and almost all of the countryside is somebody's farm. Stick to waymarked trails and public rights of way, ask at the house if you want to cross a field, and close every gate exactly as you found it. Farmers are usually happy to say yes and genuinely unhappy about loose dogs near livestock.",
+          "severity": "important",
+          "do": "Use waymarked trails, ask before crossing land, and close gates behind you",
+          "dont": "Don't climb a farm gate or let a dog off the lead anywhere near sheep"
+        },
+        {
+          "title": "Talk to the taxi driver",
+          "body": "Sitting in the front of a taxi is normal and chatting to the driver is close to expected, as is conversation with the person beside you at the bar and the shop assistant scanning your milk. Silence reads as coldness rather than politeness. Queues, on the other hand, are taken seriously — skipping one won't get you shouted at, but it will get you talked about at volume.",
+          "severity": "good-to-know",
+          "do": "Take the front seat in a taxi and make conversation with strangers",
+          "dont": "Don't stare at your phone through every interaction, or skip a queue"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Ireland has changed faster than almost any country in Europe over thirty years, and the history behind that change is recent enough to be personal. Tread lightly on the North and the Church, and you'll be fine.",
+      "rules": [
+        {
+          "title": "The North is not your topic",
+          "body": "The Troubles killed around 3,500 people and ended within living memory, and almost everyone on the island has a connection to it. Don't offer opinions, don't romanticise either side, and don't sing rebel songs you learned from a playlist. If it comes up, listen and ask nothing — and note that the words people choose, from 'the North' to 'Northern Ireland' to 'the Six Counties', already tell you where they stand.",
+          "severity": "essential",
+          "do": "Listen if the subject arises and let someone else steer it",
+          "dont": "Don't share your analysis of Irish politics with people who lived it"
+        },
+        {
+          "title": "Ireland is not part of Britain",
+          "body": "The Republic of Ireland is an independent country in the EU with its own currency, government and head of state, and it is not part of the United Kingdom or 'the British Isles' as far as most people here are concerned. Calling an Irish person British, or referring to Dublin as a British city, ranges from an eye-roll to a genuine insult depending on who's listening. Northern Ireland is in the UK; the Republic is not.",
+          "severity": "essential",
+          "do": "Say Ireland and the UK as two separate countries, because they are",
+          "dont": "Don't describe Ireland as British, or lump it in with the UK on a map"
+        },
+        {
+          "title": "The Church: recent history, raw feelings",
+          "body": "Ireland legalised divorce in 1995, voted for same-sex marriage in 2015 and for abortion access in 2018, and Mass attendance has collapsed — this is a largely secular country now. But the Magdalene laundries, the mother and baby homes and decades of clerical abuse are within living memory, with survivors still campaigning. Assume nothing about anyone's faith, and never make light of the institutional abuse history.",
+          "severity": "essential",
+          "do": "Ask about the changes with genuine curiosity rather than assumptions",
+          "dont": "Don't assume Irish means Catholic, or joke about the Church's abuse record"
+        },
+        {
+          "title": "Drugs remain illegal",
+          "body": "Cannabis and all other recreational drugs are illegal in Ireland, including for personal possession, and a conviction can affect future visas to other countries. Enforcement is inconsistent and cannabis use is widespread and socially visible, particularly in cities, but that is not the same as decriminalisation. Driving under the influence of drugs carries the same automatic disqualification as alcohol.",
+          "severity": "essential",
+          "do": "Treat all recreational drugs as illegal, because legally they are",
+          "dont": "Don't assume visible cannabis use in Dublin means it's been decriminalised"
+        },
+        {
+          "title": "LGBTQ+ Ireland: legal and mainstream",
+          "body": "Ireland became the first country in the world to legalise same-sex marriage by popular vote in 2015, has full legal protections and gender recognition by self-declaration, and elected an openly gay Taoiseach. Dublin, Cork and Galway have visible scenes and large Pride events, and same-sex couples are unremarkable in cities. Attitudes in small rural communities are mostly fine but more reserved, and discretion there is about local convention rather than any legal risk.",
+          "severity": "essential",
+          "do": "Travel as an out couple with confidence in cities and larger towns",
+          "dont": "Don't expect a small village to feel identical to Dublin's Pride weekend"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a Dublin pub and the barman says 'How's it going?'. What's the right answer?",
+      "options": [
+        "A quick summary of how your day has actually gone",
+        "'Fine thank you, and yourself, sir?'",
+        "'Grand, yourself?'",
+        "Nothing — it's rhetorical and needs no reply"
+      ],
+      "answer": 2,
+      "explain": "It's a greeting rather than a question, and 'grand, yourself?' returns it perfectly. An actual health update produces visible alarm.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You're introduced to the managing director of a company in Cork. What do you call her?",
+      "options": [
+        "Her first name",
+        "Ma'am",
+        "Mrs plus surname, until invited otherwise",
+        "Director"
+      ],
+      "answer": 0,
+      "explain": "Ireland is emphatically first-name at every level, and titles read as either sarcastic or stiff. Deference makes Irish people uncomfortable.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "You're four pints into a session with five people and someone says it's your round. What does that mean?",
+      "options": [
+        "You buy yourself another",
+        "You buy a drink for everyone in the group",
+        "You split the next bill six ways",
+        "You settle up your own tab"
+      ],
+      "answer": 1,
+      "explain": "The round system means each person buys for the whole group in turn. Skipping yours is one of the few genuinely unforgivable social errors here.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "Your Guinness is sitting half-poured on the bar and the barman has wandered off. What do you do?",
+      "options": [
+        "Ask him to finish it before it goes flat",
+        "Take it — it's fine as it is",
+        "Order something else instead",
+        "Wait; it's settling, and that takes about two minutes"
+      ],
+      "answer": 3,
+      "explain": "Guinness is poured in two stages with a settling pause between them. The half-full glass isn't forgotten, it's part of the process.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You're invited to a friend's parents' house in Galway for dinner. What do you bring?",
+      "options": [
+        "Nothing — it's a casual family meal",
+        "A bottle of homemade poitín",
+        "Wine or a box of chocolates",
+        "Cash towards the cost of the food"
+      ],
+      "answer": 2,
+      "explain": "Wine, chocolates or flowers all work, and the gift will be waved off with 'you shouldn't have'. That's the expected script, not a hint.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You've said no to tea twice and your host is asking again. What's going on?",
+      "options": [
+        "It's the standard three-round dance — accept and everyone relaxes",
+        "She genuinely didn't hear you",
+        "She's making a passive-aggressive point",
+        "She's signalling that it's time for you to leave"
+      ],
+      "answer": 0,
+      "explain": "Offering and refusing runs in threes here, and making tea is how a host expresses welcome. Accepting is the shortest route to everyone being comfortable.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "A new Irish colleague spends the whole lunch break taking the mickey out of your accent. What does it mean?",
+      "options": [
+        "He doesn't like you",
+        "He's testing whether you're professional enough",
+        "He wants you off the team",
+        "You've been accepted — slag him back"
+      ],
+      "answer": 3,
+      "explain": "Slagging is how affection and inclusion get expressed. Careful politeness, not mockery, is the sign you're still being held at arm's length.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "Someone says they'll 'try and make it' to your leaving drinks. Translate.",
+      "options": [
+        "They've committed and will be there",
+        "Probably not, but they didn't want to say no",
+        "They need a lift to get there",
+        "They're waiting on a better offer"
+      ],
+      "answer": 1,
+      "explain": "Flat refusals are avoided, so no arrives dressed as a soft maybe. If you genuinely need certainty, ask warmly for it.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You're heading out on a Saturday night in Limerick. What gets you turned away at the door?",
+      "options": [
+        "A tracksuit and trainers",
+        "A shirt with no tie",
+        "Jeans",
+        "A GAA jersey from another county"
+      ],
+      "answer": 0,
+      "explain": "'No runners, no sportswear' door policies are common and enforced, especially outside Dublin. Jeans are fine almost everywhere.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You want to look inside a Dublin church on a weekday afternoon. What's the dress code?",
+      "options": [
+        "Shoulders and knees covered, strictly enforced",
+        "A head covering for women",
+        "Nothing formal — though men take their hats off inside",
+        "Smart shoes and no denim"
+      ],
+      "answer": 2,
+      "explain": "Irish churches have no dress code and welcome casual visitors. Funerals and weddings are the opposite and are dressed for properly.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "It's a Tuesday afternoon in August and your Irish contact has gone silent. Why?",
+      "options": [
+        "Irish offices close at three in summer",
+        "Email isn't really used for business in Ireland",
+        "You've said something to offend them",
+        "Half the country is on holidays and decisions stop until September"
+      ],
+      "answer": 3,
+      "explain": "August and the fortnight around Christmas are effectively dead zones for Irish decision-making. Plan around them rather than pushing through them.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "It's your first meeting with a Dublin team. How does it open?",
+      "options": [
+        "Straight into the agenda",
+        "Five or ten minutes of weather, sport and slagging",
+        "A formal round of titles and credentials",
+        "A presentation from the most senior person in the room"
+      ],
+      "answer": 1,
+      "explain": "The opening chat is where trust gets built, and skipping it reads as cold. Nobody will thank you for being efficient at their expense.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You're at a rural bus stop and your bus comes into view. What do you do?",
+      "options": [
+        "Put your hand out to flag it down",
+        "Stand still — it stops at the stop automatically",
+        "Wave your phone at the driver",
+        "Step out into the road so the driver sees you"
+      ],
+      "answer": 0,
+      "explain": "Irish buses stop only when hailed, in Dublin as much as in the countryside. Ring the bell in good time when you want to get off, too.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "On a narrow road in Kerry, an oncoming driver lifts one finger off the steering wheel. What is it?",
+      "options": [
+        "A warning that gardaí are ahead",
+        "An instruction to pull in and let him past",
+        "A hello — lift a finger back",
+        "A complaint about your speed"
+      ],
+      "answer": 2,
+      "explain": "The finger-lift is the standard country-road greeting between drivers. Not returning it is the rural equivalent of blanking someone in the street.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "Conversation in a pub turns to the Troubles and someone asks what you think. What's the move?",
+      "options": [
+        "Give a balanced summary of both sides",
+        "Ask around the table who's Catholic and who's Protestant",
+        "Explain what you read about it recently",
+        "Listen, ask nothing, and let the subject move on"
+      ],
+      "answer": 3,
+      "explain": "Around 3,500 people died within living memory and nearly everyone has a personal connection. Foreign analysis of it is not wanted, however well-meant.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "It's the seventeenth of March. What is the day called?",
+      "options": [
+        "St Patty's Day",
+        "Paddy's Day",
+        "St Patrick's Feast",
+        "Patrick's Fest"
+      ],
+      "answer": 1,
+      "explain": "Paddy is short for Pádraig; Patty is short for Patricia, and a patty is a burger. Irish people notice this one every single year.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Dia duit",
+      "roman": "Dee-ah gwit",
+      "english": "Hello",
+      "context": "Literally 'God be with you'; the reply is Dia is Muire duit"
+    },
+    {
+      "native": "Go raibh maith agat",
+      "roman": "Guh rev mah ah-gut",
+      "english": "Thank you",
+      "context": "Always appreciated, especially in Gaeltacht areas of the west"
+    },
+    {
+      "native": "Le do thoil",
+      "roman": "Leh duh hull",
+      "english": "Please",
+      "context": "Tacked onto a request; más é do thoil é is the fuller version"
+    },
+    {
+      "native": "Gabh mo leithscéal",
+      "roman": "Gov muh lesh-kayl",
+      "english": "Excuse me / I'm sorry",
+      "context": "For getting past someone or apologising properly"
+    },
+    {
+      "native": "Slán",
+      "roman": "Slawn",
+      "english": "Goodbye",
+      "context": "Used casually in English conversation all over Ireland"
+    },
+    {
+      "native": "Sláinte",
+      "roman": "Slawn-cha",
+      "english": "Cheers / good health",
+      "context": "The toast — say it and make eye contact before the first sip"
+    },
+    {
+      "native": "Conas atá tú?",
+      "roman": "Kunas ah-taw too?",
+      "english": "How are you?",
+      "context": "The Irish version of a greeting that isn't really a question"
+    },
+    {
+      "native": "Craic",
+      "roman": "Crack",
+      "english": "Fun, banter, atmosphere",
+      "context": "'What's the craic?' is hello; 'great craic' is the highest praise"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Buy your round — leaving before you do is remembered for years",
+    "Answer 'How are you?' with 'Grand, yourself?' and keep moving",
+    "Say yes to the tea; you'll be asked until you do",
+    "Never call Ireland part of Britain or the UK",
+    "It's Paddy's Day, never Patty's Day",
+    "Order and pay at the bar — old pubs have no table service",
+    "Take the slagging and give some back; it means you're in",
+    "Rain jacket, not an umbrella — the Atlantic wind always wins"
+  ],
+  "taboos": [
+    {
+      "title": "Skipping your round",
+      "why": "Quietly leaving before you've bought for the group is read as meanness, and Irish social memory on this is long and precise. It's the fastest way to be quietly dropped from invitations."
+    },
+    {
+      "title": "Calling Ireland part of Britain",
+      "why": "The Republic is an independent EU member state with its own currency and head of state, and the history behind that independence is not distant. Getting it wrong ranges from an eye-roll to a real insult."
+    },
+    {
+      "title": "Making jokes about the Famine",
+      "why": "An Gorta Mór killed roughly a million people and pushed a million more onto emigrant ships, and it reshaped the country permanently. Potato jokes land the way you'd expect."
+    },
+    {
+      "title": "Talking up your own success",
+      "why": "Visible self-importance is the cardinal Irish sin and gets punctured immediately, often to your face. Understatement is how competence is signalled here."
+    },
+    {
+      "title": "Asking 'Catholic or Protestant?'",
+      "why": "In the Republic it's an odd and dated question; near the border or in the North it's loaded with everything the Troubles carried. It is not small talk anywhere on the island."
+    },
+    {
+      "title": "Saying 'St Patty's Day'",
+      "why": "Paddy comes from Pádraig; Patty is a woman's name or a burger. It's a small thing that reliably identifies you as someone who learned Ireland from a beer advert."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "The steering wheel finger-lift",
+      "meaning": "One or two fingers raised off the wheel to greet an oncoming driver on a country road. Return it or you'll be the rude one.",
+      "warning": false
+    },
+    {
+      "gesture": "Reverse V sign",
+      "meaning": "Two fingers with the back of the hand facing outwards is obscene, exactly as in Britain — order two pints with your palm outward.",
+      "warning": true
+    },
+    {
+      "gesture": "The upward chin nod",
+      "meaning": "A quick lift of the chin is a complete greeting between men who know each other in passing, and needs no words at all.",
+      "warning": false
+    },
+    {
+      "gesture": "Flash of the hazard lights",
+      "meaning": "Two quick flashes after someone lets you pass or pull in means thanks. Failing to give it is noticed on narrow roads.",
+      "warning": false
+    },
+    {
+      "gesture": "Blessing yourself passing a church",
+      "meaning": "Older people still make the sign of the cross passing a church or a graveyard, and some players do it entering a pitch. You're not expected to join in.",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Ireland was the first country in the world to ban smoking in all workplaces, pubs included, back in 2004.",
+    "Halloween is Irish: it grew out of the festival of Samhain, and the original jack-o'-lanterns were carved from turnips, not pumpkins.",
+    "Irish is the first official language of the state and a compulsory school subject, yet fewer than 80,000 people speak it daily outside the education system.",
+    "There are no words for yes and no in Irish — you answer by repeating the verb, which goes a long way towards explaining how much Irish English hedges.",
+    "Arthur Guinness signed a 9,000-year lease on the St James's Gate brewery in 1759, at forty-five pounds a year.",
+    "The Irish state's harp emblem faces the opposite way to the Guinness harp, because Guinness had already trademarked theirs."
+  ],
+  "tipping": {
+    "summary": "Tip in restaurants and taxis, never at the bar for a pint — service is not always included",
+    "restaurant": "10-15%; check for a service charge on larger groups",
+    "taxi": "Round up to the next euro or two",
+    "hotel": "A euro or two per bag; nothing is compulsory",
+    "cafeBar": "Coins in the jar at cafés; nothing for drinks at a bar"
+  },
+  "bestPhrase": "Sláinte (slawn-cha) — 'health', the toast you raise, with eye contact, before the first sip"
+}

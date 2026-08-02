@@ -1,0 +1,70 @@
+{
+  "code": "greek",
+  "language": "Greek",
+  "pronunciationTips": [
+    "The accent mark shows which syllable to stress and it is not decoration. Put the punch on the marked syllable, shown in capitals below.",
+    "δ is the soft 'th' in 'this'. θ is the hard 'th' in 'think'. They are two different letters and two different sounds.",
+    "χ is a breathy h, scraped harder before a, o and u. γ before a, o and u is a soft gargle at the back of the throat.",
+    "A Greek question mark is written like an English semicolon, so a sentence ending in ; is a question."
+  ],
+  "note": "Γεια σας is the polite hello, for strangers and for groups. Γεια σου is singular and informal, for people you already know.",
+  "words": [
+    { "native": "Γεια σας", "roman": "yah sahs", "english": "hello", "category": "greetings" },
+    { "native": "Αντίο", "roman": "an-DEE-o", "english": "goodbye", "category": "greetings" },
+    { "native": "Παρακαλώ", "roman": "pa-ra-ka-LO", "english": "please", "category": "greetings" },
+    { "native": "Ευχαριστώ", "roman": "ef-ha-ri-STO", "english": "thank you", "category": "greetings" },
+    { "native": "Συγγνώμη", "roman": "sig-NO-mee", "english": "excuse me", "category": "greetings" },
+    { "native": "Ναι", "roman": "neh", "english": "yes", "category": "greetings" },
+    { "native": "Όχι", "roman": "O-hee", "english": "no", "category": "greetings" },
+
+    { "native": "Νερό", "roman": "ne-RO", "english": "water", "category": "survival" },
+    { "native": "Φαγητό", "roman": "fa-yee-TO", "english": "food", "category": "survival" },
+    { "native": "Τουαλέτα", "roman": "twa-LE-ta", "english": "toilet", "category": "survival" },
+    { "native": "Βοήθεια", "roman": "vo-EE-thee-a", "english": "help", "category": "survival" },
+    { "native": "Δεν καταλαβαίνω", "roman": "then ka-ta-la-VE-no", "english": "I don't understand", "category": "survival" },
+    { "native": "Μιλάτε αγγλικά;", "roman": "mee-LA-te ang-lee-KA", "english": "do you speak English", "category": "survival" },
+    { "native": "Πόσο κάνει;", "roman": "PO-so KA-nee", "english": "how much", "category": "survival" },
+    { "native": "Πού είναι;", "roman": "poo EE-neh", "english": "where is", "category": "survival" },
+
+    { "native": "ένα", "roman": "E-na", "english": "one", "category": "numbers" },
+    { "native": "δύο", "roman": "THEE-o", "english": "two", "category": "numbers" },
+    { "native": "τρία", "roman": "TREE-a", "english": "three", "category": "numbers" },
+    { "native": "τέσσερα", "roman": "TE-se-ra", "english": "four", "category": "numbers" },
+    { "native": "πέντε", "roman": "PEN-de", "english": "five", "category": "numbers" },
+    { "native": "έξι", "roman": "EK-see", "english": "six", "category": "numbers" },
+    { "native": "εφτά", "roman": "ef-TA", "english": "seven", "category": "numbers" },
+    { "native": "οχτώ", "roman": "oh-TO", "english": "eight", "category": "numbers" },
+    { "native": "εννιά", "roman": "e-NYA", "english": "nine", "category": "numbers" },
+    { "native": "δέκα", "roman": "THE-ka", "english": "ten", "category": "numbers" },
+
+    { "native": "αριστερά", "roman": "a-ree-ste-RA", "english": "left", "category": "directions" },
+    { "native": "δεξιά", "roman": "thek-see-A", "english": "right", "category": "directions" },
+    { "native": "ευθεία", "roman": "ef-THEE-a", "english": "straight on", "category": "directions" },
+    { "native": "εδώ", "roman": "e-THO", "english": "here", "category": "directions" },
+    { "native": "σταθμός", "roman": "stath-MOS", "english": "station", "category": "directions" },
+    { "native": "αεροδρόμιο", "roman": "a-e-ro-THRO-mee-o", "english": "airport", "category": "directions" },
+
+    { "native": "λογαριασμός", "roman": "lo-ghar-yaz-MOS", "english": "bill", "category": "food" },
+    { "native": "κατάλογος", "roman": "ka-TA-lo-ghos", "english": "menu", "category": "food" },
+    { "native": "χορτοφάγος", "roman": "hor-to-FA-ghos", "english": "vegetarian", "category": "food" },
+    { "native": "χωρίς κρέας", "roman": "ho-REES KRE-as", "english": "no meat", "category": "food" },
+    { "native": "νόστιμο", "roman": "NO-stee-mo", "english": "delicious", "category": "food" },
+    { "native": "καφές", "roman": "ka-FES", "english": "coffee", "category": "food" },
+    { "native": "αλλεργία", "roman": "a-ler-YEE-a", "english": "allergy", "category": "food" },
+
+    { "native": "χρήματα", "roman": "HREE-ma-ta", "english": "money", "category": "shopping" },
+    { "native": "μετρητά", "roman": "me-tree-TA", "english": "cash", "category": "shopping" },
+    { "native": "κάρτα", "roman": "KAR-ta", "english": "card", "category": "shopping" },
+    { "native": "ακριβό", "roman": "a-kree-VO", "english": "expensive", "category": "shopping" },
+    { "native": "απόδειξη", "roman": "a-PO-thee-ksee", "english": "receipt", "category": "shopping" },
+
+    { "native": "σήμερα", "roman": "SEE-me-ra", "english": "today", "category": "time" },
+    { "native": "αύριο", "roman": "AV-ree-o", "english": "tomorrow", "category": "time" },
+    { "native": "τώρα", "roman": "TO-ra", "english": "now", "category": "time" },
+    { "native": "Τι ώρα είναι;", "roman": "tee O-ra EE-neh", "english": "what time is it", "category": "time" },
+
+    { "native": "αστυνομία", "roman": "a-stee-no-MEE-a", "english": "police", "category": "emergency" },
+    { "native": "νοσοκομείο", "roman": "no-so-ko-MEE-o", "english": "hospital", "category": "emergency" },
+    { "native": "Χάθηκα", "roman": "HA-thee-ka", "english": "I'm lost", "category": "emergency" }
+  ]
+}

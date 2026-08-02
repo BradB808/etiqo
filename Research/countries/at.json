@@ -1,0 +1,464 @@
+{
+  "id": "at",
+  "tagline": "Grüß Gott, not Guten Tag — and it isn't Germany",
+  "overview": "Austria is formal, punctual and quietly insistent that it is not Germany — a distinction that runs through the greetings, the food words and most of the humour. Titles are used in full, rules about noise and rubbish and pedestrian lights are followed by everybody and enforced by the neighbours, and understatement beats enthusiasm in almost every room. Vienna is cosmopolitan, ironic and grumpy in a way that is genuinely affectionate; Tyrol, Salzburg and the alpine west are more Catholic, more traditional, and far more likely to greet you on a mountain path.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 5,
+    "directness": 3,
+    "personalSpace": 4,
+    "hierarchy": 4,
+    "expressiveness": 2
+  },
+  "greeting": {
+    "native": "Grüß Gott",
+    "roman": "Gruess Gott",
+    "english": "Hello (literally 'God greet you')",
+    "note": "A firm handshake with direct eye contact, said on entering any shop, office or waiting room — and to every stranger you pass on a hiking trail."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Austrians greet more, and more formally, than most visitors expect: in shops, lifts, doctors' waiting rooms and on mountain paths. Which word you use marks where you are and how well you know someone.",
+      "rules": [
+        {
+          "title": "Grüß Gott outside Vienna, Servus with friends",
+          "body": "Grüß Gott is the standard greeting across most of Austria and carries no religious weight in daily use; Vienna leans more towards Guten Tag or Hallo. Servus is the warm informal option among friends and works as both hello and goodbye. On a hiking trail you greet everyone you pass, without exception, and saying nothing is what stands out.",
+          "severity": "important",
+          "do": "Say Grüß Gott entering a shop and greet everyone you meet on a trail",
+          "dont": "Walk into a small shop, browse and leave without a word to anyone"
+        },
+        {
+          "title": "Titles are part of the name",
+          "body": "Austria takes academic and professional titles seriously: Herr Doktor, Frau Magister, Herr Diplomingenieur, and Hofrat in the civil service. They appear on business cards, letterboxes and even ID documents. Use whatever title is printed with the surname until you're told to drop it, and never correct someone who over-titles you.",
+          "severity": "important",
+          "do": "Read the business card and use the title with the surname every time",
+          "dont": "Jump to a first name because the meeting felt friendly"
+        },
+        {
+          "title": "Sie until you're invited to du",
+          "body": "German has a formal and an informal 'you', and in Austria the formal Sie is the default with anyone you don't know, including shopkeepers, colleagues and people your own age. The switch to du is offered, usually by the older or more senior person, and often over a drink. Reaching for du first with a stranger reads as presumptuous rather than friendly.",
+          "severity": "important",
+          "do": "Use Sie with everyone until du is explicitly offered to you",
+          "dont": "Address an older Austrian or a new colleague as du to seem approachable"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "The Viennese coffee house is a listed piece of intangible heritage and behaves like one: you order a specific coffee by name, you get a glass of water, and you may sit for three hours. Restaurants have been smoke-free indoors since 2019.",
+      "rules": [
+        {
+          "title": "Order the coffee by its name",
+          "body": "Asking for 'a coffee' in a Viennese café gets you a raised eyebrow and a question. Learn three: a Melange is espresso with hot milk and foam, a Verlängerter is an espresso lengthened with water, and a Kleiner Brauner is a small black coffee with a jug of cream. It arrives on a small silver tray with a glass of tap water, and a good house refills the water without being asked.",
+          "severity": "good-to-know",
+          "do": "Order a Melange, a Verlängerter or a Kleiner Brauner by name",
+          "dont": "Ask for 'a coffee' and expect the waiter to guess what you meant"
+        },
+        {
+          "title": "Eye contact, or the Prost doesn't count",
+          "body": "When glasses are raised you clink with each person individually and look them in the eye as you do it — glancing at the glass instead of the face is the mistake, and Austrians notice every time. Wait for the toast before you drink, and say Mahlzeit or Guten Appetit before anyone starts eating. Nobody begins until everyone has been served.",
+          "severity": "important",
+          "do": "Clink with each person separately, meeting their eyes as the glasses touch",
+          "dont": "Take the first sip before the toast, or look at your glass while clinking"
+        },
+        {
+          "title": "Say the total; don't leave coins",
+          "body": "When you're ready, say 'Zahlen bitte' and the waiter will come to the table and tell you the amount. You then name the figure you want to pay including the tip — twenty for an eighteen-forty bill — and they give you change from that, rather than you leaving money behind afterwards. You'll also be asked 'getrennt oder zusammen?', and splitting the bill individually is entirely normal here.",
+          "severity": "important",
+          "do": "State the rounded-up total as you hand over cash or card",
+          "dont": "Pay the exact bill and then leave coins behind on the table"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "An invitation to an Austrian home is a considered thing rather than a casual one, and it comes with a small set of expectations about your shoes, your flowers and your watch.",
+      "rules": [
+        {
+          "title": "Shoes off, flowers unwrapped",
+          "body": "Shoes come off inside the door in most Austrian households and slippers are often provided. Bring flowers in an odd number, taken out of the paper before you hand them over, and skip red roses, which read as romantic, and chrysanthemums and white lilies, which belong at funerals. Good wine, quality chocolate or something from your own country all work.",
+          "severity": "important",
+          "do": "Unwrap the flowers at the door and take your shoes off inside",
+          "dont": "Hand over a wrapped dozen red roses or a bunch of chrysanthemums"
+        },
+        {
+          "title": "On time means on time, not early",
+          "body": "For a private dinner, arrive within five minutes of the stated hour. Turning up fifteen minutes early is as awkward as being fifteen minutes late — your host is still getting ready and will say so. If you are genuinely delayed, message ahead; unexplained lateness is read as carelessness rather than as a minor scheduling matter.",
+          "severity": "important",
+          "do": "Aim to ring the bell within five minutes of the time you were given",
+          "dont": "Arrive a quarter of an hour early to be helpful"
+        },
+        {
+          "title": "Kaffee und Kuchen is a real invitation",
+          "body": "An invitation for coffee and cake at three or four in the afternoon is a proper social occasion, not a quick drink — expect an hour or two, homemade Sachertorte or Apfelstrudel, and a second slice pressed on you. Bring flowers or a cake from a good Konditorei. In the countryside the visit may end with a homemade Schnaps you are not really allowed to refuse.",
+          "severity": "good-to-know",
+          "do": "Clear the afternoon, bring cake from a Konditorei, and take a second slice",
+          "dont": "Treat a Kaffee und Kuchen invitation as a twenty-minute drop-in"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Austrians are markedly less blunt than their northern neighbours and considerably more ironic. Complaints arrive sideways, enthusiasm is suspect, and grumbling is a form of conversation rather than a symptom.",
+      "rules": [
+        {
+          "title": "Austrians say no through the flowers",
+          "body": "The local phrase is 'durch die Blume' — saying something through the flowers — and it describes how criticism and refusals actually travel here. 'Das wird schwierig', 'schau ma mal' and a thoughtful pause are all no. Push for a hard yes or no and you'll get politeness rather than clarity, so learn to hear the hedge for what it is.",
+          "severity": "important",
+          "do": "Read 'schau ma mal' and 'das wird schwierig' as a polite refusal",
+          "dont": "Demand a straight yes or no when you've just been softly declined"
+        },
+        {
+          "title": "Grant is a mode, not an attack",
+          "body": "Viennese grumbling — Grant — is a recognised local art form: the waiter who sighs at your order, the neighbour who complains about the weather, the colleague who forecasts disaster. It is theatre, not hostility, and answering it with dry humour rather than anxious apology is the correct move. Relentless positivity, by contrast, reads as slightly unserious.",
+          "severity": "good-to-know",
+          "do": "Answer grumbling with dry humour and don't take the sighing personally",
+          "dont": "Respond to Viennese grumbling with bright American-style enthusiasm"
+        },
+        {
+          "title": "They are not Germans, and it shows",
+          "body": "Austrians are a separate nationality with their own German, and being folded into Germany is the one reliable way to cool a conversation. The vocabulary is genuinely different — Erdäpfel not Kartoffeln, Paradeiser not Tomaten, Semmel not Brötchen, Obers not Sahne, Marille not Aprikose, Topfen not Quark. Using an Austrian word or two buys you enormous goodwill.",
+          "severity": "important",
+          "do": "Say Semmel, Erdäpfel and Paradeiser, and ask about Austrian German",
+          "dont": "Call Austrian German a German dialect, or the country 'basically Germany'"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Austrian dress is tidy, dark and deliberately unflashy, and two things catch visitors out: what you don't wear in a sauna, and how seriously traditional clothing is taken in the west.",
+      "rules": [
+        {
+          "title": "Neat, dark and quietly expensive",
+          "body": "Good shoes, plain colours and clothes that fit are the template, and being visibly scruffy registers more than being overdressed. The Staatsoper, the Musikverein and the Salzburg Festival still bring out proper evening wear, though standing-room tickets are relaxed about it. Gym clothes are for the gym and hiking gear is for the mountain.",
+          "severity": "good-to-know",
+          "do": "Pack one dark, well-fitted outfit for an evening out in Vienna or Salzburg",
+          "dont": "Wear hiking boots and a technical jacket to a city restaurant"
+        },
+        {
+          "title": "Saunas are textile-free, and mixed",
+          "body": "In Austrian spas, hotel saunas and thermal baths the sauna cabins are nude and usually mixed-gender — swimwear is considered unhygienic and you will be asked to remove it. You take a large towel to sit and lie on so that no skin touches the wood, and a bathrobe for moving between rooms. Nobody looks; the awkwardness is entirely yours to get over.",
+          "severity": "important",
+          "do": "Take a big towel to sit on and leave your swimsuit in the changing room",
+          "dont": "Wear a swimming costume into an Austrian sauna cabin"
+        },
+        {
+          "title": "Tracht is clothing, not a costume",
+          "body": "Dirndl and Lederhosen are genuinely worn in Salzburg, Tyrol and Styria — to weddings, church, festivals and sometimes the office — and cheap novelty versions from a fancy dress shop stand out badly. There's a code, too: a dirndl bow tied on the left signals single, on the right taken, and at the back traditionally widowed. If you buy one, buy a real one.",
+          "severity": "good-to-know",
+          "do": "Buy proper Tracht if you want it, and tie the dirndl bow deliberately",
+          "dont": "Wear a novelty Oktoberfest outfit to an Austrian village festival"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Austrian business is formal, prepared and hierarchical, and it rewards restraint. The calendar has holes in it that will surprise anyone planning a launch.",
+      "rules": [
+        {
+          "title": "Five minutes early is on time",
+          "body": "Meetings start at the stated minute, and arriving at 9:00 for a 9:00 start is already cutting it fine — aim for 8:55. Lateness of even ten minutes needs a message and an apology, and repeated lateness is read as a statement about how much you value the other side. Agendas are followed, and meetings end when they said they would.",
+          "severity": "essential",
+          "do": "Arrive five minutes early and message immediately if you'll be late",
+          "dont": "Turn up ten minutes late with a shrug and expect it to pass unnoticed"
+        },
+        {
+          "title": "Understate, then back it with detail",
+          "body": "Superlatives, hype and hard-sell energy make Austrians suspicious. What works is a modest claim supported by thorough documentation, real numbers and answers to the technical questions that will absolutely be asked. Decisions travel up the hierarchy and take longer than you'd like, and the senior person in the room speaks for it.",
+          "severity": "important",
+          "do": "Bring detailed data, understate your claims, and address the senior person",
+          "dont": "Open with a bold pitch full of superlatives and no supporting numbers"
+        },
+        {
+          "title": "August and the ski weeks empty the office",
+          "body": "Much of Austria takes August off, the stretch from Christmas to Epiphany on 6 January is dead, and the February Semesterferien empty the country as families head for the mountains — staggered by region across several weeks. Add the long weekends around Corpus Christi and Assumption. Check the calendar before you schedule anything that needs a decision.",
+          "severity": "good-to-know",
+          "do": "Plan decisions for spring or autumn and check Austrian public holidays",
+          "dont": "Expect an answer in August, over Christmas, or during the ski weeks"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Austria runs on rules that everyone actually follows: shops shut on Sundays, rubbish gets sorted, and nobody crosses on a red pedestrian light even at two in the morning on an empty street. The system works, and the neighbours help enforce it.",
+      "rules": [
+        {
+          "title": "Ruhezeit is not a suggestion",
+          "body": "Quiet hours run roughly from 10pm to 6am, over lunchtime in some buildings, and all day on Sundays and public holidays — no drilling, no vacuuming, no washing machine, no loud music. In an apartment building the neighbours will knock, then complain to the management, then call the police, in that order. If you're in a holiday flat, this applies to you too.",
+          "severity": "essential",
+          "do": "Keep noise down after 10pm and all day Sunday, holiday flat or not",
+          "dont": "Run a washing machine or hold a party in a Vienna flat on a Sunday"
+        },
+        {
+          "title": "No barriers, but buy the ticket",
+          "body": "Vienna's U-Bahn has no gates and runs on trust, which visitors regularly mistake for free travel. Plain-clothes inspectors board regularly and the on-the-spot fine is around 105 euros with no discussion. Validate a single ticket in the blue machine before you board; a 24-hour, 48-hour or weekly pass needs validating only once.",
+          "severity": "essential",
+          "do": "Buy and validate a ticket every time, even for one stop",
+          "dont": "Assume open platforms mean free travel — inspectors are frequent"
+        },
+        {
+          "title": "The vignette goes on before the motorway",
+          "body": "Austrian motorways require a vignette — a windscreen sticker or its digital equivalent — bought before you join, at a border petrol station, a post office or online. Driving without one carries a substitute toll of well over a hundred euros, enforcement is automated, and some alpine tunnels and passes charge separately on top. Winter tyres are compulsory in wintry conditions from 1 November to 15 April.",
+          "severity": "essential",
+          "do": "Buy the vignette before you join the Autobahn and fit winter tyres in season",
+          "dont": "Drive onto an Austrian motorway from Germany without a valid vignette"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Austria is culturally Catholic, legally secular and still working through its own twentieth century in public. One area is not a matter of taste or humour: the law on National Socialism is criminal law, and it is enforced.",
+      "rules": [
+        {
+          "title": "Nazi symbols are a criminal matter",
+          "body": "Under Austria's Verbotsgesetz and the associated symbols law, displaying Nazi insignia, performing the Hitler salute, denying the Holocaust or glorifying National Socialism are criminal offences carrying real prison sentences. Irony, a joke for a photo and 'it was for social media' are not defences and have led to prosecutions. Braunau am Inn, Hitler's birthplace, is a normal town and not a sight.",
+          "severity": "essential",
+          "do": "Treat this as criminal law rather than etiquette, and keep it well clear",
+          "dont": "Perform a salute or display any Nazi symbol, even as an obvious joke"
+        },
+        {
+          "title": "The victim myth is still argued about",
+          "body": "For decades after 1945 Austria presented itself as Hitler's first victim, a framing the Waldheim affair in 1986 blew open and which Austrians have been arguing about ever since. It is a live subject — schools teach it, memorials in Vienna address it, and older and younger generations often disagree. Ask how it's taught now; don't arrive with a verdict.",
+          "severity": "important",
+          "do": "Ask how Austrians see 1938 and 1945 today, and listen to the disagreement",
+          "dont": "Announce your own judgement on Austrian complicity to a table of strangers"
+        },
+        {
+          "title": "Married since 2019, and Vienna is easy",
+          "body": "Same-sex marriage has been legal in Austria since 1 January 2019, adoption rights are equal, and discrimination protections are in place. Vienna is genuinely relaxed, with a large Regenbogenparade each June and an open scene. Small alpine and rural communities are more conservative and more Catholic, but there is no legal risk anywhere in the country.",
+          "severity": "good-to-know",
+          "do": "Travel with the same confidence you would in Germany or the Netherlands",
+          "dont": "Assume a Catholic country means legal obstacles — there aren't any here"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a small bakery in Salzburg. What comes out of your mouth first?",
+      "options": [
+        "Guten Morgen",
+        "Grüß Gott",
+        "Hallo zusammen",
+        "Nothing — you just point at the pastry"
+      ],
+      "answer": 1,
+      "explain": "Grüß Gott is the everyday greeting across most of Austria, and greeting the shop on the way in is expected. Vienna leans more towards Guten Tag or Hallo.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "A business card reads 'Mag. Anna Huber'. How do you address her?",
+      "options": [
+        "Anna",
+        "Frau Anna",
+        "Frau Huber",
+        "Frau Magister Huber"
+      ],
+      "answer": 3,
+      "explain": "Austria uses academic titles in full and in speech. Keep the printed title with the surname until you're specifically invited to drop it.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "You sit down in a Viennese Kaffeehaus and ask for 'einen Kaffee'. What happens?",
+      "options": [
+        "You get a filter coffee with milk on the side",
+        "You get a double espresso by default",
+        "The waiter asks which coffee you actually mean",
+        "You get a Melange, the house standard"
+      ],
+      "answer": 2,
+      "explain": "Coffee is ordered by name here: Melange, Verlängerter, Kleiner Brauner, Einspänner. Whatever you order arrives with a glass of tap water on a silver tray.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You're taking flowers to an Austrian dinner. Which bunch works?",
+      "options": [
+        "Seven tulips, taken out of the wrapping at the door",
+        "A wrapped dozen red roses",
+        "A bunch of white lilies",
+        "Ten chrysanthemums in cellophane"
+      ],
+      "answer": 0,
+      "explain": "Odd numbers, unwrapped before you hand them over. Red roses read as romantic, and chrysanthemums and white lilies are funeral flowers across the region.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Your Viennese colleague sighs, complains about the weather and predicts the project will fail. What is it?",
+      "options": [
+        "A genuine warning you should escalate",
+        "Passive aggression aimed at you",
+        "A hint that he wants to leave the project",
+        "Grant — Viennese grumbling as a conversational style"
+      ],
+      "answer": 3,
+      "explain": "Grant is a recognised local mode, closer to theatre than to hostility. Dry humour is the right answer; anxious apologising or bright positivity both land badly.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You're heading into the sauna at an Austrian thermal spa. What do you wear?",
+      "options": [
+        "Swimming costume, as in most hotel pools",
+        "Nothing, with a large towel to sit and lie on",
+        "A bathrobe, kept on throughout",
+        "Shorts, with a towel over your shoulders"
+      ],
+      "answer": 1,
+      "explain": "Austrian sauna cabins are nude and usually mixed-gender, and swimwear is considered unhygienic. Take a big towel so no skin touches the wood, and a robe for between rooms.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your meeting in Vienna starts at 9:00. When should you walk in?",
+      "options": [
+        "Around 8:55",
+        "9:00 exactly",
+        "9:05 — a few minutes is standard everywhere",
+        "9:10, allowing for traffic"
+      ],
+      "answer": 0,
+      "explain": "Austrian meetings start at the stated minute, so arriving exactly on the hour is already tight. Even ten minutes late needs a message and a proper apology.",
+      "difficulty": 1,
+      "category": "businessWork"
+    },
+    {
+      "q": "Vienna's U-Bahn platforms have no ticket barriers. What does that mean?",
+      "options": [
+        "Short journeys within the ring are free",
+        "You buy a ticket from the guard on board",
+        "It runs on trust, and inspectors fine you around 105 euros",
+        "Tourists travel free with a hotel card"
+      ],
+      "answer": 2,
+      "explain": "Open platforms are an honour system, not free travel. Plain-clothes inspectors board regularly and the on-the-spot penalty is roughly 105 euros with no negotiation.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You're driving a hire car from Munich onto the A1 towards Salzburg. What must you have?",
+      "options": [
+        "An international driving permit",
+        "A first-aid kit and warning triangle only",
+        "Proof of Austrian insurance cover",
+        "A motorway vignette, bought before you join"
+      ],
+      "answer": 3,
+      "explain": "Austrian motorways need a vignette — sticker or digital — bought in advance at a border station, post office or online. Enforcement is automated and the penalty is heavy.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "A friend suggests a jokey photo doing a Hitler salute outside a Vienna landmark. What's the reality?",
+      "options": [
+        "Poor taste, but legally nothing happens",
+        "A criminal offence under Austrian law, prosecuted regardless of intent",
+        "A fine of about 100 euros if a police officer sees it",
+        "Only an offence at official memorial sites"
+      ],
+      "answer": 1,
+      "explain": "The Verbotsgesetz and the symbols law make Nazi salutes, insignia and Holocaust denial criminal offences with real prison sentences. 'It was a joke' is not a defence.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Grüß Gott",
+      "roman": "Gruess Gott",
+      "english": "Hello",
+      "context": "The standard greeting outside Vienna; Servus among friends"
+    },
+    {
+      "native": "Danke schön",
+      "roman": "Danke schoen",
+      "english": "Thank you",
+      "context": "Careful: a bare 'danke' to an offer can be read as no thanks"
+    },
+    {
+      "native": "Bitte",
+      "roman": "Bitte",
+      "english": "Please / you're welcome / pardon?",
+      "context": "Does four jobs at once; tone tells people which one you mean"
+    },
+    {
+      "native": "Entschuldigung",
+      "roman": "Entschuldigung",
+      "english": "Excuse me / sorry",
+      "context": "For squeezing past someone or getting a stranger's attention"
+    },
+    {
+      "native": "Auf Wiederschauen",
+      "roman": "Auf Wiederschauen",
+      "english": "Goodbye",
+      "context": "The Austrian version; say it leaving any shop or café"
+    },
+    {
+      "native": "Zahlen bitte",
+      "roman": "Zahlen bitte",
+      "english": "The bill, please",
+      "context": "Then say the rounded-up total including your tip"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Grüß Gott going in, Auf Wiederschauen going out — in every shop",
+    "Shops shut on Sundays; buy food on Saturday or use a station shop",
+    "Quiet hours after 10pm and all day Sunday — no drilling or vacuuming",
+    "Say the rounded-up total as you pay; don't leave coins on the table",
+    "Buy the motorway vignette before you join the Autobahn",
+    "Eye contact with every person you clink glasses with, every time"
+  ],
+  "taboos": [
+    {
+      "title": "Calling Austrians German",
+      "why": "Austria is a separate country with its own German, and the comparison is the fastest way to cool a warm conversation. 'Piefke', the Austrian word for a German, is not affectionate."
+    },
+    {
+      "title": "Opening with The Sound of Music",
+      "why": "The film is almost unknown in Austria outside Salzburg's tour buses, and its version of the country is not one Austrians recognise. Expect blank looks rather than delight."
+    },
+    {
+      "title": "Any Nazi joke, salute or symbol",
+      "why": "This is criminal law, not etiquette. Prosecutions happen, including for photographs posted online, and intent as a joke has never been a defence."
+    },
+    {
+      "title": "Asking what someone earns or paid",
+      "why": "Money is treated as genuinely private, including salaries, rent and the price of a flat. The question stops a conversation rather than starting one."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Counting on your fingers starting with the thumb",
+      "meaning": "Thumb is one, thumb plus index is two — hold up an index finger for 'one beer' and two arrive",
+      "warning": false
+    },
+    {
+      "gesture": "Tapping your index finger against your temple",
+      "meaning": "Calling someone an idiot; seriously rude, and legally actionable in traffic disputes",
+      "warning": true
+    },
+    {
+      "gesture": "Knocking twice on the table",
+      "meaning": "Hello or goodbye to a seated group, and how audiences applaud at universities",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "The snow globe was invented in Vienna in 1900 by Erwin Perzy, and his family's workshop still makes them there by hand.",
+    "Austria rewrote its national anthem in 2012 so that 'great daughters' stand alongside 'great sons'.",
+    "Vienna's Zentralfriedhof holds roughly three million graves — comfortably more than the city has living residents.",
+    "Vienna has piped drinking water straight from alpine springs since 1873, which is why every café gives you a free glass of it with your coffee."
+  ],
+  "tipping": {
+    "summary": "Round up or add 5-10%, and say the total out loud as you hand over the money",
+    "restaurant": "5-10%, stated as a rounded total when you pay",
+    "taxi": "Round up to the next euro or two",
+    "hotel": "1-2 euros a bag; a few euros for housekeeping",
+    "cafeBar": "Round up to the nearest 50 cents or euro"
+  },
+  "bestPhrase": "Grüß Gott (literally 'God greet you') — the everyday hello in every Austrian shop and on every mountain path"
+}

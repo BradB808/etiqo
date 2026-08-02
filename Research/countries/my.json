@@ -1,0 +1,688 @@
+{
+  "id": "my",
+  "tagline": "Many faiths, one table — right hand, soft voice, no rush",
+  "overview": "Malaysia is three deep cultures — Malay, Chinese and Indian — plus dozens of indigenous peoples across Borneo, sharing one country, one food court and a carefully balanced social contract. Islam is the religion of the federation and sets the rhythm of public life, but a Hindu shrine, a Chinese temple and a Sarawak church are usually within a few streets of the mosque. The thread through all of it is politeness: soft voices, relentless hospitality, and a strong dislike of anything that makes another person lose face.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 3,
+    "directness": 2,
+    "personalSpace": 3,
+    "hierarchy": 4,
+    "expressiveness": 2
+  },
+  "greeting": {
+    "native": "Apa khabar?",
+    "roman": "Apa khabar?",
+    "english": "How are you?",
+    "note": "Answer 'Khabar baik'; the accompanying gesture is the salam — a light touch of hands, then your right hand to your chest."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "How you greet a Malaysian depends on who they are, and getting it right immediately signals that you have paid attention. Malay, Chinese and Indian Malaysians all have different name conventions, and the country's honorific titles are genuinely important.",
+      "rules": [
+        {
+          "title": "The salam, not a squeeze",
+          "body": "The Malay greeting is the salam: you lightly touch the other person's hands with both of yours, then bring your right hand to your chest or heart. It is soft and brief, nothing like a firm business handshake. With Chinese and Indian Malaysians a normal handshake is fine, but keep it gentle.",
+          "severity": "important",
+          "do": "Touch hands lightly, then bring your right hand to your heart",
+          "dont": "Don't deliver a firm, pumping handshake — it reads as aggressive here"
+        },
+        {
+          "title": "Wait for a woman to offer her hand",
+          "body": "Many Muslim Malaysians do not make physical contact with the opposite sex, so let the other person extend a hand first. If they don't, simply place your right hand over your heart, smile and nod — that is a complete and correct greeting, not a fallback. This applies in both directions.",
+          "severity": "essential",
+          "do": "Let the other person initiate contact; default to hand-on-heart with a nod",
+          "dont": "Don't push a handshake on someone who hasn't offered one"
+        },
+        {
+          "title": "Names don't work the way you expect",
+          "body": "Malay names have no surname: 'bin' and 'binti' mean son and daughter of, so Ahmad bin Ismail is addressed as Encik Ahmad. Chinese Malaysian names put the family name first, so Lim Wei Ming is Mr Lim. Indian Malaysian names may use 'a/l' or 'a/p' the same way as bin and binti.",
+          "severity": "important",
+          "do": "Ask 'how should I address you?' if you're not certain — nobody minds",
+          "dont": "Don't assume the last word in a Malaysian name is the family name"
+        },
+        {
+          "title": "Titles are load-bearing",
+          "body": "Datuk, Datin, Dato' Sri, Tan Sri, Puan Sri and Tun are conferred state and federal honours, and they are used every single time, in speech and in writing. Dropping the title to seem friendly and equal is a genuine gaffe. In more everyday settings, Encik is Mr, Puan is Mrs and Cik is Miss.",
+          "severity": "important",
+          "do": "Use Datuk, Tan Sri or Puan Sri in every email and every introduction",
+          "dont": "Don't drop someone's honorific after the first meeting to sound casual"
+        },
+        {
+          "title": "Auntie, uncle, boss, bang",
+          "body": "Malaysians address strangers by relationship rather than by name. 'Uncle' and 'auntie' are warm and normal for anyone visibly older, across all communities. At a hawker stall or with a driver, 'boss', 'bang' or 'abang' (older brother) and 'kak' or 'kakak' (older sister) are friendly and correct.",
+          "severity": "good-to-know",
+          "do": "Call the stall owner 'boss' or 'kak' and watch the temperature change",
+          "dont": "Don't use 'auntie' or 'uncle' for someone your own age or younger"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Malaysians are seriously, competitively obsessed with food, and 'sudah makan?' — have you eaten? — works as a greeting. Eating well here means understanding halal, the right hand, and how to order coffee.",
+      "rules": [
+        {
+          "title": "Right hand, fingertips only",
+          "body": "Banana leaf rice, nasi lemak and roti are eaten with the hand, and it is always the right hand — the left is reserved for the bathroom. Use your fingertips rather than your whole palm and try not to let sauce get past the second knuckle. A sink or a finger bowl is always nearby.",
+          "severity": "essential",
+          "do": "Eat, pass dishes and hand over money with your right hand only",
+          "dont": "Don't scoop with your left hand, even if you're left-handed"
+        },
+        {
+          "title": "Spoon and fork, not knife and fork",
+          "body": "The standard Malaysian cutlery pair is a spoon in the right hand as the eating implement and a fork in the left used only to push food onto it. Knives barely appear outside Western restaurants. At Chinese places you get chopsticks and a soup spoon, and rice bowls may be lifted toward your mouth.",
+          "severity": "good-to-know",
+          "do": "Eat from the spoon and use the fork as a pusher",
+          "dont": "Don't put the fork in your mouth or ask for a steak knife with your rice"
+        },
+        {
+          "title": "Halal is not a preference",
+          "body": "For Muslim Malaysians halal is a religious requirement, not a dietary choice. Don't bring pork or alcohol into shared spaces, don't offer a dish that has touched pork, and check that a restaurant is halal before booking for a mixed group. Non-halal establishments are clearly labelled, and so are halal-certified ones.",
+          "severity": "essential",
+          "do": "Ask 'is this place halal?' before choosing a restaurant for a mixed table",
+          "dont": "Don't offer a Muslim colleague food or drink you haven't checked"
+        },
+        {
+          "title": "Kopitiam ordering is its own language",
+          "body": "In an old-school coffee shop, kopi is coffee with condensed milk, kopi O is black with sugar, kopi C is with evaporated milk, kosong means no sugar, and peng or ais means iced. Teh tarik is 'pulled' milk tea, poured theatrically between two cups. Four words and you can order anywhere in the country.",
+          "severity": "good-to-know",
+          "do": "Try ordering 'teh tarik satu' or 'kopi O kosong' and enjoy the nod you get",
+          "dont": "Don't ask for a flat white at a kopitiam and expect anything good"
+        },
+        {
+          "title": "Someone will fight you for the bill",
+          "body": "Treating the table is normal, and the eldest person or whoever invited will usually insist on paying, sometimes theatrically. Younger urban Malaysians do split. Restaurant bills often already carry a 10% service charge plus service tax, so tipping on top is not expected and nobody will chase you for it.",
+          "severity": "good-to-know",
+          "do": "Offer to pay, lose gracefully, and reciprocate next time",
+          "dont": "Don't insist on splitting to the sen with older or senior hosts"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Malaysian hospitality is warm and slightly insistent, and the calendar is packed with festivals where the door is genuinely open. Gift-giving is where the country's three cultures diverge most sharply.",
+      "rules": [
+        {
+          "title": "Shoes off, every time",
+          "body": "Shoes come off at the door of every Malaysian home, at every mosque, at Hindu and most Chinese temples, and often at small shops, clinics and even some offices. Look for the pile of footwear outside. Wear shoes you can slip off without sitting down and socks you're happy to be seen in.",
+          "severity": "essential",
+          "do": "Slip your shoes off at any doorway with a pile of shoes outside it",
+          "dont": "Don't walk into a home or a place of worship still wearing shoes"
+        },
+        {
+          "title": "Open house means come in",
+          "body": "During Hari Raya Aidilfitri, Chinese New Year, Deepavali and Christmas, Malaysian families hold open houses and the invitation is entirely sincere, including to strangers brought by a friend. Greet the elders first, eat something, stay forty-five minutes to an hour, and thank the host on your way out.",
+          "severity": "good-to-know",
+          "do": "Accept an open house invitation, greet the eldest present, and eat",
+          "dont": "Don't treat 'come to our open house' as an empty pleasantry"
+        },
+        {
+          "title": "The gift rules change by community",
+          "body": "For Chinese hosts avoid clocks (giving one echoes attending a funeral), sharp objects and anything grouped in fours, and give money in red packets in even amounts. For Malay Muslim hosts, no alcohol, no pork products and no dog imagery; festive money goes in green packets. For Hindu hosts, skip leather.",
+          "severity": "important",
+          "do": "Default to good fruit, pastries or quality tea — safe across all communities",
+          "dont": "Don't give a clock to a Chinese host or alcohol to a Muslim one"
+        },
+        {
+          "title": "Two hands, and don't open it now",
+          "body": "Offer and receive gifts, cards, money and even change with both hands, or with your right hand while your left touches your right forearm. Gifts are usually set aside and opened later, in private — so don't be deflated when yours isn't torn open in front of you, and do the same in return.",
+          "severity": "important",
+          "do": "Pass and receive everything with two hands, or right hand touched by left",
+          "dont": "Don't unwrap a gift in front of the giver, or hand things over one-handed"
+        },
+        {
+          "title": "Jangan segan — the polite tussle",
+          "body": "'Segan' is the Malay reluctance to impose, and your host will assume you have it. Expect to be pressed with food and drink and told 'jangan segan-segan' — don't be shy. The choreography is a soft refusal, gentle insistence from them, then acceptance. Refusing flatly three times just makes everyone uncomfortable.",
+          "severity": "good-to-know",
+          "do": "Accept a small portion after the second offer, rather than refusing outright",
+          "dont": "Don't hold a firm no when a host is pressing food on you"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Malaysian communication is indirect, softly spoken and built around protecting face — everyone's. What is not said carries a lot of the meaning.",
+      "rules": [
+        {
+          "title": "Never make anyone lose face",
+          "body": "Publicly criticising someone, raising your voice, or forcing them to admit a mistake in front of colleagues is a serious social wound and will cost you the relationship, not just the moment. Deliver criticism privately and in soft terms, and give credit in public where everyone can hear it.",
+          "severity": "essential",
+          "do": "Correct people one to one, quietly, and praise them in front of others",
+          "dont": "Don't challenge or contradict anyone in front of their team or their boss"
+        },
+        {
+          "title": "'Can' does not always mean can",
+          "body": "Because a flat no is impolite, agreement is the default noise: 'can lah', 'no problem', 'we'll see'. Look for hesitation, a change of subject, a long pause, or an answer with no date attached — those are refusals. Confirm anything important in writing with a specific deadline and check back before it lands.",
+          "severity": "important",
+          "do": "Follow every verbal yes with a written summary and a firm date",
+          "dont": "Don't corner someone into saying no out loud — they won't, and you'll lose"
+        },
+        {
+          "title": "Speak Manglish, don't mock it",
+          "body": "Malaysian English is a language of its own: 'lah' softens everything, 'can or not?' asks permission, 'on the way' can mean 'still at home', 'shiok' means delicious or great. Picking up a few of these delights people. Imitating the accent, however affectionately, does not.",
+          "severity": "good-to-know",
+          "do": "Try 'can lah' and 'boleh' — you'll get a smile every time",
+          "dont": "Don't mimic Malaysian accents or correct anyone's English"
+        },
+        {
+          "title": "The calmest person wins",
+          "body": "Malaysians speak quietly and read visible anger as loss of control and loss of dignity. Whether you're disputing a bill, a fare or a contract, the person who stays smiling and soft gets the better outcome. Shouting at staff will empty a room of goodwill you can't get back.",
+          "severity": "important",
+          "do": "Keep your voice low and your smile on, even when you're right",
+          "dont": "Don't raise your voice in a shop, an office or a hotel lobby"
+        },
+        {
+          "title": "Personal questions are friendliness",
+          "body": "Expect 'are you married?', 'how old are you?', 'how much do you earn?' and 'why no children?' from people you have just met — it is warmth and placement, not interrogation. 'Sudah makan?' (have you eaten?) is a greeting, not an invitation. Deflect with a smile and a joke rather than visible offence.",
+          "severity": "good-to-know",
+          "do": "Answer lightly or joke your way past questions you'd rather not answer",
+          "dont": "Don't tell someone their question is inappropriate — it wasn't meant that way"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Malaysia is hot and humid year-round but it is not a shorts-and-vest country outside the beach. Dress standards tighten at places of worship, in government buildings, and in the conservative east coast states.",
+      "rules": [
+        {
+          "title": "Mosques lend you everything you need",
+          "body": "Masjid Negara, the Blue Mosque in Shah Alam and most mosques that welcome visitors keep free robes and headscarves at the entrance. Women cover hair, arms and legs; men cover shoulders and knees; everyone removes shoes. Non-Muslims are welcome outside prayer times, and photography inside the prayer hall during prayer is not.",
+          "severity": "essential",
+          "do": "Borrow the robe at the door and cover fully before entering",
+          "dont": "Don't enter in shorts, or photograph people mid-prayer"
+        },
+        {
+          "title": "Temples: knees covered, shoes off",
+          "body": "Batu Caves and Hindu and Chinese temples across the country require covered knees and shoulders and bare feet inside. Batu Caves rents sarongs at the base of the stairs for a few ringgit. Don't turn your back on the main altar for a photo, and don't touch statues or offerings.",
+          "severity": "important",
+          "do": "Rent the sarong at Batu Caves rather than being turned away at the steps",
+          "dont": "Don't wear shorts above the knee into any temple or shrine"
+        },
+        {
+          "title": "Batik is formalwear, shorts are not",
+          "body": "A long-sleeved batik shirt is genuine formal dress in Malaysia — acceptable at weddings, dinners and even state occasions — while shorts, singlets and flip-flops are strictly beach, gym and neighbourhood wear. Offices run smart, and air conditioning means you'll want the extra layer anyway.",
+          "severity": "good-to-know",
+          "do": "Buy a good batik shirt; it will get you into almost any event",
+          "dont": "Don't wear shorts and a singlet into a mall, an office or a restaurant"
+        },
+        {
+          "title": "The east coast is a different dress code",
+          "body": "Bikinis are unremarkable at Langkawi and Penang resorts, but Kelantan and Terengganu are considerably more conservative and village beaches on the east coast are not resort beaches. Cover shoulders and knees in those states as a default, and swim in a T-shirt and shorts off a kampung beach.",
+          "severity": "important",
+          "do": "Cover shoulders and knees throughout Kelantan and Terengganu",
+          "dont": "Don't sunbathe in swimwear on a village beach outside a resort"
+        },
+        {
+          "title": "Government offices enforce dress codes",
+          "body": "Immigration counters, police stations, courts and many government offices apply an actual posted dress code — no shorts, no sleeveless tops, no flip-flops — and staff will turn you away at the door. If you have any official errand, dress as though for a job interview and you'll save yourself a return trip.",
+          "severity": "important",
+          "do": "Wear long trousers and a collared shirt to any government office",
+          "dont": "Don't turn up at immigration or a police station in shorts and sandals"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Malaysian business is hierarchical, relationship-led and enormously polite, and it runs on a religious and regional calendar that catches outsiders out.",
+      "rules": [
+        {
+          "title": "You be punctual, allow for others",
+          "body": "Turn up on time — being late marks you as disorganised. But senior people may arrive late without apology and it is not a slight, and Klang Valley traffic genuinely destroys schedules. Build slack into the day and never visibly check your watch while waiting.",
+          "severity": "important",
+          "do": "Arrive on time and leave 45 minutes of slack for KL traffic",
+          "dont": "Don't show irritation when a senior counterpart arrives twenty minutes late"
+        },
+        {
+          "title": "Business cards with both hands",
+          "body": "Cards are exchanged at the start, offered and received with both hands, text facing the recipient. Read the card properly, note the honorific, and place it on the table in front of you for the meeting. Stuffing it into a back pocket or writing on it in front of the giver is a real offence, especially with Chinese Malaysian counterparts.",
+          "severity": "important",
+          "do": "Receive with two hands, read it, and lay it on the table in front of you",
+          "dont": "Don't pocket a card without looking at it or write notes on it in the room"
+        },
+        {
+          "title": "The senior person speaks and decides",
+          "body": "In a Malaysian meeting the most senior person leads, and juniors will not contradict them in the room even when they disagree. Direct your questions to the senior figure, don't put a junior on the spot, and expect the real decision to be made afterwards and communicated later.",
+          "severity": "important",
+          "do": "Address the senior figure and let them route questions to their team",
+          "dont": "Don't ask a junior to give an opinion that differs from their boss's"
+        },
+        {
+          "title": "Friday afternoons and moving weekends",
+          "body": "Friday between roughly 12:30 and 2:30pm is Jumaat prayers and Muslim colleagues will be out. More surprisingly, Johor, Kedah, Kelantan and Terengganu take Friday and Saturday as the weekend, so a Sunday meeting there is a working day and a Friday one is not.",
+          "severity": "important",
+          "do": "Check which state your counterpart sits in before proposing a day",
+          "dont": "Don't schedule anything Friday lunchtime, or a Friday meeting in Kelantan"
+        },
+        {
+          "title": "WhatsApp runs the working day",
+          "body": "Approvals, invoices, scheduling and negotiation all happen on WhatsApp, usually in project groups and often by voice note, including in the evening. Email is for the formal record and moves slowly. Being unresponsive on WhatsApp is read as being unresponsive full stop.",
+          "severity": "good-to-know",
+          "do": "Share a WhatsApp number and reply within the working day",
+          "dont": "Don't insist on email-only and then wonder why things stall"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Malaysia is easy to move around — apps, cards and clean transport — with a handful of very local rules about fruit, toilets and internal borders.",
+      "rules": [
+        {
+          "title": "Grab, Touch 'n Go and the pink coach",
+          "body": "Grab has effectively replaced street taxis, and a Touch 'n Go card gets you onto the LRT, MRT, monorail and through motorway tolls. Give up your seat for elderly, pregnant and disabled passengers without being asked. KTM Komuter runs women-only coaches, usually marked in pink — men shouldn't board them.",
+          "severity": "good-to-know",
+          "do": "Install Grab and buy a Touch 'n Go card in the first hour you land",
+          "dont": "Don't board a pink women-only coach if you're a man"
+        },
+        {
+          "title": "East Malaysia has its own border",
+          "body": "Flying from Kuala Lumpur to Kuching or Kota Kinabalu is a domestic flight that still goes through immigration — Sabah and Sarawak control their own entry and will stamp your passport. They are also culturally distinct: largely Christian and indigenous, with their own languages, their own alcohol traditions and a much lighter religious formality.",
+          "severity": "essential",
+          "do": "Carry your passport on any flight to Sabah or Sarawak, even from KL",
+          "dont": "Don't assume peninsula rules and customs apply across Borneo"
+        },
+        {
+          "title": "Durian is banned almost everywhere",
+          "body": "The king of fruits is prohibited on trains, in most hotels, in many malls and in a lot of taxis, and the signs are everywhere. The smell genuinely embeds itself in fabric and air conditioning for days. Eat it where you buy it, at the stall, standing up, with strangers giving you advice.",
+          "severity": "good-to-know",
+          "do": "Eat durian at the stall and wash your hands thoroughly afterwards",
+          "dont": "Don't carry durian onto the MRT or into a hotel room"
+        },
+        {
+          "title": "Toilets are wet — bring tissue and coins",
+          "body": "Malaysian toilets come with a hose beside the bowl, which is the primary cleaning method, so floors are often wet. Many public toilets charge twenty to fifty sen, and plenty supply no paper at all. Carry a packet of tissues and small change and you will never be caught out.",
+          "severity": "good-to-know",
+          "do": "Keep tissues and 20-50 sen coins in your pocket at all times",
+          "dont": "Don't assume a public toilet will have paper, or that you can pay by card"
+        },
+        {
+          "title": "Where not to point a camera",
+          "body": "Malaysia is relaxed about photography in general, but not inside mosque prayer halls during prayer, not of people praying anywhere, and not of military or police installations. In rural Sabah and Sarawak, ask before photographing Orang Asli and indigenous communities and their longhouses.",
+          "severity": "important",
+          "do": "Ask before photographing people, longhouses or anyone at prayer",
+          "dont": "Don't photograph inside a prayer hall during prayers or shoot military sites"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Malaysia's balance between its communities is held together by law as well as custom, and some conversational topics carry actual criminal risk. Others are simply deep bodily taboos.",
+      "rules": [
+        {
+          "title": "Race, religion, royalty: the three Rs",
+          "body": "Criticising Islam, questioning the special position of the Malays under Article 153, or insulting the Yang di-Pertuan Agong or a state sultan can bring charges under the Sedition Act and the Communications and Multimedia Act — and social media posts are genuinely prosecuted. This applies to what you post from Malaysia as much as what you say.",
+          "severity": "essential",
+          "do": "Ask questions and listen; treat these three subjects as read-only",
+          "dont": "Don't post anything about Islam, race policy or the monarchy from Malaysia"
+        },
+        {
+          "title": "Ramadan: eat out of sight",
+          "body": "During the fasting month, don't eat, drink or smoke in the street or in front of fasting colleagues; many restaurants close or screen their windows by day. Buka puasa at sunset is a genuine feast and non-Muslims are warmly included. Ramadan bazaars sell food all afternoon — it is bought then, to be eaten after sunset.",
+          "severity": "important",
+          "do": "Eat discreetly indoors during daylight, and accept a buka puasa invitation",
+          "dont": "Don't eat, drink or smoke on the street in daylight during Ramadan"
+        },
+        {
+          "title": "Alcohol is legal, drugs are lethal",
+          "body": "Alcohol is legal for non-Muslims, sold in supermarkets and bars and heavily taxed; Muslims can be prosecuted in Sharia courts for drinking, and Kelantan and Terengganu restrict sales sharply. Drugs are a different order of risk: Malaysia abolished the mandatory death penalty in 2023, but the death penalty remains available for trafficking above statutory quantities, and possession brings long sentences and caning.",
+          "severity": "essential",
+          "do": "Buy alcohol from licensed shops and drink it in non-Muslim venues",
+          "dont": "Don't carry, buy or accept any drugs, or any package you didn't pack"
+        },
+        {
+          "title": "Same-sex acts are criminalised",
+          "body": "Sections 377A and 377B of the Penal Code criminalise same-sex acts with penalties up to twenty years and caning, and Sharia law adds further offences for Muslims. There is no legal recognition of same-sex relationships. LGBTQ+ travellers do visit and there are quiet social scenes, but dating apps have been used in raids and public affection is not safe.",
+          "severity": "essential",
+          "do": "Travel informed; LGBTQ+ visitors should be discreet in public and online",
+          "dont": "Don't assume KL's cosmopolitan surface means legal protection"
+        },
+        {
+          "title": "The head and the feet",
+          "body": "The head is the most respected part of the body — never pat an adult's head, and don't ruffle a child's hair either. The feet are the least respected: don't point your soles at anyone or at a religious image, don't step over a person sitting on the floor, and don't move things with your foot.",
+          "severity": "important",
+          "do": "Tuck your feet under you when sitting on the floor",
+          "dont": "Don't touch anyone's head or point your soles at a person or a shrine"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You offer your hand to a Malay Muslim woman at a KL business meeting and she doesn't take it. What do you do?",
+      "options": [
+        "Insist gently — she's just being shy",
+        "Withdraw your hand, place it on your chest and nod with a smile",
+        "Apologise at length for the mistake",
+        "Offer a fist bump instead"
+      ],
+      "answer": 1,
+      "explain": "Many Muslim Malaysians don't touch the opposite sex. Hand on heart with a nod is a complete, correct greeting, not a consolation prize.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "A new colleague's card reads 'Lim Wei Ming'. How should you address him?",
+      "options": [
+        "Mr Ming",
+        "Wei",
+        "Mr Lim — Chinese Malaysian names put the family name first",
+        "Encik Wei Ming"
+      ],
+      "answer": 2,
+      "explain": "Chinese naming order is family name first. Encik is the Malay honorific and is used with Malay given names, not Chinese ones.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "Banana leaf rice arrives and there's no cutlery on the table. Now what?",
+      "options": [
+        "Eat with the fingertips of your right hand",
+        "Ask for chopsticks — they're standard with rice",
+        "Use both hands to scoop it up",
+        "Wait; cutlery always turns up eventually"
+      ],
+      "answer": 0,
+      "explain": "Banana leaf is hand food, and always the right hand. There's a sink by the door for exactly this reason.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "At a kopitiam you want black coffee with no sugar. What do you order?",
+      "options": [
+        "Kopi C",
+        "Teh tarik kosong",
+        "Kopi peng",
+        "Kopi O kosong"
+      ],
+      "answer": 3,
+      "explain": "'O' means black, 'kosong' means no sugar. Kopi C has evaporated milk, teh is tea, and peng means iced.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You're invited to a Chinese Malaysian colleague's home. Which gift should you leave in the shop?",
+      "options": [
+        "A box of good mandarin oranges",
+        "A tin of biscuits",
+        "A handsome wall clock",
+        "A basket of fruit"
+      ],
+      "answer": 2,
+      "explain": "Giving a clock in Chinese sounds like attending a funeral, making it one of the unluckiest gifts you can hand over.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "It's Hari Raya and a Malay colleague says 'come to our open house'. What does that mean?",
+      "options": [
+        "A polite phrase; you shouldn't actually turn up",
+        "A genuine invitation — drop in, greet the elders, eat, stay a while",
+        "You'll need a formal invitation card first",
+        "It's a ticketed public event"
+      ],
+      "answer": 1,
+      "explain": "Open houses are exactly that, and turning up with a friend is normal. Greet the eldest person first and stay about an hour.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "A supplier says 'can, no problem' but keeps changing the subject and won't commit to a date. What's happening?",
+      "options": [
+        "He's avoiding a direct no — press gently and confirm in writing",
+        "He's already started and doesn't want the credit",
+        "He's angling for a higher price",
+        "He didn't understand the question"
+      ],
+      "answer": 0,
+      "explain": "A flat no would cost both of you face, so refusal arrives as agreement without a date. Follow up in writing with a specific deadline.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "Someone you've just met asks 'Sudah makan?' — have you eaten? What is it?",
+      "options": [
+        "An invitation to lunch you should accept",
+        "A comment on how you look",
+        "A greeting, roughly 'how are you' — answer and move on",
+        "A polite way of saying they're hungry"
+      ],
+      "answer": 2,
+      "explain": "In a country this food-obsessed, asking whether you've eaten is simply how people say hello.",
+      "difficulty": 1,
+      "category": "communication"
+    },
+    {
+      "q": "You've turned up at Masjid Negara in shorts. What happens?",
+      "options": [
+        "You're turned away and have to come back tomorrow",
+        "Shorts are fine as long as you take your shoes off",
+        "You can see the courtyard but not the grounds",
+        "Free robes and headscarves are lent at the entrance"
+      ],
+      "answer": 3,
+      "explain": "Malaysia's visitor-friendly mosques keep robes and scarves at the door. Cover up, take your shoes off, and visit outside prayer times.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You're spending a week on a village beach in Terengganu, not at a resort. How do you dress in the kampung?",
+      "options": [
+        "Swimwear is fine — it's the coast",
+        "Cover shoulders and knees away from the water",
+        "Anything goes; Malaysia has no dress expectations",
+        "Women are legally required to wear a headscarf"
+      ],
+      "answer": 1,
+      "explain": "Kelantan and Terengganu are markedly more conservative than Langkawi or Penang, and a village beach is not a resort beach.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You're proposing a Friday meeting with a KL client. Which slot should you avoid?",
+      "options": [
+        "9:00-10:00am",
+        "11:00am-12:00pm",
+        "12:30-2:30pm",
+        "4:00-5:00pm"
+      ],
+      "answer": 2,
+      "explain": "Friday midday is Jumaat prayers. And in Johor, Kedah, Kelantan and Terengganu, Friday isn't a working day at all.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "An email introduces your counterpart as 'Datuk Seri Ahmad'. In your reply you should…",
+      "options": [
+        "Use 'Datuk Seri' every time you address or refer to him",
+        "Drop the title after the first exchange",
+        "Switch to 'Mr Ahmad' to keep things equal and informal",
+        "Call him 'Ahmad', since Malay names have no surname"
+      ],
+      "answer": 0,
+      "explain": "Malaysian honorifics are conferred state honours and are used every single time, in speech and in writing. Dropping one is a real gaffe.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "You're flying from Kuala Lumpur to Kuching in Sarawak. What do you need?",
+      "options": [
+        "Nothing extra; it's a domestic hop",
+        "Your passport — Sarawak runs its own immigration control",
+        "A visa arranged in advance",
+        "A permit from the tourism board"
+      ],
+      "answer": 1,
+      "explain": "Sabah and Sarawak control their own entry and will stamp you in, even on a flight from within Malaysia.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You've bought a durian and want to take it back to your hotel on the MRT. What's the problem?",
+      "options": [
+        "No fruit is allowed on Malaysian trains",
+        "It has to be double-bagged and sealed",
+        "There's a surcharge for bulky items",
+        "Durian is banned on trains and in most hotels"
+      ],
+      "answer": 3,
+      "explain": "The smell clings to fabric and air conditioning for days, which is why the no-durian signs are everywhere. Eat it at the stall.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "You're frustrated with a government department and want to vent on Facebook about the state sultan. What's the risk?",
+      "options": [
+        "None; Malaysia has strong free-speech protections",
+        "A civil defamation claim at worst",
+        "Sedition and Communications Act charges — such posts are genuinely prosecuted",
+        "Your account gets blocked locally and nothing more"
+      ],
+      "answer": 2,
+      "explain": "Race, religion and royalty are the three subjects Malaysian law actively polices, and social media posts have led to arrests.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "It's Ramadan, you're in Kota Bharu, and it's 2pm and you're starving. What do you do?",
+      "options": [
+        "Eat discreetly indoors or back at your hotel",
+        "Eat wherever you like; fasting is a personal matter",
+        "Fast along with everyone until sunset",
+        "Buy from the Ramadan bazaar and eat it there on the spot"
+      ],
+      "answer": 0,
+      "explain": "Eating in the street in daylight during Ramadan is genuinely offensive in conservative states. Bazaar food is bought early to eat after sunset.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Selamat pagi",
+      "roman": "Selamat pagi",
+      "english": "Good morning (hello)",
+      "context": "Swap in petang for afternoon and malam for evening"
+    },
+    {
+      "native": "Apa khabar?",
+      "roman": "Apa khabar?",
+      "english": "How are you?",
+      "context": "The standard follow-up; answer 'Khabar baik' — I'm well"
+    },
+    {
+      "native": "Terima kasih",
+      "roman": "Terima kasih",
+      "english": "Thank you",
+      "context": "The reply is 'Sama-sama'; add a hand to the heart for warmth"
+    },
+    {
+      "native": "Tolong",
+      "roman": "Tolong",
+      "english": "Please / help me",
+      "context": "Put it in front of a request: 'tolong' plus what you need"
+    },
+    {
+      "native": "Maaf",
+      "roman": "Maaf",
+      "english": "Sorry / excuse me",
+      "context": "For apologies and for squeezing past people in a crowd"
+    },
+    {
+      "native": "Selamat jalan",
+      "roman": "Selamat jalan",
+      "english": "Goodbye (safe journey)",
+      "context": "Said to the person leaving; they say 'selamat tinggal' back"
+    },
+    {
+      "native": "Berapa harga?",
+      "roman": "Berapa harga?",
+      "english": "How much is it?",
+      "context": "Essential at markets and hawker stalls where nothing is priced"
+    },
+    {
+      "native": "Sedap!",
+      "roman": "Sedap!",
+      "english": "Delicious!",
+      "context": "The single best compliment you can pay anyone here"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Right hand for eating, giving and receiving — the left is for the bathroom",
+    "Shoes off at homes, mosques and temples; look for the pile at the door",
+    "Carry tissues and 20-50 sen coins — public toilets have neither",
+    "Never point with your index finger; use your right thumb instead",
+    "Ask 'is it halal?' before picking a restaurant for a mixed group",
+    "Install Grab and buy a Touch 'n Go card the hour you land",
+    "Keep Datuk, Tan Sri and Puan Sri in your emails — titles are not optional",
+    "Avoid Friday 12:30-2:30 meetings; Kelantan's weekend is Friday-Saturday"
+  ],
+  "taboos": [
+    {
+      "title": "Touching anyone's head, including a child's",
+      "why": "The head is the most respected part of the body across Malay, Chinese and Indian tradition, and patting it is a genuine violation, not a fond gesture."
+    },
+    {
+      "title": "Pointing your soles at a person or a shrine",
+      "why": "Feet are the lowest and least clean part of the body, so a sole aimed at someone — or at a religious image — is a pointed insult."
+    },
+    {
+      "title": "Insulting Islam, the Agong or a sultan online",
+      "why": "The Sedition Act and Communications and Multimedia Act are actively used against social media posts, including those of visitors."
+    },
+    {
+      "title": "Bringing pork or alcohol into a Muslim home",
+      "why": "Halal is a religious obligation, not a preference, and bringing either into the house puts your host in an impossible position."
+    },
+    {
+      "title": "Public affection between same-sex partners",
+      "why": "Public indecency and khalwat rules exist, same-sex acts are criminalised, and even opposite-sex couples keep contact minimal in public."
+    },
+    {
+      "title": "Clocks, and anything in fours, for Chinese hosts",
+      "why": "Giving a clock echoes the phrase for attending a funeral, and the word for four sounds like the word for death."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Pointing with your index finger",
+      "meaning": "Rude at a person or an object. Point with your right thumb, other fingers folded under.",
+      "warning": true
+    },
+    {
+      "gesture": "Beckoning with a raised index finger",
+      "meaning": "Used for animals. Beckon with the whole hand, palm down, fingers waving toward you.",
+      "warning": true
+    },
+    {
+      "gesture": "Hands on hips (bercekak pinggang)",
+      "meaning": "Reads as anger, defiance or arrogance in Malay culture — avoid it while talking to anyone.",
+      "warning": true
+    },
+    {
+      "gesture": "Right hand to the heart after greeting",
+      "meaning": "The salam sign-off, and the correct greeting when a handshake isn't appropriate.",
+      "warning": false
+    },
+    {
+      "gesture": "Slight bow with lowered right hand when passing",
+      "meaning": "The polite way to cross in front of seated people; say 'tumpang lalu' as you go.",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Malaysia rotates its king: nine hereditary Malay rulers take five-year turns as Yang di-Pertuan Agong, an elective monarchy found nowhere else.",
+    "In 1982 Peninsular Malaysia pushed its clocks forward thirty minutes so the whole country, Borneo included, could share one time zone.",
+    "Taman Negara is one of the oldest rainforests on the planet, growing more or less undisturbed for something like 130 million years.",
+    "Teh tarik is 'pulled' between two cups from arm's length to aerate it, and there are national championships for doing it well.",
+    "Kuala Lumpur means 'muddy confluence' — an unromantic but accurate description of what the tin prospectors found there in the 1850s.",
+    "The rafflesia, which grows in Malaysian rainforest, is the largest single flower on earth and smells convincingly of rotting meat."
+  ],
+  "tipping": {
+    "summary": "Not expected — most restaurant bills already carry a 10% service charge plus service tax",
+    "restaurant": "Nothing needed; round up if no service charge",
+    "taxi": "Round up to the nearest ringgit on Grab or metered fares",
+    "hotel": "RM5-10 a bag for porters; nothing else is expected",
+    "cafeBar": "Coins in the jar if there is one; otherwise nothing"
+  },
+  "bestPhrase": "Terima kasih (thank you) — say it with your right hand touching your heart"
+}

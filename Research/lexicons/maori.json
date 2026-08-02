@@ -1,0 +1,70 @@
+{
+  "code": "maori",
+  "language": "Māori",
+  "pronunciationTips": [
+    "Every vowel is short and pure unless it carries a macron, which simply holds it longer. A is always ah, e is eh, i is ee.",
+    "wh is an f sound. Whā is fah and wharepaku is fah-reh-PAH-koo.",
+    "ng is the sound in singer, and it can start a word. Ngā mihi opens with it, never nug.",
+    "r is a light flap, close to the d in the American ladder. Stress normally falls on the first syllable."
+  ],
+  "note": "Māori is an official language of Aotearoa New Zealand and these greetings are used daily, but almost all conversation happens in English.",
+  "words": [
+    { "native": "Kia ora", "roman": "kee-ah OR-ah", "english": "hello", "category": "greetings" },
+    { "native": "Haere rā", "roman": "HIGH-reh RAH", "english": "goodbye", "category": "greetings" },
+    { "native": "Tēnā koa", "roman": "TEH-nah KAW-ah", "english": "please", "category": "greetings" },
+    { "native": "Ngā mihi", "roman": "NGAH MEE-hee", "english": "thank you", "category": "greetings" },
+    { "native": "Aroha mai", "roman": "ah-RAW-hah MY", "english": "sorry, excuse me", "category": "greetings" },
+    { "native": "Āe", "roman": "AH-eh", "english": "yes", "category": "greetings" },
+    { "native": "Kāo", "roman": "KAH-aw", "english": "no", "category": "greetings" },
+
+    { "native": "wai", "roman": "why", "english": "water", "category": "survival" },
+    { "native": "kai", "roman": "kigh", "english": "food", "category": "survival" },
+    { "native": "wharepaku", "roman": "fah-reh-PAH-koo", "english": "toilet", "category": "survival" },
+    { "native": "āwhina", "roman": "AH-fee-nah", "english": "help", "category": "survival" },
+    { "native": "Kāore au i te mārama", "roman": "KAH-aw-reh oh ee teh MAH-rah-mah", "english": "I don't understand", "category": "survival" },
+    { "native": "Kei te kōrero Pākehā koe?", "roman": "kay teh KAW-reh-raw PAH-keh-hah KAW-eh", "english": "do you speak English?", "category": "survival" },
+    { "native": "E hia te utu?", "roman": "eh HEE-ah teh OO-too", "english": "how much is it?", "category": "survival" },
+    { "native": "Kei hea", "roman": "kay HEH-ah", "english": "where is", "category": "survival" },
+
+    { "native": "tahi", "roman": "TAH-hee", "english": "one", "category": "numbers" },
+    { "native": "rua", "roman": "ROO-ah", "english": "two", "category": "numbers" },
+    { "native": "toru", "roman": "TAW-roo", "english": "three", "category": "numbers" },
+    { "native": "whā", "roman": "FAH", "english": "four", "category": "numbers" },
+    { "native": "rima", "roman": "REE-mah", "english": "five", "category": "numbers" },
+    { "native": "ono", "roman": "AW-naw", "english": "six", "category": "numbers" },
+    { "native": "whitu", "roman": "FEE-too", "english": "seven", "category": "numbers" },
+    { "native": "waru", "roman": "WAH-roo", "english": "eight", "category": "numbers" },
+    { "native": "iwa", "roman": "EE-wah", "english": "nine", "category": "numbers" },
+    { "native": "tekau", "roman": "TEH-koh", "english": "ten", "category": "numbers" },
+
+    { "native": "mauī", "roman": "MAH-oo-ee", "english": "left", "category": "directions" },
+    { "native": "matau", "roman": "MAH-toh", "english": "right", "category": "directions" },
+    { "native": "tika tonu", "roman": "TEE-kah TAW-noo", "english": "straight on", "category": "directions" },
+    { "native": "konei", "roman": "KAW-nay", "english": "here", "category": "directions" },
+    { "native": "teihana", "roman": "tay-HAH-nah", "english": "station", "category": "directions" },
+    { "native": "taunga rererangi", "roman": "TOH-ngah reh-reh-RAH-ngee", "english": "airport", "category": "directions" },
+
+    { "native": "rārangi kai", "roman": "RAH-rah-ngee KIGH", "english": "menu", "category": "food" },
+    { "native": "kaimanga", "roman": "kigh-MAH-ngah", "english": "vegetarian", "category": "food" },
+    { "native": "kāore he mīti", "roman": "KAH-aw-reh heh MEE-tee", "english": "no meat", "category": "food" },
+    { "native": "reka", "roman": "REH-kah", "english": "delicious", "category": "food" },
+    { "native": "kawhe", "roman": "KAH-feh", "english": "coffee", "category": "food" },
+    { "native": "tī", "roman": "TEE", "english": "tea", "category": "food" },
+    { "native": "huawhenua", "roman": "hoo-ah-FEH-noo-ah", "english": "vegetables", "category": "food" },
+
+    { "native": "moni", "roman": "MAW-nee", "english": "money", "category": "shopping" },
+    { "native": "kāri", "roman": "KAH-ree", "english": "card", "category": "shopping" },
+    { "native": "utu", "roman": "OO-too", "english": "price, cost", "category": "shopping" },
+    { "native": "toa", "roman": "TAW-ah", "english": "shop", "category": "shopping" },
+    { "native": "hoko", "roman": "HAW-kaw", "english": "to buy", "category": "shopping" },
+
+    { "native": "i tēnei rā", "roman": "ee TEH-nay RAH", "english": "today", "category": "time" },
+    { "native": "āpōpō", "roman": "AH-paw-paw", "english": "tomorrow", "category": "time" },
+    { "native": "ināianei", "roman": "ee-NAH-ee-ah-nay", "english": "now", "category": "time" },
+    { "native": "He aha te tāima?", "roman": "heh AH-hah teh TIGH-mah", "english": "what time is it?", "category": "time" },
+
+    { "native": "pirihimana", "roman": "pee-ree-hee-MAH-nah", "english": "police", "category": "emergency" },
+    { "native": "tākuta", "roman": "TAH-koo-tah", "english": "doctor", "category": "emergency" },
+    { "native": "Kua ngaro au", "roman": "koo-ah NGAH-raw oh", "english": "I'm lost", "category": "emergency" }
+  ]
+}

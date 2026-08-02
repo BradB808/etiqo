@@ -1,0 +1,464 @@
+{
+  "id": "np",
+  "tagline": "Palms together, right hand only, always clockwise",
+  "overview": "Nepal is Hindu-majority with Buddhism woven through it so thoroughly that the same courtyard often serves both, and beneath the daily warmth runs an old logic of ritual purity that quietly governs hands, feet, food and thresholds. Age and relationship set the tone of every exchange — you address people as elder brother, elder sister or 'hajur' long before you use their name — and 'no' almost never arrives as the word no. Kathmandu is cosmopolitan and forgiving; a village in Mustang, Solukhumbu or the Terai is not, and the gap between them is the single most useful thing to keep in mind.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 2,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "नमस्ते",
+    "roman": "Namaste",
+    "english": "Hello",
+    "note": "Palms pressed together at chest height with a small bow of the head — no handshake needed, and don't offer your hand to a woman unless she offers hers first."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Namaste with your palms together works on absolutely everyone, from a shopkeeper to a minister, and it neatly sidesteps the question of whether to touch. What takes longer to learn is that Nepali politeness is built on relationship words — you rarely address someone by name alone.",
+      "rules": [
+        {
+          "title": "Namaste beats a handshake",
+          "body": "Bring your palms together at your chest, bow your head slightly, and say namaste; for an elder or someone senior, use namaskar and hold the bow a beat longer. Men shake hands with each other in cities and offices, but many Nepali women will not shake a man's hand, so let them lead.",
+          "severity": "important",
+          "do": "Put your palms together and say namaste before you say anything else",
+          "dont": "Don't stick your hand out to a Nepali woman — wait to see if she offers hers"
+        },
+        {
+          "title": "Call people brother, sister, or hajur",
+          "body": "Nepalis address each other by relationship, not name: dai and didi for a slightly older man and woman, bhai and bahini for younger, buwa and aama for the age of a parent. Add 'ji' to a name for respect, and use 'hajur' — an all-purpose polite 'yes / pardon / sir' — when you didn't catch something.",
+          "severity": "important",
+          "do": "Use 'dai' or 'didi' for anyone a bit older than you, and add 'ji' to names",
+          "dont": "Don't use an elder's bare first name; it lands as blunt at best"
+        },
+        {
+          "title": "The head wobble means yes",
+          "body": "A smooth side-to-side tilt of the head is agreement, acknowledgement or 'fine' — not the doubt or refusal a Western visitor reads into it. A sharp single upward jerk of the chin, by contrast, is closer to 'what do you want?' Watch a shopkeeper for five minutes and you'll have it.",
+          "severity": "good-to-know",
+          "do": "Read the sideways head tilt as yes and carry on",
+          "dont": "Don't repeat your question because the wobble looked like hesitation"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Dal bhat — rice, lentils, curried vegetables and pickle — arrives twice a day, usually mid-morning and again in the evening, with khaja (snacks and tea) filling the long gap. Underneath it sits jutho, the idea that food touched by someone's mouth becomes ritually polluted, which explains half the table manners here.",
+      "rules": [
+        {
+          "title": "Jutho: don't share off your plate",
+          "body": "Once food or a utensil has touched your lips it is jutho and nobody else will eat it — so don't offer a friend a bite of your momo, don't taste from the serving spoon, and don't put your used spoon back in a shared dish. Drink from a shared water bottle by pouring into your mouth without your lips touching the rim; the trick is worth practising.",
+          "severity": "essential",
+          "do": "Serve onto your own plate first, and pour water into your mouth from above",
+          "dont": "Don't offer someone food you've bitten or drink from a bottle lip-to-lip"
+        },
+        {
+          "title": "Right hand to the plate",
+          "body": "Nepalis eat dal bhat with the fingers of the right hand, mixing rice and lentils into a rough ball. The left hand is for the bathroom and stays off the food, off the serving dishes and off other people's plates — use it only to hold your own glass. Cutlery is easy to get and nobody minds, but eat with one hand either way.",
+          "severity": "essential",
+          "do": "Eat and pass dishes with your right hand only",
+          "dont": "Don't touch shared food, serving spoons or someone's plate with your left hand"
+        },
+        {
+          "title": "Beef is off the menu — and illegal",
+          "body": "The cow is sacred in Nepal and slaughtering one is a criminal offence carrying real jail time, so 'beef' on a Kathmandu menu means buffalo, known as buff. Cows also wander through traffic with total impunity; drive around them, and never shove one out of your way.",
+          "severity": "essential",
+          "do": "Order buff, chicken or goat, and give any cow in the road right of way",
+          "dont": "Don't ask a restaurant to source real beef, and don't hit or push a cow"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Atithi devo bhava — the guest is a god — is quoted often and meant sincerely, and in practice it means you will be fed considerably more than you want. The catch is that a traditional Hindu home has zones of ritual purity, and one of them is the kitchen.",
+      "rules": [
+        {
+          "title": "Shoes off, and stay out of the kitchen",
+          "body": "Leave your shoes at the door with everyone else's. In more traditional Hindu households the kitchen and the puja (prayer) room are kept ritually pure and outsiders don't enter them, so wait to be invited rather than wandering in to help wash up — the offer is kind, the intrusion is not.",
+          "severity": "important",
+          "do": "Take your shoes off at the door and stay where you're seated",
+          "dont": "Don't walk into the kitchen or prayer room of a traditional home uninvited"
+        },
+        {
+          "title": "You'll be refilled until you refuse three times",
+          "body": "Your host will keep serving — 'khanus, khanus' — and a single polite no is heard as modesty rather than an answer. Cover your plate with your hand and refuse warmly a few times when you've genuinely had enough, and leave a small amount rather than scraping the plate clean, which reads as still hungry.",
+          "severity": "important",
+          "do": "Refuse with your hand over the plate, and mean it more than once",
+          "dont": "Don't finish every grain and expect the serving to stop"
+        },
+        {
+          "title": "Give with two hands, skip the leather",
+          "body": "Hand over a gift with both hands, or with the right hand while your left touches your right forearm. Sweets, fruit, good tea and something for the children all land well; avoid leather goods in Hindu households, and don't expect the parcel to be opened in front of you — it will be set aside politely.",
+          "severity": "good-to-know",
+          "do": "Offer gifts with both hands and bring sweets or fruit for the household",
+          "dont": "Don't give leather items, and don't press your host to open the gift"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Nepalis are enormously friendly and almost never flatly negative, which is a lovely quality to be around and a difficult one to plan a trip by. Anger is the real taboo: whoever raises their voice first has lost the exchange.",
+      "rules": [
+        {
+          "title": "Nobody will say no to your face",
+          "body": "A request that can't be met comes back as 'maybe', 'possible', 'tomorrow', or a very long pause — and the shrug 'ke garne' ('what to do') covers everything from a landslide to a lost booking. Ask open questions such as 'how long will it take?' rather than yes/no ones, and confirm anything important twice.",
+          "severity": "important",
+          "do": "Ask 'how' and 'when' questions so the answer can't be a face-saving yes",
+          "dont": "Don't take an enthusiastic 'yes, sir' as a commitment without checking"
+        },
+        {
+          "title": "Losing your temper loses the argument",
+          "body": "Shouting at a guesthouse owner, a bus conductor or an official is deeply embarrassing for everyone watching and produces polite, total obstruction. Smile, stay quiet, repeat your request calmly, and let someone local negotiate on your behalf if it matters.",
+          "severity": "important",
+          "do": "Keep smiling and keep asking calmly, however long it takes",
+          "dont": "Don't raise your voice in public — it ends your chances, not the queue"
+        },
+        {
+          "title": "Politics is open season; caste is not",
+          "body": "Nepalis discuss the abolished monarchy, the Maoist conflict and the constant change of governments with fluency and dark humour, so ask away and listen. Caste is different: discrimination was criminalised in 2011 but persists, particularly in rural areas, and quizzing someone about their caste or surname's ranking is intrusive.",
+          "severity": "good-to-know",
+          "do": "Ask about politics with genuine curiosity and let people vent",
+          "dont": "Don't ask someone their caste, or guess it out loud from their surname"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Nepal is more conservative about clothing than Thamel's trekking shops suggest, and the further you get from Kathmandu the truer that becomes. Temples add their own layer of rules, and some of them are about what you take off rather than what you put on.",
+      "rules": [
+        {
+          "title": "Shoulders and knees, especially outside the city",
+          "body": "Kathmandu and Pokhara tolerate almost anything on tourists, but in villages and small towns short shorts and vest tops on women read roughly the way underwear would. Loose trousers or a long skirt with a t-shirt is comfortable, cool and unremarkable; a locally bought kurta surwal is even better.",
+          "severity": "important",
+          "do": "Pack loose trousers or a long skirt and keep your shoulders covered in villages",
+          "dont": "Don't wear short shorts or a strappy top outside tourist districts"
+        },
+        {
+          "title": "Temples: shoes off, leather off, some doors shut",
+          "body": "Shoes come off before you enter a temple, and at Pashupatinath leather belts, wallets and bags must be left outside too. Non-Hindus cannot enter Pashupatinath's main temple courtyard at all — you view it from across the river — and that restriction is enforced rather than notional.",
+          "severity": "essential",
+          "do": "Leave shoes and anything leather outside, and check whether you may enter",
+          "dont": "Don't try to talk your way into a sanctum that's closed to non-Hindus"
+        },
+        {
+          "title": "White is mourning, red is celebration",
+          "body": "At a Nepali wedding the bride wears red and guests wear bright colours; turning up head-to-toe in black or white is a genuine misstep, because plain white is what mourners wear — a son may wear white for a full year after a parent's death. If you're invited to something, ask what to wear and buy it locally.",
+          "severity": "good-to-know",
+          "do": "Wear colour to weddings and festivals; ask your host what's appropriate",
+          "dont": "Don't wear all-white or all-black to a Nepali celebration"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Nepal's working week is one of the world's oddities, and so is its clock. Beyond that, business runs on hierarchy and relationships: decisions travel upward, and the person who says yes in the room is rarely the person who decides.",
+      "rules": [
+        {
+          "title": "The weekend is Saturday, and that's it",
+          "body": "Offices, banks and government run Sunday to Friday, with Saturday the single weekly holiday and Friday often a short day. Plan around it — arriving on a Saturday expecting to get administrative things done wastes a day, and Nepal also takes a very large number of public holidays, particularly around Dashain and Tihar in autumn.",
+          "severity": "important",
+          "do": "Schedule business Sunday to Thursday and check the festival calendar",
+          "dont": "Don't assume Saturday is a working day or that Sunday is a quiet one"
+        },
+        {
+          "title": "Nepali time runs late — yours shouldn't",
+          "body": "Meetings start fifteen to thirty minutes after the stated time and nobody apologises, but a foreign visitor arriving late is still noticed. Nepal also keeps its own time zone, 45 minutes offset from India and 5 hours 45 minutes ahead of UTC, so check twice before booking anything international.",
+          "severity": "important",
+          "do": "Turn up on time, bring something to read, and double-check UTC+5:45",
+          "dont": "Don't show visible irritation when the meeting starts half an hour late"
+        },
+        {
+          "title": "Talk to the top of the room",
+          "body": "Address the most senior person present, use 'sir' or 'madam' freely, and hand over your card with your right hand or both. Juniors will not contradict a boss in front of you, so a room full of agreement may mean nothing until the decision-maker has been consulted separately.",
+          "severity": "important",
+          "do": "Identify the senior decision-maker early and put your case to them",
+          "dont": "Don't read junior staff nodding along as the company agreeing"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Nepal's public spaces are shared with shrines: a stupa on a roundabout, prayer wheels along a lane, a lingam beside a bus stop. There are directional rules for moving past them, permit rules for walking into the mountains, and a hard line about where the camera goes.",
+      "rules": [
+        {
+          "title": "Clockwise round every stupa and mani wall",
+          "body": "Circle Boudhanath, Swayambhunath, chortens and mani walls clockwise, keeping them on your right, and spin prayer wheels clockwise with your right hand. On trekking trails, that means passing a mani wall on its left side going up and its other side coming down — locals will steer you if you drift.",
+          "severity": "important",
+          "do": "Keep every stupa, chorten and mani wall on your right as you pass",
+          "dont": "Don't cut anticlockwise round a stupa or spin the wheels backwards"
+        },
+        {
+          "title": "Trekking needs permits, and often a guide",
+          "body": "Every trek requires national park or conservation area entry permits plus a TIMS card, arranged in Kathmandu or Pokhara, and since 2023 the tourism board has required foreign trekkers in most parks to go with a licensed guide. Restricted areas such as Upper Mustang, Manaslu and Kanchenjunga have always demanded an agency, a guide and a minimum of two trekkers.",
+          "severity": "essential",
+          "do": "Buy permits and a TIMS card before you leave Kathmandu or Pokhara",
+          "dont": "Don't set off solo into a restricted area — checkpoints will turn you back"
+        },
+        {
+          "title": "Ask before you shoot, and stop at the ghats",
+          "body": "Most people are relaxed about photographs if you ask, but some — particularly older women and sadhus, who may then want payment — are not. Cremations at Pashupatinath's Arya Ghat happen in the open: view them from the far bank if at all, never photograph the mourning family or the pyre close up, and don't photograph the Kumari at her window in Durbar Square.",
+          "severity": "important",
+          "do": "Ask first, and keep the camera down entirely at cremation ghats",
+          "dont": "Don't photograph grieving families, the pyres, or the living goddess"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "The practical religion of Nepal is a set of rules about the body: the head is the highest and purest part, the feet are the lowest and most polluting, and the left hand belongs to the bathroom. Almost every taboo here is an application of that one idea.",
+      "rules": [
+        {
+          "title": "Feet are the problem end",
+          "body": "Never point your soles at a person, a shrine, an altar or food; tuck your legs under you when sitting on the floor. Don't step over someone lying down, over their legs, or over a plate of food — walk around. If you do touch someone with your foot, apologise instantly by touching them lightly with your hand and then your own forehead.",
+          "severity": "essential",
+          "do": "Sit with your feet tucked away and walk around people, never over them",
+          "dont": "Don't point your soles at a shrine, an elder or a plate of food"
+        },
+        {
+          "title": "Don't touch heads, idols or offerings",
+          "body": "The head is sacred, so patting a Nepali child's head is not the affectionate gesture it is elsewhere. Don't touch statues, bells, lingams or the flowers, rice and vermilion left as offerings — they have been given to a deity, not left lying around — and don't take photographs inside a sanctum without asking.",
+          "severity": "important",
+          "do": "Keep your hands off shrines and offerings, and admire them from a step back",
+          "dont": "Don't pat children on the head or handle temple statues for a photo"
+        },
+        {
+          "title": "Cannabis is illegal despite the whispers",
+          "body": "Nepal legalised nothing when it criminalised cannabis in the 1970s under international pressure, and it remains an offence to buy, carry or smoke it — the quiet offers around Thamel are a police problem, not a local custom. The sadhus openly smoking at Pashupatinath during Shivaratri are a once-a-year religious exception; you are not covered by it.",
+          "severity": "essential",
+          "do": "Turn down the street offers in Thamel and Pokhara, politely and firmly",
+          "dont": "Don't assume visibility means legality — arrests and shakedowns are real"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You're introduced to a Nepali woman roughly ten years older than you. What do you do?",
+      "options": [
+        "Offer your hand and a firm handshake",
+        "Palms together, say namaste, and call her 'didi'",
+        "A light hug, since Nepalis are warm and physical",
+        "Wait for her to speak first, then use her surname"
+      ],
+      "answer": 1,
+      "explain": "Namaste sidesteps the touching question entirely, and 'didi' — elder sister — is the correct, warm form of address for a woman a bit older than you.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "Your Nepali friend's water bottle is the only one left on the bus. How do you drink from it?",
+      "options": [
+        "Wipe the rim first, then drink normally",
+        "Ask them to pour it into your cupped hands",
+        "Drink normally — sharing bottles is friendly here",
+        "Pour it into your mouth without your lips touching the bottle"
+      ],
+      "answer": 3,
+      "explain": "Anything your lips touch becomes jutho — ritually polluted — and no one else will use it. Pouring from above keeps the bottle usable for everyone.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "A Kathmandu menu offers 'buff momo'. Why not beef?",
+      "options": [
+        "Cow slaughter is a criminal offence in Nepal, so buffalo is used",
+        "Beef is available but too expensive for everyday menus",
+        "Buffalo is simply the traditional filling for momos",
+        "Imported beef is banned for veterinary reasons"
+      ],
+      "answer": 0,
+      "explain": "The cow is sacred and killing one carries real jail time in Nepal. Water buffalo — 'buff' — is the everyday substitute, and cows wander the roads untouched.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You're sitting cross-legged on the floor of a Nepali home and your leg goes numb. Best fix?",
+      "options": [
+        "Stretch your legs out towards the wall, away from people",
+        "Stand up and step over the person beside you to walk it off",
+        "Shift onto one hip with your feet tucked behind you",
+        "Stretch out and apologise for the numbness"
+      ],
+      "answer": 2,
+      "explain": "Soles must not point at people, shrines or food, and stepping over someone is a serious lapse. Tucking your feet behind you solves both problems at once.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "You arrive at Pashupatinath as a non-Hindu visitor. What can you expect?",
+      "options": [
+        "Full access as long as your shoulders and knees are covered",
+        "No entry to the main temple courtyard, and leather left outside",
+        "Entry only during the morning aarti with a guide",
+        "Entry on payment of an additional sanctum fee"
+      ],
+      "answer": 1,
+      "explain": "Pashupatinath's main temple courtyard is closed to non-Hindus and the rule is enforced. Leather belts, wallets and bags must also be left outside the complex.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You reach the great stupa at Boudhanath. Which way do you walk around it?",
+      "options": [
+        "Clockwise, keeping the stupa on your right",
+        "Anticlockwise, keeping it on your left",
+        "Either way — the rule applies only to monks",
+        "Straight across the plinth to the shrine on the far side"
+      ],
+      "answer": 0,
+      "explain": "Stupas, chortens, mani walls and prayer wheels are all circled clockwise. Going the wrong way against a stream of pilgrims is the most visible mistake a visitor makes.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You ask if your bus will reach Pokhara by six. The answer is a cheerful 'yes, sir, possible'. What does that mean?",
+      "options": [
+        "A firm commitment — Nepalis are precise about transport",
+        "The driver is asking for extra money to hurry",
+        "It's a polite maybe about weather rather than roads",
+        "Probably not, but nobody wants to give you a flat no"
+      ],
+      "answer": 3,
+      "explain": "Direct refusal is avoided in Nepal, so 'possible', 'maybe' and 'tomorrow' often carry the weight of no. Ask 'how long will it take?' instead of a yes/no question.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You land in Kathmandu on a Friday evening with paperwork to sort. When do the offices open?",
+      "options": [
+        "Monday — the weekend runs Saturday and Sunday",
+        "Saturday morning, which is a normal half-day",
+        "Sunday — Saturday is Nepal's only weekly holiday",
+        "Friday is a full day, so you've just missed them until Monday"
+      ],
+      "answer": 2,
+      "explain": "Nepal works Sunday to Friday with Saturday as the single weekly holiday, and Friday is often shortened. Autumn festivals close things for days at a time as well.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "Your host keeps piling rice onto your plate and you're genuinely full. What works?",
+      "options": [
+        "Clear the plate completely so they can see you're finished",
+        "Cover the plate with your hand and refuse warmly several times",
+        "Say no once, firmly, and push the plate away",
+        "Ask for a container so you can take the rest home"
+      ],
+      "answer": 1,
+      "explain": "One refusal reads as modesty, and an empty plate reads as still hungry. Hand over the plate plus a few warm refusals is the recognised signal that you've had enough.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Someone in Thamel quietly offers you hashish. What's the legal position?",
+      "options": [
+        "Legal for personal use since the monarchy fell",
+        "Legal only during the Shivaratri festival",
+        "Decriminalised, so the risk is a small on-the-spot fine",
+        "Illegal to buy, carry or smoke, with real consequences"
+      ],
+      "answer": 3,
+      "explain": "Cannabis has been illegal in Nepal since the 1970s despite being openly offered to tourists. The sadhus smoking at Pashupatinath during Shivaratri are a religious exception that doesn't extend to visitors.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "नमस्ते",
+      "roman": "Namaste",
+      "english": "Hello",
+      "context": "Palms together; works for hello and goodbye, with anyone, all day"
+    },
+    {
+      "native": "धन्यवाद",
+      "roman": "Dhanyabad",
+      "english": "Thank you",
+      "context": "Slightly formal — Nepalis often just smile, but visitors get credit"
+    },
+    {
+      "native": "कृपया",
+      "roman": "Kripaya",
+      "english": "Please",
+      "context": "Rare in speech; politeness usually lives in the verb ending instead"
+    },
+    {
+      "native": "माफ गर्नुहोस्",
+      "roman": "Maaf garnuhos",
+      "english": "Sorry / excuse me",
+      "context": "For apologies and for squeezing past people in a crowded lane"
+    },
+    {
+      "native": "फेरि भेटौंला",
+      "roman": "Pheri bhetaunla",
+      "english": "Goodbye (we'll meet again)",
+      "context": "The warm parting line at the end of a meal or a trek"
+    },
+    {
+      "native": "हजुर",
+      "roman": "Hajur",
+      "english": "Yes / pardon? / sir",
+      "context": "The single most useful word — polite yes, polite 'what?', polite anything"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Namaste with palms together instead of offering a handshake",
+    "Right hand for eating, giving and receiving — always",
+    "Nothing your lips have touched can be shared: that's jutho",
+    "Shoes off at homes and temples; leather off at Pashupatinath",
+    "Walk clockwise around every stupa, chorten and mani wall",
+    "Book Saturday off — it's the whole Nepali weekend"
+  ],
+  "taboos": [
+    {
+      "title": "Harming a cow",
+      "why": "Cow slaughter is a criminal offence with a serious prison sentence attached, and even shoving a cow in traffic will draw a crowd. Wait, or drive around it."
+    },
+    {
+      "title": "Touching someone with your foot",
+      "why": "Feet are ritually the lowest part of the body, so contact with a person, a shrine or food is genuinely polluting. Apologise instantly by touching them and then your own forehead."
+    },
+    {
+      "title": "Photographing cremations at close range",
+      "why": "The pyres at Arya Ghat are in open view, but the families are burying someone. Close-up photographs of the body or the mourners are the single most resented tourist behaviour in Kathmandu."
+    },
+    {
+      "title": "Offering food you've already bitten",
+      "why": "Jutho makes anything mouth-touched unusable for everyone else, so the friendly gesture of sharing a bite is quietly appalling. Serve onto a separate plate instead."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Side-to-side head wobble",
+      "meaning": "Agreement, acknowledgement, 'fine, understood'. It is not the hesitation or refusal that visitors instinctively read into it.",
+      "warning": false
+    },
+    {
+      "gesture": "Beckoning with the palm up",
+      "meaning": "How you'd call an animal. Nepalis beckon with the palm facing down, fingers scooping towards themselves.",
+      "warning": true
+    },
+    {
+      "gesture": "Pointing with one finger",
+      "meaning": "Rude towards people and worse towards shrines and images. Indicate with a flat open hand or a lift of the chin instead.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Nepal has the only national flag on earth that isn't a rectangle — two stacked crimson pennants, with the geometry for drawing it written into the constitution.",
+    "Nepali clocks run 45 minutes out of step with the rest of the world at UTC+5:45, a time zone set to a meridian passing near Gaurishankar mountain.",
+    "Kathmandu has a living goddess: the Kumari, a young girl chosen from the Newar Shakya community, who appears at a carved window in Durbar Square and is never photographed there.",
+    "Nepal runs on the Bikram Sambat calendar, roughly 56 to 57 years ahead of the Gregorian one, so a Nepali passport and a hotel booking can disagree about the century."
+  ],
+  "tipping": {
+    "summary": "Barely a custom outside tourism, but trek staff are the loud exception and expect a proper end-of-trip tip",
+    "restaurant": "10% if no service charge is printed on the bill",
+    "taxi": "Agree the fare first; round up rather than tip",
+    "hotel": "Rs 100-200 per bag for a porter",
+    "cafeBar": "Leave the coins; nothing is expected"
+  },
+  "bestPhrase": "Namaste (hello — palms together, and it works for goodbye too)"
+}

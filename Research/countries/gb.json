@@ -1,0 +1,688 @@
+{
+  "id": "gb",
+  "tagline": "Queue, apologise, understate — repeat until fluent",
+  "overview": "Britain runs on indirection: almost nothing is said at full strength, and the real message lives in the gap between the words and the tone. Politeness here is a set of shared systems — the queue, the round, the apology, the discreet volume — rather than warmth, and once you're inside them people are extremely friendly. Remember too that this is four nations with very different accents, laws and loyalties, so what's true in Kensington may not be true in Kirkcaldy.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 4,
+    "directness": 2,
+    "personalSpace": 4,
+    "hierarchy": 3,
+    "expressiveness": 2
+  },
+  "greeting": {
+    "native": "Hello",
+    "roman": "Hello",
+    "english": "Hello",
+    "note": "A brief handshake for introductions and business, nothing at all between friends — and the version you'll actually hear on the street is 'Alright?', which just means hello."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "British greetings are short, low-contact and full of questions that aren't questions. The warmth is real but it arrives slowly, and the first exchange is mostly a ritual of mutual non-imposition.",
+      "rules": [
+        {
+          "title": "'You alright?' isn't a question",
+          "body": "Alright, y'alright, alright mate and how's it going are all ways of saying hello, and the answer is the same phrase said back, or 'yeah, good, you?'. Answering with an actual account of your week causes visible alarm and a hunt for the exit. If someone genuinely wants to know how you are, they'll ask a second time and slow down.",
+          "severity": "important",
+          "do": "Answer 'Alright?' with 'Alright?' or 'Yeah good, you?' and keep walking",
+          "dont": "Don't give a real health update when a stranger asks how you are"
+        },
+        {
+          "title": "A handshake, and then not much else",
+          "body": "One firm handshake at an introduction covers business and strangers; between friends it's often nothing at all, or a hug if you know each other well. Cheek kissing exists in some London social circles and almost nowhere else, and attempting it produces an awkward collision. Physical contact with people you've just met is minimal, and standing closer than about an arm's length will make a British person retreat.",
+          "severity": "good-to-know",
+          "do": "Shake hands once at an introduction and give people an arm's length",
+          "dont": "Don't go in for cheek kisses or back-slapping with someone you've just met"
+        },
+        {
+          "title": "First names, once they've offered",
+          "body": "Britain is first-name in most workplaces and social settings, but the switch usually happens when the other person offers their first name rather than by default. Mr, Mrs and Ms survive in schools, letters, courts and older or more formal parts of the country, and doctors, professors and military ranks keep their titles in writing. If someone introduces themselves with a full name and a title, mirror it until told otherwise.",
+          "severity": "good-to-know",
+          "do": "Mirror whatever name and title the other person offers you first",
+          "dont": "Don't shorten someone's name to a nickname before they've done it themselves"
+        },
+        {
+          "title": "The weather is a real opening move",
+          "body": "Weather talk is not empty filler — it's a low-stakes way of establishing that you're friendly without asking anything personal, and it's the approved opening with a neighbour, a taxi driver or a stranger at a bus stop. Complaining about it cheerfully is the whole point, in any season and any conditions. Follow it with traffic, sport or how busy somewhere is and you have a full conversation.",
+          "severity": "good-to-know",
+          "do": "Open with the weather and complain about it agreeably, whatever it's doing",
+          "dont": "Don't skip the small talk and lead with a personal or work question"
+        },
+        {
+          "title": "Mate, love, pet, duck, hen",
+          "body": "Britain is full of regional terms of address that sound intimate and mean nothing personal at all: mate and pal most places, love and duck across the Midlands and the North, pet in Newcastle, hen in Glasgow, butt in south Wales, bab in Birmingham. Being called love by a bus driver is friendliness, not flirtation. You don't have to use them, but recognising them stops you misreading a perfectly ordinary exchange.",
+          "severity": "good-to-know",
+          "do": "Take 'love', 'pet' or 'duck' as ordinary regional friendliness",
+          "dont": "Don't read a term of endearment from a stranger as anything personal"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "The pub is the important room in British social life and it has firm unwritten rules, most of them about the bar. Restaurant dining is relaxed by comparison, apart from one line on the bill that catches everyone out.",
+      "rules": [
+        {
+          "title": "Order at the bar and buy your round",
+          "body": "Traditional pubs have no table service: you go to the counter, wait your turn without waving money or shouting, and the bar staff will keep a mental order of who arrived when. In a group, one person buys drinks for everybody in turn and the rotation continues until people leave, so you must buy yours even if it costs more than you've drunk. If you can't keep pace, say so early and get the first round in.",
+          "severity": "essential",
+          "do": "Order and pay at the bar, and buy a round for the whole group when it's your turn",
+          "dont": "Don't wave cash, click your fingers, or slip away before your round comes up"
+        },
+        {
+          "title": "The service charge is probably on the bill",
+          "body": "Restaurants, especially in London, add a discretionary service charge of around 12.5%, and if it's there you don't add anything on top. It is genuinely discretionary and you can ask for it to be removed if the service was poor, which staff are used to. Since 2024 tips and service charges must go to the staff in full, so leaving it on is now the reliable way to tip.",
+          "severity": "important",
+          "do": "Read the bill for a service charge before deciding what to add",
+          "dont": "Don't tip 15% on top of a bill that already has 12.5% service on it"
+        },
+        {
+          "title": "Dinner, tea and supper move around",
+          "body": "Across much of northern England, Scotland and Wales, dinner is the hot meal in the middle of the day and tea is the evening meal, so 'come round for your tea at six' is a full meal and not a cup of anything. In the south, lunch is midday and dinner is the evening, with supper as a late light meal. Nobody minds you asking what time and what sort of meal is meant.",
+          "severity": "good-to-know",
+          "do": "Ask what time and what kind of meal 'tea' or 'dinner' means locally",
+          "dont": "Don't assume an invitation to tea means a hot drink and a biscuit"
+        },
+        {
+          "title": "Scotland's drink-drive limit is lower",
+          "body": "The limit in England, Wales and Northern Ireland is 80mg of alcohol per 100ml of blood; in Scotland it is 50mg, which for many people means a single drink puts them over. Penalties are the same throughout the UK — a minimum twelve-month ban and a criminal record — and roadside testing is routine. Crossing the border between Carlisle and Gretna changes the law under your wheels without any warning sign about it.",
+          "severity": "essential",
+          "do": "Treat Scotland as effectively zero-drinks-and-drive, because it nearly is",
+          "dont": "Don't assume the English limit applies once you've driven into Scotland"
+        },
+        {
+          "title": "Sunday lunch is an institution",
+          "body": "The Sunday roast — meat, roast potatoes, gravy and, in England, Yorkshire puddings whatever the meat — is served from around noon until three or four, and good pubs sell out. Book ahead, arrive within the window rather than at eight in the evening, and expect it to be a long, slow, family-shaped meal. Turning up at a country pub at five on a Sunday expecting food is the classic near miss.",
+          "severity": "good-to-know",
+          "do": "Book a Sunday roast and arrive between noon and three",
+          "dont": "Don't turn up hungry to a village pub late on a Sunday afternoon"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "British hospitality is generous but understated, and it comes with a lot of quiet negotiation about whether you'd like a cup of tea. Nobody will tell you the rules, so read the hallway.",
+      "rules": [
+        {
+          "title": "Never turn up empty-handed",
+          "body": "A bottle of wine, decent chocolates or flowers is standard for dinner at someone's home, and your host may open your wine or may put it on the rack for another day — both are fine and neither is a comment on the wine. Gifts are opened later and privately unless it's a birthday, and the reaction will be understated even if they love it. If you're staying the night, take your hosts out for a meal rather than offering money.",
+          "severity": "important",
+          "do": "Bring wine, chocolates or flowers, and don't mind if the wine is put away",
+          "dont": "Don't offer cash to someone who's put you up — buy dinner instead"
+        },
+        {
+          "title": "Shoes off, more often than not",
+          "body": "There's no national rule, but shoes-off has become the majority habit in British homes, especially in newer houses with pale carpets and in households with young children. Look at the doormat: a pile of trainers means shoes off, and if there's nothing there, just ask 'shoes off?' as you arrive. Asking is always safe; wearing muddy boots across a carpet is not.",
+          "severity": "good-to-know",
+          "do": "Glance at the doormat and ask 'shoes off?' as you step inside",
+          "dont": "Don't walk through a British house in outdoor shoes without checking"
+        },
+        {
+          "title": "Say yes to the tea, and say how",
+          "body": "You'll be offered a cup of tea within a minute of arriving, and accepting is how you let a British host be a host. Say how you take it, because you will be asked precisely: milk or not, sugar or not, strong or weak. Builder's tea is strong black tea with milk and it is the default; if you'd rather have coffee or water, say so plainly, and nobody will be offended.",
+          "severity": "important",
+          "do": "Accept the tea and answer 'milk and sugar?' with an actual preference",
+          "dont": "Don't say 'whatever's easiest' — they genuinely want to know how you take it"
+        },
+        {
+          "title": "House parties are bring-your-own",
+          "body": "For a casual party, you bring your own drinks and enough to share, plus something small for the host. This is separate from a dinner party, where the host provides everything and your bottle is a gift. If you're unsure which you've been invited to, ask what you can bring; the answer 'just yourself' from a British host still means bring a bottle.",
+          "severity": "important",
+          "do": "Bring your own drinks to a party and a bottle for the host on top",
+          "dont": "Don't take 'just bring yourself' literally and arrive with nothing"
+        },
+        {
+          "title": "Leave before you're the last one there",
+          "body": "British goodbyes are short and slightly awkward: one round of thanks at the door, a wave, and out. Watch for the signals — the offer of a last drink withdrawn, plates being cleared, someone mentioning an early start — and go while the evening is still good rather than waiting to be told. A text the next morning saying thanks lands better than another hour on the sofa.",
+          "severity": "good-to-know",
+          "do": "Read the closing signals, thank your hosts once, and send a text next day",
+          "dont": "Don't stay until you're the last guest and the host is stacking the dishwasher"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "British English is a code, and the literal meaning of a sentence is often the least reliable part of it. Learn to scale praise up and criticism up too, because both arrive wrapped in cotton wool.",
+      "rules": [
+        {
+          "title": "Sorry is punctuation, not apology",
+          "body": "British people say sorry when someone else treads on their foot, when they need to get past you, when they didn't hear you, and as a general acknowledgement that two humans are occupying the same corridor. It carries no admission of fault and expects none in return — you just say it back. The one place it does mean something is a genuine mistake, where a plain 'I'm sorry, that was my fault' is what's wanted.",
+          "severity": "important",
+          "do": "Say sorry freely to get past people, and say it back when someone bumps you",
+          "dont": "Don't treat a stranger's 'sorry' as an admission that they were in the wrong"
+        },
+        {
+          "title": "'Not bad' means excellent",
+          "body": "Everything is dialled down: 'not bad' and 'quite good' mean genuinely impressive, 'fine' can mean anything from adequate to excellent, and 'I'm a bit disappointed' means someone is furious. Superlatives are treated with suspicion, so describing your own work as amazing lands worse than describing it as decent. Scale British praise up a notch or two and you'll stop underestimating how well things are going.",
+          "severity": "important",
+          "do": "Read 'not bad' as high praise and 'a bit disappointed' as real anger",
+          "dont": "Don't take British understatement at face value, in either direction"
+        },
+        {
+          "title": "Nobody will say no to your face",
+          "body": "A flat refusal is avoided almost at all costs, so no arrives dressed as something else: 'that's an interesting idea', 'we might come back to that', 'I'll bear it in mind', 'that could be tricky'. 'With the greatest respect' means you are wrong, and 'I hear what you say' means the conversation is over. If you need a real answer, ask warmly and specifically — 'is that a yes or a no?' — and people will tell you.",
+          "severity": "important",
+          "do": "Ask directly for a yes or no when you actually need one",
+          "dont": "Don't build plans on 'I'll bear it in mind' — that's a polite refusal"
+        },
+        {
+          "title": "Irony is the default setting",
+          "body": "Deadpan sarcasm, self-deprecation and taking the mickey out of your friends are the standard register, and none of it is meant unkindly. Being teased is a sign of acceptance; being treated with careful politeness usually means you're still an outsider. Take the hit, laugh, and aim your next joke at yourself — self-mockery is the single most reliable way into a British room.",
+          "severity": "important",
+          "do": "Laugh at yourself first and take teasing as a sign you're being included",
+          "dont": "Don't respond earnestly, or with hurt, to a joke made at your expense"
+        },
+        {
+          "title": "Money is the last real taboo",
+          "body": "Asking what someone earns, what they paid for their car, or how much their watch cost is the fastest way to freeze a British conversation, and volunteering your own figures is only marginally better. Oddly, house prices are a permitted national obsession and get discussed at length. Health, religion, voting intention and how much anything cost are all best left for the other person to raise.",
+          "severity": "important",
+          "do": "Let people volunteer anything about salary, health or politics themselves",
+          "dont": "Don't ask what someone earns, or announce what you earn, at a social event"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Britain dresses casually most of the time and has almost no formal dress codes left, but there is a real gap between a Tuesday and a night out. The weather makes the practical decisions for you.",
+      "rules": [
+        {
+          "title": "Four seasons before lunch",
+          "body": "British weather changes fast and rarely commits, so layers plus a waterproof with a hood will handle almost anything from Cornwall to Skye. It is rarely truly cold and almost always damp, so waterproof shoes matter more than a heavy coat, and umbrellas lose to coastal wind. Check the forecast for the specific region: the west is wetter, the north is colder, and Scotland's midges are a summer problem all their own.",
+          "severity": "good-to-know",
+          "do": "Pack layers, a hooded waterproof and shoes that survive a puddle",
+          "dont": "Don't pack for one predictable temperature or rely on an umbrella"
+        },
+        {
+          "title": "Smart casual covers almost everything",
+          "body": "Dark jeans, a shirt or a decent top and shoes that aren't trainers will get you into virtually any British restaurant, theatre or bar. Jacket-and-tie requirements now survive only in a handful of gentlemen's clubs, some racecourse enclosures and formal dinners, all of which will tell you in advance. If an invitation says 'smart casual', it means no trainers and no sportswear rather than anything more demanding.",
+          "severity": "good-to-know",
+          "do": "Pack one smart-casual outfit and shoes that aren't trainers",
+          "dont": "Don't assume you need a suit for dinner unless the invitation says so"
+        },
+        {
+          "title": "The City wears a suit; Shoreditch doesn't",
+          "body": "Business dress splits hard by sector: law, finance, insurance and government in London still wear suits, while tech, media, creative and most of the public sector are firmly business casual or below. Outside London, offices generally run a notch more casual than the equivalent job in the capital. When you can't tell, ask your host what people wear, or turn up smart on day one and adjust.",
+          "severity": "good-to-know",
+          "do": "Ask what the office wears, and default to smart for the first meeting",
+          "dont": "Don't wear a full suit to a British tech office and expect to blend in"
+        },
+        {
+          "title": "Nights out are dressed up, not warm",
+          "body": "Going out in Britain, particularly in city centres in the north and in Scotland, means dresses, shirts and good shoes — and famously very few coats, because the coat check costs money and the walk between venues is short. Club and late-bar door staff turn people away for tracksuits, sportswear and trainers, and this is stricter outside London than in it. Arguing with a doorman has never once worked; change your shoes instead.",
+          "severity": "important",
+          "do": "Wear proper shoes if you plan to be in a bar or club after eleven",
+          "dont": "Don't expect to get into a late bar in a tracksuit or running trainers"
+        },
+        {
+          "title": "Cover up at working places of worship",
+          "body": "Cathedrals and parish churches have no dress code and welcome casual visitors, though men traditionally remove hats inside and everyone drops their voice. Britain's mosques, gurdwaras and mandirs are different: shoes off, legs and shoulders covered, and a head covering for women in mosques and for everyone in a gurdwara. Most will lend you a scarf at the door and are genuinely pleased you asked.",
+          "severity": "important",
+          "do": "Cover your legs, arms and head and remove shoes at a mosque or gurdwara",
+          "dont": "Don't walk into a working prayer hall in shorts or with your shoes on"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "British business is punctual, polite and deeply indirect, with real hierarchy hidden under a first-name surface. Decisions are often made before the meeting and confirmed politely during it.",
+      "rules": [
+        {
+          "title": "Be five minutes early",
+          "body": "Meetings, trains, restaurant bookings and appointments all run to the clock, and arriving at the stated minute is the latest acceptable time. Being ten minutes late without a message is noticed, filed and never mentioned. If you're delayed, text or email as soon as you know, because the silence is what actually annoys people rather than the delay.",
+          "severity": "important",
+          "do": "Aim to arrive five minutes early and message the moment you're delayed",
+          "dont": "Don't roll in ten minutes late without having sent a word ahead"
+        },
+        {
+          "title": "Small talk first, agenda second",
+          "body": "British meetings open with a few minutes of weather, travel, sport or a joke before anyone touches the agenda, and cutting that short reads as cold rather than efficient. Humour runs right through the meeting, including from the person chairing, and a dry aside is not a sign that nobody is taking it seriously. Once the agenda starts, though, it is followed properly and finishing on time is expected.",
+          "severity": "good-to-know",
+          "do": "Let the opening chat run a few minutes before opening your slides",
+          "dont": "Don't launch straight into the agenda in the first thirty seconds"
+        },
+        {
+          "title": "Don't oversell yourself",
+          "body": "Confident superlatives about your own performance land badly in Britain, where competence is signalled by understatement and letting the evidence speak. Say what you did, give the numbers, credit the team, and stop — the British listener will scale it up on your behalf. This is the single biggest adjustment for anyone arriving from an American pitching culture, where the same modesty reads as a lack of conviction.",
+          "severity": "important",
+          "do": "State your results plainly with numbers and let them speak for themselves",
+          "dont": "Don't describe yourself or your product in superlatives to a British room"
+        },
+        {
+          "title": "'Kind regards' and the email register",
+          "body": "British work email is polite and slightly formal: 'Hi Sarah' or 'Dear Dr Patel' to open, 'Kind regards', 'Best wishes' or a simple 'Thanks' to close, and 'Cheers' once you know someone. 'Just following up on this' and 'as per my last email' are the polite forms of visible impatience. Teams run day to day on Slack, Teams or WhatsApp, but anything that matters gets confirmed in writing by email.",
+          "severity": "good-to-know",
+          "do": "Confirm anything important by email, however informal the chat channel is",
+          "dont": "Don't chase three times in a day — British email tempo is slower than that"
+        },
+        {
+          "title": "Flat on the surface, hierarchical beneath",
+          "body": "You will first-name the chief executive and be invited to speak in the meeting, but the decision is frequently taken beforehand by a small group and the meeting confirms it. Junior people disagree obliquely rather than head-on, and a British 'have we considered the risks here?' is often a full objection. Find out who actually decides, build the relationship there, and don't mistake informality for a flat organisation.",
+          "severity": "important",
+          "do": "Work out who really decides and build that relationship outside the meeting",
+          "dont": "Don't assume first-name informality means the hierarchy isn't real"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Public Britain is a set of quiet, well-observed systems that nobody explains and everybody enforces by disapproval. Learn the queue and the escalator and you'll pass almost unnoticed.",
+      "rules": [
+        {
+          "title": "The queue is genuinely sacred",
+          "body": "Britons form an orderly line for buses, tills, taxis, toilets and ski lifts, and the order is remembered exactly even when the queue looks like a vague cluster. Pushing in provokes tutting, a pointed 'excuse me, there's a queue', and lasting contempt. If you're not sure whether a group is queueing, ask — 'sorry, are you in the queue?' is the most British sentence there is and it always works.",
+          "severity": "essential",
+          "do": "Ask 'sorry, are you in the queue?' and join the back of it",
+          "dont": "Don't step ahead of anyone, even if the line looks disorganised"
+        },
+        {
+          "title": "Stand on the right, touch in and out",
+          "body": "On London Underground escalators you stand on the right and leave the left clear for people walking, and blocking it is the closest thing the city has to a genuine offence. Pay with a contactless card or phone rather than buying paper tickets: on the Tube, DLR and rail you touch in and touch out with the same card, while on buses you touch in only. Forgetting to touch out gets you charged the maximum fare for the journey.",
+          "severity": "important",
+          "do": "Stand right on escalators and touch out with the same card you touched in",
+          "dont": "Don't stand two abreast on an escalator or forget to touch out at the gates"
+        },
+        {
+          "title": "Round up the cab, tip nothing at the bar",
+          "body": "Taxi drivers get rounded up to the nearest pound or a little more, hairdressers around 10%, and hotel porters a pound or two a bag, all optional. You do not tip for a drink bought at a pub bar, though offering the bar staff 'and one for yourself' is the traditional way to be generous. Nobody tips at a supermarket, a takeaway counter or on public transport, and card machines that suggest it in Britain are a recent import.",
+          "severity": "important",
+          "do": "Round up taxis and offer bar staff 'and one for yourself' if you want to",
+          "dont": "Don't leave a tip on the bar for a round of drinks — it isn't done"
+        },
+        {
+          "title": "Left side, roundabouts, and the ULEZ",
+          "body": "You drive on the left, give way to traffic already on a roundabout coming from your right, and there is no turning left on a red light anywhere in the UK. Speed limits and distances are in miles per hour and miles, unlike almost all of Europe, and speed cameras are everywhere. Central London charges a daily Congestion Charge and the Ultra Low Emission Zone covers all London boroughs for older vehicles — both are paid online after you drive, and hire cars are not exempt.",
+          "severity": "important",
+          "do": "Give way to the right on roundabouts and pay London's charges online",
+          "dont": "Don't turn left on a red light, and don't assume a hire car is exempt"
+        },
+        {
+          "title": "Keep your voice down",
+          "body": "Britons speak quietly in public and treat trains, buses and waiting rooms as near-silent spaces, with speakerphone calls and loud music the reliable way to be resented without anybody saying a word. Many long-distance trains have designated quiet coaches where phone calls are actually prohibited. Nobody will ask you to stop; they will simply radiate disapproval at you for the entire journey.",
+          "severity": "important",
+          "do": "Take calls quietly and use headphones on any British train or bus",
+          "dont": "Don't use speakerphone in public or take a call in a marked quiet coach"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Britain is broadly secular and relaxed about most things, with a few subjects where an outsider's opinion is genuinely unwelcome. Getting the geography of the country right is the first test.",
+      "rules": [
+        {
+          "title": "England, Britain and the UK differ",
+          "body": "England is one country; Great Britain is the island containing England, Scotland and Wales; the United Kingdom adds Northern Ireland. Calling a Scottish, Welsh or Northern Irish person English is a real error and a tired one, since they hear it constantly from visitors. Scotland and Northern Ireland also have their own legal systems, and Scotland, Wales and Northern Ireland each have devolved governments with different laws on health, education and licensing.",
+          "severity": "essential",
+          "do": "Say British for the whole UK and ask which nation someone is actually from",
+          "dont": "Don't use England and Britain interchangeably, or call a Scot English"
+        },
+        {
+          "title": "Northern Ireland is not your debate",
+          "body": "The Troubles killed around 3,500 people, ended within living memory, and shape daily life in Belfast and Derry in ways that are not obvious to a visitor. Don't offer opinions, don't romanticise either side, and don't sing songs you learned from a playlist. Even the choice of place name is loaded — Derry or Londonderry tells people where you stand before you've said anything else.",
+          "severity": "essential",
+          "do": "Listen if the subject comes up and let local people steer it",
+          "dont": "Don't offer your analysis of Irish or Northern Irish politics to anyone"
+        },
+        {
+          "title": "Brexit still splits the room",
+          "body": "The 2016 referendum divided families, workplaces and regions, and the argument has never fully cooled, so asking a table how they voted is a way of ending a pleasant evening. The same applies to immigration and to the monarchy, on which opinions run from devotion to open republicanism. If you're asked, it's entirely acceptable to say you're a visitor and would rather listen.",
+          "severity": "important",
+          "do": "Ask questions and listen rather than announcing a position on Brexit",
+          "dont": "Don't ask people how they voted, or assume everyone in a room agrees"
+        },
+        {
+          "title": "All recreational drugs are illegal",
+          "body": "Cannabis is a Class B drug in the UK with a maximum of five years for possession, and cocaine, MDMA and ketamine carry heavier penalties still. In practice, police often issue a warning or community resolution for a small amount of cannabis, but that is discretion rather than decriminalisation and it varies by force. Medical cannabis is legal only on a specialist prescription, and driving with drugs in your system carries the same automatic ban as alcohol.",
+          "severity": "essential",
+          "do": "Treat every recreational drug as fully illegal, because legally it is",
+          "dont": "Don't read the smell of cannabis on a British street as legalisation"
+        },
+        {
+          "title": "LGBTQ+ Britain: legal and mainstream",
+          "body": "Same-sex marriage has been legal in England, Wales and Scotland since 2014 and in Northern Ireland since 2020, and sexual orientation and gender reassignment are protected characteristics in equality law. Same-sex couples are entirely unremarkable in cities, and London, Brighton, Manchester, Glasgow and Cardiff have large scenes and Pride events. Attitudes in some small towns and rural areas are more reserved, and debate over trans rights and gender recognition is politically live and often heated.",
+          "severity": "essential",
+          "do": "Travel as an out couple with legal confidence anywhere in the UK",
+          "dont": "Don't assume every small town feels the same as Brighton or Soho"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Someone at a Manchester bus stop says 'You alright?' as you sit down. What are they asking?",
+      "options": [
+        "Whether you need medical help",
+        "Nothing — it's just hello, so say 'Alright?' straight back",
+        "Whether you're lost and need directions",
+        "Whether you're waiting for the same bus"
+      ],
+      "answer": 1,
+      "explain": "'Alright?' is a greeting, not a question, and the reply is the same word back. An actual account of your day produces visible alarm.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "A shopkeeper in Newcastle calls you 'pet' and a barmaid in Leeds calls you 'love'. What's happening?",
+      "options": [
+        "They've mistaken you for a regular customer",
+        "It's mild flirtation and you should respond in kind",
+        "Regional terms of address used with everyone — nothing personal in it",
+        "They're gently mocking your accent"
+      ],
+      "answer": 2,
+      "explain": "Pet, love, duck, hen and bab are ordinary regional friendliness applied to every customer. Reading anything into them is the mistake.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "You walk into a traditional country pub with four friends. How do you get drinks?",
+      "options": [
+        "Go to the bar, order and pay for all five",
+        "Sit down at a table and wait for a server to come over",
+        "Ask the landlord to open a tab at your table",
+        "Order at the bar but settle up when you leave"
+      ],
+      "answer": 0,
+      "explain": "Traditional pubs have no table service, and one person buys the whole round. The rotation continues until everyone has bought theirs.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "Your restaurant bill in London shows a 12.5% 'discretionary service charge'. What do you add?",
+      "options": [
+        "Another 15% in cash for the server",
+        "Another 10% on the card",
+        "Exactly 5% more, to round it up",
+        "Nothing — that charge is the tip"
+      ],
+      "answer": 3,
+      "explain": "A service charge on the bill is the tip, and since 2024 it must go to staff in full. It's discretionary, so you can ask for it removed if service was poor.",
+      "difficulty": 3,
+      "category": "dining"
+    },
+    {
+      "q": "You're invited to a friend's flat in Bristol for a house party on Saturday. What do you bring?",
+      "options": [
+        "Nothing — the host provides everything",
+        "A dessert large enough for everyone there",
+        "Your own drinks, plus a bottle for the host",
+        "Cash towards the cost of the food"
+      ],
+      "answer": 2,
+      "explain": "Casual British parties are bring-your-own, with something extra for the host. A sit-down dinner party is the opposite: the host provides and your bottle is a gift.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You arrive at a British home and can't tell whether shoes come off. What do you do?",
+      "options": [
+        "Keep them on — Britain isn't a shoes-off country",
+        "Glance at the doormat and ask 'shoes off?' as you step in",
+        "Take them off silently without asking anyone",
+        "Wait for your host to bring it up"
+      ],
+      "answer": 1,
+      "explain": "There's no national rule, but shoes-off is now the majority habit. The pile of trainers by the door tells you, and asking is always safe.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Your British manager says your proposal is 'quite good, with a few small comments'. Translate.",
+      "options": [
+        "It's approved as it stands",
+        "It's genuinely excellent work",
+        "She hasn't actually read it yet",
+        "It needs significant rework before it goes anywhere"
+      ],
+      "answer": 3,
+      "explain": "British criticism arrives heavily padded. 'Quite good' is lukewarm and 'a few small comments' routinely means substantial changes.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "Someone treads on your foot on the Tube and you both immediately say sorry. Who was at fault?",
+      "options": [
+        "Neither — sorry here is social lubricant, not an admission",
+        "You were, and you've just admitted it",
+        "They were, and they've apologised properly",
+        "Both of you, equally, and it's now settled"
+      ],
+      "answer": 0,
+      "explain": "Sorry does the work of 'excuse me', 'never mind' and 'we're both fine'. It carries no fault in either direction and simply gets said back.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You're visiting a working mosque in Birmingham on a Friday afternoon. What do you do?",
+      "options": [
+        "Wear whatever you'd wear into a cathedral",
+        "Remove your shoes, cover your arms and legs, and cover your hair if you're a woman",
+        "Bring a small gift for the imam before entering",
+        "Photograph the prayer hall first, then ask permission"
+      ],
+      "answer": 1,
+      "explain": "Britain's mosques and gurdwaras expect shoes off and modest dress with heads covered, unlike churches. Most will lend you a scarf at the door.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You have a table booked at a well-reviewed Edinburgh restaurant. What's the dress code?",
+      "options": [
+        "Jacket and tie, as in most good UK restaurants",
+        "Anything at all — Britain has no dress expectations left",
+        "Smart casual: dark jeans and a shirt or a decent top is fine",
+        "Full formal wear after seven in the evening"
+      ],
+      "answer": 2,
+      "explain": "Smart casual opens almost every door in Britain. Jacket-and-tie rules survive only in a few clubs, racecourse enclosures and formal dinners, all of which say so in advance.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You're pitching in London and want to describe your track record. What tone works?",
+      "options": [
+        "Understated, with the numbers doing the talking",
+        "Confident superlatives about being the best in the market",
+        "A long personal story about your journey to this point",
+        "A direct comparison showing you beat their current supplier"
+      ],
+      "answer": 0,
+      "explain": "Competence is signalled by understatement here, and the British listener scales it up for you. Superlatives about yourself read as insecurity.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You have a 10:00 meeting in Leeds. When do you actually arrive?",
+      "options": [
+        "10:10 — everyone allows for the usual drift",
+        "09:30, to demonstrate commitment",
+        "At exactly 10:00, not a second before",
+        "Around 09:55"
+      ],
+      "answer": 3,
+      "explain": "British business runs to the clock and five minutes early is the sweet spot. Being late without a message is noticed, filed and never mentioned.",
+      "difficulty": 1,
+      "category": "businessWork"
+    },
+    {
+      "q": "You reach a London Underground escalator carrying a suitcase. Where do you stand?",
+      "options": [
+        "On the left, out of everyone's way",
+        "Wherever there's space, and shuffle if asked",
+        "On the right — the left side is for people walking",
+        "In the middle, so the case doesn't slide"
+      ],
+      "answer": 2,
+      "explain": "Stand right, walk left, without exception. Blocking the left side is about the closest thing London has to a genuine offence.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You've hired a car and are driving into central London on a Wednesday. What catches visitors out?",
+      "options": [
+        "An ID check at the boundary of the city",
+        "The Congestion Charge and the ULEZ, both paid online after you drive",
+        "Free parking on any single yellow line during the day",
+        "Hire cars being exempt from all city charges"
+      ],
+      "answer": 1,
+      "explain": "Central London charges daily for congestion, and the ULEZ covers every borough for older vehicles. Both are paid online after the fact, and hire cars are not exempt.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "You're chatting to someone from Cardiff and refer to them as English. What's the effect?",
+      "options": [
+        "A real, if polite, correction — Wales is its own nation",
+        "None; English and British mean the same thing",
+        "They'll take it as a compliment about their accent",
+        "Only Scottish people mind about this"
+      ],
+      "answer": 0,
+      "explain": "England, Scotland, Wales and Northern Ireland are four nations with separate identities and, in places, separate legal systems. British covers all four; English does not.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "You're offered cannabis at a party in Manchester. What's the legal position in the UK?",
+      "options": [
+        "Legal for personal use since 2018",
+        "Legal in England, illegal in Scotland",
+        "Illegal everywhere in the UK — it's a Class B drug",
+        "Formally decriminalised, though not legalised"
+      ],
+      "answer": 2,
+      "explain": "Cannabis is Class B throughout the UK with up to five years for possession. Police often issue warnings for small amounts, but that's discretion, not decriminalisation.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Alright?",
+      "roman": "Alright?",
+      "english": "Hello / how are you",
+      "context": "The everyday greeting; the reply is the same word said back"
+    },
+    {
+      "native": "Cheers",
+      "roman": "Cheers",
+      "english": "Thanks / goodbye / a toast",
+      "context": "Does the work of three words and is never wrong"
+    },
+    {
+      "native": "Sorry",
+      "roman": "Sorry",
+      "english": "Sorry / excuse me / never mind",
+      "context": "Said constantly, including when it was clearly the other person"
+    },
+    {
+      "native": "Excuse me",
+      "roman": "Excuse me",
+      "english": "Excuse me",
+      "context": "To get attention from staff, or past someone in a corridor"
+    },
+    {
+      "native": "Please",
+      "roman": "Please",
+      "english": "Please",
+      "context": "Attach it to every request; leaving it off sounds genuinely rude"
+    },
+    {
+      "native": "Ta",
+      "roman": "Tah",
+      "english": "Thanks (informal)",
+      "context": "Quick casual thanks, common in the Midlands and the North"
+    },
+    {
+      "native": "See you later",
+      "roman": "See you later",
+      "english": "Goodbye",
+      "context": "Means goodbye, not that you'll meet again later that day"
+    },
+    {
+      "native": "Fancy a cuppa?",
+      "roman": "Fancy a cuppa?",
+      "english": "Would you like a cup of tea?",
+      "context": "The standard offer in any British home or office; say yes"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Join the back of the queue, every time, without being told",
+    "Say sorry even when someone else bumps into you",
+    "Order and pay at the bar — old pubs have no table service",
+    "Check the bill for a service charge before you add a tip",
+    "Stand on the right on London escalators, walk on the left",
+    "England, Scotland, Wales and Northern Ireland are not interchangeable",
+    "'Not bad' is high praise; 'a few small comments' means start again",
+    "Touch in and touch out with the same card on the Tube and trains"
+  ],
+  "taboos": [
+    {
+      "title": "Jumping the queue",
+      "why": "The order in a British queue is remembered precisely even when it looks like a shapeless cluster. Pushing in earns tutting, a pointed correction and lasting contempt from strangers."
+    },
+    {
+      "title": "Asking what someone earns",
+      "why": "Salary, bonuses and the price of your possessions are the last genuine British conversational taboo, and asking freezes a room instantly. House prices, oddly, are fair game."
+    },
+    {
+      "title": "Calling a Scot or a Welshman English",
+      "why": "The UK is four nations with distinct identities, and three of them hear this from visitors constantly. It reads as not having bothered to learn where you are."
+    },
+    {
+      "title": "Complaining loudly in a restaurant",
+      "why": "Britons complain quietly, apologetically, or not at all, and a raised voice at a waiter mortifies everyone at the table. Ask discreetly and you'll get further anyway."
+    },
+    {
+      "title": "Holding forth on the empire",
+      "why": "Britain's imperial history is a live and contested argument here, tied to families, museums and current politics. A confident foreign verdict over dinner lands badly on all sides."
+    },
+    {
+      "title": "Rival colours in the wrong pub",
+      "why": "Football allegiance runs along real local lines, especially in Glasgow, Liverpool and Manchester. Wearing the wrong shirt into the wrong pub on a match day is asking for trouble."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Reverse V sign",
+      "meaning": "Two fingers with the back of the hand facing outwards is straightforwardly obscene. Order two pints with your palm facing out.",
+      "warning": true
+    },
+    {
+      "gesture": "Raised palm from behind the wheel",
+      "meaning": "A single lifted hand thanks a driver who let you through. Not giving it is the most reliable way to annoy a British motorist.",
+      "warning": false
+    },
+    {
+      "gesture": "The nose tap",
+      "meaning": "Tapping the side of your nose means 'keep it quiet, this is between us'. Mildly conspiratorial and almost always jokey.",
+      "warning": false
+    },
+    {
+      "gesture": "Nod and a half-smile",
+      "meaning": "A brief nod to a stranger on a footpath or in a lift is a complete greeting. Anything more effusive is treated as an intrusion.",
+      "warning": false
+    },
+    {
+      "gesture": "Beckoning with a curled finger",
+      "meaning": "Summoning someone with one crooked index finger reads as condescending. Use an open hand or just say excuse me.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "No trains run anywhere in Britain on Christmas Day and the London Underground closes entirely — the country genuinely stops for twenty-four hours.",
+    "Britain gets through roughly 100 million cups of tea a day, which is about one and a half each for everyone in the country.",
+    "The King doesn't carry a passport: British passports are issued in the monarch's name, so there's nobody to issue him one.",
+    "There is no single written British constitution — it's scattered across statutes, court judgements, treaties and sheer habit.",
+    "The earliest phase of Stonehenge was built before the Great Pyramid at Giza, and the site stayed in use for well over a thousand years.",
+    "Chicken tikka masala was invented in Britain, and a Foreign Secretary once declared it a true British national dish."
+  ],
+  "tipping": {
+    "summary": "Tip in restaurants and taxis, never at the bar — always check the bill for service first",
+    "restaurant": "10-15%, or nothing if service is already added",
+    "taxi": "Round up to the nearest pound, or about 10%",
+    "hotel": "A pound or two per bag; nothing is compulsory",
+    "cafeBar": "Nothing for a drink at the bar; coins in the jar at cafés"
+  },
+  "bestPhrase": "Cheers (cheerz) — thank you, goodbye and a toast, all in one syllable"
+}

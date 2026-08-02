@@ -1,0 +1,70 @@
+{
+  "code": "malay",
+  "language": "Malay",
+  "pronunciationTips": [
+    "c is always the ch in chair, so cakap is CHA-kap. j is the j in jam and sy is sh.",
+    "A final k is swallowed into a catch in the throat, so tidak comes out TEE-da.",
+    "air, water, is two syllables, AH-yer. It is nothing like the English word air.",
+    "Syllables carry roughly equal weight with a light lift on the second last. Nothing is stressed hard."
+  ],
+  "note": "Standard Malay of Malaysia, Brunei and Singapore. Indonesian is close but differs: stesen is stasiun, esok is besok, tandas is toilet.",
+  "words": [
+    { "native": "Helo", "roman": "HEH-loh", "english": "hello", "category": "greetings" },
+    { "native": "Selamat tinggal", "roman": "se-LA-mat TING-gal", "english": "goodbye", "category": "greetings" },
+    { "native": "Sila", "roman": "SEE-la", "english": "please", "category": "greetings" },
+    { "native": "Terima kasih", "roman": "te-REE-ma KA-seh", "english": "thank you", "category": "greetings" },
+    { "native": "Maaf", "roman": "ma-AHF", "english": "excuse me", "category": "greetings" },
+    { "native": "Ya", "roman": "yah", "english": "yes", "category": "greetings" },
+    { "native": "Tidak", "roman": "TEE-da", "english": "no", "category": "greetings" },
+
+    { "native": "Air", "roman": "AH-yer", "english": "water", "category": "survival" },
+    { "native": "Makanan", "roman": "ma-KA-nan", "english": "food", "category": "survival" },
+    { "native": "Tandas", "roman": "TAN-das", "english": "toilet", "category": "survival" },
+    { "native": "Tolong", "roman": "TOH-long", "english": "help", "category": "survival" },
+    { "native": "Saya tidak faham", "roman": "SA-ya TEE-da FA-ham", "english": "I don't understand", "category": "survival" },
+    { "native": "Boleh cakap Bahasa Inggeris?", "roman": "BO-leh CHA-kap ba-HA-sa ING-ge-ris", "english": "do you speak English", "category": "survival" },
+    { "native": "Berapa harga?", "roman": "be-RA-pa HAR-ga", "english": "how much", "category": "survival" },
+    { "native": "Di mana?", "roman": "dee MA-na", "english": "where is", "category": "survival" },
+
+    { "native": "satu", "roman": "SA-too", "english": "one", "category": "numbers" },
+    { "native": "dua", "roman": "DOO-a", "english": "two", "category": "numbers" },
+    { "native": "tiga", "roman": "TEE-ga", "english": "three", "category": "numbers" },
+    { "native": "empat", "roman": "UM-pat", "english": "four", "category": "numbers" },
+    { "native": "lima", "roman": "LEE-ma", "english": "five", "category": "numbers" },
+    { "native": "enam", "roman": "e-NAM", "english": "six", "category": "numbers" },
+    { "native": "tujuh", "roman": "TOO-joh", "english": "seven", "category": "numbers" },
+    { "native": "lapan", "roman": "LA-pan", "english": "eight", "category": "numbers" },
+    { "native": "sembilan", "roman": "sem-BEE-lan", "english": "nine", "category": "numbers" },
+    { "native": "sepuluh", "roman": "se-POO-loh", "english": "ten", "category": "numbers" },
+
+    { "native": "kiri", "roman": "KEE-ree", "english": "left", "category": "directions" },
+    { "native": "kanan", "roman": "KA-nan", "english": "right", "category": "directions" },
+    { "native": "jalan terus", "roman": "JA-lan te-ROOS", "english": "straight on", "category": "directions" },
+    { "native": "di sini", "roman": "dee SEE-nee", "english": "here", "category": "directions" },
+    { "native": "stesen", "roman": "STE-sen", "english": "station", "category": "directions" },
+    { "native": "lapangan terbang", "roman": "la-PA-ngan TER-bang", "english": "airport", "category": "directions" },
+
+    { "native": "bil", "roman": "bil", "english": "bill", "category": "food" },
+    { "native": "menu", "roman": "MEH-noo", "english": "menu", "category": "food" },
+    { "native": "vegetarian", "roman": "ve-je-TA-ree-an", "english": "vegetarian", "category": "food" },
+    { "native": "tanpa daging", "roman": "TAN-pa DA-ging", "english": "no meat", "category": "food" },
+    { "native": "sedap", "roman": "se-DAP", "english": "delicious", "category": "food" },
+    { "native": "teh", "roman": "teh", "english": "tea", "category": "food" },
+    { "native": "alahan", "roman": "a-LA-han", "english": "allergy", "category": "food" },
+
+    { "native": "wang", "roman": "wang", "english": "money", "category": "shopping" },
+    { "native": "tunai", "roman": "TOO-nai", "english": "cash", "category": "shopping" },
+    { "native": "kad", "roman": "kad", "english": "card", "category": "shopping" },
+    { "native": "mahal", "roman": "ma-HAL", "english": "expensive", "category": "shopping" },
+    { "native": "resit", "roman": "re-SEET", "english": "receipt", "category": "shopping" },
+
+    { "native": "hari ini", "roman": "HA-ree EE-nee", "english": "today", "category": "time" },
+    { "native": "esok", "roman": "EH-so", "english": "tomorrow", "category": "time" },
+    { "native": "sekarang", "roman": "se-KA-rang", "english": "now", "category": "time" },
+    { "native": "Pukul berapa?", "roman": "POO-kool be-RA-pa", "english": "what time is it", "category": "time" },
+
+    { "native": "polis", "roman": "PO-lees", "english": "police", "category": "emergency" },
+    { "native": "hospital", "roman": "HOS-pi-tal", "english": "hospital", "category": "emergency" },
+    { "native": "Saya sesat", "roman": "SA-ya se-SAT", "english": "I'm lost", "category": "emergency" }
+  ]
+}

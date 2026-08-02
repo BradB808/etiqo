@@ -1,0 +1,70 @@
+{
+  "code": "german",
+  "language": "German",
+  "pronunciationTips": [
+    "W is said like an English v, and v is said like f. Z is 'ts', so Zug is 'tsook'.",
+    "ei is 'eye' and ie is 'ee'. Nein rhymes with 'nine', Bier sounds like 'beer'.",
+    "ch after a, o, u is the rasp in 'loch'. After i, e and consonants it is a soft hiss, close to a whispered h.",
+    "st and sp at the start of a word become 'sht' and 'shp'. Straße is 'SHTRAH-suh'."
+  ],
+  "note": "Sie is the polite you for strangers, du only for friends and children. Hello is Grüß Gott in Austria and Bavaria, Grüezi in Switzerland.",
+  "words": [
+    { "native": "Hallo", "roman": "HAH-loh", "english": "hello", "category": "greetings" },
+    { "native": "Auf Wiedersehen", "roman": "owf VEE-der-zayn", "english": "goodbye", "category": "greetings" },
+    { "native": "Bitte", "roman": "BIT-uh", "english": "please", "category": "greetings" },
+    { "native": "Danke", "roman": "DAHN-kuh", "english": "thank you", "category": "greetings" },
+    { "native": "Entschuldigung", "roman": "ent-SHOOL-di-goong", "english": "excuse me", "category": "greetings" },
+    { "native": "Ja", "roman": "yah", "english": "yes", "category": "greetings" },
+    { "native": "Nein", "roman": "nine", "english": "no", "category": "greetings" },
+
+    { "native": "Wasser", "roman": "VAH-ser", "english": "water", "category": "survival" },
+    { "native": "Essen", "roman": "ESS-en", "english": "food", "category": "survival" },
+    { "native": "Toilette", "roman": "toy-LET-uh", "english": "toilet", "category": "survival" },
+    { "native": "Hilfe", "roman": "HIL-fuh", "english": "help", "category": "survival" },
+    { "native": "Ich verstehe nicht", "roman": "ikh fer-SHTAY-uh nikht", "english": "I don't understand", "category": "survival" },
+    { "native": "Sprechen Sie Englisch?", "roman": "SHPREH-khen zee ENG-lish", "english": "do you speak English", "category": "survival" },
+    { "native": "Wie viel kostet das?", "roman": "vee feel KOS-tet dahs", "english": "how much", "category": "survival" },
+    { "native": "Wo ist", "roman": "voh ist", "english": "where is", "category": "survival" },
+
+    { "native": "eins", "roman": "eyns", "english": "one", "category": "numbers" },
+    { "native": "zwei", "roman": "tsvy", "english": "two", "category": "numbers" },
+    { "native": "drei", "roman": "dry", "english": "three", "category": "numbers" },
+    { "native": "vier", "roman": "feer", "english": "four", "category": "numbers" },
+    { "native": "fünf", "roman": "fuenf, lips rounded on the ü", "english": "five", "category": "numbers" },
+    { "native": "sechs", "roman": "zeks", "english": "six", "category": "numbers" },
+    { "native": "sieben", "roman": "ZEE-ben", "english": "seven", "category": "numbers" },
+    { "native": "acht", "roman": "ahkht", "english": "eight", "category": "numbers" },
+    { "native": "neun", "roman": "noyn", "english": "nine", "category": "numbers" },
+    { "native": "zehn", "roman": "tsayn", "english": "ten", "category": "numbers" },
+
+    { "native": "links", "roman": "links", "english": "left", "category": "directions" },
+    { "native": "rechts", "roman": "rekhts", "english": "right", "category": "directions" },
+    { "native": "geradeaus", "roman": "guh-RAH-duh-owss", "english": "straight on", "category": "directions" },
+    { "native": "hier", "roman": "heer", "english": "here", "category": "directions" },
+    { "native": "Bahnhof", "roman": "BAHN-hohf", "english": "station", "category": "directions" },
+    { "native": "Flughafen", "roman": "FLOOK-hah-fen", "english": "airport", "category": "directions" },
+
+    { "native": "die Rechnung", "roman": "dee REKH-noong", "english": "bill", "category": "food" },
+    { "native": "die Speisekarte", "roman": "dee SHPY-zuh-kar-tuh", "english": "menu", "category": "food" },
+    { "native": "vegetarisch", "roman": "veh-geh-TAH-rish", "english": "vegetarian", "category": "food" },
+    { "native": "ohne Fleisch", "roman": "OH-nuh flysh", "english": "no meat", "category": "food" },
+    { "native": "lecker", "roman": "LEK-er", "english": "delicious", "category": "food" },
+    { "native": "Bier", "roman": "beer", "english": "beer", "category": "food" },
+    { "native": "Allergie", "roman": "ah-ler-GEE", "english": "allergy", "category": "food" },
+
+    { "native": "Geld", "roman": "gelt", "english": "money", "category": "shopping" },
+    { "native": "Bargeld", "roman": "BAR-gelt", "english": "cash", "category": "shopping" },
+    { "native": "Karte", "roman": "KAR-tuh", "english": "card", "category": "shopping" },
+    { "native": "teuer", "roman": "TOY-er", "english": "expensive", "category": "shopping" },
+    { "native": "Quittung", "roman": "KVIT-oong", "english": "receipt", "category": "shopping" },
+
+    { "native": "heute", "roman": "HOY-tuh", "english": "today", "category": "time" },
+    { "native": "morgen", "roman": "MOR-gen", "english": "tomorrow", "category": "time" },
+    { "native": "jetzt", "roman": "yetst", "english": "now", "category": "time" },
+    { "native": "Wie spät ist es?", "roman": "vee shpayt ist ess", "english": "what time is it", "category": "time" },
+
+    { "native": "Polizei", "roman": "po-li-TSY", "english": "police", "category": "emergency" },
+    { "native": "Krankenhaus", "roman": "KRAN-ken-howss", "english": "hospital", "category": "emergency" },
+    { "native": "Ich habe mich verlaufen", "roman": "ikh HAH-buh mikh fer-LOW-fen", "english": "I'm lost", "category": "emergency" }
+  ]
+}

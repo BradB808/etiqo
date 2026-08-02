@@ -1,0 +1,464 @@
+{
+  "id": "lu",
+  "tagline": "Three languages, one word to learn: Moien",
+  "overview": "Luxembourg is a wealthy, discreet grand duchy roughly the size of a large county, where three languages share the day: Luxembourgish for identity, French for service and law, German for the newspapers. Nearly half of residents are foreign nationals and more than 200,000 people cross a border to work here every morning, so the social code is polite, formal and quietly international rather than folkloric. Underneath the banks and the EU institutions sits a small, village-rooted, Catholic country that keeps its traditions — bonfires, hopping processions, a funfair running since 1340 — with total seriousness.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 5,
+    "directness": 3,
+    "personalSpace": 4,
+    "hierarchy": 3,
+    "expressiveness": 2
+  },
+  "greeting": {
+    "native": "Moien",
+    "roman": "Moien",
+    "english": "Hello",
+    "note": "A handshake with anyone new; among friends it is three light cheek kisses, not two — let the Luxembourger lead."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Greetings here are formal, warm and multilingual. The single highest-value thing a visitor can do is open in Luxembourgish before switching to whatever language actually works.",
+      "rules": [
+        {
+          "title": "Moien opens everything",
+          "body": "'Moien' works as hello all day, not just in the morning, and you say it walking into a bakery, a doctor's waiting room, a small shop and often a lift. Leaving, it's 'Äddi' or 'Merci, äddi'. Two words of Luxembourgish from a foreigner are appreciated out of all proportion in a country whose own language was only made official in 1984.",
+          "severity": "important",
+          "do": "Say Moien entering any small shop or waiting room, Äddi on the way out",
+          "dont": "Don't open in English or French without a Moien in front of it"
+        },
+        {
+          "title": "Three kisses, not two",
+          "body": "Among friends and family, Luxembourgers greet with three light cheek kisses — a local signature that catches out visitors braced for the French two. In business, at a first meeting, or with anyone noticeably older, it is a handshake instead. Let the Luxembourger set the direction and the count.",
+          "severity": "good-to-know",
+          "do": "Shake hands with anyone new, and let friends lead on the three kisses",
+          "dont": "Don't peel away after two kisses — there is a third one coming"
+        },
+        {
+          "title": "Ask which language, don't assume",
+          "body": "Luxembourgish is the national language, French dominates restaurants, shops and legislation, German carries the press and primary schooling, and English is fine in the capital and in finance. Around half the people you meet are not Luxembourgish nationals. Open with Moien and then ask — 'Français, Deutsch, English?' — rather than guessing.",
+          "severity": "important",
+          "do": "Open with Moien, then ask which language suits the other person",
+          "dont": "Don't assume the person serving you speaks Luxembourgish or German"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "The food is Germanic in weight and French in technique, and the restaurant scene is as Portuguese and Italian as it is Luxembourgish. Timing is strict at both ends of the day.",
+      "rules": [
+        {
+          "title": "Eat the smoked collar and the potato cakes",
+          "body": "The national dish is Judd mat Gaardebounen, smoked pork collar with broad beans; Bouneschlupp is the green-bean soup; Gromperekichelcher, deep-fried potato cakes, are what you buy at markets and at the Schueberfouer. Say 'Gudden Appetit' before starting, and keep both wrists on the table rather than a hand in your lap.",
+          "severity": "good-to-know",
+          "do": "Say Gudden Appetit, and order Judd mat Gaardebounen at least once",
+          "dont": "Don't eat with one hand under the table — keep both wrists in view"
+        },
+        {
+          "title": "Order the Moselle, and mind the limit",
+          "body": "Luxembourg's stretch of the Moselle makes crisp Riesling, Auxerrois, Elbling and Rivaner, and above all Crémant de Luxembourg, which locals drink as an everyday apéro rather than a celebration. Toast 'Prost' with eye contact. The drink-drive limit is 0.5 grams per litre, 0.2 for drivers with under two years' licence, and roadside checks are common.",
+          "severity": "essential",
+          "do": "Order a Crémant as an apéro, and leave the car if you're drinking",
+          "dont": "Don't drive after two glasses — the limit and the enforcement are strict"
+        },
+        {
+          "title": "Lunch is real, dinner is early",
+          "body": "Lunch runs 12:00 to 14:00 and in the business world it is a genuine sit-down meal, not a sandwich at the desk. Dinner starts around 19:00 and many kitchens stop at 21:30, with plenty of restaurants closed Sunday evening and Monday. Book Thursday and Friday nights in the capital, when the after-work crowd fills the Grund.",
+          "severity": "good-to-know",
+          "do": "Book ahead for Thursday and Friday nights in Luxembourg City",
+          "dont": "Don't turn up hungry at 21:45 expecting a kitchen to still be open"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Being asked into a Luxembourgish home is a real step in a friendship, and the evening has a shape: apéro, then dinner, then more time than you planned.",
+      "rules": [
+        {
+          "title": "Punctual, with a bottle in hand",
+          "body": "An invitation for 19:30 means 19:30, with a five to ten minute grace window and a phone call beyond it. Bring a bottle — a local Crémant is the perfect answer — or good chocolate, or flowers in odd numbers, unwrapped, and never chrysanthemums, which are grave flowers here as across the region.",
+          "severity": "important",
+          "do": "Arrive within ten minutes of the stated time and bring a Crémant",
+          "dont": "Don't arrive empty-handed or hand over an even-numbered bouquet"
+        },
+        {
+          "title": "The apéro is the warm-up, not the meal",
+          "body": "Evenings begin with an apéro — a Crémant or a bitter aperitif with nibbles — that can run an hour before anyone sits down. Don't fill up on the snacks, don't hover over the table, and don't check your watch; the pace is deliberate. Compliment the house and the cooking, never the cost of anything in the room.",
+          "severity": "good-to-know",
+          "do": "Pace yourself through the apéro and let dinner arrive when it arrives",
+          "dont": "Don't ask what the house or the wine cost — money talk lands badly"
+        },
+        {
+          "title": "Children will knock on your door",
+          "body": "On 2 February, Liichtmëssdag, children go house to house carrying lanterns and singing 'Léiwer Härgottsblieschen', and they expect sweets or small change — have something ready. Children's presents come from Kleeschen on 6 December rather than on the 25th, and the Buergbrennen bonfires on the first Sunday of Lent are an open village invitation.",
+          "severity": "good-to-know",
+          "do": "Keep sweets by the door on 2 February, and go to the Buergbrennen",
+          "dont": "Don't wave lantern-carrying children away — the tradition is serious"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Conversation is polite, low-volume and privacy-conscious. Discretion migrated out of the banking sector and into ordinary social life a long time ago.",
+      "rules": [
+        {
+          "title": "Discretion is the house style",
+          "body": "Don't ask what people earn, what they do at the bank, or who their clients are. Wealth is present everywhere and displayed almost nowhere, and probing questions about money read as genuinely bad manners. Talk about food, football, hiking in the Mullerthal, or where everybody is from.",
+          "severity": "important",
+          "do": "Keep first conversations to travel, food, sport and the weather",
+          "dont": "Don't ask about salaries, property prices or anyone's bank clients"
+        },
+        {
+          "title": "Ask people where they're from",
+          "body": "Roughly 47% of residents are not Luxembourgish nationals, the Portuguese community is the largest single group, and over 200,000 cross-border commuters arrive daily from France, Belgium and Germany. 'Where are you from?' is a normal and welcome opener here rather than a loaded one — the mistake is assuming the answer before you ask.",
+          "severity": "good-to-know",
+          "do": "Ask rather than guess where someone is from — it's a normal question",
+          "dont": "Don't assume the person you're talking to is a Luxembourgish national"
+        },
+        {
+          "title": "Disagree quietly, or not at all",
+          "body": "Confrontation is avoided. Disagreement arrives as 'that could be complicated' or a long pause rather than a flat no, and voices stay low in restaurants and on the tram. Raising yours in a shop or an office ends the conversation in your disfavour. Humour is dry, and locals mock the country's size themselves — you shouldn't.",
+          "severity": "important",
+          "do": "Take 'that's complicated' as a no, and keep your volume down",
+          "dont": "Don't joke about the country being tiny — that one belongs to them"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Luxembourgers dress a notch smarter than their neighbours and a long way short of flashy. The other constraint is the city itself, which is built across a ravine.",
+      "rules": [
+        {
+          "title": "Dark, neat, no logos",
+          "body": "Finance, the EU institutions and government run on proper suits and understated tailoring, and even outside them people dress carefully. Visible branding and obvious flash read as trying too hard in a place with real money. Good shoes matter more than an expensive jacket, and a suit that fits beats a designer one that doesn't.",
+          "severity": "good-to-know",
+          "do": "Default to dark, well-cut and unbranded for anything professional",
+          "dont": "Don't turn up to a Kirchberg meeting in jeans and trainers"
+        },
+        {
+          "title": "Shoes for a city built on a cliff",
+          "body": "Luxembourg City is stacked in layers — the Ville Haute above, the Grund and Pfaffenthal in the ravine below — linked by steep stairs, cobbles and two free public lifts. Walkable shoes are a practical requirement, not a style choice, and the weather is Atlantic: grey, damp and changeable, so carry a light rain layer most of the year.",
+          "severity": "good-to-know",
+          "do": "Wear shoes you can take cobbles and 200 steps in, plus a rain layer",
+          "dont": "Don't rely on heels or smooth soles for the Old Town's stairs"
+        },
+        {
+          "title": "Processions are religion, not spectacle",
+          "body": "This is a Catholic country with two big living traditions: the Oktav pilgrimage to Our Lady of Luxembourg in spring, and the UNESCO-listed hopping procession at Echternach on Whit Tuesday, where thousands dance sideways through the town. Cover shoulders and knees in the Cathedral, stand aside for participants, and stay out of the route.",
+          "severity": "important",
+          "do": "Cover up in the Cathedral and watch processions from the kerb",
+          "dont": "Don't step into the Echternach procession for a better camera angle"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Business is formal, minuted, multilingual and slower than the size of the country suggests. Compliance culture from the finance sector shapes almost everything.",
+      "rules": [
+        {
+          "title": "Punctual, minuted, and slower than you expect",
+          "body": "Meetings start on time, follow an agenda and produce written minutes; being ten minutes late needs a call rather than an apology on arrival. Decisions are consensual and pass through more people than the room suggests, and the finance sector's compliance culture generates paperwork you cannot shortcut. Patience reads as competence here.",
+          "severity": "essential",
+          "do": "Arrive five minutes early and follow up in writing the same day",
+          "dont": "Don't push for a decision in the room or treat compliance as red tape"
+        },
+        {
+          "title": "Formality by default, in three languages",
+          "body": "Use 'Monsieur' or 'Madame' plus the surname and the formal vous or Sie until you are invited otherwise; the switch to first names comes later than in the Netherlands or Scandinavia. Written business is commonly French or English, so ask which the other side prefers. Cards are exchanged without ceremony but the titles on them get used.",
+          "severity": "important",
+          "do": "Ask which language the other side prefers for written correspondence",
+          "dont": "Don't jump to first names just because everyone speaks good English"
+        },
+        {
+          "title": "The country runs on a commuter clock",
+          "body": "About half the workforce crosses a border to get here, so the motorways and city approaches jam from 07:30 to 09:00 and again from 16:30 to 18:30, and meetings cluster in between. Offices thin out on Friday afternoons, August is dead, and there are eleven public holidays including National Day on 23 June.",
+          "severity": "good-to-know",
+          "do": "Schedule meetings between 09:30 and 16:00 to dodge the commuter jams",
+          "dont": "Don't plan anything important for August or the week of 23 June"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Public life is orderly, quiet and startlingly convenient. One policy surprises every visitor, and one habit — Sunday silence — catches them out a day later.",
+      "rules": [
+        {
+          "title": "All public transport is free",
+          "body": "Since 29 February 2020 Luxembourg has been the first country to make public transport free nationwide: second-class trains, trams and buses, with no ticket and nothing to validate. First-class rail and journeys continuing over the border still need a ticket, bought as far as the frontier station. Otherwise you simply get on.",
+          "severity": "good-to-know",
+          "do": "Ride trams, buses and second-class trains for nothing, countrywide",
+          "dont": "Don't buy a ticket for a domestic journey — you genuinely don't need one"
+        },
+        {
+          "title": "Sunday is closed and quiet",
+          "body": "Most shops shut on Sunday, with limited morning opening in the capital, and nearly everything closes on the eleven public holidays. Noisy DIY, mowing and loud music on Sundays or after 22:00 will bring a neighbour to your door, and the commune will back them. Recycling is sorted rigorously into blue Valorlux bags, glass banks and separate paper collections.",
+          "severity": "important",
+          "do": "Do your shopping by Saturday evening and keep Sundays quiet",
+          "dont": "Don't drill, mow or run a noisy machine on a Sunday or after 22:00"
+        },
+        {
+          "title": "Driving, fuel and the parking trap",
+          "body": "Fuel and tobacco are cheaper here than in all three neighbouring countries, so border filling stations are permanently busy with 'tank tourists'. In the capital, street parking is expensive, time-limited and enforced without sentiment — use a park-and-ride and take the free tram in. Speed cameras are fixed, signposted and unforgiving.",
+          "severity": "good-to-know",
+          "do": "Park at a park-and-ride and take the free tram into the centre",
+          "dont": "Don't leave a car on a city street without checking the parking rules"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "The sore points are all about being underestimated: as a tax arrangement, as a language, or as a country at all. The monarchy and the wartime past both sit close to the surface.",
+      "rules": [
+        {
+          "title": "Don't reduce it to a tax haven",
+          "body": "Luxembourg is a founding EU member hosting the European Court of Justice, the European Investment Bank and the Secretariat of the European Parliament, and finance employs a large slice of the country. Tax-haven jokes and LuxLeaks references land as accusations against people's employers. The national motto, in Luxembourgish, is 'Mir wëlle bleiwe wat mir sinn' — we want to remain what we are.",
+          "severity": "important",
+          "do": "Ask about the EU institutions and the fund industry with real curiosity",
+          "dont": "Don't open with tax-haven jokes or 'is this even a real country'"
+        },
+        {
+          "title": "The Grand Duke, and National Day",
+          "body": "Grand Duke Guillaume acceded on 3 October 2025 after his father Henri abdicated, and the monarchy is popular and treated with affection rather than deference. National Day on 23 June is the country's biggest party, with a torchlight procession and fireworks on the eve of the 22nd, then a parade, a Te Deum and street celebrations. Locals tease the family; visitors shouldn't.",
+          "severity": "good-to-know",
+          "do": "Come for the 22 June torchlight procession and fireworks if you can",
+          "dont": "Don't make jokes at the Grand Ducal family's expense as an outsider"
+        },
+        {
+          "title": "The law, said plainly",
+          "body": "Same-sex marriage has been legal since 2015 and Luxembourg sits near the top of European LGBTQ+ rights rankings — a serving prime minister married his husband while in office. Since 2023 adults may grow up to four cannabis plants at home and carry up to three grams, but buying, selling and consuming in public all remain illegal, so 'legalised' is a long way from 'smoke it on the street'.",
+          "severity": "essential",
+          "do": "Treat the cannabis rules as home-only — public use is still an offence",
+          "dont": "Don't assume cannabis is on sale here; there is no legal retail market"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a bakery in Luxembourg City. What comes out of your mouth first?",
+      "options": [
+        "Bonjour — French is the language of shops here",
+        "Moien, which works as hello all day whatever the language",
+        "Guten Morgen, since German is the school language",
+        "Nothing, until you've decided what to order"
+      ],
+      "answer": 1,
+      "explain": "'Moien' is the Luxembourgish hello, used all day, and it is the one word from a visitor that reliably delights people. Then ask which language suits.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You board a tram in Luxembourg City. Where do you buy a ticket?",
+      "options": [
+        "From the machine at the stop, before boarding",
+        "From the driver, in cash only",
+        "On the app, within ten minutes of boarding",
+        "Nowhere — all domestic public transport is free"
+      ],
+      "answer": 3,
+      "explain": "Since 2020 Luxembourg has been the first country with free nationwide public transport. Only first-class rail and cross-border journeys need a ticket.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "Your Luxembourgish host offers you a Crémant before dinner. What is it?",
+      "options": [
+        "A local Moselle sparkling wine, drunk as an everyday apéro",
+        "A bitter herbal digestif taken after the meal",
+        "A plum brandy distilled in the Ardennes",
+        "A wheat beer brewed in the Grund since the 1800s"
+      ],
+      "answer": 0,
+      "explain": "Crémant de Luxembourg is the country's sparkling wine, and locals open it as a casual apéro rather than saving it for celebrations.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "It's 2 February and children with lanterns are singing at your door. What do you do?",
+      "options": [
+        "Explain politely that you're only a visitor and close the door",
+        "Give money only — sweets are considered impolite",
+        "Hand out sweets or small change; it's Liichtmëssdag",
+        "Join the group and walk on to the next house with them"
+      ],
+      "answer": 2,
+      "explain": "Liichtmëssdag sends children door to door with lanterns singing 'Léiwer Härgottsblieschen'. Sweets or a few coins are the expected answer.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "A Luxembourgish colleague says your plan 'could be complicated'. What does that mean?",
+      "options": [
+        "They want more detail before deciding",
+        "It's a polite no — pushing will only make it firmer",
+        "There's a legal obstacle they aren't allowed to discuss",
+        "They agree, but the timing is wrong"
+      ],
+      "answer": 1,
+      "explain": "Direct refusals are avoided here. 'Complicated', a hedge or a long pause is the local no, and repeating the ask hardens it.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You're setting a meeting in Luxembourg City. Which slot is the worst choice?",
+      "options": [
+        "10:30 on a Tuesday",
+        "14:00 on a Wednesday",
+        "11:00 on a Thursday",
+        "08:00 on a Monday, in the middle of the commuter rush"
+      ],
+      "answer": 3,
+      "explain": "Over 200,000 people cross a border to work here daily, so the approaches jam from 07:30 to 09:00 and 16:30 to 18:30. Meetings live in between.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You're in Echternach on Whit Tuesday and the hopping procession is passing. What now?",
+      "options": [
+        "Watch from the kerb, dressed modestly, and stay out of the route",
+        "Join the back of the procession — visitors are encouraged to",
+        "Photograph from inside the column, where the light is better",
+        "Avoid the town entirely; outsiders aren't welcome"
+      ],
+      "answer": 0,
+      "explain": "The Echternach hopping procession is a UNESCO-listed religious event, not a parade. Spectators are welcome; stepping into the route to film is not.",
+      "difficulty": 3,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Cannabis in Luxembourg — what is actually legal?",
+      "options": [
+        "Nothing; possession of any amount is a criminal offence",
+        "Everything; licensed shops sell it over the counter",
+        "Growing up to four plants at home and carrying up to three grams",
+        "Consuming it in public, but not growing or buying it"
+      ],
+      "answer": 2,
+      "explain": "Since 2023 home cultivation of four plants and possession of up to three grams are permitted, but buying, selling and using it in public remain illegal.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "It's a bright Sunday and you want to hang a picture in your rented flat. What's the issue?",
+      "options": [
+        "Nothing — noise rules only apply after 22:00",
+        "Sunday is protected quiet time and drilling will draw complaints",
+        "You need the landlord's written permission for any fixing",
+        "Hardware shops open on Sunday, so it's the normal day to do it"
+      ],
+      "answer": 1,
+      "explain": "Sundays and public holidays are quiet by convention and by municipal rule, as are nights after 22:00. Neighbours notice, and the commune backs them.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You suggest a 12:30 working lunch with a Luxembourgish client. What should you expect?",
+      "options": [
+        "A quick sandwich at the desk between meetings",
+        "A polite refusal — lunch is private time here",
+        "A proper sit-down meal running well past the hour",
+        "Coffee only, with the real meal at 15:00"
+      ],
+      "answer": 2,
+      "explain": "Lunch between 12:00 and 14:00 is a genuine meal in Luxembourg's business culture, and it usually does more relationship work than the meeting either side.",
+      "difficulty": 1,
+      "category": "dining"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Moien",
+      "roman": "Moien",
+      "english": "Hello",
+      "context": "Works all day, everywhere — shops, lifts, waiting rooms, offices"
+    },
+    {
+      "native": "Merci",
+      "roman": "Merci",
+      "english": "Thank you",
+      "context": "Same word in Luxembourgish and French — use it constantly"
+    },
+    {
+      "native": "Wann ech gelift",
+      "roman": "Wann ech gelift",
+      "english": "Please",
+      "context": "The full Luxembourgish 'please'; also means 'you're welcome'"
+    },
+    {
+      "native": "Pardon",
+      "roman": "Pardon",
+      "english": "Sorry / excuse me",
+      "context": "To squeeze past on a tram or apologise for a small mistake"
+    },
+    {
+      "native": "Äddi",
+      "roman": "Äddi",
+      "english": "Goodbye",
+      "context": "The standard farewell; 'Merci, äddi' leaving any shop"
+    },
+    {
+      "native": "Prost",
+      "roman": "Prost",
+      "english": "Cheers",
+      "context": "Toast with eye contact, ideally over a local Crémant"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Say 'Moien' entering any shop, waiting room or small lift",
+    "All buses, trams and second-class trains are free — just get on",
+    "Ask which language suits before launching into French or German",
+    "Three cheek kisses among friends, a handshake with anyone new",
+    "Sundays are quiet and shops are shut — buy what you need Saturday",
+    "Arrive within ten minutes of an invitation time, with a bottle"
+  ],
+  "taboos": [
+    {
+      "title": "Tax-haven jokes",
+      "why": "Finance and the fund industry employ a large share of the country. The joke reads as an accusation aimed at whoever you are talking to, not as light banter."
+    },
+    {
+      "title": "Assuming everyone speaks German",
+      "why": "German carries the press and primary school, but French runs the service sector and Luxembourgish carries identity. Defaulting to German with an older Luxembourger also touches the wartime annexation, when the occupier banned the other two languages."
+    },
+    {
+      "title": "Calling it a region of Belgium or Germany",
+      "why": "Luxembourg is a sovereign grand duchy and a founding member of the EU. Being described as a province of a neighbour is the single most reliable way to cool a conversation."
+    },
+    {
+      "title": "Asking what things cost",
+      "why": "Wealth here is real and deliberately invisible. Questions about salaries, house prices or the value of anything in someone's home read as genuinely poor manners."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Three cheek kisses",
+      "meaning": "The standard greeting between friends and family. The third one is the local signature and it catches out anyone expecting the French two.",
+      "warning": false
+    },
+    {
+      "gesture": "Tapping a finger against your temple",
+      "meaning": "Calls someone an idiot, and across the German-speaking world it is treated as a real insult rather than a joke. Avoid it entirely, including in traffic.",
+      "warning": true
+    },
+    {
+      "gesture": "A raised hand to a driver in a village street",
+      "meaning": "Streets are narrow and someone always has to give way; the raised hand of thanks is expected in return, and skipping it marks you out.",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "The Schueberfouer funfair has run since 1340, when John the Blind founded it as a sheep market — the sheep still survive in the Hämmelsmarsch parade that opens it.",
+    "In 2017 Luxembourg passed a law giving companies ownership of resources they extract in space, turning a landlocked country of some 660,000 people into an asteroid-mining hub.",
+    "Luxembourgish only became an official national language in 1984, and the national motto — 'Mir wëlle bleiwe wat mir sinn', we want to remain what we are — is written in it.",
+    "Echternach's Whit Tuesday procession, in which thousands hop sideways through the streets to a single repeated tune, is on UNESCO's intangible cultural heritage list."
+  ],
+  "tipping": {
+    "summary": "Service is included by law — round up, and 5-10% only for something special",
+    "restaurant": "Round up; 5-10% for a genuinely good meal",
+    "taxi": "Round up to the nearest euro",
+    "hotel": "€1-2 a bag; nothing routine expected",
+    "cafeBar": "Leave the coins on the saucer, or nothing"
+  },
+  "bestPhrase": "Moien (Hello) — one word of Luxembourgish, and every counter in the country softens"
+}

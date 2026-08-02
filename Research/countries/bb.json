@@ -1,0 +1,464 @@
+{
+  "id": "bb",
+  "tagline": "Greet first, ask second — manners open every door",
+  "overview": "Barbados is warmer in temperament than its party-island reputation suggests, and considerably more formal: this is a churchgoing, well-dressed, courteous country where the greeting comes before the question and titles survive well into middle age. Bajans are proud of a distinct identity that is neither Jamaican nor British — independent since 1966 and a republic since 2021 — and they notice quickly whether a visitor has bothered to learn the difference. Get the small courtesies right and the island opens up; skip them and you will be served politely and remembered as rude.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 3,
+    "directness": 3,
+    "personalSpace": 3,
+    "hierarchy": 3,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "Good mornin'",
+    "roman": "Good mornin'",
+    "english": "Good morning",
+    "note": "Said to the whole room on entering, with a nod or a handshake, and it comes before your question rather than after it."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Barbados runs on a courtesy that is unusually formal for the Caribbean, and the greeting is the load-bearing part of it. Almost every interaction that goes wrong for a visitor here goes wrong in the first three seconds.",
+      "rules": [
+        {
+          "title": "Greet before you ask for anything",
+          "body": "Walking into a shop, a bank, a minibus or a government office and opening with your question is genuinely rude here. Lead with 'Good morning', 'Good afternoon' or 'Good night' to the room, wait for it to come back, and then ask. This single habit changes how you are treated for the rest of the transaction, and Bajans will tell you it is the clearest marker of who was raised properly.",
+          "severity": "essential",
+          "do": "Say good morning or good afternoon out loud before your first question",
+          "dont": "Don't open with 'excuse me, where's the...' — greet the room first"
+        },
+        {
+          "title": "Mr, Mrs and Miss until you're told otherwise",
+          "body": "Barbadians use titles far longer than most English-speaking countries: someone older than you is Mr or Mrs plus surname, and 'Miss' on its own is a perfectly polite way to address a woman whose name you don't know. Older Bajans in particular expect this from strangers and from anyone younger. First names arrive when they are offered, not when you decide it's friendlier.",
+          "severity": "important",
+          "do": "Use Mr or Mrs plus surname with anyone older until invited to drop it",
+          "dont": "Don't first-name an older Bajan on introduction, however casual the setting"
+        },
+        {
+          "title": "'Good night' is a hello",
+          "body": "After dark, the greeting when you arrive is 'Good night' — it is not a farewell, and hearing it as one confuses visitors nightly. 'Good evening' is used too, but 'Good night' is the Bajan default and works for both arriving and leaving. Among friends you'll also hear 'Wuh gine on?', which means what's going on, and the answer is simply 'Aarite'.",
+          "severity": "good-to-know",
+          "do": "Greet people with 'Good night' when you walk in after dark",
+          "dont": "Don't assume 'Good night' means someone is leaving the conversation"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Bajan food is its own tradition — flying fish and cou-cou, macaroni pie at every lunch, pudding and souse on a Saturday, the Oistins fish fry on a Friday night. The rules that catch visitors out are around drinking and the bill, not the food.",
+      "rules": [
+        {
+          "title": "Wait for grace at a Bajan table",
+          "body": "In many Barbadian homes someone says grace before anyone eats, and starting on your plate while the family is still bowing their heads is a small, memorable error. Wait, follow the host's lead, and don't serve yourself first at a shared table. Barbados remains a strongly churchgoing country and this survives in households that aren't otherwise formal.",
+          "severity": "important",
+          "do": "Keep your hands off the plate until grace is finished and the host starts",
+          "dont": "Don't dig in the moment food lands in front of you at a family table"
+        },
+        {
+          "title": "Rum shops sell bottles, not measures",
+          "body": "There are said to be well over a thousand rum shops on an island 21 miles long, and the format is the same everywhere: you buy a flask or a bottle, plus ice and a chaser, and it gets shared around the group with a slap of dominoes in the background. Ordering a single measure marks you as a tourist. Mount Gay traces its deeds to 1703, and Banks is the beer you order when you don't want rum.",
+          "severity": "good-to-know",
+          "do": "Buy a flask with ice and a chaser and share it around the table",
+          "dont": "Don't order rum by the single glass in a rum shop and drink it alone"
+        },
+        {
+          "title": "The service charge is already on the bill",
+          "body": "Restaurant bills in Barbados usually show 17.5% VAT and a separate 10% service charge, and that 10% is the tip. Read the bottom of the bill before you add anything, because doubling up is common among visitors and never corrected. If there is no service charge line, 10% in cash is the norm.",
+          "severity": "important",
+          "do": "Read the bill for a 10% service line before you add a tip",
+          "dont": "Don't tip 15% on top of a bill that already carries a service charge"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Bajan hospitality centres on Sunday lunch and on feeding you considerably more than you intended to eat. An invitation home is a real one, not a politeness.",
+      "rules": [
+        {
+          "title": "Sunday lunch is the real invitation",
+          "body": "The big meal of the week lands after church on Sunday — rice and peas, macaroni pie, stew or baked chicken, plenty of it — and being asked means you have been taken seriously. Arrive close to the time you were given, dress as though you might have come from church, and don't eat and dash. The afternoon is the point.",
+          "severity": "important",
+          "do": "Turn up on time for Sunday lunch and stay for the afternoon",
+          "dont": "Don't treat a Sunday lunch invitation as a quick meal you can leave early"
+        },
+        {
+          "title": "Bring rum, wine or something sweet",
+          "body": "Nobody arrives at a Bajan home empty-handed. A bottle of rum, wine, a cake, or Barbadian black cake around Christmas all land well, and something from your own country is even better received. Your host will wave it off and then put it straight on the table.",
+          "severity": "important",
+          "do": "Bring a bottle of rum, wine or a cake when you're invited to a home",
+          "dont": "Don't turn up with nothing because they said not to bring anything"
+        },
+        {
+          "title": "Shoes off, and accept the plate",
+          "body": "Many Bajan households take shoes off at the door, so glance at the pile by the entrance and offer before you walk in. When food appears, take it — refusing outright reads as refusing the welcome rather than the meal, and 'I've already eaten' will simply be ignored. Expect to be sent home with a container of something.",
+          "severity": "good-to-know",
+          "do": "Offer to take your shoes off and accept at least a small plate",
+          "dont": "Don't refuse food flatly; take a little and say what you liked about it"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Bajans are more understated than the cruise-ship version of the Caribbean suggests: dry, observant, and quick to notice showing off. Volume and swagger travel badly here.",
+      "rules": [
+        {
+          "title": "Bajan dialect is a language, not an accent",
+          "body": "Bajan Creole has its own grammar and vocabulary and most people move between it and standard English depending on who they're talking to. Enjoy it, ask what a phrase means, and pick up 'Wuh gine on?' — but do not perform an impression of it back at anyone. Mimicry of Caribbean speech by visitors reads as mockery, whatever the intention.",
+          "severity": "important",
+          "do": "Ask what a Bajan phrase means and use it plainly if you like it",
+          "dont": "Don't imitate the accent or answer someone in a put-on Caribbean voice"
+        },
+        {
+          "title": "Quieter than you expect",
+          "body": "Outside Crop Over and a Friday night in Oistins, Barbados is a low-volume country. Loud complaining in a restaurant, shouting across a shop, or holding forth about how things are done back home all land badly and get met with impeccable politeness and zero cooperation. Humour is dry and often at your expense; take it well.",
+          "severity": "important",
+          "do": "Keep your voice down and make your complaint quietly and specifically",
+          "dont": "Don't raise your voice in public — it loses you the room instantly"
+        },
+        {
+          "title": "Church and family come up early",
+          "body": "'Which church you go to?' and questions about your family are normal opening small talk rather than an intrusion, and a straight, friendly answer is all that's needed. Politics, by contrast, is followed closely and argued about robustly among Bajans, and visitors are better off listening than picking a party. Cricket is always a safe subject and always a long one.",
+          "severity": "good-to-know",
+          "do": "Answer questions about family and church warmly, then ask about cricket",
+          "dont": "Don't take a side in Barbadian party politics as an outsider"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Barbados dresses up. Church, dinner, town and any occasion at all are treated as reasons to look pressed, and there are two clothing rules here that carry actual legal weight.",
+      "rules": [
+        {
+          "title": "Camouflage is illegal here",
+          "body": "Wearing camouflage or disruptive-pattern clothing in public is an offence in Barbados under the Defence Act — it is reserved for the Barbados Defence Force. This covers shorts, t-shirts, hats, children's clothes and backpacks, items are seized at the airport, and the penalty on paper runs to a substantial fine or imprisonment. Leave anything camo-print at home; there is no tourist exemption.",
+          "severity": "essential",
+          "do": "Check your bags for camo prints before you fly and leave them behind",
+          "dont": "Don't pack camouflage clothing, hats or bags, including children's items"
+        },
+        {
+          "title": "Swimwear stays at the beach",
+          "body": "Every beach in Barbados is public by law, but the beach is where swimwear belongs — walking into a supermarket, a bank or a Bridgetown street in a bikini or bare-chested is read as disrespectful even on the west coast. Throw on a cover-up and shoes before you leave the sand. Topless and nude sunbathing are not permitted anywhere on the island.",
+          "severity": "essential",
+          "do": "Put on a cover-up and shoes before leaving the beach for a shop or street",
+          "dont": "Don't go topless or walk through town in swimwear anywhere in Barbados"
+        },
+        {
+          "title": "Bajans dress up — so should you",
+          "body": "For church, a restaurant dinner, a funeral or a trip into town, Barbadians turn out neat and pressed regardless of the heat, and several hotel restaurants have an evening dress code that excludes shorts and vests for men. Grooming is noticed. Casual is fine by day, but arriving anywhere in the evening looking like you came straight off a boat marks you out.",
+          "severity": "good-to-know",
+          "do": "Pack one smart evening outfit and proper shoes for dinner",
+          "dont": "Don't wear vests, beach shorts or flip-flops to an evening restaurant"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Barbados is a well-established financial and professional centre with a formal business culture that surprises people expecting island improvisation. It is also a country of under 300,000 people where reputation travels instantly.",
+      "rules": [
+        {
+          "title": "Punctual in the office, relaxed outside it",
+          "body": "Turn up on time for meetings and appointments; Barbadian professional life runs to the clock, and lateness from a visitor is noted even when nobody mentions it. Social arrangements are looser, and a party at eight means nine. Business dress stays formal — jackets in banking and law despite the temperature — and titles are used until relationships are established.",
+          "severity": "important",
+          "do": "Arrive on time and dressed formally for any professional meeting",
+          "dont": "Don't apply island time to a business appointment or a court date"
+        },
+        {
+          "title": "It is a very small island",
+          "body": "With fewer than 300,000 people, everyone in a given sector knows everyone, and a personal introduction is worth more than any cold approach. Rudeness to a receptionist gets back to the person you were trying to impress, usually before you leave the building. Take the time for relationship-building conversation before the agenda; skipping it reads as cold.",
+          "severity": "essential",
+          "do": "Get a personal introduction and treat everyone in the building the same",
+          "dont": "Don't badmouth a competitor or a former partner — it will get back"
+        },
+        {
+          "title": "Crop Over owns the summer",
+          "body": "Crop Over runs from late June to the first Monday in August, ending in Grand Kadooment — a national holiday when the country is on the road in costume and nothing at all gets decided. Add the Christmas fortnight and Independence Day on 30 November, and there are stretches of the calendar where you simply won't get an answer. Plan meetings around them rather than through them.",
+          "severity": "good-to-know",
+          "do": "Schedule around Crop Over, Kadooment Day and the Christmas fortnight",
+          "dont": "Don't expect decisions in the first week of August — the island is out"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Barbados is small, orderly and easy to get around once you know how buses, beaches and roundabouts actually work. The sea is the thing most likely to hurt you.",
+      "rules": [
+        {
+          "title": "Flag the bus and have exact change",
+          "body": "Three systems share the roads: blue government Transport Board buses, yellow privately-run minibuses and white ZR vans, and none of them will stop unless you put your hand out. The blue buses take a flat cash fare and give no change, so carry small notes and coins. The ZRs are faster, fuller, considerably louder and will drop you anywhere along the route if you ask.",
+          "severity": "important",
+          "do": "Stick your hand out as the bus approaches and carry exact change",
+          "dont": "Don't stand at the stop expecting a bus to pull in on its own"
+        },
+        {
+          "title": "Every beach is public",
+          "body": "By law there is no private beach in Barbados, so you can walk any stretch of sand including the one in front of an expensive hotel — access paths between properties are marked and legitimate. What differs is the water: the west and south coasts are calm Caribbean, while the Atlantic east coast at Bathsheba has currents that regularly drown strong swimmers. Look at it, photograph it, don't swim it.",
+          "severity": "essential",
+          "do": "Swim on the west and south coasts and treat the east coast as scenery",
+          "dont": "Don't swim on the Atlantic side, however inviting Bathsheba looks"
+        },
+        {
+          "title": "Left side, roundabouts, and manchineel trees",
+          "body": "You drive on the left, roundabouts are everywhere and are taken at speed, and rural roads are narrow with deep gutters at the edges. The drink-drive limit is enforced and taxis are unmetered, so agree the fare first. On the coast, the manchineel trees whose trunks are painted with red bands are genuinely toxic — the sap blisters skin and sheltering under one in rain is a bad afternoon.",
+          "severity": "important",
+          "do": "Agree the taxi fare up front and keep clear of red-banded trees",
+          "dont": "Don't shelter under a manchineel tree in rain or eat its small green fruit"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Barbados is Christian, socially conservative and quietly proud of a history it takes seriously. Two of the things most likely to get a visitor into trouble here are legal rather than social.",
+      "rules": [
+        {
+          "title": "Cursing in public is a real offence",
+          "body": "Using obscene or indecent language in a public place is a criminal offence in Barbados and it is enforced — visitors have been fined for swearing on a street or in an argument. Abusive language towards a police officer escalates it further. Bajan police are formal, polite and completely unmoved by tourist status, so keep the volume and the vocabulary in check.",
+          "severity": "essential",
+          "do": "Keep your language clean in the street, in bars and in any dispute",
+          "dont": "Don't swear loudly in public or argue back at an officer — both are offences"
+        },
+        {
+          "title": "Cannabis: a fixed fine, not legalisation",
+          "body": "Barbados moved to a fixed penalty for possession of 14 grams or less, which means a fine rather than arrest or a criminal record, and a medicinal cannabis framework exists under licence. That is not the same as legal: sale, larger quantities and importation remain serious offences, and hard drugs carry substantial prison time. Buying from someone on a beach is a reliable way to meet the wrong people.",
+          "severity": "essential",
+          "do": "Treat cannabis as illegal with a lesser penalty for very small amounts",
+          "dont": "Don't buy drugs on the beach or assume the fine means it's been legalised"
+        },
+        {
+          "title": "Sunday, church, and quiet conservatism",
+          "body": "Church attendance is high and Sunday morning still shapes the week, with Anglican, Methodist, Pentecostal and Adventist congregations all well represented — don't make jokes about faith. The High Court struck down the colonial-era laws criminalising same-sex relations in December 2022, so same-sex activity is legal, but there is no marriage or partnership recognition and social attitudes remain conservative. Same-sex couples travel here without difficulty; public affection outside hotel and resort settings attracts attention.",
+          "severity": "essential",
+          "do": "Dress and behave respectfully near churches on a Sunday morning",
+          "dont": "Don't expect the legal change of 2022 to be matched by social attitudes yet"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a small shop in Bridgetown to ask about a bus route. What comes first?",
+      "options": [
+        "'Excuse me' and then your question",
+        "'Good morning' before anything else",
+        "A smile and a nod while you wait",
+        "Holding up the fare so they know what you want"
+      ],
+      "answer": 1,
+      "explain": "The greeting is not optional politeness here, it is the entry ticket to the conversation. Asking before greeting is the single most common visitor misstep in Barbados.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "A Bajan woman about twenty years older than you introduces herself as Beverley Clarke. What do you call her?",
+      "options": [
+        "Bev",
+        "Beverley",
+        "Mrs Clarke, until she says otherwise",
+        "Ma'am"
+      ],
+      "answer": 2,
+      "explain": "Titles last much longer in Barbados than in most English-speaking countries, especially with anyone older than you. First names come when they're offered.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "Your restaurant bill in Holetown shows the food, 17.5% VAT and a separate 10% line. What now?",
+      "options": [
+        "Add another 15% on top",
+        "Tip in US dollars instead",
+        "Ask them to take the VAT off",
+        "Nothing extra — the 10% line is the service charge"
+      ],
+      "answer": 3,
+      "explain": "Most Barbadian restaurants add 10% service automatically, and that is the tip. Only add 10% yourself when no service line appears on the bill.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You're in a rum shop in St Philip and want to drink with the group. What do you order?",
+      "options": [
+        "A bottle or flask of rum with ice and a chaser, to share",
+        "A single rum and coke for yourself",
+        "A round of individual measures for everyone",
+        "Whatever they have on tap"
+      ],
+      "answer": 0,
+      "explain": "Rum shops sell by the flask or bottle with ice and a mixer, and the bottle sits on the table for the group. Buying single measures is the tourist tell.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You've been invited to Sunday lunch at a Bajan family home. What's the plan?",
+      "options": [
+        "Turn up whenever — it's Sunday",
+        "Arrive close to the time with a bottle of rum or a dessert, and stay the afternoon",
+        "Eat beforehand so you don't put them out",
+        "Bring nothing; it's a family meal"
+      ],
+      "answer": 1,
+      "explain": "Sunday lunch is the week's main event and the invitation is a genuine one. Turning up empty-handed or leaving straight after eating both land badly.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You packed a camouflage-print backpack for the beach. What's the issue?",
+      "options": [
+        "Nothing — it's a bag, not clothing",
+        "It's fine as long as you don't wear camo clothes with it",
+        "You'd need to declare it at customs",
+        "Camouflage is illegal for civilians in Barbados; it can be seized and you can be fined"
+      ],
+      "answer": 3,
+      "explain": "Camouflage pattern is reserved for the Barbados Defence Force under the Defence Act, and the ban covers bags and children's clothes as well as adult wear.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your taxi driver switches into Bajan dialect on the phone and you catch about half of it. What's the move?",
+      "options": [
+        "Ask him to repeat it in 'proper English'",
+        "Try the accent back at him to show you're enjoying it",
+        "Carry on in English and ask what a phrase meant if you're curious",
+        "Record it so you can listen back later"
+      ],
+      "answer": 2,
+      "explain": "Bajan Creole is a full language with its own grammar, and asking about it is welcome. Performing an impression of it reads as mockery, however friendly you mean it.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "It's the first Monday in August and your Barbadian counterpart has gone quiet. Why?",
+      "options": [
+        "Barbados closes for hurricane season",
+        "Businesses shut for Independence Day",
+        "It's a holiday marking the start of the sugar harvest",
+        "It's Grand Kadooment, the climax of Crop Over — the whole island is on the road"
+      ],
+      "answer": 3,
+      "explain": "Crop Over builds from late June to Kadooment Day on the first Monday in August, which is a national holiday. Nothing gets decided that week.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You're at a roadside stop outside Speightstown and a blue government bus appears. What do you do?",
+      "options": [
+        "Stick your hand out to flag it down",
+        "Stand still; it stops at the stop automatically",
+        "Wave a note so the driver knows you can pay",
+        "Step into the road so you're seen"
+      ],
+      "answer": 0,
+      "explain": "Buses in Barbados stop only when hailed, and the blue Transport Board buses take a flat cash fare and give no change. Carry coins and small notes.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You stub your toe outside a shop in Bridgetown and swear loudly. What's the risk?",
+      "options": [
+        "Nothing — it's a relaxed island",
+        "A few disapproving looks from passers-by",
+        "Using obscene language in a public place is an offence and you can be fined",
+        "You'll be asked to leave the shop"
+      ],
+      "answer": 2,
+      "explain": "Public profanity is a genuine criminal offence in Barbados and visitors do get fined for it. Losing your temper at an officer makes it considerably worse.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Good mornin'",
+      "roman": "Good mornin'",
+      "english": "Good morning",
+      "context": "Say it to the whole room before you ask for anything at all"
+    },
+    {
+      "native": "Wuh gine on?",
+      "roman": "Wuh gine on",
+      "english": "What's going on? / How are you?",
+      "context": "The casual Bajan greeting between friends; 'Aarite' is the answer"
+    },
+    {
+      "native": "Thank you",
+      "roman": "Thank you",
+      "english": "Thank you",
+      "context": "Used constantly here; leaving it out is noticed straight away"
+    },
+    {
+      "native": "Excuse muh",
+      "roman": "Excuse me",
+      "english": "Excuse me",
+      "context": "For squeezing past on a packed ZR van or getting attention"
+    },
+    {
+      "native": "Sorry 'bout that",
+      "roman": "Sorry bout that",
+      "english": "Sorry about that",
+      "context": "The everyday apology for a bump, a delay or a small mistake"
+    },
+    {
+      "native": "Good night",
+      "roman": "Good night",
+      "english": "Good evening / goodbye",
+      "context": "Works as both hello and goodbye once the sun has gone down"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Say good morning before you say anything else",
+    "Leave camouflage at home — it's illegal for civilians here",
+    "Cover up and put shoes on before you leave the sand",
+    "Check the bill: a 10% service charge is usually already on it",
+    "Swearing in public is an offence, not a quirk",
+    "The Atlantic east coast is for looking at, not swimming in"
+  ],
+  "taboos": [
+    {
+      "title": "Treating Barbados as another Jamaica",
+      "why": "Barbados has its own history, language, music and accent, and lumping it in with the rest of the Caribbean is the fastest way to be written off. Answering a Bajan in a Jamaican patois you learned from music is worse."
+    },
+    {
+      "title": "Assuming it's still British",
+      "why": "Barbados has been independent since 1966 and became a republic with its own president on 30 November 2021, the same night Rihanna was declared a National Hero. Describing it as a British colony or territory is both wrong and irritating."
+    },
+    {
+      "title": "Romanticising the plantations",
+      "why": "The great houses and sugar estates were built on enslaved labour, and Emancipation Day and the Bussa statue mark that history rather than decorate it. Treating a plantation as a picturesque backdrop lands very badly."
+    },
+    {
+      "title": "Taking sand, coral or turtle shell home",
+      "why": "Removing sand and coral is prohibited, and hawksbill turtles nest on these beaches and are legally protected. Turtle-shell souvenirs are banned under international trade rules and will be seized at your own border too."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Sucking the teeth (a 'chups')",
+      "meaning": "A sharp suck of air through the teeth signals contempt, irritation or dismissal. You'll hear it often; using it at someone is a deliberate insult.",
+      "warning": true
+    },
+    {
+      "gesture": "A short beep of the horn",
+      "meaning": "Bajan drivers beep to greet friends, thank another driver or warn you on a blind corner. It's almost never a complaint, so don't take it as one.",
+      "warning": false
+    },
+    {
+      "gesture": "Pointing a finger at someone",
+      "meaning": "Jabbing a finger at a person reads as aggressive and rude; directions are given with an open hand or a lift of the chin instead.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "The grapefruit was created in Barbados, a chance cross of a sweet orange and a pomelo that early writers called the forbidden fruit.",
+    "Rihanna is officially a National Hero of Barbados, declared on the night the island became a republic in 2021, and there's a Rihanna Drive in Westbury.",
+    "'Cheese on bread!' is the all-purpose Bajan exclamation, covering surprise, delight and exasperation in equal measure.",
+    "An island 21 miles long supports well over a thousand rum shops, which works out at roughly one for every couple of hundred Barbadians."
+  ],
+  "tipping": {
+    "summary": "A 10% service charge is usually on the bill already — check before you add more",
+    "restaurant": "10% only if no service charge is printed",
+    "taxi": "Round up; taxis are unmetered so agree the fare first",
+    "hotel": "BBD$2-5 per bag; a little for housekeeping",
+    "cafeBar": "Not expected — small change is plenty"
+  },
+  "bestPhrase": "Good mornin' (hello) — the greeting that must come before any question, in any shop, bus or office on the island"
+}

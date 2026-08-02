@@ -1,0 +1,688 @@
+{
+  "id": "pe",
+  "tagline": "Costa, sierra, selva — three countries in one passport",
+  "overview": "Peru is more formal and more courteous than its neighbours expect it to be: you greet the room before you greet the person, you use usted until you're invited not to, and you never raise your voice. It is also three very different countries stitched together — the desert coast around Lima, the Quechua and Aymara highlands, and the Amazon — and advice that works in a Miraflores restaurant may be wrong in a village above Cusco. The one thing that unites all of it is a fierce, well-earned pride in the food.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 2,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "Buenos días",
+    "roman": "Buenos dias",
+    "english": "Good morning / hello",
+    "note": "Men shake hands; women greet women and men with a single light kiss on the right cheek, though in the highlands a handshake is more usual."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Peruvian greetings are formal, warm and collective — you acknowledge everyone present, not just the person you came to see. Spanish is the working language, but Quechua is spoken by millions in the sierra and a word of it opens doors.",
+      "rules": [
+        {
+          "title": "Greet the room, not just the person",
+          "body": "Walking into a shop, a lift, a waiting room, a small restaurant or a bus, you say 'buenos días' or 'buenas tardes' to everyone in it. Peruvians do this automatically and notice sharply when a foreigner walks in silently. It costs two seconds and changes the temperature of every interaction that follows.",
+          "severity": "essential",
+          "do": "Say 'buenos días' out loud as you enter any enclosed space",
+          "dont": "Don't walk into a shop and open with your question in English"
+        },
+        {
+          "title": "One kiss, and who gets one",
+          "body": "Women greet other women and men with a single light cheek-touch on the right side, more air than lips. Men shake hands with men. This is standard in Lima and on the coast; in Andean towns and rural communities greetings are more reserved and a handshake — often a soft one, not a crushing grip — is the safer default.",
+          "severity": "important",
+          "do": "Offer your right cheek in Lima and a gentle handshake in the sierra",
+          "dont": "Don't give a bone-crushing handshake — firm-and-brief reads as aggressive"
+        },
+        {
+          "title": "Usted until you're invited otherwise",
+          "body": "Use 'usted' with anyone older than you, anyone you've just met, and anyone serving you — waiters, drivers, market sellers. Switching to 'tú' before you're invited to reads as presumptuous, and Peruvians are noticeably more formal about this than Argentines or Chileans. Wait for 'puedes tutearme'.",
+          "severity": "important",
+          "do": "Stay on usted until the other person moves to tú first",
+          "dont": "Don't tutear an older person, an official or a shopkeeper"
+        },
+        {
+          "title": "Use the professional title",
+          "body": "Peru takes qualifications seriously: 'Ingeniero', 'Doctora', 'Licenciado', 'Arquitecto', 'Profesor' all go in front of the surname in professional life, and a card will tell you which. For older people you don't know well, 'Don' or 'Doña' plus their first name is the warm, respectful option.",
+          "severity": "important",
+          "do": "Read the card and use Ingeniero, Doctora or Licenciado plus the surname",
+          "dont": "Don't drop straight to a first name with a senior professional"
+        },
+        {
+          "title": "A word of Quechua goes a long way",
+          "body": "Millions of Peruvians speak Quechua as a first language in Cusco, Ayacucho, Puno and across the sierra, and Aymara around Lake Titicaca. 'Allillanchu?' — are you well? — answered 'Allillanmi', will get you a delighted reaction in a highland market. Quechua was long stigmatised, so using it warmly is genuinely appreciated.",
+          "severity": "good-to-know",
+          "do": "Try 'Allillanchu?' in a highland market and enjoy the response",
+          "dont": "Don't assume everyone in the sierra is most comfortable in Spanish"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Peruvians consider their food the best on earth and are not entirely wrong about it. Lunch is the serious meal, dinner is late, and there are a few timing rules locals follow without ever explaining them.",
+      "rules": [
+        {
+          "title": "Lunch is the main event",
+          "body": "Almuerzo runs roughly 13:00 to 15:00 and is the big meal of the day: soup, a main, a drink, often dessert, sold as a 'menú' for a few soles almost everywhere. Dinner is late and lighter, from about 20:00. Turning up hungry at 18:30 in a Peruvian town, you'll find the good places not yet open.",
+          "severity": "important",
+          "do": "Eat a proper menú at lunch and plan dinner for 20:00 or later",
+          "dont": "Don't skip lunch and expect the good restaurants to be serving at six"
+        },
+        {
+          "title": "Ceviche is a lunch dish, full stop",
+          "body": "Cevicherías serve from late morning and close in the mid-afternoon, because the fish came in that morning and freshness is the entire point. Ordering ceviche at 21:00 marks you instantly as a tourist and is, more importantly, a worse idea for your stomach. Drink the leche de tigre at the end.",
+          "severity": "important",
+          "do": "Eat ceviche between noon and three, at a cevichería that closes after lunch",
+          "dont": "Don't order ceviche for dinner, however tempting the menu looks"
+        },
+        {
+          "title": "One glass, passed around",
+          "body": "In much of Peru, especially at gatherings, in the sierra and outside smart Lima restaurants, a group shares a single glass and a large bottle of beer. You pour a small measure, drink it, flick the last drops of foam onto the ground, and pass glass and bottle to the next person. Refusing your turn cleanly is possible but you have to do it warmly.",
+          "severity": "good-to-know",
+          "do": "Take your turn, drink, flick the foam out and pass the glass on",
+          "dont": "Don't ask for your own glass in the middle of a shared round"
+        },
+        {
+          "title": "Pisco is Peruvian and that's the end of it",
+          "body": "Peru and Chile both claim pisco and the dispute is entirely sincere. In Peru, pisco is a Peruvian grape brandy from Ica, Pisco, Moquegua or Tacna, and the pisco sour is the national drink with its own February holiday. Saying you prefer the Chilean version is a joke you should only make if you enjoy long arguments.",
+          "severity": "good-to-know",
+          "do": "Ask for a pisco sour, and try a chilcano when you want something longer",
+          "dont": "Don't tell a Peruvian that pisco is originally Chilean"
+        },
+        {
+          "title": "Ask for the bill, and be curious",
+          "body": "No Peruvian waiter will bring the bill until you ask — leaving it on the table would be rushing you out. Catch an eye and say 'la cuenta, por favor'. And do try the things that look alarming: cuy, anticuchos of beef heart, chicha morada. Food pride here is intense, and visible squeamishness at the table lands as an insult to the cook.",
+          "severity": "important",
+          "do": "Ask for 'la cuenta, por favor' and try what you're offered before judging",
+          "dont": "Don't sit waiting for a bill that's never coming, or grimace at cuy"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Peruvian hospitality is family-shaped: you will be introduced to everyone, fed more than you want, and kept for hours. The mechanics differ sharply between a Lima flat and an Andean community homestay.",
+      "rules": [
+        {
+          "title": "Hora peruana: be late to the party",
+          "body": "For a house party or a social gathering, arriving at the stated time will find your hosts still getting dressed. Twenty to forty minutes late is normal and expected. A sit-down meal or a lunch invitation is tighter — aim for fifteen minutes — and anything involving work, transport or a booked table is on time.",
+          "severity": "important",
+          "do": "Arrive 20-30 minutes after the stated time for a party",
+          "dont": "Don't arrive exactly on time to a house party and catch them unready"
+        },
+        {
+          "title": "Bring wine, cake or pastries",
+          "body": "Something in your hands is expected at a home invitation: a bottle of wine, a cake, good pastries from a pastelería, or chocolate. Flowers are fine for a hostess. Unlike much of northern Europe, you keep your shoes on unless you can see everyone else has taken theirs off.",
+          "severity": "important",
+          "do": "Turn up with wine, a cake or pastries and hand it over at the door",
+          "dont": "Don't kick your shoes off at the door unless your hosts clearly have"
+        },
+        {
+          "title": "Accept the food, then accept more",
+          "body": "You will be offered food and drink repeatedly and a flat refusal reads as rejecting the household rather than the plate. Take some, praise it specifically, and if you genuinely can't manage more say 'estoy lleno, estaba delicioso' with real warmth. In a poorer home the meal in front of you may have cost the family a great deal — eat it.",
+          "severity": "essential",
+          "do": "Accept what's offered, praise it by name, and finish what's on your plate",
+          "dont": "Don't refuse food outright or leave a full plate without explaining"
+        },
+        {
+          "title": "In the sierra, bring staples not sweets",
+          "body": "If you stay with a community or family in the Andes, useful gifts are rice, sugar, cooking oil, pasta, fruit or school notebooks and pens, handed to the head of the household for everyone. Do not hand out sweets, coins or pens directly to children — it drives a begging economy that Peruvian guides and NGOs actively campaign against.",
+          "severity": "essential",
+          "do": "Give staples or school supplies to the household, not to individual children",
+          "dont": "Don't hand sweets, money or pens to children in Andean villages"
+        },
+        {
+          "title": "Expect the family, and the long goodbye",
+          "body": "Peruvian social life is built around extended family: grandparents, cousins and godparents (padrinos) are all part of the unit, and you'll be introduced to each of them. Leaving takes at least half an hour of standing-up-and-still-talking. Announce your departure well before you actually need to move.",
+          "severity": "good-to-know",
+          "do": "Start saying goodbye thirty minutes before you need to leave",
+          "dont": "Don't announce you're going and then walk straight out the door"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Peruvian communication is polite, indirect and conflict-averse. The information you want is usually there — it just arrives wrapped in softeners, and a flat 'no' almost never does.",
+      "rules": [
+        {
+          "title": "Nobody will tell you no",
+          "body": "Refusing outright feels rude here, so no comes dressed as 'sí, claro', 'vamos a ver', 'quizás' or a promise for mañana. 'Ahorita' can mean in five minutes or never. This is courtesy, not deceit. Ask open questions rather than yes-or-no ones, agree a specific time to check back, and confirm on WhatsApp.",
+          "severity": "essential",
+          "do": "Ask 'when exactly?' rather than 'can you?', and confirm in writing",
+          "dont": "Don't take 'sí, claro' or 'ahorita' as a commitment to anything"
+        },
+        {
+          "title": "The diminutive is the politeness",
+          "body": "Peruvian Spanish softens almost everything with -ito and -ita: 'un momentito', 'una preguntita', 'ahorita', 'un ratito', 'gracias, señorita'. It isn't baby talk, it's the register of courtesy, and dropping it makes a perfectly reasonable request sound like an order. Copy it and you'll sound instantly more local.",
+          "severity": "important",
+          "do": "Soften requests with 'una preguntita' or 'un momentito, por favor'",
+          "dont": "Don't issue bare imperatives — 'tráeme la cuenta' lands as brusque"
+        },
+        {
+          "title": "Nicknames about looks are affection",
+          "body": "Peruvians address friends and even strangers as 'gordito', 'flaquito', 'chinito', 'negrito' or 'gringo', and among friends these are warm rather than pointed. 'Gringo' simply means a foreigner and is not an insult. You'll hear all of it constantly; the safe move is to enjoy being called something and not to start using them yourself.",
+          "severity": "good-to-know",
+          "do": "Take 'gringo' or 'flaquita' as friendliness rather than a dig",
+          "dont": "Don't start handing out physical nicknames yourself as a newcomer"
+        },
+        {
+          "title": "Never make a scene",
+          "body": "Raising your voice, banging a counter or making a public complaint doesn't get you results — it gets you quietly written off, and the word for the humiliation is 'papelón'. The person who stays calm and polite while repeating the request wins. Ask for the supervisor gently, smile, and keep asking.",
+          "severity": "essential",
+          "do": "Stay calm and repeat the request politely until it's resolved",
+          "dont": "Don't shout, threaten a bad review, or lose your temper in public"
+        },
+        {
+          "title": "Stand closer than feels natural",
+          "body": "Conversational distance in Peru is noticeably shorter than in northern Europe or North America, and a hand on the forearm or shoulder while talking is normal warmth. Stepping backwards to reclaim your bubble reads as coldness or distaste. Hold your ground and let the closeness happen.",
+          "severity": "good-to-know",
+          "do": "Let people stand close and touch your arm mid-conversation",
+          "dont": "Don't keep backing away to restore your usual personal space"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Lima is a well-dressed, appearance-conscious city where turning up in trekking gear marks you out immediately, while the Andes demand practicality against sun, cold and altitude in the same afternoon.",
+      "rules": [
+        {
+          "title": "Lima is not base camp",
+          "body": "Limeños dress neatly and notice what you're wearing — smart jeans, a shirt, clean shoes get you into most restaurants and bars in Miraflores and Barranco, and zip-off trousers with a fleece do not. Save the hiking wardrobe for the mountains and pack one decent outfit for the city.",
+          "severity": "important",
+          "do": "Pack one smart outfit and clean shoes for Lima evenings",
+          "dont": "Don't wear trekking trousers and boots to a Miraflores restaurant"
+        },
+        {
+          "title": "Layers, and serious sun protection",
+          "body": "Cusco sits at about 3,400 metres and Puno higher still: strong sun by day, near-freezing after dark, all in the same outfit. Bring layers, a hat and high-factor sunscreen — the UV at altitude burns people who have never burned in their lives, including through cloud. A wool or alpaca layer is worth buying locally on day one.",
+          "severity": "important",
+          "do": "Wear layers, a brimmed hat and strong sunscreen at altitude, even in cloud",
+          "dont": "Don't judge Andean sun by the temperature — it is far stronger than it feels"
+        },
+        {
+          "title": "Cover up in churches",
+          "body": "Peru's cathedrals and colonial churches are working places of worship as well as major sights. Shoulders and knees covered for everyone, hats off for men, and no photography where signs prohibit it — which includes most cathedral interiors, where flash damage is a real concern. Carry a light scarf.",
+          "severity": "important",
+          "do": "Cover shoulders and knees and take your hat off inside churches",
+          "dont": "Don't photograph inside cathedrals where signs say no, flash or otherwise"
+        },
+        {
+          "title": "Don't advertise what you're carrying",
+          "body": "Phone-snatching and bag-slashing are the crimes visitors actually meet, in Lima's centre, on Cusco's steep streets and around bus terminals. Keep your phone out of your hand on the street, wear bags across the front in crowds, leave the good watch at home, and don't hang a bag on the back of a café chair.",
+          "severity": "essential",
+          "do": "Keep your phone pocketed on the street and your bag in front of you",
+          "dont": "Don't leave a bag on a chair back or walk while looking at your phone"
+        },
+        {
+          "title": "Business Lima is a suit city",
+          "body": "Corporate Peru dresses formally: dark suits for men in banking, law and government, tailored and polished for women. Appearance signals seriousness in a way that is more marked than in Santiago or Bogotá. Even in a start-up, arrive over-dressed for a first meeting and dial it down afterwards.",
+          "severity": "important",
+          "do": "Wear a suit or equivalent to any first business meeting in Lima",
+          "dont": "Don't turn up to a corporate meeting in smart-casual and hope it passes"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Peruvian business is hierarchical, relationship-driven and formal in dress and address, but easy-going about the clock. Decisions come from the top, and rarely in the first meeting.",
+      "rules": [
+        {
+          "title": "You're on time; they may not be",
+          "body": "'La hora peruana' is a running national joke — Peru even ran a public campaign, 'La hora sin demora', to shame the country into punctuality. Business meetings in Lima broadly start near the stated time, but fifteen to thirty minutes of drift is normal and traffic makes it worse. Be early yourself and never remark on someone else's lateness.",
+          "severity": "important",
+          "do": "Arrive on time and build 30 minutes of slack into every appointment",
+          "dont": "Don't comment when a Peruvian counterpart arrives twenty minutes late"
+        },
+        {
+          "title": "Deal with the top of the pyramid",
+          "body": "Peruvian companies are hierarchical and the gerente or director makes the call; middle managers will rarely commit or contradict a superior in the room. Find out who signs, greet them first, and address them by title. Asking a junior to overrule their boss to help you puts them in an impossible position.",
+          "severity": "important",
+          "do": "Identify the decision-maker and make sure they're in the meeting",
+          "dont": "Don't treat enthusiasm from a junior as a decision"
+        },
+        {
+          "title": "The long lunch is the meeting",
+          "body": "A great deal of Peruvian business happens over a two-hour almuerzo, and the first hour of it is family, football and what you think of the country. Accepting the invitation matters more than your deck. Let your host raise business, don't check your watch, and reciprocate later.",
+          "severity": "important",
+          "do": "Accept the lunch invitation and let your host steer to business",
+          "dont": "Don't try to open a long lunch with your agenda and pricing"
+        },
+        {
+          "title": "Get every yes in writing",
+          "body": "Because saying no in a meeting is uncomfortable, you can leave a room believing you have agreement you don't have. Send a written summary the same day: what was agreed, who does what, by when. Doing it politely and framing it as your own note-taking makes it a courtesy rather than a challenge.",
+          "severity": "essential",
+          "do": "Send a same-day written recap of decisions, owners and dates",
+          "dont": "Don't rely on verbal agreement or nodding in the meeting"
+        },
+        {
+          "title": "WhatsApp runs it, traffic ruins it",
+          "body": "Scheduling, documents, quotes and chasing all happen on WhatsApp, often by voice note and often outside office hours. Meanwhile Lima's traffic is genuinely among the worst in the Americas, and a cross-city trip in rush hour can take ninety minutes. Two meetings in different districts in one morning is a plan that will fail.",
+          "severity": "good-to-know",
+          "do": "Share a WhatsApp number and cluster meetings in one district per day",
+          "dont": "Don't book San Isidro at 9:00 and Barranco at 10:30 on the same morning"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Getting around Peru is cheap, chaotic and mostly fine if you take two or three precautions everyone here already takes. The altitude and the taxi are the two things most likely to spoil your first week.",
+      "rules": [
+        {
+          "title": "Agree the fare before you get in",
+          "body": "Street taxis are unmetered: you state your destination through the window, they name a price, you counter, and you agree before opening the door. Better still, use Uber, Cabify, Didi or InDrive, where the price and the driver are logged. Never take an unbooked street taxi at night, and never share one with a stranger.",
+          "severity": "essential",
+          "do": "Use a ride app, or agree the price through the window before getting in",
+          "dont": "Don't get into an unmarked street taxi at night or let it pick up others"
+        },
+        {
+          "title": "Give the altitude a day",
+          "body": "Cusco is around 3,400m and Puno nearly 3,800m, and soroche — altitude sickness — flattens plenty of fit people. Land, then do nothing much for 24 hours: no alcohol, no big meals, lots of water, and mate de coca, which is offered everywhere and is entirely legal here. If headache and nausea keep worsening, descend rather than tough it out.",
+          "severity": "essential",
+          "do": "Rest for your first day at altitude, skip alcohol and drink coca tea",
+          "dont": "Don't fly into Cusco and start the Rainbow Mountain hike the next morning"
+        },
+        {
+          "title": "Machu Picchu runs on timed circuits",
+          "body": "Entry is by pre-booked ticket for a specific circuit and a specific hour, and you cannot switch circuits or leave and re-enter. Arrive within your window — people are turned away for being late — and bring your passport. Drones, tripods, selfie sticks, large backpacks and single-use plastics are all prohibited, and the route is one-way.",
+          "severity": "essential",
+          "do": "Book weeks ahead, bring your passport and arrive inside your entry hour",
+          "dont": "Don't bring a drone, tripod or single-use plastic bottle to the citadel"
+        },
+        {
+          "title": "Check your change for fakes",
+          "body": "Counterfeit soles genuinely circulate, and taxi drivers and market sellers are wary for good reason. Feel for the raised printing, check the watermark against the light, and refuse any note that is torn — Peruvian businesses reject damaged notes routinely. Break big notes in supermarkets, because nobody at a stall will have change for a 100.",
+          "severity": "important",
+          "do": "Hold notes up to the light, refuse torn ones, and keep small change",
+          "dont": "Don't accept damaged notes or expect a stall to break a 100-sol note"
+        },
+        {
+          "title": "Ask before you photograph anyone",
+          "body": "The women in traditional dress with a lamb or an alpaca in Cusco's Plaza de Armas are working — a photo costs a few soles and you agree it first. The same courtesy applies in markets and villages, where some people simply prefer not to be photographed. Ask '¿puedo tomar una foto?' and accept no as an answer.",
+          "severity": "important",
+          "do": "Ask '¿puedo tomar una foto?' and agree the few soles before you shoot",
+          "dont": "Don't photograph people, especially children, without asking first"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Peru is majority Catholic with a deep Andean religious layer underneath it that has never gone away — Pachamama and the mountain apus are part of the same world as the saints. The sharpest sensitivities are about race, a recent internal war, and a leaf that means very different things at home.",
+      "rules": [
+        {
+          "title": "Coca is legal here and illegal at home",
+          "body": "Coca leaves are legal in Peru, sold openly, chewed and brewed for altitude and fatigue, and central to Andean ritual — offerings to Pachamama are made with them. They are also a controlled substance in the US, UK, EU and most of the world. Drink all the mate de coca you like, and leave every leaf and every teabag in Peru.",
+          "severity": "essential",
+          "do": "Enjoy coca tea in Peru and empty your bag of leaves before you fly",
+          "dont": "Don't carry coca leaves, teabags or sweets across any border"
+        },
+        {
+          "title": "Drug offences are catastrophic here",
+          "body": "Peru is a major cocaine producer and enforcement is aggressive. Possession and trafficking carry long sentences, pre-trial detention can run for years, and foreign nationals have been jailed for carrying bags for someone else. Airport screening is thorough. Never accept a package, never let anyone else pack for you, and never assume a small amount is a small problem.",
+          "severity": "essential",
+          "do": "Pack your own bags and refuse to carry anything for anyone",
+          "dont": "Don't buy or carry drugs — sentences and remand periods are severe"
+        },
+        {
+          "title": "Pachamama is belief, not decoration",
+          "body": "Offerings to Pachamama, the earth, and to the apus, the mountain spirits, are living practice: a despacho bundle burned by a paqo, the first sip of a drink tipped onto the ground, August as her month. Andean Catholicism holds both traditions at once without contradiction. Treat a ceremony you're invited to as a religious act, not a photo opportunity.",
+          "severity": "important",
+          "do": "Tip your first sip to the ground and ask before photographing a ceremony",
+          "dont": "Don't treat Andean ritual as folklore laid on for tourists"
+        },
+        {
+          "title": "'Cholo', 'indio' and 'serrano' are loaded",
+          "body": "Peru carries a long history of racial and regional hierarchy, and these words are used as insults about Indigenous and Andean-descended people. Peruvians may reclaim them among themselves — 'cholo' can even be affectionate between friends — but from a foreigner they land as slurs. Say 'andino', 'quechuahablante' or simply people's names.",
+          "severity": "essential",
+          "do": "Use 'andino' or 'quechua' and let Peruvians use their own words",
+          "dont": "Don't repeat 'cholo', 'indio' or 'serrano' because you heard a local say it"
+        },
+        {
+          "title": "LGBTQ+ Peru: legal but unprotected",
+          "body": "Same-sex activity is legal, but Peru recognises neither same-sex marriage nor civil unions and anti-discrimination protection is thin. Lima's Miraflores and Barranco and parts of Cusco are relaxed and visibly queer-friendly; smaller towns and the sierra are far more conservative, and public affection draws attention there. Discretion outside the big cities is a practical call, not a moral one.",
+          "severity": "essential",
+          "do": "Expect an easy time in Lima's Miraflores and Barranco and more care elsewhere",
+          "dont": "Don't assume legal recognition or protection exists — neither does"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a small shop in Arequipa to buy water. What comes first?",
+      "options": [
+        "Point at the fridge and hold up the cash",
+        "'How much is the water?' in your best Spanish",
+        "'Buenos días' to the whole shop, then your question",
+        "Nothing — you wait to be approached by staff"
+      ],
+      "answer": 2,
+      "explain": "Peruvians greet the room on entering any enclosed space. Skipping it reads as cold and changes the tone of everything after.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You're introduced to a 55-year-old architect at a Lima meeting. How do you address her?",
+      "options": [
+        "'Arquitecta' plus her surname, using usted",
+        "Her first name, using tú, to build rapport quickly",
+        "'Señorita' plus her first name",
+        "Just 'usted', avoiding names altogether"
+      ],
+      "answer": 0,
+      "explain": "Professional titles are used in front of the surname in Peru, and usted stays until she invites you to tutear.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "It's 21:00 in Lima and you fancy ceviche. What should you order instead?",
+      "options": [
+        "Ceviche — the good places serve it all evening",
+        "Anything but ceviche; cevicherías close after lunch for a reason",
+        "Ceviche, but only at a hotel restaurant",
+        "Ceviche with cooked fish, which is the evening version"
+      ],
+      "answer": 1,
+      "explain": "The fish came in that morning, so ceviche is a lunch dish. Ordering it at night marks you as a tourist and risks your stomach.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "At a gathering in Cusco, one glass and one big bottle of beer are circulating. What do you do?",
+      "options": [
+        "Ask the host for a clean glass of your own",
+        "Fill the glass to the top and keep it while you talk",
+        "Take a small pour, drink it, flick out the foam and pass it on",
+        "Decline and drink from the bottle directly instead"
+      ],
+      "answer": 2,
+      "explain": "The shared glass moves round the circle: small pour, drink, flick the last drops of foam out, hand glass and bottle to the next person.",
+      "difficulty": 3,
+      "category": "dining"
+    },
+    {
+      "q": "You've been invited to a friend's house party in Lima at 21:00. When do you arrive?",
+      "options": [
+        "20:50, so you're not the one holding things up",
+        "21:00 exactly, as the invitation says",
+        "22:30, since Peruvian parties start very late",
+        "Around 21:30 — the hora peruana allows for it"
+      ],
+      "answer": 3,
+      "explain": "Twenty to forty minutes late is normal for a party. A sit-down meal is tighter, and anything with a booking or transport is on time.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You're staying with a family in a village near the Sacred Valley. What gift works?",
+      "options": [
+        "Rice, oil and school notebooks, given to the household head",
+        "Sweets and coins handed straight to the children",
+        "Cash in an envelope for the mother",
+        "Souvenirs from your own country for each child"
+      ],
+      "answer": 0,
+      "explain": "Staples and school supplies given to the household are genuinely useful. Handing sweets or money to children feeds a begging economy local guides campaign against.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You ask a Peruvian supplier if the delivery will arrive Friday. He says 'Sí, claro, ahorita lo veo.' What do you have?",
+      "options": [
+        "A firm yes for Friday",
+        "A polite maybe — pin down a date and confirm in writing",
+        "A request for more money before he starts",
+        "A refusal, stated as clearly as Peruvians ever state one"
+      ],
+      "answer": 1,
+      "explain": "Flat refusal feels rude here, so no arrives as 'sí, claro' or 'ahorita'. Ask when exactly, then send a written recap.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "A hotel has charged you twice and the receptionist is unhelpful. What actually works?",
+      "options": [
+        "Raise your voice so other guests hear the problem",
+        "Threaten a one-star review loudly at the desk",
+        "Demand the manager and refuse to move until he comes",
+        "Stay calm, smile and politely repeat the request until it's fixed"
+      ],
+      "answer": 3,
+      "explain": "Making a scene gets you quietly written off — the word for that humiliation is 'papelón'. Persistent politeness is what moves things in Peru.",
+      "difficulty": 1,
+      "category": "communication"
+    },
+    {
+      "q": "You've got one dinner in Miraflores and one day trekking near Cusco. What should you make sure you packed?",
+      "options": [
+        "Only technical outdoor gear — Lima is casual",
+        "One smart outfit and clean shoes as well as the hiking kit",
+        "A formal suit, required in Peruvian restaurants",
+        "Nothing special; anything goes in both places"
+      ],
+      "answer": 1,
+      "explain": "Limeños dress neatly and notice. Zip-off trousers and a fleece will get you a cool welcome in a Miraflores restaurant.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "It's overcast and about 14°C in Cusco. What's the mistake most visitors make?",
+      "options": [
+        "Skipping sunscreen because it's cloudy and cool",
+        "Wearing too many layers for the temperature",
+        "Buying an alpaca jumper on the first day",
+        "Wearing a brimmed hat indoors and out"
+      ],
+      "answer": 0,
+      "explain": "UV at 3,400 metres is brutal and goes straight through cloud. Judge the sun by the altitude, never by the temperature.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You've got meetings in San Isidro at 9:00 and Barranco at 10:30 on the same morning. What's wrong?",
+      "options": [
+        "Nothing — the districts are close together",
+        "Peruvian meetings are always in the afternoon",
+        "Lima traffic will eat the gap; cluster meetings by district",
+        "You should have booked both for the same office"
+      ],
+      "answer": 2,
+      "explain": "Lima's traffic is among the worst in the Americas and a cross-city hop in rush hour can take ninety minutes. One district per morning.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "Everyone nodded along in your Lima meeting and nothing has happened since. What should you have done?",
+      "options": [
+        "Sent a same-day written recap of who does what, by when",
+        "Asked each person to say yes or no out loud in the room",
+        "Insisted on signing a contract before anyone left",
+        "Brought a more senior colleague from your own side"
+      ],
+      "answer": 0,
+      "explain": "Saying no in the room is uncomfortable, so agreement can be politeness. A friendly written summary turns nodding into a commitment.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You land in Cusco at 11:00 and your Rainbow Mountain trek is offered for tomorrow at dawn. What's the smart call?",
+      "options": [
+        "Take it — you'll acclimatise on the walk itself",
+        "Take it, but drink alcohol tonight to help you sleep",
+        "Push it back and spend the first 24 hours resting at altitude",
+        "Skip Cusco entirely and go straight to Machu Picchu"
+      ],
+      "answer": 2,
+      "explain": "Cusco sits at about 3,400m and soroche flattens fit people. Rest, water, no alcohol and mate de coca for the first day.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You're leaving your Cusco hotel for the Plaza de Armas at 22:00. How do you get there?",
+      "options": [
+        "Flag an unmarked taxi and pay whatever they ask on arrival",
+        "Share a street taxi with another passenger to split the cost",
+        "Walk while following the map on your phone",
+        "Book a ride on an app, or agree the fare through the window first"
+      ],
+      "answer": 3,
+      "explain": "Street taxis are unmetered and unlogged. Use an app at night, agree any fare before opening the door, and never share with a stranger.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You loved the mate de coca in Cusco and want to take a box of teabags home. Should you?",
+      "options": [
+        "No — coca is legal in Peru but a controlled substance almost everywhere else",
+        "Yes, teabags are exempt from international drug rules",
+        "Yes, as long as you declare them at your home airport",
+        "Only if you buy them from the duty-free shop at Lima airport"
+      ],
+      "answer": 0,
+      "explain": "Coca is legal and everyday in Peru and illegal in the US, UK and EU. Leave every leaf and teabag behind.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "You hear a Peruvian friend jokingly call his mate 'cholo'. Can you use it too?",
+      "options": [
+        "Yes — if a local uses it, it's clearly fine",
+        "Yes, but only with people your own age",
+        "No — it carries a racial history and lands as a slur from a foreigner",
+        "Only in Lima, where the word has lost its edge"
+      ],
+      "answer": 2,
+      "explain": "Peruvians may reclaim it between themselves, but from a visitor it's a slur about Indigenous and Andean people. Say 'andino' or use names.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Buenos días",
+      "roman": "Buenos dias",
+      "english": "Good morning / hello",
+      "context": "Say it to the whole room as you walk in, every single time"
+    },
+    {
+      "native": "Muchas gracias",
+      "roman": "Muchas gracias",
+      "english": "Thank you very much",
+      "context": "The reply you'll get is 'de nada' or a warm 'a usted'"
+    },
+    {
+      "native": "Por favor",
+      "roman": "Por favor",
+      "english": "Please",
+      "context": "Pair it with a diminutive: 'una preguntita, por favor'"
+    },
+    {
+      "native": "Permiso",
+      "roman": "Permiso",
+      "english": "Excuse me (to pass)",
+      "context": "For squeezing through a crowded combi, market or doorway"
+    },
+    {
+      "native": "Disculpe",
+      "roman": "Disculpe",
+      "english": "Sorry / excuse me",
+      "context": "To apologise, or to get a waiter or stranger's attention politely"
+    },
+    {
+      "native": "Hasta luego",
+      "roman": "Hasta luego",
+      "english": "Goodbye",
+      "context": "'Chau' is the casual version and is used constantly"
+    },
+    {
+      "native": "¿Cuánto cuesta?",
+      "roman": "Cuanto cuesta?",
+      "english": "How much does it cost?",
+      "context": "Ask before you get into a taxi or pick anything up in a market"
+    },
+    {
+      "native": "Allillanchu?",
+      "roman": "Allillanchu?",
+      "english": "Are you well? (Quechua)",
+      "context": "Answered 'Allillanmi' — a delight in any highland market"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Say 'buenos días' to the whole room when you walk in anywhere",
+    "Stay on usted until you're invited to switch to tú",
+    "Eat ceviche at lunch only, and eat your main meal between 1 and 3",
+    "Agree the taxi fare before opening the door, or use an app",
+    "Rest for a full day at 3,400m before you attempt any real walking",
+    "Coca tea is fine in Peru — never carry leaves across a border",
+    "Ask before photographing anyone, and pay for the alpaca picture",
+    "Book Machu Picchu weeks ahead: fixed circuit, fixed hour, passport"
+  ],
+  "taboos": [
+    {
+      "title": "Calling pisco Chilean",
+      "why": "The claim to pisco is a genuine point of national pride with its own holiday, and the joke has been made to every Peruvian a thousand times already."
+    },
+    {
+      "title": "Using 'cholo', 'indio' or 'serrano'",
+      "why": "They carry a long history of racial and regional contempt toward Indigenous and Andean Peruvians, and from a foreigner they land squarely as slurs."
+    },
+    {
+      "title": "Climbing on or touching Inca stonework",
+      "why": "Sitting, standing or scrambling on walls at Machu Picchu, Sacsayhuamán or Ollantaytambo gets you removed by guards and can lead to fines or a ban."
+    },
+    {
+      "title": "Buying or exporting pre-Columbian artefacts",
+      "why": "Peru treats archaeological objects as national patrimony and exporting them is a criminal offence, whatever a market seller tells you about its age."
+    },
+    {
+      "title": "Casually raising the Sendero Luminoso years",
+      "why": "The internal conflict of 1980 to 2000 killed around 70,000 people, most of them rural Quechua speakers, and many families are still directly affected."
+    },
+    {
+      "title": "Handing sweets or coins to village children",
+      "why": "It entrenches a begging economy around tourist routes, and Peruvian guides and community organisations actively ask visitors not to do it."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Beckoning palm-down with the fingers scooping",
+      "meaning": "How you call someone over. A palm-up crooked finger is for animals and reads as rude.",
+      "warning": false
+    },
+    {
+      "gesture": "Index finger wagged side to side",
+      "meaning": "A firm no, used constantly and not aggressive — often instead of saying the word.",
+      "warning": false
+    },
+    {
+      "gesture": "Pointing with pursed lips or a lift of the chin",
+      "meaning": "Standard direction-giving in the Andes. Watch for it or you'll miss the answer entirely.",
+      "warning": false
+    },
+    {
+      "gesture": "Pulling down the skin under one eye",
+      "meaning": "'Ojo' — be careful, watch out, or watch that person. A warning, not an insult.",
+      "warning": false
+    },
+    {
+      "gesture": "The forearm jerk (corte de manga)",
+      "meaning": "Deeply vulgar, the local equivalent of the middle finger. Never make it, even as a joke.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Peru grows more than 3,000 varieties of potato, and the plant was first domesticated near Lake Titicaca thousands of years ago.",
+    "Lima is one of the driest capital cities on earth, built in a desert yet wrapped for months in a grey coastal mist Limeños call the garúa.",
+    "Inca Kola, a fluorescent yellow soda tasting faintly of bubblegum, outsold Coca-Cola in Peru so thoroughly that Coca-Cola eventually bought into it.",
+    "The Nazca lines cover hundreds of square kilometres and are largely invisible from the ground — and new figures are still being found.",
+    "Inca stonework at Cusco and Sacsayhuamán is cut so precisely you cannot slip a blade between blocks, and it has outlasted the colonial buildings put on top of it.",
+    "Lima has repeatedly held restaurants ranked among the very best in the world, and Peruvians treat that ranking as a national sporting result."
+  ],
+  "tipping": {
+    "summary": "Ten percent in tourist restaurants, small change elsewhere — welcome everywhere, obligatory nowhere",
+    "restaurant": "10%, after checking if 'servicio' is already on the bill",
+    "taxi": "Not expected — agree the fare before you set off",
+    "hotel": "S/ 5-10 a bag, and similar per night for housekeeping",
+    "cafeBar": "Round up or leave a couple of soles"
+  },
+  "bestPhrase": "Buenos días (Good morning) — said to the whole room, it opens every door in Peru"
+}

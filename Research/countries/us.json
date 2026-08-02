@@ -1,0 +1,688 @@
+{
+  "id": "us",
+  "tagline": "Instant friendliness, and tipping is not optional",
+  "overview": "Americans are warm, direct and fast to first names, and the friendliness you get from a stranger in the first ten seconds is genuine without being an offer of friendship. Say what you mean plainly — hints, understatement and modesty about your own work all get taken at face value here. Bear in mind that this is a continental country with enormous internal variation: manners, laws, accents and even the legality of the drug in someone's pocket change when you cross a state line.",
+  "cultureProfile": {
+    "formality": 2,
+    "punctuality": 4,
+    "directness": 4,
+    "personalSpace": 4,
+    "hierarchy": 2,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "Hi, how are you?",
+    "roman": "Hi, how are you?",
+    "english": "Hello, how are you?",
+    "note": "A firm handshake with direct eye contact and a smile for introductions; between friends, a hug or a wave and no handshake at all."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "American greetings are fast, warm, loud and immediately informal, and the enthusiasm is real rather than performed. What varies enormously is how formal the words are, and that's mostly a question of which region you're standing in.",
+      "rules": [
+        {
+          "title": "'How are you?' is hello",
+          "body": "Cashiers, baristas, hotel staff and strangers in a lift will all ask how you are, and the expected answer is 'Good, how are you?' delivered while you keep moving. It is a greeting, not an enquiry, and a real answer about your back pain stops the interaction dead. The one exception is a friend who asks a second time and slows down — then they mean it.",
+          "severity": "important",
+          "do": "Answer 'Good, how are you?' and ask it straight back",
+          "dont": "Don't ignore the question, and don't give an actual health update"
+        },
+        {
+          "title": "Firm handshake, direct eye contact",
+          "body": "American handshakes are firm, brief and accompanied by unbroken eye contact and your own name — a limp grip or a dropped gaze is read as evasive or lacking confidence. Stand about an arm's length away, which is further than most of Latin America, southern Europe or the Middle East would find natural. Between friends, hugs are normal and cheek kissing is not.",
+          "severity": "important",
+          "do": "Shake firmly, hold eye contact, and say your own name clearly",
+          "dont": "Don't offer a soft handshake or look away while you're shaking hands"
+        },
+        {
+          "title": "First names within seconds",
+          "body": "Americans move to first names immediately, with clients, chief executives, professors and people forty years older than them. Doctor and Professor survive in medicine and academia, and Senator, Judge and Officer are used for the office, but almost nothing else is. If someone introduces themselves as Bob, calling him Mr Robertson afterwards will make him uncomfortable.",
+          "severity": "good-to-know",
+          "do": "Use whatever first name someone gives you, at any level of seniority",
+          "dont": "Don't insist on Mr or Ms after someone has offered their first name"
+        },
+        {
+          "title": "Smile at strangers",
+          "body": "A brief smile and a nod when you make eye contact with someone in a shop, a lift or on a hiking trail is standard and its absence reads as hostility rather than as privacy. Small talk with strangers in a queue or on a plane is normal, low-stakes and does not obligate you to anything. In New York and other big Northeastern cities this is dialled down considerably — brisk there is normal, not rude.",
+          "severity": "good-to-know",
+          "do": "Smile and nod when you catch a stranger's eye, especially outside big cities",
+          "dont": "Don't read a stranger striking up a conversation as anything other than friendly"
+        },
+        {
+          "title": "'Sir' and 'ma'am' change by region",
+          "body": "In the South — Georgia, the Carolinas, Texas, Tennessee — sir and ma'am are taught as basic respect and used with anyone older or in any service exchange, by adults as well as children. In the Northeast and on the West Coast the same words can make someone feel aged, or read as sarcastic. Y'all, meanwhile, is a genuinely useful Southern plural that has spread nationwide and is worth borrowing.",
+          "severity": "important",
+          "do": "Use sir and ma'am freely in the South and sparingly in the Northeast",
+          "dont": "Don't call a woman in her thirties in Boston 'ma'am' and expect it to land well"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "American restaurant service is attentive, fast and built around a tipped wage, which makes tipping the single most important thing to get right. Portions are large, water is free, and the check comes when you look ready.",
+      "rules": [
+        {
+          "title": "Tip 20%, because it is the wage",
+          "body": "In most states restaurant servers are paid a tipped minimum wage far below the standard one — as low as $2.13 an hour federally — with tips making up the rest of their income. Eighteen to twenty-two per cent of the pre-tax total is normal for ordinary service, with twenty per cent as the safe default; leaving nothing signals that the service was genuinely bad. Disliking the system is fine, but not tipping punishes the server rather than the restaurant.",
+          "severity": "essential",
+          "do": "Leave 20% on the pre-tax total unless a service charge is already added",
+          "dont": "Don't stiff the server as a protest against American tipping culture"
+        },
+        {
+          "title": "Dinner is earlier than you think",
+          "body": "Americans eat dinner from around six to eight in the evening, and outside New York, Chicago, Los Angeles and Miami many kitchens stop serving by nine or ten. Lunch is a quick affair between noon and one, and weekend brunch from ten to two is a genuine social institution worth building a Sunday around. Booking a table for nine in a small town will often mean eating alone in an empty room, if they'll seat you at all.",
+          "severity": "good-to-know",
+          "do": "Book dinner for around seven, and treat weekend brunch as a real meal out",
+          "dont": "Don't turn up for dinner at ten outside a big city and expect the kitchen open"
+        },
+        {
+          "title": "Portions are huge; boxes are normal",
+          "body": "Restaurant servings are considerably larger than in most of the world, and asking to have the rest boxed to take away carries no stigma at all — the server will offer before you ask. Iced water arrives unrequested and free, and refills on soda, coffee and iced tea are free in most diners and casual chains. Sharing a plate between two is common and nobody will treat it as odd.",
+          "severity": "good-to-know",
+          "do": "Ask for a box for leftovers, and take the free refills without embarrassment",
+          "dont": "Don't order three courses each without checking how big the mains are"
+        },
+        {
+          "title": "Splitting the check is easy",
+          "body": "American servers will happily split a bill across several cards, and asking for separate checks at the start of the meal is completely routine. Among friends, splitting evenly or paying for what you had are both normal, and there's little of the fighting-over-the-bill ritual you'd find in Ireland or the Middle East. If you invited someone specifically, though, the expectation is that you pay.",
+          "severity": "good-to-know",
+          "do": "Ask for separate checks up front if the group wants to pay individually",
+          "dont": "Don't assume the person who suggested dinner is automatically paying for it"
+        },
+        {
+          "title": "You must be 21, and they will card you",
+          "body": "The legal drinking age is twenty-one throughout the United States and enforcement is strict, so bars, restaurants and shops will ask for photo ID regardless of how old you obviously are. A foreign passport works; many places will not accept a foreign driving licence. Bar staff face personal fines and licence loss for serving a minor, which is why they don't negotiate on this.",
+          "severity": "essential",
+          "do": "Carry your passport or a photo ID any night you plan to drink",
+          "dont": "Don't argue with a bartender who asks for ID — the risk sits with them"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "American hospitality is enthusiastic and casual, with far less formality around gifts than in Europe or Asia. The tricky part is telling a real invitation from a friendly noise.",
+      "rules": [
+        {
+          "title": "Bring a bottle or a dessert",
+          "body": "Wine, craft beer, a dessert or good coffee all work for dinner at an American home, and flowers are welcome but less standard. Gifts are usually opened straight away and reacted to loudly and warmly, which is genuine rather than performed. If your hosts don't drink — which is more common in parts of the South and Midwest than you might expect — bring food or something for the house instead.",
+          "severity": "good-to-know",
+          "do": "Bring wine, beer or a dessert, and ask first whether your hosts drink",
+          "dont": "Don't arrive empty-handed to dinner, even at a very casual one"
+        },
+        {
+          "title": "Shoes: ask, because it varies",
+          "body": "Whether shoes come off in an American home varies by region, household and heritage, with shoes-off far more common in the Pacific Northwest, Hawaii, Alaska, cold-winter states and Asian American homes. There is no reliable rule, so look for a rack by the door and ask. Hosts will tell you straight away, because Americans find the question completely unremarkable.",
+          "severity": "good-to-know",
+          "do": "Ask 'shoes on or off?' at the door and follow whatever you're told",
+          "dont": "Don't assume there's a national rule about shoes in American homes"
+        },
+        {
+          "title": "'Stop by anytime' isn't a plan",
+          "body": "'We should get lunch', 'you should come visit', 'let's do this again soon' are warm expressions of goodwill rather than commitments, and following up with 'great, is Tuesday good?' can catch people off guard. A real invitation comes with a date, a time and usually a calendar invite or a text. This is the most common misread of American friendliness by visitors, and it isn't insincerity — it's how goodwill gets expressed.",
+          "severity": "important",
+          "do": "Wait for a specific date and time before treating an invitation as real",
+          "dont": "Don't turn up at someone's house because they said to stop by anytime"
+        },
+        {
+          "title": "RSVP means RSVP",
+          "body": "Americans plan socially further ahead than most of Europe, and an invitation with a date expects a clear yes or no by the deadline, not a maybe. If you're invited to a potluck, bring the specific dish you said you'd bring and enough for everyone. Cancelling late without a real reason is remembered, and 'flaking' is a genuine social criticism here.",
+          "severity": "important",
+          "do": "Reply yes or no by the RSVP date and bring the exact dish you promised",
+          "dont": "Don't leave an invitation unanswered or cancel the morning of the event"
+        },
+        {
+          "title": "Send a thank-you afterwards",
+          "body": "A text the next morning thanking your host is close to obligatory after dinner at someone's home, and a handwritten note is still standard after weddings, job interviews and significant gifts. Effusive thanks are normal and are not read as excessive, unlike in Britain or Scandinavia. Americans err strongly on the side of over-thanking, and matching that is the easiest way to be remembered well.",
+          "severity": "good-to-know",
+          "do": "Text your host thanks the next day, warmly and without hedging",
+          "dont": "Don't leave a dinner or a job interview without a follow-up thank-you"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Americans say what they want, praise loudly, and expect you to do both. Hints, irony and self-deprecation are the three things most likely to get lost in translation here.",
+      "rules": [
+        {
+          "title": "Enthusiasm is the baseline",
+          "body": "Awesome, great, love it and no problem are the ordinary register, and describing something as 'fine' or 'not bad' sounds to an American ear like you're disappointed. British-style understatement gets taken literally, which is why 'quite good' from a visitor causes quiet alarm in a US meeting. Turn the volume up a notch on anything positive and you'll be read correctly.",
+          "severity": "important",
+          "do": "Say clearly that something is great when you think it's great",
+          "dont": "Don't use 'not bad' or 'fine' to mean excellent — it will be believed"
+        },
+        {
+          "title": "Say what you actually want",
+          "body": "Requests here are made plainly: 'Could I get a coffee?', 'I'd like to move the meeting', 'I don't agree with that'. Indirect hinting is often simply not decoded, and a polite European circumlocution can leave an American genuinely unsure what you asked for. Directness is not rudeness in this culture, and being clear will make people like you more, not less.",
+          "severity": "important",
+          "do": "State your request or objection in one plain sentence",
+          "dont": "Don't hint and hope — Americans will take your words at face value"
+        },
+        {
+          "title": "Feedback is real inside the praise",
+          "body": "American criticism usually arrives sandwiched: genuine praise, then 'one small thing', then more praise. Unlike the British version, the praise is sincere — but so is the small thing, and it needs acting on. If you want to know how you're really doing, ask directly for it and you'll get a straight answer.",
+          "severity": "important",
+          "do": "Take both halves seriously: the praise is real and so is the note",
+          "dont": "Don't dismiss the 'one small thing' as politeness — it's the actual message"
+        },
+        {
+          "title": "Friendliness isn't friendship",
+          "body": "Americans open up quickly, share personal details early and are genuinely delighted to talk to you, and none of that means you've become close friends. This is warmth on the surface rather than shallowness, and real friendship builds at roughly the pace it does anywhere. Newcomers often feel a strange loneliness after a few months here; knowing the pattern in advance takes the sting out of it.",
+          "severity": "important",
+          "do": "Enjoy the immediate warmth and let real friendship build at its own pace",
+          "dont": "Don't assume a very open first conversation means you're now close"
+        },
+        {
+          "title": "Job yes, salary no, politics no",
+          "body": "'What do you do?' arrives within a minute of meeting someone and is a normal, friendly opener rather than a status check. Salary is generally off limits, though younger Americans discuss pay more openly than their parents did, and politics, abortion, guns and religion are all live wires with strangers. Weight, age and immigration status are best left entirely alone.",
+          "severity": "important",
+          "do": "Ask what someone does for a living — it's the standard opening question",
+          "dont": "Don't open with politics, religion or what somebody earns"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "America dresses more casually than almost anywhere in Europe or East Asia, and comfort beats formality nearly everywhere. The exceptions are worth knowing because they're strongly felt.",
+      "rules": [
+        {
+          "title": "Casual is the default everywhere",
+          "body": "Jeans, sneakers and a t-shirt will take you through most American restaurants, theatres, flights and even some churches, and dressing up markedly can make you look like you're trying too hard. Only a small number of high-end restaurants in New York, Washington and a few other cities enforce a jacket requirement, and they say so on the website. Comfortable shoes matter more than smart ones, since American cities involve a lot of walking between parking and destination.",
+          "severity": "good-to-know",
+          "do": "Pack dark jeans and clean sneakers and you'll be fine nearly everywhere",
+          "dont": "Don't over-dress for an American restaurant unless the site says jacket required"
+        },
+        {
+          "title": "Business casual, and tech has none",
+          "body": "Most American offices run business casual: chinos or dark jeans, a collared shirt or a blouse, no tie. Law, finance, consulting and Washington politics still wear suits; software, media and startups wear hoodies and are quietly suspicious of anyone in one. When in doubt, arrive smart on day one and dial down once you've seen the room.",
+          "severity": "good-to-know",
+          "do": "Wear a jacket for your first meeting, then match the room afterwards",
+          "dont": "Don't wear a full suit into a West Coast tech office and expect to fit in"
+        },
+        {
+          "title": "Athleisure counts as clothing",
+          "body": "Leggings, gym wear and sweatpants are worn to run errands, to the airport and to casual restaurants without any comment, particularly on the West Coast. Baseball caps are worn indoors by men in most settings, though older Americans and Southerners still remove them in churches, at the table and during the national anthem. Nobody will judge you for being under-dressed in ordinary daily life.",
+          "severity": "good-to-know",
+          "do": "Wear whatever's comfortable for errands, travel and casual meals",
+          "dont": "Don't keep a cap on during the national anthem or in a Southern church"
+        },
+        {
+          "title": "Beaches: no topless, no drinking",
+          "body": "Toplessness for women is illegal or effectively prohibited on the great majority of American public beaches, and full nudity is confined to a small number of clearly designated ones. Alcohol is banned outright on most public beaches and enforced by patrols, and glass containers are usually prohibited too. Check the posted signs at the entrance, which spell out the rules in detail.",
+          "severity": "important",
+          "do": "Read the posted beach rules and keep swimwear on away from the water",
+          "dont": "Don't sunbathe topless or bring alcohol onto a US public beach"
+        },
+        {
+          "title": "Sunday best in the South",
+          "body": "Churchgoing is central to community life across the South and in Black congregations nationwide, and Sunday services there are often dressed for properly — suits, dresses and hats. Many evangelical and West Coast megachurches are the opposite and wear jeans. If you're invited to a service, ask your host what people wear, because the range across America is enormous and both extremes are sincerely meant.",
+          "severity": "good-to-know",
+          "do": "Ask your host what people wear before attending an American church service",
+          "dont": "Don't turn up to a Southern Sunday service in shorts and flip-flops"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "American business is fast, informal on the surface and results-focused underneath, with decisions made in the room and follow-up expected the same day. Self-promotion that would embarrass a Briton is the baseline expectation here.",
+      "rules": [
+        {
+          "title": "Five minutes early is on time",
+          "body": "Meetings, calls and appointments start when they're scheduled, and joining a video call at four minutes past is noticed. American calendars are booked back to back in thirty-minute blocks, so running over eats into someone else's meeting rather than just your own. Always confirm which time zone: an East Coast 9am call is 6am in California, and a meeting set in ET without saying so has wrecked many first impressions.",
+          "severity": "important",
+          "do": "Join calls a few minutes early and always confirm the time zone in writing",
+          "dont": "Don't run a meeting past its end time — the next one has already started"
+        },
+        {
+          "title": "Sell yourself; modesty reads as weakness",
+          "body": "Americans are expected to state their achievements clearly, with numbers, in interviews, pitches and performance reviews, and deflecting all credit to the team is read as either a lack of confidence or a lack of contribution. Say what you did, say what it produced, then credit the team as well. Visitors from Britain, Ireland, Japan or Scandinavia routinely undersell themselves out of politeness and lose the room for it.",
+          "severity": "important",
+          "do": "State your results with numbers and own your part before crediting the team",
+          "dont": "Don't downplay your own work in a US interview or pitch — it will be believed"
+        },
+        {
+          "title": "Meetings end with owners and dates",
+          "body": "An American meeting is judged by whether it produced decisions, action items, named owners and deadlines, and 'let's take this offline' means exactly what it says. Disagreeing openly in the room is normal and not personal, and expected of junior people too. Send a short summary email afterwards listing who is doing what by when — it is the standard close and it makes you look organised.",
+          "severity": "good-to-know",
+          "do": "End with named owners and dates, and email a summary the same day",
+          "dont": "Don't leave a US meeting without knowing who agreed to do what by when"
+        },
+        {
+          "title": "Business cards barely matter",
+          "body": "There is no card ritual in the United States: cards are handed over one-handed, glanced at and pocketed, and plenty of people don't carry them at all. The real exchange is LinkedIn, an emailed calendar invite, or a phone number typed straight into a contact list. Don't be offended when your carefully presented card is slipped into a back pocket — no disrespect is meant or perceived.",
+          "severity": "good-to-know",
+          "do": "Connect on LinkedIn or swap numbers — that's the real exchange here",
+          "dont": "Don't read a card being pocketed one-handed as any kind of insult"
+        },
+        {
+          "title": "Two weeks off, and at-will jobs",
+          "body": "There is no federal law guaranteeing paid holiday, and two weeks a year is a common allowance that many Americans don't fully use. Almost all employment is at-will, meaning either side can end it with no notice, which explains the pace and the intensity. Expect emails and messages outside office hours, quick turnarounds, and colleagues who work while on holiday.",
+          "severity": "important",
+          "do": "Reply quickly and flag your own hours explicitly if you need boundaries",
+          "dont": "Don't assume a US colleague has four weeks of leave or is offline at six"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "The practical machinery of American life catches visitors out in a handful of specific, expensive ways. Prices, distances, alcohol laws and healthcare are the four to get right before you land.",
+      "rules": [
+        {
+          "title": "Tip well beyond the restaurant",
+          "body": "Bartenders get one to two dollars a drink or twenty per cent on a tab, taxi and rideshare drivers fifteen to twenty per cent, hotel housekeeping two to five dollars a night left in the room, and porters a couple of dollars a bag. Hairdressers, tattooists, tour guides and food delivery riders are all tipped around twenty per cent. Payment tablets now prompt for a tip almost everywhere, including counter service where nobody expects it — you can press 'no tip' at a counter without guilt.",
+          "severity": "important",
+          "do": "Tip bartenders per drink, drivers 15-20%, and housekeeping nightly",
+          "dont": "Don't feel obliged to tip 20% on a screen at a counter-service coffee shop"
+        },
+        {
+          "title": "Sales tax is added at the register",
+          "body": "Advertised prices exclude sales tax nearly everywhere, so a $19.99 item costs more at the till, with rates varying by state and even by city — from nothing at all in Oregon, Delaware, Montana and New Hampshire to around ten per cent in parts of California, Louisiana and Tennessee. Hotel rooms carry additional occupancy taxes and sometimes a mandatory 'resort fee' that isn't in the online rate. Budget roughly ten per cent above the sticker price and you'll rarely be caught short.",
+          "severity": "important",
+          "do": "Assume every advertised price will be higher at the register",
+          "dont": "Don't count exact change for a marked price — the tax isn't included"
+        },
+        {
+          "title": "Drinking in public is illegal",
+          "body": "Open-container laws prohibit drinking alcohol in the street, in parks, on most beaches and in a moving vehicle in the vast majority of American cities and states, and this is actively enforced with fines. The famous exceptions are small and specific — parts of New Orleans, Savannah, Las Vegas and Memphis, plus designated entertainment districts — and everywhere else the answer is no. Passengers in cars cannot drink either, and an open bottle in the car counts even if nobody has touched it.",
+          "severity": "essential",
+          "do": "Drink in bars, restaurants and private homes, and check local rules elsewhere",
+          "dont": "Don't walk down an American street with an open beer, or leave one in the car"
+        },
+        {
+          "title": "The car is the only real transport",
+          "body": "Outside New York, Boston, Chicago, Philadelphia, Washington and San Francisco, most American cities have thin public transport and are designed around driving, so budget for a rental or rideshare. You drive on the right, may turn right on a red light after stopping in most states — but not in New York City — and must stop completely at four-way stops, where the first to arrive goes first. Distances are deceptive: Texas alone is bigger than France, and 'just down the road' can mean two hours.",
+          "severity": "important",
+          "do": "Rent a car outside the big transit cities and check the right-on-red rule",
+          "dont": "Don't plan a US trip assuming trains and buses will connect the dots"
+        },
+        {
+          "title": "Healthcare costs are the real risk",
+          "body": "There is no universal healthcare for visitors and prices are extraordinary: an ambulance ride can cost well over a thousand dollars and an emergency room visit for something minor can run into several thousand. Comprehensive travel medical insurance is not optional here, and you should carry the policy number on your phone. Pharmacies are excellent for minor problems, and 'urgent care' clinics are dramatically cheaper than an emergency room for anything that isn't life-threatening.",
+          "severity": "essential",
+          "do": "Buy proper travel medical insurance and use urgent care instead of the ER",
+          "dont": "Don't travel to the US uninsured, even for a short trip"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "America is politically and religiously diverse to a degree that makes assumptions dangerous, and a few subjects are genuinely raw. Several of these are legal issues rather than merely social ones.",
+      "rules": [
+        {
+          "title": "Guns are legal and visible",
+          "body": "Firearms ownership is constitutionally protected, laws vary enormously by state, and in parts of the South and West you will see people openly carrying a holstered pistol in a supermarket. It is legal there and not a sign that anything is wrong. Never joke about weapons or bombs in an airport, on a plane or near a government building — it is a federal offence, there is no humour allowance, and people are arrested for it every year.",
+          "severity": "essential",
+          "do": "Treat visible firearms as legal and unremarkable in the states that allow it",
+          "dont": "Don't make any joke about guns or bombs in an airport or on an aircraft"
+        },
+        {
+          "title": "Race and history are not small talk",
+          "body": "Slavery, segregation and the civil rights movement are recent history — legal segregation ended within the lifetime of millions of living Americans — and racial inequality is an active, painful national conversation rather than a settled one. Racial jokes and casual generalisations that pass elsewhere are seriously offensive here and can end a job. Ask questions, listen, visit the museums and memorials, and don't offer a foreign verdict on it over dinner.",
+          "severity": "essential",
+          "do": "Listen and ask, and visit the civil rights museums if you want to understand",
+          "dont": "Don't make racial jokes or generalisations, in any tone, anywhere in the US"
+        },
+        {
+          "title": "Politics, abortion and religion split rooms",
+          "body": "American political polarisation runs through families, workplaces and neighbourhoods, and abortion law now differs completely from state to state after Roe v. Wade was overturned in 2022. Religion is genuinely important to a large share of Americans and dismissively mocking it lands very badly, particularly in the South and Midwest. If you're asked what you think, saying you're a visitor and would rather hear their view is a perfectly respected answer.",
+          "severity": "essential",
+          "do": "Ask about people's views with curiosity rather than announcing your own",
+          "dont": "Don't assume everyone in the room votes the same way, or mock anyone's faith"
+        },
+        {
+          "title": "Cannabis: state-legal, federally illegal",
+          "body": "Around half the states plus Washington DC have legalised recreational cannabis and dispensaries are ordinary high-street businesses there, but it remains illegal under federal law everywhere. That means carrying it across a state line, taking it through airport security, onto a plane, or into a national park is a federal offence regardless of where you bought it. Driving under the influence is treated as seriously as alcohol, and public consumption is usually banned even where possession is legal.",
+          "severity": "essential",
+          "do": "Buy and consume legal cannabis inside one state, and leave it behind",
+          "dont": "Don't take cannabis across a state line, into an airport or into a national park"
+        },
+        {
+          "title": "LGBTQ+ US: national marriage, local reality",
+          "body": "Same-sex marriage has been legal nationwide since the Supreme Court's 2015 Obergefell decision and same-sex couples are entirely unremarkable in most cities. Beyond marriage, protections vary sharply by state, and recent years have brought a wave of state legislation restricting transgender healthcare, school policies and access to facilities in a number of conservative states. Major cities everywhere have visible communities and large Pride events; rural areas in some states are considerably more cautious.",
+          "severity": "essential",
+          "do": "Check state-level laws in advance if you are trans or travelling with children",
+          "dont": "Don't assume protections are uniform nationwide — they differ by state"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "A cashier in Chicago says 'Hi, how are you today?' as she scans your groceries. What do you say?",
+      "options": [
+        "Tell her honestly how your day has actually gone",
+        "Nothing — she's reading from a script",
+        "'Good, how are you?' and keep the transaction moving",
+        "'Fine, thank you, madam'"
+      ],
+      "answer": 2,
+      "explain": "It's a greeting rather than a question, and the reply is the same phrase back. Americans expect the exchange, so silence reads as unfriendly.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You're introduced to a man in his sixties in Savannah, Georgia, and call him 'sir'. How does it land?",
+      "options": [
+        "Perfectly — sir and ma'am are standard Southern respect",
+        "Badly, because it draws attention to his age",
+        "As sarcasm, the way it would in New York",
+        "As too formal for anywhere in America"
+      ],
+      "answer": 0,
+      "explain": "In the South, sir and ma'am are taught as basic courtesy and used by adults every day. In the Northeast the same words can read as sarcastic or ageing.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "Dinner for two in Denver comes to $60 and the service was perfectly good. What do you leave?",
+      "options": [
+        "Whatever loose change you have",
+        "About $12",
+        "Nothing — American menu prices include service",
+        "$3, just to round the total up"
+      ],
+      "answer": 1,
+      "explain": "Twenty per cent is the working default, and servers are paid a tipped wage that assumes it. Tipping here is part of the wage, not a bonus.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You're thirty-five and ordering a beer in Los Angeles. The bartender asks for ID. Why?",
+      "options": [
+        "He suspects your card is stolen",
+        "It's a rule unique to California",
+        "He needs it to open a tab",
+        "Age checks are routine and the legal drinking age is 21"
+      ],
+      "answer": 3,
+      "explain": "Bar staff face personal fines and licence loss for serving a minor, so they card everybody. A passport works; a foreign driving licence often won't.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "A friendly new American colleague says 'we should totally get lunch sometime!' What is that?",
+      "options": [
+        "A firm invitation — pick a date and confirm it",
+        "A hint that you should invite him somewhere first",
+        "A warm pleasantry; a real invitation comes with a date",
+        "A test of whether you'll follow through"
+      ],
+      "answer": 2,
+      "explain": "Open-ended warmth is how goodwill gets expressed here, and it isn't insincere. A genuine invitation arrives with a time, a place and usually a calendar invite.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You're invited to a potluck dinner in Portland and said you'd bring a salad. What do you turn up with?",
+      "options": [
+        "A salad, in a quantity big enough for the whole group",
+        "Just yourself — the host will have covered it",
+        "Cash towards the cost of the food",
+        "A gift for the host instead of the dish"
+      ],
+      "answer": 0,
+      "explain": "A potluck runs on everyone bringing what they promised, in enough quantity to share. Turning up without your dish leaves a real gap on the table.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You describe your finished project to an American team as 'not bad'. How is that heard?",
+      "options": [
+        "As appealing modesty",
+        "As very high praise",
+        "As dry humour they'll appreciate",
+        "As a warning that something has gone wrong with it"
+      ],
+      "answer": 3,
+      "explain": "American English has no understatement discount. 'Not bad' means mediocre here, and saying it about your own work sounds like a problem report.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "Your US manager says 'this is really strong work — I just have one small question.' What is she telling you?",
+      "options": [
+        "Sincere praise plus a trivial query you can ignore",
+        "Sincere praise plus a real issue you need to fix",
+        "Polite code for a total rejection of the work",
+        "A test of whether you'll defend your approach"
+      ],
+      "answer": 1,
+      "explain": "Unlike the British version, the praise is genuine — and so is the note. Take both halves at face value and act on the small question.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You have a table at a well-reviewed Seattle restaurant tonight. What do you wear?",
+      "options": [
+        "A jacket and tie, to be safe",
+        "Whatever you were hiking in",
+        "Dark jeans with a collared shirt or a smart top",
+        "Full formal — American restaurants are strict about this"
+      ],
+      "answer": 2,
+      "explain": "America dresses down almost everywhere, and only a handful of restaurants require a jacket — those that do say so on their website.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You're sunbathing on a public beach in Florida. What will actually get you in trouble?",
+      "options": [
+        "Going topless, and bringing alcohol onto the sand",
+        "Wearing a two-piece swimsuit",
+        "Setting up a large beach umbrella",
+        "Swimming after six in the evening"
+      ],
+      "answer": 0,
+      "explain": "Toplessness is prohibited on the great majority of US public beaches, and open-container laws ban alcohol on most of them too. The posted signs spell it out.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You're interviewing in New York and are asked about your biggest achievement. What works?",
+      "options": [
+        "Deflect and give the credit entirely to your team",
+        "State it clearly, with numbers, and own your part in it",
+        "Downplay it and steer the conversation elsewhere",
+        "Say you'd rather let your references speak for you"
+      ],
+      "answer": 1,
+      "explain": "American interviews expect clear, quantified self-advocacy. Modesty that would be charming in London or Tokyo reads here as having nothing to show.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "A US client books a call for 9:00 am ET and you're dialling in from abroad. What's the risk?",
+      "options": [
+        "Nobody joins American calls at the scheduled time anyway",
+        "You'll need to send a card in advance",
+        "The host will expect you to lead without an agenda",
+        "Getting the time zone wrong — ET, CT, MT and PT are four different hours"
+      ],
+      "answer": 3,
+      "explain": "The continental US spans four time zones and Americans specify them constantly for a reason. Confirm the zone in writing, and join a few minutes early.",
+      "difficulty": 1,
+      "category": "businessWork"
+    },
+    {
+      "q": "The price tag on a shirt in Texas says $19.99. What do you pay at the register?",
+      "options": [
+        "Exactly $19.99",
+        "$19.99 plus a card processing fee",
+        "More — sales tax is added at the till and varies by state and city",
+        "Less, if you pay in cash"
+      ],
+      "answer": 2,
+      "explain": "American prices are quoted before tax nearly everywhere, and rates run from zero in Oregon to around ten per cent in some cities. Budget above the sticker.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "You twist an ankle hiking in Utah and need an ambulance. What's the real risk?",
+      "options": [
+        "A bill running into thousands of dollars if you're uninsured",
+        "Nothing — emergency care is free for foreign visitors",
+        "A flat hundred-dollar call-out fee",
+        "Being billed by your own government when you get home"
+      ],
+      "answer": 0,
+      "explain": "There is no universal cover for visitors and prices are extraordinary. Comprehensive travel medical insurance is essential, and urgent care clinics are far cheaper than an ER.",
+      "difficulty": 3,
+      "category": "publicLife"
+    },
+    {
+      "q": "You buy cannabis legally at a Colorado dispensary and drive on to Nebraska with it. What's the problem?",
+      "options": [
+        "Nothing, as long as it stays sealed in the packaging",
+        "You need to keep the receipt with you",
+        "It's fine while you stay on interstate highways",
+        "It's illegal in Nebraska, and crossing a state line with it is a federal offence"
+      ],
+      "answer": 3,
+      "explain": "Cannabis is legal only under individual state laws and remains federally illegal, so state lines, airports and national parks are all hard limits.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "You're joking around with a friend in a US airport security line. What must you never say?",
+      "options": [
+        "Anything about how much your ticket cost",
+        "Anything about a bomb, a gun or a weapon",
+        "That you're travelling by yourself",
+        "That you packed your own bags"
+      ],
+      "answer": 1,
+      "explain": "Joking about weapons or explosives at a US airport is a federal offence with no humour allowance. People are removed from flights and arrested for it every year.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Hi / Hey",
+      "roman": "Hi / Hey",
+      "english": "Hello",
+      "context": "Universal and informal; 'Hey' works with strangers too"
+    },
+    {
+      "native": "How are you?",
+      "roman": "How are you?",
+      "english": "How are you?",
+      "context": "A greeting, not a question; answer 'Good, how are you?'"
+    },
+    {
+      "native": "Thank you so much",
+      "roman": "Thank you so much",
+      "english": "Thank you very much",
+      "context": "Americans over-thank as standard; matching it lands well"
+    },
+    {
+      "native": "Please",
+      "roman": "Please",
+      "english": "Please",
+      "context": "Softens any request; leaving it off sounds abrupt to Americans"
+    },
+    {
+      "native": "Excuse me",
+      "roman": "Excuse me",
+      "english": "Excuse me",
+      "context": "To get past someone, or to get a server's attention"
+    },
+    {
+      "native": "I'm sorry",
+      "roman": "I'm sorry",
+      "english": "I'm sorry",
+      "context": "Means actual fault here, unlike in Britain — use it deliberately"
+    },
+    {
+      "native": "Can I get a...?",
+      "roman": "Can I get a...?",
+      "english": "May I have a...?",
+      "context": "How Americans order absolutely everything, from coffee to a cab"
+    },
+    {
+      "native": "Take care",
+      "roman": "Take care",
+      "english": "Goodbye",
+      "context": "Warm, casual sign-off; 'have a good one' works the same way"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Tip 20% in restaurants — servers are paid a lower base wage",
+    "Add sales tax to every advertised price; it varies by state and city",
+    "Carry photo ID: you will be carded for alcohol at any age",
+    "Buy travel medical insurance — an ER visit can cost thousands",
+    "'How are you?' is hello; answer 'Good, how are you?'",
+    "Never drink alcohol in the street — open-container laws are enforced",
+    "Say what you mean plainly; hints and understatement don't land",
+    "Confirm the time zone on every call — the country spans four"
+  ],
+  "taboos": [
+    {
+      "title": "Not tipping to protest tipping",
+      "why": "Servers are legally paid a lower tipped wage on the assumption that tips make up the difference. Withholding a tip hits the individual, not the restaurant."
+    },
+    {
+      "title": "Joking about bombs or guns at an airport",
+      "why": "It is a federal offence with zero tolerance and no allowance for humour or accent. People are pulled off flights, fined and arrested for it every year."
+    },
+    {
+      "title": "Racial jokes or generalisations",
+      "why": "Segregation ended within living memory and racial inequality remains an open national wound. Remarks that pass as banter elsewhere end friendships and careers here."
+    },
+    {
+      "title": "Making light of 11 September",
+      "why": "Nearly three thousand people died and almost every American can tell you where they were. It is not a subject for foreign humour, however dark your usual register."
+    },
+    {
+      "title": "Mocking someone's religion",
+      "why": "Faith is a genuine and central part of life for a large share of Americans, particularly in the South and Midwest. Casual European irreligion reads as contempt."
+    },
+    {
+      "title": "Asking what someone earns",
+      "why": "Salary remains a private matter for most Americans, especially across generations or ranks. Weight, age and immigration status are equally off limits."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Middle finger raised",
+      "meaning": "Straightforwardly obscene and confrontational, and in a road-rage context it can escalate a situation fast.",
+      "warning": true
+    },
+    {
+      "gesture": "OK sign (thumb and forefinger circle)",
+      "meaning": "Usually means fine or all good, but has been co-opted online as a white-supremacist in-joke, so it now reads ambiguously. Use a thumbs up instead.",
+      "warning": true
+    },
+    {
+      "gesture": "Hand over the heart",
+      "meaning": "Placed on the chest during the national anthem at sporting events, with hats removed. Standing quietly is enough if you'd rather not join in.",
+      "warning": false
+    },
+    {
+      "gesture": "Air quotes",
+      "meaning": "Two raised fingers on each hand, wiggled, to mark a word as ironic or dubious. Extremely common in American speech.",
+      "warning": false
+    },
+    {
+      "gesture": "Beckoning with an upturned index finger",
+      "meaning": "Perfectly normal here for calling someone over, unlike in much of Asia where it's reserved for animals.",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "There are more public library outlets in the United States than McDonald's restaurants — roughly 17,000 to about 13,500.",
+    "Alaska is the westernmost and the easternmost state at the same time, because the Aleutian Islands cross the 180th meridian.",
+    "Most of Arizona ignores daylight saving time, so twice a year it swaps which neighbouring state it shares a clock with.",
+    "Fewer than half of Americans hold a passport, in a country where a domestic flight can cover more distance than crossing Europe.",
+    "There is no national ID card; the state driving licence does the job, so non-drivers apply for a 'state ID' that looks almost identical.",
+    "Ranch dressing outsells every other salad dressing in America by a wide margin, and gets put on pizza, wings and chips without apology."
+  ],
+  "tipping": {
+    "summary": "Tipping is part of the wage, not a bonus — 18-22% in restaurants, and it is not optional",
+    "restaurant": "18-22% pre-tax; 20% is the safe default",
+    "taxi": "15-20%, including Uber and Lyft",
+    "hotel": "$2-5 a night for housekeeping; $2 a bag for porters",
+    "cafeBar": "$1-2 a drink at a bar; counter tips are optional"
+  },
+  "bestPhrase": "'Can I get a...?' — how Americans order absolutely everything, from a coffee to a cab"
+}

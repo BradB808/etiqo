@@ -1,0 +1,688 @@
+{
+  "id": "au",
+  "tagline": "Relaxed, blunt, and allergic to showing off",
+  "overview": "Australia runs on informality and a deep dislike of anyone acting superior — first names from the first minute, humour built on insults you're meant to enjoy, and a strong instinct to cut down anyone who gets above themselves. Underneath the casualness sit two things that aren't casual at all: the sun and the surf, which catch out visitors every summer, and the 65,000-year presence of Aboriginal and Torres Strait Islander peoples, which shapes how land and history are talked about. Cities differ more than the accent suggests — Melbourne is fashion-conscious and coffee-obsessed, Darwin will look at you strangely for wearing a jacket.",
+  "cultureProfile": {
+    "formality": 2,
+    "punctuality": 4,
+    "directness": 4,
+    "personalSpace": 4,
+    "hierarchy": 2,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "G'day, how ya going?",
+    "roman": "g'DAY, how ya GO-ing",
+    "english": "Hello, how are you?",
+    "note": "Firm handshake and direct eye contact, first names straight away — and 'how ya going?' wants 'good thanks', not an actual answer."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Australian introductions are quick, first-name and deliberately unimpressed. The one piece of genuine formality you'll meet is an Acknowledgement of Country at the start of a meeting or event.",
+      "rules": [
+        {
+          "title": "'How ya going?' is hello, not a question",
+          "body": "It's a greeting, not an enquiry about your journey or your health. The correct answer is 'good thanks, you?' delivered while still walking. A shop assistant asking it is being friendly, not starting a conversation.",
+          "severity": "good-to-know",
+          "do": "Answer 'good thanks, you?' and keep moving",
+          "dont": "Don't explain how your morning has actually been going"
+        },
+        {
+          "title": "First names, immediately, with everyone",
+          "body": "Australians use first names with bosses, clients, professors and people thirty years their senior. Introducing yourself as Dr or insisting on Mr or Ms reads as pompous and will quietly cost you goodwill you'll never see being deducted.",
+          "severity": "important",
+          "do": "Introduce yourself with your first name only, to anyone at any level",
+          "dont": "Don't lead with a title, a degree or where you went to school"
+        },
+        {
+          "title": "Handshake, not a hug or a kiss",
+          "body": "A firm handshake with eye contact is the default first meeting, regardless of gender. A single cheek kiss happens between friends and family, mostly among women, and only once you actually know each other. Anything more physical on a first meeting reads as odd.",
+          "severity": "good-to-know",
+          "do": "Shake hands firmly and make eye contact when you're introduced",
+          "dont": "Don't go in for a cheek kiss or a hug with someone you've just met"
+        },
+        {
+          "title": "You'll hear an Acknowledgement of Country",
+          "body": "Meetings, conferences, flights, concerts and school assemblies often open by acknowledging the Traditional Owners of the land. It's genuine protocol, not decoration. A Welcome to Country is a different, more formal thing that can only be given by a Traditional Owner of that Country.",
+          "severity": "important",
+          "do": "Stay quiet and attentive through it, as you would for any formal opening",
+          "dont": "Don't talk over it, joke about it, or offer one yourself as a visitor"
+        },
+        {
+          "title": "Small talk is weather, sport and traffic",
+          "body": "Openers are the weekend, the footy, the weather and how bad the traffic was. Which code of football counts depends where you are: AFL in Melbourne, Adelaide and Perth, rugby league in Sydney and Brisbane. Income, religion and voting intention are not stranger topics.",
+          "severity": "good-to-know",
+          "do": "Ask what someone did on the weekend, or how their team went",
+          "dont": "Don't open with politics, salary or religion with someone you've just met"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Eating out is early, casual and split evenly. The one genuine rule with social consequences is at the bar: the shout.",
+      "rules": [
+        {
+          "title": "Learn the shout before the first round",
+          "body": "At a pub one person buys a round for the whole group — 'it's my shout' — and everyone is expected to buy theirs when it comes around. Slipping away before your turn is remembered for years. If you can't drink that much, say so at the start and buy the food instead.",
+          "severity": "important",
+          "do": "Say 'my shout' and buy the whole round when your turn comes",
+          "dont": "Don't buy only your own drink while everyone else is buying rounds"
+        },
+        {
+          "title": "'Bring a plate' means bring food",
+          "body": "An invitation asking you to bring a plate is asking for a dish to share, not crockery. To a barbecue, bring your own drinks as well, and often your own meat unless the host says otherwise. Turning up with an actual empty plate is a well-worn joke about newcomers.",
+          "severity": "important",
+          "do": "Turn up with a salad, a dessert or a platter, plus your own drinks",
+          "dont": "Don't arrive with an empty plate, or with nothing at all"
+        },
+        {
+          "title": "BYO and corkage are normal",
+          "body": "Plenty of restaurants are BYO — bring your own wine — and charge corkage per bottle or per person. Licensed venues usually aren't. Alcohol is sold in separate bottle shops rather than supermarkets, and they close earlier than you'd expect.",
+          "severity": "good-to-know",
+          "do": "Check whether a restaurant is BYO or licensed before you buy wine",
+          "dont": "Don't go looking for wine in a supermarket aisle at 21:00"
+        },
+        {
+          "title": "Coffee has its own vocabulary",
+          "body": "Order a flat white, long black, short black, piccolo or magic — 'a regular coffee' means nothing here. You usually order and pay at the counter, then find a table. Australians take coffee genuinely seriously, and criticising a café's espresso is a legitimate conversation starter.",
+          "severity": "good-to-know",
+          "do": "Order by name — flat white, long black — at the counter",
+          "dont": "Don't ask for 'a regular coffee' or expect free refills"
+        },
+        {
+          "title": "Dinner is early and the bill splits evenly",
+          "body": "Dinner runs 18:00 to 20:00, and kitchens in smaller towns stop serving by about 20:30. Splitting the bill evenly is the default among friends; separate cards are fine in cafés but slow in a busy restaurant. Expect a 10 to 15 percent surcharge on Sundays and public holidays.",
+          "severity": "good-to-know",
+          "do": "Book dinner for 19:00 and offer to split the bill evenly",
+          "dont": "Don't turn up at 21:00 in a regional town expecting the kitchen to be open"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Australian hospitality is informal and reciprocal. You're expected to muck in, say plainly what you want, and return the invitation.",
+      "rules": [
+        {
+          "title": "A barbecue means beer and something to share",
+          "body": "Bring a six-pack or a bottle of wine plus a salad or dessert. The host runs the barbecue, and reaching for the tongs uninvited is a small breach — it's their fire, their call. Offering to help carry things out is always welcome.",
+          "severity": "important",
+          "do": "Bring drinks and a dish, and ask before touching the barbecue",
+          "dont": "Don't turn up empty-handed or take over the tongs unasked"
+        },
+        {
+          "title": "Shoes: watch what everyone else does",
+          "body": "There's no national rule. Many Australian homes keep shoes on, plenty of others don't, and it varies more by household than by city. Glance at the doorway when you arrive; if there's a pile of shoes, add yours to it.",
+          "severity": "good-to-know",
+          "do": "Look at the front door for a shoe pile and follow it",
+          "dont": "Don't insist on removing your shoes if the host says not to bother"
+        },
+        {
+          "title": "Muck in with the clearing up",
+          "body": "Guests get up, stack their own plate and offer to dry up. Sitting still and waiting to be waited on reads as precious rather than polite, and formally asking permission to help is worse than just doing it.",
+          "severity": "good-to-know",
+          "do": "Carry your plate to the kitchen and pick up a tea towel",
+          "dont": "Don't sit at the table while your host clears around you"
+        },
+        {
+          "title": "Say what you actually want",
+          "body": "When your host asks if you'd like a beer, say yes or no plainly. Elaborate hedging — 'oh, only if you're having one, whatever's easiest' — is read as indecisive rather than gracious, and forces the host to guess.",
+          "severity": "good-to-know",
+          "do": "Answer 'yes please' or 'no thanks, I'm right' and leave it there",
+          "dont": "Don't perform reluctance and make your host work out what you meant"
+        },
+        {
+          "title": "Reciprocate, or the friendship fades",
+          "body": "Australians keep a loose ledger of invitations and rounds. If someone hosts you, you're expected to host them back, or at least stand the next round of drinks. Nobody will ever mention that you haven't — the invitations simply stop.",
+          "severity": "important",
+          "do": "Invite them back, or buy the next round, within a reasonable stretch",
+          "dont": "Don't accept a run of invitations without ever returning one"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Australian speech is direct, ironic and deliberately deflating. Superlatives are treated as sales patter; understatement is how sincerity gets expressed.",
+      "rules": [
+        {
+          "title": "Insults are affection, politeness is distance",
+          "body": "Banter, piss-taking and sarcasm are the social glue. Being teased means you've been accepted; being treated with careful, formal politeness may mean you're being kept at arm's length. Take a joke, return one, and don't ask whether they meant it.",
+          "severity": "important",
+          "do": "Laugh at yourself and give back roughly what you're given",
+          "dont": "Don't take offence at a joke aimed at you, or ask them to be serious"
+        },
+        {
+          "title": "Understate everything",
+          "body": "'Not bad' means excellent, 'a bit of a worry' means a serious problem, and 'yeah, nah' lands on no while 'nah, yeah' lands on yes. Enthusiasm and superlatives get read as sales patter here, so dial your language down about two notches from American English.",
+          "severity": "important",
+          "do": "Describe a great result as 'pretty good' and let it speak",
+          "dont": "Don't call anything 'amazing' or 'incredible' twice in one meeting"
+        },
+        {
+          "title": "Don't big-note yourself",
+          "body": "Tall poppy syndrome is real: achievement is respected, announcing it isn't. Let other people discover what you've done, and deflect praise with a joke rather than accepting it graciously. Australians will not tell you you've overdone it — they'll just go cool.",
+          "severity": "important",
+          "do": "Deflect a compliment with a joke and move the subject on",
+          "dont": "Don't list your achievements, your salary or who you know"
+        },
+        {
+          "title": "Direct, but not aggressive",
+          "body": "Australians will tell you plainly that an idea won't work, without a softening preamble. It isn't personal and doesn't need one in return. Over-diplomatic phrasing is read as evasive, and people will keep pushing until you say the actual thing.",
+          "severity": "good-to-know",
+          "do": "State your view plainly and expect a plain answer back",
+          "dont": "Don't wrap a simple no in three sentences of cushioning"
+        },
+        {
+          "title": "Swearing is normal, some words aren't",
+          "body": "Bloody, bugger and stronger words turn up in ordinary conversation, including at work. But racial slurs are treated extremely seriously, socially and legally. And the affectionate use of the hardest swear words between old mates is not an invitation for a visitor to join in.",
+          "severity": "important",
+          "do": "Match the room's level of swearing, no higher",
+          "dont": "Don't repeat a racial term you heard, or copy mates' hardest banter"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Australian dress is casual, but two things are taken seriously: sun protection, and the door policy at pubs and clubs.",
+      "rules": [
+        {
+          "title": "Sun protection is the real dress code",
+          "body": "Australia has among the world's highest skin cancer rates and a UV index that reaches extreme by mid-morning in summer. A broad-brimmed hat, SPF50+, sunglasses and a rash vest for the water are standard. Many schools and childcare centres enforce 'no hat, no play', which tells you how seriously it's taken.",
+          "severity": "essential",
+          "do": "Wear a hat and SPF50+ from mid-morning, even on a cloudy day",
+          "dont": "Don't judge the burn risk by the temperature — UV, not heat, does the damage"
+        },
+        {
+          "title": "Thongs are footwear, not underwear",
+          "body": "Rubber flip-flops are thongs, and they're worn everywhere casual. But most pubs, clubs and better restaurants enforce a dress code that bans thongs, singlets and sometimes shorts after a certain hour, and bouncers apply it without discussion.",
+          "severity": "important",
+          "do": "Carry closed shoes and a collared shirt if you're going out at night",
+          "dont": "Don't rock up to a pub after dark in thongs and a singlet"
+        },
+        {
+          "title": "Smart casual clears almost every door",
+          "body": "An open collar, chinos and clean shoes work almost anywhere. Melbourne skews darker and more fashion-conscious, Sydney more polished-corporate, and Brisbane, Perth and Darwin genuinely relaxed — in the tropics, a business shirt with no jacket is full formality.",
+          "severity": "good-to-know",
+          "do": "Pack one smart-casual outfit that works from a meeting to dinner",
+          "dont": "Don't wear a suit and tie in Darwin or Cairns and expect to blend in"
+        },
+        {
+          "title": "Beaches are relaxed but not naked",
+          "body": "Topless is legal and occasionally seen at some beaches; full nudity is confined to designated nude beaches, of which there are a handful. Swimwear is for the beach and the walk to it, not for shops, inland cafés or public transport.",
+          "severity": "good-to-know",
+          "do": "Throw a shirt and shorts over your swimmers before leaving the sand",
+          "dont": "Don't wander into a supermarket or onto a tram in just your swimmers"
+        },
+        {
+          "title": "Anzac Day has its own conventions",
+          "body": "On 25 April, Australians wear a sprig of rosemary or a red poppy to dawn services and marches. Medals are worn on the left by the person who earned them, and on the right if you're wearing a relative's. Dawn services are quiet and formal — dress accordingly.",
+          "severity": "good-to-know",
+          "do": "Wear rosemary or a poppy and dress neatly for a dawn service",
+          "dont": "Don't wear medals on the left that you didn't earn yourself"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Australian workplaces are flat, punctual and sceptical. Hierarchy exists but is not performed, and hype is the fastest way to lose a room.",
+      "rules": [
+        {
+          "title": "Be on time, then be casual",
+          "body": "Meetings start on time and lateness is noticed, but the meeting itself will be informal: first names, jokes, and a few minutes about the weekend before the agenda. Don't mistake the tone for a lack of rigour — the questions afterwards will be sharp.",
+          "severity": "important",
+          "do": "Arrive five minutes early and join in the small talk before the agenda",
+          "dont": "Don't arrive late and don't treat the informal opening as the whole meeting"
+        },
+        {
+          "title": "Flat structures, vocal juniors",
+          "body": "Junior staff will contradict their director in a meeting, and that's considered healthy. If you address only the most senior person in the room you'll miss who actually influences the decision, and you'll come across as a snob.",
+          "severity": "important",
+          "do": "Make eye contact with everyone and take a junior's objection seriously",
+          "dont": "Don't route every question through the most senior person present"
+        },
+        {
+          "title": "Get to the point and back it up",
+          "body": "Australians have almost no tolerance for hype. Lead with the numbers, admit what you don't know, and expect blunt pushback rather than polite nodding. Overselling triggers instant scepticism that you won't easily recover from.",
+          "severity": "important",
+          "do": "Open with the substance and say plainly what you're unsure about",
+          "dont": "Don't oversell, and don't claim certainty you can't evidence"
+        },
+        {
+          "title": "Business cards are almost dead",
+          "body": "There's no card ritual here. Most people will connect on LinkedIn or just take your email. If you do hand a card over, do it casually with one hand — presenting it two-handed with a small bow will confuse everyone in the room.",
+          "severity": "good-to-know",
+          "do": "Offer to connect on LinkedIn or swap emails instead",
+          "dont": "Don't stage a formal two-handed card exchange"
+        },
+        {
+          "title": "Knock-off time is real",
+          "body": "Standard hours run roughly 09:00 to 17:00, four weeks of paid annual leave is the legal minimum, and emailing at 22:00 expecting a reply marks you as a problem rather than a striver. Friday knock-off drinks are where a lot of relationship-building actually happens.",
+          "severity": "good-to-know",
+          "do": "Send it in the morning, and turn up to Friday drinks at least once",
+          "dont": "Don't expect replies at night, at weekends or over the Christmas break"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Australian public life is orderly, low-tipping and unusually well signposted. Where the signs concern water or the border, they are not suggestions.",
+      "rules": [
+        {
+          "title": "Swim between the red and yellow flags",
+          "body": "Rip currents drown people every summer, including strong swimmers and experienced surfers. The flags mark the stretch that lifesavers are actually watching. If a rip takes you, don't fight it: float, raise one arm, and let it carry you out until it releases you.",
+          "severity": "essential",
+          "do": "Swim only on patrolled beaches, between the red and yellow flags",
+          "dont": "Don't swim at an unpatrolled beach, at dusk, alone, or after drinking"
+        },
+        {
+          "title": "Obey the crocodile and stinger signs",
+          "body": "In the tropical north — roughly Rockhampton upwards, plus the Northern Territory and northern WA — saltwater crocodiles live in rivers, estuaries and the sea itself. From November to May, box jellyfish and Irukandji make the water genuinely dangerous. Where there's a sign, there's a reason.",
+          "severity": "essential",
+          "do": "Swim only in stinger nets or a stinger suit in the north, in season",
+          "dont": "Don't swim, wade or clean fish in northern rivers, estuaries or billabongs"
+        },
+        {
+          "title": "Tap on, tap off, and keep left",
+          "body": "Each city has its own card — Opal in Sydney, Myki in Melbourne, Go in Brisbane — though most now accept contactless bank cards. You must tap off as well as on, or you're charged the maximum fare. On escalators, stand on the left and let people walk past on the right.",
+          "severity": "important",
+          "do": "Tap off every single time, and stand left on escalators",
+          "dont": "Don't assume the fare closes itself when you leave the station"
+        },
+        {
+          "title": "Tipping is genuinely optional",
+          "body": "Hospitality staff are paid a legal minimum wage with higher penalty rates on weekends and public holidays, so nobody depends on tips. Rounding up or leaving ten percent for an excellent city meal is a nice gesture, never an obligation, and nobody tips at a bar.",
+          "severity": "good-to-know",
+          "do": "Tip only when you genuinely want to; round up a taxi fare and leave it",
+          "dont": "Don't add twenty percent out of habit, and don't tip at the bar"
+        },
+        {
+          "title": "Declare everything at the border",
+          "body": "Australia's biosecurity rules are strict and actively enforced with x-rays and detector dogs on every flight. Undeclared food, seeds, wood, plants or animal products can bring an on-the-spot fine of thousands of dollars, and visitors have had visas cancelled over it. Declaring costs nothing.",
+          "severity": "essential",
+          "do": "Tick the box and declare anything organic, even if you think it's fine",
+          "dont": "Don't bin the apple quietly before the queue — the dogs are before the bins"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Australia's most consequential cultural protocols concern Aboriginal and Torres Strait Islander peoples, whose connection to this land goes back at least 65,000 years and remains a live political question. Its strictest laws concern what you put in your body and your car.",
+      "rules": [
+        {
+          "title": "First Nations history is present, not past",
+          "body": "The Stolen Generations, deaths in custody and land rights are current issues, not settled history, and the 2023 referendum on an Indigenous Voice to Parliament was defeated after a bruising debate. Use 'Aboriginal and Torres Strait Islander peoples' or 'First Nations'; 'Aborigine' as a noun is dated and offensive to many.",
+          "severity": "essential",
+          "do": "Say 'Aboriginal and Torres Strait Islander peoples' or 'First Nations'",
+          "dont": "Don't use 'Aborigine' as a noun or talk about it all in the past tense"
+        },
+        {
+          "title": "Don't climb Uluru, and mind the signs",
+          "body": "Climbing Uluru was permanently closed in October 2019 at the request of the Anangu Traditional Owners, after decades of asking. Sections of the rock and other sacred sites are marked as no-photography areas; those signs carry legal weight and rangers enforce them.",
+          "severity": "essential",
+          "do": "Walk the base track and put the camera away where signs ask you to",
+          "dont": "Don't photograph marked sacred sites or take rocks and sand as souvenirs"
+        },
+        {
+          "title": "Sorry business and images of the dead",
+          "body": "In many Aboriginal communities, showing images of or saying the names of people who have died is culturally prohibited during mourning, known as sorry business. That's why Australian broadcasts carry warnings that a programme may contain images of people who have died. In community settings, ask before photographing anyone.",
+          "severity": "essential",
+          "do": "Take the on-screen warnings seriously and ask before taking photos",
+          "dont": "Don't share images or names of a deceased person in a community context"
+        },
+        {
+          "title": "26 January is contested",
+          "body": "Australia Day marks the arrival of the First Fleet in 1788, and for many First Nations people and their supporters it is Invasion Day or Survival Day, with large marches in every capital. Both positions are held sincerely and strongly. As a visitor, ask rather than pronounce.",
+          "severity": "important",
+          "do": "Ask people what the day means to them and listen to both answers",
+          "dont": "Don't declare a view on the date to a room you've just met"
+        },
+        {
+          "title": "Vapes, booze and driving are policed hard",
+          "body": "You cannot legally bring vapes into Australia — they're supplied through pharmacies only, and undeclared vapes are seized at the border with heavy penalties. Cigarettes are among the world's most expensive and banned in most outdoor dining areas. The drink-drive limit is 0.05 with constant random roadside breath testing, and some remote Aboriginal communities are legally dry.",
+          "severity": "essential",
+          "do": "Leave vapes at home and check local alcohol restrictions before driving out bush",
+          "dont": "Don't pack a vape, and don't drive after 'just a couple'"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "An Australian colleague passes you in the corridor and says 'how ya going?'. What do you say?",
+      "options": [
+        "Explain how your journey into the office was",
+        "'Good thanks, you?' and keep walking",
+        "'I am very well, thank you for asking'",
+        "Ask them where they're heading"
+      ],
+      "answer": 1,
+      "explain": "It's a greeting, not a question. The expected exchange is two short phrases delivered without either of you stopping.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "Your meeting in Melbourne opens with an Acknowledgement of Country. What is it?",
+      "options": [
+        "A legal disclaimer about the venue's liability",
+        "A prayer that guests are expected to join in with",
+        "A recognition of the Traditional Owners of the land you're meeting on",
+        "A formal welcome that only a visiting dignitary can give"
+      ],
+      "answer": 2,
+      "explain": "An Acknowledgement can be given by anyone; a Welcome to Country can only be given by a Traditional Owner of that Country. Both are protocol, not decoration.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "You're at the pub with four Australians and one says 'my shout'. What does that mean?",
+      "options": [
+        "They're leaving and want to settle up now",
+        "Everyone is paying for themselves this round",
+        "They want the group to move somewhere louder",
+        "They're buying drinks for everyone, and your turn is coming"
+      ],
+      "answer": 3,
+      "explain": "The shout is a rotating obligation. Accepting rounds and then leaving before yours is the single fastest way to get a reputation.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "An invitation to a barbecue asks you to 'bring a plate'. What do you turn up with?",
+      "options": [
+        "A clean dinner plate for yourself",
+        "Only the drinks you plan to drink",
+        "A dish of food to share with everyone",
+        "Nothing — it's a joke about Australian informality"
+      ],
+      "answer": 2,
+      "explain": "'Bring a plate' means bring a plate of food. Bring your own drinks too — that part is usually assumed rather than said.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You've finished dinner at an Australian friend's house. What's the right move?",
+      "options": [
+        "Stay seated — clearing up is the host's job",
+        "Ask formally whether you might be permitted to assist",
+        "Get up, stack your plate and pick up a tea towel",
+        "Leave promptly so the host can clean up in peace"
+      ],
+      "answer": 2,
+      "explain": "Guests muck in. Sitting still while the host clears around you reads as precious, and formally asking permission is more awkward than just helping.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Your host asks if you'd like a beer. You would. What's the best answer?",
+      "options": [
+        "'Yes please, thanks'",
+        "'Oh, only if you're having one, whatever's easiest'",
+        "'I couldn't possibly impose'",
+        "'Whatever you think is appropriate'"
+      ],
+      "answer": 0,
+      "explain": "Australians read elaborate hedging as indecisive rather than gracious. Saying plainly what you want is treated as good manners, not bluntness.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "An Australian client says your proposal is 'not bad'. How should you read that?",
+      "options": [
+        "It's a polite way of saying it's terrible",
+        "They haven't formed an opinion yet",
+        "That's genuine praise — understatement is the default",
+        "They want you to present it again in more detail"
+      ],
+      "answer": 2,
+      "explain": "Australian English runs about two notches below American English. 'Not bad' is real approval; 'a bit of a worry' is a serious problem.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "Asked how the project is going, an Australian replies 'yeah, nah'. What did they just say?",
+      "options": [
+        "Yes",
+        "No",
+        "Maybe — ask again later",
+        "They didn't understand the question"
+      ],
+      "answer": 1,
+      "explain": "'Yeah, nah' lands on no and 'nah, yeah' lands on yes. The first word acknowledges the question; the second carries the answer.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "It's a hot Sydney evening and you head to a pub after the beach. What might stop you at the door?",
+      "options": [
+        "Wearing a hat indoors",
+        "Not wearing a jacket and tie",
+        "Carrying a backpack",
+        "Wearing thongs and a singlet"
+      ],
+      "answer": 3,
+      "explain": "Most pubs and clubs enforce a dress code after dark that bans thongs and singlets, and bouncers apply it without negotiation.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You're attending an Anzac Day dawn service. What do you wear?",
+      "options": [
+        "Your grandfather's medals pinned on your left, over your heart",
+        "Something neat, with rosemary or a poppy; a relative's medals go on the right",
+        "All black with no insignia of any kind",
+        "A football shirt — it's a public holiday"
+      ],
+      "answer": 1,
+      "explain": "Medals on the left are worn by the person who earned them. A descendant wears a relative's medals on the right, and rosemary or a poppy is the usual mark of respect.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "In a Sydney meeting, a junior analyst openly contradicts their director. What's happening?",
+      "options": [
+        "A breach of hierarchy that will be dealt with afterwards",
+        "The analyst is angling to leave the company",
+        "Normal — Australian workplaces are flat and expect pushback",
+        "A staged performance put on for your benefit"
+      ],
+      "answer": 2,
+      "explain": "Flat structures are genuine here. If you address only the most senior person in the room, you'll miss who actually shapes the decision.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You send an Australian client a pitch full of superlatives and record-breaking claims. What's the likely reaction?",
+      "options": [
+        "Enthusiasm — Australians respond well to confidence",
+        "Scepticism — hype reads as sales patter here",
+        "Confusion about the document format",
+        "A request to present it formally in person"
+      ],
+      "answer": 1,
+      "explain": "Overselling triggers instant distrust. Lead with the numbers, name what you don't know, and let the result speak in understated language.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "You find a beautiful beach with nobody on it at all. Should you swim?",
+      "options": [
+        "Yes — you'll have the whole place to yourself",
+        "Yes, as long as you stay close to the shore",
+        "No — swim only on patrolled beaches, between the red and yellow flags",
+        "Yes, if you can see other people further along the sand"
+      ],
+      "answer": 2,
+      "explain": "Rips drown strong swimmers every summer. The flags mark the only stretch lifesavers are actually watching; outside them, nobody is coming.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You land in Cairns with an apple and a half-eaten packet of biscuits in your bag. What do you do?",
+      "options": [
+        "Bin them quietly before you reach immigration",
+        "Nothing — commercially packaged food is exempt",
+        "Declare them on your arrival card, even if you think they're fine",
+        "Eat them on the plane and say nothing at all"
+      ],
+      "answer": 2,
+      "explain": "Biosecurity fines are issued on the spot and run into thousands of dollars, and visitors have had visas cancelled over undeclared food. Declaring is free.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "You're planning a trip to Uluru and want to climb it. What's the situation?",
+      "options": [
+        "Climbing was permanently closed in 2019 at the Traditional Owners' request",
+        "You can climb with a permit bought at the visitor centre",
+        "Climbing is allowed outside the hottest summer months",
+        "You can climb, but only accompanied by an Anangu guide"
+      ],
+      "answer": 0,
+      "explain": "The Anangu asked visitors not to climb for decades before the closure was made permanent. The base walk is the intended way to experience it.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "An Australian TV programme opens with a warning about images of people who have died. Why?",
+      "options": [
+        "It's a general content warning about graphic footage",
+        "It's a legal requirement applied to all documentaries",
+        "Many Aboriginal communities prohibit images and names of the dead during mourning",
+        "It refers to copyright restrictions on archival footage"
+      ],
+      "answer": 2,
+      "explain": "The protocol is known as sorry business. Broadcasters carry the warning so that viewers from those communities aren't confronted by it unprepared.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "G'day",
+      "roman": "g'DAY",
+      "english": "Hello",
+      "context": "Universal informal hello; 'g'day mate' with anyone friendly"
+    },
+    {
+      "native": "How ya going?",
+      "roman": "how ya GO-ing",
+      "english": "How are you?",
+      "context": "A greeting, not a question — answer 'good thanks, you?'"
+    },
+    {
+      "native": "Ta",
+      "roman": "tah",
+      "english": "Thanks",
+      "context": "Quick everyday thank you; 'cheers' works exactly the same way"
+    },
+    {
+      "native": "Excuse me, mate",
+      "roman": "ex-KYOOZ me, mate",
+      "english": "Excuse me",
+      "context": "Getting past someone, or catching a bartender's attention"
+    },
+    {
+      "native": "Sorry",
+      "roman": "SOR-ee",
+      "english": "Sorry",
+      "context": "Used constantly, including when someone else bumps into you"
+    },
+    {
+      "native": "See ya",
+      "roman": "see ya",
+      "english": "Goodbye",
+      "context": "Standard casual goodbye; 'catch ya later' means the same"
+    },
+    {
+      "native": "No worries",
+      "roman": "no WUH-reez",
+      "english": "You're welcome / no problem",
+      "context": "Answers thanks, apologies and requests all at once"
+    },
+    {
+      "native": "It's my shout",
+      "roman": "its my SHOWT",
+      "english": "This round's on me",
+      "context": "Say it when your turn comes at the pub — and mean it"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Swim only between the red and yellow flags on patrolled beaches",
+    "Buy your round — skipping your shout is not forgotten",
+    "Declare all food, wood and plants at customs; fines run to thousands",
+    "Drive on the left and give way to the right at roundabouts",
+    "Tipping is optional — staff are on a legal minimum wage",
+    "Hat and SPF50+ from mid-morning; the UV here is extreme",
+    "First names with everyone, including the chief executive",
+    "Don't bring vapes into the country — pharmacy supply only"
+  ],
+  "taboos": [
+    {
+      "title": "Driving after 'just a couple'",
+      "why": "The limit is 0.05 and random breath testing is constant and unannounced. A conviction means court, a heavy fine and losing your licence — including a foreign one, which ends the road trip."
+    },
+    {
+      "title": "Bringing alcohol into a dry community",
+      "why": "Many remote Aboriginal communities in the NT, WA and Queensland are legally alcohol-restricted. Carrying grog in is a criminal offence, vehicles get seized, and the rules are actively enforced."
+    },
+    {
+      "title": "Calling a New Zealander an Australian",
+      "why": "Or claiming Crowded House, pavlova and Russell Crowe as Australian. It's a running joke with a genuine edge, and you will hear about it for the rest of the evening."
+    },
+    {
+      "title": "Wearing medals you didn't earn on the left",
+      "why": "On Anzac Day, the left side is reserved for the person who earned them; a descendant wears a relative's on the right. Getting it wrong reads as claiming someone else's service."
+    },
+    {
+      "title": "Big-noting yourself",
+      "why": "Name-dropping, listing achievements or flashing what you earn kills a conversation faster than rudeness would. Nobody will tell you — they'll just stop inviting you."
+    },
+    {
+      "title": "Feeding wildlife for a photo",
+      "why": "It's illegal in national parks and carries on-the-spot fines. Dingoes on K'gari have seriously injured people who were habituated to expecting food from visitors."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Thumbs up",
+      "meaning": "Straightforwardly positive — 'good', 'all sorted'; also the standard thank-you to a driver who lets you merge",
+      "warning": false
+    },
+    {
+      "gesture": "Two fingers raised with the palm facing inward",
+      "meaning": "The equivalent of the middle finger, inherited from Britain — ordering two beers this way is a real and frequent visitor mistake",
+      "warning": true
+    },
+    {
+      "gesture": "Waving a hand across your face (the 'Aussie salute')",
+      "meaning": "Swatting bush flies, not greeting anyone — you'll be doing it constantly inland in summer",
+      "warning": false
+    },
+    {
+      "gesture": "One or two fingers lifted off the steering wheel",
+      "meaning": "The country driver's greeting on a rural road; not returning it is faintly rude in small-town Australia",
+      "warning": false
+    },
+    {
+      "gesture": "The shaka — thumb and little finger extended",
+      "meaning": "Surf shorthand along the east coast for 'all good' or 'thanks for the wave'; friendly, never mocking",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Voting is compulsory — skip an election without a decent excuse and you get a fine, which is why turnout runs above 90 percent and polling booths sell a 'democracy sausage' to soften the blow.",
+    "Australia is wider east to west than the Moon is across: roughly 4,000 kilometres against the Moon's 3,475.",
+    "Starbucks arrived in 2000, misjudged a country that already took espresso seriously, and shut around three-quarters of its stores in a single announcement in 2008.",
+    "Canberra exists because Sydney and Melbourne could not agree which of them should be the capital, so a new city was built roughly between the two.",
+    "The Great Barrier Reef is the largest structure built by living organisms on Earth, and is visible from orbit.",
+    "The national anthem was quietly edited in 2021 — 'young and free' became 'one and free' to acknowledge 65,000 years of Aboriginal presence."
+  ],
+  "tipping": {
+    "summary": "Nothing is expected anywhere — staff earn a legal minimum wage plus weekend penalty rates",
+    "restaurant": "Optional; 10% in a city restaurant for a great meal",
+    "taxi": "Round up to the nearest dollar, or don't bother at all",
+    "hotel": "Not expected; a couple of dollars for a porter is generous",
+    "cafeBar": "Never tip at the bar; tip jars are for spare coins only"
+  },
+  "bestPhrase": "No worries (all-purpose 'you're welcome', 'no problem' and 'don't stress about it')"
+}

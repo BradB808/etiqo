@@ -1,0 +1,313 @@
+{
+  "code": "pashto",
+  "language": "Pashto",
+  "pronunciationTips": [
+    "ښ has no English match. In Kabul and the north it lands near 'sh', in Kandahar near 'kh'. Either one is understood.",
+    "ړ, ډ, ټ and ڼ are made with the tongue curled back against the roof of the mouth. Aim for an Indian-accented r, d, t, n.",
+    "خ is the rasp at the end of Scottish 'loch', never a plain k. غ is the same sound with the voice switched on.",
+    "Written Pashto leaves the short vowels off the page, so the letters alone will not tell you the word. Follow the romanisation."
+  ],
+  "note": "Pashto and Dari are both official in Afghanistan, Pashto strongest in the south and east. These forms use the polite 'you'.",
+  "words": [
+    {
+      "native": "سلام",
+      "roman": "sa-LAAM",
+      "english": "hello",
+      "category": "greetings"
+    },
+    {
+      "native": "خدای پامان",
+      "roman": "khu-DAI paa-MAAN",
+      "english": "goodbye",
+      "category": "greetings"
+    },
+    {
+      "native": "مهرباني وکړئ",
+      "roman": "meh-ra-BAA-nee wu-KREY",
+      "english": "please",
+      "category": "greetings"
+    },
+    {
+      "native": "مننه",
+      "roman": "ma-na-NA",
+      "english": "thank you",
+      "category": "greetings"
+    },
+    {
+      "native": "بخښنه غواړم",
+      "roman": "bakh-sha-NA GHWAA-ram",
+      "english": "sorry, excuse me",
+      "category": "greetings"
+    },
+    {
+      "native": "هو",
+      "roman": "ho",
+      "english": "yes",
+      "category": "greetings"
+    },
+    {
+      "native": "نه",
+      "roman": "na",
+      "english": "no",
+      "category": "greetings"
+    },
+    {
+      "native": "اوبه",
+      "roman": "O-ba",
+      "english": "water",
+      "category": "survival"
+    },
+    {
+      "native": "خواړه",
+      "roman": "KHWAA-ra",
+      "english": "food",
+      "category": "survival"
+    },
+    {
+      "native": "تشناب",
+      "roman": "tash-NAAB",
+      "english": "toilet",
+      "category": "survival"
+    },
+    {
+      "native": "مرسته",
+      "roman": "ma-ras-TA",
+      "english": "help",
+      "category": "survival"
+    },
+    {
+      "native": "زه نه پوهېږم",
+      "roman": "za na po-HE-gam",
+      "english": "I don't understand",
+      "category": "survival"
+    },
+    {
+      "native": "تاسو انګلیسي خبرې کوئ؟",
+      "roman": "TAA-so in-gli-SEE kha-ba-RE ko-EY",
+      "english": "do you speak English",
+      "category": "survival"
+    },
+    {
+      "native": "څومره؟",
+      "roman": "TSO-mra",
+      "english": "how much",
+      "category": "survival"
+    },
+    {
+      "native": "چېرته دی؟",
+      "roman": "CHER-ta dai",
+      "english": "where is",
+      "category": "survival"
+    },
+    {
+      "native": "یو",
+      "roman": "yaw",
+      "english": "one",
+      "category": "numbers"
+    },
+    {
+      "native": "دوه",
+      "roman": "dwa",
+      "english": "two",
+      "category": "numbers"
+    },
+    {
+      "native": "درې",
+      "roman": "dre",
+      "english": "three",
+      "category": "numbers"
+    },
+    {
+      "native": "څلور",
+      "roman": "tsa-LOR",
+      "english": "four",
+      "category": "numbers"
+    },
+    {
+      "native": "پنځه",
+      "roman": "PIN-dza",
+      "english": "five",
+      "category": "numbers"
+    },
+    {
+      "native": "شپږ",
+      "roman": "shpag",
+      "english": "six",
+      "category": "numbers"
+    },
+    {
+      "native": "اووه",
+      "roman": "O-wa",
+      "english": "seven",
+      "category": "numbers"
+    },
+    {
+      "native": "اته",
+      "roman": "a-TA",
+      "english": "eight",
+      "category": "numbers"
+    },
+    {
+      "native": "نهه",
+      "roman": "na-HA",
+      "english": "nine",
+      "category": "numbers"
+    },
+    {
+      "native": "لس",
+      "roman": "las",
+      "english": "ten",
+      "category": "numbers"
+    },
+    {
+      "native": "کیڼ",
+      "roman": "kin, tongue curled back",
+      "english": "left",
+      "category": "directions"
+    },
+    {
+      "native": "ښي",
+      "roman": "shay, or khay in the south",
+      "english": "right",
+      "category": "directions"
+    },
+    {
+      "native": "مخامخ",
+      "roman": "ma-khaa-MAKH",
+      "english": "straight on",
+      "category": "directions"
+    },
+    {
+      "native": "دلته",
+      "roman": "DAL-ta",
+      "english": "here",
+      "category": "directions"
+    },
+    {
+      "native": "د بس تمځی",
+      "roman": "da bas TAM-dzay",
+      "english": "bus station",
+      "category": "directions"
+    },
+    {
+      "native": "هوایي ډګر",
+      "roman": "ha-waa-YEE DA-gar",
+      "english": "airport",
+      "category": "directions"
+    },
+    {
+      "native": "حساب",
+      "roman": "hi-SAAB",
+      "english": "bill",
+      "category": "food"
+    },
+    {
+      "native": "مینو",
+      "roman": "MEH-noo",
+      "english": "menu",
+      "category": "food"
+    },
+    {
+      "native": "غوښه",
+      "roman": "GHWA-sha",
+      "english": "meat",
+      "category": "food"
+    },
+    {
+      "native": "زه غوښه نه خورم",
+      "roman": "za GHWA-sha na KHO-ram",
+      "english": "I don't eat meat",
+      "category": "food"
+    },
+    {
+      "native": "خوندور",
+      "roman": "khwan-da-WAR",
+      "english": "delicious",
+      "category": "food"
+    },
+    {
+      "native": "چای",
+      "roman": "chaay",
+      "english": "tea",
+      "category": "food"
+    },
+    {
+      "native": "حساسیت",
+      "roman": "ha-saa-si-YAT",
+      "english": "allergy",
+      "category": "food"
+    },
+    {
+      "native": "پیسې",
+      "roman": "pai-SE",
+      "english": "money",
+      "category": "shopping"
+    },
+    {
+      "native": "نقد",
+      "roman": "naqd",
+      "english": "cash",
+      "category": "shopping"
+    },
+    {
+      "native": "کارت",
+      "roman": "kaart",
+      "english": "card",
+      "category": "shopping"
+    },
+    {
+      "native": "ګران",
+      "roman": "graan",
+      "english": "expensive",
+      "category": "shopping"
+    },
+    {
+      "native": "رسید",
+      "roman": "ra-SEED",
+      "english": "receipt",
+      "category": "shopping"
+    },
+    {
+      "native": "نن",
+      "roman": "nan",
+      "english": "today",
+      "category": "time"
+    },
+    {
+      "native": "سبا",
+      "roman": "sa-BAA",
+      "english": "tomorrow",
+      "category": "time"
+    },
+    {
+      "native": "اوس",
+      "roman": "os",
+      "english": "now",
+      "category": "time"
+    },
+    {
+      "native": "څو بجې دي؟",
+      "roman": "tso ba-JE dee",
+      "english": "what time is it",
+      "category": "time"
+    },
+    {
+      "native": "پولیس",
+      "roman": "po-LEES",
+      "english": "police",
+      "category": "emergency"
+    },
+    {
+      "native": "ډاکټر",
+      "roman": "DAAK-tar",
+      "english": "doctor",
+      "category": "emergency"
+    },
+    {
+      "native": "زه ورک شوی یم",
+      "roman": "za wrak SHU-way yam",
+      "english": "I'm lost",
+      "category": "emergency"
+    }
+  ]
+}

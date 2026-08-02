@@ -1,0 +1,464 @@
+{
+  "id": "bj",
+  "tagline": "Greetings open every door; the left hand closes them",
+  "overview": "Benin is where Vodun began, and it wears that lightly — the same family may go to mass on Sunday, keep a shrine in the courtyard and celebrate the national Vodun holiday in January. Daily life runs on unhurried greetings, French with a strong Beninese accent, the right hand for everything that matters, and zemidjan motorcycle taxis that will take you anywhere for a few hundred francs. Cotonou is the loud, hot, entrepreneurial heart of the country; Porto-Novo is the official capital and considerably quieter.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 2,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "A fɔn ganji à?",
+    "roman": "A fon ganji a?",
+    "english": "Did you wake well? (good morning)",
+    "note": "Said in Fon across the south with a handshake; in French it is simply 'Bonjour', and either way you shake hands with everyone present before you say anything else."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Greetings in Benin are unhurried and non-negotiable: French supplies the words but the rhythm is West African, so you ask after someone's night, their family and their work before you get anywhere near your point. Fon dominates in the south, Bariba and Dendi in the north, and any attempt at a local greeting is received with real warmth.",
+      "rules": [
+        {
+          "title": "Greet the whole room, one by one",
+          "body": "Walking into a shop, an office or a family courtyard, you shake hands with every person present, starting with the eldest, before you say what you came for. Skipping the round and going straight to the desk reads as arrogance, and it will slow you down rather than speed you up.",
+          "severity": "essential",
+          "do": "Shake hands round the room, oldest person first, before stating your business",
+          "dont": "Don't announce what you want the moment you walk through the door"
+        },
+        {
+          "title": "Bonne arrivee and the family questions",
+          "body": "'Bonjour' is only the opening move. Beninese French adds 'Bonne arrivee' to anyone who has just travelled, and a proper greeting continues into 'Et la famille?' and 'Le travail va?'. The expected reply to 'Ca va?' is 'Ca va, on est la' — literally 'we're here' — regardless of how the day is actually going.",
+          "severity": "important",
+          "do": "Follow 'Bonjour' with 'Et la famille?' and wait for the answer",
+          "dont": "Don't treat 'Ca va?' as a question that wants an honest medical bulletin"
+        },
+        {
+          "title": "Tonton, Tantie, Patronne",
+          "body": "Titles do most of the work here. Any man noticeably older than you is 'Tonton', any older woman 'Tantie', a market seller is 'Patronne', a driver is 'Chef'. First names are for friends and equals, and using one you read off a badge lands badly.",
+          "severity": "good-to-know",
+          "do": "Call older strangers 'Tonton' and 'Tantie' — it is warm, not presumptuous",
+          "dont": "Don't use someone's first name just because you saw it written down"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Beninese food is built on pate — maize, cassava or pounded yam — eaten with a fierce sauce, and much of it goes in with the fingers of the right hand. Meals come from shared bowls, and anyone who turns up at mealtime gets fed, no discussion.",
+      "rules": [
+        {
+          "title": "Right hand only, and wash first",
+          "body": "Someone will bring water and soap to the table, or point you to a basin, before the bowl arrives — use it. Then eat, pass dishes and hand over money with the right hand alone. The left is reserved for the bathroom, and offering food or cash with it is a genuine insult rather than a quaint preference.",
+          "severity": "essential",
+          "do": "Wash your hands when the water comes, then keep your left hand in your lap",
+          "dont": "Don't hand over a note, a plate or a piece of pate with your left hand"
+        },
+        {
+          "title": "Pinch, roll, dip — don't chew the pate",
+          "body": "Take a small ball of pate with your fingertips from the side of the bowl nearest you, roll it, dent it with your thumb and use it to scoop sauce. It is meant to go down more or less whole rather than be chewed. The piment served alongside is genuinely violent; add it in specks until you know.",
+          "severity": "important",
+          "do": "Take pate from the edge of the bowl nearest you, never the middle",
+          "dont": "Don't spoon piment onto your food before tasting a grain of it"
+        },
+        {
+          "title": "Buvette rhythm and a splash for the ancestors",
+          "body": "Evening drinking happens outdoors at buvettes over La Beninoise beer, chilled water sachets and sodabi, the palm-wine spirit. When sodabi appears, many Beninese tip the first few drops onto the ground for the ancestors before drinking. Copy them and nobody will explain it — they will just nod.",
+          "severity": "good-to-know",
+          "do": "Let the host pour, and tip the first drops of sodabi onto the ground",
+          "dont": "Don't knock sodabi back like a shot — it is far stronger than it looks"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Hospitality here begins with water: a visitor is offered a glass or a chilled sachet before anything is discussed. Homes are courtyards as much as buildings, and you will be fed whether or not you intended to stay.",
+      "rules": [
+        {
+          "title": "Accept the water",
+          "body": "The first thing a Beninese host does is bring you water, often a sachet you bite the corner off. Waving it away is read as a small rejection of the whole household, so take it and at least sip. If you are worried about the source, accept it, hold it, and buy bottled later.",
+          "severity": "important",
+          "do": "Take the water you are offered and drink some of it",
+          "dont": "Don't wave the glass away because you happen not to be thirsty"
+        },
+        {
+          "title": "Never arrive with empty hands",
+          "body": "For a first visit bring something practical and shareable: a crate of soft drinks, a bag of rice or sugar, fruit from the market, or a bottle of sodabi. Hand it over with the right hand or both hands, and expect it to be thanked for and set aside rather than opened in front of you.",
+          "severity": "important",
+          "do": "Bring a crate of drinks or a bag of rice and hand it over with both hands",
+          "dont": "Don't expect your gift to be unwrapped and admired on the spot"
+        },
+        {
+          "title": "Watch the pile of sandals by the door",
+          "body": "In Muslim households in Parakou, Djougou and across the north, shoes come off at the threshold, and everywhere in Benin they come off before you step onto a mat or into a sleeping room. The heap of sandals outside the doorway tells you the rule before anyone has to.",
+          "severity": "good-to-know",
+          "do": "Copy whatever the pile of shoes by the door is doing",
+          "dont": "Don't step onto a prayer mat or a sleeping mat with shoes on"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Beninese conversation is warm, indirect and fond of proverbs. A flat 'no' is considered clumsy, and raising your voice loses you both the argument and the audience.",
+      "rules": [
+        {
+          "title": "'On va voir' usually means no",
+          "body": "Direct refusal is impolite, so what you get instead is 'on va voir', 'demain', 'c'est possible' or a long thoughtful pause. Read the enthusiasm rather than the words: an unqualified yes with a time attached is a yes, and anything vaguer is a soft no you should plan around.",
+          "severity": "important",
+          "do": "Ask a follow-up — 'quand exactement?' — to find out if it is a real yes",
+          "dont": "Don't push for a hard no; you won't get one and you'll spend goodwill"
+        },
+        {
+          "title": "Losing your temper loses the room",
+          "body": "Shouting at a border officer, a driver or a hotel clerk is the fastest way to make a small problem permanent. Beninese public life runs on calm, humour and patience, and the person who stays pleasant is the person who eventually gets served.",
+          "severity": "essential",
+          "do": "Smile, repeat the request calmly, and let a little silence do the work",
+          "dont": "Don't raise your voice or wave your passport about in a dispute"
+        },
+        {
+          "title": "'Doucement' is kindness, not criticism",
+          "body": "If you trip, drop something or knock a table, strangers will say 'doucement'. It means 'easy now, are you all right', not 'be more careful'. Say it back when it happens to someone near you; it is the small courtesy that makes you feel like less of a visitor.",
+          "severity": "good-to-know",
+          "do": "Say 'doucement' when someone beside you stumbles or spills something",
+          "dont": "Don't hear 'doucement' as a telling-off and get defensive about it"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Beninese dress carefully — pressed shirts, tailored wax-print outfits, spotless shoes — and quietly judge visitors who don't. Coastal Cotonou is relaxed; the largely Muslim north expects more cover.",
+      "rules": [
+        {
+          "title": "Cover knees and shoulders away from the beach",
+          "body": "Shorts on adults read as sportswear or beachwear, so in offices, churches, mosques and markets, long trousers or a skirt below the knee is the norm for everyone. In Parakou, Nikki and Kandi, women visiting a mosque should also cover their hair and arms.",
+          "severity": "important",
+          "do": "Pack light long trousers and a sleeved shirt for anything in town",
+          "dont": "Don't wear beach shorts and a vest into an office, church or mosque"
+        },
+        {
+          "title": "Get a pagne made — it is a compliment",
+          "body": "Wax print sold by the six-yard piece at Dantokpa and sewn up by a neighbourhood tailor in two or three days is how Beninese dress well. Turning up to a wedding, a funeral or a Sunday service in a locally made outfit reads as respect rather than costume, and the tailor will be delighted.",
+          "severity": "good-to-know",
+          "do": "Buy pagne at Dantokpa and have a tailor run up a shirt or a dress",
+          "dont": "Don't wear the specific cloth of a chief or a Vodun devotee as an outfit"
+        },
+        {
+          "title": "Swimwear stays on the sand",
+          "body": "Grand-Popo, Fidjrosse and the Ouidah beaches are fine for swimming gear, but you cover up the moment you leave the sand, and topless or nude sunbathing is not acceptable anywhere in Benin. The Atlantic here also has a savage undertow that drowns people every year.",
+          "severity": "important",
+          "do": "Throw a shirt and shorts on before you walk to the beach bar",
+          "dont": "Don't sunbathe topless, and don't swim out past the shallows"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Business in Benin is French in its forms — titles, letters, hierarchy — and West African in its rhythm, which means relationships first and deadlines negotiable. Cotonou, not the official capital Porto-Novo, is where the deals happen.",
+      "rules": [
+        {
+          "title": "Titles and 'vous' until told otherwise",
+          "body": "Address people as 'Monsieur le Directeur', 'Madame la Ministre' or Monsieur/Madame plus surname, and stay on 'vous' long after you would have switched at home. The decision usually sits with the most senior person in the room, who may say the least; work out who that is before you start pitching.",
+          "severity": "important",
+          "do": "Use 'vous' and the person's job title in every meeting and every email",
+          "dont": "Don't assume the person doing the talking is the person deciding"
+        },
+        {
+          "title": "Meetings start late; you shouldn't",
+          "body": "Arrive on time and expect to wait — Cotonou's roundabouts alone can eat half an hour. Offices broadly run 8am to 12.30pm and 3pm to 6.30pm, with the middle of the day gone, and Friday afternoons thin out early, especially in the north where midday prayers matter.",
+          "severity": "good-to-know",
+          "do": "Book morning meetings and confirm the same morning by WhatsApp",
+          "dont": "Don't schedule anything important for 1pm or late on a Friday"
+        },
+        {
+          "title": "WhatsApp is the office",
+          "body": "Contracts may be formal, but the working conversation happens on WhatsApp, very often as voice notes. A number handed to you is meant to be used. Email can sit unanswered for days while a polite voice note gets a reply in minutes, so do not read silence as rejection.",
+          "severity": "good-to-know",
+          "do": "Swap WhatsApp numbers at the first meeting and follow up there",
+          "dont": "Don't rely on email alone and conclude you are being ignored"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Cotonou moves on zemidjans — the yellow-shirted motorcycle taxis that carry the whole city — and on cash in small notes. Cameras, police and paperwork all need a little care.",
+      "rules": [
+        {
+          "title": "Agree the zem fare before you sit down",
+          "body": "Zemidjan riders wear numbered yellow shirts. You state your destination, they name a price, you counter, and only then do you climb on; in-town runs are usually a few hundred CFA. Helmets are legally required and rarely offered, so for longer trips a shared taxi is the calmer option.",
+          "severity": "important",
+          "do": "Settle the price and have small notes ready before you get on the bike",
+          "dont": "Don't get on first and start negotiating at the other end"
+        },
+        {
+          "title": "Don't point a camera at anything official",
+          "body": "Photographing the presidential palace, ministries, airports, ports, bridges, police or soldiers can get your phone confiscated and you detained, and the rule is enforced. With people, ask first — especially at Vodun shrines, where the answer often comes with a small fee.",
+          "severity": "essential",
+          "do": "Ask before photographing anyone, and pocket the phone near uniforms",
+          "dont": "Don't photograph checkpoints, soldiers or government buildings, even from a car"
+        },
+        {
+          "title": "Cash, in small notes, always",
+          "body": "Benin runs on CFA francs in cash; cards work at a handful of Cotonou hotels and almost nowhere else, while locals mostly use MTN or Moov mobile money. ATMs cluster in Cotonou and thin out fast beyond it, so stock up before heading to Ouidah, Abomey or the north.",
+          "severity": "good-to-know",
+          "do": "Break big notes in supermarkets and carry 500 and 1,000 CFA notes",
+          "dont": "Don't leave Cotonou assuming there will be a working ATM where you're going"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Vodun was born here, is an officially recognised religion, and lives openly alongside Catholicism and Islam — plenty of Beninese practise more than one. Treat it as a living faith, because that is exactly what it is.",
+      "rules": [
+        {
+          "title": "Vodun is a religion, not a horror film",
+          "body": "Around a tenth of Beninese formally identify as Vodun and its influence runs far wider; 10 January is a national public holiday for it, centred on Ouidah. Jokes about voodoo dolls, curses and zombies land roughly the way jokes about communion would land in a church.",
+          "severity": "essential",
+          "do": "Ask about Vodun with the curiosity you would bring to any other faith",
+          "dont": "Don't make voodoo-doll jokes or ask if someone can curse your boss"
+        },
+        {
+          "title": "Step aside for the Egoun-goun",
+          "body": "Masked ancestor figures called Egoun-goun, and the straw-covered Zangbeto who come out at night, process through streets during ceremonies with handlers carrying switches. Nobody may touch them, and the handlers enforce that energetically. Move to the side, keep well back, and put the camera down unless you have been told otherwise.",
+          "severity": "essential",
+          "do": "Back away and give a masquerade the whole width of the street",
+          "dont": "Don't reach out, block the path, or push in for a close-up photograph"
+        },
+        {
+          "title": "Politics is not a bar conversation",
+          "body": "Benin's political space has narrowed in recent years: the digital code has been used to prosecute online criticism of the authorities, and opposition figures have been jailed. Beninese discuss it privately and carefully. Take your cue from them, and keep it off your social media.",
+          "severity": "important",
+          "do": "Let Beninese friends set the limits of any political conversation",
+          "dont": "Don't criticise the president online or in front of people you don't know"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a small Cotonou office to collect a document. Five people are working there. What do you do first?",
+      "options": [
+        "Go straight to the desk marked 'Accueil' and explain what you need",
+        "Shake hands and greet each person, starting with the eldest",
+        "Wait quietly by the door until somebody calls you over",
+        "Call 'Bonjour tout le monde' from the doorway and sit down"
+      ],
+      "answer": 1,
+      "explain": "Greeting each person individually, eldest first, is the entry fee for any interaction in Benin. Skipping it reads as arrogance and slows everything down.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You're eating pate and sauce from a shared bowl with your hands. Which approach is right?",
+      "options": [
+        "Take from the middle of the bowl, where the sauce is thickest",
+        "Use both hands so you can tear the pate more easily",
+        "Take from the section nearest you, right hand only",
+        "Serve yourself onto a side plate before starting"
+      ],
+      "answer": 2,
+      "explain": "You eat from your own segment of the communal bowl, and only ever with the right hand — the left is associated with the bathroom.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "A Beninese family invites you to their home for the first time. What do you bring?",
+      "options": [
+        "Nothing — the invitation is the gift",
+        "An imported wine, presented and opened at the table",
+        "Flowers for the woman of the house",
+        "A crate of soft drinks or a bag of rice, handed over with both hands"
+      ],
+      "answer": 3,
+      "explain": "Practical, shareable gifts are the norm, handed over with the right or both hands — and don't be surprised when it's set aside unopened.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You ask a contractor whether the work will be finished by Friday. He says 'On va voir.' What has he told you?",
+      "options": [
+        "Probably not — it's a polite way of avoiding an outright no",
+        "Yes, but he wants to check with his team first",
+        "He didn't understand the question",
+        "He wants more money before committing"
+      ],
+      "answer": 0,
+      "explain": "Flat refusals are considered rude, so 'on va voir' and 'demain' do the work of 'no'. Ask for a specific time to find out what's really happening.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You're visiting a mosque in Parakou, in northern Benin. What do you wear?",
+      "options": [
+        "Shorts are fine as long as your shoulders are covered",
+        "Long trousers or a long skirt, sleeves, and a headscarf for women",
+        "Anything — mosques in Benin have no dress expectations",
+        "Full local dress bought that morning, or you won't be let in"
+      ],
+      "answer": 1,
+      "explain": "Northern Benin is largely Muslim and more conservative than the coast: cover arms and legs, and women cover their hair for a mosque visit.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your Cotonou business partner gives you her number at the end of a first meeting. What's the expected follow-up?",
+      "options": [
+        "A formal letter on headed paper within the week",
+        "An email copying in her director",
+        "A WhatsApp message or voice note the same day",
+        "Waiting for her to make contact first"
+      ],
+      "answer": 2,
+      "explain": "WhatsApp, often voice notes, is where Beninese working life actually happens. Email alone can sit for days without anyone intending a snub.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You want a shot of the port in Cotonou, but there's a police post in the frame. What do you do?",
+      "options": [
+        "Take it quickly from inside a moving taxi",
+        "Take it and delete it if anyone objects",
+        "Put the phone away — official sites and uniforms are off limits",
+        "Ask a passer-by to take it so you're not the one photographing"
+      ],
+      "answer": 2,
+      "explain": "Photographing ports, bridges, military and police in Benin can get your phone seized and you questioned. It isn't a rule that gets waved through.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "A masked Egoun-goun figure dances down the street towards you, followed by men carrying switches. What do you do?",
+      "options": [
+        "Move well to the side and keep your hands and camera down",
+        "Reach out and touch the costume for luck",
+        "Stand your ground and film it",
+        "Pay the handlers to pose for a photograph"
+      ],
+      "answer": 0,
+      "explain": "Egoun-goun embody ancestors and must not be touched by anyone; the handlers are there precisely to keep people away. Give them the street.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "It's 10 January and Ouidah is full of drummers, dancers and crowds. What's happening?",
+      "options": [
+        "Independence Day",
+        "The national Vodun holiday",
+        "A carnival marking the end of the harvest",
+        "The anniversary of the abolition of the slave trade"
+      ],
+      "answer": 1,
+      "explain": "10 January is Benin's public holiday for Vodun, and Ouidah is its centre — the one day the whole country openly celebrates the religion born here.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "Sodabi is poured at a buvette and your host tips the first drops onto the ground. Why?",
+      "options": [
+        "To check the glass is clean",
+        "To cool the drink down",
+        "An offering to the ancestors before anyone drinks",
+        "To test whether the spirit is strong enough to burn"
+      ],
+      "answer": 2,
+      "explain": "Pouring a libation for the ancestors before drinking is ordinary practice in southern Benin, and joining in is quietly appreciated.",
+      "difficulty": 3,
+      "category": "dining"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Bonjour",
+      "roman": "Bonjour",
+      "english": "Hello / good morning",
+      "context": "The default opener with anyone, anywhere; French is official here"
+    },
+    {
+      "native": "A fɔn ganji à?",
+      "roman": "A fon ganji a?",
+      "english": "Did you wake well? (good morning)",
+      "context": "Fon greeting in the south — guaranteed to get you a grin"
+    },
+    {
+      "native": "Merci beaucoup",
+      "roman": "Merci beaucoup",
+      "english": "Thank you very much",
+      "context": "Use it constantly; add 'Tonton' or 'Tantie' for warmth"
+    },
+    {
+      "native": "S'il vous plaît",
+      "roman": "S'il vous plait",
+      "english": "Please",
+      "context": "Attach it to every request, especially with officials"
+    },
+    {
+      "native": "Pardon",
+      "roman": "Pardon",
+      "english": "Sorry / excuse me",
+      "context": "Does all the work: apology, excuse me, and squeezing past in a market"
+    },
+    {
+      "native": "Au revoir",
+      "roman": "Au revoir",
+      "english": "Goodbye",
+      "context": "Say it to each person you greeted on the way in"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Greet everyone in the room before you say what you came for",
+    "Right hand only for food, money and handshakes",
+    "Agree the zemidjan fare before you get on the bike",
+    "Carry 500 and 1,000 CFA notes — nobody has change",
+    "Phone away near soldiers, police and government buildings",
+    "Step well aside if a masked Egoun-goun comes down the street"
+  ],
+  "taboos": [
+    {
+      "title": "Handling shrine objects or roadside fetishes",
+      "why": "Red-cloth-wrapped stones, shrine bundles and fetish figures are consecrated and belong to a family or a community. Touching, moving or trying to buy one as a souvenir is a serious offence, not an eccentric preference."
+    },
+    {
+      "title": "Casual selfies at Ouidah's slave-route sites",
+      "why": "The Route des Esclaves, the Tree of Forgetfulness and the Door of No Return mark where people were shipped out of Africa. Grinning photographs there genuinely upset Beninese and diaspora visitors who come to grieve."
+    },
+    {
+      "title": "Arriving empty-handed at a funeral",
+      "why": "Beninese funerals are enormous, public, multi-day events announced on street banners, and guests contribute cash in an envelope towards the costs. Turning up with nothing is noticed and quietly resented."
+    },
+    {
+      "title": "Public affection between same-sex partners",
+      "why": "Consensual same-sex relations are not criminalised in Benin, but social hostility is real and public displays can attract harassment. LGBTQ+ visitors generally travel without advertising the fact."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Beckoning someone over",
+      "meaning": "Call people with your palm facing down and your fingers scraping towards you; the palm-up crooked finger is how you call an animal.",
+      "warning": true
+    },
+    {
+      "gesture": "Offering or waving with the left hand",
+      "meaning": "Even a left-handed wave or handshake is noticed. Keep the right hand free for greeting, giving and receiving.",
+      "warning": true
+    },
+    {
+      "gesture": "The finger-snap handshake",
+      "meaning": "Friends end a handshake by sliding thumbs apart and snapping middle fingers. Let the other person lead it and don't be startled.",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Benin is the birthplace of Vodun, and 10 January is a national public holiday for it — the one day a year the whole country openly celebrates the religion the rest of the world renamed.",
+    "The Kingdom of Dahomey fielded an all-female regiment, the Agojie, for over 150 years; a bronze statue of one now stands about 30 metres tall in central Cotonou.",
+    "Ganvie, a village of roughly 20,000 people, is built entirely on stilts in Lake Nokoue — founded by people escaping slave raiders who were forbidden to follow onto water.",
+    "The country was called Dahomey until 1975 and took its modern name from the Bight of Benin, which is why it shares a name with an ancient kingdom that was actually in Nigeria."
+  ],
+  "tipping": {
+    "summary": "Not expected anywhere, but rounding up is normal and a small note for good service is welcome",
+    "restaurant": "Round up; 5-10% at smarter Cotonou restaurants",
+    "taxi": "No tip — agree the zem or taxi fare beforehand",
+    "hotel": "500-1,000 CFA for a porter or a helpful guide",
+    "cafeBar": "Leave the coins from your change at the buvette"
+  },
+  "bestPhrase": "A fɔn ganji à? (Fon for 'did you wake well?' — the greeting that opens doors)"
+}

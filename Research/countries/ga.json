@@ -1,0 +1,464 @@
+{
+  "id": "ga",
+  "tagline": "Greet every hand in the room before you speak",
+  "overview": "Gabon is small in population, enormous in forest, and French to a degree that surprises people — most Gabonese use it daily alongside Fang, Punu, Myene or Nzebi. Social life is built on the greeting: you shake every hand in the room, oldest first, before you say what you came to say. Respect for elders, careful dress and a general dislike of confrontation run through everything, and since the 2023 coup ended half a century of one family's rule, politics is a subject to listen to rather than pronounce on.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 2,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "Mbolo",
+    "roman": "Mbolo",
+    "english": "Hello (Fang)",
+    "note": "Say it with a soft, unhurried handshake — though French 'Bonjour, ça va?' is the everyday default and Mbolo is the flourish that makes people laugh with pleasure."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Nothing in Gabon starts before the greeting, and the greeting includes everybody in the room. Skipping it is the fastest way to be read as arrogant.",
+      "rules": [
+        {
+          "title": "Shake every hand, eldest first",
+          "body": "Walking into an office, a shop, a waiting room or a family courtyard, you greet each person individually with a handshake, starting with the oldest. It's 'bonjour' until about four in the afternoon and 'bonsoir' after. Going straight to the person you came to see, over everyone else's head, is the classic foreign mistake.",
+          "severity": "essential",
+          "do": "Work round the room shaking hands one by one before you state your business",
+          "dont": "Don't greet the group collectively and head for the person you want"
+        },
+        {
+          "title": "The greeting is a conversation",
+          "body": "'Ça va?' opens it rather than closes it: expect several rounds about your health, your family, your journey and your work, all answered 'ça va bien' whatever the truth. In Fang you can open with 'Mbolo' — 'Mbolani' to a group — and thank people with 'akiba', and both land extremely well coming from a foreigner.",
+          "severity": "important",
+          "do": "Give it two or three unhurried rounds before you get to the point",
+          "dont": "Don't answer 'ça va' once and immediately launch into your request"
+        },
+        {
+          "title": "Vous, Monsieur, tonton and tantie",
+          "body": "Use 'vous' with anyone older, senior or unknown, and 'Monsieur' or 'Madame' with a surname or a job title — 'Monsieur le Directeur', 'Patron', 'Chef' — until you're invited to do otherwise. Older strangers are addressed as 'tonton' and 'tantie', uncle and auntie, which is warm rather than over-familiar. Sunglasses and hats come off while you greet.",
+          "severity": "important",
+          "do": "Default to vous and let the other person offer tu when they're ready",
+          "dont": "Don't tutoyer an older person or keep sunglasses on to shake hands"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Gabonese food is forest and river food — palm nut, cassava, smoked fish, wild mango seed — and eating is shared, generous and right-handed.",
+      "rules": [
+        {
+          "title": "Right hand, and wash it first",
+          "body": "A bowl of water and soap comes round before the meal, and you wash even if you've just been to the tap. Eating, passing dishes and taking bread are all right-handed jobs, because the left is reserved for bathroom hygiene. If you're left-handed, say so once and then use your right hand anyway.",
+          "severity": "essential",
+          "do": "Wash when the bowl comes round and keep your left hand in your lap",
+          "dont": "Don't take food, pass a dish or hand over money with your left hand"
+        },
+        {
+          "title": "Nyembwe, manioc and the guest's share",
+          "body": "Poulet nyembwe — chicken simmered in thick red palm-nut sauce — is the national dish, eaten with bâtons de manioc, plantain or rice, and the guest is handed the best piece without discussion. Take it, eat it, and praise the sauce out loud, because the cook is listening. Odika, a dark paste of ground wild mango seed, is the other flavour worth asking for by name.",
+          "severity": "important",
+          "do": "Accept the best piece you're handed and tell the cook the sauce is good",
+          "dont": "Don't refuse the meat you're offered or push it onto someone else"
+        },
+        {
+          "title": "Régab, palm wine and sharing out",
+          "body": "The national beer, Régab, comes in a large bottle meant to be poured into small glasses for the table, and buying one is how you join a group. Palm wine, 'toutou', turns up at village celebrations and is considerably stronger by the afternoon than it was in the morning. Not drinking is completely fine — say so and take a Fanta — but declining to sit down is not.",
+          "severity": "good-to-know",
+          "do": "Buy a big Régab for the table and let it be shared out",
+          "dont": "Don't drink from the big bottle yourself or turn down the invitation to sit"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Gabonese households give more than they can easily spare, and the guest's job is to arrive with something and to eat what's put in front of them.",
+      "rules": [
+        {
+          "title": "Never arrive empty-handed",
+          "body": "Bring something to a home visit: a bottle, fruit, a box of pastries from a Libreville patisserie, or a bag of rice for a family you know well. Hand it over with the right hand, with your left hand lightly touching your right forearm — the gesture reads as respect and takes an afternoon to learn.",
+          "severity": "important",
+          "do": "Hand gifts over right-handed, left hand supporting your right forearm",
+          "dont": "Don't hand anything to anyone with your left hand"
+        },
+        {
+          "title": "You will be fed — accept some",
+          "body": "Whatever time you arrive, food will appear, and a household will feed a visitor before it feeds itself. A flat refusal reads as suspicion of the kitchen. If you genuinely can't eat, say 'j'ai déjà mangé, mais je goûte' — I've eaten, but I'll taste — and take a small portion.",
+          "severity": "important",
+          "do": "Take a little of everything, even if you've already eaten",
+          "dont": "Don't refuse food outright or check your phone while people cook"
+        },
+        {
+          "title": "Stand when an elder walks in",
+          "body": "Age outranks everything in a Gabonese room. Stand when an older person enters, greet them first, wait to be shown where to sit, and don't take the best chair. If the household takes shoes off at the door, copy them — many urban homes don't, so watch the hallway.",
+          "severity": "important",
+          "do": "Stand up, greet the elder first, and sit where you're put",
+          "dont": "Don't stay seated when an older person comes into the room"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Gabonese conversation is warm, loud and generous, and almost never confrontational. The 'no' you're waiting for arrives sideways.",
+      "rules": [
+        {
+          "title": "'On va voir' usually means no",
+          "body": "A direct refusal is rude here, so a request that can't be met comes back as 'on va voir', 'c'est possible', 'demain' or a change of subject. Take all of those as soft nos, or at best as requests for patience. Ask what would have to happen for something to work rather than pressing for a yes.",
+          "severity": "important",
+          "do": "Ask what's needed and when, and confirm plans again closer to the time",
+          "dont": "Don't treat 'demain' as a date or push someone into saying no aloud"
+        },
+        {
+          "title": "Loud is warmth; shouting is defeat",
+          "body": "Overlapping voices, big laughter and animated hands are ordinary conversation, not an argument. But raising your voice at an official, a shopkeeper or a hotel clerk guarantees nothing gets done — the room goes cold and formal and you lose. Stay smiling, stay patient, and repeat the request.",
+          "severity": "important",
+          "do": "Keep smiling and keep asking; patience gets things done faster than anger",
+          "dont": "Don't shout at anyone in uniform or behind a counter, ever"
+        },
+        {
+          "title": "Personal questions come early",
+          "body": "Are you married, how many children do you have, what does your father do, what do you earn — all normal opening material, asked out of friendliness rather than nosiness. Answer lightly, ask the same in return, and expect to be teased. Refusing to engage reads as cold and faintly suspicious.",
+          "severity": "good-to-know",
+          "do": "Answer with a joke and ask about their family in return",
+          "dont": "Don't treat questions about money or marriage as an intrusion"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Libreville irons its clothes. How you dress is read as how much respect you're offering, and scruffy travel gear does not translate as easy-going.",
+      "rules": [
+        {
+          "title": "Gabonese dress well — match it",
+          "body": "Clean, pressed clothes and closed shoes will get you further in an office, a ministry or a good restaurant than anything you say. Long trousers and a collared shirt for men, a dress, skirt or smart trousers for women. Faded T-shirts, hiking sandals and cargo shorts read as disrespect rather than practicality, whatever the humidity is doing.",
+          "severity": "important",
+          "do": "Pack one ironed shirt and closed shoes for anything official",
+          "dont": "Don't turn up to an office or a restaurant in shorts and sandals"
+        },
+        {
+          "title": "Swimwear stops at the sand",
+          "body": "Libreville's beaches and the coastal hotels are relaxed and swimwear is fine on them, but you put clothes back on to walk into town, into a shop or onto a bus. Very short shorts and strappy tops draw comment on women away from the beach, and men keep their shirts on off the sand.",
+          "severity": "important",
+          "do": "Throw on a shirt and shorts or a wrap before you leave the beach",
+          "dont": "Don't walk into a shop or restaurant in a swimsuit or bare-chested"
+        },
+        {
+          "title": "Get something made in pagne",
+          "body": "Wax-print pagne cloth is sold by the length in every market, and a tailor will turn it into a shirt or a dress within days for very little money. Wearing it to a wedding, a funeral or a Sunday service is genuinely appreciated, not costume. People here dress better for church and funerals than they do for work.",
+          "severity": "good-to-know",
+          "do": "Buy six yards of pagne and have a tailor make you a shirt or dress",
+          "dont": "Don't wear beach clothes or jeans to a church service or a funeral"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Business in Gabon is French in form and Gabonese in rhythm: formal letters, formal titles, and a timetable that bends.",
+      "rules": [
+        {
+          "title": "Everything runs in formal French",
+          "body": "Correspondence follows French convention — 'Monsieur le Directeur Général', the long closing formula, a printed card offered with the right hand. Bring documents in French, because English gets you polite blankness outside the oil sector. Office hours run roughly 07.30 to 12.30 and 14.30 to 18.00, with a real lunch break in between.",
+          "severity": "important",
+          "do": "Have your key documents and cards translated into French before you go",
+          "dont": "Don't assume English will do outside international oil and mining offices"
+        },
+        {
+          "title": "The decision lives at the top",
+          "body": "Organisations are steeply hierarchical, and the person you're meeting may have no authority to agree anything — that's structural rather than evasive. Ask politely to be introduced to the 'responsable', and never correct or contradict a senior person in front of their staff. Fixing a problem privately afterwards works; doing it publicly does not.",
+          "severity": "important",
+          "do": "Ask for an introduction upwards and raise problems in private",
+          "dont": "Don't contradict the boss in front of the team or go over their head"
+        },
+        {
+          "title": "Bring copies, and bring patience",
+          "body": "Administrative life runs on paper: photocopies of your passport and visa, stamps, signatures, and second and third visits to the same office. Turn up on time yourself and expect to wait, because 'l'heure gabonaise' is elastic and no offence is meant by it. Build a spare day into anything involving a ministry.",
+          "severity": "important",
+          "do": "Carry a folder of passport and visa photocopies everywhere",
+          "dont": "Don't schedule two official appointments in one day and expect both"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Libreville moves on shared taxis and cash, and there are two things the authorities care about: your papers and your camera.",
+      "rules": [
+        {
+          "title": "Taxis are shared unless you pay",
+          "body": "Lean in at the window, say your destination, and the driver either nods or drives on — he's picking up whoever is going his way, and you pay a small fixed fare per zone. If you want the car to yourself, ask for 'une course' or 'un déplacement' and agree the price before you get in. Carry small notes, because nobody breaks a 10,000 CFA.",
+          "severity": "important",
+          "do": "State your destination first and agree the fare before you sit down",
+          "dont": "Don't get in without saying where you're going or naming a price"
+        },
+        {
+          "title": "Carry your papers, always",
+          "body": "Police and gendarmerie checkpoints are routine on Gabonese roads and occasional in Libreville. Keep a photocopy of your passport and visa on you and the originals somewhere safe and reachable. Be relaxed and polite; occasionally an officer hints at a 'petit quelque chose', and a friendly, vague, patient response usually ends it.",
+          "severity": "essential",
+          "do": "Keep passport and visa photocopies in your pocket at all times",
+          "dont": "Don't argue, film or get out of the car at a checkpoint"
+        },
+        {
+          "title": "The camera is the real risk",
+          "body": "Photographing government buildings, the presidential palace, ministries, the airport, ports, bridges, soldiers or police is prohibited, and the consequence is a confiscated phone at best. Ask before photographing people and expect some to say no or want payment. Wildlife and forest are a different world entirely — shoot everything.",
+          "severity": "essential",
+          "do": "Put the phone away near anything official or in uniform",
+          "dont": "Don't photograph the airport, the palace, a checkpoint or a soldier"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Gabon is Christian on Sunday and older than that the rest of the week, and both parts are taken entirely seriously.",
+      "rules": [
+        {
+          "title": "Politics is live and recent",
+          "body": "The Bongo family governed Gabon from 1967 until the army removed the president in August 2023, and the country is still working out what comes next. Gabonese discuss it freely among themselves, but a foreigner delivering verdicts does not go down well. Never film a demonstration, a convoy or anything involving soldiers.",
+          "severity": "important",
+          "do": "Ask what people think and let them tell you without offering your own",
+          "dont": "Don't pronounce on Gabonese politics or film anything military"
+        },
+        {
+          "title": "Bwiti and iboga are not an experience",
+          "body": "Bwiti is a serious spiritual tradition centred on the iboga root, and initiation is a multi-day rite with real medical risk, including recorded deaths. It is not a tourist activity and practitioners find it insulting when it's treated as one. Iboga is also a controlled substance in most other countries, so carrying any home is a drug offence at your own border.",
+          "severity": "essential",
+          "do": "Treat Bwiti as someone's religion and go only if genuinely invited",
+          "dont": "Don't book an iboga 'retreat' casually or take the root out of Gabon"
+        },
+        {
+          "title": "LGBTQ+: not illegal, but discreet",
+          "body": "Gabon criminalised same-sex relations in 2019 and repealed that law in 2020, so they are not a crime today — but there is no legal recognition of same-sex couples, and church, family and social attitudes are strongly against. Same-sex couples travel without legal risk and are best served by discretion in public. Public affection between any couple is uncommon here.",
+          "severity": "important",
+          "do": "Travel freely, book twin rooms without comment, and keep it low-key",
+          "dont": "Don't assume decriminalisation means social acceptance in Gabon"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a Libreville office with five people in it to see one of them. What comes first?",
+      "options": [
+        "A general 'bonjour tout le monde' from the doorway",
+        "Going straight to the person you're meeting",
+        "Shaking every hand in the room, starting with the oldest",
+        "Waiting quietly to be called forward"
+      ],
+      "answer": 2,
+      "explain": "Individual handshakes, oldest first, are the price of entry in Gabon. Heading straight for your contact reads as arrogant, however busy everyone is.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "A bowl of water and soap is passed around before the meal. What's it for?",
+      "options": [
+        "Washing your right hand, which you'll eat with",
+        "Rinsing your plate before serving yourself",
+        "Cooling your fingers before hot food",
+        "A ceremonial blessing you should decline"
+      ],
+      "answer": 0,
+      "explain": "You eat, pass and give with the right hand only in Gabon, and washing it in front of everyone is part of the meal. The left hand stays out of the food.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "A white-and-blue taxi pulls up in Libreville. What do you say first?",
+      "options": [
+        "The price you're willing to pay",
+        "Your destination, so he can decide if it's on his route",
+        "Nothing — get in and tell him once you're moving",
+        "Ask whether he takes card"
+      ],
+      "answer": 1,
+      "explain": "Libreville taxis are shared and run by direction. You call your destination through the window and he nods or drives on; ask for 'une course' if you want it to yourself.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "You're crossing a bridge in Libreville with a spectacular view of the port. What do you do with your camera?",
+      "options": [
+        "Take the shot quickly and move on",
+        "Ask the nearest policeman for permission",
+        "Take it from the car window instead",
+        "Leave it in your bag — ports are off limits"
+      ],
+      "answer": 3,
+      "explain": "Photographing ports, bridges, the airport, ministries, the palace and anyone in uniform is prohibited in Gabon, and phones get confiscated for it.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You ask about a permit and are told 'on va voir, peut-être demain'. What have you been told?",
+      "options": [
+        "It probably isn't happening, said politely",
+        "It's confirmed for tomorrow morning",
+        "You need to pay more",
+        "They didn't understand the question"
+      ],
+      "answer": 0,
+      "explain": "A flat no is rude in Gabon, so refusals arrive as 'we'll see' or 'tomorrow'. Ask what would have to happen for it to work rather than pushing for a yes.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You have a morning appointment at a ministry and it's thirty-two degrees and humid. What do you wear?",
+      "options": [
+        "Smart shorts and a linen shirt",
+        "A clean T-shirt and hiking sandals",
+        "Long trousers, a pressed collared shirt and closed shoes",
+        "Whatever you travelled in — nobody minds in this heat"
+      ],
+      "answer": 2,
+      "explain": "Gabonese dress carefully and read scruffiness as disrespect rather than practicality. Long trousers, an ironed shirt and closed shoes open doors.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You're handing a gift to your host's mother. How?",
+      "options": [
+        "With both hands, held out at arm's length",
+        "With your right hand, left hand touching your right forearm",
+        "With your left hand, keeping the right free to shake",
+        "Set it down on the table without comment"
+      ],
+      "answer": 1,
+      "explain": "The left hand is unclean in Gabonese practice, and supporting your right forearm with the left is the local gesture of added respect.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "The manager you've been negotiating with can't agree your terms and looks uncomfortable. What's the move?",
+      "options": [
+        "Press harder — he's holding out for more",
+        "Email his boss directly and copy him in",
+        "Suggest you both sleep on it and drop the subject",
+        "Ask him warmly to introduce you to the responsable"
+      ],
+      "answer": 3,
+      "explain": "Gabonese organisations are steeply hierarchical and the person in the room often genuinely can't decide. Asking for an introduction upwards is normal; going over his head is not.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "Someone offers to arrange an iboga initiation for you as a weekend activity. What's the honest picture?",
+      "options": [
+        "Bwiti is a religion with real medical risk — go only if genuinely invited",
+        "It's a standard tourist excursion, safe and well regulated",
+        "Iboga is illegal in Gabon, so the offer is a scam",
+        "It's fine, and you can bring the root home as a souvenir"
+      ],
+      "answer": 0,
+      "explain": "Bwiti initiation is a serious multi-day rite with documented deaths, not an activity. Iboga is also controlled in most other countries, so bringing it home is a drug offence.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "Your host hands you the best piece of chicken from the nyembwe pot. What do you do?",
+      "options": [
+        "Pass it to the eldest person at the table",
+        "Split it and share it around",
+        "Take it, eat it, and praise the sauce",
+        "Politely refuse and take a smaller piece"
+      ],
+      "answer": 2,
+      "explain": "The guest is given the best piece as a matter of course, and refusing or redistributing it undoes the gesture. Praising the sauce out loud is the correct thank-you.",
+      "difficulty": 2,
+      "category": "dining"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Bonjour",
+      "roman": "Bonjour",
+      "english": "Hello / good morning",
+      "context": "Say it to everyone; 'bonsoir' takes over from late afternoon"
+    },
+    {
+      "native": "Mbolo",
+      "roman": "Mbolo",
+      "english": "Hello (Fang)",
+      "context": "'Mbolani' to a group; it delights people coming from a foreigner"
+    },
+    {
+      "native": "Merci beaucoup",
+      "roman": "Merci beaucoup",
+      "english": "Thank you very much",
+      "context": "'Akiba' is the Fang and Myene thank-you, and lands even better"
+    },
+    {
+      "native": "S'il vous plaît",
+      "roman": "S'il vous plait",
+      "english": "Please",
+      "context": "Keep the formal vous form until someone invites you to use tu"
+    },
+    {
+      "native": "Pardon",
+      "roman": "Pardon",
+      "english": "Sorry / excuse me",
+      "context": "Works for bumping someone, interrupting, or a real apology"
+    },
+    {
+      "native": "Au revoir",
+      "roman": "Au revoir",
+      "english": "Goodbye",
+      "context": "'À bientôt' if you'll see them again; shake hands on the way out"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Shake every hand in the room, oldest first, before you say anything",
+    "Right hand for eating, giving, receiving and paying — always",
+    "Carry photocopies of your passport and visa; checkpoints are routine",
+    "Camera away near soldiers, police, ports, bridges and ministries",
+    "Long trousers and an ironed shirt open doors that money doesn't",
+    "Keep small CFA notes — no taxi or stall breaks a 10,000"
+  ],
+  "taboos": [
+    {
+      "title": "Bushmeat from protected species",
+      "why": "Gorilla, chimpanzee, pangolin and elephant meat all turn up in markets and all of it is illegal to buy. Gabon prosecutes, and buying it drives the trade that is emptying its forests."
+    },
+    {
+      "title": "Ivory or protected hardwood souvenirs",
+      "why": "Selling and exporting ivory is illegal in Gabon and importing it is illegal almost everywhere else. A carved 'bone' trinket can end your trip at a customs desk."
+    },
+    {
+      "title": "Joking about witchcraft or ritual crime",
+      "why": "Ritual killings are a real and painful subject in Gabonese public life rather than folklore. Treating it as a punchline reads as contempt for people's actual grief."
+    },
+    {
+      "title": "Turning up to a funeral empty-handed",
+      "why": "Gabonese funerals are multi-day community events and guests contribute cash to the family. Attending without giving something is a serious breach, whatever your relationship to them."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Beckoning with one finger, palm up",
+      "meaning": "Used for animals; call a person with your whole hand, palm down, fingers scooping",
+      "warning": true
+    },
+    {
+      "gesture": "Handing anything over with the left hand",
+      "meaning": "Reads as a deliberate insult; use the right, with the left touching your right forearm",
+      "warning": true
+    },
+    {
+      "gesture": "A sharp hiss or 'psst' to get attention",
+      "meaning": "Ordinary here for calling a waiter or flagging a taxi, and not rude despite how it sounds",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Gabon created thirteen national parks in a single stroke in 2002, locking up more than a tenth of the country; nearly ninety per cent of it is still forest.",
+    "At Loango, elephants, buffalo and gorillas walk out onto the Atlantic beach — the famous 'surfing hippos' photographs were taken there.",
+    "Uranium at Oklo in south-east Gabon ran as natural nuclear fission reactors about 1.7 billion years ago, the only ones ever found anywhere on Earth.",
+    "Fang and Kota sculpture from Gabon was sitting in Paris studios when Cubism happened — Picasso, Braque and Modigliani were all looking at it."
+  ],
+  "tipping": {
+    "summary": "Not obligatory, but small tips are welcome and coins for parking guards are standard",
+    "restaurant": "5-10% in Libreville restaurants; nothing at a street stall",
+    "taxi": "Round up to the nearest 500 CFA; no tip on a shared fare",
+    "hotel": "500-1,000 CFA a bag; a little more for a long stay",
+    "cafeBar": "Leave the coins from your change"
+  },
+  "bestPhrase": "Bonjour, ça va? (Hello, how are you?) — never open a conversation with anything else"
+}

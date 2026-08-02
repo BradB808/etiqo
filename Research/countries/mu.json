@@ -1,0 +1,464 @@
+{
+  "id": "mu",
+  "tagline": "Four faiths, three languages, one very small island",
+  "overview": "Mauritius had no native population — the Dutch found it empty in 1598 — so every Mauritian descends from someone who arrived by ship: French planters, enslaved Africans and Malagasy, Indian indentured labourers, Chinese traders. The result is a country where a Hindu temple, a mosque, a church and a pagoda sit within a few streets of each other, where one conversation slides between Creole, French and English, and where the public holiday calendar belongs to four religions at once. It is sociable, easygoing and quietly particular about three things: food, faith and family.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 3,
+    "directness": 2,
+    "personalSpace": 3,
+    "hierarchy": 3,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "Bonzour",
+    "roman": "Bonzour",
+    "english": "Hello / good morning",
+    "note": "A handshake for almost everyone including women, two cheek kisses between friends and family, and 'ki manier?' — how's it going — following straight after."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Mauritians greet everyone: the whole waiting room, the whole shop, the driver as you board the bus. Which language you greet in says something, and Creole is the one that lands.",
+      "rules": [
+        {
+          "title": "Bonzour, then ki manier?",
+          "body": "'Bonzour' is Creole for hello and works with absolutely everyone regardless of ancestry, followed immediately by 'ki manier?' — how's it going. The expected answer is 'korek', meaning fine, which doubles as the national word for okay, agreed, and no problem. French bonjour is understood everywhere and English works for anything official, but Creole gets you a different smile.",
+          "severity": "important",
+          "do": "Greet with 'bonzour, ki manier?' and answer 'korek' when it comes back",
+          "dont": "Don't walk into a small shop or a waiting room without greeting the room"
+        },
+        {
+          "title": "Creole is a language, not broken French",
+          "body": "Kreol Morisien is the mother tongue of the overwhelming majority, spoken across every community, and it has a standardised spelling and its own dictionary. It draws its vocabulary from French but the grammar is entirely its own. Calling it a patois or broken French is a genuine insult in a country that spent decades getting it recognised, and it's the fastest way to sound colonial.",
+          "severity": "important",
+          "do": "Ask a Mauritian to teach you a few Creole words — they'll enjoy it",
+          "dont": "Don't call Creole 'broken French' or assume French speakers understand it"
+        },
+        {
+          "title": "Tonton, tantine and vous",
+          "body": "Older people are addressed as 'tonton' and 'tantine' — uncle and auntie — even by strangers, and it's warm rather than presumptuous. In French, use 'vous' with anyone you've just met and wait to be moved to 'tu'. Professional titles matter: doctors, lawyers and teachers are addressed by title, and first-naming someone senior on first meeting reads as brash.",
+          "severity": "good-to-know",
+          "do": "Use 'tonton' or 'tantine' for older people and 'vous' with new acquaintances",
+          "dont": "Don't first-name someone older or senior until you're invited to"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Mauritian food is the country's clearest argument for itself: Indian, Chinese, African and French cooking that stopped being separate generations ago. Most of the best of it is sold from a stall.",
+      "rules": [
+        {
+          "title": "Dholl puri, two at a time, standing up",
+          "body": "The national street food is dholl puri: soft split-pea flatbreads folded around butter bean curry, rougaille and chilli chutney, sold in pairs for pocket change from a stall or a van. You eat them by hand, standing, immediately, and you say how much chilli you want — 'tigit piman' is a little. Queues at lunchtime are the sign you've found the right stall.",
+          "severity": "good-to-know",
+          "do": "Buy dholl puri in pairs from the stall with the longest queue",
+          "dont": "Don't ask for it wrapped to eat later — it's meant to be eaten hot, now"
+        },
+        {
+          "title": "Seven curries on a banana leaf",
+          "body": "At a Hindu wedding or a religious function you'll be served the boiled rice and seven vegetable curries, on a banana leaf, sitting on the floor, eaten with your right hand. No meat, no alcohol, and you don't get up until the servers have come round with second helpings. Fold the leaf toward you when you've finished — folding it away is the funeral custom.",
+          "severity": "important",
+          "do": "Eat with your right hand and fold the banana leaf toward you at the end",
+          "dont": "Don't ask for meat, alcohol or cutlery at a Hindu religious meal"
+        },
+        {
+          "title": "Sunday is the beach picnic",
+          "body": "From dawn on Sunday, Mauritian families claim the shade under the filao trees at public beaches with mats, cool boxes, cauldrons of biryani and a speaker playing sega. If you're invited, bring drinks and ice rather than food, and expect to still be there at sunset. Arriving at eleven and expecting a free patch of shade at Flic-en-Flac is optimistic.",
+          "severity": "good-to-know",
+          "do": "Bring drinks and ice if you're invited to a Sunday beach picnic",
+          "dont": "Don't turn up late and expect shade at a popular public beach on a Sunday"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Homes are open and food-centred, and the fastest way to get something wrong is to bring the wrong thing through the door. Ask what the household eats before you buy anything.",
+      "rules": [
+        {
+          "title": "Shoes come off at the door",
+          "body": "Shoes are left outside or just inside the door of almost every Mauritian home, and this is especially firm in Hindu and Muslim households where there may be a prayer space inside. You'll see a pile of sandals at the entrance — add yours to it without being asked. Don't step over anyone sitting on the floor, and don't walk into a room with a shrine while wearing shoes.",
+          "severity": "important",
+          "do": "Add your shoes to the pile at the door without waiting to be asked",
+          "dont": "Don't keep shoes on indoors, or step over someone sitting on the floor"
+        },
+        {
+          "title": "Ask what the house eats before you buy a gift",
+          "body": "Beef is unwelcome in a Hindu home, pork and alcohol in a Muslim one, and many Hindu families are fully vegetarian, especially during festival periods. Safe gifts are cakes and gateaux from a patisserie, good fruit, or something distinctive from your own country. If you're bringing a bottle, check first — and never bring leather items into a temple.",
+          "severity": "essential",
+          "do": "Ask about the household's diet, then bring cakes, fruit or something from home",
+          "dont": "Don't bring beef to a Hindu home or pork or alcohol to a Muslim one"
+        },
+        {
+          "title": "Never return a dish empty",
+          "body": "At Divali, Eid, Chinese Spring Festival and Christmas, neighbours send plates of sweets across the fence regardless of who believes what — it is the most Mauritian thing that happens all year. If someone hands you a full dish, you return it with something on it, however small. Sending it back empty is the small rudeness that everyone notices and nobody mentions.",
+          "severity": "important",
+          "do": "Put something on a borrowed dish before you hand it back",
+          "dont": "Don't return a neighbour's plate or container empty — ever"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Mauritians are friendly, funny and highly indirect, and the country runs on three languages at once. Reading which one someone is choosing is half the skill.",
+      "rules": [
+        {
+          "title": "Three languages, chosen by situation",
+          "body": "English is the language of government, law and school textbooks; French dominates newspapers, radio and business; Creole is what everyone actually speaks to each other. People switch mid-sentence without noticing. Don't try to infer someone's ethnicity or class from the language they've picked — an Indo-Mauritian lawyer speaking French and a Creole-speaking banker are both entirely ordinary.",
+          "severity": "good-to-know",
+          "do": "Write in English, speak French in business, and use Creole to warm things up",
+          "dont": "Don't read someone's background off which language they happen to be using"
+        },
+        {
+          "title": "'Mo pou gete' usually means no",
+          "body": "Direct refusal is avoided. 'Mo pou gete' — I'll see — 'peut-être', and enthusiastic agreement with no date attached are all soft noes, and pushing for a firm answer produces a firmer-sounding yes rather than a real one. Complaints work the same way: raised voices lose you the argument and the goodwill. Ask what would need to happen instead of asking for a commitment.",
+          "severity": "important",
+          "do": "Ask what would need to change instead of pressing for a yes or no",
+          "dont": "Don't raise your voice to get a result — you'll get politeness and nothing"
+        },
+        {
+          "title": "Don't ask people what they are",
+          "body": "Communal identity — Hindu, Muslim, Creole, Sino-Mauritian, Franco-Mauritian, and caste within the Hindu community — shapes politics, and Mauritians discuss it constantly among themselves and warily with outsiders. Asking a new acquaintance 'what are you?' or guessing aloud from a surname is intrusive. Let it come up on its own, and never repeat a communal joke you heard from someone inside the group.",
+          "severity": "important",
+          "do": "Let people mention their community themselves, in their own time",
+          "dont": "Don't ask what someone 'is', or guess their community from their name"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Every beach in Mauritius is public by law, which means the beach is not a resort bubble — it is where families spend Sunday. Dress accordingly, and carry something to cover up with.",
+      "rules": [
+        {
+          "title": "Swimwear stops where the sand does",
+          "body": "All beaches here are public up to the high-water mark, so the family picnicking beside you is not a hotel guest. Topless sunbathing is not acceptable on public beaches and nudity is illegal outright. Throw on a dress or shirt and shorts before you walk to the shop, the bus stop or the beach bar; swimwear on the street reads as sloppy rather than relaxed.",
+          "severity": "important",
+          "do": "Keep a cover-up in your beach bag and put it on the moment you leave the sand",
+          "dont": "Don't sunbathe topless on a public beach or wander into shops in swimwear"
+        },
+        {
+          "title": "Temples: shoes off, leather left outside",
+          "body": "At Grand Bassin, Tamil kovils and mosques, shoes come off before you enter and shoulders and knees must be covered; women should cover their hair in a mosque and it's appreciated at Hindu shrines. Many Hindu temples ask you to leave leather belts, bags and shoes outside entirely. Don't point your feet at a shrine or a statue, and ask before photographing anything during a ceremony.",
+          "severity": "essential",
+          "do": "Cover shoulders and knees, remove shoes, and leave leather outside",
+          "dont": "Don't photograph a ceremony or point the soles of your feet at a shrine"
+        },
+        {
+          "title": "Mauritians dress up more than you expect",
+          "body": "This is a hot country where people still turn out neatly: pressed shirts, real shoes, well-kept hair. Business dress is a shirt and trousers, with a jacket in banking, law and government; shorts are not office wear. Away from the resort strips — in Port Louis, Curepipe or any village — beachwear looks careless, and older Mauritians will read it that way.",
+          "severity": "good-to-know",
+          "do": "Pack one smart outfit and dress neatly in Port Louis and the villages",
+          "dont": "Don't wear shorts and flip-flops to an office, a bank or a nice restaurant"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Mauritius trades on being efficient, bilingual and well-regulated, and business here feels closer to Europe than the island's pace suggests. Relationships still decide who gets the meeting.",
+      "rules": [
+        {
+          "title": "English writes, French speaks, Creole closes",
+          "body": "Contracts, legislation and formal correspondence are in English; meetings, presentations and most day-to-day business conversation happen in French; the rapport that gets you invited back happens in Creole. Have your documents in English, be able to follow a French meeting, and learn enough Creole to make a joke. WhatsApp is the normal channel for anything that isn't a contract.",
+          "severity": "important",
+          "do": "Send documents in English, present in French, and follow up on WhatsApp",
+          "dont": "Don't assume a French-language meeting means the contract will be in French"
+        },
+        {
+          "title": "On time for work, late for everything else",
+          "body": "Business punctuality is genuinely expected — arrive on time for a meeting and message if you'll be more than ten minutes late. Social invitations run on a different clock, and turning up half an hour after the stated time for a dinner or a party is normal, sometimes expected. Offices run Monday to Friday with a half-day Saturday common in retail, and lunch is short.",
+          "severity": "important",
+          "do": "Be punctual for meetings and arrive 20-30 minutes late to a private party",
+          "dont": "Don't arrive exactly on time to a social invitation — nobody will be ready"
+        },
+        {
+          "title": "Decisions travel upward quietly",
+          "body": "Much of the private sector sits under a handful of long-established family conglomerates, and authority is deferential without being loud: your counterpart may agree with you enthusiastically and still need a decision from above. Going around them to their boss burns the relationship permanently. Build the relationship at your level and let them carry it up.",
+          "severity": "important",
+          "do": "Let your counterpart take the proposal upward in their own time",
+          "dont": "Don't go over someone's head to their boss — it ends the relationship"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Roads are narrow, buses are cheap and improvised, and for five months of the year the weather has a formal say in whether anything happens at all.",
+      "rules": [
+        {
+          "title": "Drive on the left, watch the cane lorries",
+          "body": "Mauritius drives on the left, on roads that were laid out for sugar estates: narrow, walled and busy with buses stopping wherever a passenger waves, scooters undertaking, stray dogs and slow cane lorries in season. Speed cameras are widespread and drink-driving enforcement is strict with a low blood-alcohol limit. Give the motorway less confidence than its name suggests.",
+          "severity": "essential",
+          "do": "Keep left, expect buses to stop anywhere, and don't drink before driving",
+          "dont": "Don't overtake a cane lorry on a blind village bend — it's the classic crash"
+        },
+        {
+          "title": "Buses have no timetable; taxis have no meter",
+          "body": "Buses are cheap, frequent on main routes and essentially unscheduled — you wave one down, pay the conductor in cash and shout when you want off. Students, pensioners and disabled passengers travel free. Taxis do not use meters in practice, so agree the price before you get in, and hotel-arranged taxis cost multiples of a street one. The Metro Express tram covers the Port Louis to Curepipe corridor.",
+          "severity": "important",
+          "do": "Agree a taxi price before getting in and keep coins for the bus conductor",
+          "dont": "Don't get into a taxi without settling the fare — meters aren't used here"
+        },
+        {
+          "title": "Cyclone warnings shut the island",
+          "body": "Cyclone season runs roughly November to April and the country moves through official warning classes. Class I and II mean prepare; Class III means shops, offices and buses stop and you stay indoors; Class IV means the cyclone is on you. Announcements come through radio and the national broadcaster. Keep water, cash, a torch and a charged phone, and never assume a flight will leave.",
+          "severity": "essential",
+          "do": "Track the cyclone class on the radio and stock water, cash and a torch",
+          "dont": "Don't go out or drive once a Class III warning has been issued"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Four religious calendars run simultaneously here and the country takes all of them seriously. Underneath them sits a history of slavery and indenture that is present, not past.",
+      "rules": [
+        {
+          "title": "Four calendars, one public holiday list",
+          "body": "Maha Shivaratree sends hundreds of thousands of pilgrims walking barefoot in white, carrying decorated kanwars, to the crater lake at Grand Bassin; Thaipoosam Cavadee, Divali, Eid, Chinese Spring Festival, Christmas and the Père Laval pilgrimage each stop a slice of the country. Roads close, businesses shut and everyone gets fed. Check the calendar before you plan, and accept the invitation if one comes.",
+          "severity": "important",
+          "do": "Check the festival calendar before booking, and say yes to invitations",
+          "dont": "Don't drive the Grand Bassin roads during the Shivaratree pilgrimage"
+        },
+        {
+          "title": "Slavery, indenture and Chagos are live",
+          "body": "Le Morne mountain, where escaped slaves took refuge, and the Aapravasi Ghat in Port Louis, where nearly half a million indentured Indian labourers landed, are both UNESCO sites and both are commemorated with national holidays — 1 February and 2 November. The Chagos Archipelago and the removal of its people is a genuine national grievance. Ask, listen, and don't offer a breezy outsider's verdict.",
+          "severity": "important",
+          "do": "Visit Aapravasi Ghat or Le Morne and ask people what they mean to them",
+          "dont": "Don't wave off the Chagos question or treat Le Morne as just a hiking peak"
+        },
+        {
+          "title": "Same-sex relations were decriminalised in 2023",
+          "body": "The Supreme Court struck down the colonial-era sodomy law in October 2023, so consensual same-sex relations between adults are no longer a criminal offence. Same-sex marriage is not recognised and there is no partnership status. Society is broadly conservative outside the resort and Port Louis professional worlds, and same-sex couples generally keep public affection low-key, as most Mauritian couples do anyway.",
+          "severity": "good-to-know",
+          "do": "Travel confidently, and keep public affection at the local level for any couple",
+          "dont": "Don't expect legal recognition of a same-sex marriage from abroad"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a small village shop in Mahébourg. What comes first?",
+      "options": [
+        "Ask for what you want in English; it's the official language",
+        "'Bonzour, ki manier?' to the shopkeeper and the room",
+        "Nothing — greeting strangers is considered overfamiliar",
+        "'Namaste', which covers the majority community"
+      ],
+      "answer": 1,
+      "explain": "Mauritians greet the whole room, and Creole works with everyone regardless of ancestry. 'Korek' is the answer that comes back, meaning fine or no problem.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "A Mauritian friend describes Creole as her mother tongue and you call it 'a French patois'. How does that land?",
+      "options": [
+        "Fine — Mauritians use 'patois' themselves",
+        "Neutrally; the classification is genuinely debated",
+        "Badly — it's a language with its own grammar and dictionary",
+        "It's technically correct but only used by older generations"
+      ],
+      "answer": 2,
+      "explain": "Kreol Morisien takes vocabulary from French but its grammar is its own, and it has standardised spelling and a dictionary. Calling it broken French sounds colonial.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "You're served the seven curries on a banana leaf at a Hindu wedding. What do you do when you've finished?",
+      "options": [
+        "Leave the leaf flat and place your cutlery across it",
+        "Fold the leaf away from you and stand up",
+        "Fold the leaf toward you and wait for the servers",
+        "Roll the leaf and carry it out to the bins yourself"
+      ],
+      "answer": 2,
+      "explain": "The leaf is folded toward you at the end of a celebration meal; folding it away is what's done at funerals. Eat with your right hand, and don't expect meat or alcohol.",
+      "difficulty": 3,
+      "category": "dining"
+    },
+    {
+      "q": "You're invited to dinner at a Mauritian Hindu family's home. What do you bring?",
+      "options": [
+        "A good bottle of wine and a box of chocolates",
+        "A leg of lamb or a joint of beef for the table",
+        "Nothing; bringing food suggests the host hasn't catered",
+        "Cakes from a patisserie or fruit, after checking their diet"
+      ],
+      "answer": 3,
+      "explain": "Beef is unwelcome in Hindu homes, pork and alcohol in Muslim ones, and many families are vegetarian during festivals. Gateaux, fruit or something from home is always safe.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "A neighbour sends over a plate of gateaux at Divali. What do you do with the plate?",
+      "options": [
+        "Return it with something on it, however small",
+        "Wash it and return it empty and clean",
+        "Keep it until the next festival, when you send your own",
+        "Return it with cash inside as a thank you"
+      ],
+      "answer": 0,
+      "explain": "Cross-religion food swaps at Divali, Eid and Chinese New Year are a national habit, and a dish always goes back with something on it. Empty is the small rudeness everyone notices.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You ask a supplier for a delivery date and he says 'mo pou gete'. What does that mean?",
+      "options": [
+        "He needs a written purchase order before committing",
+        "It's usually a soft no — pressing him will just get a firmer yes",
+        "It means yes, and the date is confirmed",
+        "He's asking you to name a price first"
+      ],
+      "answer": 1,
+      "explain": "Direct refusal is avoided here. 'I'll see' and enthusiastic agreement with no date are both soft noes; ask what would need to change rather than pressing for a commitment.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You're visiting the temple at Grand Bassin. What has to come off?",
+      "options": [
+        "Hats and sunglasses only",
+        "Shoes, and hats for men",
+        "Shoes, and any leather belt or bag you're carrying",
+        "Nothing, provided your shoulders and knees are covered"
+      ],
+      "answer": 2,
+      "explain": "Shoes come off and many Hindu temples ask you to leave leather items outside entirely. Shoulders and knees stay covered, and you don't point your feet at a shrine.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "A Mauritian colleague invites you to a private dinner at eight. When do you arrive?",
+      "options": [
+        "Ten minutes early, as you would for a meeting",
+        "At eight exactly — punctuality is expected here",
+        "After ten, once the meal will already be served",
+        "Around 20:30 — social events run later than business ones"
+      ],
+      "answer": 3,
+      "explain": "Business punctuality is genuinely expected in Mauritius, but social invitations run on a looser clock and arriving bang on time means catching your host mid-preparation.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You've planned a drive up to Grand Bassin, and it turns out to be Maha Shivaratree. What happens?",
+      "options": [
+        "Nothing changes; the pilgrimage is a small local procession",
+        "The lake closes to visitors for the duration of the festival",
+        "Roads fill with hundreds of thousands of pilgrims walking there on foot",
+        "Only Hindu residents may use the highland roads that week"
+      ],
+      "answer": 2,
+      "explain": "Maha Shivaratree sends vast numbers of pilgrims walking barefoot in white to the crater lake, carrying decorated kanwars. Driving those roads that week is a bad plan; walking is the point.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "The radio announces a Class III cyclone warning. What does that mean for your day?",
+      "options": [
+        "Prepare supplies but carry on as normal",
+        "Coastal areas only are affected; inland is unaffected",
+        "Stay indoors — shops, offices and buses stop",
+        "Head to the airport immediately to beat the closure"
+      ],
+      "answer": 2,
+      "explain": "Class III means the island shuts down and you stay put; Class IV means the cyclone has arrived. The season runs roughly November to April, so keep water, cash and a torch.",
+      "difficulty": 2,
+      "category": "publicLife"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Bonzour",
+      "roman": "Bonzour",
+      "english": "Hello / good morning",
+      "context": "Works with everyone; 'bonswar' from late afternoon onward"
+    },
+    {
+      "native": "Ki manier?",
+      "roman": "Ki manier?",
+      "english": "How's it going?",
+      "context": "Follows the greeting; answer 'korek' — fine, okay, no problem"
+    },
+    {
+      "native": "Mersi",
+      "roman": "Mersi",
+      "english": "Thank you",
+      "context": "'Mersi boukou' when someone has genuinely gone out of their way"
+    },
+    {
+      "native": "Silvouple",
+      "roman": "Silvouple",
+      "english": "Please",
+      "context": "Tack it onto any request, in Creole or French alike"
+    },
+    {
+      "native": "Eskiz mwa",
+      "roman": "Eskiz mwa",
+      "english": "Excuse me / sorry",
+      "context": "Getting past someone; 'mo dezole' for a real apology"
+    },
+    {
+      "native": "Orevwar",
+      "roman": "Orevwar",
+      "english": "Goodbye",
+      "context": "'Bye' and 'salam' are just as common in everyday Creole"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Open in Creole — 'bonzour, ki manier?' works with everyone here",
+    "Shoes off at the door of any Mauritian home, without being asked",
+    "Cover shoulders and knees at Grand Bassin, and leave leather outside",
+    "Cover up before you leave the sand — every beach here is public",
+    "Agree the taxi fare before you get in; meters are not used",
+    "Cyclone season is November to April — Class III means stay put"
+  ],
+  "taboos": [
+    {
+      "title": "Carrying drugs or codeine through the airport",
+      "why": "Drug penalties in Mauritius are severe and searches at the airport are thorough. Some common codeine-based painkillers are controlled here, so travel with the prescription or leave them at home."
+    },
+    {
+      "title": "Bringing beef or pork to the wrong house",
+      "why": "Beef is offensive in a Hindu home and pork and alcohol in a Muslim one, and many families are vegetarian during festival periods. Two minutes of asking avoids an unfixable moment."
+    },
+    {
+      "title": "Asking someone which community they belong to",
+      "why": "Communal identity shapes Mauritian politics and people discuss it warily with outsiders. Guessing aloud from a surname, or repeating a communal joke you heard, lands very badly."
+    },
+    {
+      "title": "Being breezy about Chagos",
+      "why": "The removal of the Chagossians and the long sovereignty dispute with Britain is a national grievance rather than a geopolitical curiosity. Listen rather than offering a verdict."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "The side-to-side head tilt",
+      "meaning": "Inherited from India and used across communities: yes, agreed, fine, go ahead. It is emphatically not a no, and visitors misread it constantly.",
+      "warning": false
+    },
+    {
+      "gesture": "Giving or receiving with the left hand",
+      "meaning": "Handing over money, food or a gift left-handed reads as disrespectful in Hindu and Muslim households especially. Use the right hand, or both.",
+      "warning": true
+    },
+    {
+      "gesture": "Feet pointed at a person, a shrine or food",
+      "meaning": "Soles are unclean, so pointing them at someone, stepping over a person sitting on the floor, or touching anything with a foot is genuinely offensive.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Mauritius had no indigenous population at all — the island was uninhabited when the Dutch landed in 1598, so every Mauritian descends from someone who arrived by ship.",
+    "The country has no army: its defence rests with the police and a Special Mobile Force, which makes it one of the very few states on earth without a standing military.",
+    "The 1847 'Post Office' Mauritius stamps are among the most valuable in the world, and two of them sit in a vault in a small museum in Port Louis.",
+    "Maha Shivaratree sends hundreds of thousands of pilgrims walking barefoot in white to a crater lake in the highlands — one of the largest Hindu gatherings held outside India."
+  ],
+  "tipping": {
+    "summary": "Not obligatory but genuinely appreciated — around 10% where no service charge is on the bill",
+    "restaurant": "10% if there's no service charge already added",
+    "taxi": "Round up after agreeing the fare in advance",
+    "hotel": "Rs 50-100 a bag; more for a driver-guide's full day",
+    "cafeBar": "Leave the small change on the table"
+  },
+  "bestPhrase": "Ki manier? (How's it going?) — the Creole opener that turns a transaction into a conversation"
+}

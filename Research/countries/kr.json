@@ -1,0 +1,688 @@
+{
+  "id": "kr",
+  "tagline": "Age first, nunchi always — and never pour your own",
+  "overview": "Korea runs on age and rank: before anyone can finish a sentence they need to know who is older, because the language itself changes to match. Layered on top is nunchi, the skill of reading a room and adjusting without being told, and ppalli-ppalli, a national impatience that gets your parcel to you the same afternoon. Underneath the formality sits jeong, a sticky warmth that shows up as extra side dishes, refilled glasses and a bag of food pressed into your hands as you leave.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 4,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 5,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "안녕하세요",
+    "roman": "Annyeonghaseyo",
+    "english": "Hello",
+    "note": "Dip your head or bend slightly from the waist as you say it, and if a handshake follows, offer your right hand with your left hand resting on your own forearm."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "A Korean greeting does two jobs at once: it says hello and it works out who is senior to whom. Get that second part right and everything else in the conversation falls into place.",
+      "rules": [
+        {
+          "title": "Bow with your head, then shake with two hands",
+          "body": "The default greeting is a small bow from the neck or upper body, roughly fifteen degrees, often followed by a handshake. Offer your right hand and rest your left hand lightly on your own right forearm — that second hand is the respect. The senior person initiates, so wait half a beat, and skip the hug and the cheek kiss entirely.",
+          "severity": "important",
+          "do": "Bow slightly, then shake with your right hand supported by your left forearm",
+          "dont": "Open with a hug, a back-slap or a bone-crushing handshake"
+        },
+        {
+          "title": "Expect the age question in the first minute",
+          "body": "Korean grammar forces you to pick a politeness level and a form of address before you can finish a sentence, so people need to place you. 몇 살이세요? — how old are you — is logistics, not nosiness. Answer it, ask theirs back, and remember Korea only switched to international age counting in June 2023, so older people may still quote a Korean age a year or two higher.",
+          "severity": "important",
+          "do": "Give your age straight away and ask theirs — it sets how you both speak",
+          "dont": "Bristle at the question or dodge it with 'why do you want to know?'"
+        },
+        {
+          "title": "Surname first, and titles beat first names",
+          "body": "Kim, Lee and Park come first: Park Ji-min is Mr Park. Adults are almost never addressed by given name alone, so use surname plus 씨 (ssi) with peers, or better, their job title — 부장님 (bujang-nim, department head), 선생님 (seonsaeng-nim, teacher and a catch-all respectful term). Reaching for 'Ji-min' on day one lands the way calling your new boss 'mate' would.",
+          "severity": "important",
+          "do": "Use surname plus title — Kim bujang-nim, Lee seonsaeng-nim",
+          "dont": "Use someone's given name on its own unless they explicitly offer it"
+        },
+        {
+          "title": "Two hands for everything you hand over",
+          "body": "Money, a card, a gift, a glass, a document — it crosses with both hands, or with your right hand while your left touches your right forearm. Handing something to someone older with one hand reads as careless in the way slapping change onto a counter does. Watch a Korean cashier for thirty seconds and copy exactly what they do.",
+          "severity": "important",
+          "do": "Pass and receive with both hands, or right hand braced by the left",
+          "dont": "Hand cash or your passport over one-handed while looking at your phone"
+        },
+        {
+          "title": "Oppa, hyeong, unni: the words for older",
+          "body": "Friends rarely use plain names across an age gap. A woman calls an older man 오빠 (oppa) and an older woman 언니 (unni); a man says 형 (hyeong) and 누나 (nuna). At work or in a club the pairing is 선배 (sunbae, senior) and 후배 (hoobae, junior). Nobody expects you to master this, but knowing why a 24-year-old calls a 26-year-old 'older brother' saves a lot of confusion.",
+          "severity": "good-to-know",
+          "do": "Listen for sunbae and hoobae to work out who outranks whom in a group",
+          "dont": "Assume a group calling each other 'brother' and 'sister' are family"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Korean meals are shared, communal and quietly choreographed by seniority. The food arrives all at once, the table is loud, and almost every rule is about looking after the person next to you.",
+      "rules": [
+        {
+          "title": "Wait for the eldest to lift their spoon",
+          "body": "Nobody eats until the most senior person at the table starts, and ideally nobody stands up before they do. At a Korean barbecue the youngest person usually ends up grilling and cutting the meat for everyone, which is a service rather than a punishment. If someone reaches over to cook for you, let them and say thank you.",
+          "severity": "important",
+          "do": "Hold off until the oldest person picks up their spoon or chopsticks",
+          "dont": "Start eating the moment food lands because it's getting cold"
+        },
+        {
+          "title": "Spoon for rice and soup, chopsticks for the rest",
+          "body": "Koreans use a long metal spoon (숟가락) and metal chopsticks (젓가락), one at a time — holding both in the same hand looks clumsy. Unlike Japan or China, the rice bowl stays on the table and you lean in rather than lifting it. Never stand chopsticks upright in rice, which stages the incense of a memorial rite for the dead.",
+          "severity": "important",
+          "do": "Eat rice and soup with the spoon and everything else with chopsticks",
+          "dont": "Lift the rice bowl to your mouth or plant chopsticks upright in it"
+        },
+        {
+          "title": "Never pour your own drink",
+          "body": "Soju, beer and makgeolli get poured for you and by you: watch your neighbour's glass and refill it when it empties, and yours will be looked after in turn. Pour for an elder with both hands on the bottle, and when you drink in front of one, turn your head away and shield the glass with your free hand. Quietly filling your own glass is the fastest way to look friendless.",
+          "severity": "important",
+          "do": "Top up the glass next to you and let someone else fill yours",
+          "dont": "Pour your own soju, or pour for an elder with one lazy hand"
+        },
+        {
+          "title": "Banchan are free, shared and endless",
+          "body": "The little dishes crowding the table — kimchi, pickled radish, seasoned spinach — come with the meal at no charge and get refilled if you ask (더 주세요, deo juseyo). They are communal, as is the bubbling jjigae in the middle, which everyone dips into. Ordering your own private portion of everything reads as strange rather than fastidious.",
+          "severity": "good-to-know",
+          "do": "Ask for a banchan refill instead of rationing the kimchi",
+          "dont": "Scrape a shared stew into your own bowl to keep it to yourself"
+        },
+        {
+          "title": "One person pays, and the rounds keep going",
+          "body": "The bill is settled at the till by whoever invited, or by the eldest, and the friendly scuffle over the card is theatre with a known ending. Your move is to buy the next stage: Koreans move in 차 (cha) — 1차 dinner, 2차 a bar, 3차 노래방 (noraebang, karaoke). Splitting evenly, 더치페이 (deochipei), is normal among younger friends but rare across an age gap.",
+          "severity": "important",
+          "do": "Let the host pay, then insist on covering the next round or the coffee",
+          "dont": "Ask the server to split the bill four ways at a business dinner"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Korean hospitality is generous to the point of being slightly overwhelming, and it runs on reciprocity spread over time rather than settled on the night. Bring something, accept what is pushed at you, and repay it later.",
+      "rules": [
+        {
+          "title": "Shoes off at the step, socks on",
+          "body": "Korean homes have a sunken entryway, the 현관 (hyeongwan), and the raised floor beyond it is the clean zone — shoes come off at the drop, toes pointed back towards the door. The same applies at hanok guesthouses, temples, clinics and barbecue places with floor seating. Since floors are heated and people sit and sleep on them, wear socks you would be happy to display.",
+          "severity": "essential",
+          "do": "Leave shoes in the entryway and step up onto the floor in socks",
+          "dont": "Walk onto the raised floor in shoes, or peel your socks off too"
+        },
+        {
+          "title": "Fruit and cake travel well; four does not",
+          "body": "A boxed set of premium fruit — Korean pears, apples, a melon — from a department store food hall is the classic visiting gift, along with good cake, coffee or spirits. Avoid giving four of anything: 사 (sa) means both 'four' and 'death', which is why lift buttons often show F instead of 4. And never write the recipient's name in red ink.",
+          "severity": "important",
+          "do": "Bring a wrapped fruit box, a cake or a bottle from a decent shop",
+          "dont": "Give a set of four, or sign a card in red ink"
+        },
+        {
+          "title": "Housewarmings want detergent, not wine",
+          "body": "For a 집들이 (jipdeuri), the party thrown when someone moves in, Koreans bring laundry detergent or an enormous pack of toilet roll. The logic is charming: suds stand for the household's fortune bubbling up, and a roll unspooling smoothly stands for life running the same way. Bring both and you will be quoted back to the group chat for years.",
+          "severity": "good-to-know",
+          "do": "Turn up to a jipdeuri with detergent, toilet roll and something to drink",
+          "dont": "Assume a housewarming takes the same gift as a dinner party"
+        },
+        {
+          "title": "Offer twice, refuse once",
+          "body": "A first refusal is often just politeness on both sides: hosts press food and drink, and guests decline once before accepting. If you genuinely don't want more, say 괜찮아요 (gwaenchanayo, 'I'm fine') with a smile and repeat it — the pressing is care, not coercion. Hand your gift over with both hands and don't push them to unwrap it in front of you.",
+          "severity": "good-to-know",
+          "do": "Decline once, accept on the second offer, and mean your third no",
+          "dont": "Take a first 'no thank you' as final when you're the one hosting"
+        },
+        {
+          "title": "You'll leave with more than you brought",
+          "body": "Korean hosts send guests home with leftovers, fruit and whatever you admired out loud, and refusing firmly is close to insulting. The same instinct shows up as 정 (jeong), the sticky affection that makes a shop owner throw in an extra portion for a regular. Accept, then reciprocate on the next visit rather than trying to square the ledger on the spot.",
+          "severity": "good-to-know",
+          "do": "Take the bag of food you're handed and repay it on the next visit",
+          "dont": "Refuse leftovers repeatedly or try to pay your host back in cash"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Korean conversation is high-context: the important information is in the pause, the hesitation and the level of politeness chosen, not in the dictionary meaning of the words. Watching faces will tell you more than listening hard.",
+      "rules": [
+        {
+          "title": "Nunchi: read the room before you speak",
+          "body": "눈치 (nunchi) is the ability to sense the mood and adjust — who is uncomfortable, who wants the meeting to end, whether the joke landed. Being told you have 눈치가 없다, no nunchi, is a genuine criticism here, roughly 'socially oblivious'. Track faces and pauses more than words and you will get most situations right without being told anything.",
+          "severity": "important",
+          "do": "Track the mood and adapt mid-sentence rather than finishing your point",
+          "dont": "Keep pushing a topic while the table has gone quiet and polite"
+        },
+        {
+          "title": "'A little difficult' is a flat no",
+          "body": "Refusing outright makes both sides lose face, so no arrives wrapped: 좀 어려울 것 같아요 ('that might be a bit difficult'), 검토해 보겠습니다 ('we'll review it'), a slow intake of breath, or a sudden change of subject. Pressing for a clearer answer only produces a more elaborate no. Take the hint the first time and offer a different option.",
+          "severity": "important",
+          "do": "Treat 'difficult' or 'we'll review it' as a decline and pivot",
+          "dont": "Push for a yes-or-no answer to pin someone down in the room"
+        },
+        {
+          "title": "Personal questions are how people place you",
+          "body": "Age, marital status, children, which university you went to and sometimes what you earn all come up early. Remarks about your appearance — you look tired, you've lost weight — are offered as attention rather than judgement. Answer lightly, deflect with humour if you'd rather not, and ask something back instead of freezing.",
+          "severity": "good-to-know",
+          "do": "Answer briefly and turn the question around with a smile",
+          "dont": "Announce that the question is inappropriate or too personal"
+        },
+        {
+          "title": "Never correct anyone in front of others",
+          "body": "체면 (chemyeon), public face, is guarded carefully, and a junior contradicted in a meeting or a senior corrected at all will remember it long after you have forgotten. Raise the problem privately afterwards, or frame it as your own confusion: 'I may have misunderstood — could you help me?' Public embarrassment costs far more here than a wrong figure on a slide.",
+          "severity": "important",
+          "do": "Take the correction offline or frame it as your own misunderstanding",
+          "dont": "Point out someone's mistake in front of their team or their boss"
+        },
+        {
+          "title": "네 (ne) means 'I'm listening', not 'I agree'",
+          "body": "Koreans punctuate listening with 네, 예 and 아 네 the way English speakers say 'mhm', so a meeting full of them tells you nothing about the decision. Do the same when you listen — total silence reads as boredom or displeasure. On the phone people answer with 여보세요 (yeoboseyo), which is used for calls and nothing else.",
+          "severity": "good-to-know",
+          "do": "Keep up small nods and 'ne' so people know you're following",
+          "dont": "Read a room full of 'ne' as agreement and start celebrating"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Korea is a visually exacting country where being put together is treated as a basic courtesy rather than vanity. The modesty line also sits somewhere that surprises most visitors.",
+      "rules": [
+        {
+          "title": "Grooming is the baseline, not the effort",
+          "body": "Seoul is one of the most put-together cities on earth: pressed clothes, clean shoes, good skin, hair actually done. Turning up to dinner in gym kit, cargo shorts or flip-flops marks you out instantly. Business dress in finance, law and the big conglomerates is a dark suit, while startups in Pangyo and studios in Seongsu are far more relaxed, so read the office before you pack.",
+          "severity": "good-to-know",
+          "do": "Pack one smart outfit and clean shoes — casual here still means tidy",
+          "dont": "Turn up to a restaurant or an office in sportswear and flip-flops"
+        },
+        {
+          "title": "Short skirts fine, bare shoulders less so",
+          "body": "Korea's modesty line runs the opposite way to what many visitors expect: very short skirts and shorts are completely unremarkable, while low necklines, spaghetti straps and bare shoulders draw looks, particularly outside Seoul and around older people. If you want one packing rule, cover the top half and stop worrying about the bottom half.",
+          "severity": "good-to-know",
+          "do": "Throw a light layer over strappy tops in temples, offices and small towns",
+          "dont": "Assume a low-cut top is as unremarkable here as it is at home"
+        },
+        {
+          "title": "Temples cover up, mountains gear up",
+          "body": "At a Buddhist temple, cover shoulders and knees, take your shoes off before entering a prayer hall, walk clockwise around a pagoda and don't photograph monks mid-ritual. Hiking, meanwhile, has a dress code of its own: Koreans climb Bukhansan in full technical kit, and arriving in jeans and street trainers will earn you concerned advice from total strangers.",
+          "severity": "important",
+          "do": "Cover shoulders and knees at temples; wear real boots on the trails",
+          "dont": "Wander into a prayer hall in shoes or hike a granite peak in sandals"
+        },
+        {
+          "title": "Tattoos still get asked to be covered",
+          "body": "Tattooing was legally a medical procedure for 33 years, performable only by doctors, and the 2025 law licensing tattooists does not take effect until 2027. Socially, large visible tattoos still read as edgy: public pools, some gyms and many jjimjilbang can ask you to cover up or turn you away at the door. A rash guard or long sleeves solves it entirely.",
+          "severity": "important",
+          "do": "Pack a rash guard or sleeves if you have ink and want a bathhouse",
+          "dont": "Assume a full sleeve gets you into a public pool or jjimjilbang"
+        },
+        {
+          "title": "Masks, visors and sun umbrellas are normal",
+          "body": "Wearing a mask because you have a cold, bad skin or no makeup on is entirely ordinary and slightly considerate, and nobody reads anything into it. Sun avoidance is taken just as seriously — wide visors, arm sleeves and parasols in August. Copy it rather than staring, because the Korean summer sun is genuinely fierce and the humidity is worse.",
+          "severity": "good-to-know",
+          "do": "Wear a mask without embarrassment if you're coughing on the subway",
+          "dont": "Comment on how many people are wearing masks or holding parasols"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Korean business is fast, hierarchical and relationship-led, and a surprising amount of it is decided outside the meeting room. Speed of response signals seriousness here more than polish does.",
+      "rules": [
+        {
+          "title": "Take the card with both hands and read it",
+          "body": "The 명함 (myeongham), or business card, is handed over with both hands, text facing the recipient, and received the same way. Read it properly, say the person's title out loud, and leave it on the table in front of you for the length of the meeting. Shoving it into a back pocket, folding it or writing on it in the room all land badly.",
+          "severity": "important",
+          "do": "Receive with both hands, read the title, and lay it on the table",
+          "dont": "Pocket the card unread or scribble your hotel name on the back"
+        },
+        {
+          "title": "Rank decides the seat and the last word",
+          "body": "Seniority orders everything: the seat furthest from the door belongs to the most senior person, juniors pour the drinks and press the lift button, and the person who says least may be the one who decides. Expect the decision to travel up the chain after you leave rather than happening in front of you. Find out who the 사장님 (sajang-nim, boss) is before you pitch anything.",
+          "severity": "important",
+          "do": "Identify the decision-maker's rank first and aim your pitch upward",
+          "dont": "Assume the person doing all the talking is the one who signs"
+        },
+        {
+          "title": "Hoesik: the meeting after the meeting",
+          "body": "회식, the team dinner with its rounds of soju, is where relationships actually get built, and turning down a first invitation costs more than a dull evening would. It moves in stages — dinner, then a bar, then noraebang, where you will be handed a microphone and expected to sing badly and enthusiastically. Since the 52-hour working week arrived the pressure has eased, and 'I don't drink' is now accepted if you say it warmly and still show up.",
+          "severity": "important",
+          "do": "Go, sing, and nurse one drink if you'd rather not drink much",
+          "dont": "Skip the team dinner to catch up on email in your hotel room"
+        },
+        {
+          "title": "Ppalli-ppalli: fast, and endlessly revised",
+          "body": "빨리빨리 ('quickly quickly') is a real national trait — replies arrive at night, deliveries arrive the same day, and a plan agreed on Monday may be rebuilt by Wednesday. Be punctual to the minute for meetings and equally ready to flex when the agenda changes that morning. Slow, formal Western timelines read here as a lack of interest.",
+          "severity": "important",
+          "do": "Reply fast, confirm the day before, and expect the plan to move",
+          "dont": "Take three days to answer and assume the schedule is fixed"
+        },
+        {
+          "title": "KakaoTalk, not email",
+          "body": "Almost everything runs through KakaoTalk, work included — you will be added to a group chat before you are added to a mailing list, and messages arrive well outside office hours. Exchange Kakao IDs the way you would exchange email addresses elsewhere. Email is for contracts and formal records, and an unanswered one usually means it was never the right channel.",
+          "severity": "good-to-know",
+          "do": "Install KakaoTalk before you land and share your ID with counterparts",
+          "dont": "Chase a silent email for a week instead of sending a Kakao message"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Korean public space is dense, orderly and extremely safe, with a set of unwritten subway rules everyone follows and almost nobody explains. Cash, tipping and camera habits all work differently from home.",
+      "rules": [
+        {
+          "title": "The end seats stay empty for a reason",
+          "body": "Every subway car has priority seats — the ones at each end, plus the pink seats for pregnant passengers — and Koreans leave them free even in a crush. Eating on the subway is frowned on, phone calls are kept short and quiet, and floor markings on the platform show you where to queue. Tap in and out with a T-money card, sold at any convenience store.",
+          "severity": "important",
+          "do": "Stand rather than sit in the end or pink seats, however empty they look",
+          "dont": "Eat a snack, take a loud call or block the doors on the subway"
+        },
+        {
+          "title": "Nobody tips, and Korea barely uses cash",
+          "body": "Tipping is not a custom here: money left on a table causes confusion and staff may run after you to return it. Prices are final, a handful of Western-style hotels and restaurants add a service charge, and everything else is settled by card or phone. Bring a card that works abroad plus a little cash for traditional markets and older taxis.",
+          "severity": "important",
+          "do": "Pay the printed price by card and skip the tip entirely",
+          "dont": "Leave notes on the table or press cash on a taxi driver"
+        },
+        {
+          "title": "You'll get bumped, and it isn't personal",
+          "body": "Personal space in Korean crowds is small, and a jostle in a subway car or a market usually comes without an apology from either side — nobody reads it as aggression. In the same breath, friends of the same sex walk arm in arm and colleagues stand closer than you might expect. Absorb the elbow and keep moving.",
+          "severity": "good-to-know",
+          "do": "Shrug off shoves in a crowd the way locals do and keep walking",
+          "dont": "Demand an apology or push back when someone knocks past you"
+        },
+        {
+          "title": "Your camera will click, and it must",
+          "body": "Phones sold in Korea are required to play an audible shutter sound that cannot be switched off, a rule brought in to deter hidden filming, which is a serious criminal offence here. Ask before photographing people, never photograph children you don't know, and put the camera away entirely at military sites and near the DMZ, where restrictions are signposted and enforced.",
+          "severity": "essential",
+          "do": "Ask before shooting people; obey every no-photography sign near the DMZ",
+          "dont": "Try to mute the shutter or point a camera at strangers on the subway"
+        },
+        {
+          "title": "Drinking in the street is legal and normal",
+          "body": "Buying convenience-store beer and drinking it on the Han River grass, in a park or on a bench is entirely legal and thoroughly Korean, and delivery apps will bring fried chicken to a pin dropped on the riverbank. Cities are very safe late at night. The subway stops around midnight, so learn Kakao T for taxis — most drivers now prefer app bookings to a raised arm.",
+          "severity": "good-to-know",
+          "do": "Take beers and chicken to the Han River and book taxis on Kakao T",
+          "dont": "Assume the subway is running at 1am or hail a cab by shouting"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Korea's sensitivities are historical and close at hand: a war that never formally ended, a colonial occupation inside living memory, and some laws that are far stricter than travellers expect.",
+      "rules": [
+        {
+          "title": "North Korea is not a punchline",
+          "body": "The border sits an hour from Seoul, families were split by a war that stopped at an armistice rather than a peace treaty, and every able-bodied man serves eighteen months or more in the military. Ask questions by all means, but drop the missile jokes. The National Security Act still criminalises praising or promoting the North Korean regime — it almost never touches visitors, but it is a real law rather than a curiosity.",
+          "severity": "essential",
+          "do": "Ask about military service or the DMZ with genuine curiosity",
+          "dont": "Joke about Kim Jong Un or wear anything with North Korean symbols"
+        },
+        {
+          "title": "The Japanese occupation is living memory",
+          "body": "Korea was colonised by Japan from 1910 to 1945, the 'comfort women' issue remains unresolved and politically live, and the Dokdo islets are claimed by both countries. Calling the water between them the Sea of Japan rather than the East Sea will get you corrected, sometimes sharply. Listen rather than arbitrate, and never open with 'aren't Korea and Japan basically the same?'",
+          "severity": "essential",
+          "do": "Say East Sea, and let Koreans lead any conversation about Japan",
+          "dont": "Treat Korean and Japanese culture as interchangeable in front of anyone"
+        },
+        {
+          "title": "Drug laws follow you home",
+          "body": "Korea has near-zero tolerance: cannabis is illegal with no medical or recreational carve-out, and prosecutors have charged Korean citizens for smoking it legally in other countries. For a foreigner, a drug conviction means prison and then deportation, and testing of arriving passengers has been used at the airport. There is no version of this that ends well.",
+          "severity": "essential",
+          "do": "Leave everything at home, including what is legal where you live",
+          "dont": "Carry an edible or a vape cartridge that is legal in your own country"
+        },
+        {
+          "title": "LGBTQ+ travellers: legal, but keep it low-key",
+          "body": "Same-sex activity is legal and Seoul has a visible scene around Itaewon and Jongno, plus a large Queer Culture Festival that also draws organised protest. But there is no same-sex marriage, no national anti-discrimination law, and Article 92-6 of the Military Criminal Act still criminalises same-sex acts between soldiers. Public affection from anyone, gay or straight, stays restrained outside young Seoul.",
+          "severity": "essential",
+          "do": "Expect a warm scene in Seoul and more caution in smaller cities",
+          "dont": "Assume legal protections match those in Western Europe or Taiwan"
+        },
+        {
+          "title": "Religion is plural, and often loud",
+          "body": "Korea is roughly half non-religious, with large Protestant, Buddhist and Catholic populations sharing the same street — neon crosses above a temple gate is an ordinary skyline here. Street evangelists are common in central Seoul, and a firm, friendly 괜찮아요 ends the conversation. Confucian ancestral rites, 차례 (charye), at Seollal and Chuseok still shape family life, which is why the entire country is on the road during those holidays.",
+          "severity": "good-to-know",
+          "do": "Say a friendly gwaenchanayo to street evangelists and walk on",
+          "dont": "Book domestic travel across Seollal or Chuseok without planning ahead"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "A Korean colleague offers you her business card with both hands. What do you do?",
+      "options": [
+        "Take it with one hand and slide it into your back pocket",
+        "Take it, then write your hotel name on the back for her",
+        "Take it with both hands, read it properly, and set it on the table",
+        "Nod, hand over your own card first, and glance at hers later"
+      ],
+      "answer": 2,
+      "explain": "The card stands in for the person: both hands, a proper read of the title, and it stays visible on the table for the whole meeting.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "Ten seconds after meeting you, a Korean man asks how old you are. Why?",
+      "options": [
+        "Korean speech levels and forms of address depend on relative age",
+        "He is checking whether you are old enough to drink soju with him",
+        "It is a meaningless icebreaker, much like asking about the weather",
+        "He suspects you are older than him and wants to make a point of it"
+      ],
+      "answer": 0,
+      "explain": "He literally cannot choose the right verb endings or the right word for 'you' until he knows. Answer it, and ask his straight back.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "You sit down to Korean barbecue with your manager and his director. When do you start eating?",
+      "options": [
+        "As soon as the first pieces of meat are cooked through",
+        "When the youngest person at the table lifts their chopsticks",
+        "Whenever the server tells the table the meat is ready to eat",
+        "After the most senior person picks up their spoon or chopsticks"
+      ],
+      "answer": 3,
+      "explain": "Seniority sets the rhythm of a Korean table: the eldest starts, and ideally the eldest is also the first to stand up at the end.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "Your soju glass is empty and the friend beside you is deep in conversation. What do you do?",
+      "options": [
+        "Fill your own glass quietly so as not to interrupt anyone",
+        "Leave it empty, keep his topped up, and wait — someone will notice",
+        "Ask the server to bring you a separate bottle for yourself",
+        "Tap the glass on the table so the group knows you need a refill"
+      ],
+      "answer": 1,
+      "explain": "Pouring is mutual: you look after your neighbour's glass and someone looks after yours. Filling your own is the move that gives you away.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "A Korean friend invites you to jipdeuri, the party for her new flat. What do you take?",
+      "options": [
+        "A bouquet of white flowers and a decent bottle of red wine",
+        "A boxed set of four matching mugs for the new kitchen",
+        "Laundry detergent and a large pack of toilet roll",
+        "Nothing — the host provides everything at a housewarming"
+      ],
+      "answer": 2,
+      "explain": "Detergent suds stand for fortune bubbling up, and a roll unspooling stands for life running smoothly. Sets of four are avoided because 'sa' also means death.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You arrive at a Korean home and see shoes lined up in the sunken entryway. What now?",
+      "options": [
+        "Keep your shoes on unless your host specifically asks you to remove them",
+        "Take your shoes off in the entryway before stepping up onto the floor",
+        "Take your shoes off and carry them through to the living room with you",
+        "Slip your heels out but keep the shoes loosely on your feet indoors"
+      ],
+      "answer": 1,
+      "explain": "The step up is the boundary between outside and the clean, heated floor people sit and sleep on. Shoes stop at the drop, and good socks are appreciated.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You propose a deadline and your Korean counterpart says it 'might be a little difficult'. What has he told you?",
+      "options": [
+        "He needs more information before he can give you a proper answer",
+        "He wants you to improve the price before he will commit to it",
+        "He is asking you to take the request to his manager instead",
+        "No — that is a refusal, delivered in the politest available wrapper"
+      ],
+      "answer": 3,
+      "explain": "A flat refusal costs both sides face, so no arrives as hesitation. 'Difficult', 'we'll review it' and a slow breath through the teeth all mean the same thing.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "In a meeting, a junior Korean colleague states a figure that is plainly wrong. What do you do?",
+      "options": [
+        "Say nothing now and raise it with him quietly afterwards",
+        "Correct the number immediately so the room is not misled",
+        "Ask his manager to step in and correct the figure for you",
+        "Correct him, but wrap it in a joke to take the sting out"
+      ],
+      "answer": 0,
+      "explain": "Public correction costs chemyeon, social face, and is remembered long after the number is forgotten. Fix it privately, or frame it as your own confusion.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "It is August and you are visiting a Buddhist temple in Gyeongju. What do you wear?",
+      "options": [
+        "A vest top and short shorts — it is a tourist site in high summer",
+        "A T-shirt covering your shoulders, longer trousers or skirt, easy shoes",
+        "Full formal dress, since temples are treated as ceremonial spaces",
+        "Anything you like, provided you keep your head covered inside"
+      ],
+      "answer": 1,
+      "explain": "Shoulders and knees stay covered, and you take your shoes off before entering a prayer hall — slip-ons save you a great deal of hopping about.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You have a large forearm tattoo and want to spend the evening in a jjimjilbang. What should you expect?",
+      "options": [
+        "No reaction at all — tattoos are entirely mainstream in Korea now",
+        "A surcharge at the front desk for guests with visible tattoos",
+        "Some venues will ask you to cover it, and a few will refuse entry",
+        "A requirement to use private bathing rooms rather than the pools"
+      ],
+      "answer": 2,
+      "explain": "Tattooing was legally a medical procedure for 33 years, and pools, gyms and bathhouses still often ask for ink to be covered. Pack a rash guard.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your Korean hosts invite you to hoesik after a day of meetings, but you don't drink. What do you do?",
+      "options": [
+        "Decline the dinner politely — it is optional after-hours socialising",
+        "Go along, but slip away quietly before the first round of toasts",
+        "Accept every glass poured and discreetly tip it into a plant pot",
+        "Go, take the glass with two hands, and explain warmly that you don't drink"
+      ],
+      "answer": 3,
+      "explain": "Showing up matters far more than drinking. Take the poured glass with both hands, touch it to your lips and say so cheerfully — nobody will push after that.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "The whole client team nodded through your proposal and said 'ne' a great deal. What does that mean?",
+      "options": [
+        "The deal is effectively agreed and you can start drafting a contract",
+        "Very little — the decision sits with the senior person, who barely spoke",
+        "They disagreed with everything but were too polite to say so out loud",
+        "They want you to lower the price before they will commit to anything"
+      ],
+      "answer": 1,
+      "explain": "'Ne' means 'I'm following you', not 'I agree', and the decision travels up the hierarchy after you leave the room. Work out who actually signs.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "The Seoul subway is packed, yet the seats at the end of the carriage sit empty. Why?",
+      "options": [
+        "They are out of service and taped off for maintenance work",
+        "They require an extra fare, rather like a first-class carriage",
+        "They are priority seats and stay empty out of respect, however crowded",
+        "They are reserved for transit staff during the rush hour only"
+      ],
+      "answer": 2,
+      "explain": "The end seats and the pink seats belong to elderly, pregnant and disabled passengers. Koreans stand rather than take them, and so should you.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You have had a great meal in Seoul and want to leave a 15 per cent tip. What happens?",
+      "options": [
+        "Nothing good — tipping isn't done, and staff may chase you to return it",
+        "The server is delighted; tipping is quickly becoming standard in Seoul",
+        "It is expected in Seoul and Busan but nowhere else in the country",
+        "You have to add it through the card machine rather than leave cash"
+      ],
+      "answer": 0,
+      "explain": "Korea simply doesn't tip. The menu price is the price, and cash left behind is treated as something you accidentally forgot.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "At a bar in Seoul, someone asks what you make of North Korea. How do you handle it?",
+      "options": [
+        "Give a detailed verdict on the regime — Koreans enjoy a robust debate",
+        "Make a light joke about missiles to keep the mood in the room easy",
+        "Answer carefully and ask more than you tell — this is family history here",
+        "Refuse to engage at all and steer the conversation firmly to K-pop"
+      ],
+      "answer": 2,
+      "explain": "Families were split by a war that never formally ended, and every man has served in the military. Curiosity is welcome; punchlines are not.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "You want to put your chopsticks down mid-meal. Which of these is the mistake?",
+      "options": [
+        "Laying them across the rim of your bowl for a moment",
+        "Standing them upright in the bowl of rice in front of you",
+        "Setting them on the table beside your spoon, tips together",
+        "Resting them on the little ceramic chopstick rest provided"
+      ],
+      "answer": 1,
+      "explain": "Upright chopsticks in rice recreate the incense burned at a memorial rite for the dead — it is the one chopstick error Koreans genuinely react to.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "안녕하세요",
+      "roman": "Annyeonghaseyo",
+      "english": "Hello",
+      "context": "Works morning to night with anyone — pair it with a small bow"
+    },
+    {
+      "native": "감사합니다",
+      "roman": "Gamsahamnida",
+      "english": "Thank you (polite)",
+      "context": "The safe formal thank you; gomawoyo is for friends your age"
+    },
+    {
+      "native": "저기요",
+      "roman": "Jeogiyo",
+      "english": "Excuse me / over here",
+      "context": "How you call a waiter or stop a stranger — never wave or click"
+    },
+    {
+      "native": "이거 주세요",
+      "roman": "Igeo juseyo",
+      "english": "This one, please",
+      "context": "Point at the menu or the display case and you are done"
+    },
+    {
+      "native": "죄송합니다",
+      "roman": "Joesonghamnida",
+      "english": "I'm sorry (formal)",
+      "context": "For real apologies; mianhaeyo covers bumping into someone"
+    },
+    {
+      "native": "안녕히 계세요",
+      "roman": "Annyeonghi gyeseyo",
+      "english": "Goodbye (said by the one leaving)",
+      "context": "Say it as you go; the one staying says annyeonghi gaseyo"
+    },
+    {
+      "native": "잘 먹겠습니다",
+      "roman": "Jal meokgetseumnida",
+      "english": "I'll eat well (said before a meal)",
+      "context": "Say it before you start, especially when someone is treating you"
+    },
+    {
+      "native": "얼마예요?",
+      "roman": "Eolmayeyo?",
+      "english": "How much is it?",
+      "context": "For markets and street food; vendors will use a calculator too"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Buy a T-money card at any convenience store — buses, subway, even taxis",
+    "Two hands for anything you give or receive, especially with elders",
+    "Wear socks you'd be happy to show — shoes come off more than you think",
+    "Never pour your own drink; watch your neighbour's glass instead",
+    "Learn jeogiyo — it's how you call a waiter without waving",
+    "Don't tip; staff may genuinely chase you down to return the money",
+    "Your phone's shutter will click loudly here and you can't mute it",
+    "Download Naver Map or KakaoMap — Google Maps is hobbled in Korea"
+  ],
+  "taboos": [
+    {
+      "title": "Chopsticks standing upright in rice",
+      "why": "It recreates the incense bowl at a memorial rite for the dead, so it lands at a dinner table roughly the way a coffin joke would."
+    },
+    {
+      "title": "Writing a living person's name in red",
+      "why": "Red ink is reserved for the names of the deceased. Signing a card or a form in red reads as wishing someone dead, even accidentally."
+    },
+    {
+      "title": "Pouring your own soju",
+      "why": "Drinking is a mutual act here. Filling your own glass, or an elder's with one hand, signals that you either don't care or were never taught."
+    },
+    {
+      "title": "Praising the North Korean regime",
+      "why": "The National Security Act criminalises promoting or sympathising with the North. Even as a joke it will stop a conversation dead."
+    },
+    {
+      "title": "Blowing your nose at the table",
+      "why": "It is treated as genuinely disgusting mid-meal, spicy food or not. Excuse yourself and deal with it in the bathroom."
+    },
+    {
+      "title": "Sitting in the pink priority seat",
+      "why": "Pink seats are for pregnant passengers and the end seats for elderly and disabled riders. Taking one earns you a very public telling-off."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Beckoning palm-down with your fingers scooping",
+      "meaning": "The correct way to call someone over in Korea, even though it looks like shooing to Western eyes",
+      "warning": false
+    },
+    {
+      "gesture": "Curling one finger upwards at a person",
+      "meaning": "Reads as summoning an animal and can genuinely start an argument — never use it here",
+      "warning": true
+    },
+    {
+      "gesture": "Passing something with both hands, or left hand on your right forearm",
+      "meaning": "The physical form of respect, used for money, cards, gifts and drinks with anyone older",
+      "warning": false
+    },
+    {
+      "gesture": "Forearms crossed overhead in a big X",
+      "meaning": "'No', 'wrong' or 'not allowed'; arms raised in a full circle above the head means yes or correct",
+      "warning": false
+    },
+    {
+      "gesture": "Pointing at someone with your index finger",
+      "meaning": "Brusque and faintly confrontational — gesture with an open palm instead",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Every phone sold in Korea is required to make an audible shutter click when it takes a photo, and there is no setting anywhere to turn it off.",
+    "In June 2023 Korea legally scrapped its traditional age-counting system, and roughly fifty million people became a year or two younger overnight.",
+    "About one in five Koreans is a Kim, and Kim, Lee and Park between them account for close to half the population.",
+    "Order fried chicken to a picnic blanket on the Han River and the delivery rider will find you by the pin you dropped on the map.",
+    "Jjimjilbang bathhouses run around the clock, and families in matching cotton pyjamas nap on the heated floor, eat boiled eggs and stay the night for the price of a cinema ticket.",
+    "Korean baseball crowds have a choreographed chant and song for every individual batter, and you are expected to arrive with fried chicken and beer to get through nine innings of it."
+  ],
+  "tipping": {
+    "summary": "Nobody tips in Korea — the price on the menu is the price you pay, full stop",
+    "restaurant": "None. Pay at the till on the way out, not at the table.",
+    "taxi": "None. Round up only if the driver hauled your bags.",
+    "hotel": "None expected; luxury hotels add a service charge.",
+    "cafeBar": "None. Tip jars don't exist; tap your card and go."
+  },
+  "bestPhrase": "감사합니다 (Gamsahamnida) — 'thank you', delivered with a small bow, opens every door in Korea"
+}

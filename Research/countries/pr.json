@@ -1,0 +1,464 @@
+{
+  "id": "pr",
+  "tagline": "Not a foreign country, not a state — proudly Boricua",
+  "overview": "Puerto Rico is a United States territory whose people have been US citizens since 1917, and it is also, unmistakably, its own place: Spanish-speaking, Caribbean, Taíno and African and Spanish all at once, and fiercely attached to the word boricua. Daily life runs warmer and louder than on the mainland — you greet the whole room, you touch people while you talk, and nothing that involves food starts on time. Lead in Spanish, treat the island as somewhere with its own history rather than a beach annex of Florida, and you'll be welcomed with real generosity.",
+  "cultureProfile": {
+    "formality": 2,
+    "punctuality": 2,
+    "directness": 3,
+    "personalSpace": 2,
+    "hierarchy": 2,
+    "expressiveness": 5
+  },
+  "greeting": {
+    "native": "Buenos días",
+    "roman": "Buenos dias",
+    "english": "Good morning / hello",
+    "note": "One kiss on the right cheek between women and between men and women; men shake hands, or go straight to a one-armed hug if there's any history."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Puerto Ricans greet the room, not the doorway, and warmth is the default setting with strangers. The one greeting that will genuinely surprise you involves asking for a blessing.",
+      "rules": [
+        {
+          "title": "Greet the whole room out loud",
+          "body": "Say buenos días walking into a colmado, a waiting room, an elevator or a small restaurant, and buenas tardes after noon — it's addressed to everyone present, not to a particular person. Leaving silently is the same mistake in reverse; say hasta luego on your way out. Puerto Ricans read the silence as coldness, not as minding your own business.",
+          "severity": "important",
+          "do": "Announce buenos días to the room entering any small shop, lift or waiting area",
+          "dont": "Slip in, take what you need and leave without a word to anyone"
+        },
+        {
+          "title": "Ask elders for la bendición",
+          "body": "Instead of hola, younger Puerto Ricans greet parents, grandparents, aunts and older neighbours with 'bendición' — asking for a blessing — and get 'Dios te bendiga' back. If you're greeting a friend's mother or an older person who has taken you in, using it is a small act of respect that lands enormously well. Titi and tío get extended to anyone of that generation who's close to the family.",
+          "severity": "good-to-know",
+          "do": "Say 'Bendición' to a friend's mother or grandmother and accept the blessing back",
+          "dont": "Use bendición with someone your own age — it's specifically for elders"
+        },
+        {
+          "title": "Mi amor from a stranger isn't flirting",
+          "body": "Cashiers, bus drivers and people in queues will call you mi amor, nena, corazón, pai or mai without a second thought, and it's ordinary friendliness rather than an advance. Physical contact while talking — a hand on the arm, standing close — is normal and doesn't signal anything either. Backing away from it is the thing that reads as unfriendly.",
+          "severity": "good-to-know",
+          "do": "Take the endearments and the arm touch as warmth and carry on the conversation",
+          "dont": "Step back or stiffen when someone stands close — it lands as rejection"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Puerto Rican food is African, Taíno and Spanish braided together, built on sofrito, plantain and pork. Eating well here means going where the locals go and giving it the whole afternoon.",
+      "rules": [
+        {
+          "title": "Mofongo is the vessel, not the side",
+          "body": "Mofongo is green plantain mashed with garlic and pork crackling, and mofongo relleno arrives as a dome filled with shrimp, chicken or churrasco — order it as your main, not as a side, and expect it to defeat you. Trifongo adds sweet plantain and yuca. Don't call it mashed potato in front of the cook, and don't expect it to be light.",
+          "severity": "good-to-know",
+          "do": "Order mofongo relleno de camarones as a main and share it if you've eaten recently",
+          "dont": "Order mofongo alongside rice and a main course — you'll be beaten by the plate"
+        },
+        {
+          "title": "Lechonera Sunday is an afternoon",
+          "body": "On Sundays, families drive up to the lechoneras along the mountain road at Guavate, near Cayey, where whole pigs turn on spits and you order roast pork by the pound at a counter with rice, guineítos and morcilla. There's music, no reservations, and no rush — this is a five-hour outing, not a lunch stop. Eat the crackling with your hands; everyone does.",
+          "severity": "good-to-know",
+          "do": "Go up to Guavate on a Sunday, order by the pound, and block out the afternoon",
+          "dont": "Turn up at a lechonera at 8pm on a Tuesday expecting the full experience"
+        },
+        {
+          "title": "Coffee is small, strong and constant",
+          "body": "Puerto Rico grows very good coffee in the central mountains around Yauco and Adjuntas, and locals drink it in small strong servings — a pocillo, or a cortadito with a splash of hot milk. Café con leche is a morning drink; ordering one after dinner marks you out. Say buen provecho to people already eating as you pass their table.",
+          "severity": "good-to-know",
+          "do": "Order a cortadito in the afternoon and say buen provecho passing an occupied table",
+          "dont": "Order a large café con leche after an evening meal and expect it to look normal"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Being invited home is the real Puerto Rico, and the hosting instinct is strong — you will be fed whether or not you said you were hungry. Christmas, in particular, has a house-visiting tradition unlike anywhere else.",
+      "rules": [
+        {
+          "title": "Never arrive empty-handed",
+          "body": "Bring something consumable and shareable: a bottle of local rum, pastries from a panadería, a bag of ice, or beer for the cooler. Flowers are fine for an older host but food and drink are more useful at the kind of gathering you'll actually be invited to. Offering to help in the kitchen will be refused, and you should offer anyway.",
+          "severity": "important",
+          "do": "Bring rum, beer or a box of quesitos from the local panadería",
+          "dont": "Show up with nothing because they said 'no traigas nada' — they didn't mean it"
+        },
+        {
+          "title": "Hora puertorriqueña is a real thing",
+          "body": "A house party called for seven means arriving between eight and nine, and turning up at seven means catching your host in the shower. The exception is anything with a booking or a formal start — restaurant reservations, weddings, business meetings, flights — where you're expected on time. Once you're there, leaving early is the harder part; goodbyes take a while and often restart at the door.",
+          "severity": "important",
+          "do": "Add an hour to a house party, and none at all to a restaurant reservation",
+          "dont": "Arrive punctually at a private home and expect the party to have started"
+        },
+        {
+          "title": "The parranda arrives at eleven at night",
+          "body": "Between late November and mid-January, friends turn up unannounced at your door with güiros, cuatros and tambourines, sing until you open, then come in and eat everything you have — this is the parranda, or asalto, and it's a compliment, not an intrusion. The convention is that you feed them, then join the group as it moves to the next house. Keep coquito and snacks in the fridge through December for exactly this reason.",
+          "severity": "good-to-know",
+          "do": "Feed the parranda, then grab your coat and join them on to the next house",
+          "dont": "Treat a midnight parranda as a nuisance and send everyone home — that's the insult"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Conversation here is loud, fast, overlapping and physical, and none of that means an argument is happening. The language question is the one thing worth getting right on day one.",
+      "rules": [
+        {
+          "title": "Lead in Spanish, even badly",
+          "body": "Spanish is the language of daily life for the overwhelming majority of the island; English is widely understood in San Juan and the tourist corridor and much less so in the mountains and small towns. Opening in Spanish, however clumsily, signals that you know where you are — opening in English and waiting for people to switch does the opposite. Nobody will mind your grammar; they will mind the assumption.",
+          "severity": "important",
+          "do": "Open every interaction in Spanish and let the other person offer English",
+          "dont": "Start in English and add 'do you speak English?' as if it were a given"
+        },
+        {
+          "title": "Ahorita means later, not now",
+          "body": "In Puerto Rican Spanish, ahorita means in a while or later on, while ahora means now — the reverse of what it means in Mexico, which trips up plenty of Spanish speakers. 'Ahorita voy' is a soft, friendly maybe. If you need something to happen at a specific time, name the time rather than relying on the adverb.",
+          "severity": "good-to-know",
+          "do": "Say 'a las tres' rather than 'ahorita' when you need something to actually happen",
+          "dont": "Hear ahorita and start waiting — you'll be there a while"
+        },
+        {
+          "title": "Loud and overlapping isn't fighting",
+          "body": "Puerto Ricans talk over each other, get louder as they get more interested, and gesture with their hands and their whole bodies; a table that sounds like a row is usually a table enjoying itself. Jumping in is participation, not interruption, and waiting politely for a gap can leave you silent all evening. Sarcasm and teasing — jodiendo — are affection, and taking it well is how you get included.",
+          "severity": "good-to-know",
+          "do": "Jump into the conversation and take the teasing as a sign you've been accepted",
+          "dont": "Wait for a polite pause, or read the volume as anger and try to calm things down"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Puerto Ricans are visibly well put together — hair, nails, sneakers, ironing — and grooming counts more than expense. The heat is not an excuse anyone accepts.",
+      "rules": [
+        {
+          "title": "Swimwear stays at the beach",
+          "body": "Walking through Old San Juan, into a shop or into a restaurant in a bikini or bare-chested is genuinely frowned on and some places will turn you away. Keep a cover-up, a shirt and flip-flops in your bag and put them on the moment you leave the sand. Topless and nude sunbathing aren't customary on Puerto Rican beaches either.",
+          "severity": "important",
+          "do": "Throw a shirt and shorts over your swimwear before leaving the beach or pool",
+          "dont": "Wander into a café or shop shirtless or in a bikini — you may be asked to leave"
+        },
+        {
+          "title": "Arreglado is the standard",
+          "body": "Puerto Ricans put real effort into appearance even for casual outings — fresh sneakers, done nails, ironed clothes, jewellery — and turning up looking crumpled is noticed. For a restaurant, a night out in Santurce or a family occasion, aim a level smarter than you would at home. The heat and humidity are handled with lightweight fabrics, not with lower standards.",
+          "severity": "good-to-know",
+          "do": "Dress a notch smarter than you think for dinner, and keep your shoes clean",
+          "dont": "Show up to a night out in beach clothes and hiking sandals"
+        },
+        {
+          "title": "Churches, offices and guayaberas",
+          "body": "Cover shoulders and knees for churches — including the cathedral in Old San Juan — and take hats off inside. In business, San Juan's law and finance world still wears suits, but the guayabera, the pleated linen shirt worn untucked, is legitimate formal dress for men at weddings and government events. Beach resorts are the only place where anything goes.",
+          "severity": "good-to-know",
+          "do": "Wear a guayabera to a formal event; cover shoulders and knees for any church",
+          "dont": "Assume Caribbean heat means shorts are acceptable in a church or a courthouse"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Puerto Rico operates under US federal law and US business paperwork, with a Caribbean relationship culture layered on top. Both halves are real, and ignoring either one will slow you down.",
+      "rules": [
+        {
+          "title": "Relationships come before the agenda",
+          "body": "Meetings open with family, food, hurricanes and where you're from, and skipping that to get straight to slide one reads as cold and slightly rude. Confianza — earned personal trust — moves things faster than a well-drafted proposal, and a warm introduction from someone already known is worth more than a cold email. Expect the first meeting to be about deciding whether they like you.",
+          "severity": "important",
+          "do": "Spend the first ten minutes on personal ground before touching the agenda",
+          "dont": "Open with 'let's dive in, I know everyone's busy' — you'll read as transactional"
+        },
+        {
+          "title": "US rules, Caribbean rhythm",
+          "body": "Federal law applies here — the same tax forms, employment law, contracts and regulators as the mainland — so paperwork is American in shape while timing is not. Meetings drift, decisions take another conversation, and follow-up happens on WhatsApp far more than email. Government and permitting processes are slow enough that locals build the delay into every plan.",
+          "severity": "good-to-know",
+          "do": "Swap WhatsApp numbers at the first meeting and build slack into every deadline",
+          "dont": "Assume a signed schedule moves at mainland pace, or chase only by email"
+        },
+        {
+          "title": "Use the title in writing",
+          "body": "Professional titles carry weight in correspondence: Lcdo. or Lcda. for lawyers, Ing. for engineers, Dr. or Dra. for doctors and academics, followed by the surname. Puerto Ricans commonly use two surnames — father's then mother's — and the first one is the one you address them by. In person, first names come quickly; in writing, start formally.",
+          "severity": "good-to-know",
+          "do": "Open emails with Lcdo., Ing. or Dr. plus the first surname",
+          "dont": "Address someone by their second surname, or use a first name in a first email"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "You will need a car, you will pay US-style tips, and you should know which drinks are legal where. Outside San Juan, almost nothing runs on public transport.",
+      "rules": [
+        {
+          "title": "Rent a car and read the units",
+          "body": "Beyond San Juan's Tren Urbano and a patchy bus network, there's effectively no public transport, and público shared vans are slow and route-bound — a rental car is the practical answer. The units are the island's great oddity: speed limits are posted in miles per hour, distances on road signs in kilometres, and petrol is sold by the litre. Traffic is assertive, and locals flash headlights to warn you about police ahead.",
+          "severity": "important",
+          "do": "Rent a car, and note the speed limit is mph while the exit distance is km",
+          "dont": "Plan a week outside San Juan around buses — you'll spend the week waiting"
+        },
+        {
+          "title": "Tip American, and check the tax",
+          "body": "Tipping is US-style: 18 to 20 percent at restaurants, a dollar or two per drink at a bar, a couple of dollars a bag for porters. The IVU sales tax of roughly 11.5 percent is added at the register rather than shown on the menu, so the printed price is never the final price. Larger groups often find an automatic gratuity already on the bill — read before you add.",
+          "severity": "important",
+          "do": "Leave 18-20% and check the bill for an automatic gratuity before adding more",
+          "dont": "Tip the loose change and assume the listed menu price is what you'll pay"
+        },
+        {
+          "title": "Open containers are illegal",
+          "body": "The drinking age is 18, alcohol is sold late and widely, and drinking in the street, in a parked car or on many public beaches is nonetheless against the law and is enforced — including on drivers and passengers with open containers. Beach and municipal alcohol rules vary town by town, so look for the posted signs rather than assuming. Cannabis is legal only through Puerto Rico's medical programme; recreational use remains illegal, and the airport is federal ground.",
+          "severity": "essential",
+          "do": "Drink inside licensed premises, and check the posted rules before drinking on a beach",
+          "dont": "Carry an open beer along the street or in a car — that's a straightforward offence"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Puerto Rico's political status, its citizenship and its recent disasters are all live subjects, discussed constantly among Puerto Ricans and best approached by a visitor with questions rather than opinions.",
+      "rules": [
+        {
+          "title": "Status is a live wire",
+          "body": "Whether Puerto Rico should become a state, become independent, or keep its current territorial arrangement is the organising question of island politics, and it splits families. Puerto Ricans on the island are US citizens who cannot vote for president while resident here and have a non-voting delegate in Congress — facts worth knowing before you speak. Ask people what they think; don't tell them what you think.",
+          "severity": "important",
+          "do": "Ask open questions about status and listen — everyone has a considered position",
+          "dont": "Announce which option you'd pick, or call the island a colony as a conversational opener"
+        },
+        {
+          "title": "Nobody here needs a passport",
+          "body": "Puerto Ricans have been US citizens since 1917; the currency is the dollar, the postal service is the USPS, and mainland visitors need no passport to fly in. Asking about visas, exchange rates or 'when you moved to America' is the classic well-meaning insult, and locals hear it constantly. Note also that 'los Estados Unidos' is how people here refer to the mainland — that usage is theirs to make, not yours.",
+          "severity": "important",
+          "do": "Come knowing it's the dollar, the USPS and no passport needed from the mainland",
+          "dont": "Ask a Puerto Rican when they became a US citizen or what currency they use"
+        },
+        {
+          "title": "María is recent, not history",
+          "body": "Hurricane María in September 2017 killed thousands, left parts of the island without power for close to a year and drove a wave of migration, and the failures of the response remain a raw political subject. Almost everyone you meet has a personal account of it and many will tell you if asked with care. Treating blue tarps, ruins or blackouts as picturesque, or as a photo opportunity, goes down very badly.",
+          "severity": "essential",
+          "do": "Ask about it respectfully if the subject comes up — people generally want it heard",
+          "dont": "Photograph damaged homes or joke about blackouts; both are still daily realities"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You're introduced to your Puerto Rican friend's 70-year-old mother. What do you say?",
+      "options": [
+        "Bendición",
+        "Buenas, doña",
+        "Mucho gusto, señora",
+        "Hola, mi amor"
+      ],
+      "answer": 0,
+      "explain": "Asking an elder for a blessing is the standard greeting from anyone younger, and you'll get 'Dios te bendiga' back. It's a small thing that means a lot.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "A Puerto Rican colleague invites you to a house party 'at seven'. When should you knock?",
+      "options": [
+        "Six forty-five, to help set up",
+        "Seven, exactly as invited",
+        "Between eight and nine",
+        "Not before eleven"
+      ],
+      "answer": 2,
+      "explain": "Hora puertorriqueña adds an hour or so to any private gathering. The same latitude does not apply to restaurant bookings, weddings or business meetings.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You come off the beach in Condado and want lunch at a café across the road. What do you do first?",
+      "options": [
+        "Nothing — beachfront cafés expect swimwear",
+        "Rinse off at the shower and go in barefoot",
+        "Ask the waiter whether swimwear is acceptable today",
+        "Put a shirt and shorts on over your swimsuit"
+      ],
+      "answer": 3,
+      "explain": "Swimwear indoors is genuinely frowned on and some places will turn you away. A cover-up in the beach bag solves it permanently.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You ask a contractor in San Juan when he'll come by. He says 'ahorita voy'. What does that mean?",
+      "options": [
+        "He's on his way right now",
+        "Later, some time — it's a soft maybe",
+        "He needs you to confirm the address first",
+        "He's turning the job down politely"
+      ],
+      "answer": 1,
+      "explain": "In Puerto Rican Spanish ahorita means in a while, the opposite of its Mexican sense. If you need a real time, name one.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You want the classic Sunday food experience on the island. Where do you go?",
+      "options": [
+        "A hotel brunch buffet in Isla Verde",
+        "The kioscos at Piñones for fried snacks at midnight",
+        "Up to the lechoneras at Guavate for spit-roast pork",
+        "A fine-dining tasting menu in Santurce"
+      ],
+      "answer": 2,
+      "explain": "The Guavate lechoneras are a Sunday institution — pork by the pound, live music, no reservations, and the whole afternoon gone.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "Your restaurant bill in Old San Juan is $60 before tax. Roughly what should you expect to pay?",
+      "options": [
+        "About $60 — service and tax are already included",
+        "About $67, since only sales tax is added",
+        "About $78, once IVU tax and an 18-20% tip are added",
+        "About $90, since a 30% service charge is standard"
+      ],
+      "answer": 2,
+      "explain": "IVU sales tax of roughly 11.5 percent is added at the register and tipping follows US norms. Check for an automatic gratuity on group bills before adding your own.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "Someone asks you at dinner what should happen with Puerto Rico's political status. Best move?",
+      "options": [
+        "Say statehood is obviously the sensible outcome",
+        "Say it's a colony and leave it there",
+        "Change the subject immediately — it's taboo",
+        "Ask what they think and let them explain"
+      ],
+      "answer": 3,
+      "explain": "Status is discussed constantly and passionately here; it's not off-limits. What grates is a visitor arriving with the answer instead of the question.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "Driving from San Juan to Ponce, you see a sign reading '65' and another reading 'Ponce 40'. What's going on?",
+      "options": [
+        "Both are kilometres — the island is fully metric",
+        "The limit is 65 mph and Ponce is 40 km away",
+        "Both are miles, as on the US mainland",
+        "The limit is 65 km/h and Ponce is 40 miles away"
+      ],
+      "answer": 1,
+      "explain": "Puerto Rico posts speed limits in miles per hour but distances in kilometres, and sells petrol by the litre — a leftover of two administrations' worth of standards.",
+      "difficulty": 3,
+      "category": "publicLife"
+    },
+    {
+      "q": "It's mid-December and friends bang on your door at 11pm with instruments. What's expected of you?",
+      "options": [
+        "Ask them to come back at a more reasonable hour",
+        "Open up, feed them, then join them to the next house",
+        "Join in singing at the door but keep the house closed",
+        "Give them a small cash gift, as with carol singers"
+      ],
+      "answer": 1,
+      "explain": "That's a parranda, and being chosen is a compliment. The convention is food, drink, and then adding yourself to the group heading to the next front door.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You're emailing a Puerto Rican lawyer named María Rivera Colón for the first time. How do you open?",
+      "options": [
+        "Dear Ms Colón",
+        "Hi María",
+        "Estimada Lcda. Rivera",
+        "Dear Mrs Rivera Colón"
+      ],
+      "answer": 2,
+      "explain": "Rivera is the paternal surname and the one you use; Colón is her mother's. Professional titles like Lcda. carry real weight in written correspondence.",
+      "difficulty": 3,
+      "category": "businessWork"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Buenos días",
+      "roman": "Buenos dias",
+      "english": "Good morning / hello",
+      "context": "Say it to the whole room entering a shop, lift or waiting area"
+    },
+    {
+      "native": "Bendición",
+      "roman": "Bendicion",
+      "english": "Blessing (greeting to an elder)",
+      "context": "For anyone your parents' age or older — you'll get Dios te bendiga back"
+    },
+    {
+      "native": "Gracias",
+      "roman": "Gracias",
+      "english": "Thank you",
+      "context": "Everywhere; 'mil gracias' when someone has really gone out of their way"
+    },
+    {
+      "native": "Por favor",
+      "roman": "Por favor",
+      "english": "Please",
+      "context": "Ordering, asking directions, or getting anyone's attention"
+    },
+    {
+      "native": "Disculpe",
+      "roman": "Disculpe",
+      "english": "Excuse me / sorry",
+      "context": "Squeezing past people, or opening a question to a stranger"
+    },
+    {
+      "native": "Nos vemos",
+      "roman": "Nos vemos",
+      "english": "See you later (goodbye)",
+      "context": "Leaving anywhere friendly; 'hasta luego' works just as well"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Open in Spanish, always — let the other person offer English",
+    "Say bendición to anyone your parents' age or older",
+    "Add an hour to a house party; add nothing to a restaurant booking",
+    "Cover up the second you leave the sand — swimwear indoors is a no",
+    "Tip 18-20%, and remember IVU tax is added at the register",
+    "Rent a car: limits are in mph, distances in km, fuel in litres"
+  ],
+  "taboos": [
+    {
+      "title": "Wandering into La Perla with a camera",
+      "why": "The seaside neighbourhood below Old San Juan's walls became a tourist target after a music video, but it is a residential community with its own norms about who comes in and what gets filmed. Go with someone local or not at all."
+    },
+    {
+      "title": "Asking when Puerto Ricans became American",
+      "why": "Citizenship dates to 1917 and the question lands as a suggestion that people here are recent arrivals in their own home. The passport, currency and postal questions belong in the same bin."
+    },
+    {
+      "title": "Cannabis outside the medical system",
+      "why": "Puerto Rico has legal medical cannabis but no recreational market, and the island's airports and ports are federal jurisdiction where federal drug law applies in full. Buying on the street is a straightforward criminal risk."
+    },
+    {
+      "title": "Straying off marked ground on Vieques",
+      "why": "The US Navy used much of the island as a bombing range until 2003 and unexploded ordnance remains in closed areas. The health and clean-up legacy is also a serious local grievance, not a curiosity."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Scrunching your nose",
+      "meaning": "The classic Puerto Rican 'huh?' — I didn't hear you, or I don't understand. It replaces the question entirely, and you'll see it constantly.",
+      "warning": false
+    },
+    {
+      "gesture": "Pointing with pursed lips or a chin lift",
+      "meaning": "Over there, or that person. Lips and chin do the pointing here; hands stay where they are.",
+      "warning": false
+    },
+    {
+      "gesture": "Beckoning with the palm facing down",
+      "meaning": "The normal 'come here'. The palm-up crooked finger is how you'd call an animal and reads as contemptuous.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Puerto Rico posts speed limits in miles per hour, distances on road signs in kilometres, and sells petrol by the litre — all on the same drive.",
+    "The Christmas season starts around Thanksgiving and runs through Three Kings Day, las Octavitas and the San Sebastián street festival in late January — plausibly the longest anywhere.",
+    "The coquí, a tree frog barely the size of a thumbnail, is named for the two notes the males sing all night, and 'de aquí como el coquí' is how you say someone is truly Puerto Rican.",
+    "The piña colada is the official national drink, and a San Juan hotel bar has claimed its invention since 1954 — a claim the island defends with some vigour."
+  ],
+  "tipping": {
+    "summary": "US rules apply: 18-20 percent at restaurants, and check whether gratuity is already added",
+    "restaurant": "18-20%; groups often have gratuity added already",
+    "taxi": "10-15%, plus $1-2 a bag on airport fixed fares",
+    "hotel": "$1-2 a bag; $3-5 a night for housekeeping",
+    "cafeBar": "$1-2 a drink at the bar; coins in the counter jar"
+  },
+  "bestPhrase": "Bendición (Blessing — how you greet anyone older than you, and it never misses)"
+}

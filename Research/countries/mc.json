@@ -1,0 +1,464 @@
+{
+  "id": "mc",
+  "tagline": "Say bonjour, wear a shirt, don't call it Monte-Carlo",
+  "overview": "Monaco is two square kilometres of vertical, ferociously well-kept city-state, run by the Grimaldi family since 1297 and culturally French with a Ligurian accent underneath. Only about a quarter of residents hold Monégasque citizenship, most of the workforce commutes in from France and Italy every morning, and the wealth everyone associates with the place is usually the quietest thing in the room. Manners here are French — bonjour before anything else, vous by default — and the fastest way to mark yourself as an outsider is loudness, whether in volume or in clothing.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 4,
+    "directness": 3,
+    "personalSpace": 3,
+    "hierarchy": 4,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "Bonjour",
+    "roman": "Bonjour",
+    "english": "Hello / Good day",
+    "note": "A brief firm handshake on first meeting; socially it's two cheek kisses, your right cheek to theirs first, as along the rest of this coast."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "French is the official language and French manners set the rules, which means the greeting is not optional politeness — it is the entry ticket to the conversation. Monégasque, a Ligurian dialect, is the national language and still taught in schools, but you'll meet it mostly on street signs in the old town.",
+      "rules": [
+        {
+          "title": "Bonjour is the price of entry",
+          "body": "You say 'Bonjour, Madame' or 'Bonjour, Monsieur' as you cross the threshold of any shop, pharmacy, bakery, lift or waiting room — before you ask for anything, before you look at the shelves. Walking in and launching straight into a question, in any language, is the single most common visitor offence in the whole French-speaking world. On the way out you say 'Au revoir, bonne journée'.",
+          "severity": "important",
+          "do": "Say 'Bonjour, Madame/Monsieur' before your first request, every time",
+          "dont": "Don't open with your question, however polite the question is"
+        },
+        {
+          "title": "Two kisses socially, a handshake at work",
+          "body": "First meetings and all business are a handshake with brief eye contact. Socially — once you've been introduced by a mutual friend, or the second time you meet — it becomes la bise, two light cheek kisses starting with your right cheek against theirs, which is the Nice count rather than the three or four you'll find elsewhere in France. Men shake hands with men unless they're family or close friends.",
+          "severity": "good-to-know",
+          "do": "Shake hands at work; go with two cheek kisses socially, right cheek first",
+          "dont": "Don't lean in for kisses at a first business meeting"
+        },
+        {
+          "title": "Vous, and titles that are actually real",
+          "body": "Use vous with everyone until you are invited to do otherwise, and attach Madame or Monsieur to almost every sentence. Monaco is also one of the few places where the titles are not decorative: you may genuinely be introduced to a prince, a count or an ambassador. The Sovereign Prince is His Serene Highness — Son Altesse Sérénissime — and is addressed as Monseigneur.",
+          "severity": "good-to-know",
+          "do": "Stick to vous and Madame/Monsieur until someone offers otherwise",
+          "dont": "Don't use first names or tu because the conversation warmed up"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Monaco eats on French time and to French table rules, at prices that range from Michelin-starred to a market stall selling the national snack. Both ends of that range are worth doing.",
+      "rules": [
+        {
+          "title": "Lunch at 12:30, dinner from 19:30",
+          "body": "Kitchens serve lunch from around midday to 14:00, then close entirely and reopen at 19:00 or 19:30. Turning up hungry at 18:00 gets you either a closed door or the one place that will serve anyone anything. Book properly for anywhere good, and book months ahead for Grand Prix week, when the whole country is spoken for.",
+          "severity": "important",
+          "do": "Eat lunch around 12:30 and dinner from 19:30, and reserve ahead",
+          "dont": "Don't expect a real dinner service before seven in the evening"
+        },
+        {
+          "title": "Hands on the table, bread on the cloth",
+          "body": "French table conventions apply: keep your wrists or hands visible on the table rather than in your lap, tear bread and rest it directly on the tablecloth beside your plate rather than on a side plate, and keep the knife in your right hand throughout instead of switching. Salad leaves get folded with the fork, not cut. And the bill never comes unasked — you catch an eye and say 'l'addition, s'il vous plaît'.",
+          "severity": "good-to-know",
+          "do": "Rest your hands on the table and put your bread on the cloth",
+          "dont": "Don't sit with a hand in your lap or wait for the bill to appear"
+        },
+        {
+          "title": "Eat where the residents eat",
+          "body": "The covered market at La Condamine is where people who actually work in Monaco have lunch, and it's a fraction of Monte-Carlo prices. Order barbagiuan — a fried pastry stuffed with chard and ricotta, and about as close to a national dish as the country has — plus socca, or stocafi if you find it. Ordering it by name gets you a genuinely warm reaction.",
+          "severity": "good-to-know",
+          "do": "Have lunch at the Condamine market and order barbagiuan by name",
+          "dont": "Don't assume every meal here has to cost three figures"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Private hospitality in Monaco is exactly that — private. Being invited into someone's apartment is a real step, and the etiquette around it is French and precise.",
+      "rules": [
+        {
+          "title": "Never wine, never chrysanthemums",
+          "body": "Bringing wine to a French-speaking host implies their own cellar wasn't up to it, so bring patisserie from a named house, fine chocolates, or flowers in an odd number. Chrysanthemums are strictly for graves, and red roses are romantic rather than friendly. If your host is a collector or has said to bring something, that's the exception — otherwise, cake and flowers.",
+          "severity": "important",
+          "do": "Arrive with good chocolates, patisserie or an odd number of flowers",
+          "dont": "Don't bring wine, chrysanthemums or red roses to a dinner"
+        },
+        {
+          "title": "Arrive fifteen minutes late",
+          "body": "The quart d'heure de politesse is a real thing: a dinner invitation for eight means arriving between 20:10 and 20:20. Ringing the bell at 20:00 sharp catches your host still in the kitchen or still changing, and arriving early is worse than arriving late. This is the exact inverse of the punctuality expected of you at work the next morning.",
+          "severity": "good-to-know",
+          "do": "Turn up ten to twenty minutes after the time you were given",
+          "dont": "Don't ring the bell early or exactly on the hour for dinner"
+        },
+        {
+          "title": "Discretion is the house rule",
+          "body": "Residents' privacy is close to sacred here, and it's a large part of what people are actually paying for. Don't ask what somebody does, what a flat cost, or how long they've been resident; don't repeat what you heard at dinner; and don't photograph other guests or post where you are and with whom. A guest who is discreet gets invited back.",
+          "severity": "important",
+          "do": "Keep what you hear at a Monaco dinner table at that table",
+          "dont": "Don't post photos or locations that identify other guests"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "The register here is understated, formal and a little dry. Volume, name-dropping and enthusiastic self-description all read as insecurity rather than success.",
+      "rules": [
+        {
+          "title": "Understatement beats display",
+          "body": "The wealthiest people in Monaco are usually the plainest-dressed ones at the table, and conversation runs on sport, food, boats, travel and where you've just come from. Talking numbers, dropping names or announcing what you paid for something marks you instantly as a visitor rather than a resident. Speak at half the volume you would at home, especially on a terrace.",
+          "severity": "important",
+          "do": "Keep your voice down and let other people say what they do",
+          "dont": "Don't discuss what things cost or who you know at the table"
+        },
+        {
+          "title": "Don't call it a tax haven",
+          "body": "The label irritates Monégasques and residents alike, and you'll get a brisk explanation of transparency agreements in return. It also isn't the whole picture: French citizens resident here still pay French income tax under a 1963 convention, and the great majority of people working in Monaco are ordinary earners who commute in from Beausoleil, Menton or Ventimiglia and go home again at seven.",
+          "severity": "important",
+          "do": "Ask people about living here rather than about what they save",
+          "dont": "Don't make tax-haven jokes or assume everyone here is rich"
+        },
+        {
+          "title": "Open in French, finish in English",
+          "body": "French is official and the default in shops, offices and administration, with Italian and English very widely spoken and Russian common in some circles. Nobody expects fluency, but opening in French and then asking 'parlez-vous anglais?' is the difference between being welcomed and being merely served. English-only from the first word is tolerated, not appreciated.",
+          "severity": "good-to-know",
+          "do": "Start in French and ask politely whether they'd rather use English",
+          "dont": "Don't assume English from the first word in a shop or a bank"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Monaco is well-dressed rather than flashy, and it is one of the few places in Europe where what you wear in the street is regulated by law as well as by taste.",
+      "rules": [
+        {
+          "title": "Cover up the second you leave the sand",
+          "body": "Walking around Monaco bare-chested, barefoot or in swimwear is prohibited and can get you fined — this is an actual ordinance, not a hotel policy, and the police are numerous. Put a shirt and shorts on at the edge of Larvotto beach before you head into town for coffee. Topless sunbathing on the beach itself is unremarkable; wandering off it in a bikini is not.",
+          "severity": "essential",
+          "do": "Dress properly before you step off the beach or out of the pool area",
+          "dont": "Don't walk through town shirtless, barefoot or in swimwear"
+        },
+        {
+          "title": "The Casino checks your passport and shoes",
+          "body": "The Casino de Monte-Carlo is over-18s only and you'll need photo ID — a passport is safest — plus an entry fee for the gaming rooms. Shorts, flip-flops, sportswear and beachwear are refused at the door, and the private salons expect a jacket in the evening. Photography is not allowed inside the gaming rooms, so take your picture of the façade outside with everyone else.",
+          "severity": "important",
+          "do": "Bring your passport and wear proper shoes and trousers or a dress",
+          "dont": "Don't turn up in shorts or trainers, or photograph inside the rooms"
+        },
+        {
+          "title": "Smart, not loud",
+          "body": "The look is good tailoring, linen, understated jewellery and excellent shoes — head-to-toe logos read as trying too hard rather than as arriving. For churches, including the Cathedral, cover shoulders and knees. For the Yacht Show, the Grand Prix paddock or a hotel bar in the evening, a jacket is never the wrong call.",
+          "severity": "good-to-know",
+          "do": "Pack a jacket and good shoes; understated wins every time here",
+          "dont": "Don't wear head-to-toe logos and expect it to read as wealth"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Monaco's business community is tiny, discreet and reputational — a few thousand people who all know each other. Administration runs in French and to the French calendar.",
+      "rules": [
+        {
+          "title": "Be on time, and expect to be checked out",
+          "body": "Arrive at the stated hour or a couple of minutes before; the quarter-hour of grace that applies to dinner does not apply to work. Word travels fast in a country of 38,000, and a reputation for being late, pushy or indiscreet will reach the next meeting before you do. Confirm appointments the day before, and allow for the border traffic if you're coming in from Nice.",
+          "severity": "important",
+          "do": "Arrive on the hour and confirm every appointment the day before",
+          "dont": "Don't be late and assume nobody will mention it — they will"
+        },
+        {
+          "title": "French paperwork, French August",
+          "body": "Contracts, administration and most official correspondence are in French, and legal or banking matters move at their own pace. Monaco keeps French working rhythms too: a proper lunch break, a very quiet August, and Grand Prix week in late May when almost nobody schedules anything serious. Plan around all three rather than fighting them.",
+          "severity": "important",
+          "do": "Get documents drafted in French and avoid August and Grand Prix week",
+          "dont": "Don't expect fast turnaround in August or the week of the race"
+        },
+        {
+          "title": "Hierarchy is real, hard selling isn't",
+          "body": "Decisions sit with the person at the top and are made away from the meeting, so identify who actually signs and be patient with everyone else. Use Monsieur or Madame plus surname in email until invited otherwise, keep follow-ups spaced and polite, and never chase. A pushy sequence of reminders kills a deal here more efficiently than a bad price does.",
+          "severity": "good-to-know",
+          "do": "Follow up once, politely, and let the relationship do the work",
+          "dont": "Don't chase with repeated calls or emails — it reads as desperate"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "The whole country is walkable in under an hour but stacked in layers, and it is possibly the most closely watched two square kilometres on earth. One weekend in May, none of the normal rules apply.",
+      "rules": [
+        {
+          "title": "The country is vertical — use the lifts",
+          "body": "A network of free public lifts, escalators and pedestrian tunnels connects the port, the Rock, Monte-Carlo and Fontvieille, and locals use them constantly instead of climbing. The bus lines cover everything else for a couple of euros, and the solar-powered Bateau Bus crosses the port for the price of a bus ticket. Taxis are expensive and often slower than the lift.",
+          "severity": "good-to-know",
+          "do": "Look for the public lifts and escalators before you attempt a hill",
+          "dont": "Don't take a taxi for a journey a free lift would cover"
+        },
+        {
+          "title": "You are on camera, everywhere",
+          "body": "Monaco has one of the densest police and CCTV presences anywhere, which is exactly why you can leave a bag on a café chair. The flip side is that loitering, shouting at 2am or littering will get you spoken to, politely and quickly. Drones are banned, and photographing people, their cars or their yachts without asking will bring someone over.",
+          "severity": "important",
+          "do": "Assume you're filmed, keep the noise down late, and leave drones home",
+          "dont": "Don't photograph residents, private boats or their number plates"
+        },
+        {
+          "title": "Grand Prix week changes everything",
+          "body": "For the last weekend of May the country turns into a circuit: grandstands go up weeks in advance, roads and the tunnel close, hotels impose multi-night minimums at several times the usual rate, and restaurants are booked out months ahead. Plenty of residents simply leave. If you're not there for the race, go a different week; if you are, book everything absurdly early.",
+          "severity": "good-to-know",
+          "do": "Check the race calendar before booking anything in late May",
+          "dont": "Don't arrive expecting a quiet, affordable weekend during the race"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Catholicism is the state religion and the Princely family is treated with real, unironic affection. The laws of a very small country are enforced with unusual thoroughness.",
+      "rules": [
+        {
+          "title": "The Cathedral is a grave, not a set",
+          "body": "Saint Nicholas Cathedral holds the tombs of the Grimaldi princes, including Rainier III and Grace Kelly, and people come to pay respects rather than to sightsee. Cover shoulders and knees, keep your voice down, don't photograph during Mass, and don't pose for pictures at the tombs. Sunday morning Mass is sung and open to visitors who behave like congregants.",
+          "severity": "important",
+          "do": "Dress modestly, stay quiet, and put the camera away during services",
+          "dont": "Don't pose for photographs at Grace Kelly's tomb"
+        },
+        {
+          "title": "The Grimaldis aren't gossip",
+          "body": "The Princely family is genuinely respected here, not treated as a tabloid franchise, and Monégasques will not enjoy your recap of whatever the magazines are running this month. Jokes about Grace Kelly's death land very badly indeed. National Day on 19 November and the feast of Sainte Dévote on 27 January are real national occasions, worth showing up for rather than talking over.",
+          "severity": "important",
+          "do": "Treat the Princely family the way locals do — with respect",
+          "dont": "Don't repeat tabloid stories or joke about Grace Kelly's death"
+        },
+        {
+          "title": "Small country, strict laws",
+          "body": "Drug possession, cannabis included, is illegal and prosecuted, and public drunkenness, night noise and littering all attract fines. Monaco is a separate jurisdiction from France, so being on holiday there does not mean French rules apply. Same-sex relationships are legal and since 2020 couples can register a contrat de vie commune, though there is no same-sex marriage.",
+          "severity": "essential",
+          "do": "Treat Monaco as its own jurisdiction with its own police and courts",
+          "dont": "Don't carry cannabis in from France — it's prosecuted here"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a bakery in La Condamine. What comes out of your mouth first?",
+      "options": [
+        "Your order, in English — everyone here speaks it",
+        "Bonjour, Madame — before anything else at all",
+        "A smile and a point at what you want",
+        "Excusez-moi, to get the assistant's attention"
+      ],
+      "answer": 1,
+      "explain": "The greeting comes before the request, always. Walking in and starting with your question is the classic visitor offence across the French-speaking world.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You sit down hoping for dinner in Monte-Carlo at half past six. What happens?",
+      "options": [
+        "Most kitchens haven't opened; dinner service starts around 19:30",
+        "You get the full menu — kitchens here run right through the day",
+        "You pay a supplement for eating outside normal service hours",
+        "You're sent to the beach clubs, which serve earlier in summer"
+      ],
+      "answer": 0,
+      "explain": "Kitchens close after lunch and reopen at 19:00 or 19:30. Anywhere serving a full dinner at six is aiming squarely at people who don't know that.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You've been invited to dinner at a Monégasque family's apartment. What do you bring?",
+      "options": [
+        "A very good bottle of wine from your own country",
+        "Chrysanthemums, which are a French classic",
+        "Nothing — the invitation itself is the gift",
+        "Patisserie or fine chocolates, or an odd number of flowers"
+      ],
+      "answer": 3,
+      "explain": "Wine implies the host's cellar wasn't good enough, and chrysanthemums are strictly funeral flowers in France. Cake, chocolates or odd-numbered stems are safe.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Over dinner you joke that Monaco is basically just a tax haven. How does that land?",
+      "options": [
+        "Fine — locals make that joke constantly themselves",
+        "Nobody minds, since no resident pays any income tax anyway",
+        "Flat; residents are genuinely touchy about the label",
+        "Badly, because saying it in public is actually illegal"
+      ],
+      "answer": 2,
+      "explain": "It irritates people and it isn't accurate: French citizens resident here still pay French tax, and most of the workforce commutes in on ordinary wages.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You've just left Larvotto beach and fancy a coffee in town. What do you do first?",
+      "options": [
+        "Put a shirt and shorts on over your swimwear",
+        "Walk as you are — this is a beach resort, after all",
+        "Wrap a towel round your waist, which counts as covered",
+        "Take the bus, where beachwear is specifically permitted"
+      ],
+      "answer": 0,
+      "explain": "Going bare-chested, barefoot or in swimwear away from the beach is prohibited in Monaco and can be fined. Dress at the edge of the sand, not at the café.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You fancy an evening in the gaming rooms at the Casino de Monte-Carlo. What do you take?",
+      "options": [
+        "Cash only — cards aren't accepted in the gaming rooms",
+        "A jacket and tie; nothing else is checked at the door",
+        "A letter of introduction from your hotel",
+        "Your passport, and clothes that aren't shorts or trainers"
+      ],
+      "answer": 3,
+      "explain": "It's over-18s only with photo ID and an entry fee for the gaming rooms, and the door turns away shorts, sportswear and flip-flops. No photos inside, either.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your Monaco business meeting is set for 09:00. When do you walk in?",
+      "options": [
+        "At 09:00, or a minute or two before",
+        "09:15 — the polite quarter of an hour, as at dinner",
+        "Whenever the traffic in from Nice allows",
+        "08:30, to demonstrate real enthusiasm"
+      ],
+      "answer": 0,
+      "explain": "The quart d'heure de politesse applies to dinner invitations, not to work. In a business community this small, lateness gets mentioned.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You're at the port and want to reach the Casino terrace without climbing. What's the local move?",
+      "options": [
+        "Take a taxi — there's genuinely no other way up",
+        "Walk the ramps; there are no shortcuts here",
+        "Use the free public lifts and escalators",
+        "Hire one of the electric scooters by the quay"
+      ],
+      "answer": 2,
+      "explain": "A network of free public lifts, escalators and tunnels links the levels, and residents use them constantly. Taxis are pricier and often slower.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You're planning a quiet, reasonably priced few days in Monaco over the last weekend of May. Good plan?",
+      "options": [
+        "Yes — the season hasn't properly started that early",
+        "Yes, as long as you keep away from Casino square",
+        "No — that's Grand Prix weekend and the place is sealed and full",
+        "No, because most restaurants close for a spring break then"
+      ],
+      "answer": 2,
+      "explain": "Roads shut, grandstands go up weeks ahead, hotels impose minimum stays at multiples of the usual rate, and plenty of residents leave town entirely.",
+      "difficulty": 3,
+      "category": "publicLife"
+    },
+    {
+      "q": "You're visiting Saint Nicholas Cathedral, where Rainier III and Grace Kelly are buried. What's correct?",
+      "options": [
+        "Photograph the tombs freely — it's why most visitors come",
+        "Cover shoulders and knees, stay quiet, no photos during Mass",
+        "Leave flowers on the tombs, as visitors are expected to",
+        "Book a guided tour; you can't go in independently"
+      ],
+      "answer": 1,
+      "explain": "It's a working cathedral and a family burial place, not an attraction. Dress modestly, keep your voice down, and don't pose for pictures at the tombs.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Bonjour",
+      "roman": "Bonjour",
+      "english": "Hello / Good day",
+      "context": "Say it entering any shop, lift or waiting room, before anything else"
+    },
+    {
+      "native": "Merci beaucoup",
+      "roman": "Merci beaucoup",
+      "english": "Thank you very much",
+      "context": "Merci alone is fine; add beaucoup when someone's gone out of their way"
+    },
+    {
+      "native": "S'il vous plaît",
+      "roman": "S'il vous plait",
+      "english": "Please",
+      "context": "Goes on the end of every request: 'Un café, s'il vous plaît'"
+    },
+    {
+      "native": "Excusez-moi",
+      "roman": "Excusez-moi",
+      "english": "Excuse me",
+      "context": "To get attention, ask directions, or interrupt someone politely"
+    },
+    {
+      "native": "Pardon",
+      "roman": "Pardon",
+      "english": "Sorry / coming through",
+      "context": "For bumping into someone or squeezing past on a narrow stair"
+    },
+    {
+      "native": "Au revoir, bonne journée",
+      "roman": "Au revoir, bonne journee",
+      "english": "Goodbye, have a good day",
+      "context": "The expected exit line from any shop — leaving in silence is rude"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Say 'Bonjour, Madame/Monsieur' before you say anything else in a shop",
+    "Put a shirt on before you leave the beach — swimwear in town is fined",
+    "Carry your passport if you want past the Casino door",
+    "Ask for 'l'addition' — the bill never arrives on its own",
+    "It's Monaco; Monte-Carlo is only one quarter of it",
+    "Use the free public lifts instead of climbing the hill"
+  ],
+  "taboos": [
+    {
+      "title": "Calling the whole country Monte-Carlo",
+      "why": "Monte-Carlo is one of four traditional quarters, alongside Monaco-Ville, La Condamine and Fontvieille. Using it for the country marks you as someone who has only seen the postcard."
+    },
+    {
+      "title": "Walking through town in swimwear",
+      "why": "Going bare-chested, barefoot or in swimwear away from the beach is prohibited and fined. With this many police in two square kilometres, it does actually get enforced."
+    },
+    {
+      "title": "Asking what someone does or what they paid",
+      "why": "Questions about money, tax status or property prices end conversations here. Discretion is the local social contract, and a large part of what residents came for."
+    },
+    {
+      "title": "Photographing residents, cars or yachts",
+      "why": "Privacy is essentially the product Monaco sells. Point a camera at people dining, or at a boat's owner in the port, and someone from security will be with you shortly."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "La bise — two cheek kisses",
+      "meaning": "The standard social greeting, right cheek first; friends only, never a first meeting at work",
+      "warning": false
+    },
+    {
+      "gesture": "Thumb and forefinger in a circle",
+      "meaning": "Reads as zero or worthless in French, not as approval — use a thumbs up instead",
+      "warning": true
+    },
+    {
+      "gesture": "Shrug with pursed lips and raised brows",
+      "meaning": "'Bof' — indifference, or 'nothing I can do about that'; you will see it constantly",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "The Monégasque coat of arms shows two monks brandishing swords — in 1297 François Grimaldi took the Rock by turning up disguised as a Franciscan.",
+    "Monégasque citizens are barred by law from gambling in the Casino de Monte-Carlo; they can work there, but they cannot play.",
+    "Roughly a fifth of the country has been reclaimed from the sea, and it is still growing — the newest district was built out over the water.",
+    "Monaco has no airport of its own, but a helicopter from Nice takes about seven minutes and puts you down in Fontvieille."
+  ],
+  "tipping": {
+    "summary": "Service is included by law — round up, and add 5-10% only when you're genuinely pleased",
+    "restaurant": "Service compris; leave 5-10% in cash if it was good",
+    "taxi": "Round up to the next euro or two",
+    "hotel": "€2-5 a bag; €5-10 a night for housekeeping",
+    "cafeBar": "Leave the coins from your espresso on the saucer"
+  },
+  "bestPhrase": "Bonjour, Madame / Bonjour, Monsieur (Hello, madam / sir) — say it as you cross any threshold, or you have already been rude"
+}

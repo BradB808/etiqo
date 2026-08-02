@@ -1,0 +1,464 @@
+{
+  "id": "mn",
+  "tagline": "Step over the threshold, take it with your right hand",
+  "overview": "Mongolia is three and a half million people spread across a country the size of western Europe, where roughly half the population now lives in Ulaanbaatar and the rest still moves animals across the steppe. The etiquette that matters most is the etiquette of the ger: how you come in, which hand you use, what you accept and where you put your feet. Mongolians are calm, understated and formidably hospitable, and they will forgive almost any mistake made by someone who is visibly trying.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 2,
+    "directness": 3,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 2
+  },
+  "greeting": {
+    "native": "Сайн байна уу?",
+    "roman": "Sain baina uu?",
+    "english": "Hello / Are you well?",
+    "note": "A light handshake, or with elders the zolgokh greeting — you hold your arms out palms up and take their forearms from beneath, supporting them."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Mongolian is written in Cyrillic and the everyday greeting is a question rather than a statement. The physical side of greeting is where the real information sits: which hand, whose arms go on top, who speaks first.",
+      "rules": [
+        {
+          "title": "Sain baina uu, and answer it back",
+          "body": "'Сайн байна уу?' (sain baina uu) means 'are you well?', and the reply is 'sain, sain baina uu?' straight back — you both ask, nobody really answers. In the countryside the follow-up questions are about your journey, the weather for the animals and whether your livestock are fattening, which you can answer honestly on behalf of your rental jeep.",
+          "severity": "good-to-know",
+          "do": "Return the greeting with 'sain, sain baina uu?' before anything else",
+          "dont": "Don't launch into your question before the greeting has gone both ways"
+        },
+        {
+          "title": "It's the given name, plus guai",
+          "body": "Mongolians don't use inherited surnames day to day. A name written 'B. Batbold' means the father's name reduced to an initial, followed by the person's own name — so you call him Batbold, and Batbold-guai if you want to be respectful. Calling someone 'Mr B' or hunting for a family name that isn't there is the standard visitor mistake.",
+          "severity": "important",
+          "do": "Use the given name, adding -guai for anyone older or senior",
+          "dont": "Don't treat the initial as a surname or address people by it"
+        },
+        {
+          "title": "Right hand for everything",
+          "body": "Give and receive everything — a bowl, a snuff bottle, money, a business card, a gift — with your right hand, with your left hand lightly touching your right forearm or elbow, or with both hands together. Handing something over with the left alone reads as contempt, because the left is the hand for unclean work. Watch what people do with their arms and copy it exactly.",
+          "severity": "essential",
+          "do": "Offer and accept with the right hand, left hand supporting your elbow",
+          "dont": "Don't pass anything to a Mongolian with your left hand alone"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Hospitality in a ger is automatic and non-negotiable: you sit, and food and drink appear. Your job is to accept, not to eat everything.",
+      "rules": [
+        {
+          "title": "Take the bowl and take a sip",
+          "body": "Suutei tsai — salty milk tea — is handed to every visitor within a minute of sitting down, and in summer you may get airag, fermented mare's milk, instead. Take the bowl with your right hand, drink at least once, then set it down; nobody counts what's left. Waving it away untouched refuses the household rather than the drink. With airag, three sips is the polite minimum.",
+          "severity": "essential",
+          "do": "Accept the bowl, sip at least once, and put it down in front of you",
+          "dont": "Don't refuse the tea or airag outright, however unfamiliar it tastes"
+        },
+        {
+          "title": "Flick the vodka before you drink it",
+          "body": "When vodka comes round, dip the ring finger of your right hand into the cup and flick three times — to the sky, the wind and the earth — before you drink. If you don't drink, still take the cup with your right hand and touch it to your lips before passing it back; the cup circulates and returns to the host. Refusing to take it at all is what causes offence, not refusing to swallow.",
+          "severity": "important",
+          "do": "Flick three drops, touch the cup to your lips, return it right-handed",
+          "dont": "Don't wave the cup away without taking it in your hand first"
+        },
+        {
+          "title": "Meat and dairy, with few exits",
+          "body": "The countryside diet is mutton, beef, horse and dairy — buuz and khuushuur dumplings, dried curd, boiled mutton with the fat left on — and vegetarianism barely registers outside Ulaanbaatar, which has good vegan cafés. If there's something you genuinely cannot eat, say so to your guide before you arrive, not once an animal has been killed for you. Eat with your right hand or the knife you're handed.",
+          "severity": "good-to-know",
+          "do": "Flag any dietary limits to your guide days before you reach a family",
+          "dont": "Don't announce at the table that you don't eat what's been prepared"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "A ger is a set of rules as much as a home, and almost all of them are about the door, the centre and the north wall. Learn four or five of them and you will be a good guest anywhere in the country.",
+      "rules": [
+        {
+          "title": "Shout for the dog, don't knock",
+          "body": "You never knock at a ger. You stop at a distance and call 'Нохой хор!' — nokhoi khor, 'hold the dog' — and wait for someone to come out. Herding dogs are working animals trained to see off wolves and strangers, and they are not pets. Once you're waved in, the door faces south and you go straight in without waiting for a second invitation.",
+          "severity": "essential",
+          "do": "Call 'Nokhoi khor!' from a distance and wait to be waved in",
+          "dont": "Don't approach a ger quietly or try to make friends with the dogs"
+        },
+        {
+          "title": "Step over the threshold, never on it",
+          "body": "The bosgo, the raised wooden threshold, is the boundary of the household, and standing on it is a serious insult rather than a small clumsiness. Step clean over it, move clockwise once you're inside, and don't lean against or walk between the two central roof posts. The north side, opposite the door, is the place of honour for elders and the family altar — sit there only if you're put there.",
+          "severity": "essential",
+          "do": "Step right over the threshold and move clockwise around the ger",
+          "dont": "Don't tread on the threshold or pass between the central posts"
+        },
+        {
+          "title": "Bring what's useful 200km from a shop",
+          "body": "Good gifts for a herding family are practical: rice, flour, tea, sugar, sweets for the children, batteries, needles and thread, a bottle of vodka for the head of the household. Hand things over with your right hand, and don't expect anything to be opened in front of you — that isn't how it's done. If you take photographs, arranging to send prints back is the gift people actually remember.",
+          "severity": "important",
+          "do": "Bring staples, sweets and batteries, handed over right-handed",
+          "dont": "Don't expect your gift to be unwrapped or admired in front of you"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Mongolians are direct without being loud and comfortable with long silences. Enthusiasm dialled up to eleven reads as strange rather than friendly.",
+      "rules": [
+        {
+          "title": "Calm beats enthusiasm",
+          "body": "Effusive thanks, loud delight and constant chatter all register as slightly odd; a quiet 'bayarlalaa' and a nod carries more weight. Silence inside a ger is comfortable and is not a gap you're expected to fill. Complaining loudly about cold, dust or a broken axle also goes down badly — everyone can see the situation and nobody is going to be hurried by volume.",
+          "severity": "good-to-know",
+          "do": "Match the room: quiet thanks, few words, no performance",
+          "dont": "Don't fill silences with chatter or gush over every small kindness"
+        },
+        {
+          "title": "Kick a foot, shake a hand",
+          "body": "If you tread on or knock someone's foot, offer your hand immediately and shake theirs — this is an actual custom, not a nicety, and skipping it leaves the offence sitting there. Two more to file alongside it: don't whistle inside a ger, and don't roll your sleeves up as you go in, because rolled sleeves have historically signalled that you've come to fight.",
+          "severity": "important",
+          "do": "Shake hands at once if you knock someone's foot, and say uuchlaarai",
+          "dont": "Don't whistle indoors or enter a ger with your sleeves rolled up"
+        },
+        {
+          "title": "Chinggis Khaan is not a punchline",
+          "body": "He is on the banknotes, the airport, the vodka and a forty-metre stainless-steel statue outside the capital, and he is understood as the founder of the nation. Barbarian-horde jokes land as insults to the country. Mongolia's relationships with China and Russia, and the Stalinist purges of the 1930s that killed tens of thousands of monks, are serious subjects handled seriously.",
+          "severity": "essential",
+          "do": "Ask about Mongolian history — people will talk about it at length",
+          "dont": "Don't make jokes about hordes, invasions or 'Genghis' the barbarian"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "The climate does most of the work in deciding what you wear, but hats carry meaning and the deel is genuine formalwear rather than a costume.",
+      "rules": [
+        {
+          "title": "Dress for the coldest capital on earth",
+          "body": "Ulaanbaatar averages around -25°C in January and the steppe wind makes it feel worse, while July can hit 35°C and you may get all four seasons in one afternoon at altitude. Layers, a windproof outer shell and boots you can actually walk in matter more than anything fashionable. That said, Ulaanbaatar itself dresses smartly, so mud-caked trekking gear looks out of place in a city restaurant.",
+          "severity": "good-to-know",
+          "do": "Pack real layers and a windproof shell, plus one tidy outfit for the city",
+          "dont": "Don't judge the weather by the season — the steppe changes hourly"
+        },
+        {
+          "title": "Hats go high, never on the floor",
+          "body": "Take your hat off indoors in a home, and put it somewhere high — a shelf, a hook, your own knee — never on the ground or on a seat. Don't touch anybody else's hat, and don't touch an adult's head. Around monasteries, cover shoulders and knees, remove hats inside temple halls, and keep sunglasses off your face when you speak to a monk.",
+          "severity": "important",
+          "do": "Rest your hat somewhere high and cover up before entering a temple",
+          "dont": "Don't put a hat on the floor or handle someone else's headwear"
+        },
+        {
+          "title": "The deel is formalwear, not costume",
+          "body": "The belted deel is worn seriously — at Tsagaan Sar, at Naadam, at weddings and by plenty of herders every day. Buying one is welcomed, but wear it properly, left side crossed over right and belted, rather than draped over jeans as fancy dress. And don't ask a herder to put one on to improve your photograph; they aren't in costume for you.",
+          "severity": "good-to-know",
+          "do": "Wear a deel properly belted if you buy one, and ask how to fasten it",
+          "dont": "Don't ask people to dress traditionally to make a better photo"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Ulaanbaatar's business world runs on relationships, seniority and long lunches, while anything outside the city runs on weather and river crossings. Both take longer than you planned.",
+      "rules": [
+        {
+          "title": "Tea and family before business",
+          "body": "A first meeting opens with tea, where you're from, whether you have children and how you're finding the country, and the commercial conversation arrives later than you'd expect. The senior person speaks and decides; the rest of the room will be careful not to contradict them. Real agreement often lands afterwards over dinner and vodka rather than in the meeting itself.",
+          "severity": "important",
+          "do": "Let the small talk run and get the decision-maker into the room",
+          "dont": "Don't open with the agenda or treat the dinner as optional"
+        },
+        {
+          "title": "Cards right-handed, and check the language",
+          "body": "Hand over and receive business cards with the right hand supported at the elbow, and actually read the card before you pocket it. English is common among professionals under thirty-five in Ulaanbaatar, Russian among people over fifty, and neither is safe to assume. Get contracts translated properly into Mongolian rather than relying on an English original.",
+          "severity": "good-to-know",
+          "do": "Present cards right-handed and have documents translated into Mongolian",
+          "dont": "Don't assume English will carry a meeting outside the capital"
+        },
+        {
+          "title": "Ulaanbaatar time and steppe time",
+          "body": "City meetings run roughly to the clock, though Ulaanbaatar's traffic is bad enough that everyone builds in an excuse. Beyond the city, plans bend to weather, animals, fuel and rivers that were fordable yesterday and aren't today. Never promise anyone a fixed return date from a countryside trip, and never book a flight for the evening you're due back.",
+          "severity": "important",
+          "do": "Build spare days into any trip outside the capital",
+          "dont": "Don't schedule a flight or a meeting for your return day from the steppe"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Half the country lives in one city with serious traffic and serious winter smog; the other half lives somewhere with no signage at all. Both have rules about how you move through sacred ground and water.",
+      "rules": [
+        {
+          "title": "Walk clockwise around everything sacred",
+          "body": "At mountain passes you'll find ovoos — stone cairns hung with blue silk khadag scarves. The custom is to walk around one three times clockwise, adding a stone each circuit, and you can leave a small offering. The same direction applies to monastery buildings, stupas and prayer wheels. Going anticlockwise is immediately visible to everyone watching.",
+          "severity": "important",
+          "do": "Circle ovoos, stupas and temples three times clockwise, adding a stone",
+          "dont": "Don't take stones, scarves or offerings away from an ovoo"
+        },
+        {
+          "title": "Water is sacred — don't wash in it",
+          "body": "Rivers and springs are treated as sacred and are also the only clean water for hundreds of kilometres, so you don't wash yourself, your dishes or your clothes in them, and you certainly don't urinate anywhere near them. Carry water away from the bank in a basin and pour the dirty water onto the ground well back. Milk and dairy are never poured out onto the ground either.",
+          "severity": "important",
+          "do": "Fill a basin and wash well away from the river or spring",
+          "dont": "Don't wash, soap up or relieve yourself in or beside running water"
+        },
+        {
+          "title": "Winter air in Ulaanbaatar is a hazard",
+          "body": "From December to February, coal smoke from the ger districts settles in the valley and pushes Ulaanbaatar's air among the worst in the world; bring an FFP2 or N95 mask if you're there in the cold months. Traffic is heavy and pedestrian crossings are treated as suggestions, so don't step out assuming a car will stop for you.",
+          "severity": "good-to-know",
+          "do": "Pack a proper mask for a winter stay and cross roads defensively",
+          "dont": "Don't assume traffic will stop at a marked crossing in the capital"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Tibetan Buddhism and older shamanic practice sit side by side, both having survived a state campaign that destroyed most of the monasteries in the 1930s. The fire at the centre of a ger belongs to both traditions.",
+      "rules": [
+        {
+          "title": "The hearth is the household's soul",
+          "body": "The stove in the middle of a ger is the family's fire, and it is not a bin or an ashtray. Don't throw rubbish or water into it, don't put anything sharp into or near the flames, don't step over the hearth, and never point the soles of your feet towards it — or towards another person, or the altar. Sit cross-legged or with your feet tucked under you.",
+          "severity": "essential",
+          "do": "Sit with your feet tucked away from the stove, the altar and people",
+          "dont": "Don't put rubbish, water or a knife into a ger's fire"
+        },
+        {
+          "title": "Monasteries, monks and ovoo offerings",
+          "body": "Gandantegchinlen in Ulaanbaatar is a working monastery, not a museum: spin prayer wheels clockwise, walk clockwise around the buildings, and ask before photographing inside a temple or photographing monks. Don't touch a monk, and don't hand things to one with your left hand. Offerings tied or piled at an ovoo belong there; taking a khadag scarf as a souvenir is theft of somebody's prayer.",
+          "severity": "important",
+          "do": "Ask before photographing monks or temple interiors, then respect the answer",
+          "dont": "Don't touch monks or take anything from a shrine or an ovoo"
+        },
+        {
+          "title": "The laws worth knowing",
+          "body": "Drug offences carry long prison sentences and there is no leniency for visitors. Border zones near Russia and China, and some protected areas, require permits arranged in advance through a tour operator. Same-sex relations have been legal since 2002 and hate-crime protection was added to the criminal code in 2017, but there is no partnership recognition, and public affection between same-sex couples draws hostility outside Ulaanbaatar's small scene.",
+          "severity": "essential",
+          "do": "Arrange border-zone permits well ahead through a licensed operator",
+          "dont": "Don't carry any drugs, and don't assume rural attitudes match the capital"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "A herder holds out a bowl of milk tea to you. Which hand do you take it with?",
+      "options": [
+        "Your left, keeping the right free to gesture",
+        "Your right, with your left hand touching your right elbow",
+        "Either one — nobody is watching that closely",
+        "Both hands, accompanied by a small bow"
+      ],
+      "answer": 1,
+      "explain": "The right hand gives and receives, with the left supporting the elbow. The left hand alone is for unclean work, so using it reads as contempt.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "You're handed salty milk tea in a ger and you really don't like it. Now what?",
+      "options": [
+        "Decline politely and ask for water instead",
+        "Drink the whole bowl out of respect for the family",
+        "Take it, sip at least once, then set the bowl down",
+        "Pass it quietly to someone else in the ger"
+      ],
+      "answer": 2,
+      "explain": "Accepting matters, finishing doesn't. Taking the bowl and sipping once discharges the obligation; waving it away refuses the household itself.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "Before drinking vodka, your host dips a finger in the cup and flicks three times. Why?",
+      "options": [
+        "To check the temperature of the spirit",
+        "To test whether it has been watered down",
+        "To remove the first drop, which is thought unclean",
+        "As an offering to the sky, the wind and the earth"
+      ],
+      "answer": 3,
+      "explain": "The ring finger of the right hand flicks three drops upward and outward as an offering before the first sip. Copy it, then touch the cup to your lips.",
+      "difficulty": 3,
+      "category": "dining"
+    },
+    {
+      "q": "You've driven up to a ger on the steppe. How do you announce yourself?",
+      "options": [
+        "Knock firmly on the painted wooden door frame",
+        "Walk straight in — gers are never closed to visitors",
+        "Sound the car horn from a distance",
+        "Call out 'Nokhoi khor!' from outside and wait"
+      ],
+      "answer": 3,
+      "explain": "'Nokhoi khor' means 'hold the dog'. Herding dogs are trained to see off wolves and strangers, so you call from a distance and wait to be waved in.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You're stepping into a ger for the first time. Which of these must you avoid?",
+      "options": [
+        "Entering with your right foot leading",
+        "Moving clockwise once you're inside",
+        "Standing on the raised wooden threshold",
+        "Sitting down before your host has sat"
+      ],
+      "answer": 2,
+      "explain": "The bosgo marks the boundary of the household, and treading on it is a serious insult to the family. Step clean over it and move clockwise inside.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You accidentally tread on someone's foot in a crowded Ulaanbaatar market. What's the custom?",
+      "options": [
+        "Apologise in English and keep moving",
+        "Say nothing — drawing attention makes it worse",
+        "Offer your hand and shake theirs straight away",
+        "Bow your head briefly without speaking"
+      ],
+      "answer": 2,
+      "explain": "An immediate handshake is the accepted apology, and skipping it leaves the offence unresolved. Add 'uuchlaarai' and the moment is closed.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You take your hat off inside a Mongolian home. Where should it go?",
+      "options": [
+        "On the floor beside your bag",
+        "Somewhere high — a shelf, a hook, or your own knee",
+        "On the empty seat next to you",
+        "Handed to your host to look after"
+      ],
+      "answer": 1,
+      "explain": "Hats carry status and belong up high, never on the ground or a seat. By the same logic, you don't touch anyone else's hat or an adult's head.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "A Mongolian colleague's card reads 'B. Batbold'. How do you address him?",
+      "options": [
+        "Batbold, or Batbold-guai to be respectful",
+        "Mr Batbold, since B must be the family name",
+        "Mr B, because surnames are always abbreviated",
+        "B. Batbold, using the full written form each time"
+      ],
+      "answer": 0,
+      "explain": "The initial is his father's name, not a surname. Mongolians go by their given name, with -guai attached as a mark of respect for anyone older or senior.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You reach a mountain pass and find a stone cairn hung with blue silk scarves. What do you do?",
+      "options": [
+        "Walk around it three times clockwise and add a stone",
+        "Walk around it three times anticlockwise",
+        "Take a scarf — they're left as gifts for travellers",
+        "Leave it entirely alone; it marks a grave"
+      ],
+      "answer": 0,
+      "explain": "An ovoo is an offering site. Three clockwise circuits with a stone added each time is the custom, and the scarves and offerings stay exactly where they are.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "You're camped beside a clear Mongolian river. Where do you wash your dishes?",
+      "options": [
+        "In the river itself, as long as you use no soap",
+        "In a basin of water carried well away from the bank",
+        "Anywhere downstream of the camp",
+        "In the shallows, then rinsed in fresh water"
+      ],
+      "answer": 1,
+      "explain": "Rivers and springs are sacred and are also the only clean water for hundreds of kilometres. Carry water away, wash back from the bank, pour onto the ground.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Сайн байна уу?",
+      "roman": "Sain baina uu?",
+      "english": "Hello (literally 'are you well?')",
+      "context": "The everyday greeting; the reply is 'sain, sain baina uu?'"
+    },
+    {
+      "native": "Баярлалаа",
+      "roman": "Bayarlalaa",
+      "english": "Thank you",
+      "context": "For the tea, the lift, the spare bed on the ger floor"
+    },
+    {
+      "native": "Уучлаарай",
+      "roman": "Uuchlaarai",
+      "english": "Sorry / excuse me",
+      "context": "Apology and 'excuse me' in one, in a market or a ger doorway"
+    },
+    {
+      "native": "Зураг авч болох уу?",
+      "roman": "Zurag avch bolokh uu?",
+      "english": "May I take a photo?",
+      "context": "Ask before photographing herders, monks, children or ceremonies"
+    },
+    {
+      "native": "Баяртай",
+      "roman": "Bayartai",
+      "english": "Goodbye",
+      "context": "The standard farewell, at a ger door or a hotel desk alike"
+    },
+    {
+      "native": "Нохой хор!",
+      "roman": "Nokhoi khor!",
+      "english": "Hold the dog!",
+      "context": "Call this outside a ger instead of knocking; the dogs work"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Give and take everything with your right hand, left hand at your elbow",
+    "Step over the ger threshold — never onto it",
+    "Call 'Nokhoi khor!' outside a ger instead of knocking",
+    "Sip the milk tea even if you don't want it, then set the bowl down",
+    "Walk clockwise around ovoos, stupas and prayer wheels",
+    "Carry cash tögrög outside Ulaanbaatar — cards stop working fast"
+  ],
+  "taboos": [
+    {
+      "title": "Stepping on a ger's threshold",
+      "why": "The bosgo marks the boundary of the household, and treading on it is a serious insult to the family rather than clumsiness. Step over it, every single time."
+    },
+    {
+      "title": "Handing things over with the left hand",
+      "why": "The left hand is the one used for unclean work, so giving or taking money, a bowl or a gift with it reads as contempt. Right hand, with the left touching your elbow."
+    },
+    {
+      "title": "Joking about Chinggis Khaan",
+      "why": "He is the founder of the nation, on the banknotes, the airport and a forty-metre steel statue. Barbarian-horde jokes are heard as an insult to the country itself."
+    },
+    {
+      "title": "Washing or urinating in a river",
+      "why": "Water is sacred and is also the only clean supply for hundreds of kilometres. Fouling it is one of the few things that will genuinely anger an otherwise unflappable host."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Pointing with an index finger",
+      "meaning": "Aggressive and rude; people indicate with an open hand, palm turned upward",
+      "warning": true
+    },
+    {
+      "gesture": "Flicking vodka with the ring finger",
+      "meaning": "Three flicks — to the sky, the wind and the earth — before the first sip",
+      "warning": false
+    },
+    {
+      "gesture": "Offering your hand after treading on a foot",
+      "meaning": "An immediate handshake is the apology; skipping it leaves the offence hanging",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "There are well over fifteen head of livestock for every Mongolian — around three and a half million people against tens of millions of sheep, goats, horses, cattle and camels.",
+    "Ulaanbaatar is the coldest national capital on earth, averaging somewhere near -25°C through January.",
+    "Khöömii, Mongolian throat singing, gets two notes out of one throat at the same time, and is UNESCO-listed alongside the horse-head fiddle.",
+    "The traditional Mongol script, written vertically from top to bottom, is being restored to official use alongside Cyrillic."
+  ],
+  "tipping": {
+    "summary": "Not a local habit, but guides, drivers and ger camp staff are now tipped on organised trips",
+    "restaurant": "10% in Ulaanbaatar; nothing in a rural canteen",
+    "taxi": "Round up — most fares are agreed before you set off",
+    "hotel": "Not expected; tip guides and drivers at the trip's end",
+    "cafeBar": "Leave the small change and nothing more"
+  },
+  "bestPhrase": "Сайн байна уу? (Sain baina uu — 'Are you well?') — the everyday hello, said as you take whatever is handed to you with your right hand"
+}

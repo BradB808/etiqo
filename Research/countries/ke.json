@@ -1,0 +1,688 @@
+{
+  "id": "ke",
+  "tagline": "Greet first, business second — everything runs on people",
+  "overview": "Kenya runs on greetings and relationships: nothing — a purchase, a request, a complaint — properly begins until you have asked how someone is. It is a young, fast, phone-first country where Nairobi tech offices and Rift Valley cattle markets share a language, Swahili, and a habit of politeness that softens almost every exchange. Respect for age is the deepest current running through it, and losing your temper in public is the quickest way to lose the argument.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 2,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "Habari yako?",
+    "roman": "Habari yako?",
+    "english": "How are you?",
+    "note": "Say it while shaking hands — a soft, unhurried grip that often stays joined through the first few sentences of conversation."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Greeting in Kenya is not a preamble to the interaction — it is the interaction, and skipping it makes everything that follows harder. Swahili and English are both official, and most Kenyans move between them, plus a mother tongue, in a single sentence.",
+      "rules": [
+        {
+          "title": "Greet before you do anything else",
+          "body": "Walking up to a shopkeeper, a security guard or an official and stating your business cold reads as genuinely rude here. Open with 'Habari yako?' and wait for 'Nzuri' before you ask your question. Thirty seconds of greeting will get you better service than any amount of insistence.",
+          "severity": "essential",
+          "do": "Open every interaction with 'Habari yako?' and wait for the answer before asking",
+          "dont": "Don't lead with your question, your complaint or your money"
+        },
+        {
+          "title": "Shikamoo for anyone older than you",
+          "body": "To an elder — a grandparent, an older neighbour, anyone visibly your senior — the respectful Swahili greeting is 'Shikamoo', and they will answer 'Marahaba'. You can also use 'Mzee' for an older man and 'Mama' for an older woman as a title of respect, not a description.",
+          "severity": "important",
+          "do": "Say 'Shikamoo' to elders and greet the oldest person in any group first",
+          "dont": "Don't greet a room of mixed ages starting with the youngest or the loudest"
+        },
+        {
+          "title": "The handshake that lingers",
+          "body": "Kenyan handshakes are softer and much longer than European or American ones, and it is normal for hands to stay joined for the first exchange of pleasantries. For extra respect — greeting an elder, a chief, a client's boss — support your own right forearm with your left hand as you shake.",
+          "severity": "important",
+          "do": "Let the other person decide when the handshake ends",
+          "dont": "Don't crush the hand or pull away after one firm pump"
+        },
+        {
+          "title": "Jambo is the tourist version",
+          "body": "'Jambo' and 'Hakuna matata' are real Swahili but they are mostly what Kenyans say to visitors. Between themselves it is 'Habari?', 'Mambo?' (answered 'Poa' or 'Poa sana'), 'Sasa?' (answered 'Fit') or 'Niaje' in Nairobi's Sheng slang. Using the local version gets you a grin every time.",
+          "severity": "good-to-know",
+          "do": "Try 'Mambo?' with people your own age and enjoy the reaction",
+          "dont": "Don't assume 'Hakuna matata' is a normal thing Kenyans say to each other"
+        },
+        {
+          "title": "Titles first, first names later",
+          "body": "Kenyan professional life is title-conscious: 'Mwalimu' for a teacher, 'Daktari' for a doctor, 'Mr' or 'Mrs' plus surname until you are invited otherwise. Many Kenyans carry an English or Christian first name and a family name from their community, and you use the family name with the title.",
+          "severity": "good-to-know",
+          "do": "Use Mr/Mrs plus surname, or a professional title, until told to do otherwise",
+          "dont": "Don't jump to first names with someone senior or much older than you"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "The staples are ugali (a stiff maize dough), sukuma wiki (braised collard greens), beans, chapati and grilled meat, and a great deal of it is eaten with the hands. Meals are shared, unhurried and generous almost to the point of insistence.",
+      "rules": [
+        {
+          "title": "Wash your hands at the table",
+          "body": "In homes and in most local restaurants someone brings a jug of warm water, a basin and soap to the table before the food arrives, and again afterwards. This is not optional politeness — you are about to eat with your fingers. Hold your hands over the basin and let them pour.",
+          "severity": "important",
+          "do": "Wash when the jug comes round, both before and after eating",
+          "dont": "Don't wave the basin away or go off to find a bathroom sink instead"
+        },
+        {
+          "title": "Right hand for everything edible",
+          "body": "Eat, pass dishes, take food and hand over money with your right hand. The left is associated with the bathroom, and using it to hand someone bread or cash is a real, noticed discourtesy. If your right hand is genuinely full, apologise as you use the left.",
+          "severity": "essential",
+          "do": "Keep your right hand free for food, money and greetings",
+          "dont": "Don't tear chapati, scoop ugali or pass a plate with your left hand"
+        },
+        {
+          "title": "How to actually eat ugali",
+          "body": "Pinch off a lump of ugali with the fingers of your right hand, roll it into a ball against your palm, press a dent in it with your thumb, and use it to scoop stew, beans or sukuma wiki. It works as spoon and staple at once. Nobody expects elegance from a first-timer, but they do expect you to try.",
+          "severity": "good-to-know",
+          "do": "Roll, dent, scoop — and eat the ugali with whatever it picks up",
+          "dont": "Don't ask for a fork before you have attempted it"
+        },
+        {
+          "title": "Nyama choma is an afternoon, not a meal",
+          "body": "Grilled goat or beef arrives on a wooden board, is chopped in front of you, and is eaten with kachumbari salad, ugali and a lot of conversation over several hours. The meat is ordered by the kilo for the table, not by the plate. Turning up, eating and leaving inside an hour misses the entire point.",
+          "severity": "good-to-know",
+          "do": "Order meat by the kilo for the table and settle in for the afternoon",
+          "dont": "Don't order your own individual portion or rush the group along"
+        },
+        {
+          "title": "Lunch is the big one",
+          "body": "The main meal is lunch, usually between one and three, and offices genuinely empty for it. Dinner in homes is often late — eight or nine — and lighter. Whoever issued the invitation pays the bill, and splitting a restaurant bill item by item is unusual outside young urban crowds.",
+          "severity": "good-to-know",
+          "do": "Offer to pay if you did the inviting, and let others do the same",
+          "dont": "Don't propose splitting the bill down to the shilling with older hosts"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Kenyan hospitality is fast, generous and slightly relentless: you will be fed, watered and introduced to everyone within minutes of arriving. Accepting graciously is how you accept the person.",
+      "rules": [
+        {
+          "title": "Never refuse the chai",
+          "body": "Tea — strong, boiled with milk and heavily sugared — or a soda will be offered almost the moment you sit down, and turning down everything is a small but real snub. Take at least a cup even if you only sip it. As a side note, 'chai' is also Kenyan slang for a small bribe, so read the context.",
+          "severity": "important",
+          "do": "Accept a cup of chai or a soda even if you barely touch it",
+          "dont": "Don't decline everything on offer, however politely you do it"
+        },
+        {
+          "title": "Bring something for the household",
+          "body": "Arriving empty-handed at a home meal is noticed. In town, pastries, a cake or a bottle of wine work; in rural homes, practical staples are the thoughtful choice — sugar, tea leaves, bread, cooking oil, a bunch of bananas. It goes to the household, not to one person, so hand it to the hostess without ceremony.",
+          "severity": "important",
+          "do": "Bring sugar, tea, bread or fruit for rural homes; pastries or wine in town",
+          "dont": "Don't arrive at a family meal with nothing in your hands"
+        },
+        {
+          "title": "Greet every person in the room",
+          "body": "When you enter a home you go round the room and greet each person individually, oldest first, including children and anyone in the kitchen. A collective wave from the doorway will be read as dismissive. The same applies when you leave.",
+          "severity": "important",
+          "do": "Work round the room greeting people one by one, starting with the eldest",
+          "dont": "Don't greet the room with a single hello from the door"
+        },
+        {
+          "title": "Harambee — expect the ask",
+          "body": "Harambee, 'let's pull together', is the national habit of collective fundraising for school fees, hospital bills, weddings and funerals, and it is written into Kenya's coat of arms. If you are close to a family you may well be invited to contribute, often by M-Pesa, and contributions are usually read out publicly. Give what you can comfortably give and don't feel obliged to compete.",
+          "severity": "good-to-know",
+          "do": "Contribute a modest amount by M-Pesa if you are invited to a harambee",
+          "dont": "Don't treat the request as a scam by default — it is a real social institution"
+        },
+        {
+          "title": "How to stop being fed",
+          "body": "Your plate will be refilled and second helpings pressed on you until you make it clear you are done. The exit line is 'Nimeshiba, asante sana' — I am full, thank you very much — said warmly and repeated once. A flat 'no' without praise for the food will sting.",
+          "severity": "good-to-know",
+          "do": "Say 'Nimeshiba, asante sana' and compliment the cooking as you decline",
+          "dont": "Don't just cover your plate or leave food untouched without explaining"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Kenyan communication is polite, indirect and heavily hedged, and it prizes calm. The person who raises their voice loses standing, not ground.",
+      "rules": [
+        {
+          "title": "'I'll try' usually means no",
+          "body": "Flat refusal is considered harsh, so a no arrives dressed as 'I'll try', 'we'll see', 'let me check', or a promise for tomorrow that never lands. This is politeness, not deception. Don't corner someone for a yes or no — instead agree a specific time to check back and confirm by message.",
+          "severity": "important",
+          "do": "Treat 'I'll try' as a soft no and agree a concrete check-in time",
+          "dont": "Don't demand a straight yes-or-no answer in front of other people"
+        },
+        {
+          "title": "Pole covers every misfortune",
+          "body": "'Pole' means sorry in the sense of sympathy, not apology, and Kenyans say it constantly — to someone who trips, who is ill, who is bereaved ('pole sana'), even to someone working hard ('pole na kazi'). Learning to say it at the right moment makes you instantly more human to people.",
+          "severity": "good-to-know",
+          "do": "Say 'pole' whenever someone stumbles, struggles or has bad news",
+          "dont": "Don't use 'pole' to apologise for something you did — that is 'samahani'"
+        },
+        {
+          "title": "Small talk is not optional",
+          "body": "Before business, before a price, before a favour, there is a stretch of talk about family, the journey, the weather and the traffic. Asking after someone's family and their home area is standard warmth, not intrusion. Cutting it short to be efficient reads as arrogance.",
+          "severity": "important",
+          "do": "Spend a few minutes on family, journey and traffic before the real subject",
+          "dont": "Don't open a meeting or a negotiation with your first agenda item"
+        },
+        {
+          "title": "Eye contact is layered by age",
+          "body": "Steady eye contact between peers is normal and expected. But younger people, junior staff and children often lower their eyes when addressed by an elder or a boss — that is deference, not evasiveness, and reading it as shiftiness will lead you badly wrong. Never dress someone down in front of their colleagues.",
+          "severity": "important",
+          "do": "Correct or challenge someone privately, calmly and one to one",
+          "dont": "Don't read lowered eyes as dishonesty, and don't raise your voice in public"
+        },
+        {
+          "title": "Kenyan English has its own rules",
+          "body": "Kenyan English is a full variety, not an approximation: 'I'm coming' means 'I'll be back shortly', 'just now' means soon-ish, 'somehow' means slightly, and 'pick' means pick up. Nairobi conversation also mixes in Sheng, the city's Swahili-English slang. Correcting anyone's English is a fast way to be disliked.",
+          "severity": "good-to-know",
+          "do": "Listen for local usages like 'I'm coming' and adapt to them",
+          "dont": "Don't correct someone's grammar or accent, even helpfully"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Kenyans, especially in cities, dress with care — pressed clothes, polished shoes, nothing scruffy. Standards tighten sharply on the Muslim Swahili coast and in church.",
+      "rules": [
+        {
+          "title": "Kenyans dress sharper than you do",
+          "body": "Ironed shirts, clean shoes and a neat overall look carry real weight in Nairobi, and turning up to an office, a bank, a government department or a nice restaurant in stained travel gear will change how you are treated. Smart casual is the floor, not the ceiling.",
+          "severity": "important",
+          "do": "Pack one ironed shirt and one pair of proper shoes for city days",
+          "dont": "Don't wear hiking sandals and zip-off trousers into a Nairobi office"
+        },
+        {
+          "title": "Cover up on the Swahili coast",
+          "body": "Lamu, Mombasa Old Town, Malindi and the coastal villages are largely Muslim, and away from hotel beaches you want shoulders and knees covered. A kanga or leso — the printed cotton wrap sold everywhere — is the local, cheap and elegant solution. Swimwear stays on the sand.",
+          "severity": "essential",
+          "do": "Cover shoulders and knees in Lamu and Mombasa Old Town",
+          "dont": "Don't walk through a coastal town in a bikini top or without a shirt"
+        },
+        {
+          "title": "Church is a two-hour fashion event",
+          "body": "Kenyan church attendance is high and Sunday dress is deliberate — suits, dresses, hats, children in their best. If you are invited to a service, dress up rather than down, and expect anything from ninety minutes to three hours, with singing, dancing and a visitor's welcome that may involve you standing up.",
+          "severity": "good-to-know",
+          "do": "Dress smartly and clear the whole morning if you accept a church invitation",
+          "dont": "Don't slip out early or turn up in shorts"
+        },
+        {
+          "title": "Safari colours, and no camouflage",
+          "body": "Neutral khaki, olive and beige are the standard for game drives; dark blue and black attract tsetse flies in some areas, and bright white shows every speck of dust. Leave camouflage prints at home entirely — military-pattern civilian clothing attracts police attention across East Africa and is best avoided.",
+          "severity": "important",
+          "do": "Pack khaki and olive layers plus a fleece for cold dawn game drives",
+          "dont": "Don't bring camouflage clothing or wear dark blue on tsetse-fly routes"
+        },
+        {
+          "title": "Downtown Nairobi is not Westlands",
+          "body": "Kenyan law sets no dress code and Nairobi's Westlands and Kilimani bars are as cosmopolitan as anywhere. But downtown streets, matatu stages and rural towns are far more conservative, and women in very short skirts have been harassed there — the 2014 'My Dress My Choice' protests followed exactly such incidents. Dress by neighbourhood, not by country.",
+          "severity": "important",
+          "do": "Dress more covered downtown, at matatu stages and in rural towns",
+          "dont": "Don't assume Nairobi nightlife norms hold on a Tom Mboya Street afternoon"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Kenya has East Africa's most developed business scene, and Nairobi runs at speed — but on relationships, hierarchy and WhatsApp rather than on cold process.",
+      "rules": [
+        {
+          "title": "Trust before terms",
+          "body": "A first meeting is largely about deciding whether you are a person worth doing business with, and there will be tea, small talk and questions about your family before the numbers. Deals move on personal trust and on introductions, so ask a mutual contact to open the door where you can.",
+          "severity": "important",
+          "do": "Budget a whole first meeting for relationship-building, not for closing",
+          "dont": "Don't push for a decision at the end of a first meeting"
+        },
+        {
+          "title": "Nairobi traffic is a real excuse",
+          "body": "Corporate Nairobi mostly starts meetings near the stated time, but social events run on far looser time. Traffic on Mombasa Road, Waiyaki Way or Thika Road can add an hour without warning, and everyone knows it. Be punctual yourself, build a huge buffer, and don't take other people's lateness as an insult.",
+          "severity": "important",
+          "do": "Add 45-60 minutes to any cross-Nairobi journey and arrive on time yourself",
+          "dont": "Don't make a point of someone arriving twenty minutes late"
+        },
+        {
+          "title": "Speak to the most senior person",
+          "body": "Kenyan organisations are hierarchical: the senior person in the room sets the direction and juniors will rarely contradict them openly. Greet and address the most senior person first, route decisions through them, and don't put a junior in the position of overruling their boss to help you.",
+          "severity": "important",
+          "do": "Identify the decision-maker, greet them first and address them directly",
+          "dont": "Don't ask a junior to commit to something above their level"
+        },
+        {
+          "title": "WhatsApp is the office",
+          "body": "Contracts get discussed, invoices chased and meetings arranged on WhatsApp, often by voice note and often outside office hours. Email is for formal record. If you insist on email-only you will simply be slower than everyone else, and being unreachable on WhatsApp reads as ignoring people.",
+          "severity": "good-to-know",
+          "do": "Share a WhatsApp number and reply to voice notes in kind",
+          "dont": "Don't refuse to use WhatsApp and expect the same responsiveness"
+        },
+        {
+          "title": "How to decline 'kitu kidogo'",
+          "body": "You may occasionally be asked for 'kitu kidogo' — a little something — or 'chai' at a checkpoint or a counter. Kenya's Bribery Act 2016 criminalises giving as well as receiving, so paying puts you at legal risk too. Stay friendly, ask what the official charge is, ask for a receipt, and ask to be taken to the station or the supervisor. It usually evaporates.",
+          "severity": "essential",
+          "do": "Ask calmly for the official charge, a receipt, and the supervisor's name",
+          "dont": "Don't hand over cash, and don't film or shout at a police officer"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Public Kenya is loud, entrepreneurial and astonishingly digital — you can pay a village fruit seller by phone. It also has rules about plastic, cameras and parks that catch visitors out.",
+      "rules": [
+        {
+          "title": "Matatus, and how to ride one",
+          "body": "Matatus are the privately run minibuses that move the country: the conductor, the makanga, hangs out of the door shouting the destination and takes the fare once you are moving. Fares are cash or card, rise steeply in rain and rush hour, and are worth confirming before you sit. Keep your bag on your lap and your phone out of sight.",
+          "severity": "good-to-know",
+          "do": "Agree the fare with the makanga before you settle in, and keep bags on your lap",
+          "dont": "Don't hold your phone near the open door or window in traffic"
+        },
+        {
+          "title": "M-Pesa is the real currency",
+          "body": "Safaricom's M-Pesa moves money for almost everyone here, from supermarket tills to boda boda riders to your safari tip. Buy a local SIM on arrival — you will need your passport to register it — and load M-Pesa. Also carry small notes: nobody has change for a 1,000-shilling note at a roadside stall.",
+          "severity": "important",
+          "do": "Register a Kenyan SIM with your passport and set up M-Pesa on day one",
+          "dont": "Don't rely on foreign cards or expect change for large notes"
+        },
+        {
+          "title": "Ask before you point a lens",
+          "body": "Photographing State House, airports, ports, bridges, military installations, police or government buildings is prohibited and taken seriously. With people, always ask first — and with Maasai and Samburu communities in particular, a portrait is a paid transaction, so agree the fee before you shoot rather than arguing afterwards.",
+          "severity": "essential",
+          "do": "Ask permission for portraits and agree any fee before taking the photo",
+          "dont": "Don't photograph State House, airports, police or any military site"
+        },
+        {
+          "title": "The plastic bag ban is serious",
+          "body": "Kenya banned plastic carrier bags in 2017 with some of the world's stiffest penalties, and since 2020 single-use plastics — bottles, straws, cutlery, plates — are banned in national parks, beaches, forests and conservation areas. Shops will not give you a bag. Bring a cloth tote and a refillable bottle and you will never think about it again.",
+          "severity": "essential",
+          "do": "Carry a cloth bag and a refillable bottle, especially into parks and reserves",
+          "dont": "Don't bring plastic carrier bags or single-use bottles into a national park"
+        },
+        {
+          "title": "Boda bodas, and driving on the left",
+          "body": "Kenya drives on the left. Boda boda motorbike taxis are the fastest way through a Nairobi jam and also the country's biggest source of road trauma — insist on a helmet, or use Uber, Bolt, Little or Faras where you get a traceable ride. Expect police checkpoints on intercity roads and keep your licence and passport copy handy.",
+          "severity": "important",
+          "do": "Book bodas and cars through an app and insist on a helmet",
+          "dont": "Don't flag down a random boda at night or ride without a helmet"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Kenya is overwhelmingly religious, ethnically plural and politically passionate, and two of those three are conversational minefields for a visitor. Some things here are not just impolite but criminal.",
+      "rules": [
+        {
+          "title": "Faith is public and assumed",
+          "body": "Around four in five Kenyans are Christian and roughly one in ten Muslim, concentrated on the coast and in the north-east. Grace before meals, prayers to open meetings and 'God willing' as a genuine statement are all normal. Announcing that you find religion irrational will land badly; a polite 'I'm not religious, but please go ahead' will not.",
+          "severity": "important",
+          "do": "Sit quietly and respectfully through prayers before meals or meetings",
+          "dont": "Don't argue against religion or treat a prayer as a formality to skip"
+        },
+        {
+          "title": "Ethnicity is the third rail",
+          "body": "Kenya has more than forty ethnic communities, and while Kenyans discuss ethnicity constantly among themselves, a foreigner asking 'which tribe are you?' or ranking communities is a different thing entirely. The 2007-08 post-election violence killed more than 1,100 people along these lines. Listen, don't theorise.",
+          "severity": "essential",
+          "do": "Let Kenyans raise ethnicity themselves and listen more than you comment",
+          "dont": "Don't ask someone's tribe, repeat ethnic stereotypes, or joke about them"
+        },
+        {
+          "title": "Same-sex relations are criminalised",
+          "body": "Sections 162 and 165 of Kenya's Penal Code criminalise same-sex intimacy, with penalties up to fourteen years, and the High Court upheld them in 2019. The Constitution defines marriage as between a man and a woman. Prosecutions are uncommon but arrests, blackmail and harassment do occur, and there is no public affection norm to shelter under.",
+          "severity": "essential",
+          "do": "Travel informed: LGBTQ+ visitors are best served by discretion in public",
+          "dont": "Don't assume the tourist coast or Nairobi's nightlife offers legal protection"
+        },
+        {
+          "title": "Miraa is legal, bhang is not",
+          "body": "Miraa, or khat, is a licensed cash crop in Meru county, sold openly and chewed through the afternoon — legal in Kenya, illegal in the UK, US and much of Europe, so never carry it home. Cannabis, called bhang, is illegal and possession can bring long prison sentences. Kenyan drug policing is not gentle with foreigners.",
+          "severity": "essential",
+          "do": "Understand miraa is legal here, and leave every gram of it in Kenya",
+          "dont": "Don't buy or carry cannabis; possession brings serious prison time"
+        },
+        {
+          "title": "Wildlife products are a serious crime",
+          "body": "Under the Wildlife Conservation and Management Act 2013, dealing in ivory, rhino horn or trophies carries penalties up to life imprisonment, and Kenya has publicly burned its ivory stockpiles to make the point. Do not buy carved 'old ivory' curios, however convincing the story. In parks, stay in the vehicle and keep well back from animals.",
+          "severity": "essential",
+          "do": "Buy wood, soapstone or beadwork instead, and stay inside the vehicle in parks",
+          "dont": "Don't buy ivory, rhino horn, skins or shells, or get out to photograph animals"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a small shop in Nakuru to buy water. What do you say first?",
+      "options": [
+        "'How much for the water?'",
+        "Nothing — you just put the money on the counter",
+        "'Habari yako?' and wait for the reply before asking anything",
+        "'Jambo!' loudly, then point at the fridge"
+      ],
+      "answer": 2,
+      "explain": "Greeting comes before business in Kenya, always. Skipping it is read as rude and often gets you slower, cooler service.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You're introduced to an 80-year-old man at a family gathering in Kisumu. What's the respectful greeting?",
+      "options": [
+        "'Mambo?' with a fist bump",
+        "'Shikamoo', to which he'll reply 'Marahaba'",
+        "'Hakuna matata', with a wave",
+        "A hug and 'Kwaheri'"
+      ],
+      "answer": 1,
+      "explain": "'Shikamoo' is the Swahili greeting reserved for elders, and 'Marahaba' is the set reply. 'Kwaheri' means goodbye.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "A jug of warm water and a basin arrive at your table before the food. What are they for?",
+      "options": [
+        "Washing your hands — you'll be eating with them",
+        "Diluting the stew, which is often very salty",
+        "Rinsing your cutlery before you use it",
+        "Drinking, because it has been boiled"
+      ],
+      "answer": 0,
+      "explain": "Hand-washing at the table bookends the meal, before and after, because ugali and chapati are eaten by hand.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You're handed ugali and sukuma wiki with no cutlery. How do you eat it?",
+      "options": [
+        "Ask for a fork — visitors are always given one",
+        "Scoop with your left hand, keeping the right clean for greeting",
+        "Wait for someone else to start and copy their cutlery",
+        "Pinch off ugali with your right hand, roll it, dent it and scoop"
+      ],
+      "answer": 3,
+      "explain": "The rolled ball of ugali is both your spoon and your staple — and it is a strictly right-handed operation.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You arrive at a Kenyan home and within two minutes you're offered chai. You're not thirsty. What do you do?",
+      "options": [
+        "Politely decline so nothing is wasted",
+        "Accept at least a cup — refusing everything is a small snub",
+        "Ask for water instead, to save them the milk and sugar",
+        "Say you'll have it later, after the meal"
+      ],
+      "answer": 1,
+      "explain": "Accepting the tea is accepting the hospitality. You don't have to finish it, but you should take it.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You're invited to Sunday lunch at a friend's rural home outside Meru. What do you take?",
+      "options": [
+        "A bottle of wine and cut flowers",
+        "Nothing — the invitation itself is the gift",
+        "Sugar, tea leaves, bread or a bunch of bananas for the household",
+        "Cash in an envelope for the hostess"
+      ],
+      "answer": 2,
+      "explain": "In rural homes the thoughtful gift is practical and goes to the whole household rather than to one person.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You ask a Kenyan colleague if a report will be ready tomorrow. He says 'I'll try.' What has he told you?",
+      "options": [
+        "Probably no — it's a soft refusal, so agree a specific check-in",
+        "Yes, it will definitely be on your desk by morning",
+        "He needs more budget before he can start",
+        "He's asking you to do it instead"
+      ],
+      "answer": 0,
+      "explain": "Direct refusal is considered harsh, so no often arrives as 'I'll try' or 'we'll see'. Confirm in writing with a date.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "Someone trips on the pavement in front of you in Nairobi. What do you say?",
+      "options": [
+        "'Karibu'",
+        "'Asante'",
+        "'Habari?'",
+        "'Pole'"
+      ],
+      "answer": 3,
+      "explain": "'Pole' expresses sympathy for any misfortune, large or small. 'Karibu' is welcome and 'asante' is thank you.",
+      "difficulty": 1,
+      "category": "communication"
+    },
+    {
+      "q": "You're spending the day wandering Lamu Old Town. What do you wear?",
+      "options": [
+        "Shorts and a vest — it's hot and coastal",
+        "Shoulders and knees covered, with swimwear saved for the beach",
+        "A full head covering, which Kenyan law requires",
+        "Anything at all; Lamu is a resort town"
+      ],
+      "answer": 1,
+      "explain": "Lamu is a historic Muslim town, not a beach resort. Kenyan law imposes no dress code, but local expectations are clear.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You're packing for five days in the Maasai Mara. Which item is the bad idea?",
+      "options": [
+        "Khaki and olive layers",
+        "A wide-brimmed hat and a fleece for dawn drives",
+        "A camouflage-print jacket",
+        "Closed shoes and a neutral scarf"
+      ],
+      "answer": 2,
+      "explain": "Military-pattern clothing draws unwanted police attention across East Africa. Dark blue and black also attract tsetse flies.",
+      "difficulty": 3,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "A traffic officer stops your hire car near Naivasha and suggests sorting it out with 'kitu kidogo'. What do you do?",
+      "options": [
+        "Stay polite, ask the official charge, request a receipt and offer to go to the station",
+        "Pay quickly and quietly — it's simply how things work",
+        "Refuse loudly and start filming the officer",
+        "Offer half and haggle it down"
+      ],
+      "answer": 0,
+      "explain": "Kenya's Bribery Act 2016 criminalises giving as well as receiving, so paying exposes you too. Politeness and paperwork usually end it.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "Your Nairobi client wants to move fast on a deal. Where will most of the back-and-forth happen?",
+      "options": [
+        "Formal letters couriered between offices",
+        "Video calls booked a week in advance",
+        "Email only, so there's a written record",
+        "WhatsApp, voice notes very much included"
+      ],
+      "answer": 3,
+      "explain": "WhatsApp is the default business channel in Kenya. Email exists for formal records, but the real conversation is on the phone.",
+      "difficulty": 1,
+      "category": "businessWork"
+    },
+    {
+      "q": "You're leaving your Nairobi hotel for the market. Besides cash, what should you have?",
+      "options": [
+        "A printed map, since data coverage is unreliable",
+        "A phone with a registered Kenyan SIM and M-Pesa loaded",
+        "US dollars, which are accepted everywhere",
+        "A plastic bag for your shopping"
+      ],
+      "answer": 1,
+      "explain": "M-Pesa is how Kenya pays for almost everything, right down to roadside stalls. Registering a SIM needs your passport.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "The supermarket cashier in Mombasa doesn't offer you a bag. Why not?",
+      "options": [
+        "Bags cost extra and you have to ask for one",
+        "They've run out — it's a supply problem",
+        "Plastic carrier bags have been banned nationwide since 2017",
+        "Bags are only given above a minimum spend"
+      ],
+      "answer": 2,
+      "explain": "Kenya's 2017 ban is among the world's strictest, and single-use plastics are also banned in parks, beaches and forests.",
+      "difficulty": 3,
+      "category": "publicLife"
+    },
+    {
+      "q": "A curio seller in Mombasa offers you a small carved ivory piece 'from an old elephant'. What do you do?",
+      "options": [
+        "Buy it — antique ivory is exempt from the rules",
+        "Walk away; dealing in ivory is a serious crime in Kenya",
+        "Bargain hard, then declare it at customs",
+        "Buy it but leave it behind when you fly home"
+      ],
+      "answer": 1,
+      "explain": "Under the Wildlife Conservation and Management Act 2013 ivory dealing can carry penalties up to life imprisonment.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "Which one of these is actually legal in Kenya?",
+      "options": [
+        "Carrying a plastic shopping bag out of a supermarket",
+        "Smoking bhang (cannabis) in a Nairobi bar",
+        "A same-sex marriage registered abroad being recognised here",
+        "Chewing miraa (khat) on a Meru afternoon"
+      ],
+      "answer": 3,
+      "explain": "Miraa is a licensed Kenyan cash crop, chewed openly — but it is illegal in most of Europe and North America, so never take it home.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Habari yako?",
+      "roman": "Habari yako?",
+      "english": "How are you? (hello)",
+      "context": "The all-purpose opener; answer 'Nzuri' when it comes back at you"
+    },
+    {
+      "native": "Asante sana",
+      "roman": "Asante sana",
+      "english": "Thank you very much",
+      "context": "For anything and everything; 'karibu' is the standard reply"
+    },
+    {
+      "native": "Tafadhali",
+      "roman": "Tafadhali",
+      "english": "Please",
+      "context": "Softens any request, especially with someone older than you"
+    },
+    {
+      "native": "Samahani",
+      "roman": "Samahani",
+      "english": "Excuse me / I'm sorry",
+      "context": "To get attention, squeeze past, or apologise for something you did"
+    },
+    {
+      "native": "Pole",
+      "roman": "Pole",
+      "english": "Sorry (sympathy)",
+      "context": "Said to anyone who trips, is unwell, or has had bad news"
+    },
+    {
+      "native": "Kwaheri",
+      "roman": "Kwaheri",
+      "english": "Goodbye",
+      "context": "For a real parting; 'tuonane' is the casual see-you-later"
+    },
+    {
+      "native": "Karibu",
+      "roman": "Karibu",
+      "english": "Welcome / you're welcome",
+      "context": "You will hear it constantly — say it back when you host or thank"
+    },
+    {
+      "native": "Shikamoo",
+      "roman": "Shikamoo",
+      "english": "Respectful greeting to an elder",
+      "context": "For anyone visibly older; they answer 'Marahaba'"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Greet before you ask — 'Habari?' comes before any question or purchase",
+    "Right hand for eating, giving and receiving; the left is for the bathroom",
+    "Carry a cloth bag — plastic carrier bags are banned and penalties are heavy",
+    "Register a Kenyan SIM with your passport and set up M-Pesa on day one",
+    "Ask before photographing anyone, and agree the fee before you shoot",
+    "Budget roughly $10-20 per guest per day to tip your safari guide",
+    "Add 45 minutes to any Nairobi journey — the traffic is not a myth",
+    "Learn 'Bei gani?' (how much?) and always carry small notes for change"
+  ],
+  "taboos": [
+    {
+      "title": "Handing anything over with your left hand",
+      "why": "The left hand is associated with the bathroom, so passing food, a gift or money with it is a small but very visible insult."
+    },
+    {
+      "title": "Photographing police, airports or State House",
+      "why": "Photography of government, military and transport installations is prohibited and can lead to your phone being seized or a detention."
+    },
+    {
+      "title": "Asking a Kenyan which tribe they are",
+      "why": "Ethnicity is discussed constantly between Kenyans but is loaded coming from a foreigner, and it sits on top of real post-election violence."
+    },
+    {
+      "title": "Buying ivory or any wildlife curio",
+      "why": "Trading in ivory, horn, skins or shells carries penalties up to life imprisonment in Kenya and will also be seized at your home border."
+    },
+    {
+      "title": "Public kissing and displays of affection",
+      "why": "Even opposite-sex couples get stares away from tourist areas, and same-sex intimacy is criminalised, making public affection legally risky."
+    },
+    {
+      "title": "Criticising Kenya or its president to Kenyans",
+      "why": "Kenyans criticise their own politics ferociously, but a visitor doing the same reads as condescension rather than solidarity."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Beckoning with your palm up and one finger",
+      "meaning": "How you call a dog. Beckon with the whole hand, palm down, fingers scooping toward you.",
+      "warning": true
+    },
+    {
+      "gesture": "Pointing at a person with your index finger",
+      "meaning": "Aggressive and disrespectful. Indicate with an open hand or a lift of the chin instead.",
+      "warning": true
+    },
+    {
+      "gesture": "Holding your right forearm with your left hand while shaking",
+      "meaning": "A mark of real respect, used with elders and senior people. Learn it and use it.",
+      "warning": false
+    },
+    {
+      "gesture": "A short 'tsss' hiss",
+      "meaning": "The normal way to get a waiter's or a matatu conductor's attention. Not rude here.",
+      "warning": false
+    },
+    {
+      "gesture": "Hand to the heart after greeting",
+      "meaning": "On the Muslim coast, the polite substitute for a handshake, especially between men and women.",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Nairobi National Park is the only national park inside a capital city — lions hunt with the skyline in the background.",
+    "Kenya invented mobile money: M-Pesa launched in 2007, and today you can pay a roadside fruit seller from your phone.",
+    "Kenya is the world's largest exporter of black tea, and Kenyans then drown it in milk and sugar.",
+    "Swahili counts hours from sunrise, so 'saa moja' — hour one — is seven in the morning.",
+    "Nairobi hosts the only United Nations global headquarters outside Europe and North America.",
+    "An astonishing share of the world's best distance runners come from one highland pocket of the Rift Valley around Iten, at about 2,400 metres."
+  ],
+  "tipping": {
+    "summary": "Not obligatory, but expected in tourism — and safari guide tips are a real budget line",
+    "restaurant": "10% if no service charge has been added",
+    "taxi": "Round up; nothing needed on Uber or Bolt",
+    "hotel": "KSh 100-200 a bag; KSh 200 a night for housekeeping",
+    "cafeBar": "Round up, or leave the loose coins"
+  },
+  "bestPhrase": "Habari yako? (How are you?) — the greeting that opens every door in Kenya"
+}

@@ -1,0 +1,464 @@
+{
+  "id": "lv",
+  "tagline": "Quiet, direct, and warmer than the first ten minutes",
+  "overview": "Latvia is reserved, straightforward and considerably warmer than its opening ten minutes suggest — nobody smiles at strangers, small talk is thin on the ground, and none of that is coldness. What Latvians are genuinely passionate about is their language, their forests and their singing, and the fact that a hundred thousand people singing together helped end the Soviet occupation is recent history rather than folklore. Riga is cosmopolitan and roughly a third Russian-speaking, while the countryside is emptier, more Lutheran and much slower, and visitors routinely underestimate how present 1940 to 1991 still is.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 4,
+    "directness": 4,
+    "personalSpace": 5,
+    "hierarchy": 3,
+    "expressiveness": 2
+  },
+  "greeting": {
+    "native": "Sveiki",
+    "roman": "Sveiki",
+    "english": "Hello",
+    "note": "A firm, brief handshake with direct eye contact and no smile required — and never across a threshold, which Latvians treat as bad luck."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Latvian greetings are short, formal and unsmiling, and none of that is a judgement on you. Getting the register right — formal until invited otherwise — matters more here than warmth does.",
+      "rules": [
+        {
+          "title": "Labdien first, čau much later",
+          "body": "'Labdien' — good day — is the safe formal greeting for shops, offices and anyone you have not met; 'sveiki' is neutral and friendly; 'čau' is strictly for friends. Latvians use the formal 'jūs' and address people as surname plus kungs (Mr) or kundze (Ms) until someone offers first names. Wait to be invited onto 'tu' rather than assuming it after one coffee.",
+          "severity": "important",
+          "do": "Open with 'labdien' and stay on surnames until you're invited not to",
+          "dont": "Don't jump to first names or 'čau' with someone you've just met"
+        },
+        {
+          "title": "Handshakes: firm, brief, never in a doorway",
+          "body": "Right hand, glove off, direct eye contact, one or two pumps and done — a limp handshake or a wandering gaze reads as evasive. Men shake men's hands as standard and women's increasingly in business. Never shake hands, or pass anything, across a threshold: the superstition is alive enough that Latvians will step fully inside or fully out first.",
+          "severity": "important",
+          "do": "Step inside the door before you shake, and take your glove off first",
+          "dont": "Don't reach across a doorway to shake — step through it first"
+        },
+        {
+          "title": "No small talk, and no smiling required",
+          "body": "Latvians do not smile at strangers and will not ask how you are unless they actually want to know; a neutral face on the tram is the default, not hostility. Silence in a conversation is comfortable and filling it with chatter reads as nervousness. Once someone decides they like you the whole register changes, and it changes for good.",
+          "severity": "good-to-know",
+          "do": "Let pauses sit, and keep your opening exchanges short and factual",
+          "dont": "Don't read a straight face as rudeness or try to jolly someone along"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Latvian food is dark rye bread, smoked fish, forest mushrooms and things preserved for a long winter, and it is having a very good decade in Riga. Splitting the bill is completely normal and nobody performs generosity about it.",
+      "rules": [
+        {
+          "title": "Rye bread and grey peas",
+          "body": "Dark sour rupjmaize is close to a national emblem and turns up with almost everything; pelēkie zirņi ar speķi, grey peas with bacon and onion, is the dish Latvians will quietly judge you on. Try sklandrausis, the sweet rye-and-carrot tart from Kurzeme, and the smoked fish on the coast. Say 'labu apetīti' and wait for the host to start.",
+          "severity": "good-to-know",
+          "do": "Order the grey peas at least once and say 'labu apetīti' before eating",
+          "dont": "Don't leave rye bread untouched — it's on the table for a reason"
+        },
+        {
+          "title": "Priekā, and the Black Balsam question",
+          "body": "Toast with 'Priekā!', clink, hold eye contact and then drink — breaking the gaze mid-toast is noticed. Rīgas Melnais balzams is a 45 per cent herbal liqueur first made in 1752 and Latvians usually take it in coffee, with blackcurrant juice or as a small measure, not by the glass. Latvian craft beer is excellent and worth more of your attention than the balsam is.",
+          "severity": "good-to-know",
+          "do": "Make eye contact for every clink and sip the balsam rather than sinking it",
+          "dont": "Don't drink Black Balsam like a beer — it's stronger than it looks"
+        },
+        {
+          "title": "Check the bill in Old Town Riga",
+          "body": "Splitting evenly or paying for your own is normal and unremarkable, and cards work everywhere — ask with 'Rēķinu, lūdzu'. A handful of bars around Līvu Square and the Town Hall are known for inflated bills, surprise entry charges and hostess scams that end in card fraud, and the promoters on the street are how it starts. Check the menu prices before you order and pay by card so you can dispute it.",
+          "severity": "important",
+          "do": "Read the printed prices before ordering, and pay by card in Old Town",
+          "dont": "Don't follow a street promoter into a bar or accept a 'free' entry offer"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Being invited into a Latvian home is a real step forward rather than a routine courtesy, and the rules once you are through the door are precise. Flowers are the standard gift and the arithmetic matters.",
+      "rules": [
+        {
+          "title": "Shoes off, slippers on",
+          "body": "Shoes come off inside the door of every Latvian home without exception, and there will be a rack or a mat for them; many hosts keep guest slippers by the door. Given the winter mud and the salt on the pavements, nobody will make an exception for you. Wear socks you would be happy to be seen in.",
+          "severity": "important",
+          "do": "Take your shoes off in the hallway before you go any further in",
+          "dont": "Don't offer to keep your shoes on 'because they're clean'"
+        },
+        {
+          "title": "Flowers in odd numbers only",
+          "body": "Flowers, wine, chocolate or something from home are all good, but count the stems: even-numbered bouquets are for funerals and for taking to graves, so bring five, seven or nine. Avoid chrysanthemums and white lilies for the same reason. Latvians tend cemeteries carefully and visit them often, so the association is immediate and unmistakable.",
+          "severity": "important",
+          "do": "Buy an odd number of stems — three, five, seven or nine",
+          "dont": "Don't hand over an even bouquet, chrysanthemums or white lilies"
+        },
+        {
+          "title": "Name days matter as much as birthdays",
+          "body": "The Latvian calendar assigns one or more names to almost every date, and your vārda diena brings flowers, cake and small gifts from colleagues and friends much as a birthday does. If you are working in Latvia, learn the name days in your office and bring something. There is even a date set aside for people whose names are not in the calendar at all.",
+          "severity": "good-to-know",
+          "do": "Check the calendar and bring cake or flowers for a colleague's name day",
+          "dont": "Don't be the only person in the office who missed it"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Latvians say what they mean, with very little cushioning, and expect the same back. The topics that need care are language, Russia and the Soviet years — and they are all one topic really.",
+      "rules": [
+        {
+          "title": "Direct, understated, unimpressed by hype",
+          "body": "A flat 'no' or 'that won't work' is information rather than rudeness, and nobody wraps a criticism in three compliments first. Superlatives and American-style enthusiasm read as insincere, so understate rather than oversell — 'not bad' from a Latvian is real praise. If you need something, ask plainly; hinting will simply not register.",
+          "severity": "important",
+          "do": "Say exactly what you want, plainly, and expect a plain answer back",
+          "dont": "Don't hint, oversell, or pad criticism with compliments"
+        },
+        {
+          "title": "Language is politics — don't default to Russian",
+          "body": "Latvian is the sole state language and roughly a third of the population speaks Russian at home, a division that has sharpened considerably since 2022. Opening a conversation in Russian with a stranger can land badly, so start in Latvian or English — English is widely spoken, especially under forty. A 'labdien' and a 'paldies' in Latvian buy you a disproportionate amount of goodwill.",
+          "severity": "essential",
+          "do": "Open in Latvian, fall back to English, and let others choose Russian",
+          "dont": "Don't assume a Latvian would rather speak Russian than English"
+        },
+        {
+          "title": "It was occupation, not membership",
+          "body": "Latvians regard 1940 to 1991 as an occupation that was survived rather than a country they belonged to; mass deportations to Siberia touched almost every family, and independence was restored rather than granted. Calling Latvia Russian, lumping it into 'Eastern Europe', or treating it as interchangeable with Lithuania and Estonia is the reliable way to cool a conversation. Latvians say Northern Europe, or the Baltics.",
+          "severity": "essential",
+          "do": "Say Northern Europe or the Baltics, and ask rather than assume",
+          "dont": "Don't call Latvia 'the former Soviet Union' or confuse it with Lithuania"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Latvians dress neatly, darkly and without fuss, and looking scruffy is noticed more than looking overdressed. The climate swings from minus twenty to plus thirty, so layers are less a style choice than a survival strategy.",
+      "rules": [
+        {
+          "title": "Neat, dark and understated",
+          "body": "Riga leans smart-casual towards smart, and people dress up properly for the theatre, a concert or a good restaurant. Tracksuits and gym wear outside the gym read as sloppy rather than relaxed. In winter, real boots with grip and a proper coat are essential — Riga's pavements ice over and nobody is impressed by a fashion jacket in February.",
+          "severity": "good-to-know",
+          "do": "Pack one smart outfit and winter boots with actual grip",
+          "dont": "Don't wear sportswear to a restaurant, a concert or an office"
+        },
+        {
+          "title": "Churches and cemeteries",
+          "body": "Latvia's churches are Lutheran, Catholic and Orthodox; men remove hats inside, and in Orthodox churches women are usually expected to cover their hair, so carry a scarf. Cemeteries are tended constantly and visited as social spaces, especially at the summer Cemetery Festival. Dress soberly, keep your voice down and stay off the graves themselves.",
+          "severity": "important",
+          "do": "Take your hat off in church and keep a scarf in your bag",
+          "dont": "Don't photograph a service or walk across graves for a shortcut"
+        },
+        {
+          "title": "The pirts has its own rules",
+          "body": "Jūrmala and the Baltic beaches take ordinary swimwear, with nudity confined to a few marked stretches. A private pirts, the Latvian sauna, is different: single-sex sessions are often naked, mixed ones usually are not, and it varies by group — ask rather than assume. Always sit on a towel, and expect to be gently beaten with a birch or oak whisk, which is the point of the whole thing.",
+          "severity": "good-to-know",
+          "do": "Ask your host what people wear, and always sit on your own towel",
+          "dont": "Don't strip off in a mixed pirts without checking what the group does"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Latvian business is punctual, formal on paper and refreshingly flat in the room. People will tell you plainly if your numbers do not work, which saves everyone a great deal of time.",
+      "rules": [
+        {
+          "title": "Be on time, to the minute",
+          "body": "Turning up late is read as disorganisation rather than as a quirk, and it damages you more than it would in most of Europe. Arrive five minutes early for anything professional. For a private dinner invitation, on time to about ten minutes late is right — much later and your host will assume something has gone wrong.",
+          "severity": "essential",
+          "do": "Aim to be standing in reception five minutes before the meeting starts",
+          "dont": "Don't arrive fifteen minutes late and expect the delay to be absorbed"
+        },
+        {
+          "title": "Formal on paper, blunt in the room",
+          "body": "Email is complete, structured and formal, and you stay on surname plus kungs or kundze until told otherwise. Meetings themselves are efficient and evidence-driven, hierarchy is real but flat by regional standards, and a junior colleague will contradict your figures if the figures are wrong. Take that as engagement rather than as a challenge.",
+          "severity": "important",
+          "do": "Write formally, present evidence, and answer objections with data",
+          "dont": "Don't take a blunt correction personally or push back on tone"
+        },
+        {
+          "title": "The summer shutdown and Jāņi",
+          "body": "July and August thin out badly as Latvians disappear to the coast and the countryside, and decisions wait. Jāņi on 23 and 24 June closes the country for two public holidays and often swallows the days around them. Latvia also runs on eParaksts digital signatures, so ask for the e-signature route rather than couriering paper around.",
+          "severity": "good-to-know",
+          "do": "Avoid scheduling anything decisive for late June, July or August",
+          "dont": "Don't expect a reply during Jāņi week — the country is genuinely away"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Latvian public space is quiet, orderly and rule-following to a degree that surprises visitors. Riga's stag-party reputation is genuinely resented, so the bar for behaving well is set by other people's bad behaviour.",
+      "rules": [
+        {
+          "title": "Quiet is the default setting",
+          "body": "Trams, trains and cafés run at a low murmur, and a loud phone call or a boisterous group draws real stares. Personal space is wide — standing close to someone in a queue makes them step back. Nobody will tell you off, but you will feel the room cool, which in Latvia is the reprimand.",
+          "severity": "important",
+          "do": "Keep your voice down on transport and leave a wide gap in queues",
+          "dont": "Don't take a speakerphone call or sing on a Riga tram"
+        },
+        {
+          "title": "Validate, and wait for the green man",
+          "body": "Rīgas Satiksme trams, buses and trolleybuses need an e-talons card or a contactless tap validated the moment you board; inspectors do check and the fine is real. Latvians also wait at pedestrian crossings for the green man even on an empty street at midnight, and crossing against it is both fined and quietly disapproved of.",
+          "severity": "important",
+          "do": "Tap or validate as you step on, and wait for the green man",
+          "dont": "Don't board and stay unvalidated because the ride is short"
+        },
+        {
+          "title": "Alcohol runs on a clock",
+          "body": "Since August 2025, shops may sell alcohol only between 10:00 and 20:00 Monday to Saturday and 10:00 to 18:00 on Sunday, and online orders carry a six-hour delivery delay. Bars, restaurants and cafés are unaffected and will serve you all evening. Plan your supermarket run accordingly, because there is no discretion at the till.",
+          "severity": "good-to-know",
+          "do": "Buy wine before 20:00 on a weekday and before 18:00 on Sunday",
+          "dont": "Don't expect a shop to sell you a beer at nine in the evening"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Latvia is one of the least religious countries in Europe — Lutheran, Catholic and Orthodox by heritage more than by practice — and what people are devout about is language, song, forest and midsummer. Same-sex couples have been able to register a civil union since July 2024, and Latvia's president Edgars Rinkēvičs is the EU's first openly gay head of state, though attitudes outside Riga remain conservative.",
+      "rules": [
+        {
+          "title": "Jāņi is the real national holiday",
+          "body": "Midsummer on 23 and 24 June empties the cities entirely: oak-leaf wreaths for the men, flower crowns for the women, caraway-studded Jāņi cheese, beer, and a bonfire that must be kept alight until sunrise. Everyone called Jānis is fussed over all night, and the hunt for the mythical fern flower is the excuse for wandering off into the dark. Turning down the wreath or going to bed at midnight is a small failure of spirit.",
+          "severity": "important",
+          "do": "Accept the wreath, learn a līgo refrain, and stay up until sunrise",
+          "dont": "Don't book a Latvian city break for 23 June — everything is shut"
+        },
+        {
+          "title": "Singing is political history here",
+          "body": "The Song and Dance Celebration puts tens of thousands of singers on one stage every five years and is UNESCO-listed, and mass singing is how Latvia pushed back against Soviet rule in the Singing Revolution. On 23 August 1989, around two million Latvians, Lithuanians and Estonians joined hands in an unbroken chain from Tallinn to Vilnius. Treat all of this as recent politics, not quaint folklore.",
+          "severity": "important",
+          "do": "Go to a song festival concert if your trip lines up with one",
+          "dont": "Don't describe Latvian folk singing as a tourist show"
+        },
+        {
+          "title": "The forest is close to sacred",
+          "body": "More than half of Latvia is forest, everyone has a legal right to roam and forage, and autumn mushroom picking is a genuine national obsession that empties offices on a Friday. Berries, birch sap in spring and mushrooms in September are family rituals. Never ask where someone picks their mushrooms — the spot is a closely held family secret and the question is a standing joke.",
+          "severity": "good-to-know",
+          "do": "Accept an invitation to go mushrooming; it's a real welcome",
+          "dont": "Don't ask a Latvian where their mushroom spot is"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You arrive at a Latvian friend's flat and they open the door. What should you not do?",
+      "options": [
+        "Take your shoes off just inside the hallway",
+        "Say 'sveiki' before you step in",
+        "Reach across the threshold to shake their hand",
+        "Hand over an odd number of flowers"
+      ],
+      "answer": 2,
+      "explain": "Shaking hands across a doorway is old bad luck in Latvia and people genuinely step back to avoid it. Shoes off, odd-numbered flowers and 'sveiki' are all correct.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "A Latvian pours you a glass of Rīgas Melnais balzams. What's the sensible move?",
+      "options": [
+        "Down the whole glass in one — it's beer strength",
+        "Mix it with tonic and drink it long all evening",
+        "Refuse it politely; it's only sold to tourists",
+        "Sip it, or take it in coffee or with blackcurrant juice"
+      ],
+      "answer": 3,
+      "explain": "Black Balsam is a 45 per cent herbal liqueur dating from 1752, and Latvians usually cut it into coffee or juice rather than drinking glasses of it neat.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "A promoter outside a Riga Old Town bar offers you free entry and cheap drinks. What's the risk?",
+      "options": [
+        "None — it's simply how the Old Town competes for trade",
+        "Inflated bills and card fraud are a known problem in a few of these bars",
+        "The bar will be shut by police partway through the evening",
+        "You'll be fined for drinking after eight in the evening"
+      ],
+      "answer": 1,
+      "explain": "A handful of Old Town bars run inflated bills, surprise entry charges and hostess scams. Check menu prices before ordering, and pay by card so the charge can be disputed.",
+      "difficulty": 3,
+      "category": "dining"
+    },
+    {
+      "q": "You're invited to dinner at a Latvian home. How many flowers do you bring?",
+      "options": [
+        "An odd number — five, seven or nine",
+        "An even number — six or eight looks generous",
+        "A dozen, so nobody thinks you skimped",
+        "None; flowers here are only for name days"
+      ],
+      "answer": 0,
+      "explain": "Even-numbered bouquets are for funerals and graves in Latvia, as across the region. Keep it odd, and skip chrysanthemums and white lilies for the same reason.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You're in a Riga shop and need to ask a question. Which opening is safest?",
+      "options": [
+        "Russian, since most people here understand it",
+        "Loud, slow English so you're clearly understood",
+        "German, given the Hanseatic history",
+        "'Labdien' first, then English"
+      ],
+      "answer": 3,
+      "explain": "Latvian is the sole state language and defaulting to Russian with a stranger can land badly, especially since 2022. English is widely spoken, and a Latvian greeting first goes a long way.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You describe Latvia to a colleague as 'part of the former Soviet Union'. How does that land?",
+      "options": [
+        "Fine — it's simply a historical fact",
+        "Mildly confusing but essentially harmless",
+        "Badly — Latvians regard 1940 to 1991 as occupation, not membership",
+        "Flatteringly, since Soviet-era engineering is a point of pride"
+      ],
+      "answer": 2,
+      "explain": "Deportations to Siberia touched almost every Latvian family, and independence was restored rather than granted. Latvians place themselves in Northern Europe and the Baltics.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You've been invited to a private pirts, the Latvian sauna. What do you take and expect?",
+      "options": [
+        "Full swimwear and flip-flops; nudity is never the norm",
+        "A towel to sit on, and a question to your host about what people wear",
+        "Nothing at all — everyone is naked, mixed or not",
+        "A dressing gown you keep on the whole time"
+      ],
+      "answer": 1,
+      "explain": "Single-sex pirts sessions are often naked and mixed ones usually aren't, so it varies by group. Always sit on a towel, and expect a gentle beating with a birch whisk.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your meeting in Riga is at 10:00. When do you arrive?",
+      "options": [
+        "By 09:55 — punctuality is expected to the minute",
+        "10:10, since a short delay is perfectly normal",
+        "10:30, to allow for traffic and a coffee",
+        "Whenever the previous meeting happens to finish"
+      ],
+      "answer": 0,
+      "explain": "Latvians read lateness as disorganisation rather than as a quirk. Five minutes early is right for business; for a private dinner, on time to ten minutes late is fine.",
+      "difficulty": 1,
+      "category": "businessWork"
+    },
+    {
+      "q": "It's 21:00 on a Tuesday and you want to buy wine for dinner. What happens?",
+      "options": [
+        "You can buy until 22:00 in any supermarket",
+        "You can buy, but only in a licensed off-licence",
+        "Shops stopped selling alcohol at 20:00; a bar or restaurant can still serve you",
+        "Sales are fine, but you'll need to show your passport"
+      ],
+      "answer": 2,
+      "explain": "Since August 2025 Latvian shops sell alcohol from 10:00 to 20:00 Monday to Saturday and 10:00 to 18:00 on Sunday. Bars and restaurants serving on the premises aren't affected.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "It's 23 June and a Latvian family invites you to their Jāņi. What should you expect?",
+      "options": [
+        "A quiet church service followed by an early night",
+        "A formal sit-down dinner that finishes by ten",
+        "A children's festival with no alcohol at all",
+        "Wreaths, caraway cheese, beer and a bonfire kept burning until sunrise"
+      ],
+      "answer": 3,
+      "explain": "Jāņi is the biggest night of the Latvian year: oak wreaths for the men, flower crowns for the women, Jāņi cheese, beer and singing until the sun comes back up.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Sveiki",
+      "roman": "Sveiki",
+      "english": "Hello",
+      "context": "General-purpose hello; 'labdien' is the safer formal option"
+    },
+    {
+      "native": "Paldies",
+      "roman": "Paldies",
+      "english": "Thank you",
+      "context": "Add 'liels' — liels paldies — for a warmer thank you"
+    },
+    {
+      "native": "Lūdzu",
+      "roman": "Ludzu",
+      "english": "Please / you're welcome",
+      "context": "Does both jobs, plus 'here you are' when handing something over"
+    },
+    {
+      "native": "Atvainojiet",
+      "roman": "Atvainojiet",
+      "english": "Excuse me / sorry",
+      "context": "To get attention, squeeze past, or apologise formally"
+    },
+    {
+      "native": "Uz redzēšanos",
+      "roman": "Uz redzesanos",
+      "english": "Goodbye",
+      "context": "The formal farewell; 'atā' is the casual version"
+    },
+    {
+      "native": "Priekā!",
+      "roman": "Prieka!",
+      "english": "Cheers!",
+      "context": "The toast — clink, hold eye contact, then drink"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Take your shoes off inside every home — slippers are usually offered",
+    "Bring flowers in odd numbers; even numbers are for funerals",
+    "Never shake hands across a threshold — step inside first",
+    "Be on time, and don't fill the silences with small talk",
+    "Shops sell alcohol 10:00-20:00 on weekdays; none in the street",
+    "Validate your tram ticket the moment you board — inspectors do check"
+  ],
+  "taboos": [
+    {
+      "title": "Soviet nostalgia and pro-Kremlin sympathy",
+      "why": "Latvia bans the display of Soviet and Nazi symbols at public events and outlawed the St George ribbon in 2022; the Soviet Victory Monument in Riga was demolished the same year. Voicing sympathy for Russia's war will end conversations and can end a booking."
+    },
+    {
+      "title": "Questions about money, marriage or children",
+      "why": "Latvians treat salary, relationship status and family plans as strictly private. The question will be deflected rather than answered, and it changes the temperature of the room."
+    },
+    {
+      "title": "Drinking in the street or a park",
+      "why": "Drinking alcohol in public places is prohibited and fined, and Riga's stag-party reputation means police have very little patience with loud foreign drinkers in the Old Town."
+    },
+    {
+      "title": "Drones and cameras near the eastern border",
+      "why": "Latvia borders Russia and Belarus, the frontier zone is restricted and heavily patrolled, and flying a drone or photographing military infrastructure there will get you detained rather than warned."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "A brief, firm handshake with eye contact",
+      "meaning": "The standard greeting for men and, in business, for women too. A limp hand or a wandering gaze is read as evasive, so make it short, firm and look at the person.",
+      "warning": false
+    },
+    {
+      "gesture": "Shaking hands or passing things across a doorway",
+      "meaning": "An old and widely observed superstition that it brings bad luck. Step fully inside or fully out before you reach across; Latvians will do the same.",
+      "warning": true
+    },
+    {
+      "gesture": "Hugging or backslapping someone you've just met",
+      "meaning": "Latvians keep a wide personal bubble and reserve physical warmth for friends. An unearned hug makes people freeze rather than warm up.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Riga claims the world's first decorated Christmas tree, put up by the Brotherhood of Blackheads in 1510, and a plaque in the square marks the spot.",
+    "Around a third of central Riga is Art Nouveau, the densest concentration anywhere in the world; Alberta iela is essentially one long showpiece street.",
+    "Latvian grammar refuses to leave foreign names alone — they get a Latvian ending before they're allowed into a sentence, so Bill Gates appears in print as Bils Geitss.",
+    "On 23 August 1989 roughly two million Latvians, Lithuanians and Estonians joined hands in an unbroken 675-kilometre chain from Tallinn to Vilnius; within two years all three were independent."
+  ],
+  "tipping": {
+    "summary": "10% in restaurants and rounding up elsewhere — a service charge is rarely added to the bill",
+    "restaurant": "10%, in cash or added on the card terminal",
+    "taxi": "Round up to the nearest euro; nothing on Bolt",
+    "hotel": "1-2 EUR a bag; a couple of euros for housekeeping",
+    "cafeBar": "Round up or leave the coins; no tip-jar pressure"
+  },
+  "bestPhrase": "Paldies (Thank you) — say it with a nod and eye contact; 'liels paldies' is the warm version"
+}

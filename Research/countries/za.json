@@ -1,0 +1,688 @@
+{
+  "id": "za",
+  "tagline": "Ubuntu, braai smoke and eleven ways to say hello",
+  "overview": "South Africa packs eleven spoken official languages and a thirty-year-old democracy into one country, so people code-switch constantly — greeting in Zulu, joking in Afrikaans, closing a deal in English, sometimes in a single conversation. The organising value is ubuntu, roughly 'a person is a person through other people', which is why a greeting is never skipped and a stranger asking after your family is being warm rather than nosy. Apartheid ended in 1994 and its consequences are visible in every city, and South Africans discuss race with a frankness that startles visitors, so listen far more than you pronounce.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 2,
+    "directness": 3,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "Sawubona",
+    "roman": "Sawubona",
+    "english": "Hello (literally 'I see you')",
+    "note": "Say it with a relaxed handshake that slides into a thumb clasp and back, and expect the greeting to take longer than you are used to — people often keep holding your hand while they talk."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "A greeting here is not the formality you get past on the way to your question — it is the transaction. Walking up to someone and leading with what you want reads as though you have decided they are a vending machine.",
+      "rules": [
+        {
+          "title": "Greet before you ask for anything",
+          "body": "In a shop, a taxi rank, a government office or a stranger's driveway, you open with a greeting and an enquiry after the person's wellbeing, and you wait for the answer. Howzit, sawubona or molo, then 'how are you?', then your question. Skipping this single step is the most common way visitors come across as arrogant without noticing.",
+          "severity": "important",
+          "do": "Open with a greeting and 'how are you?', then wait for the reply before asking",
+          "dont": "Walk up to a counter and lead straight into your question or complaint"
+        },
+        {
+          "title": "The three-part thumb-clasp handshake",
+          "body": "The common South African handshake goes normal grip, slide up to clasp thumbs, slide back to a normal grip, all done slowly and loosely rather than with a crushing squeeze. It is used across communities and is warmer than a business handshake anywhere else. People will often keep holding your hand for the first minute of conversation, which is affection, not a hint.",
+          "severity": "good-to-know",
+          "do": "Let your hand stay soft and follow their lead through the thumb clasp",
+          "dont": "Give a hard, fast, two-pump handshake and pull your hand straight back"
+        },
+        {
+          "title": "One hello per language, and it goes far",
+          "body": "Sawubona is Zulu, molo is Xhosa, dumela covers Sotho and Tswana, goeiedag or hallo is Afrikaans, and howzit is South African English that everybody uses. Zulu dominates KwaZulu-Natal and Gauteng, Xhosa the Eastern Cape, Afrikaans the Western and Northern Cape. Guessing wrong is charming; not trying at all is the only failure.",
+          "severity": "good-to-know",
+          "do": "Learn sawubona, molo and dumela and use whichever the region suggests",
+          "dont": "Assume an Afrikaans speaker is white — most first-language speakers are not"
+        },
+        {
+          "title": "Greet the oldest person first",
+          "body": "In a room, at a family gathering or in a queue of relatives, the oldest person is acknowledged before anyone else, often with a slight bow of the head or a small dip of the knees. Use the family titles rather than names: Mama, Baba, Gogo and Mkhulu in Nguni languages, Sisi and Bhuti for a woman or man near your age, and Oom and Tannie for any older Afrikaans speaker.",
+          "severity": "important",
+          "do": "Find the eldest person in the room and greet them before you greet your host",
+          "dont": "Address an older person by their first name unless they offer it"
+        },
+        {
+          "title": "Never call a grown man boy",
+          "body": "Calling an adult Black man 'boy' or an adult woman 'girl' carries the full weight of apartheid-era language, when those words were used to strip adults of status. It lands as a deliberate insult even when it was thoughtless. The same applies to snapping fingers at waiters, security guards or petrol attendants.",
+          "severity": "essential",
+          "do": "Use a name if you have it, or a respectful sisi, bhuti, mama or baba",
+          "dont": "Say boy, girl or my boy to any adult, or click your fingers for service"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Eating here happens around fire and around family, and the two big set pieces are the braai on a Saturday afternoon and Sunday lunch after church. Both run long and neither starts on time.",
+      "rules": [
+        {
+          "title": "A braai is not a barbecue",
+          "body": "A braai is a whole afternoon built around a wood or charcoal fire, and the cooking is the event rather than a delay before it. Unless the host says otherwise, you bring your own meat and drinks and a bag of ice, and everything goes on the communal fire. Arrive an hour or so after the stated time and expect to eat two or three hours after that.",
+          "severity": "important",
+          "do": "Bring meat, drinks and ice, and settle in for an afternoon, not an hour",
+          "dont": "Turn up on the dot expecting to eat immediately and leave by five"
+        },
+        {
+          "title": "The fire has one owner",
+          "body": "Whoever lit the braai owns the fire and the tongs for the duration, and rearranging their coals or turning their boerewors is a genuine, if good-humoured, breach. Standing at the fire with a drink talking rubbish is the correct form of participation. Offering to fetch the next round is welcome; offering to take over is not.",
+          "severity": "good-to-know",
+          "do": "Stand at the fire, keep the braaier company and fetch them a cold drink",
+          "dont": "Pick up someone else's tongs or start moving their coals around"
+        },
+        {
+          "title": "Pap and stew, eaten with your right hand",
+          "body": "Pap, the stiff maize porridge served with stew, chakalaka or grilled meat, is traditionally eaten with the right hand: you pinch off a piece, roll it into a ball with your fingers, dent it with your thumb and use it to scoop. A bowl of water is usually passed for washing beforehand. Using cutlery is fine, but using your left hand to handle food reads as unclean.",
+          "severity": "important",
+          "do": "Wash your hands when the bowl comes round and eat with your right hand only",
+          "dont": "Scoop stew or handle shared food with your left hand"
+        },
+        {
+          "title": "Sundowners, dop and the driving limit",
+          "body": "The sundowner — a drink timed to the sunset, ideally somewhere with a view — is close to a national institution, and Cape wine, brandy-and-Coke and Castle lager do most of the work. Liquor is sold in bottle stores rather than supermarkets, except in the Western Cape where supermarkets sell wine and beer, and most bottle stores are shut on Sundays. The legal blood-alcohol limit is 0.05, roughly one drink, and roadblocks are frequent.",
+          "severity": "essential",
+          "do": "Book an e-hailed ride before the first sundowner if you are driving",
+          "dont": "Drive after two beers — 0.05 is low and roadblocks are common at night"
+        },
+        {
+          "title": "The card machine comes to the table",
+          "body": "In restaurants the waiter brings a wireless card machine to you, so bills are split by simply handing over several cards in turn, and nobody itemises. Service is almost never included, and the tip is a meaningful part of a waiter's income rather than a bonus. Ten to fifteen per cent is the norm, and you can add it on the machine or leave cash.",
+          "severity": "important",
+          "do": "Tip 10 to 15 per cent and say the amount out loud when you tap your card",
+          "dont": "Assume a service charge is already on the bill — it very rarely is"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "South African hospitality is generous to the point of insistence, and homes range from a Sandton mansion to a two-room house in a township, with the same rules of welcome in both. The one constant is that you will be fed.",
+      "rules": [
+        {
+          "title": "Visiting means eating",
+          "body": "You will be offered tea, food or a drink within about ninety seconds of arriving, and declining everything reads as a small rejection of the household. Accept something even if it is only a glass of water, and take a little of whatever is put in front of you. If you truly cannot eat, say you have just eaten and accept the tea.",
+          "severity": "important",
+          "do": "Accept at least a cup of tea and finish it, even if you are not hungry",
+          "dont": "Wave off every offer of food and drink because you do not want to trouble anyone"
+        },
+        {
+          "title": "What to arrive with",
+          "body": "For a braai, bring your own meat and drinks plus ice, which is always short. For a dinner or Sunday lunch, a bottle of South African wine is close to unimprovable and costs very little. In rural or township homes, staples for the household — a bag of maize meal, sugar, tea, or something for the children — are more useful and more appreciated than a bottle of anything.",
+          "severity": "good-to-know",
+          "do": "Bring Cape wine to a dinner, or household staples to a rural family home",
+          "dont": "Arrive with nothing because your host insisted you should not bring a thing"
+        },
+        {
+          "title": "Two hands, or a hand at your elbow",
+          "body": "Giving and receiving anything of significance — a plate, a gift, money, a business card — is done with both hands, or with your right hand while your left hand touches your right forearm or elbow. It is a small physical marker of respect used across most of the country's cultures, and it registers instantly with older people. A one-handed grab from a seated position is the version to avoid.",
+          "severity": "important",
+          "do": "Take gifts and plates with both hands, or right hand supported at the elbow",
+          "dont": "Reach out with one hand while the other stays in your pocket"
+        },
+        {
+          "title": "Greet everyone in the house",
+          "body": "That means the grandmother in the back room, the teenagers on the couch, the neighbour who wandered in, and any domestic worker who opens the door. Many middle-class South African households employ a domestic worker or gardener, and how a visitor treats them is noticed sharply. Learn her name and greet her the same way you greet your host.",
+          "severity": "important",
+          "do": "Introduce yourself by name to everyone present, staff and family alike",
+          "dont": "Walk past household staff without a greeting or hand them your coat"
+        },
+        {
+          "title": "Wait to be shown where to sit",
+          "body": "Seating in many homes is quietly allocated — a particular chair belongs to the head of the household, and elders take the good seats. Hover politely near the door until you are directed. Shoes are a mixed picture: there is no national rule, so look for a pile at the entrance and follow it, and offer to take yours off if the floors are polished.",
+          "severity": "good-to-know",
+          "do": "Wait to be offered a seat and check the door for a pile of shoes",
+          "dont": "Drop into the biggest armchair the moment you walk into the lounge"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "South African English has a private vocabulary and a completely elastic sense of time, and neither is explained to visitors. Learn the ten or so words that do the heavy lifting and half the country becomes intelligible.",
+      "rules": [
+        {
+          "title": "Just now does not mean now",
+          "body": "The scale runs: now now means shortly, probably within the half hour; just now means later today, possibly; and now, on its own, means at some undefined future point. So 'I will call you just now' is not a promise of an imminent call. If you need a real time, ask for a real time, warmly and without irony.",
+          "severity": "good-to-know",
+          "do": "Ask 'so what time roughly?' when you hear just now and need a real answer",
+          "dont": "Sit waiting by the door because someone said they are coming just now"
+        },
+        {
+          "title": "Shame is a compliment",
+          "body": "Shame, said with a soft falling tone, expresses warmth, sympathy or delight — a photo of a baby, a story about a lost dog and a friend's bad day all get the same shame. It never means you should be ashamed. Alongside it: is it? means really, eish is dismay, lekker is anything good, sharp sharp is fine or goodbye, and hey? on the end of a sentence invites agreement.",
+          "severity": "good-to-know",
+          "do": "Read shame as aww, and answer is it? with more of your story",
+          "dont": "Take offence when someone says shame about your news"
+        },
+        {
+          "title": "Directness varies by community",
+          "body": "Afrikaans and English-speaking South Africans are often blunt to the point of brusqueness, and it is not aggression. In many Zulu, Xhosa, Sotho and Tswana contexts, agreement is offered to keep the exchange harmonious, and a yes can be a way of avoiding a flat refusal. Ask open questions rather than yes-or-no ones when the answer actually matters.",
+          "severity": "important",
+          "do": "Ask 'when could that realistically be done?' instead of 'can you do it?'",
+          "dont": "Treat a polite yes as a firm commitment without checking again later"
+        },
+        {
+          "title": "Race is discussed out loud",
+          "body": "Black, Coloured, Indian and White are official census categories and are used casually in everyday conversation in a way that surprises visitors from the US or UK. Coloured in particular is a specific, self-claimed South African identity with its own history, language and culture, especially in the Western Cape, and it is not the slur it is elsewhere. Do not import your own country's rules, and do not be the visitor who arrives with the analysis.",
+          "severity": "important",
+          "do": "Let South Africans use their own terms and ask questions rather than judging",
+          "dont": "Correct a South African's use of the word Coloured or lecture on race here"
+        },
+        {
+          "title": "Let them do the complaining",
+          "body": "South Africans criticise their government, their power utility, their potholes and their crime rate with world-class savagery, and it is a shared national sport. A visitor joining in with the same energy lands very differently, and pity lands worst of all. Ask questions, agree where you are asked to, and keep your own summary of the country to yourself.",
+          "severity": "good-to-know",
+          "do": "Ask what people think is actually changing rather than offering your verdict",
+          "dont": "Pile on about corruption or crime because your host started the topic"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "The dress code shifts sharply between a Cape Town beach, a Johannesburg office and a rural Eastern Cape homestead, and the same outfit will not survive all three. Grooming is taken seriously across all of them.",
+      "rules": [
+        {
+          "title": "South Africans dress up to go out",
+          "body": "Restaurants and bars in Johannesburg, Cape Town and Durban see real effort — good shoes, a shirt, a dress — and the tourist who arrives for dinner in the fleece and zip-off trousers they hiked in is instantly legible. Smart casual is the safe target almost everywhere. Some Johannesburg clubs and restaurants will turn away trainers and shorts outright.",
+          "severity": "good-to-know",
+          "do": "Pack one smart outfit and decent shoes for evenings out",
+          "dont": "Wear safari or hiking kit to a city restaurant in the evening"
+        },
+        {
+          "title": "Beach kit stays at the beach",
+          "body": "Cape Town's beaches are stunning, cold and extremely windy, and the water off Clifton and Camps Bay rarely gets above about 15C, so most swimmers wear wetsuits. Toplessness is not the norm on South African beaches. Walking through shops or restaurants in swimwear is treated as sloppy rather than illegal, but you will feel it.",
+          "severity": "good-to-know",
+          "do": "Carry a cover-up and expect properly cold Atlantic water on the Cape side",
+          "dont": "Wander into a Camps Bay cafe in just a bikini or swim shorts"
+        },
+        {
+          "title": "Church, funerals and rural respect",
+          "body": "Church attendance is high and dressing well for it is part of the respect. In rural areas and at funerals, women commonly wear skirts or dresses covering the knee and often a doek, a headscarf, while men wear a jacket. Funerals are large, public, community events, and turning up in casual clothes is conspicuous. Traditional attire is worn with pride at ceremonies and is not costume.",
+          "severity": "important",
+          "do": "Wear dark formal clothes to a funeral, and pack a scarf for rural visits",
+          "dont": "Wear shorts or bare shoulders to a village home, a church or a funeral"
+        },
+        {
+          "title": "Keep the watch and phone out of sight",
+          "body": "Visible jewellery, an expensive watch, a camera around the neck or a phone held out while you walk are the specific triggers for street robbery in city centres, and this is one of the few countries where the advice is genuinely non-negotiable. Take one card, a cheap phone and a small amount of cash when you walk anywhere. Leave the good watch in the safe.",
+          "severity": "essential",
+          "do": "Walk with your phone pocketed and your bag closed and in front of you",
+          "dont": "Wear a luxury watch or stand on a street corner navigating on your phone"
+        },
+        {
+          "title": "Business dress changes by city",
+          "body": "Johannesburg corporate life, especially in finance and law, is formal: suits, ties and polished shoes. Cape Town's creative, tech and wine industries run smart casual, and Durban is lighter again because of the humidity. Traditional attire is entirely acceptable business dress and is worn to boardrooms and parliament.",
+          "severity": "good-to-know",
+          "do": "Default to a suit in Sandton and smart casual in Cape Town's city bowl",
+          "dont": "Turn up to a Johannesburg bank in an open-necked shirt and chinos"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "South African business is relationship-led and English-language, with a legal and commercial framework built around redressing apartheid that shapes almost every contract. Expect warmth first and the agenda second.",
+      "rules": [
+        {
+          "title": "Punctuality is contextual",
+          "body": "For a corporate meeting in Sandton or the Cape Town CBD, be on time — lateness is noticed and costed. Socially, arriving thirty to sixty minutes after the stated time is normal and arriving on the dot can strand you with a half-dressed host. Johannesburg traffic is genuinely appalling and is an accepted, unquestioned excuse.",
+          "severity": "important",
+          "do": "Be on time for meetings and build an hour of slack into Johannesburg travel",
+          "dont": "Read a twenty-minute delay caused by the N1 as a sign of disrespect"
+        },
+        {
+          "title": "B-BBEE is in every conversation",
+          "body": "Broad-Based Black Economic Empowerment is a scorecard system covering ownership, management, skills development and procurement, and a company's level directly affects who can and will do business with it. Suppliers will volunteer their level early. Understand what it is before you arrive, take it seriously as a commercial fact, and resist the urge to have opinions about it in the room.",
+          "severity": "important",
+          "do": "Ask about a partner's B-BBEE level as a normal commercial question",
+          "dont": "Dismiss empowerment requirements as red tape in front of South Africans"
+        },
+        {
+          "title": "Ten minutes of small talk first",
+          "body": "Meetings open with the drive in, the weather, the weekend, the rugby or the cricket, and cutting that short to get to the agenda reads as cold and slightly rude. Ten minutes is normal even for a short meeting. This is where the actual relationship gets built, so treat it as part of the work rather than an obstacle.",
+          "severity": "important",
+          "do": "Let the first ten minutes be traffic, sport and family before the agenda",
+          "dont": "Open the laptop and start on slide one within two minutes of sitting down"
+        },
+        {
+          "title": "WhatsApp is the office",
+          "body": "Appointments, quotes, invoices, contract questions and job offers all move on WhatsApp, and it is normal for a plumber, a lawyer and a client to reach you the same way. Voice notes are common and long. Email exists but is often the slower channel, so if something is urgent, send it on WhatsApp and expect a reply outside office hours.",
+          "severity": "good-to-know",
+          "do": "Get a local SIM and swap WhatsApp numbers at the end of a first meeting",
+          "dont": "Chase a silent email for three days when a WhatsApp would get an answer"
+        },
+        {
+          "title": "Age and seniority shape the room",
+          "body": "Respect for age is carried into the workplace, so the most senior person may speak least and decide most, and juniors will not contradict them publicly. Consultative decision-making, in the tradition of an indaba or a lekgotla, means views get gathered widely before anything is settled. Pushing for a yes in the meeting itself often produces a polite yes that means nothing.",
+          "severity": "important",
+          "do": "Identify the decision-maker early and allow time for internal consultation",
+          "dont": "Force a decision in the room or address a junior over their senior's head"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "South Africa runs on cars, informal minibus taxis and a large service economy where small tips are real wages. Personal security awareness is a normal part of daily life here rather than paranoia.",
+      "rules": [
+        {
+          "title": "You never pump your own petrol",
+          "body": "Every filling station is staffed: an attendant fills your tank, cleans your windscreen, checks your oil and water if you ask, and expects a tip of roughly R10 to R20. The same economy of small tips covers car guards in orange bibs who watch your parked car for R5 to R10 on your way out, and supermarket packers who load your bags. Keep small notes and coins on you specifically for this.",
+          "severity": "important",
+          "do": "Keep R10 and R20 notes in the car door for attendants and car guards",
+          "dont": "Get out and start pumping your own fuel, or drive off past a car guard"
+        },
+        {
+          "title": "Robots, hazards and the left lane",
+          "body": "You drive on the left, and a robot is a traffic light — nobody will understand the phrase traffic light immediately. On single-lane roads, slower drivers pull onto the paved shoulder to let you pass, and you thank them with two flashes of your hazard lights; they will often flash their headlights back. An oncoming driver flashing headlights is usually warning you of a speed trap or hazard ahead.",
+          "severity": "good-to-know",
+          "do": "Flash your hazards twice to thank a driver who moved over for you",
+          "dont": "Sit in the right-hand lane on the highway — it is for overtaking only"
+        },
+        {
+          "title": "Lock up at every intersection",
+          "body": "Smash-and-grab theft at traffic lights is a real and specific risk in Johannesburg, Durban and parts of Cape Town: a window is broken and a bag taken while you wait. Drive with doors locked, windows up in traffic, bags in the boot and nothing visible on the seats. Avoid driving unfamiliar rural roads after dark, where unlit pedestrians and livestock are the bigger danger.",
+          "severity": "essential",
+          "do": "Put every bag in the boot before you set off, not at the first red light",
+          "dont": "Leave a handbag, laptop or phone visible on the passenger seat"
+        },
+        {
+          "title": "Minibus taxis run on hand signals",
+          "body": "The minibus taxi network moves most of the country and operates on a system of hand signals made from the roadside that tell a driver where you want to go — an index finger pointed up for the city centre in Johannesburg, other signs for particular routes and suburbs. They stop anywhere, fill completely, and pass fares forward hand to hand. They are cheap and efficient, and best attempted the first time with a local.",
+          "severity": "good-to-know",
+          "do": "Ask a local to show you the signal for your route before you try it alone",
+          "dont": "Flag a minibus taxi with a random wave and hope it is going your way"
+        },
+        {
+          "title": "Ask before you photograph anyone",
+          "body": "Township residents in particular are tired of being photographed like scenery by visitors who never ask. Ask first, accept a no gracefully, and if you want to visit a township, go with a guide who lives there and pays into the community. Photographing police at work, prisons, military bases and some government buildings can get your phone taken and your afternoon ruined.",
+          "severity": "important",
+          "do": "Ask permission, show people the picture, and book guides who live locally",
+          "dont": "Shoot photos of people or shacks from a moving car window"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "This is a religious, spiritually plural country with a recent and painful political history, and both of those are alive in daily conversation rather than sealed in a museum. A few things move from awkward to genuinely dangerous.",
+      "rules": [
+        {
+          "title": "The k-word is a criminal matter",
+          "body": "South Africa's most serious racial slur, beginning with k, is not something you can say analytically, quote, or repeat to ask what it means. Hate speech convictions carry real sentences — in 2018 a woman was jailed for using it in a recorded rant, the first custodial sentence of its kind. Do not say it, do not spell it out, do not ask a South African to say it.",
+          "severity": "essential",
+          "do": "Refer to it as the k-word if you have to refer to it at all",
+          "dont": "Repeat, quote or spell out the slur, even to ask about it"
+        },
+        {
+          "title": "No apartheid nostalgia, not even in jest",
+          "body": "Everyone here over about thirty-five lived under apartheid, and 'were things not better then?' is not a provocative conversation-starter, it is an insult dressed as a question. Visit the Apartheid Museum in Johannesburg, Constitution Hill or Robben Island before you form views out loud. If a South African raises the country's decline, listen rather than supply the punchline.",
+          "severity": "essential",
+          "do": "Go to the Apartheid Museum or Robben Island early in your trip",
+          "dont": "Float the idea that anything about apartheid worked, even as a debate"
+        },
+        {
+          "title": "Ancestors are not folklore",
+          "body": "Most South Africans are Christian, and for millions that coexists with a living relationship with the ancestors, the amadlozi. Consulting a sangoma, a diviner, or an inyanga, a herbalist, is ordinary rather than fringe, and ceremonies involving slaughter and home-brewed beer are family occasions. Treating any of this as quaint superstition, or asking to watch as entertainment, causes real offence.",
+          "severity": "important",
+          "do": "Treat ancestral practice as religion, and ask questions with genuine curiosity",
+          "dont": "Call traditional healing witchcraft or ask to photograph a ceremony"
+        },
+        {
+          "title": "Dagga: private yes, public no",
+          "body": "The Constitutional Court decriminalised private adult use and cultivation of cannabis in 2018, and the Cannabis for Private Purposes Act was signed in 2024, so an adult smoking at home is within the law. Buying it, selling it, or smoking it in public remains illegal, and the retail 'cannabis clubs' operate in a grey zone that is periodically raided. Everything harder carries heavy sentences.",
+          "severity": "essential",
+          "do": "Keep any private use strictly private and indoors",
+          "dont": "Smoke in a park, on a beach or in a car, or buy from a street dealer"
+        },
+        {
+          "title": "Progressive law, uneven reality",
+          "body": "South Africa's 1996 constitution was the first in the world to outlaw discrimination on the basis of sexual orientation, and it legalised same-sex marriage in 2006, the first country in Africa to do so. Cape Town and Johannesburg have large, open scenes. Attitudes in rural areas and townships are far more conservative, and violence against Black lesbian women in particular is a documented problem, so read the setting rather than assuming the law protects you socially.",
+          "severity": "essential",
+          "do": "Be as open as you like in Cape Town, and read the room in rural areas",
+          "dont": "Assume constitutional protection translates into safety in every neighbourhood"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a small shop in Durban to ask for directions. What do you do first?",
+      "options": [
+        "Greet the shopkeeper, ask how they are, and wait for the answer",
+        "Ask your question clearly and politely",
+        "Hold up your phone with the map open",
+        "Wait quietly to be approached"
+      ],
+      "answer": 0,
+      "explain": "The greeting is not a preamble here, it is the transaction. Leading with your question suggests you have decided the person is a service rather than a human being.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "An older Afrikaans-speaking neighbour introduces himself. How should you address him?",
+      "options": [
+        "By his first name straight away",
+        "Oom, followed by his first name",
+        "Just his surname, with nothing in front",
+        "Boss, as a friendly joke"
+      ],
+      "answer": 1,
+      "explain": "Oom, uncle, and Tannie, aunt, are the standard respectful forms of address for anyone noticeably older in Afrikaans, and they are used by strangers, not just family.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "A South African invites you to a braai at three on Saturday. What do you take?",
+      "options": [
+        "Nothing — bringing food would imply the host cannot provide",
+        "A dessert to share, and only that",
+        "Meat for yourself, drinks, and a bag of ice",
+        "A bottle of olive oil and some artisan bread"
+      ],
+      "answer": 2,
+      "explain": "Unless told otherwise, a braai is bring-your-own meat and drinks, all cooked on one communal fire. Ice always runs out, so it is the most welcome thing you can carry.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You are standing at the braai and the coals look badly uneven. What do you do?",
+      "options": [
+        "Pick up the tongs and rearrange them",
+        "Add more wood to fix it yourself",
+        "Announce to the group that the fire needs work",
+        "Leave it alone and offer to fetch the braaier a cold drink"
+      ],
+      "answer": 3,
+      "explain": "The person who lit the fire owns the fire and the tongs until the meat comes off. Company and a fresh drink are the correct contribution.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "An elder in a Xhosa home hands you a full plate with both hands. How do you take it?",
+      "options": [
+        "With both hands, or your right hand with your left touching your forearm",
+        "With one hand, casually, while you carry on talking",
+        "With your left hand so your right stays free to shake hands",
+        "Wait for her to put it down on the table in front of you"
+      ],
+      "answer": 0,
+      "explain": "Two hands, or a right hand supported at the forearm or elbow, is the standard marker of respect when giving or receiving anything, and older people notice it immediately.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You arrive at a family home for lunch and the domestic worker opens the door. What now?",
+      "options": [
+        "Greet her properly and introduce yourself before you do anything else",
+        "Ask her to fetch your host",
+        "Hand her your jacket and head inside",
+        "Nod briefly and walk through to the lounge"
+      ],
+      "answer": 0,
+      "explain": "How a visitor treats household staff is watched closely. She gets the same greeting and the same introduction as anyone else in the house.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "A colleague says she will send you the file just now. When should you expect it?",
+      "options": [
+        "Within the next minute",
+        "Within about five minutes",
+        "Later today, possibly",
+        "She is telling you politely that she will not send it"
+      ],
+      "answer": 2,
+      "explain": "Now now means shortly, just now means at some point later, and now means eventually. If you need a real deadline, ask warmly for a real time.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You show a South African a photo of your new baby and he says: Shame! What does he mean?",
+      "options": [
+        "He pities you and the child",
+        "It is a mild insult about the photo",
+        "He would like you to put your phone away",
+        "It is pure warmth — the local equivalent of aww"
+      ],
+      "answer": 3,
+      "explain": "Shame, said softly, expresses affection, sympathy or delight. It carries none of the sense of disgrace it has in other English-speaking countries.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You have spent the day hiking Table Mountain and have dinner booked in Cape Town. What do you wear?",
+      "options": [
+        "The hiking gear — nobody dresses up in a beach city",
+        "Smart casual: a collared shirt or a dress, with proper shoes",
+        "Beachwear, since the restaurant is near the water",
+        "A full suit and tie"
+      ],
+      "answer": 1,
+      "explain": "South Africans make real effort for an evening out, and outdoor kit at dinner marks you instantly. Some Johannesburg venues will refuse trainers and shorts outright.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You are invited to a funeral in a rural Eastern Cape village. How do you dress?",
+      "options": [
+        "Bright traditional print, to celebrate the life",
+        "Anything dark, casual is fine",
+        "Dark, formal clothing, with a headscarf if you are a woman",
+        "Business casual, sunglasses on"
+      ],
+      "answer": 2,
+      "explain": "Funerals are large, formal community events. Dark formal clothes are expected, and a doek, or headscarf, is customary for women in many rural and church settings.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your 9am Johannesburg meeting starts at 9.25 because your contact was stuck on the N1. How do you read it?",
+      "options": [
+        "As a warning sign about how they will handle the contract",
+        "As normal — Johannesburg traffic is a genuine and accepted excuse",
+        "As grounds to shorten the meeting to make your point",
+        "As a reason to reschedule for another day"
+      ],
+      "answer": 1,
+      "explain": "Corporate South Africa aims to be punctual, but the traffic is genuinely brutal and everyone builds it into their expectations. Do the same and add an hour of slack.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "A prospective supplier keeps mentioning their B-BBEE level. Why does it matter?",
+      "options": [
+        "It is a tax bracket that affects their pricing",
+        "It is a workplace safety certification",
+        "It is their empowerment scorecard, which affects who can win contracts with them",
+        "It is a credit rating issued by the banks"
+      ],
+      "answer": 2,
+      "explain": "Broad-Based Black Economic Empowerment scores cover ownership, management and procurement, and they directly shape commercial relationships. Treat it as a normal business fact.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "You pull into a petrol station outside Bloemfontein. What happens next?",
+      "options": [
+        "You pump your own fuel and pay the cashier inside",
+        "You pay at the pump by card, then fill up",
+        "You pump the fuel and an attendant comes to take payment",
+        "An attendant fills the tank and cleans your windscreen, and you tip R10 to R20"
+      ],
+      "answer": 3,
+      "explain": "There is no self-service in South Africa. Attendants fill, clean and check, and the small tip is a meaningful part of their income, so keep small notes in the car.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You stop at a red robot in Johannesburg after dark. Where should your handbag be?",
+      "options": [
+        "On the passenger seat where you can reach it",
+        "On your lap, held tightly",
+        "In the boot, out of sight, with the doors locked",
+        "Hanging on the back of the headrest"
+      ],
+      "answer": 2,
+      "explain": "Smash-and-grab theft at intersections is specific and common. Bags go in the boot before you set off, not once you are already sitting at a red light.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "You want a photograph of a striking street scene on a township tour. What is the right move?",
+      "options": [
+        "Shoot quickly from the minibus window before anyone notices",
+        "Ask permission first and accept a refusal without argument",
+        "Offer someone money and then take the shot",
+        "Use a long lens from a distance so nobody is bothered"
+      ],
+      "answer": 1,
+      "explain": "Residents are tired of being photographed as scenery. Asking, showing people the picture, and using guides who actually live there are what change the dynamic.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "Where does South African law stand on cannabis?",
+      "options": [
+        "It is fully legal to buy and smoke anywhere",
+        "Adults may use and grow it privately, but public use and dealing remain illegal",
+        "It is completely illegal in every circumstance",
+        "It is legal only with a medical prescription"
+      ],
+      "answer": 1,
+      "explain": "The Constitutional Court decriminalised private adult use in 2018 and the Cannabis for Private Purposes Act followed in 2024, but selling it and smoking it in public are still offences.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Sawubona",
+      "roman": "Sawubona",
+      "english": "Hello (to one person)",
+      "context": "Zulu, understood nationwide; say sanibonani to a group"
+    },
+    {
+      "native": "Ngiyabonga",
+      "roman": "Ngiyabonga",
+      "english": "Thank you",
+      "context": "Zulu; enkosi in Xhosa, dankie in Afrikaans and everywhere"
+    },
+    {
+      "native": "Ngiyacela",
+      "roman": "Ngiyacela",
+      "english": "Please / I request",
+      "context": "Zulu; put it in front of a request to soften it"
+    },
+    {
+      "native": "Uxolo",
+      "roman": "Uxolo",
+      "english": "Sorry / excuse me",
+      "context": "Zulu and Xhosa; use it to apologise or squeeze past"
+    },
+    {
+      "native": "Hamba kahle",
+      "roman": "Hamba kahle",
+      "english": "Goodbye, go well",
+      "context": "Said to the person leaving; they answer sala kahle, stay well"
+    },
+    {
+      "native": "Howzit",
+      "roman": "Howzit",
+      "english": "Hi, how's it going",
+      "context": "South African English; a greeting, not a real question"
+    },
+    {
+      "native": "Lekker",
+      "roman": "Lekker",
+      "english": "Great / delicious / good",
+      "context": "Afrikaans, used by everyone, about food, weekends or anything"
+    },
+    {
+      "native": "Sharp sharp",
+      "roman": "Sharp sharp",
+      "english": "All good / got it / see you",
+      "context": "Agreement, thanks or goodbye, usually with a thumbs up"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Greet first, always — howzit before you ask anyone for anything",
+    "Keep R10 and R20 notes handy for car guards and petrol attendants",
+    "Never pump your own fuel; an attendant does it and you tip them",
+    "Bags in the boot and phone out of sight at every robot",
+    "Tip 10 to 15 per cent — service is almost never on the bill",
+    "Say just now only if you mean later; now now means soon",
+    "Book a local guide for townships and ask before photographing",
+    "Buy a local SIM — data is cheap and WhatsApp runs everything"
+  ],
+  "taboos": [
+    {
+      "title": "Saying the k-word, even as a quotation",
+      "why": "It is South Africa's gravest racial slur and prosecutable hate speech. A woman was sentenced to jail for a recorded rant using it, and no context makes it repeatable."
+    },
+    {
+      "title": "Displaying the old 1928 to 1994 flag",
+      "why": "An Equality Court ruling in 2019 found that gratuitous display of the apartheid-era flag amounts to hate speech. Wearing it on a T-shirt is not an edgy souvenir choice."
+    },
+    {
+      "title": "Xenophobic shorthand about other Africans",
+      "why": "Violence against Zimbabwean, Mozambican, Somali and Nigerian migrants has erupted repeatedly since 2008. Repeating the slurs you hear, even lightly, puts you on the wrong side of something lethal."
+    },
+    {
+      "title": "Hiking Table Mountain alone at dawn or dusk",
+      "why": "Muggings on the quieter trails are frequent enough that locals go in groups and stick to main routes. Take the cable car down if the light is going."
+    },
+    {
+      "title": "Buying rhino horn, ivory or abalone",
+      "why": "All are illegal to trade or export and are policed hard, with poaching syndicates driving long prison sentences. Even a curio can end your trip at the airport."
+    },
+    {
+      "title": "Pitying the country to its own people",
+      "why": "South Africans criticise their politics relentlessly and expect visitors to listen rather than agree enthusiastically. Sympathy from a tourist reads as condescension."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "The three-part handshake with a thumb clasp",
+      "meaning": "Standard grip, slide up to clasp thumbs, slide back — the everyday South African handshake",
+      "warning": false
+    },
+    {
+      "gesture": "Right hand offered with the left touching your right forearm",
+      "meaning": "Respect when giving or receiving, especially with elders — the two-handed version works too",
+      "warning": false
+    },
+    {
+      "gesture": "Index finger held straight up at the roadside",
+      "meaning": "The minibus taxi signal for the city centre in Johannesburg; each route has its own sign",
+      "warning": false
+    },
+    {
+      "gesture": "Two quick flashes of your hazard lights",
+      "meaning": "Thank you, after a driver has pulled onto the shoulder to let you past",
+      "warning": false
+    },
+    {
+      "gesture": "Pointing at a person with one finger",
+      "meaning": "Confrontational and disrespectful, particularly towards an elder — gesture with an open hand",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "The national anthem moves through five of the country's languages — Xhosa, Zulu, Sesotho, Afrikaans and English — and changes key halfway through.",
+    "South African Sign Language became the country's twelfth official language in 2023, joining the eleven spoken ones.",
+    "The world's first human heart transplant was performed at Groote Schuur Hospital in Cape Town in December 1967 by Christiaan Barnard.",
+    "The country has three capitals: Pretoria runs the government, Cape Town holds parliament and Bloemfontein hosts the appeal courts.",
+    "After years of daily scheduled blackouts, South Africa passed a full year without a single minute of load shedding in May 2026 — and almost every household still owns a rechargeable lamp.",
+    "Bunny chow, Durban's curry served in a hollowed-out loaf, contains no rabbit — it was invented so workers could carry a curry lunch without a plate."
+  ],
+  "tipping": {
+    "summary": "Tipping is wages here — 10 to 15 per cent, plus coins for car guards and pump attendants",
+    "restaurant": "10 to 15 per cent; service is almost never included",
+    "taxi": "Round up, or 10 per cent on a metered or e-hailed ride",
+    "hotel": "R20 to R50 per bag; around R20 a night for housekeeping",
+    "cafeBar": "10 per cent at a table; round up at a counter"
+  },
+  "bestPhrase": "Sawubona (I see you) — the Zulu hello that opens almost any door in South Africa"
+}

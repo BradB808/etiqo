@@ -1,0 +1,464 @@
+{
+  "id": "cd",
+  "tagline": "Greet everyone, dress sharp, keep the camera down",
+  "overview": "The DRC is vast, young and loud in the best possible sense: a country of more than 200 languages where French does the paperwork, Lingala runs the street and Congolese rumba is close to a national religion. Social life is built on unhurried greetings, deference to elders and a real conviction that how you dress is how you respect the people in front of you. Underneath that warmth sit hard practical rules about cameras, uniforms and politics that visitors ignore at genuine cost.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 2,
+    "directness": 3,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 5
+  },
+  "greeting": {
+    "native": "Mbote",
+    "roman": "Mbote",
+    "english": "Hello",
+    "note": "Say it with a handshake; between friends the grip ends with your thumbs sliding apart and a snap of the middle fingers."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Greetings are slow, physical and individual — you greet every single person present, then do the round again on your way out. 'Mbote' works across Kinshasa and the west; in Lubumbashi, Goma and Bukavu, Swahili takes over.",
+      "rules": [
+        {
+          "title": "Mbote, then the news",
+          "body": "'Mbote' is hello in Lingala, and it is only the opening move. The follow-up is 'Sango nini?' — what's the news — answered with 'Sango te', no news, meaning all is well. Skipping straight to your actual question reads as cold, and in the east you would swap all of this for Swahili 'Jambo' or 'Habari'.",
+          "severity": "important",
+          "do": "Open with 'Mbote', ask 'Sango nini?', and let the answer land before your question",
+          "dont": "Don't launch into what you want before the greeting has run its course"
+        },
+        {
+          "title": "Shake every hand, snap the thumb",
+          "body": "You greet each person in the room one by one, oldest first, and repeat the whole round when you leave. Between friends the handshake finishes with your thumbs sliding apart and a snap of the middle fingers — let the Congolese person lead that, don't force it. Right hand always.",
+          "severity": "important",
+          "do": "Work round the room one handshake at a time, greeting the eldest person first",
+          "dont": "Don't offer a group wave, and never shake or hand anything over left-handed"
+        },
+        {
+          "title": "Papa, mama and yaya",
+          "body": "Older men are 'papa', older women are 'mama', and a slightly older peer is 'yaya' — warm, standard, expected, not quaint. In French, stay on 'vous' with anyone senior until they tell you otherwise. Age generally outranks job title in the room.",
+          "severity": "good-to-know",
+          "do": "Call older people 'papa' and 'mama', and stay on 'vous' until invited to 'tu'",
+          "dont": "Don't use an elder's first name just because a younger colleague did"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Food is shared, eaten mostly with the right hand, and offered generously by people who may have very little. Fufu — a stiff cassava dough — with pondu (cassava leaves), grilled fish and pili-pili is the everyday core.",
+      "rules": [
+        {
+          "title": "Right hand, small ball, deep dip",
+          "body": "A bowl of water comes round before eating; wash even if your hands look clean. Pinch off a lump of fufu with your right hand, roll it into a ball, press a dent into it and use that to scoop pondu, beans or fish. The left hand stays in your lap.",
+          "severity": "important",
+          "do": "Wash when the bowl comes, then eat right-handed from the dish nearest you",
+          "dont": "Don't ask for cutlery for fufu or reach across the table to a far dish"
+        },
+        {
+          "title": "Wait for the elder to begin",
+          "body": "The most senior person at the table starts, and in many homes a short prayer comes first. Take a modest portion on the first pass — you will be pressed to take more, and accepting the second serving is the compliment. Kinshasa eats late; dinner often gets going after eight.",
+          "severity": "important",
+          "do": "Let the eldest start, take a small first helping and accept the top-up",
+          "dont": "Don't serve yourself before the host or the eldest person has served themselves"
+        },
+        {
+          "title": "The big bottle is for sharing",
+          "body": "Beer arrives in large bottles — Primus, Skol, Tembo — and gets poured out for everyone rather than swigged from the neck. Whoever invited you pays, and haggling over the bill in public is bad form. Plenty of Congolese don't drink at all for church reasons, and a polite refusal costs nothing.",
+          "severity": "good-to-know",
+          "do": "Order the big bottle, pour for others first and say 'sante' before you drink",
+          "dont": "Don't split the bill item by item when someone has clearly invited you"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Homes open readily and the hospitality often outstrips the household budget — which is precisely why what you bring, and how you accept, carries weight.",
+      "rules": [
+        {
+          "title": "Never arrive with empty hands",
+          "body": "A crate of Primus, a bag of sugar or rice, bread, or sweets for the children all land well; flowers barely register. If there are small kids in the house, something for them is remembered far longer than anything for the adults. Hand it over with your right hand, left hand touching your right forearm.",
+          "severity": "important",
+          "do": "Bring drinks, sugar or something for the children and present it with two hands",
+          "dont": "Don't turn up with nothing because the invitation sounded casual"
+        },
+        {
+          "title": "Eat something, even a spoonful",
+          "body": "Food appears whether or not you are hungry, and a flat refusal reads as rejecting the household rather than the meal. Take a little, praise it out loud, and say you have already eaten if you genuinely cannot manage more. Turning down a glass of water is fine; turning down everything is not.",
+          "severity": "important",
+          "do": "Accept a small portion and finish it, even if you have just eaten",
+          "dont": "Don't wave the plate away or explain your diet at length"
+        },
+        {
+          "title": "Envelopes at weddings and mourning",
+          "body": "Life events run on collective contribution: weddings, the 'dot' dowry negotiations, and above all 'deuil' — the days of mourning when a family's house and street fill with visitors. If a colleague loses a relative, you go, you sit for a while, and you leave a discreet envelope of cash with an elder.",
+          "severity": "important",
+          "do": "Visit a bereaved colleague's family in person and leave money quietly",
+          "dont": "Don't send a message instead of showing up when a family is in mourning"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Conversation is loud, funny, physical and stuffed with proverbs. What it is not is blunt — refusals arrive wrapped, and you are expected to hear the wrapping.",
+      "rules": [
+        {
+          "title": "Loud is warm, not angry",
+          "body": "Congolese conversation runs at volume, with overlapping voices, laughter and a lot of hands. A heated-sounding exchange in a bar or a shared taxi is usually just conversation. Match some of that energy — staying quiet and clipped reads as arrogance rather than good manners.",
+          "severity": "good-to-know",
+          "do": "Relax into the volume, laugh, and let people talk over you without bristling",
+          "dont": "Don't shush anyone or assume raised voices mean a fight is brewing"
+        },
+        {
+          "title": "Hear the soft no",
+          "body": "'On va voir', 'demain' and 'il n'y a pas de probleme' can all mean no. Saying a flat no to a guest or a superior is rude here, so refusal arrives disguised as delay. Ask again a day later in different words, and judge by what actually happens rather than what was promised.",
+          "severity": "important",
+          "do": "Re-ask the next day in different words if you got 'on va voir'",
+          "dont": "Don't treat a cheerful 'no problem' as a firm commitment"
+        },
+        {
+          "title": "Ask about the war, don't rule on it",
+          "body": "Congolese people discuss the conflict in the Kivus, Rwanda and their own government constantly and with real feeling. Questions from a visitor are welcome; verdicts are not — and in a bar, an office or a taxi you have no idea who is listening. Listen, ask, keep your conclusions to yourself.",
+          "severity": "essential",
+          "do": "Ask open questions about people's own experience and let them set the limits",
+          "dont": "Don't hold forth on Congolese politics in public or record the conversation"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Kinshasa reads clothes closely. This is the homeland of la Sape, where dressing beautifully is treated as self-respect, and turning up crumpled is read as not bothering with the people you came to see.",
+      "rules": [
+        {
+          "title": "La Sape sets the bar",
+          "body": "Congolese urban style is famously sharp — pressed shirts, real colour sense, shoes with a shine — and it is maintained in a city of dust and unreliable water, which is the point. Sapeurs take it to performance level, but the everyday standard is already high. Scruffy does not read as humble here; it reads as disrespectful.",
+          "severity": "important",
+          "do": "Iron your shirt and clean your shoes before any meeting, meal or church visit",
+          "dont": "Don't live in hiking gear and quick-dry travel clothes on city days"
+        },
+        {
+          "title": "Shorts are for children and the beach",
+          "body": "An adult man in shorts around Kinshasa or Lubumbashi looks either lost or fresh from the pool. Long trousers are the default even at 33 degrees. Women wear everything from tailored dresses to a pagne, the wax-print wrapper, and very short skirts draw comment outside nightlife districts.",
+          "severity": "good-to-know",
+          "do": "Wear long trousers in town and keep shorts for the river or the hotel pool",
+          "dont": "Don't use beachwear or gym kit as street clothes in the city"
+        },
+        {
+          "title": "Sunday best is literal",
+          "body": "Church is the social centrepiece of the week and people dress for it: suits, spectacular outfits, hats. If you are invited to a service, dress up rather than down, and note that many women cover their heads in Kimbanguist and older Protestant congregations. Photography inside is often fine, but ask first.",
+          "severity": "good-to-know",
+          "do": "Dress as smartly as you can manage if you're invited to a Sunday service",
+          "dont": "Don't roll into church in jeans and trainers because it's the weekend"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Business is hierarchical, conducted in French and built on relationships, and almost nothing is settled at a first meeting.",
+      "rules": [
+        {
+          "title": "Greet the most senior person first",
+          "body": "Rank is visible and respected: shake hands starting with the most senior person present, and use titles — 'Monsieur le Directeur', or 'Excellence' for a minister. Decisions come from the top, so hours spent with the junior team rarely move anything on their own.",
+          "severity": "important",
+          "do": "Identify the senior decision-maker, greet them first and address them by title",
+          "dont": "Don't expect a middle manager to sign anything off without the boss"
+        },
+        {
+          "title": "You be punctual; expect elasticity",
+          "body": "Kinshasa traffic alone makes fixed timings optimistic, and meetings routinely begin 30 to 60 minutes late. Arrive on time anyway — a late visitor is noticed — and keep the rest of the day loose. Very little happens between midday and around two.",
+          "severity": "good-to-know",
+          "do": "Arrive on time, bring something to read, and leave the afternoon unbooked",
+          "dont": "Don't stack three meetings in one day across different parts of Kinshasa"
+        },
+        {
+          "title": "Paperwork in French, deals on WhatsApp",
+          "body": "Contracts, letters and anything official are in French, and stamps and wet signatures still outrank email. Day to day, the real business happens on WhatsApp, including with senior people. You will also meet requests for 'matabish', an unofficial facilitation payment — and your own country's bribery laws follow you here.",
+          "severity": "essential",
+          "do": "Have documents drafted in French and keep a WhatsApp thread with each contact",
+          "dont": "Don't pay 'matabish' to speed up an official process — that is bribery"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Kinshasa is one of the largest cities on earth and it runs on improvisation. Two things land visitors in real trouble: cameras and cash.",
+      "rules": [
+        {
+          "title": "Keep the camera in your bag",
+          "body": "Photographing anything official — soldiers, police, airports, bridges, ports, ministries, the presidential palace — can get you detained by police or the ANR intelligence service, and it happens to tourists regularly. Ask before photographing people, and expect to be asked for money. Formal permits exist and are worth arranging through a local guide.",
+          "severity": "essential",
+          "do": "Ask a local fixer what is safe to photograph, and ask each person before shooting",
+          "dont": "Don't photograph uniforms, checkpoints, bridges or government buildings"
+        },
+        {
+          "title": "Crisp dollars, small francs",
+          "body": "US dollars do the heavy lifting for hotels, tours and rent, but notes must be clean, unmarked and recent — a torn or old bill is simply refused, and small denominations are treated as a separate, lower-value currency. Congolese francs handle taxis, markets and street food. ATMs are unreliable outside big hotels, so carry more cash than feels sensible and split it up.",
+          "severity": "important",
+          "do": "Bring pristine recent dollar bills plus a thick stack of small franc notes",
+          "dont": "Don't count on cards or ATMs, or offer a creased or marked dollar note"
+        },
+        {
+          "title": "Shared taxis, wewa motos, roadblocks",
+          "body": "Kinshasa taxis run fixed routes and you pay per seat — call your destination through the window before you get in. 'Wewa' motorbike taxis are faster and considerably more dangerous. Police stops are routine: carry a photocopy of your passport and visa, stay friendly, and never let an argument with a uniform escalate.",
+          "severity": "important",
+          "do": "Carry a passport photocopy, agree the fare first, and stay calm at every stop",
+          "dont": "Don't argue with police or hand over your original passport at a roadblock"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "The DRC is overwhelmingly Christian and visibly so — Catholic, Protestant, the Congolese-founded Kimbanguist church and an enormous wave of revival churches. Faith is not a private matter here, and neither is the spirit world.",
+      "rules": [
+        {
+          "title": "Sunday morning belongs to church",
+          "body": "Services run for hours and are the social event of the week, complete with choirs, brass and dancing. Nothing else gets scheduled Sunday morning, and asking a colleague to work then will not go down well. An invitation to a service is a real compliment: go, sit through it, and put something in the collection.",
+          "severity": "good-to-know",
+          "do": "Keep Sunday mornings free and accept a church invitation if one comes",
+          "dont": "Don't book meetings, drivers or deliveries for Sunday morning"
+        },
+        {
+          "title": "Kindoki is not a joke",
+          "body": "Belief in 'kindoki' — witchcraft — runs across denominations and social classes, and accusations wreck real lives, including those of children thrown out of their homes. Jokes about sorcery, or teasing someone that they have been cursed, land very badly. Sudden illness, business failure and death are often explained this way, so tread carefully.",
+          "severity": "important",
+          "do": "Let people raise the subject themselves and take what they say seriously",
+          "dont": "Don't joke about curses, sorcerers or someone being 'bewitched'"
+        },
+        {
+          "title": "LGBTQ+: no ban, no protection",
+          "body": "Same-sex activity is not specifically criminalised in the DRC, but public indecency provisions have been used against LGBTQ+ people, there are no anti-discrimination protections, and social and church hostility is strong. Public affection between same-sex partners carries a real risk of harassment. Discretion is the practical position, in Kinshasa as much as anywhere else.",
+          "severity": "essential",
+          "do": "Keep same-sex relationships private and take advice from trusted local contacts",
+          "dont": "Don't read the absence of a specific law as meaning public safety"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a Kinshasa office where six people are working. What's the right move?",
+      "options": [
+        "Shake every person's hand individually, starting with the eldest",
+        "Wave hello to the room and go straight to your contact",
+        "Call 'Mbote!' from the doorway and take a seat",
+        "Greet only the person you came to see, quietly"
+      ],
+      "answer": 0,
+      "explain": "Greetings here are person-by-person, not broadcast. You do the round on arrival and again on the way out, starting with the most senior or oldest person.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "A bowl of fufu and pondu is set in front of you, with no cutlery. How do you eat it?",
+      "options": [
+        "Ask for a spoon so you don't make a mess",
+        "Lift the bowl and drink the sauce first",
+        "Break the fufu with both hands and pass it round",
+        "Roll a ball of fufu in your right hand and dip it in the sauce"
+      ],
+      "answer": 3,
+      "explain": "Fufu is right-hand food: pinch, roll, dent, scoop. The left hand stays out of the dish entirely, which is why the washing bowl comes round first.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You spot a great shot: a bridge over the Congo with soldiers standing on it. What do you do?",
+      "options": [
+        "Take it quickly from the hip so nobody notices",
+        "Ask one of the soldiers for permission first",
+        "Put the phone away and don't take it at all",
+        "Take it, and offer money if anyone objects"
+      ],
+      "answer": 2,
+      "explain": "Bridges, uniforms, airports and government buildings are all off-limits, and being caught photographing them can mean detention by police or the ANR.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You try to pay a Kinshasa hotel with a slightly torn US $50 note. What happens?",
+      "options": [
+        "It's refused — dollar notes must be clean, unmarked and recent",
+        "It's accepted, at a small discount for the damage",
+        "It's accepted and you get your change in francs",
+        "They add a handling fee and take it"
+      ],
+      "answer": 0,
+      "explain": "Damaged, marked or older US notes are routinely rejected across the DRC. Bring pristine bills, and keep francs for taxis, markets and street food.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "A Congolese colleague invites you to his family home for the first time. What do you take?",
+      "options": [
+        "Nothing — he said it was casual",
+        "A bunch of flowers for his wife",
+        "A crate of beer or a bag of sugar, plus sweets for the children",
+        "An expensive bottle of imported whisky"
+      ],
+      "answer": 2,
+      "explain": "Practical, shareable gifts are the norm and anything for the children is remembered longest. Flowers barely register, and turning up empty-handed does.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You ask for a document and are told 'on va voir, demain'. What does that usually mean?",
+      "options": [
+        "It will be ready first thing tomorrow",
+        "They need a payment before they can start",
+        "It's a soft no — don't build your plans on it",
+        "They didn't understand what you asked for"
+      ],
+      "answer": 2,
+      "explain": "A direct refusal is impolite, so no arrives dressed as delay. Ask again a day later in different words and judge by what actually happens.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "A Congolese friend tells you his shop failed because of kindoki. How should you respond?",
+      "options": [
+        "Laugh and ask who he thinks cursed him",
+        "Explain politely that witchcraft isn't real",
+        "Change the subject as quickly as you can",
+        "Take it seriously and ask what he plans to do next"
+      ],
+      "answer": 3,
+      "explain": "Belief in kindoki is widespread and accusations carry devastating real-world consequences. Treat it as you would any explanation someone believes.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "It's 33 degrees in Kinshasa and you have a client meeting. What do you wear?",
+      "options": [
+        "Shorts and a clean polo shirt",
+        "Hiking trousers and walking sandals",
+        "Long trousers, an ironed shirt and polished shoes",
+        "A t-shirt and your good jeans"
+      ],
+      "answer": 2,
+      "explain": "This is the country of la Sape: dressing well is treated as respect, not vanity. Heat is no excuse, and adult men in shorts read as tourists or teenagers.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your 9am meeting is empty at 9.40 and nobody has called. What now?",
+      "options": [
+        "Leave — you have clearly been stood up",
+        "Ring and complain about the delay",
+        "Rebook for the same time tomorrow",
+        "Wait it out; meetings here routinely start late"
+      ],
+      "answer": 3,
+      "explain": "Between traffic and a flexible sense of scheduling, a 30 to 60 minute start delay is normal. You still turn up on time — a late visitor gets noticed.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "In a Kinshasa bar someone asks what you think about Rwanda's role in the east. Best move?",
+      "options": [
+        "Give your honest verdict — they did ask",
+        "Ask about their own experience and mostly listen",
+        "Say you never discuss politics and walk away",
+        "Repeat the line from your embassy's briefing"
+      ],
+      "answer": 1,
+      "explain": "Congolese people discuss the conflict constantly, but a foreigner delivering verdicts in a public place is unwise — you don't know who is listening.",
+      "difficulty": 3,
+      "category": "communication"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Mbote",
+      "roman": "Mbote",
+      "english": "Hello",
+      "context": "Universal Lingala hello, with a handshake, to anyone"
+    },
+    {
+      "native": "Matondo mingi",
+      "roman": "Matondo mingi",
+      "english": "Thank you very much",
+      "context": "Lingala thanks; French 'merci' works everywhere too"
+    },
+    {
+      "native": "S'il vous plait",
+      "roman": "S'il vous plait",
+      "english": "Please",
+      "context": "French is the polite register in shops and offices"
+    },
+    {
+      "native": "Limbisa ngai",
+      "roman": "Limbisa ngai",
+      "english": "Sorry / forgive me",
+      "context": "For bumping into someone or a genuine apology"
+    },
+    {
+      "native": "Tokomonana",
+      "roman": "Tokomonana",
+      "english": "See you later",
+      "context": "The warm goodbye after you've shaken every hand again"
+    },
+    {
+      "native": "Ezali boni?",
+      "roman": "Ezali boni?",
+      "english": "How much is it?",
+      "context": "At the market, before the price doubles for foreigners"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Greet every person individually — and do the round again when you leave",
+    "Right hand only for eating, giving and receiving",
+    "Carry clean, recent, unmarked US dollar bills plus small franc notes",
+    "Keep a photocopy of your passport and visa on you for checkpoints",
+    "No photos of uniforms, bridges, airports or government buildings",
+    "Iron the shirt and clean the shoes — Kinshasa notices"
+  ],
+  "taboos": [
+    {
+      "title": "Calling the country Zaire",
+      "why": "The name died with Mobutu's rule in 1997. Using it reads as either ignorant or nostalgic for a dictatorship that hollowed the country out."
+    },
+    {
+      "title": "Taking sides on Rwanda and the Kivus",
+      "why": "Millions have died in the eastern wars and most Congolese have a personal stake. A visitor's confident verdict is offensive at best and dangerous in the wrong room."
+    },
+    {
+      "title": "Pointing a camera at a uniform",
+      "why": "Police and ANR agents treat it as a security matter. Travellers are regularly detained, and getting your phone and passport back can take hours and money."
+    },
+    {
+      "title": "Handing anything over left-handed",
+      "why": "The left hand is the bathroom hand. Passing money, food or a gift with it is a small, sharp insult that people notice immediately."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Finger-snap handshake",
+      "meaning": "Thumbs slide apart at the end of a handshake and snap — a sign of friendship and shared history. Follow, don't initiate.",
+      "warning": false
+    },
+    {
+      "gesture": "Beckoning with a crooked index finger",
+      "meaning": "How you call a dog or scold a child. Summon someone with your whole hand, palm down, fingers scraping towards you.",
+      "warning": true
+    },
+    {
+      "gesture": "A sharp hiss or 'tsss'",
+      "meaning": "The standard way to catch a waiter's or a taxi's attention — not rude here, and far more effective than waving.",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Congolese rumba was added to UNESCO's list of intangible cultural heritage in 2021, shared with the Republic of the Congo across the river.",
+    "Kinshasa is now the largest French-speaking city on earth, comfortably bigger than Paris.",
+    "Everyone quotes 'Article 15' — an imaginary fifteenth article of the constitution reading 'debrouillez-vous', fend for yourself.",
+    "Mobutu banned the Western suit and tie and replaced it with the 'abacost', a collarless jacket whose name comes from 'a bas le costume' — down with the suit."
+  ],
+  "tipping": {
+    "summary": "Not a historic tipping culture, but 5-10% is now expected anywhere that serves foreigners",
+    "restaurant": "5-10% if no service charge is already on the bill",
+    "taxi": "No tip — agree the fare or the seat price first",
+    "hotel": "$1-2 a bag; a couple of dollars a night for housekeeping",
+    "cafeBar": "Round up or leave your small franc notes"
+  },
+  "bestPhrase": "Mbote, sango nini? (Hello, what's the news? — the opener for absolutely everything)"
+}

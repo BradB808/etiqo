@@ -1,0 +1,464 @@
+{
+  "id": "hk",
+  "tagline": "Move fast, queue properly, tap twice for the tea",
+  "overview": "Hong Kong is a Cantonese city with a British administrative skeleton and a Chinese heart, and it runs at a speed that surprises first-time visitors. Efficiency is the local courtesy: queue neatly, keep left, order quickly, and don't take brusqueness personally — it isn't aimed at you. Beneath the pace sit older rules about face, luck and the number four that quietly govern everything from gift-giving to which floor your flat is on.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 5,
+    "directness": 3,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 2
+  },
+  "greeting": {
+    "native": "你好",
+    "roman": "Nei hou",
+    "english": "Hello",
+    "note": "A brief handshake and a nod is plenty; there is no bowing, no cheek-kissing and no hugging with people you've just met."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Hong Kong greetings are quick, low-contact and slightly formal at first meeting. The tricky part is names: most people carry a Chinese name, an English name and a family name that comes first, and knowing which to use is half the battle.",
+      "rules": [
+        {
+          "title": "Family name first, English name optional",
+          "body": "In Chan Tai-man, Chan is the family name and Tai-man is the given name, so he is Mr Chan. Most Hong Kongers also use an English given name, giving you Peter Chan — and Peter is what colleagues will call him. Use Mr, Ms or the job title plus the family name until you're told otherwise.",
+          "severity": "important",
+          "do": "Address people as Mr or Ms plus the first name in the Chinese order",
+          "dont": "Don't assume the last name printed on a card is the family name"
+        },
+        {
+          "title": "Keep the handshake brief and hands to yourself",
+          "body": "A light handshake, a nod and eye contact covers almost every introduction; a crushing grip reads as odd rather than confident. Hugging, back-slapping and cheek kisses are for close friends and returning family, not for new acquaintances. Older people may simply nod, which is complete in itself and does not need chasing with a handshake.",
+          "severity": "important",
+          "do": "Offer a light handshake, or mirror the nod if that's what you get",
+          "dont": "Don't hug or kiss on the cheek when meeting someone for the first time"
+        },
+        {
+          "title": "Jou san until lunch, then nei hou",
+          "body": "'Jou san' (good morning) is the greeting you'll hear all morning in lift lobbies and shops, and 'nei hou' works the rest of the day. Among friends and older neighbours, the real greeting is 'sik jo faan mei a?' — have you eaten yet? — which is a way of asking how you are, not an invitation to lunch.",
+          "severity": "good-to-know",
+          "do": "Say 'jou san' to your building's security guard each morning",
+          "dont": "Don't answer 'have you eaten?' with a detailed account of your meals"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Eating in Hong Kong is communal, fast and full of small signals. The tea rituals at yum cha are the ones visitors most often miss, and the ones locals most enjoy seeing a foreigner get right.",
+      "rules": [
+        {
+          "title": "Tap two fingers when your tea is poured",
+          "body": "When someone fills your cup, tap the table twice with your index and middle fingers bent — it is a silent thank you, said to date from an emperor travelling in disguise whose servants couldn't kowtow in public. You pour for everyone else before yourself, starting with the oldest. When the pot is empty, rest the lid ajar on the rim and staff will refill it.",
+          "severity": "important",
+          "do": "Fill everyone else's cup first, then tap twice when yours is filled",
+          "dont": "Don't wave at staff for more tea; just tilt the teapot lid open"
+        },
+        {
+          "title": "Chopstick rules that actually matter",
+          "body": "Never stand chopsticks upright in a bowl of rice — that is how incense is offered to the dead. Don't tap the bowl with them (a beggar's gesture) or use them to point. At a shared table, use the communal serving chopsticks (gung faai) if a set is provided, and it's entirely normal to lift your rice bowl to your mouth.",
+          "severity": "essential",
+          "do": "Rest chopsticks on the holder or across the bowl between mouthfuls",
+          "dont": "Don't plant chopsticks upright in rice, even as a joke"
+        },
+        {
+          "title": "Fight for the bill, then lose gracefully",
+          "body": "One person pays for everyone, and a brief tussle over who that is counts as good manners rather than theatre; among younger friends 'AA' (splitting) is increasingly normal, but let your host win the first round. Most sit-down restaurants add a 10 percent service charge, so check before adding anything. Reciprocate by hosting the next meal.",
+          "severity": "important",
+          "do": "Offer once, concede politely, and invite them out next time",
+          "dont": "Don't itemise the bill in front of an older Hong Kong host"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Hong Kong flats are small and often shared with parents, so socialising happens in restaurants far more than at home — an invitation inside is a real compliment. When gifts do change hands, the symbolism is taken seriously.",
+      "rules": [
+        {
+          "title": "Shoes off, two hands, and it stays wrapped",
+          "body": "Shoes come off inside the door of almost every Hong Kong home and slippers will be produced for you. Hand over any gift with both hands, and don't be surprised or offended when it's set aside unopened — opening it in front of you would look greedy. Bring fruit, good biscuits or pastries rather than flowers.",
+          "severity": "important",
+          "do": "Slip your shoes off at the threshold and hand the gift over with both hands",
+          "dont": "Don't press your host to open the gift while you're watching"
+        },
+        {
+          "title": "Never a clock, never in white",
+          "body": "Giving a clock sounds like 'sung zung', attending a funeral, and it is the classic disastrous gift; knives and scissors imply cutting the relationship, and white or black wrapping is for mourning. Go red and gold, and give in pairs rather than in fours. Green hats are a separate landmine: they imply the man's wife is unfaithful.",
+          "severity": "essential",
+          "do": "Wrap in red or gold, and give a pair of something rather than four",
+          "dont": "Don't give clocks, watches, knives, handkerchiefs or anything in white"
+        },
+        {
+          "title": "Lai see at Lunar New Year",
+          "body": "For roughly two weeks after Lunar New Year, married people and employers hand red packets of cash to unmarried juniors, children, doormen, cleaners and the woman who does their nails. Use crisp new notes in even amounts, never four, and never coins. Receive with both hands, say 'gung hei faat choi', and don't open it in front of the giver.",
+          "severity": "good-to-know",
+          "do": "Keep a stack of HK$20 lai see packets during the New Year fortnight",
+          "dont": "Don't hand over old creased notes or an amount containing a four"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Hong Kongers are transactionally direct and socially indirect: they'll tell you the price flatly and the bad news obliquely. Face — yours, theirs, and their boss's — sits behind most of what is left unsaid.",
+      "rules": [
+        {
+          "title": "M goi and do je are two different thank-yous",
+          "body": "'M goi' thanks someone for an action or service — the waiter, the person holding the lift, a stranger who moved aside — and doubles as 'excuse me' and 'please'. 'Do je' thanks someone for a gift or a personal favour. Mixing them up is harmless but using them correctly gets you an actual smile.",
+          "severity": "good-to-know",
+          "do": "Say 'm goi' to staff and 'do je' when someone gives you something",
+          "dont": "Don't say 'do je' to a waiter who has just brought your food"
+        },
+        {
+          "title": "Nobody will say no to your face",
+          "body": "'Maybe', 'it might be difficult', 'we'll look into it' and a long pause are all refusals. Pushing for a definite answer in front of others forces someone to lose face and hardens the no. Raise the awkward point privately, one-to-one, and give them a way to decline without saying the word.",
+          "severity": "important",
+          "do": "Take 'a bit difficult' as a no and offer an alternative",
+          "dont": "Don't correct or contradict someone in front of their colleagues"
+        },
+        {
+          "title": "Cantonese is the street language",
+          "body": "Cantonese is what the city actually speaks; English is an official language, used routinely in business, law and signage, and it's the safe default if you don't speak Chinese. Mandarin is widely understood but is not the local tongue, and defaulting to it can land differently depending on who you're talking to. Even three words of Cantonese buys a lot of goodwill.",
+          "severity": "important",
+          "do": "Open in English, and sprinkle in 'm goi' and 'jou san'",
+          "dont": "Don't assume Cantonese and Mandarin are interchangeable here"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Hong Kong is a dressed-up city where appearance is read as competence, and it is also a city air-conditioned to arctic temperatures. Both facts should shape what goes in your bag.",
+      "rules": [
+        {
+          "title": "Business dress is dark, sharp and pressed",
+          "body": "In Central, finance and law still mean a proper suit and polished shoes despite 33 degrees and 90 percent humidity; creative and tech offices are smarter than their Western equivalents. Grooming is noticed, and so are shoes and bags. Change into a fresh shirt at the office rather than turning up damp.",
+          "severity": "important",
+          "do": "Wear a jacket to any first meeting in Central or Admiralty",
+          "dont": "Don't turn up to a bank meeting in chinos and an open collar"
+        },
+        {
+          "title": "Carry a layer for the air conditioning",
+          "body": "Malls, offices, cinemas, buses and restaurants are kept genuinely cold, and locals carry a cardigan or light jacket all summer for exactly this. A scarf in your bag also covers your shoulders if you end up at a temple. Umbrellas do double duty here: rain in the morning, shade in the afternoon.",
+          "severity": "good-to-know",
+          "do": "Keep a light layer and a compact umbrella in your bag year-round",
+          "dont": "Don't plan a whole day out in a vest top and expect to be warm indoors"
+        },
+        {
+          "title": "Swimwear stays at the beach",
+          "body": "Shorts, sandals and hiking kit are completely normal at weekends, but bare chests and bikini tops are for the sand at Repulse Bay or Shek O, not the MTR ride home. At Man Mo Temple, the Big Buddha at Po Lin and Wong Tai Sin, cover shoulders and knees and remove your hat before entering.",
+          "severity": "important",
+          "do": "Throw a t-shirt on for the journey back from the beach",
+          "dont": "Don't enter a temple in a vest, short shorts or a hat"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Hong Kong business is fast, contract-literate and hierarchical underneath a relaxed surface. Decisions come from the top, meetings start when they say they start, and your card is your introduction.",
+      "rules": [
+        {
+          "title": "Early is on time",
+          "body": "Meetings begin at the stated minute and people are visibly annoyed by lateness, because everyone's diary is stacked back to back. Build in extra time for MTR interchanges and Central's lift queues, and message immediately if you're running behind. A meeting scheduled for an hour will end at the hour.",
+          "severity": "essential",
+          "do": "Aim to arrive five to ten minutes early and message if delayed",
+          "dont": "Don't overrun the slot; the next meeting is already waiting outside"
+        },
+        {
+          "title": "The business card is a small ceremony",
+          "body": "Present and receive cards with both hands, Chinese side up if it has one, starting with the most senior person present. Read the card properly — title and company — before setting it on the table in front of you for the rest of the meeting. Writing on someone's card or stuffing it in a back pocket is a genuine insult.",
+          "severity": "essential",
+          "do": "Take the card with both hands, read it, and lay it on the table",
+          "dont": "Don't shove a card in your pocket or scribble notes on it"
+        },
+        {
+          "title": "It's WhatsApp, not WeChat",
+          "body": "Hong Kong runs on WhatsApp for work — group chats for projects, decisions confirmed by message, replies expected late into the evening. WeChat is used mainly for mainland counterparts. Expect long hours, a culture of responsiveness, and a Saturday message being entirely normal.",
+          "severity": "good-to-know",
+          "do": "Ask for a WhatsApp number and expect to be added to a project group",
+          "dont": "Don't assume an email sent at 6pm can wait until Monday"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Public life in Hong Kong is disciplined, dense and heavily fined. The MTR is the fastest way to see how the city works: everybody knows the rules and quietly enforces them on each other.",
+      "rules": [
+        {
+          "title": "MTR: no food, no drink, stand on the right",
+          "body": "Eating or drinking anywhere inside the paid area — including water — carries a HK$2,000 fine, and locals will tell you off before an inspector does. Stand right on escalators so walkers pass on the left, let passengers off before boarding, and tap in and out with an Octopus card, which also pays in convenience stores, minibuses and ferries.",
+          "severity": "essential",
+          "do": "Get an Octopus card and finish your coffee before the turnstile",
+          "dont": "Don't sip a bottle of water on the platform or the train"
+        },
+        {
+          "title": "Queue, and don't drop anything",
+          "body": "Queues form for buses, taxis, lifts and street food, and pushing in provokes immediate public comment. Littering, spitting and failing to clean up after a dog carry a HK$3,000 fixed penalty, and smoking is banned indoors, on public transport, in parks and on most beaches. Bins are everywhere; use them.",
+          "severity": "important",
+          "do": "Join the back of the queue, even when it snakes around the block",
+          "dont": "Don't drop cigarette ends or wrappers — enforcement officers are real"
+        },
+        {
+          "title": "Typhoon 8 shuts the city",
+          "body": "When the Observatory hoists Signal 8 or a black rainstorm warning, offices, schools, shops and most transport stop within a couple of hours and everyone goes home; when it drops, work resumes within two hours. Ferries and flights go first. Check hko.gov.hk daily between May and October and don't try to be the hero who still makes the meeting.",
+          "severity": "important",
+          "do": "Check the Observatory each morning in typhoon season and stock some food",
+          "dont": "Don't head to the airport or a hike once Signal 8 is up"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Two very different belief systems shape daily life: an everyday Chinese folk religion of luck, numbers and feng shui, and a legal environment around politics that has changed sharply since 2020. Both are worth understanding before you speak.",
+      "rules": [
+        {
+          "title": "Politics is legally sensitive ground",
+          "body": "The National Security Law of 2020 and the Safeguarding National Security Ordinance of 2024 create offences including secession, subversion, sedition and collusion, and they have been applied to speech, publications and slogans. Protest-era slogans, flags, songs and memorabilia carry genuine legal risk. Let locals steer political conversation, and don't push a colleague to state a view.",
+          "severity": "essential",
+          "do": "Let Hong Kong friends set the limits of any political conversation",
+          "dont": "Don't carry, wear or post protest slogans, flags or related merchandise"
+        },
+        {
+          "title": "Four is death, eight is fortune",
+          "body": "The word for four sounds like the word for death, so buildings skip the 4th, 14th and 24th floors and flats on them sell cheaper; eight sounds like prosperity and drives car plate and phone number prices to absurd heights. Feng shui is taken seriously by developers and banks, not just grandmothers. Don't joke about someone's lucky number or move their furniture.",
+          "severity": "good-to-know",
+          "do": "Choose amounts, gifts and dates that avoid four and favour eight",
+          "dont": "Don't laugh at feng shui arrangements in an office or a home"
+        },
+        {
+          "title": "LGBTQ+ travellers: legal, urban, unmarried",
+          "body": "Same-sex activity is legal with an equal age of consent, and Hong Kong is one of the more relaxed places in the region day to day, with a visible scene in Central and Sheung Wan and an annual Pride march. Same-sex marriage is not recognised. Older and more traditional families remain conservative, so public affection draws stares outside the central districts.",
+          "severity": "important",
+          "do": "Expect an easy time in Central; dial it down in older neighbourhoods",
+          "dont": "Don't assume legal recognition of a partnership for visas or hospitals"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "At yum cha, the person next to you fills your teacup. What do you do?",
+      "options": [
+        "Tap the table twice with two bent fingers",
+        "Say 'do je' loudly and raise the cup",
+        "Fill their cup immediately in return",
+        "Bow your head slightly over the cup"
+      ],
+      "answer": 0,
+      "explain": "The two-finger tap is a silent thank you at the tea table — quicker and more local than saying it out loud.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You're on the MTR platform in July with an unfinished bottle of water. What's correct?",
+      "options": [
+        "Drink it quickly before the train arrives",
+        "Sip it discreetly on the train — water is exempt",
+        "Finish or bin it before you tap through the gate",
+        "Drink it only while the train is stationary"
+      ],
+      "answer": 2,
+      "explain": "Eating and drinking anywhere in the MTR paid area, water included, carries a HK$2,000 fine — and other passengers will say something first.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "Your Hong Kong colleague is retiring and you want to give a good farewell gift. Which do you avoid?",
+      "options": [
+        "A bottle of good whisky",
+        "An expensive wristwatch or clock",
+        "A box of premium tea",
+        "A hamper of fruit and pastries"
+      ],
+      "answer": 1,
+      "explain": "Giving a clock sounds like 'attending a funeral' in Cantonese, and it is the classic gift disaster. Watches sit uncomfortably close for the same reason.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "A supplier says your proposed deadline 'might be a bit difficult'. What have you been told?",
+      "options": [
+        "They want more money for the same deadline",
+        "They need you to escalate it to their boss",
+        "It's fine but they want acknowledgement of the effort",
+        "It's a no — expect the date to slip"
+      ],
+      "answer": 3,
+      "explain": "Flat refusals cost face, so no arrives wrapped in 'difficult'. Pressing publicly for a yes just makes the answer harder to change later.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You're handed a business card at a meeting in Central. What's the correct handling?",
+      "options": [
+        "Take it with both hands, read it, place it on the table",
+        "Take it, thank them, and file it in your wallet",
+        "Take it and note their extension on the back",
+        "Take it with one hand and pass yours over simultaneously"
+      ],
+      "answer": 0,
+      "explain": "The card stands in for the person: two hands, a proper read, and it stays visible on the table until the meeting ends.",
+      "difficulty": 1,
+      "category": "businessWork"
+    },
+    {
+      "q": "You're leaving a beach at Shek O to take the bus back into town. What do you do first?",
+      "options": [
+        "Nothing — beach clothes are fine on Hong Kong buses",
+        "Put a t-shirt and shorts on over your swimwear",
+        "Sit at the back so nobody is bothered",
+        "Wrap a towel around and keep the swimwear on"
+      ],
+      "answer": 1,
+      "explain": "Swimwear is for the sand. Covering up for the journey is a basic courtesy on public transport here.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "A waiter brings your noodles at a cha chaan teng. What do you say?",
+      "options": [
+        "Do je",
+        "Gung hei",
+        "M goi",
+        "Jou san"
+      ],
+      "answer": 2,
+      "explain": "'M goi' thanks someone for a service or action; 'do je' is for gifts and personal favours.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You meet Mr Chan Tai-man, who also goes by Peter. In a first email, how do you open?",
+      "options": [
+        "Dear Tai-man",
+        "Dear Mr Tai-man",
+        "Dear Chan",
+        "Dear Mr Chan"
+      ],
+      "answer": 3,
+      "explain": "Chan is the family name and comes first in the Chinese order, so he's Mr Chan until he signs off as Peter.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "It's August and the Observatory hoists Typhoon Signal 8 at 9am. What happens?",
+      "options": [
+        "Only outdoor work stops; offices continue as normal",
+        "Schools close but transport and shops run on reduced hours",
+        "The city shuts down and everyone goes home within hours",
+        "Nothing until Signal 10, which is the real shutdown"
+      ],
+      "answer": 2,
+      "explain": "Signal 8 stops offices, schools, ferries and most buses. Work legally resumes about two hours after the signal is lowered.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "You're viewing a flat and notice the building has no 4th, 14th or 24th floor. Why?",
+      "options": [
+        "Those floors house plant rooms in Hong Kong towers",
+        "Four sounds like the word for death, so the numbers are skipped",
+        "Fire regulations require unnumbered refuge floors",
+        "The numbers are reserved for the building's owners"
+      ],
+      "answer": 1,
+      "explain": "Four is homophonous with death in Cantonese, so developers skip it — and flats that keep the number sell for noticeably less.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "你好",
+      "roman": "Nei hou",
+      "english": "Hello",
+      "context": "All-purpose hello to anyone, any time of day"
+    },
+    {
+      "native": "早晨",
+      "roman": "Jou san",
+      "english": "Good morning",
+      "context": "The morning greeting for guards, neighbours and shopkeepers"
+    },
+    {
+      "native": "唔該",
+      "roman": "M goi",
+      "english": "Thank you / excuse me / please",
+      "context": "For any service, and to get past someone on a packed MTR"
+    },
+    {
+      "native": "多謝",
+      "roman": "Do je",
+      "english": "Thank you (for a gift or favour)",
+      "context": "When someone gives you something or does you a real favour"
+    },
+    {
+      "native": "對唔住",
+      "roman": "Deui m jyu",
+      "english": "Sorry",
+      "context": "A genuine apology — bumping someone hard, or being late"
+    },
+    {
+      "native": "拜拜",
+      "roman": "Baai baai",
+      "english": "Bye",
+      "context": "Casual goodbye, used constantly in shops and on the phone"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Buy an Octopus card on arrival — it pays for almost everything",
+    "Stand on the right of escalators so walkers can pass on the left",
+    "No eating or drinking in the MTR paid area: HK$2,000 fine",
+    "Expect to share a table at a cha chaan teng and to order within a minute",
+    "Give and take cards, gifts and money with both hands",
+    "Check hko.gov.hk in summer — Signal 8 cancels your whole day"
+  ],
+  "taboos": [
+    {
+      "title": "Protest slogans, flags and memorabilia",
+      "why": "National security and sedition offences have been applied to slogans, songs, publications and merchandise since 2020. Carrying, wearing or posting them is a real legal risk, not a symbolic one."
+    },
+    {
+      "title": "Drugs of any kind, in any quantity",
+      "why": "Hong Kong enforces zero tolerance, penalties for possession are severe, and trafficking can mean life imprisonment. Airport screening is thorough and there is no leniency for tourists."
+    },
+    {
+      "title": "Turning a whole steamed fish over",
+      "why": "Flipping the fish symbolises capsizing a boat, and among fishing families and older Cantonese diners it is genuinely unlucky. Lift the bone out and eat the underside instead."
+    },
+    {
+      "title": "Writing someone's name in red ink",
+      "why": "Red ink on a name is associated with the dead and with severing a relationship. Sign cards and forms in black or blue, however festive the occasion."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Two bent fingers tapped on the table",
+      "meaning": "Thank you for pouring my tea. The standard silent acknowledgement at any tea table, from a dim sum hall to a boardroom.",
+      "warning": false
+    },
+    {
+      "gesture": "Beckoning with a curled index finger",
+      "meaning": "How you call a dog, and read as contemptuous when aimed at a person. Beckon with the whole hand, palm facing down, fingers scooping toward you.",
+      "warning": true
+    },
+    {
+      "gesture": "One-handed number signs for six to ten",
+      "meaning": "Thumb and little finger extended is six; a fist is ten in some usages, crossed index fingers in others. Market and street vendors use them across noisy stalls.",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "The Central–Mid-Levels escalator is the world's longest outdoor covered escalator system, and it runs downhill until 10am before reversing uphill for the rest of the day.",
+    "Hong Kong has more skyscrapers than any other city on earth — several hundred buildings over 150 metres, most of them stacked into a very thin strip of flat land.",
+    "Roughly 40 percent of the territory is protected country park, so you can be on an empty ridge trail half an hour after leaving a Central office tower.",
+    "Some harbourfront towers have enormous holes punched through them: feng shui dragon gates, so the dragons of the hills can still reach the sea."
+  ],
+  "tipping": {
+    "summary": "A 10 percent service charge is usually already on the bill; round up taxis and leave the coins",
+    "restaurant": "10% service charge added; leave the small change on top",
+    "taxi": "Round up to the nearest dollar or two, no more",
+    "hotel": "HK$20-50 a bag for porters; HK$20 a night is generous",
+    "cafeBar": "Not expected; drop the coins in the tip jar if you like"
+  },
+  "bestPhrase": "唔該 (M goi — thank you, excuse me and please, all in one syllable)"
+}

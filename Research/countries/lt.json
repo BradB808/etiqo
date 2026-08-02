@@ -1,0 +1,464 @@
+{
+  "id": "lt",
+  "tagline": "Quiet and Baltic — warmth arrives on the second meeting",
+  "overview": "Lithuania is Baltic, not Slavic and not Nordic: its language is one of the most archaic living tongues in Europe, its Catholicism survived a state atheism campaign, and its independence is recent enough that people remember the tanks. Day to day the register is quiet, literal and undemonstrative — nobody smiles at strangers, nobody performs enthusiasm — and then you get invited to a table and are fed until you can't stand up. Vilnius is liberal, multilingual and increasingly cosmopolitan; the countryside is more conservative, more Catholic and even more hospitable.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 4,
+    "directness": 3,
+    "personalSpace": 4,
+    "hierarchy": 3,
+    "expressiveness": 2
+  },
+  "greeting": {
+    "native": "Labas",
+    "roman": "Labas",
+    "english": "Hello",
+    "note": "One firm handshake with direct eye contact — but never across a doorway; step fully inside first."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Lithuanian greetings are short, formal with strangers and physically restrained. The language is Baltic and related to nothing you already know except Latvian, so any attempt at it counts double.",
+      "rules": [
+        {
+          "title": "Labas, laba diena, and the doorway",
+          "body": "'Labas' is the everyday hello; 'Laba diena' (good day) is what you use in a shop, an office or with anyone older, with 'Labas rytas' and 'Labas vakaras' for morning and evening. Shake hands once, firmly, with eye contact — and never across a doorway. Lithuanians step fully inside or out first, and reaching over a threshold makes people flinch.",
+          "severity": "important",
+          "do": "Step through the door first, then shake hands and say Laba diena",
+          "dont": "Don't shake hands or pass anything across a doorway or threshold"
+        },
+        {
+          "title": "Surnames change shape",
+          "body": "One family carries a surname in several forms: Kazlauskas for a man, Kazlauskienė for his wife, Kazlauskaitė for his daughter, plus a neutral -ė ending women have been able to choose since 2003. It is not a typo and not a different family. Address people as 'ponas' or 'ponia' plus surname and use the formal 'Jūs' until invited otherwise.",
+          "severity": "good-to-know",
+          "do": "Use ponas or ponia plus the surname, and the formal Jūs at first",
+          "dont": "Don't assume a different surname ending means a different family"
+        },
+        {
+          "title": "Warmth is on a delay",
+          "body": "Nobody smiles at strangers here, and a neutral face on the street or behind a counter is not hostility — Lithuanians save the smile for people they actually know. Ask 'Kaip sekasi?' and you will get a truthful, occasionally bleak answer. The second and third meetings are noticeably warmer than the first.",
+          "severity": "important",
+          "do": "Nod to neighbours in the stairwell and let friendliness build slowly",
+          "dont": "Don't read an unsmiling shop assistant as rude or uninterested"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Lithuanian food is potato-heavy, rye-anchored and fiercely seasonal, swinging from a neon-pink cold soup in July to dumplings the size of a fist in January.",
+      "rules": [
+        {
+          "title": "Pink soup in summer, cepelinai in winter",
+          "body": "Šaltibarščiai — cold beetroot and kefir soup, violently pink, served with a side plate of hot boiled potatoes — is the summer national dish and genuinely excellent. Cepelinai are zeppelin-shaped potato dumplings stuffed with meat: order one, not two, and don't plan anything strenuous afterwards. Say 'Skanaus!' before starting.",
+          "severity": "good-to-know",
+          "do": "Order šaltibarščiai in summer and a single cepelinas in winter",
+          "dont": "Don't ignore the hot potatoes served alongside the cold soup"
+        },
+        {
+          "title": "Alcohol rules are strict and real",
+          "body": "You must be 20 to buy or drink alcohol, shops may only sell it from 10:00 to 20:00 Monday to Saturday and 10:00 to 15:00 on Sunday, advertising is banned outright, and drinking in public places is prohibited. Bars and restaurants keep serving later. Toast 'Į sveikatą!' with eye contact, and don't drive after any drink — the limit is 0.4 g/l and zero for newer drivers.",
+          "severity": "essential",
+          "do": "Buy alcohol before 20:00, or before 15:00 on a Sunday",
+          "dont": "Don't drink in a park or street, or drive after any alcohol at all"
+        },
+        {
+          "title": "Paying, water and the tip",
+          "body": "Ask for the bill with 'Sąskaitą, prašau'. Free tap water is not automatically brought — you order 'gazuotas' (sparkling) or 'negazuotas' (still) mineral water and pay for it. Service is not included, so leave 5-10% in cash or tell the card terminal, and splitting a bill between friends is completely normal.",
+          "severity": "good-to-know",
+          "do": "Say 'Sąskaitą, prašau' and leave 5-10% for decent service",
+          "dont": "Don't wait for free tap water to appear — order it and expect a charge"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Lithuanian hospitality is heavy, generous and slightly relentless: you will be fed more than you want, and refusing outright is harder work than accepting.",
+      "rules": [
+        {
+          "title": "Shoes off, slippers on",
+          "body": "Outdoor shoes come off inside the front door of every Lithuanian home, and a pair of guest slippers — 'šlepetės' — will usually appear. Six months of salt, slush and mud is the reason, and nobody negotiates it. Deal with the shoes before you take your coat off, not after.",
+          "severity": "important",
+          "do": "Take your shoes off at the door and accept the slippers offered",
+          "dont": "Don't walk into a Lithuanian flat in outdoor shoes, even briefly"
+        },
+        {
+          "title": "Flowers matter, the number matters more",
+          "body": "Lithuanians give flowers constantly — first visits, birthdays, teachers, concerts, name days — and always in odd numbers. Even-numbered bouquets are for funerals and graves, and handing one over visibly lands wrong. Skip chrysanthemums altogether; they belong at cemeteries, especially around Vėlinės in early November.",
+          "severity": "important",
+          "do": "Bring three, five or seven stems, unwrapped as you hand them over",
+          "dont": "Don't give an even number of flowers, or chrysanthemums at any time"
+        },
+        {
+          "title": "Say yes to the second helping",
+          "body": "Hosts refill your plate before you notice it is empty and treat a first refusal as manners rather than an answer. Take small portions, finish them, and accept once more before a clear, warm no. If you are there on 24 December for Kūčios, the table carries twelve meatless dishes, a wafer that gets broken and shared, and an empty place set for the dead — follow, don't lead.",
+          "severity": "good-to-know",
+          "do": "Take small servings, finish them, and accept one refill before stopping",
+          "dont": "Don't leave food on your plate as a signal that you've had enough"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Lithuanians are quiet, dry and literal, and genuinely proud of a language that linguists treat as a living relic. Both facts shape how a conversation goes.",
+      "rules": [
+        {
+          "title": "Low volume, dry humour",
+          "body": "Conversation on buses, in restaurants and on the phone is kept quiet, and a loud foreign voice carries down the carriage. Humour is deadpan, self-deprecating and often quite dark, delivered without a smile. Complaints are made calmly and specifically; raising your voice in a shop ends the negotiation rather than winning it.",
+          "severity": "important",
+          "do": "Match the room's volume and keep complaints calm and specific",
+          "dont": "Don't take a speakerphone call on a trolleybus or in a café"
+        },
+        {
+          "title": "Lithuanian first, English second, Russian last",
+          "body": "Lithuanian is a Baltic language, not a Slavic one, and among the most archaic living Indo-European languages — 'Labas' and 'Ačiū' from a visitor buy real goodwill. English is widely spoken by under-40s. Many older people speak Russian, but opening in Russian with a stranger touches fifty years of occupation, so start in Lithuanian or English and let them choose.",
+          "severity": "essential",
+          "do": "Open in Lithuanian or English and let the other person switch",
+          "dont": "Don't default to Russian with anyone, however fluent you assume they are"
+        },
+        {
+          "title": "Personal questions are just curiosity",
+          "body": "Older Lithuanians in particular will ask about your salary, your marital status and why you have no children, with no intention of prying — it is warmth expressed as directness. Deflect with humour rather than taking offence. Praise a baby lightly rather than effusively; plenty of families still hold that over-praising invites bad luck.",
+          "severity": "good-to-know",
+          "do": "Answer blunt personal questions lightly, or laugh them off",
+          "dont": "Don't treat a direct question about money or children as an insult"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Lithuanians dress up more than their Nordic neighbours — Vilnius in particular is a well-turned-out city — and the weather makes the rest of the decisions.",
+      "rules": [
+        {
+          "title": "Neat, not sporty",
+          "body": "Tracksuits and gym clothes are for the gym. Going out to dinner, the opera or a bar, Lithuanians put something decent on, and Vilnius nightlife skews smart. Dark, well-fitted and unfussy is always right, and business dress is conservative — a suit or jacket in law, banking and government.",
+          "severity": "good-to-know",
+          "do": "Pack one smart outfit — restaurants and theatres in Vilnius dress up",
+          "dont": "Don't wear sportswear out to dinner and expect to blend in"
+        },
+        {
+          "title": "Winter is not a metaphor",
+          "body": "January and February sit regularly below -10°C with wind off the Baltic, and pavements ice over. Bring boots with real grip, a windproof coat, gloves and a hat — plus a reflector, which pedestrians are legally required to wear on unlit roads after dark. Summer swings hard the other way, and lakeside mosquitoes are formidable.",
+          "severity": "important",
+          "do": "Bring gripped boots, a windproof layer and a clip-on reflector",
+          "dont": "Don't underestimate a Baltic January — smooth soles mean a fall"
+        },
+        {
+          "title": "Churches are working churches",
+          "body": "Lithuania is strongly Catholic, and the Gate of Dawn chapel, Vilnius Cathedral and the Hill of Crosses are places of active devotion rather than attractions. Cover shoulders and knees, men remove hats, keep phones silent, and don't photograph people praying or shoot the interior during Mass.",
+          "severity": "important",
+          "do": "Cover your shoulders and knees and go quiet as you step inside",
+          "dont": "Don't photograph worshippers or wander through a Mass in progress"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Lithuanian business is punctual, hierarchical at the top and surprisingly fast underneath it — this is a country that built a serious fintech and laser-manufacturing sector out of very little.",
+      "rules": [
+        {
+          "title": "Be on time; the boss decides",
+          "body": "Arrive on time for meetings, and five minutes late needs an apology. Structure is more hierarchical than in the Nordics: the senior person opens, closes and decides, and junior staff may say far less in the room than they think. Address people formally until told otherwise, and shake hands with everyone at the table.",
+          "severity": "important",
+          "do": "Arrive on time, greet the most senior person first, use surnames",
+          "dont": "Don't expect the most junior person in the room to commit to anything"
+        },
+        {
+          "title": "Substance over enthusiasm",
+          "body": "Lithuanians distrust a hard sell and respond to specifics: numbers, references and a written follow-up. Business email opens formally with 'Gerbiamas' or 'Gerbiamoji' plus the name. Contracts get read properly and the small print is taken seriously — paperwork here is not a formality to be waved through.",
+          "severity": "good-to-know",
+          "do": "Follow every meeting with a written summary and concrete figures",
+          "dont": "Don't oversell — inflated claims kill credibility very fast"
+        },
+        {
+          "title": "Know the calendar",
+          "body": "Working hours run roughly 08:00 to 17:00, and July and August are heavy holiday months when decision-makers disappear to the coast or the countryside. Very little moves around 16 February and 11 March, the two independence days, and the week between Christmas and New Year is dead. Weekend emails don't get answered.",
+          "severity": "good-to-know",
+          "do": "Avoid scheduling anything important in July, August or early January",
+          "dont": "Don't chase a decision across the independence-day holidays"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Public space is quiet, orderly and a little reserved. The two things that catch visitors out are ticketing on city transport and how seriously winter driving is regulated.",
+      "rules": [
+        {
+          "title": "Validate, and give up your seat",
+          "body": "Vilnius and Kaunas run buses and trolleybuses on electronic travel cards you tap on boarding; buying from the driver costs more, and inspectors do board. Give your seat to elderly passengers and pregnant women immediately — not doing so gets you stared at and sometimes told. Keep bags off seats when it fills up.",
+          "severity": "important",
+          "do": "Tap your travel card on boarding and stand for anyone older than you",
+          "dont": "Don't ride unvalidated — inspectors are frequent and unamused"
+        },
+        {
+          "title": "Winter driving has hard rules",
+          "body": "Winter tyres are compulsory from 10 November to 1 April and the police enforce it. Drivers stop for marked crossings, so use them; jaywalking is fined. Rural roads are fast, unlit and shared with deer and elk after dark, so drop your speed well below the daytime limit once the light goes.",
+          "severity": "important",
+          "do": "Fit winter tyres from November to April and cross only at crossings",
+          "dont": "Don't drive rural roads at night at daytime speeds — wildlife crosses"
+        },
+        {
+          "title": "Photograph people only with a nod",
+          "body": "Photograph freely in public, but ask before pointing a camera at a person, and don't shoot inside churches during services or at memorials to the January 1991 dead without checking first. Vilnius has grown tired of loud stag parties in the Old Town, drinking in the street is illegal, and the police enforce that on visitors.",
+          "severity": "good-to-know",
+          "do": "Ask before you photograph people, and keep Old Town nights civil",
+          "dont": "Don't drink in the street in Vilnius — it's illegal and actively policed"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Lithuania's sensitivities are historical and national: an occupation that ended within living memory, a language that survived a ban, and a Catholicism that outlasted state atheism.",
+      "rules": [
+        {
+          "title": "It was an occupation, not a membership",
+          "body": "Lithuania was the first Soviet republic to declare independence, on 11 March 1990, and on 13 January 1991 unarmed civilians were killed defending the Vilnius TV Tower. Describing 1940-1990 as 'being part of Russia', or using 'former Soviet country' as casual shorthand, lands badly. The reference point people are proud of is the Baltic Way — two million people holding hands across three countries in 1989.",
+          "severity": "essential",
+          "do": "Say 'occupied by the Soviet Union', and know what 13 January means",
+          "dont": "Don't describe the Soviet years as Lithuania having been part of Russia"
+        },
+        {
+          "title": "Faith is a national spine",
+          "body": "Around three-quarters of Lithuanians identify as Catholic and the observance is cultural as much as devotional. On 1-2 November, Vėlinės, the whole country lights candles at family graves and the cemeteries glow all night — visitors are welcome but walk quietly and don't photograph mourners. The Hill of Crosses, bulldozed repeatedly by Soviet authorities and rebuilt every time, is a pilgrimage site, not a backdrop.",
+          "severity": "important",
+          "do": "Visit the Hill of Crosses quietly, and leave a cross if you want to",
+          "dont": "Don't stage photoshoots at the Hill of Crosses or in cemeteries"
+        },
+        {
+          "title": "The honest legal picture",
+          "body": "Same-sex marriage and civil partnerships are not recognised in Lithuanian law, and repeated partnership bills have stalled in parliament; homosexuality has been legal since 1993 and Vilnius holds Pride, but same-sex couples showing affection in public draw attention outside the capital. All drugs including cannabis are illegal with real penalties. Lithuania also has Polish and Russian-speaking communities, especially around Vilnius, whose identity questions are live and better listened to than pronounced on.",
+          "severity": "essential",
+          "do": "Know that neither same-sex marriage nor partnership is recognised here",
+          "dont": "Don't assume EU membership means EU-wide LGBTQ+ recognition"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "It's 20:30 on a Tuesday and you want wine for dinner in Vilnius. What happens?",
+      "options": [
+        "You pay a late-night levy added to the shelf price",
+        "You have to show ID whatever your age",
+        "Shops stopped selling alcohol at 20:00 — try a bar instead",
+        "Only Lithuanian-made alcohol can be sold after 20:00"
+      ],
+      "answer": 2,
+      "explain": "Retail alcohol sales run 10:00-20:00 Monday to Saturday and stop at 15:00 on Sundays. Bars and restaurants keep serving; supermarkets lock the shelves.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "Your host opens the front door and you both reach out to shake hands. What's wrong?",
+      "options": [
+        "Lithuanians don't shake hands at a first meeting at all",
+        "You shouldn't shake across a threshold — step inside first",
+        "The guest should always wait to be offered a hand",
+        "Handshakes are for business only; at home you hug"
+      ],
+      "answer": 1,
+      "explain": "Shaking hands or passing things over a doorway is a long-standing Lithuanian no. Step fully inside or out, then greet properly.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "You're bringing flowers to a Lithuanian friend's birthday. What do you buy?",
+      "options": [
+        "Five tulips, unwrapped before you hand them over",
+        "A dozen roses in the florist's paper",
+        "Six chrysanthemums, which are cheap and last well",
+        "Ten mixed stems, since bigger reads as more generous"
+      ],
+      "answer": 0,
+      "explain": "Odd numbers always — even bouquets are for graves. Chrysanthemums belong at cemeteries, particularly around Vėlinės in November.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "An older Lithuanian shopkeeper doesn't speak English. What's your best move?",
+      "options": [
+        "Switch to Russian, which most older people understand",
+        "Speak English slowly and more loudly until it lands",
+        "Use Polish, which is close enough to be understood",
+        "Try Lithuanian words and gestures, and let them offer another language"
+      ],
+      "answer": 3,
+      "explain": "Many older Lithuanians do speak Russian, but leading with it touches fifty years of occupation. Start local and let them choose the switch.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "A friend mentions 13 January with obvious weight. What is being referred to?",
+      "options": [
+        "The date Lithuania joined the European Union",
+        "1991, when civilians were killed defending the Vilnius TV Tower",
+        "The founding of the Grand Duchy of Lithuania",
+        "A midwinter festival marking the end of Christmas"
+      ],
+      "answer": 1,
+      "explain": "Freedom Defenders' Day marks the unarmed civilians killed by Soviet forces at the Vilnius TV Tower in January 1991, ten months after independence was declared.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "You're walking an unlit road outside Kaunas in November. What do you need?",
+      "options": [
+        "A high-visibility vest, which is required for pedestrians",
+        "Nothing — Lithuanian drivers are used to walkers",
+        "A reflector on your coat — pedestrians must wear one after dark",
+        "A torch, which the law specifically requires"
+      ],
+      "answer": 2,
+      "explain": "Lithuanian law requires pedestrians on unlit roads after dark to wear a reflector. They cost a euro or two and every local has one clipped to a coat.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You want a decision from a Lithuanian company. When is the worst time to push?",
+      "options": [
+        "July and August, when the decision-makers are away",
+        "October, the peak of the Baltic business season",
+        "Late spring, which is packed with religious holidays",
+        "Mondays, which are traditionally kept meeting-free"
+      ],
+      "answer": 0,
+      "explain": "Summer empties Lithuanian offices, and mid-February and mid-March carry the two independence days. Plan your timeline around both.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You board a Vilnius trolleybus holding an electronic travel card. What now?",
+      "options": [
+        "Nothing — cards are only checked entering the centre",
+        "Show it to the driver as you pass",
+        "Buy a paper ticket as well, as a backup",
+        "Tap it on the reader immediately — inspectors check often"
+      ],
+      "answer": 3,
+      "explain": "City transport runs on tap-in cards. Buying from the driver costs more, and riding unvalidated is a fine the moment an inspector boards.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "A Lithuanian friend orders you šaltibarščiai in July. What arrives?",
+      "options": [
+        "A hot beetroot broth with sour cream on the side",
+        "A bright pink cold soup, with a plate of hot boiled potatoes",
+        "Cured herring with rye bread and pickled onion",
+        "Potato dumplings the size of your fist, stuffed with meat"
+      ],
+      "answer": 1,
+      "explain": "Cold beetroot-and-kefir soup is the summer national dish, and the hot potatoes served alongside are part of the deal rather than an optional extra.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You're planning a photo stop at the Hill of Crosses. What's the right approach?",
+      "options": [
+        "It's a Soviet-era monument, so anything goes",
+        "Photography is banned; leave cameras in the car",
+        "Treat it as a pilgrimage site — walk quietly, and add a cross if you like",
+        "You need a permit from the Šiauliai city authorities"
+      ],
+      "answer": 2,
+      "explain": "The hill was bulldozed repeatedly under Soviet rule and rebuilt each time by locals. It is a living devotional site carrying well over a hundred thousand crosses.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Labas",
+      "roman": "Labas",
+      "english": "Hello",
+      "context": "Everyday hello; 'Laba diena' is the formal version for counters"
+    },
+    {
+      "native": "Ačiū",
+      "roman": "Aciu",
+      "english": "Thank you",
+      "context": "The single most useful word here — use it constantly"
+    },
+    {
+      "native": "Prašau",
+      "roman": "Prasau",
+      "english": "Please / you're welcome",
+      "context": "Doubles as 'here you are' when handing something over"
+    },
+    {
+      "native": "Atsiprašau",
+      "roman": "Atsiprasau",
+      "english": "Sorry / excuse me",
+      "context": "To squeeze past on a trolleybus or apologise properly"
+    },
+    {
+      "native": "Viso gero",
+      "roman": "Viso gero",
+      "english": "Goodbye",
+      "context": "Polite farewell; 'Iki' is the casual 'see you'"
+    },
+    {
+      "native": "Į sveikatą",
+      "roman": "I sveikata",
+      "english": "Cheers / to your health",
+      "context": "Toast with eye contact; also said when someone sneezes"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Shoes off inside every Lithuanian home — slippers will appear",
+    "Buy alcohol before 20:00, or 15:00 on Sundays; you must be 20",
+    "Flowers in odd numbers only — even bouquets are for graves",
+    "Never shake hands across a doorway; step fully inside first",
+    "Clip a reflector to your coat for unlit roads after dark",
+    "Say 'Ačiū' — one Lithuanian word does the work of five English ones"
+  ],
+  "taboos": [
+    {
+      "title": "Calling Lithuania a former Soviet country",
+      "why": "The years 1940-1990 are understood here as occupation, not membership. The shorthand erases the deportations and the people killed in January 1991, and it is heard as taking Moscow's framing."
+    },
+    {
+      "title": "Opening in Russian with a stranger",
+      "why": "Plenty of older Lithuanians speak Russian, but leading with it as a foreigner reads as a political statement rather than a convenience. Start in Lithuanian or English and let them switch."
+    },
+    {
+      "title": "An even number of flowers",
+      "why": "Even bouquets are what you take to a grave. Handing one to a living person at a birthday reads as a small, unmistakable omen and people will notice immediately."
+    },
+    {
+      "title": "Whistling indoors",
+      "why": "An old and still-honoured belief holds that whistling inside a house whistles the money out of it. Older relatives will stop you mid-note, and they will not be joking."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "A silent nod in a stairwell or lift",
+      "meaning": "A complete and friendly greeting between neighbours and strangers. No words are required and none are expected back — this is not coldness.",
+      "warning": false
+    },
+    {
+      "gesture": "The špyga — thumb between index and middle finger",
+      "meaning": "An old and thoroughly rude refusal meaning 'you'll get nothing'. Never make it in jest at anyone over about forty.",
+      "warning": true
+    },
+    {
+      "gesture": "Shaking hands with your glove on",
+      "meaning": "Reads as careless or dismissive. Even at -15°C the glove comes off first, and Lithuanians will notice if yours doesn't.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "The Lithuanian word for a close friend, 'bičiulis', comes from 'bitė', bee — it originally meant two people who kept beehives together.",
+    "Lithuania was the last pagan state in Europe, converting officially only in 1387, and at its 15th-century peak the Grand Duchy reached from the Baltic almost to the Black Sea.",
+    "Lithuania's 1992 Olympic basketball team, broke after independence, was bankrolled by the Grateful Dead and collected its bronze medals in tie-dye.",
+    "A French survey in 1989 put the geographic centre of Europe about 26 kilometres north of Vilnius, and there is a monument and a park there to prove the point."
+  ],
+  "tipping": {
+    "summary": "Service isn't included — 5-10% in restaurants and rounding up everywhere else",
+    "restaurant": "5-10%; tell the card terminal or leave cash",
+    "taxi": "Round up to the next euro; apps handle it",
+    "hotel": "€1-2 a bag; nothing for housekeeping",
+    "cafeBar": "Round up or leave the coins — both are normal"
+  },
+  "bestPhrase": "Ačiū (Thank you) — say it at every counter; two syllables and the temperature of the room changes"
+}

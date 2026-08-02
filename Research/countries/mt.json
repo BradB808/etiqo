@@ -1,0 +1,464 @@
+{
+  "id": "mt",
+  "tagline": "Loud festas, strong opinions, everyone knows everyone",
+  "overview": "Malta is a Mediterranean island nation of about half a million people that spent 150 years as a British colony and two and a half centuries before that under the Knights of St John — and it kept the traffic conventions of one and the religious calendar of the other. Daily life still turns on the parish: the village you come from, the band club you drink at, the saint whose festa you set fireworks off for. It is small enough that a reputation crosses the island in an afternoon, warm enough that a stranger will insist on feeding you, and Catholic enough that Good Friday empties the streets.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 3,
+    "directness": 4,
+    "personalSpace": 2,
+    "hierarchy": 3,
+    "expressiveness": 5
+  },
+  "greeting": {
+    "native": "Bonġu",
+    "roman": "Bongu",
+    "english": "Good morning / Hello",
+    "note": "A firm handshake on first meeting, two cheek kisses once you count as a friend, and expect a hand on your arm or shoulder throughout the conversation."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "English is an official language and everyone speaks it, so you will never be stuck. That is exactly why the four Maltese words you do learn carry so much weight — nobody expects them, and everybody notices.",
+      "rules": [
+        {
+          "title": "Bonġu in the morning, bonswa after dark",
+          "body": "'Bonġu' until roughly midday, 'bonswa' in the evening, 'saħħa' on the way out, 'grazzi' for everything in between. You will get an English reply, because English is official here and Maltese assume visitors don't bother. The small shift in warmth when you open in Maltese is worth the ten seconds it takes to learn.",
+          "severity": "important",
+          "do": "Open with 'bonġu' or 'bonswa' before switching to English",
+          "dont": "Don't assume Maltese is only for locals — it is nobody's private code"
+        },
+        {
+          "title": "Two kisses, and a lot of arm-touching",
+          "body": "First introductions are a handshake with direct eye contact. After that, or immediately if you arrive through a mutual friend, it becomes two cheek kisses starting on your left. Maltese conversation happens at close range with frequent contact on the forearm or shoulder; stepping back to reclaim your bubble reads as coldness.",
+          "severity": "good-to-know",
+          "do": "Hold your ground when someone moves in close and touches your arm",
+          "dont": "Don't retreat a step every time your conversation partner leans in"
+        },
+        {
+          "title": "Ask which village, not which town",
+          "body": "Maltese identify with their locality first — Żejtun, Qormi, Nadur on Gozo — and the village frames everything from your festa to your football allegiance. Many families also carry a laqam, an inherited village nickname, which is how people are actually identified locally. Asking someone's village is warm small talk; assuming Gozitans are 'basically the same' is not.",
+          "severity": "good-to-know",
+          "do": "Ask which village someone is from, and whether Gozo or Malta",
+          "dont": "Don't lump Gozo in with Malta — Gozitans will correct you, at length"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Maltese food is Sicilian ingredients cooked with a British sense of portion and a colonial larder — rabbit, ricotta, tomato paste, tinned corned beef and all. Meal times sit somewhere between London and Palermo.",
+      "rules": [
+        {
+          "title": "Pastizzi are eaten standing, by hand",
+          "body": "A pastizz is a diamond of flaky pastry filled with ricotta or mushy peas, sold for under a euro from a hole-in-the-wall pastizzeria, handed over in greaseproof paper. You eat it on the spot, standing, with your fingers, and you order by number and filling — 'tnejn tal-irkotta' is two ricotta ones. Asking for a plate and a fork is the tell.",
+          "severity": "good-to-know",
+          "do": "Order 'tnejn tal-irkotta' at a pastizzeria and eat them on the pavement",
+          "dont": "Don't ask for cutlery, a plate, or a table with your pastizzi"
+        },
+        {
+          "title": "Sunday is fenkata, and you book ahead",
+          "body": "Rabbit is the national dish and the fenkata is the ritual around it: a long, loud family lunch, traditionally in Mġarr or the Baħrija countryside, served in two courses — spaghetti in the rabbit's garlic-and-wine sauce first, then the rabbit itself. It runs for hours and the good places fill up by midweek. Turning down a second helping once is normal; turning it down three times is taken seriously.",
+          "severity": "important",
+          "do": "Book a countryside fenkata by Wednesday and clear the whole afternoon",
+          "dont": "Don't skip the spaghetti course thinking you're saving room for the rabbit"
+        },
+        {
+          "title": "Eat earlier than you would in Italy",
+          "body": "Lunch runs roughly 12:30 to 14:00 and dinner from about 19:30, peaking near 20:30 — noticeably earlier than Sicily or Spain, thanks to the British century. Splitting a bill down to the cent looks stingy; either divide it evenly or let one person take it and reciprocate next time. Fighting over the bill is normal and the person who invited usually wins.",
+          "severity": "good-to-know",
+          "do": "Book dinner around 20:00 and offer to take the whole bill next time",
+          "dont": "Don't itemise a shared bill by who ate which side dish"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Maltese hospitality is generous, insistent and slightly overwhelming, and the home is very much where it happens. Sunday lunch at somebody's mother's house is the highest form of the invitation.",
+      "rules": [
+        {
+          "title": "Shoes stay on, hands don't stay empty",
+          "body": "There is no shoe-removal custom in Maltese homes; walk in as you are. Never arrive empty-handed though: a box of cakes or a torta from a proper confectioner, a bottle of wine, or flowers all work, and something from your own country works even better. Chrysanthemums are for graves here, as across Catholic Europe.",
+          "severity": "important",
+          "do": "Bring a boxed cake, wine, or something from home; keep your shoes on",
+          "dont": "Don't bring chrysanthemums, and don't start unlacing at the doorstep"
+        },
+        {
+          "title": "You will be fed twice as much as you want",
+          "body": "The host's job is to over-cater and the guest's job is to visibly enjoy it, so expect a running commentary on how little you've eaten. Accept the second helping, praise the food specifically rather than generally, and leave a little on the plate at the very end. Saying you're on a diet lands as a rejection of the household.",
+          "severity": "important",
+          "do": "Take the second helping and name the dish you liked most",
+          "dont": "Don't refuse food by explaining your diet — take a small portion instead"
+        },
+        {
+          "title": "Festa week is an open house",
+          "body": "If you're invited to a village festa between June and September, the family home becomes a drop-in centre for three or four days — people arrive, eat, watch the fireworks from the roof and leave. Bring something for the table, expect to be introduced to about forty people, and accept a drink at the każin, the band club, which is the real heart of the whole thing.",
+          "severity": "good-to-know",
+          "do": "Say yes to a festa invitation and bring something for the shared table",
+          "dont": "Don't turn up for the fireworks and leave before the meal"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Maltese conversation is loud, fast, overlapping and physical, and none of that means anyone is upset. What is genuinely delicate is politics — and there is a lot of politics.",
+      "rules": [
+        {
+          "title": "Maltese is a language, not a dialect",
+          "body": "Maltese descends from Siculo-Arabic, is written in the Latin alphabet, carries huge amounts of Sicilian, Italian and English vocabulary, and is a full official language of the European Union. Calling it 'a kind of Arabic' or 'basically Italian' will get a patient correction the first time and a cool one the second. It is genuinely its own thing, and Maltese are proud of that.",
+          "severity": "important",
+          "do": "Treat Maltese as a language in its own right and ask how a word works",
+          "dont": "Don't describe Maltese as a dialect of Arabic or a version of Italian"
+        },
+        {
+          "title": "Volume is not anger",
+          "body": "Two men shouting across a Sliema street about a parking space are, nine times out of ten, cousins. Conversations overlap, hands move constantly, and a raised voice signals engagement rather than aggression. Match the energy rather than lowering your voice pointedly — visible discomfort at the noise reads as disapproval of the company.",
+          "severity": "good-to-know",
+          "do": "Jump in and talk over people a little; that is how a conversation works",
+          "dont": "Don't shush anyone or treat a loud exchange as a fight breaking out"
+        },
+        {
+          "title": "Red versus blue splits families",
+          "body": "Malta's two-party system — Labour in red, Nationalist in blue — is tribal, inherited and close to evenly divided, with turnout among the highest in the world. Villages, band clubs and families sort along the line. You can ask about it with genuine curiosity, but declaring a preference as a visitor puts you inside somebody's family argument, and it will be repeated.",
+          "severity": "important",
+          "do": "Ask which way a village leans, then listen without picking a side",
+          "dont": "Don't announce which Maltese party you'd vote for — it always gets repeated"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Malta is hot, humid and full of churches, which means you need a cover-up in your bag from May to October. Maltese themselves dress up more than the average visitor expects.",
+      "rules": [
+        {
+          "title": "No stilettos in St John's Co-Cathedral",
+          "body": "The floor of St John's in Valletta is a carpet of inlaid marble tombstones covering nearly 400 knights, and stiletto heels are refused at the door because they chip it. Shoulders and knees must be covered too; they hand out shawls if you turn up in a vest. Flash photography is banned near the Caravaggios, and the guards enforce it.",
+          "severity": "essential",
+          "do": "Wear flat shoes and carry a scarf for shoulders before you queue",
+          "dont": "Don't arrive at St John's in stilettos, a vest top or short shorts"
+        },
+        {
+          "title": "Swimwear stops at the edge of the sand",
+          "body": "Bikinis and trunks are entirely normal on the beach and entirely not normal in a shop, a bus or a village street, and walking through Sliema in a wet swimsuit will earn you looks and occasionally a comment. Topless sunbathing is uncommon outside a handful of resort beaches, and nudity is not tolerated anywhere.",
+          "severity": "important",
+          "do": "Throw a shirt and shorts on the moment you leave the beach",
+          "dont": "Don't walk into a shop, bar or bus in nothing but swimwear"
+        },
+        {
+          "title": "Maltese dress up in the evening",
+          "body": "Daytime is casual and forgiving, but Valletta and St Julian's after dark are noticeably smarter than the average Mediterranean resort — shirts, dresses, real shoes. Business dress is a jacket in law, banking and gaming, shirt and trousers everywhere else, and shorts are not office wear at any temperature. Grooming is taken seriously; scruffy reads as careless rather than relaxed.",
+          "severity": "good-to-know",
+          "do": "Pack one smart outfit for evenings in Valletta or St Julian's",
+          "dont": "Don't wear shorts to a Maltese office, however hot the forecast"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Malta runs on tourism, gaming, financial services, shipping and aviation, in English, at a scale where the same 200 people keep appearing. Introductions matter more than credentials.",
+      "rules": [
+        {
+          "title": "English is the contract language",
+          "body": "Legislation, contracts, court filings and most corporate life happen in English, so you need no interpreter. Colleagues will still switch into Maltese among themselves mid-meeting; this is habit rather than exclusion, and reacting as though you're being talked about is the wrong read. Ask them to switch back and they will, immediately and cheerfully.",
+          "severity": "good-to-know",
+          "do": "Ask people to switch back to English if the room drifts into Maltese",
+          "dont": "Don't take a Maltese aside conversation as a slight against you"
+        },
+        {
+          "title": "An introduction opens what email cannot",
+          "body": "In a market this small, every sector is a single extended network and a warm introduction from a mutual contact does more than any deck. Follow-ups happen on WhatsApp, not email, and a message at nine in the evening is normal. Nothing moves in the second half of August: Santa Marija on the 15th anchors the country's main holiday week and the island effectively shuts.",
+          "severity": "important",
+          "do": "Get introduced by a mutual contact and follow up on WhatsApp",
+          "dont": "Don't schedule anything important around 15 August — Malta is on holiday"
+        },
+        {
+          "title": "Meetings on time, everything else elastic",
+          "body": "Scheduled business meetings start close to the stated time and running fifteen minutes late needs a message. Tradespeople, deliveries and government appointments run on a much looser clock. From mid-June many offices and the public service shift to early-finish summer hours, so afternoons thin out sharply — get your calls in before lunch.",
+          "severity": "important",
+          "do": "Arrive on time and book summer meetings for the morning",
+          "dont": "Don't expect a tradesman's quoted arrival time to survive contact with the day"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Malta is the most densely populated country in the European Union and it feels it: narrow streets, no railway, and a driving culture that visitors describe in colourful terms.",
+      "rules": [
+        {
+          "title": "Drive on the left, defensively",
+          "body": "Malta drives on the left, a British inheritance, on roads built for carts and now carrying a car for almost every adult. Indicators are treated as optional, roundabouts are negotiated rather than signalled, and lane discipline is aspirational. Drink-driving limits are low and breath tests routine, and parking in Valletta or Sliema means a paid car park, not a kerb.",
+          "severity": "essential",
+          "do": "Keep left, assume nobody will indicate, and park in a paid car park",
+          "dont": "Don't drink anything before driving — enforcement here is real"
+        },
+        {
+          "title": "Buses are the whole network",
+          "body": "There is no train and no tram; buses plus the Valletta–Sliema and Valletta–Three Cities ferries are it. Residents with a Tallinja card ride free, visitors pay a couple of euros for a two-hour ticket, and in July and August routes to the popular bays fill up so completely that drivers sail past stops. Ferries are faster than any bus into Valletta and considerably more pleasant.",
+          "severity": "important",
+          "do": "Take the Sliema ferry into Valletta instead of fighting for a bus",
+          "dont": "Don't rely on catching a summer bus back from a busy bay at 17:00"
+        },
+        {
+          "title": "Fireworks, church bells and hunters",
+          "body": "Festa season from June to September means daytime petards that sound like artillery and night fireworks that villages compete over — earplugs are a reasonable purchase. In the countryside you'll pass stone hunting and trapping hides; bird hunting is legal in season here and fiercely contested politically, so photographing hides or confronting hunters is a genuinely bad idea.",
+          "severity": "important",
+          "do": "Pack earplugs for festa season and stay on marked countryside paths",
+          "dont": "Don't photograph hunters or their hides, or argue about spring hunting"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Malta is one of the most observantly Catholic countries in Europe and simultaneously the continent's most legally progressive on LGBTQ+ rights. Both statements are true at once, and locals live comfortably with the contradiction.",
+      "rules": [
+        {
+          "title": "Catholicism sets the calendar",
+          "body": "Good Friday processions, the 15 August Santa Marija holiday and the 8 December feast of the Immaculate Conception shut the country down, and every village revolves around its patron saint. Church influence on law has loosened — divorce was only legalised by referendum in 2011 — but abortion remains prohibited except where a woman's life or health is in grave danger, the tightest position in the EU.",
+          "severity": "important",
+          "do": "Check the calendar for feast days before booking anything essential",
+          "dont": "Don't wander into a church during Mass or treat a procession as a parade"
+        },
+        {
+          "title": "Best LGBTQ+ laws in Europe, quiet villages",
+          "body": "Malta banned conversion therapy in 2016 as the first country in Europe to do so, legalised same-sex marriage in 2017, and has topped ILGA-Europe's rights ranking for years running. Legally you are extremely well protected. Socially, Valletta, Sliema and St Julian's are relaxed while small inland villages remain conservative, so read the room the same way you would anywhere.",
+          "severity": "good-to-know",
+          "do": "Travel confidently — legal protection here is the strongest in Europe",
+          "dont": "Don't assume a rural village matches the capital's comfort level"
+        },
+        {
+          "title": "Cannabis: carry it legally, smoke it privately",
+          "body": "Malta was the first EU country to legalise personal cannabis use: adults may carry up to seven grams, grow up to four plants at home, and obtain it through licensed non-profit associations. Buying on the street is still a crime, and smoking it in public carries a fine of a couple of hundred euros, more in front of a minor. Every other drug is treated severely, with trafficking thresholds that catch personal quantities.",
+          "severity": "essential",
+          "do": "Keep any cannabis to seven grams and consume it strictly in private",
+          "dont": "Don't buy from a street dealer or light up on a beach or in a square"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a pastizzeria in Rabat at eight in the morning. What comes out of your mouth first?",
+      "options": [
+        "Buongiorno — Italian is close enough here",
+        "Nothing; you point at the tray and hold up two fingers",
+        "Bonġu, then order in English",
+        "Bonswa, the all-purpose Maltese greeting"
+      ],
+      "answer": 2,
+      "explain": "'Bonġu' is the morning greeting and 'bonswa' is for the evening. English works everywhere, but opening in Maltese is noticed instantly because visitors almost never do it.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You've bought two pastizzi. What do you do with them?",
+      "options": [
+        "Eat them standing on the pavement, with your fingers",
+        "Take them to a table and ask for a plate and fork",
+        "Save them for lunch — they're meant to be eaten cold",
+        "Order coffee first; pastizzi are only served at the table"
+      ],
+      "answer": 0,
+      "explain": "Pastizzi are hot street food handed over in greaseproof paper for under a euro. Asking for cutlery is the fastest way to mark yourself as new here.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "A Maltese colleague invites you to Sunday lunch at their mother's house. What do you bring and do at the door?",
+      "options": [
+        "Chrysanthemums, and take your shoes off in the hallway",
+        "Nothing — bringing food implies the host hasn't catered",
+        "A bottle of wine, and take your shoes off in the hallway",
+        "A boxed cake from a confectioner, shoes on"
+      ],
+      "answer": 3,
+      "explain": "Maltese homes don't have a shoe-removal custom, and arriving empty-handed isn't done. Cakes or wine are standard; chrysanthemums are for graves.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Two men outside a bar in Marsaxlokk are shouting at each other over a parking space. What's happening?",
+      "options": [
+        "A fight is about to start — move away from the doorway",
+        "Almost certainly an ordinary conversation between people who know each other",
+        "A genuine dispute that will need the police",
+        "A tourist scam designed to distract you"
+      ],
+      "answer": 1,
+      "explain": "Volume here signals engagement, not aggression. Maltese conversation overlaps, gestures constantly and runs loud, and stepping in to calm it down is the awkward move.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You're heading to St John's Co-Cathedral in Valletta to see the Caravaggio. What must you not wear?",
+      "options": [
+        "Anything black, out of respect for the Knights' tombs",
+        "Open sandals, which are refused at the door",
+        "Stiletto heels — they damage the marble tomb floor",
+        "A hat, which must be handed to the cloakroom"
+      ],
+      "answer": 2,
+      "explain": "The floor is nearly 400 inlaid marble tombstones and stilettos chip it, so they're turned away. Shoulders and knees must also be covered, and flash is banned.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You need a Maltese business partner's sign-off on a deal. Which week should you avoid?",
+      "options": [
+        "The first week of June, when the festa season opens",
+        "The week of Good Friday, when courts close",
+        "The last week of September, when summer hours end",
+        "The week of 15 August, Santa Marija"
+      ],
+      "answer": 3,
+      "explain": "Santa Marija on 15 August anchors Malta's main holiday week and the island effectively stops. Nothing meaningful moves through an office in that window.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "It's a hot August Sunday and you want to get from Sliema into Valletta. What's the smart move?",
+      "options": [
+        "The bus — routes into Valletta run every few minutes all summer",
+        "The ferry across Marsamxett Harbour",
+        "The coastal train, which runs on Sundays only",
+        "Walk; there's no water crossing between the two"
+      ],
+      "answer": 1,
+      "explain": "Malta has no railway at all, and summer buses to and from the coast fill so completely that drivers pass stops. The Sliema ferry is faster and far more pleasant.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "A friend offers you cannabis at a beach bar in Malta. What's the legal position?",
+      "options": [
+        "Carrying up to seven grams is legal, but smoking in public is a fine",
+        "Cannabis is fully legal, including in public and in licensed bars",
+        "All possession is a criminal offence with mandatory prosecution",
+        "It's legal for residents only; visitors face automatic deportation"
+      ],
+      "answer": 0,
+      "explain": "Malta legalised personal use in 2021 — up to seven grams carried, four plants at home, supply via non-profit associations — but public consumption is fined and street dealing is still a crime.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "Making conversation, you describe Maltese as 'a dialect of Arabic'. How does that land?",
+      "options": [
+        "Fine — it's exactly how Maltese describe it themselves",
+        "Confusingly, since Maltese is a Romance language",
+        "Neutrally; the origin is genuinely disputed",
+        "Badly — it's a language in its own right and an official EU language"
+      ],
+      "answer": 3,
+      "explain": "Maltese grew out of Siculo-Arabic but is written in the Latin alphabet, is loaded with Sicilian, Italian and English, and is a full official EU language. Calling it a dialect gets a cool correction.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "Walking through the countryside near Mġarr you pass a small stone hut with netting beside it. What do you do?",
+      "options": [
+        "Photograph it — it's a traditional farming structure",
+        "Go inside; the rubble huts are open shelters for walkers",
+        "Leave it alone and stay on the path — it's a hunting or trapping hide",
+        "Report it to the police, since trapping is banned in Malta"
+      ],
+      "answer": 2,
+      "explain": "Bird hunting and trapping are legal in season and politically explosive in Malta. Photographing hides or confronting hunters turns a walk into a confrontation fast.",
+      "difficulty": 3,
+      "category": "publicLife"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Bonġu",
+      "roman": "Bongu",
+      "english": "Good morning / Hello",
+      "context": "Until about midday; switch to 'bonswa' in the evening"
+    },
+    {
+      "native": "Grazzi",
+      "roman": "Grazzi",
+      "english": "Thank you",
+      "context": "'Grazzi ħafna' — thanks a lot — when someone really helped"
+    },
+    {
+      "native": "Jekk jogħġbok",
+      "roman": "Jekk joghgbok",
+      "english": "Please",
+      "context": "Yek-JOJ-bok; attach it to any order or request"
+    },
+    {
+      "native": "Skużi",
+      "roman": "Skuzi",
+      "english": "Excuse me",
+      "context": "Squeezing past someone or catching a waiter's eye"
+    },
+    {
+      "native": "Jiddispjaċini",
+      "roman": "Jiddispjacini",
+      "english": "I'm sorry",
+      "context": "A real apology, not a nudge past someone in a queue"
+    },
+    {
+      "native": "Saħħa",
+      "roman": "Sahha",
+      "english": "Goodbye (literally 'health')",
+      "context": "Leaving a shop or a table; doubles as a toast"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Open with 'bonġu' even though everyone here speaks English",
+    "Flat shoes and covered shoulders for St John's Co-Cathedral",
+    "Drive on the left, and assume nobody is going to indicate",
+    "Seven grams of cannabis is legal to carry, but never in public",
+    "Cover up before you leave the sand — swimwear isn't street wear",
+    "Book a Sunday fenkata by midweek and clear the whole afternoon"
+  ],
+  "taboos": [
+    {
+      "title": "Calling Maltese a dialect of Arabic",
+      "why": "It descends from Siculo-Arabic but is its own language, written in Latin script and official in the EU. Dismissing it as a dialect touches a nerve about identity that runs deep."
+    },
+    {
+      "title": "Making small talk out of Daphne's murder",
+      "why": "Journalist Daphne Caruana Galizia was killed by a car bomb in 2017 and the case reshaped Maltese politics. The makeshift memorial in Valletta is still cleared and rebuilt; treating it as a curiosity stings."
+    },
+    {
+      "title": "Announcing which party you'd vote for",
+      "why": "Red and blue loyalties are inherited and split villages, band clubs and families. A visitor picking a side lands inside somebody's family argument, and it will be repeated by dinner."
+    },
+    {
+      "title": "Laughing at a village festa or its saint",
+      "why": "The festa is a year of volunteer work, competitive fireworks and genuine devotion, and the band clubs behind it are the social backbone of the village. Mocking it insults people's families, not their beliefs."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Fingertips pinched together, hand shaken upward",
+      "meaning": "Inherited from Sicily: 'what are you on about?' or 'what do you want?'. Everyday, emphatic, not hostile — you'll see it in every argument about parking.",
+      "warning": false
+    },
+    {
+      "gesture": "The horns — index and little finger extended",
+      "meaning": "Pointed downward it wards off l-għajn, the evil eye, and is protective. Pointed up at a person it calls them a cuckold, and that is a serious insult.",
+      "warning": true
+    },
+    {
+      "gesture": "Flicking the fingers forward from under the chin",
+      "meaning": "'I don't know', 'nothing doing', or 'I couldn't care less', depending on the face that comes with it. Common, casual and not rude.",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Maltese is the only Semitic language written in the Latin alphabet, and the only one that is an official language of the European Union.",
+    "The Ġgantija temples on Gozo went up around 3600 BC, making them older than both the Egyptian pyramids and Stonehenge.",
+    "The Ħal Saflieni Hypogeum, a 5,000-year-old underground burial complex, admits only about 80 visitors a day — tickets go months in advance.",
+    "'Mela' is the word that holds Maltese conversation together: depending on tone it means of course, well then, obviously, go on, or absolutely."
+  ],
+  "tipping": {
+    "summary": "Not obligatory — 5-10% for good service, and always check whether a service charge is already on",
+    "restaurant": "5-10% in cash if no service charge appears on the bill",
+    "taxi": "Round up; agree an app fare or a price before setting off",
+    "hotel": "€1-2 a bag, a few euros for housekeeping over a stay",
+    "cafeBar": "Leave the small change on the saucer"
+  },
+  "bestPhrase": "Mela! (well then / of course / naturally) — the single Maltese word that fits almost any gap in a conversation"
+}

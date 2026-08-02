@@ -1,0 +1,464 @@
+{
+  "id": "ba",
+  "tagline": "Coffee is never just coffee — sit, and take the hour",
+  "overview": "Bosnia and Herzegovina is three religious traditions, two entities and one shared set of manners built on coffee, hospitality and considerable patience. People are direct, warm and very funny, they will feed you well past the point of comfort, and they will talk about the 1990s war more openly than you expect — but on their terms, not yours. Learn to sit for an hour over a džezva of coffee and you have understood most of the culture.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 3,
+    "directness": 4,
+    "personalSpace": 2,
+    "hierarchy": 3,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "Dobar dan",
+    "roman": "Dobar dan",
+    "english": "Good day",
+    "note": "A firm handshake with steady eye contact; close friends add two or three cheek kisses, so let the other person set the number."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "'Dobar dan' works with everybody, everywhere, which matters in a country where a greeting can carry a religious or ethnic signal. Handshakes are firm and eye contact is expected — a soft hand and a wandering gaze read as shifty rather than shy.",
+      "rules": [
+        {
+          "title": "'Dobar dan' is the safe universal",
+          "body": "Bosniaks may greet each other with 'Merhaba' or 'Selam alejkum', Serbs and Croats with 'Zdravo' or 'Bog', and each of those carries a marker. 'Dobar dan' and 'Dobro jutro' belong to nobody and work equally well in Sarajevo, Banja Luka and Mostar.",
+          "severity": "important",
+          "do": "Use 'Dobar dan' by default and mirror whatever greeting you are given",
+          "dont": "Don't pick a religiously marked greeting to sound local — you'll misfire somewhere"
+        },
+        {
+          "title": "Firm hand, straight eyes",
+          "body": "Handshakes are strong and come with unbroken eye contact, including with women and with people much older than you. Between friends and family you'll get cheek kisses — two or three, depending on family and region — plus a hand on the arm or shoulder mid-conversation.",
+          "severity": "good-to-know",
+          "do": "Shake firmly, hold eye contact, and let others start the cheek kissing",
+          "dont": "Don't offer a limp handshake or look away — it reads as evasive"
+        },
+        {
+          "title": "Don't ask what someone is",
+          "body": "Asking whether somebody is Bosniak, Serb or Croat — or trying to deduce it from their name — is intrusive and loaded, particularly in mixed cities and mixed families. Plenty of people refuse the categories altogether. If it matters to them, they will tell you themselves.",
+          "severity": "essential",
+          "do": "Let people describe their own background if and when they choose to",
+          "dont": "Don't ask about somebody's ethnicity or religion as small talk"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "The national institution is coffee rather than a dish: bosanska kafa arrives in a copper džezva with a fildžan cup, a sugar cube and rahat lokum, and drinking it is a slow social occasion. The food is Ottoman-Balkan, meat-heavy and served in quantities designed to defeat you.",
+      "rules": [
+        {
+          "title": "Coffee is an hour, not a drink",
+          "body": "'Idemo na kafu' is an invitation to sit and talk, sometimes for two hours over a single cup. Bosnian coffee is sipped from the tiny fildžan, often by dipping or biting the sugar cube rather than stirring it in. Leaving after twenty minutes reads as a snub.",
+          "severity": "important",
+          "do": "Clear an hour in your day when someone invites you 'na kafu'",
+          "dont": "Don't down the coffee and stand up — the sitting is the entire point"
+        },
+        {
+          "title": "Learn what burek actually is",
+          "body": "In Bosnia burek is the rolled pastry filled with meat, full stop. Cheese is sirnica, potato is krompiruša, spinach is zeljanica, and the whole family is pita. Ordering a 'cheese burek' is the quickest way to be gently corrected by a man holding a very large tray.",
+          "severity": "good-to-know",
+          "do": "Ask for sirnica, krompiruša or zeljanica by name",
+          "dont": "Don't call anything except the meat one burek"
+        },
+        {
+          "title": "Rakija, eye contact, and knowing when to stop",
+          "body": "Homemade rakija — usually plum šljivovica — appears at every celebration and sometimes before breakfast at a village house. Toast with 'Živjeli!' and meet each person's eyes as glasses touch. 'Samo malo' is always accepted, and plenty of observant Muslims don't drink at all.",
+          "severity": "important",
+          "do": "Toast with 'Živjeli', eye contact, and say 'samo malo' if you're pacing yourself",
+          "dont": "Don't press a drink on anyone who declines — many Bosnians don't drink"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Bosnian hospitality is famous, insistent and mildly overwhelming: a guest is fed, watered and fed again, and refusal is treated as a problem to be solved rather than an answer. Shoes come off at the door, in every household.",
+      "rules": [
+        {
+          "title": "Shoes off, slippers on",
+          "body": "Shoes come off inside the front door of every home regardless of religion or region, and your host will produce a pair of papuče for you. Bosnian homes are spotless and this isn't optional politeness — it is simply how the house works.",
+          "severity": "important",
+          "do": "Slip your shoes off at the door and take the slippers offered",
+          "dont": "Don't insist your shoes are clean and walk through the house in them"
+        },
+        {
+          "title": "Bring something, in odd numbers",
+          "body": "Coffee, sweets, chocolate, wine or flowers all work well. If you bring flowers make it an odd number — even-numbered bouquets are for graves and funerals across the Balkans. For a household you don't know well, sweets or good coffee are safer than alcohol.",
+          "severity": "good-to-know",
+          "do": "Bring sweets, good coffee, or an odd number of flowers",
+          "dont": "Don't take an even-numbered bouquet, or wine to a home you don't know"
+        },
+        {
+          "title": "Say yes twice before you say no",
+          "body": "You will be offered food and drink relentlessly, and the expected dance is to accept a little, be topped up, and only decline after several rounds. 'Ne mogu više, hvala' with a hand on your heart is the recognised surrender, and it will still be tested once more.",
+          "severity": "good-to-know",
+          "do": "Accept the first offer, then use 'ne mogu više, hvala' when you're finished",
+          "dont": "Don't refuse the first offer flatly — it will simply be repeated louder"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Bosnians are direct, loud and extremely funny, with a black humour sharpened by the 1990s that catches visitors off guard. They will make jokes about the war that you should not make.",
+      "rules": [
+        {
+          "title": "Let them raise the war",
+          "body": "Bosnians talk about the 1992-95 war more openly than most visitors expect, gallows humour about the siege included. Follow their lead, ask carefully, and don't offer analysis of who was to blame — you are almost certainly talking to someone who lost people.",
+          "severity": "essential",
+          "do": "Listen more than you ask, and treat every account as personal history",
+          "dont": "Don't open with 'so what happened here?' or debate the causes of the war"
+        },
+        {
+          "title": "Genocide denial is a criminal offence",
+          "body": "Denying the Srebrenica genocide or the war crimes established by international courts, and glorifying convicted war criminals, were criminalised in 2021 and remain politically explosive. Whatever you have read online, this is not a debating point to try out in a bar.",
+          "severity": "essential",
+          "do": "Use the courts' language — Srebrenica is a genocide in international law",
+          "dont": "Don't repeat denialist talking points, even to see what happens"
+        },
+        {
+          "title": "Blunt humour is affection here",
+          "body": "Teasing, sarcasm and exaggerated insults between friends are a sign of warmth, and complaining about politicians, bureaucracy and the weather is close to a national sport. Join in on the politicians. Don't join in on anybody's family or ethnicity.",
+          "severity": "good-to-know",
+          "do": "Take the teasing well, and complain about the politics right back",
+          "dont": "Don't take blunt remarks personally, and never make ethnic jokes"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Bosnians dress well and notice clothes — the evening korzo along Sarajevo's Ferhadija is partly a fashion event. Everyday dress is ordinary European; religious sites are where the rules tighten.",
+      "rules": [
+        {
+          "title": "Mosques: cover, shoes off, mind prayer times",
+          "body": "To enter Gazi Husrev-beg or any working mosque, women cover their hair — scarves are usually lent at the door — everyone covers shoulders and knees, shoes come off at the carpet, and you don't visit during the five daily prayers or Friday midday. Photograph the interior only where it's clearly allowed.",
+          "severity": "important",
+          "do": "Bring a scarf, check the prayer times, and take shoes off at the carpet",
+          "dont": "Don't walk into a mosque in shorts or wander in during prayer"
+        },
+        {
+          "title": "Dress up for the evening",
+          "body": "The korzo — the evening walk — is when people put on good clothes and see everyone they know. Full hiking kit in a Sarajevo or Banja Luka café at eight in the evening is conspicuous. You don't need to be smart, but you need to look like you tried.",
+          "severity": "good-to-know",
+          "do": "Pack one decent outfit for evenings out",
+          "dont": "Don't turn up to dinner in trekking trousers and a fleece"
+        },
+        {
+          "title": "Swimwear stays at the water",
+          "body": "The Neretva at Mostar, the Una at Bihać and the short coast at Neum are relaxed places to swim, but Bosnia is not a beach country. Walking through a town in swimwear or bare-chested marks you out immediately, and in the old towns it reads as disrespect.",
+          "severity": "good-to-know",
+          "do": "Cover up the moment you step away from the riverbank",
+          "dont": "Don't walk shirtless through Mostar's old town"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Business here starts with coffee and a personal connection, then runs into a bureaucracy split between two entities, ten cantons and a state layer. A trusted local partner is worth more than any deck.",
+      "rules": [
+        {
+          "title": "Coffee before contract",
+          "body": "The first meeting is largely social: coffee, family, football, where you're from. Trust is personal and transferable, so being introduced by someone respected counts for more than any credential you can print. Expect real business at the second or third meeting.",
+          "severity": "important",
+          "do": "Accept every coffee and treat the first meeting as relationship-building",
+          "dont": "Don't try to close anything in a first meeting"
+        },
+        {
+          "title": "Be on time; expect the system not to be",
+          "body": "Bosnians are punctual for business even though social time is elastic, so arrive when you said you would. Administration is another matter: stamps, notaries and two parallel entity systems mean anything involving a permit or a registration takes far longer than the official timeline.",
+          "severity": "good-to-know",
+          "do": "Arrive on time and budget double for any permit or registration",
+          "dont": "Don't assume a rule that applies in Sarajevo applies in Banja Luka"
+        },
+        {
+          "title": "Three calendars, one country",
+          "body": "The holiday calendar carries Catholic, Orthodox and Muslim dates — Christmas on 25 December and again on 7 January, plus both Bajrams — and the two entities mark different state holidays. A normal working day for one colleague may not be one for another.",
+          "severity": "good-to-know",
+          "do": "Check all three religious calendars before fixing important dates",
+          "dont": "Don't schedule anything critical for early January or mid-August"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Sarajevo runs on trams older than almost everything around them, the country runs on cash in convertible marks, and the countryside still runs on the assumption that you will stay on marked ground.",
+      "rules": [
+        {
+          "title": "Landmines: stay on hard surfaces",
+          "body": "Bosnia is still clearing mines left from the war. Contaminated areas carry yellow or red skull-and-crossbones signs, but not every hazard is marked. Outside towns, stick to asphalt, well-used marked trails and obviously farmed land, and never explore abandoned villages or overgrown fields.",
+          "severity": "essential",
+          "do": "Stay on marked trails and paved surfaces anywhere outside a town",
+          "dont": "Don't wander into ruined houses, overgrown fields or unmarked hillsides"
+        },
+        {
+          "title": "Cash in marks, and punch your ticket",
+          "body": "The convertible mark is pegged to the euro at just under two to one; cards work in city restaurants and are useless in villages and at market stalls. On Sarajevo's trams you buy a ticket from a kiosk beforehand and punch it in the machine on board — inspectors really do check.",
+          "severity": "good-to-know",
+          "do": "Carry KM in small notes and punch your tram ticket as you board",
+          "dont": "Don't pay in euros at a tourist site and accept a terrible rate"
+        },
+        {
+          "title": "War sites are memorials, not attractions",
+          "body": "The Tunnel of Hope, the Srebrenica-Potočari memorial and the hillside cemeteries are places families still visit regularly, and the resin-filled shell scars in Sarajevo's pavements mark where people were killed. Visit all of them — but quietly, and without posing.",
+          "severity": "important",
+          "do": "Go to the war memorials, and keep your voice and your camera respectful",
+          "dont": "Don't take smiling selfies at a Sarajevo Rose or in a war cemetery"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Islam, Orthodoxy and Catholicism sit within a few hundred metres of each other in Sarajevo and most Bosnians are relaxed about all three. The genuine taboos here are political rather than religious.",
+      "rules": [
+        {
+          "title": "Nationalist symbols are not souvenirs",
+          "body": "Flags, slogans, wartime insignia and certain songs are read instantly and can provoke real anger, particularly in the wrong town. Football shirts and chants carry the same charge. Buying a wartime cap off a market stall as a joke is a genuinely bad idea.",
+          "severity": "essential",
+          "do": "Keep flags, slogans and football allegiances out of it entirely",
+          "dont": "Don't wear or share nationalist symbols, even ironically"
+        },
+        {
+          "title": "Ramadan in Sarajevo is a shared season",
+          "body": "During Ramadan Baščaršija fills before sunset, a cannon fires from the Yellow Bastion to mark iftar, and non-Muslims eat and drink normally throughout. You are not expected to fast, only to avoid eating conspicuously in front of someone who is — and to accept an iftar invitation if you get one.",
+          "severity": "good-to-know",
+          "do": "Take an iftar invitation if it's offered — it's one of the best meals here",
+          "dont": "Don't make a show of eating or drinking beside someone who's fasting"
+        },
+        {
+          "title": "Congratulate across the calendars",
+          "body": "Many Bosnians wish their neighbours well on holidays they don't themselves keep, and it is a small, well-understood act of decency. 'Sretan Božić' at Christmas and 'Bajram šerif mubarek olsun' at Bajram will be remembered long after you've forgotten saying them.",
+          "severity": "good-to-know",
+          "do": "Learn one greeting for each of the three religious calendars",
+          "dont": "Don't assume everyone around you keeps the same holidays"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a café in Banja Luka and want to greet the room. What's the safest option?",
+      "options": [
+        "Merhaba",
+        "Dobar dan",
+        "Selam alejkum",
+        "Bog"
+      ],
+      "answer": 1,
+      "explain": "'Dobar dan' carries no religious or ethnic marker and works across the whole country. The other three all signal a particular community.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "A colleague says 'idemo na kafu'. How much time should you allow?",
+      "options": [
+        "About an hour, minimum",
+        "Ten minutes — it's an espresso",
+        "Twenty minutes, then back to work",
+        "It depends whether you order food"
+      ],
+      "answer": 0,
+      "explain": "Coffee in Bosnia is a social occasion measured in hours, not caffeine. Drinking up and leaving quickly reads as a brush-off.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You want the cheese-filled pastry in a Sarajevo bakery. What do you ask for?",
+      "options": [
+        "Cheese burek",
+        "Krompiruša",
+        "Sirnica",
+        "Zeljanica"
+      ],
+      "answer": 2,
+      "explain": "Burek means the meat one and nothing else. Sirnica is cheese, krompiruša potato, zeljanica spinach — and getting it right earns a small nod of approval.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You arrive at a Bosnian home for dinner. What happens at the front door?",
+      "options": [
+        "You keep your shoes on; it's a European country",
+        "You take your shoes off only if you see that others have",
+        "You ask the host whether they'd like you to remove them",
+        "You take your shoes off and put on the slippers offered"
+      ],
+      "answer": 3,
+      "explain": "Shoes off is universal in Bosnian homes across all three communities, and slippers will be waiting for you. Nobody will ask, because nobody needs to.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "A Bosnian friend makes a very dark joke about the siege of Sarajevo. What do you do?",
+      "options": [
+        "Laugh along and offer one of your own",
+        "Look uncomfortable and change the subject",
+        "Laugh if it's funny, but don't make war jokes yourself",
+        "Ask them to describe what they went through"
+      ],
+      "answer": 2,
+      "explain": "Gallows humour about the war belongs to the people who lived it. Appreciating theirs is fine; supplying your own is not.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You've read online that the Srebrenica genocide is exaggerated. Should you bring it up?",
+      "options": [
+        "Yes — Bosnians appreciate open debate",
+        "No — denial is a criminal offence here and deeply wounding",
+        "Only with people from Republika Srpska",
+        "Only in an academic setting"
+      ],
+      "answer": 1,
+      "explain": "Genocide denial and glorification of convicted war criminals were criminalised in 2021, and survivors and their families are all around you.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "Walking in the countryside near Mostar, you see an inviting overgrown meadow. What do you do?",
+      "options": [
+        "Cross it — the mines were cleared years ago",
+        "Check for warning signs, then cross carefully",
+        "Stay on the path or the road; demining still isn't finished",
+        "Follow any footprints already in the grass"
+      ],
+      "answer": 2,
+      "explain": "Mine clearance is ongoing and not every contaminated area is signed. Marked trails and hard surfaces are the only reliable rule outside towns.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "You'd like to see inside Gazi Husrev-beg Mosque in Sarajevo. What do you need?",
+      "options": [
+        "Covered shoulders and knees, shoes off, and a scarf for women",
+        "A guide's permission slip",
+        "A donation and a ticket, nothing more",
+        "Nothing — it's a museum now"
+      ],
+      "answer": 0,
+      "explain": "It's a working mosque, so cover up, take your shoes off at the carpet, and avoid the five prayer times and Friday midday.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your Bosnian counterpart suggests coffee before the first meeting even begins. What's going on?",
+      "options": [
+        "A stalling tactic while they review your proposal",
+        "A hint that they want the meeting off the record",
+        "A signal that they're not really interested in the deal",
+        "Normal — the relationship gets built before the business does"
+      ],
+      "answer": 3,
+      "explain": "Trust is personal here and built over coffee. Skipping it to get to the numbers marks you as someone who won't be around for the long term.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "Someone asks which language you're learning: Bosnian, Croatian or Serbian. What's the friendly answer?",
+      "options": [
+        "Serbo-Croatian — it's the correct linguistic term",
+        "Whichever one is spoken where you happen to be standing",
+        "'Naški' — 'our language', the local way of sidestepping the question",
+        "All three, since they're identical anyway"
+      ],
+      "answer": 2,
+      "explain": "The three are officially separate languages and the name you choose is a political statement. 'Naški' is the affectionate local dodge everyone understands.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Dobar dan",
+      "roman": "Dobar dan",
+      "english": "Good day",
+      "context": "The neutral greeting that works everywhere in the country"
+    },
+    {
+      "native": "Hvala lijepa",
+      "roman": "Hvala lijepa",
+      "english": "Thank you very much",
+      "context": "Warmer than plain 'hvala'; use it constantly"
+    },
+    {
+      "native": "Molim",
+      "roman": "Molim",
+      "english": "Please / you're welcome / pardon?",
+      "context": "Triple duty word — also how you ask someone to repeat themselves"
+    },
+    {
+      "native": "Izvinite",
+      "roman": "Izvinite",
+      "english": "Excuse me / sorry",
+      "context": "For getting attention, squeezing past, or apologising properly"
+    },
+    {
+      "native": "Doviđenja",
+      "roman": "Dovidjenja",
+      "english": "Goodbye",
+      "context": "Formal farewell; 'ćao' is what friends actually say"
+    },
+    {
+      "native": "Živjeli!",
+      "roman": "Zivjeli!",
+      "english": "Cheers! (literally 'may we live')",
+      "context": "Said with eye contact as the rakija glasses touch"
+    }
+  ],
+  "etiquetteChecklist": [
+    "'Dobar dan' works with everyone — make it your default",
+    "Shoes off at the door of every home; take the slippers",
+    "Clear an hour when somebody invites you for coffee",
+    "Stay on marked trails — mines are still being cleared",
+    "Let Bosnians raise the war before you do",
+    "Carry convertible marks; cards stop working outside the cities"
+  ],
+  "taboos": [
+    {
+      "title": "Confusing the entities with the neighbours",
+      "why": "Republika Srpska is not Serbia and the Federation is not Croatia — the country is one state with two entities. Conflating them is both wrong and inflammatory in either direction."
+    },
+    {
+      "title": "Photographing mourners at Potočari",
+      "why": "The Srebrenica memorial holds thousands of graves and survivors visit constantly. Photograph the site if you must, but never the people, and never with a smile."
+    },
+    {
+      "title": "Standing on a Sarajevo Rose",
+      "why": "The red resin-filled scars in the pavement mark mortar strikes that killed people where you're standing. Locals step around them, and visitors who don't get hard stares."
+    },
+    {
+      "title": "Insisting the language is 'Serbo-Croatian'",
+      "why": "Bosnian, Croatian and Serbian are officially separate here and the name you use is a political choice. 'Naški' — 'our language' — is the friendly way out of the argument."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Hand on the heart",
+      "meaning": "Right hand on the chest with a small nod is a warm thank-you or a gentle refusal, used especially by Bosniaks. Copy it and you'll be liked.",
+      "warning": false
+    },
+    {
+      "gesture": "Three raised fingers",
+      "meaning": "The three-finger salute is a Serb nationalist gesture. Innocent if you're ordering three beers, loaded to everyone watching — order with your whole hand.",
+      "warning": true
+    },
+    {
+      "gesture": "Cheek kisses on greeting",
+      "meaning": "Two or three light kisses between friends and family; three is common among Serbs, two among many Bosniaks, so let the other person set the count.",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Within about 400 metres of each other in Sarajevo stand a mosque, a Catholic cathedral, an Orthodox cathedral and a synagogue — which is why the city was nicknamed the Jerusalem of Europe.",
+    "A line in Ferhadija street called the Sarajevo Meeting of Cultures marks exactly where Ottoman architecture stops and Austro-Hungarian begins; stand on it, turn around, and travel four centuries.",
+    "The siege of Sarajevo lasted 1,425 days, and the city survived partly through an 800-metre tunnel hand-dug under the airport runway, part of which you can still walk today.",
+    "Bosnians have a word, ćeif, for the specific pleasure of taking your time over coffee — and treat it as an entirely legitimate way to spend an afternoon."
+  ],
+  "tipping": {
+    "summary": "Round up, or leave about 10% where the service was good; nobody is offended either way",
+    "restaurant": "Round up, or 10% for a proper sit-down meal",
+    "taxi": "Round up to the next mark",
+    "hotel": "2-5 KM for a porter",
+    "cafeBar": "Leave the coins from your change"
+  },
+  "bestPhrase": "Dobar dan (good day — neutral, correct, and works everywhere in the country)"
+}

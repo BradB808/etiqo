@@ -1,0 +1,464 @@
+{
+  "id": "is",
+  "tagline": "First names only — and yes, you shower naked first",
+  "overview": "Iceland is one of the flattest societies on earth: nobody has a surname, nobody has a title, and the person pouring your coffee may well be in the band you're seeing later. Social life is reserved rather than cold — Icelanders don't do small talk with strangers but will talk for hours once there's a reason to. The rules that actually matter here are about the land and the weather, and they are enforced by nature as much as by law.",
+  "cultureProfile": {
+    "formality": 1,
+    "punctuality": 3,
+    "directness": 4,
+    "personalSpace": 4,
+    "hierarchy": 1,
+    "expressiveness": 2
+  },
+  "greeting": {
+    "native": "Góðan daginn",
+    "roman": "Godan daginn",
+    "english": "Good day",
+    "note": "A handshake and eye contact at a first meeting, or just a nod and 'hæ' — nobody hugs or cheek-kisses someone they've only just met."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Iceland has no surnames and effectively no honorifics, which makes introductions delightfully simple once you stop looking for a formal register that doesn't exist. The reserve you'll meet at first is shyness, not disapproval.",
+      "rules": [
+        {
+          "title": "There are no surnames — use the first name",
+          "body": "Icelanders use patronymics: Jón Ólafsson is Jón, son of Ólafur, and his sister is Ólafsdóttir, so the second name is a description rather than a family name. Everyone from a shop assistant to the prime minister is addressed by their first name, and the phone directory is alphabetised that way too. 'Mr Ólafsson' is meaningless here.",
+          "severity": "essential",
+          "do": "Use first names with everyone, including officials and executives",
+          "dont": "Don't address anyone as Mr or Ms plus their second name"
+        },
+        {
+          "title": "Hæ, bless, and not much in between",
+          "body": "'Hæ' works as hello with almost anyone, 'góðan daginn' is the slightly more formal daytime version for shops and offices, and 'bless' or 'bless bless' is goodbye. There's no ritual 'how are you' expecting a fake answer — if an Icelander asks, they want the real one. Shake hands at a first introduction, then never again.",
+          "severity": "good-to-know",
+          "do": "Say 'hæ' on the way in and 'bless' on the way out",
+          "dont": "Don't launch into 'how are you doing today' with a stranger"
+        },
+        {
+          "title": "Expect to be placed, not interrogated",
+          "body": "With a population smaller than most European cities, Icelanders instinctively work out how they're connected to you: where you're from, who you're travelling with, who you've met. It's a mapping exercise, not nosiness. Icelanders are genuinely shy at first meeting and warm up dramatically later in the evening.",
+          "severity": "good-to-know",
+          "do": "Mention who you've met and where you've been; it builds the map",
+          "dont": "Don't read early quietness as coldness — it thaws with time"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Icelanders eat early, drink expensively and are quietly proud of the fact that the tap water is better than anything you could buy. Restaurant culture in Reykjavík is excellent; outside it, kitchens close sooner than you expect.",
+      "rules": [
+        {
+          "title": "Dinner is early, and rural kitchens close",
+          "body": "Lunch runs around noon and dinner starts from about six, with most people eating by eight. Outside Reykjavík and Akureyri a village restaurant may stop serving at nine, and in winter it may not open at all, so book ahead and don't plan on a late arrival meal. Petrol-station grills are the genuine fallback and serve a decent hot dog.",
+          "severity": "important",
+          "do": "Book rural restaurants ahead and aim to sit down by 19:00",
+          "dont": "Don't drive into a small town at nine expecting to find dinner"
+        },
+        {
+          "title": "Drink the tap water, always",
+          "body": "Icelandic cold tap water is glacial and unfiltered and is better than anything sold in a bottle; asking for still bottled water in a restaurant will get you a slightly baffled look and a free glass of tap. The hot tap smells faintly of sulphur because it comes straight from geothermal boreholes — that's the heating system, not a fault.",
+          "severity": "good-to-know",
+          "do": "Refill a bottle from any tap or public fountain, free and endlessly",
+          "dont": "Don't buy bottled water, and don't worry about the sulphur smell"
+        },
+        {
+          "title": "Alcohol comes from Vínbúðin, and it's costly",
+          "body": "Anything stronger than 2.25 percent is sold only in state Vínbúðin shops, which keep short hours and close on Sundays, or in bars at three times the price. Buy at the duty-free shop in the arrivals hall at Keflavík like every Icelander does. Nights out start very late — bars fill after midnight at weekends — because everyone drinks at home first.",
+          "severity": "important",
+          "do": "Buy your alcohol in the arrivals duty-free before leaving the airport",
+          "dont": "Don't count on buying wine on a Sunday or after Vínbúðin closes"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Hospitality here is low-key and practical: coffee, cake, and no ceremony about it. The one non-negotiable is what happens to your shoes.",
+      "rules": [
+        {
+          "title": "Shoes off inside the door",
+          "body": "Shoes come off in every Icelandic home without exception, and in winter it's obvious why — the streets are wet, gritted and salted. There's usually a rack or a pile by the door; slippers may or may not be offered, so wear decent socks. The same applies at many guesthouses and rural accommodation.",
+          "severity": "essential",
+          "do": "Take your shoes off as soon as you're through the door",
+          "dont": "Don't keep boots on indoors, even for 'just a minute'"
+        },
+        {
+          "title": "Coffee is the whole hospitality ritual",
+          "body": "Being offered coffee is the standard welcome, and it will be strong and endlessly refilled, often with kleinur or pönnukökur. Iceland drinks among the most coffee per head in the world and takes it seriously. Accept it even if you only want one cup; declining outright reads as declining the visit.",
+          "severity": "important",
+          "do": "Say yes to the coffee and to whatever comes on the plate with it",
+          "dont": "Don't turn down the coffee and then ask for tap water instead"
+        },
+        {
+          "title": "Bring wine; the party starts at home",
+          "body": "A bottle of wine or something from your own country is the right house gift — nothing extravagant, and no ceremony when handing it over. Because bar prices are punishing, Icelanders gather at someone's flat first and head out around midnight. If you're invited for 'pre-drinks at ten', that is the real beginning of the night.",
+          "severity": "good-to-know",
+          "do": "Bring a bottle and plan to leave the flat around midnight",
+          "dont": "Don't arrive at a Reykjavík bar at nine expecting an atmosphere"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Icelandic conversation is direct, unsentimental and entirely comfortable with silence. English is spoken to a very high standard almost everywhere, which makes the bluntness easier to notice and easier to misread.",
+      "rules": [
+        {
+          "title": "Silence isn't awkward here",
+          "body": "Icelanders don't fill gaps and don't make conversation with strangers in lifts, queues or at bus stops. A pause in a conversation is just a pause. Chatting to someone you don't know isn't offensive, but expect short answers at first rather than the enthusiasm you'd get in Ireland or the American Midwest.",
+          "severity": "good-to-know",
+          "do": "Let pauses sit, and keep opening exchanges short and practical",
+          "dont": "Don't mistake a quiet reply for rudeness or disinterest"
+        },
+        {
+          "title": "There's no everyday word for 'please'",
+          "body": "Icelandic has no direct equivalent of please, so requests translate into English as flat imperatives — 'give me a coffee', 'you wait here' — which sounds abrupt but carries no edge. 'Takk' does the heavy lifting for politeness, and 'gjörðu svo vel' is the closest thing to 'here you are, please'. Match the plainness rather than piling on courtesies.",
+          "severity": "important",
+          "do": "Say 'takk' generously; it covers most of what 'please' does elsewhere",
+          "dont": "Don't take a blunt-sounding request in English as bad manners"
+        },
+        {
+          "title": "Þetta reddast — plans are provisional",
+          "body": "The national phrase translates roughly as 'it'll all work out', and it governs an island where weather can cancel a road, a flight or a wedding with two hours' notice. Icelanders are punctual for meetings and relaxed about everything else, and they will rearrange without drama. Build slack into your itinerary and don't take a cancellation personally.",
+          "severity": "important",
+          "do": "Keep a spare day in any Iceland itinerary for weather",
+          "dont": "Don't push for a firm commitment when the forecast is the deciding factor"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Two wardrobes matter in Iceland: the one that keeps you alive outdoors, and the one Reykjavík wears on a Friday night. The swimming pool has its own rules, and they are not negotiable.",
+      "rules": [
+        {
+          "title": "Shower naked, with soap, before the pool",
+          "body": "Every pool and public hot tub requires a thorough naked shower with soap first, in a communal changing room, with diagrams on the wall showing the areas you must wash — and attendants who will send you back. Pools use minimal chlorine, which is exactly why this is enforced. Nobody is looking at you; being coy about it is the only thing that stands out.",
+          "severity": "essential",
+          "do": "Strip, shower properly with soap, then put your swimsuit on",
+          "dont": "Don't shower in your swimsuit or skip it — you will be turned back"
+        },
+        {
+          "title": "Layers and a windproof shell, no umbrella",
+          "body": "The rule is thermal base, wool mid-layer, waterproof and windproof outer, plus hat and gloves in any season; a lopapeysa, the patterned Icelandic wool jumper, is genuinely functional. Umbrellas are useless because the rain arrives horizontally and the wind will destroy them. Waterproof boots with grip matter more than anything else you pack.",
+          "severity": "important",
+          "do": "Pack a proper windproof shell and waterproof boots, even in July",
+          "dont": "Don't bring an umbrella or rely on a fashion coat for the weather"
+        },
+        {
+          "title": "Reykjavík dresses up after dark",
+          "body": "Icelanders may spend Saturday on a glacier, but Saturday night downtown is stylish — good jackets, sharp haircuts, and nobody in hiking gear. Dress codes are rare but a few Laugavegur bars will look twice at muddy boots. Formality otherwise is almost non-existent: there's no need for a suit at most Icelandic offices.",
+          "severity": "good-to-know",
+          "do": "Pack one decent outfit for a night out in Reykjavík",
+          "dont": "Don't turn up to a downtown bar straight off the trail in waterproofs"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Icelandic working life is flat, informal and unusually easy to navigate: everyone is on first-name terms and the decision-maker is usually one phone call away. The trade-off is that the country is small enough that reputation travels instantly.",
+      "rules": [
+        {
+          "title": "Hierarchy barely exists",
+          "body": "Chief executives are addressed by first name, make their own coffee and are contactable directly, and junior staff will disagree with them openly in a meeting. Iceland has topped global gender-equality rankings for well over a decade and, since 2018, larger employers must certify that they pay men and women equally. Deference reads as strange rather than respectful.",
+          "severity": "important",
+          "do": "Speak up in meetings regardless of who's in the room",
+          "dont": "Don't ask for someone's title or try to work out the pecking order"
+        },
+        {
+          "title": "Small country, permanent reputation",
+          "body": "With a population around 390,000, your counterpart is probably related to, at school with, or in a band with the other people in your deal. That makes introductions easy and burnt bridges permanent. Business is done informally and fast, often by phone or a message, and a handshake still carries real weight.",
+          "severity": "important",
+          "do": "Ask for an introduction — someone will know the person you need",
+          "dont": "Don't badmouth a competitor; you're talking to their cousin"
+        },
+        {
+          "title": "The working day ends when the school does",
+          "body": "Offices run roughly nine to five but people leave at four to collect children without apology, parental leave is generously shared between parents, and several Icelandic employers moved to shorter working weeks after successful national trials. July is holiday month and much of the country is away. Don't schedule anything critical for it.",
+          "severity": "good-to-know",
+          "do": "Schedule meetings for the morning and avoid July entirely",
+          "dont": "Don't read a 16:00 departure as a lack of commitment"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Almost every serious problem visitors have in Iceland involves a car, the sea, or the ground under their feet. The etiquette is simple; the safety rules are the ones that will actually change your trip.",
+      "rules": [
+        {
+          "title": "Check the forecast, and never drive off-road",
+          "body": "Driving off marked roads and tracks is illegal and heavily fined, because moss and lichen damaged by a tyre can take decades to grow back. Headlights must be on day and night, F-roads are 4x4-only and closed most of the year, and wind can rip a car door clean off — damage your insurance won't cover. Check vedur.is and road.is every single morning.",
+          "severity": "essential",
+          "do": "Read road.is and vedur.is before setting off, and hold doors in wind",
+          "dont": "Don't take a two-wheel-drive car onto an F-road or off any track"
+        },
+        {
+          "title": "Never turn your back on the sea at Reynisfjara",
+          "body": "The black-sand beach near Vík produces sneaker waves that arrive far up the sand without warning and have killed visitors; the water is cold enough to disable you in minutes. Stay well back, watch the water constantly, and obey the warning-light system. The same discipline applies at geothermal fields: stay on the boardwalks, because the crust over boiling mud is thin.",
+          "severity": "essential",
+          "do": "Keep a long distance from the waterline and watch the sea at all times",
+          "dont": "Don't step over a rope at a geyser or hot spring for a photograph"
+        },
+        {
+          "title": "Camp at campsites, and pack everything out",
+          "body": "Since 2015 campervans and caravans must use designated campsites rather than parking up anywhere with a view, and farmland is private property requiring permission. Public toilets are scarce between towns, so plan around the ones at petrol stations and visitor centres. Leaving human waste or paper on the moss is the complaint Icelanders raise most about tourism.",
+          "severity": "essential",
+          "do": "Book campsites and use facilities at petrol stations and N1 stops",
+          "dont": "Don't park a campervan overnight on a roadside pull-in or a farm track"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Iceland is formally Lutheran and mostly secular in practice, and the things people actually feel strongly about are the landscape and equality. Folklore sits alongside both, treated more seriously than outsiders assume and less literally than they hope.",
+      "rules": [
+        {
+          "title": "Don't make the elf question your opening line",
+          "body": "Huldufólk — hidden people — are woven into Icelandic place names and stories, and there are documented cases of roadworks being rerouted around particular rocks. Most Icelanders hold a wry 'best not to rule it out' position rather than a literal belief. Asking every person you meet whether they believe in elves lands as a joke at their expense; ask about the story attached to a specific place instead.",
+          "severity": "important",
+          "do": "Ask about the folklore of the place you're standing in",
+          "dont": "Don't open a conversation with 'so, do you actually believe in elves?'"
+        },
+        {
+          "title": "The land is the thing people defend",
+          "body": "Building rock cairns, moving stones, walking on moss and flying drones where they're banned all provoke real anger, and drones are restricted or prohibited at Þingvellir and several other protected sites. Damage in this climate lasts decades. Stick to marked paths, take the cairn you built apart, and check drone rules per site before you fly.",
+          "severity": "important",
+          "do": "Stay on paths and check the drone rules for each specific site",
+          "dont": "Don't stack rocks, move stones, or walk across moss for a photo"
+        },
+        {
+          "title": "Equality isn't a slogan here",
+          "body": "Iceland legalised same-sex marriage in 2010 with a near-unanimous parliamentary vote, has had an openly gay prime minister, and Reykjavík Pride is one of the biggest public events of the year relative to population. LGBTQ+ travellers are as safe here as anywhere on earth. Icelanders are also proud of the 1975 women's strike, when 90 percent of women stopped work for a day and shut the country down.",
+          "severity": "good-to-know",
+          "do": "Travel as an LGBTQ+ visitor with no more caution than a local would",
+          "dont": "Don't assume rural Iceland is markedly less accepting than Reykjavík"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You're emailing an Icelandic contact called Anna Sigurðardóttir for the first time. How do you address her?",
+      "options": [
+        "Dear Ms Sigurðardóttir",
+        "Dear Anna",
+        "Dear Frú Sigurðardóttir",
+        "Dear Sigurðardóttir"
+      ],
+      "answer": 1,
+      "explain": "Sigurðardóttir means 'Sigurður's daughter', not a family name. Icelanders use first names for everyone, up to and including the prime minister.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You arrive at a Reykjavík swimming pool. What happens before you get in the water?",
+      "options": [
+        "You rinse your feet in the footbath at the poolside",
+        "You shower in your swimsuit in the communal area",
+        "You shower naked with soap, then put your swimsuit on",
+        "You buy a swim cap and shower briefly in it"
+      ],
+      "answer": 2,
+      "explain": "Icelandic pools use very little chlorine, so a thorough naked soap shower is compulsory and attendants genuinely enforce it.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You want a spectacular photo and there's an untouched moss field beside the road. What do you do?",
+      "options": [
+        "Walk in carefully, staying on the same footprints coming back",
+        "Drive a short way onto the flat gravel beside it",
+        "Stack a few rocks in the foreground for scale",
+        "Shoot from the marked path and don't leave it"
+      ],
+      "answer": 3,
+      "explain": "Off-road driving is illegal and moss damaged by feet or tyres can take decades to recover. Cairn-building is a related irritation for the same reason.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "You land at Keflavík at 4pm on a Sunday and want wine with dinner. What's the plan?",
+      "options": [
+        "Buy it at the arrivals duty-free before you leave the airport",
+        "Pick some up at the supermarket in Reykjavík",
+        "Buy it at a Vínbúðin store on the way into town",
+        "Order from a delivery app once you reach the hotel"
+      ],
+      "answer": 0,
+      "explain": "Alcohol above 2.25 percent is sold only at state Vínbúðin shops, which close on Sundays. The arrivals duty-free is where Icelanders themselves stock up.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You're at Reynisfjara black-sand beach and want a photo with the waves behind you. What's the right call?",
+      "options": [
+        "Stand at the waterline between two waves",
+        "Stay far back and keep watching the sea the whole time",
+        "Follow whichever line other tourists are standing on",
+        "Get low on the sand for a better angle on the surf"
+      ],
+      "answer": 1,
+      "explain": "Sneaker waves at Reynisfjara arrive far up the beach with no warning and have killed visitors. Distance and constant attention are the only defences.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "An Icelandic waiter says 'you wait here' with no 'please'. What does it mean?",
+      "options": [
+        "He's annoyed that you arrived without a booking",
+        "He's translating an Icelandic phrase that has no polite form",
+        "It's a regional dialect quirk from the north",
+        "He wants you to move to the bar area instead"
+      ],
+      "answer": 1,
+      "explain": "Icelandic has no everyday word for please, so direct requests translate flatly into English. 'Takk' does the work politeness does elsewhere.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You're invited to an Icelandic friend's flat at 22:00 before going out. When does the bar part start?",
+      "options": [
+        "Around 23:00, straight after one drink",
+        "It doesn't — the whole night stays at the flat",
+        "Around midnight, once everyone has drunk at home",
+        "Around 20:00, and the flat gathering comes after"
+      ],
+      "answer": 2,
+      "explain": "Bar prices push the start of the night into people's homes. Downtown Reykjavík doesn't fill up until well after midnight at weekends.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Your Icelandic host is in a meeting with the company's CEO. How is the CEO addressed?",
+      "options": [
+        "By first name, like everyone else",
+        "By first name plus job title",
+        "By the patronymic, as a mark of respect",
+        "As 'herra' plus the second name"
+      ],
+      "answer": 0,
+      "explain": "Icelandic workplaces are strikingly flat: first names all round, open disagreement in meetings, and no titles to memorise.",
+      "difficulty": 1,
+      "category": "businessWork"
+    },
+    {
+      "q": "You've rented a 2WD car and your route shows an F-road shortcut to Landmannalaugar. What now?",
+      "options": [
+        "Take it slowly and turn back if it gets rough",
+        "Take it only if other cars have gone through first",
+        "Take the long paved route; F-roads need a 4x4",
+        "Take it after checking your insurance covers gravel"
+      ],
+      "answer": 2,
+      "explain": "F-roads are legally 4x4-only, involve unbridged river crossings, and are closed for much of the year. Rental insurance won't cover the damage either.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "You're staying with an Icelandic family in Akureyri in February. What do you do at the front door?",
+      "options": [
+        "Wipe your boots thoroughly on the mat and keep them on",
+        "Wait to be told, since customs vary by household",
+        "Ask whether they'd like you to remove your shoes",
+        "Take your shoes off and leave them by the door"
+      ],
+      "answer": 3,
+      "explain": "Shoes come off in Icelandic homes without exception — salted, gritted winter streets make the reason obvious once you've walked on them.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Góðan daginn",
+      "roman": "Godan daginn",
+      "english": "Good day / hello",
+      "context": "Entering a shop or office; 'hæ' works everywhere else"
+    },
+    {
+      "native": "Takk fyrir",
+      "roman": "Takk fyrir",
+      "english": "Thank you",
+      "context": "The workhorse of Icelandic politeness — use it constantly"
+    },
+    {
+      "native": "Gjörðu svo vel",
+      "roman": "Gjordu svo vel",
+      "english": "Here you are / please do",
+      "context": "Handing something over, or inviting someone to go ahead"
+    },
+    {
+      "native": "Fyrirgefðu",
+      "roman": "Fyrirgefdu",
+      "english": "Sorry / excuse me",
+      "context": "Apologising, or getting past someone in a narrow aisle"
+    },
+    {
+      "native": "Bless",
+      "roman": "Bless",
+      "english": "Goodbye",
+      "context": "Leaving anywhere; 'bless bless' is the friendlier version"
+    },
+    {
+      "native": "Þetta reddast",
+      "roman": "Thetta reddast",
+      "english": "It'll all work out",
+      "context": "When the weather, the road or the plan has just fallen apart"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Shower naked with soap before any pool — the attendants really do check",
+    "First names only: 'Mr Jónsson' means nothing to anyone here",
+    "Cards work everywhere; you can cross the country without cash",
+    "Never drive off marked roads or tracks — it's illegal and costly",
+    "Check vedur.is and road.is every morning before you set off",
+    "Drink the tap water; the sulphur smell is only in the hot tap"
+  ],
+  "taboos": [
+    {
+      "title": "Ordering whale or puffin because it's 'local'",
+      "why": "Both are eaten far more by tourists than by Icelanders, demand from visitors helps keep commercial whaling alive, and southern puffin colonies have declined sharply. Many Icelanders find the tourist-menu version of their cuisine embarrassing."
+    },
+    {
+      "title": "Driving after any drink at all",
+      "why": "Iceland's blood alcohol limit is 0.02 percent, which in practice means nothing at all, and penalties include heavy fines and immediate loss of licence. Distances between towns make a taxi expensive but a conviction far more so."
+    },
+    {
+      "title": "Bringing food or used riding gear in",
+      "why": "Iceland's isolated livestock have no immunity to common diseases, so raw eggs, dairy and uncooked meat are restricted and used riding boots, gloves and saddles must be disinfected and certified. Checks at Keflavík are genuine."
+    },
+    {
+      "title": "Walking onto a glacier without a guide",
+      "why": "Crevasses are hidden under snow bridges and ice caves collapse without warning outside the winter season. People die doing this most years; go with a licensed operator and crampons or not at all."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "The inhaled 'já'",
+      "meaning": "Yes, or 'I'm following you', said on a sharp intake of breath so it sounds like a gasp. It startles visitors and means nothing more dramatic than agreement.",
+      "warning": false
+    },
+    {
+      "gesture": "The Viking clap",
+      "meaning": "A single slow overhead clap with a shouted 'Húh!', speeding up. Born at Euro 2016 and now wheeled out at matches, concerts and the occasional wedding.",
+      "warning": false
+    },
+    {
+      "gesture": "Hugging or backslapping on first meeting",
+      "meaning": "Reads as invasive rather than friendly. Icelanders keep a wide personal bubble with people they don't know; a handshake or a nod is the whole greeting.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Iceland has no mosquitoes at all, despite neighbouring Greenland and Scandinavia being thick with them — nobody is entirely sure why.",
+    "The Alþingi, founded at Þingvellir in 930, is the oldest surviving parliament in the world, and it met outdoors in a rift valley between two tectonic plates.",
+    "Beer was illegal in Iceland until 1 March 1989, and the anniversary is still marked as Bjórdagurinn — Beer Day.",
+    "On 24 December Icelanders exchange books and spend the night reading them, a tradition called jólabókaflóðið, the Christmas book flood."
+  ],
+  "tipping": {
+    "summary": "Tipping isn't expected anywhere — service is included and wages are high",
+    "restaurant": "Not expected; round up only if you really want to",
+    "taxi": "No tip; the fare is the fare",
+    "hotel": "Not expected, including for porters and housekeeping",
+    "cafeBar": "Nothing needed; tip jars are aimed at tourists"
+  },
+  "bestPhrase": "Þetta reddast (it'll all work out — the entire national philosophy in two words)"
+}

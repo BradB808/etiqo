@@ -1,0 +1,688 @@
+{
+  "id": "de",
+  "tagline": "Direct isn't rude, and early isn't optional",
+  "overview": "German rules aren't bureaucracy for its own sake — they're the shared agreement that lets strangers rely on each other, which is why a red pedestrian light matters at 2am and why someone will happily tell you so. People are direct, private and punctual, and warmth arrives after trust rather than before it. Once you are inside someone's circle the reserve drops completely, and the friendship tends to last decades.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 5,
+    "directness": 5,
+    "personalSpace": 4,
+    "hierarchy": 3,
+    "expressiveness": 2
+  },
+  "greeting": {
+    "native": "Guten Tag",
+    "roman": "Guten Tag",
+    "english": "Good day / Hello",
+    "note": "One firm, brief handshake with direct eye contact — no double pump, no free hand on the shoulder."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "German greetings are short, physical and sincere: a proper handshake, a real look in the eye, and the surname until someone tells you otherwise. Warmth comes later, and it means more when it does.",
+      "rules": [
+        {
+          "title": "Guten Tag, and mean the handshake",
+          "body": "Shake hands on meeting and again on leaving, firmly and briefly, with eye contact that lasts the whole shake. A limp handshake or a gaze that slides off to the side is read as evasive rather than modest. Shake with children too — they are usually taught to offer a hand and will be pleased you took it seriously.",
+          "severity": "important",
+          "do": "Offer one firm shake and hold eye contact until your hands separate",
+          "dont": "Don't give a soft handshake or look away mid-shake"
+        },
+        {
+          "title": "Moin, Grüß Gott, Servus: hellos by region",
+          "body": "'Hallo' works everywhere, but the regional greetings tell people you're paying attention: 'Moin' in Hamburg and the north at literally any hour of the day, 'Grüß Gott' or 'Servus' in Bavaria, and 'Guten Tag' as the neutral formal option. On leaving, 'Tschüss' is friendly and 'Auf Wiedersehen' is formal.",
+          "severity": "good-to-know",
+          "do": "Match the local greeting: Moin in Hamburg, Grüß Gott in Munich",
+          "dont": "Don't use 'Guten Morgen' after about 11am — switch to Guten Tag"
+        },
+        {
+          "title": "Herr, Frau and the Sie wall",
+          "body": "Adults are Herr or Frau plus surname, with Sie rather than du, and that persists at work for years — colleagues who have shared an office for a decade may still be on Sie. The switch to du is offered by the older or more senior person and is close to a small ceremony. Doctorates still get used in formal and business settings.",
+          "severity": "important",
+          "do": "Use Herr or Frau plus surname and Sie until du is explicitly offered",
+          "dont": "Don't jump to first names because an email signature had one"
+        },
+        {
+          "title": "Greet the room, not just the counter",
+          "body": "Entering a small shop, a bakery, a doctor's waiting room or a lift, you say 'Guten Tag' or 'Hallo' to everyone present, and 'Auf Wiedersehen' or 'Tschüss' on the way out. In offices, 'Mahlzeit' is the odd but real greeting used around lunchtime. Silence on entering reads as sullen rather than shy.",
+          "severity": "important",
+          "do": "Say hello to the whole room in small shops, lifts and waiting rooms",
+          "dont": "Don't walk into a village bakery and go straight to the display"
+        },
+        {
+          "title": "Hugs and cheek kisses aren't default",
+          "body": "There is no German equivalent of the French bise. Hugging is for genuine friends, and even close colleagues generally shake hands rather than embrace. Younger people in Berlin and Cologne hug more freely, but let the German go first — moving in for a hug that isn't offered creates a memorable moment of horror.",
+          "severity": "good-to-know",
+          "do": "Default to a handshake and let the other person initiate anything warmer",
+          "dont": "Don't go in for a hug or cheek kiss on a first meeting"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "German tables are relaxed but ritualised: nobody eats first, everyone toasts properly, and when the bill comes each person pays exactly what they ordered without anyone getting embarrassed.",
+      "rules": [
+        {
+          "title": "Wait for Guten Appetit",
+          "body": "Nobody starts until everyone at the table has been served and someone says 'Guten Appetit'. Reply 'danke, gleichfalls' and then begin. Cutlery is used for more than you'd expect: pizza, and often burgers and chips, get the knife-and-fork treatment, and hands stay above the table rather than in your lap.",
+          "severity": "important",
+          "do": "Wait for the last plate to land, then say 'Guten Appetit' and start",
+          "dont": "Don't dig in the moment your food arrives, even if it's getting cold"
+        },
+        {
+          "title": "Prost means eye contact",
+          "body": "When glasses go up you clink with each person individually and look them directly in the eye as you do it — folklore promises seven years of bad luck in bed if you don't. Don't cross arms with someone else's clink, and wait for the first toast before you drink. In a Biergarten, 'Prost' for beer and 'zum Wohl' for wine.",
+          "severity": "important",
+          "do": "Clink with each person separately and hold their eye every time",
+          "dont": "Don't drink before the first Prost or cross arms while clinking"
+        },
+        {
+          "title": "Ist hier noch frei? Share the table",
+          "body": "In a busy Biergarten, brewery pub or canteen it is completely normal to ask 'Ist hier noch frei?' and sit down with strangers. Conversation is optional and nobody will be offended if you keep to yourselves. The exception is a table marked 'Stammtisch' — that's reserved for the regulars, and it isn't yours.",
+          "severity": "good-to-know",
+          "do": "Ask 'Ist hier noch frei?' and take the free end of a long table",
+          "dont": "Don't sit at a table marked Stammtisch, however empty it looks"
+        },
+        {
+          "title": "Getrennt: everyone pays their own",
+          "body": "'Zusammen oder getrennt?' means together or separately, and separately is the norm even among couples' friends and work groups — the server will happily total up eight individual bills without blinking. You pay the server directly at the table, saying the total including the tip as you hand over the money.",
+          "severity": "important",
+          "do": "Say 'getrennt, bitte' and pay your own share directly to the server",
+          "dont": "Don't leave notes on the table and walk out — you settle in person"
+        },
+        {
+          "title": "Abendbrot and the German clock",
+          "body": "Traditionally the hot meal is at midday and the evening is 'Abendbrot' — bread, cheese, cold cuts — eaten around 18:00 to 19:00, which is why restaurant kitchens can start winding down by 21:00 outside big cities. Sunday afternoon belongs to 'Kaffee und Kuchen' at about 15:00, and a German breakfast on a weekend can last two hours.",
+          "severity": "good-to-know",
+          "do": "Book dinner for 19:00 and check kitchen closing times in small towns",
+          "dont": "Don't turn up hungry at 22:00 in a village and expect a hot meal"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Being invited into a German home is a real step up in a friendship, not a casual thing. Turn up exactly on time, bring something, and take your shoes off in the hallway.",
+      "rules": [
+        {
+          "title": "Shoes off at the door",
+          "body": "Most German households take shoes off in the hallway, and many hosts keep spare Hausschuhe — house slippers — for guests. Look at the entrance: if there are shoes lined up or slippers waiting, that is your answer without anyone having to say it. Bring decent socks; you will be in them all evening.",
+          "severity": "important",
+          "do": "Slip your shoes off in the hall and accept the offered Hausschuhe",
+          "dont": "Don't walk into a German flat in outdoor shoes without asking"
+        },
+        {
+          "title": "Be exactly on time, to the minute",
+          "body": "'Pünktlich' means the stated time, not fifteen minutes after it, and arriving late without a message is genuinely rude in a way that surprises visitors from southern Europe. If a train fails you — and Deutsche Bahn does fail people — send a message immediately with a new arrival time.",
+          "severity": "essential",
+          "do": "Aim to ring the bell within five minutes of the time you were given",
+          "dont": "Don't arrive twenty minutes late assuming it's fashionable"
+        },
+        {
+          "title": "Flowers unwrapped, and never lilies",
+          "body": "Flowers, good wine, or chocolates are all standard. Give an odd number of stems, hand them over without the shop paper if it's plain cellophane, and avoid white lilies and chrysanthemums, which are funeral flowers, and red roses, which are a declaration. Something from your own country goes down very well.",
+          "severity": "important",
+          "do": "Bring an odd number of stems, or a bottle from your home region",
+          "dont": "Don't bring lilies, chrysanthemums, or thirteen of anything"
+        },
+        {
+          "title": "Never wish a birthday early",
+          "body": "Congratulating a German before the actual day is considered to invite bad luck, and people will physically stop you from doing it. Equally, the birthday person hosts: they bring the cake to the office and buy the first round at the bar rather than being treated. If you're invited to a 'Reinfeiern', it's a party that starts the night before and crosses midnight.",
+          "severity": "good-to-know",
+          "do": "Wait until the day itself, then say 'Alles Gute zum Geburtstag'",
+          "dont": "Don't congratulate anyone the day before, even in a card"
+        },
+        {
+          "title": "Kaffee und Kuchen is an appointment",
+          "body": "An invitation for coffee and cake at 15:00, particularly on a Sunday, is a proper social occasion with real cake and a laid table, not a quick drink. Accept a slice, and expect to be pressed for a second. Compliment the cake specifically — a lot of German hosts still bake it themselves.",
+          "severity": "good-to-know",
+          "do": "Show up hungry, take a slice, and praise the cake by name",
+          "dont": "Don't treat a Kaffee-und-Kuchen invitation as a casual coffee run"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Germans say the thing. Criticism arrives without wrapping, small talk is thin, and 'that won't work' is information rather than an attack — learning to hear it that way changes everything.",
+      "rules": [
+        {
+          "title": "Directness is honesty, not rudeness",
+          "body": "Feedback comes unpadded: 'das funktioniert nicht' with the reasons attached, and no compliment sandwich around it. The intention is respect — you are being treated as someone who can handle facts. Answer in the same register, with your own reasoning, and the relationship gets stronger rather than colder.",
+          "severity": "important",
+          "do": "Answer criticism with facts and reasoning, not apology or hurt",
+          "dont": "Don't soften your own message so much that the point disappears"
+        },
+        {
+          "title": "Yes means yes, maybe means no",
+          "body": "A German 'ja' is a commitment and a 'vielleicht' is usually a polite no. Vague enthusiasm — 'we should definitely do lunch sometime' — is taken literally and then diarised, so don't offer it unless you mean it. If you can't do something, say so early; people would far rather have a clear no than a hopeful maybe.",
+          "severity": "important",
+          "do": "Say a clear no early, with a reason — it's respected, not resented",
+          "dont": "Don't make vague friendly offers you have no intention of keeping"
+        },
+        {
+          "title": "Silence is comfortable here",
+          "body": "Gaps in conversation don't need filling, and small talk is much thinner than in the UK or US — the weather and the journey get about thirty seconds. Ask 'Wie geht's?' and you may get a genuine, detailed answer about someone's back. Substance over chatter is the norm, not coldness.",
+          "severity": "good-to-know",
+          "do": "Let pauses sit, and ask a real question rather than a filler one",
+          "dont": "Don't ask 'how are you?' in passing unless you want the answer"
+        },
+        {
+          "title": "Strangers will correct you",
+          "body": "Cross on a red man, put a bottle in the wrong bin, cycle on the footpath or let a dog off the lead in the wrong place and a passing stranger may well tell you. It isn't personal aggression — shared rules are seen as everyone's business, and enforcement is collective. A short 'Entschuldigung' and a correction ends it instantly.",
+          "severity": "important",
+          "do": "Say 'Entschuldigung', fix it, and move on without escalating",
+          "dont": "Don't argue back or laugh it off — that turns a nudge into a scene"
+        },
+        {
+          "title": "Sarcasm gets taken literally",
+          "body": "German humour absolutely exists — dry, wordplay-heavy, savage in Kabarett — but deadpan British-style sarcasm delivered to someone you've just met will often be processed as a factual statement. Signal the joke, at least until you know each other, and never route a joke through the Nazi era.",
+          "severity": "good-to-know",
+          "do": "Flag irony with your tone or a smile until you know the person",
+          "dont": "Don't deadpan an absurd claim and expect it to be read as a joke"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Germans dress for function and quality rather than display, with a firm line between the practical everyday and the very specific occasions — Oktoberfest, the opera, the sauna — that have their own uniforms.",
+      "rules": [
+        {
+          "title": "Practical, tidy and unshowy",
+          "body": "Good outerwear, decent shoes, muted colours, nothing flashing a logo. Conspicuous luxury reads as insecure, and 'gepflegt' — well-kept, clean, ironed — is the compliment you're aiming for. Germans also walk and cycle far more than most visitors expect, so bring shoes that survive cobbles and rain.",
+          "severity": "important",
+          "do": "Pack layers, waterproofs and shoes you can walk five kilometres in",
+          "dont": "Don't rely on head-to-toe branded gear to signal that you're doing well"
+        },
+        {
+          "title": "The sauna is textile-free",
+          "body": "German saunas — including mixed-gender ones in ordinary public pools and spas — are nude, with a towel to sit on and never to wear. Wearing swimwear inside the cabin is the actual faux pas, on hygiene grounds. Nobody looks, the etiquette is strictly non-sexual, and many places run women-only days if you'd rather.",
+          "severity": "important",
+          "do": "Bring a big towel to sit on and leave your swimsuit in the locker",
+          "dont": "Don't wear swimming trunks into a German sauna cabin"
+        },
+        {
+          "title": "Tracht belongs to Bavaria",
+          "body": "Dirndl and Lederhosen are real regional dress in Bavaria and around Oktoberfest, where wearing decent Tracht is welcomed rather than mocked. Cheap polyester costume versions worn in Hamburg or Berlin read as making fun of a region 600km away. If you do wear a dirndl, the bow goes on the left if you're single, the right if you're taken.",
+          "severity": "good-to-know",
+          "do": "Buy proper Tracht if you're going to the Wiesn, and tie the bow correctly",
+          "dont": "Don't wear novelty Lederhosen outside Bavaria as a costume"
+        },
+        {
+          "title": "Business dress splits by city",
+          "body": "Frankfurt banking, Munich law and Düsseldorf consulting still run dark suits and polished shoes; Berlin startups and much of the tech world are aggressively casual, and turning up over-suited there can look out of touch. When you can't tell, dress one notch smarter for the first meeting and calibrate afterwards.",
+          "severity": "good-to-know",
+          "do": "Ask your host what people wear, or overdress slightly on day one",
+          "dont": "Don't assume Berlin dresses like Frankfurt — they barely overlap"
+        },
+        {
+          "title": "Cathedrals want covered shoulders",
+          "body": "Cologne Cathedral, the Frauenkirche in Dresden and working parish churches ask for covered shoulders and knees, hats off for men, and quiet — many run services alongside the tourist traffic. Photography is often allowed but flash rarely is, and a few chapels ban cameras entirely.",
+          "severity": "good-to-know",
+          "do": "Cover your shoulders and take your hat off inside any church",
+          "dont": "Don't photograph a service in progress or use flash inside"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "German work culture is planned, documented and finished on time — in both directions. Preparation is respect, and leaving at five is a sign that you organised your day properly.",
+      "rules": [
+        {
+          "title": "Five minutes early is on time",
+          "body": "Punctuality is treated as a measure of reliability rather than of eagerness, so aim to be in the room a few minutes before the start. If you are running late, message with a specific new time as soon as you know — the offence isn't the delay, it's leaving people uninformed.",
+          "severity": "essential",
+          "do": "Arrive five minutes early and message immediately if you'll be late",
+          "dont": "Don't stroll in at ten past and open with a joke about the trains"
+        },
+        {
+          "title": "The agenda is the meeting",
+          "body": "Meetings run to a circulated agenda with pre-read material, and everyone is expected to have done the reading. Freewheeling brainstorming in the room is less common than in the US; positions are prepared beforehand and defended with data. Decisions made in the meeting are real decisions and will be minuted.",
+          "severity": "important",
+          "do": "Send material in advance and arrive with a prepared, evidenced position",
+          "dont": "Don't improvise numbers or promise to 'follow up on the detail'"
+        },
+        {
+          "title": "Feierabend is sacred",
+          "body": "The end of the working day is a genuine boundary: emails after hours often go unanswered until morning, holidays of 24 to 30 days are actually taken in full, and works councils protect the line. Someone leaving at 17:00 has finished their work, not shirked it — visible overtime can even suggest poor planning.",
+          "severity": "important",
+          "do": "Respect evenings, weekends and holidays as genuinely off-limits",
+          "dont": "Don't send a 21:00 email expecting a reply, or call during someone's leave"
+        },
+        {
+          "title": "They will read the small print",
+          "body": "Expect scrutiny of the contract, questions about the failure cases and a preference for the detailed answer over the confident one. Overselling destroys trust faster than admitting a limitation. Follow up conversations in writing — a verbal agreement without a confirming email feels unfinished here.",
+          "severity": "important",
+          "do": "Confirm agreements by email and answer the risk questions honestly",
+          "dont": "Don't oversell, and don't wave away a detailed technical objection"
+        },
+        {
+          "title": "Data privacy is not a formality",
+          "body": "Germany treats personal data seriously and the culture pre-dates the GDPR. Don't photograph colleagues at events without asking, don't add people to a WhatsApp group without consent — many companies forbid WhatsApp entirely for work — and don't put a client list in an unapproved cloud tool.",
+          "severity": "good-to-know",
+          "do": "Ask before photographing colleagues and use the tools IT has approved",
+          "dont": "Don't add work contacts to WhatsApp groups without their agreement"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Public life runs on rules that are mostly unposted and universally known: where you walk, when you can drill, what you do with a bottle. Learn four or five of them and you become invisible in the best way.",
+      "rules": [
+        {
+          "title": "Never cross on a red man",
+          "body": "Crossing against the red pedestrian light is a minor offence with a small fine, but the real deterrent is social: a stranger will tell you off, especially if children are waiting, because kids copy adults. Wait for the green Ampelmännchen even at midnight on an empty street and you'll blend in perfectly.",
+          "severity": "important",
+          "do": "Wait for green, particularly when children are standing at the crossing",
+          "dont": "Don't jog across an empty street on red just because it's clear"
+        },
+        {
+          "title": "The bike lane is a road",
+          "body": "German cities are laced with cycle lanes, often a differently coloured strip of the pavement, and drifting into one gets you a bell, a shout, or a collision. Cyclists move fast and have right of way there. If you rent a bike, note that riding drunk is taken seriously and can cost you your car licence too.",
+          "severity": "important",
+          "do": "Check the paving colour and stay on the pedestrian side of the line",
+          "dont": "Don't stand in a bike lane to take a photo or wait for a friend"
+        },
+        {
+          "title": "Sunday is closed, and quiet",
+          "body": "Shops shut on Sundays and public holidays under long-standing trading law — the exceptions are railway stations, airports, petrol stations and Berlin's Spätis. Sunday is also a protected quiet day: no drilling, mowing, or loud music, and in many buildings the house rules discourage running the washing machine.",
+          "severity": "important",
+          "do": "Do your food shopping on Saturday; Sunday closures are near-total",
+          "dont": "Don't drill, mow or move furniture on a Sunday or after 22:00"
+        },
+        {
+          "title": "Carry cash and mind the Pfand",
+          "body": "Card acceptance has improved but bakeries, Kneipen, market stalls and small restaurants can still be cash-only, so keep euros on you. Most bottles and cans carry a Pfand deposit of 8 to 25 cents refunded by supermarket machines — never bin a deposit bottle, and if you don't want the money, set it beside the bin for someone who does.",
+          "severity": "important",
+          "do": "Keep €50 in cash and feed empties into the supermarket Pfand machine",
+          "dont": "Don't assume a card works everywhere, or bin a deposit bottle"
+        },
+        {
+          "title": "Buy the ticket before you board",
+          "body": "There are no barriers on most German trams, buses and S-Bahn platforms, which fools visitors into thinking it's free. Plain-clothes inspectors board at random and 'Schwarzfahren' brings an on-the-spot fine of around €60 plus your details taken. Validate paper tickets in the small machine on the platform or in the vehicle.",
+          "severity": "important",
+          "do": "Buy and validate before boarding — the honour system is heavily policed",
+          "dont": "Don't board an unbarriered tram planning to buy a ticket later"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Germany has done more public reckoning with its own history than almost any country, and it shows: the memorials are everywhere, the laws have teeth, and the subject is handled seriously rather than avoided.",
+      "rules": [
+        {
+          "title": "Nazi symbols are a criminal offence",
+          "body": "Displaying swastikas, performing the straight-arm salute, or denying the Holocaust are crimes under German law, punishable by fines or imprisonment of up to three or five years depending on the offence. Tourists have been arrested for doing it as a joke or for a photograph. There is no ironic exemption and no tourist discount.",
+          "severity": "essential",
+          "do": "Treat the ban as absolute — no salutes, no symbols, not even for a photo",
+          "dont": "Don't imitate a Nazi salute anywhere in Germany, joking or otherwise"
+        },
+        {
+          "title": "The past is discussed, never joked about",
+          "body": "Germans engage with the Nazi era directly — school trips to camps, Stolpersteine set into the pavement outside victims' former homes, memorials in the middle of Berlin. Serious questions are welcome. Casual Hitler comparisons for a strict boss or a traffic warden land as trivialising something people have worked hard to face honestly.",
+          "severity": "important",
+          "do": "Ask real questions about history; visit the memorials with attention",
+          "dont": "Don't use Hitler or the Nazis as a punchline or a lazy comparison"
+        },
+        {
+          "title": "East and West still matter",
+          "body": "Reunification in 1990 is inside living memory, and 'Ossi' and 'Wessi' still describe a real gap in wages, wealth, politics and experience. East Germans commonly feel their pre-1990 lives were written off wholesale. Ask what someone's family actually experienced rather than assuming the GDR was uniformly grim or secretly fine.",
+          "severity": "important",
+          "do": "Ask about lived experience of 1989 and after — people will tell you",
+          "dont": "Don't tell an East German their whole former life was worthless"
+        },
+        {
+          "title": "Cannabis is legal, but not for tourists",
+          "body": "Since April 2024 adults may possess up to 25g in public and grow three plants, but there are no shops: the legal supply route is non-profit cultivation clubs that require at least six months' German residency, so buying as a visitor still means an illegal purchase. Consumption is banned within 100m of schools and playgrounds and in pedestrian zones between 07:00 and 20:00.",
+          "severity": "essential",
+          "do": "Understand there is no legal way for a visitor to buy cannabis here",
+          "dont": "Don't buy on the street or smoke near a school, playground or shopping street"
+        },
+        {
+          "title": "LGBTQ+ equality is settled law",
+          "body": "Same-sex marriage has been legal since 2017 and the 2024 self-determination law lets adults change their legal gender by declaration. Berlin, Cologne and Hamburg are among Europe's most relaxed cities, with huge CSD parades. Rural areas and some outer districts are more conservative, and harassment does still get reported.",
+          "severity": "important",
+          "do": "Expect strong legal protection and very open big-city scenes",
+          "dont": "Don't assume a small Bavarian or Brandenburg village matches Berlin"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You step into a small bakery in Munich. What do you do first?",
+      "options": [
+        "Wait for the baker to greet you",
+        "Say 'Grüß Gott' or 'Guten Tag' to the room",
+        "Say hello only if the baker looks up",
+        "Go straight to the display and start choosing"
+      ],
+      "answer": 1,
+      "explain": "You greet the room on entering small shops, lifts and waiting rooms. In Bavaria that means 'Grüß Gott'; further north, 'Guten Tag' or 'Moin'.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "A new German contact introduces herself as Frau Doktor Weber. What do you call her?",
+      "options": [
+        "Anna, once you've shaken hands",
+        "Frau Weber, until she offers first names",
+        "Doktor, on its own",
+        "Weber, surname only"
+      ],
+      "answer": 1,
+      "explain": "Herr or Frau plus surname is the default, often for years. The move to first names and du is offered by the more senior person.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "Your plate arrives first at a German table. What do you do?",
+      "options": [
+        "Start straight away before it gets cold",
+        "Offer your plate to the eldest person",
+        "Ask the waiter to take it back and wait",
+        "Wait for everyone to be served and for 'Guten Appetit'"
+      ],
+      "answer": 3,
+      "explain": "Nobody eats until every plate has landed and someone says 'Guten Appetit'. The correct reply is 'danke, gleichfalls'.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You raise a glass with new German friends. What's the crucial detail?",
+      "options": [
+        "Look each person directly in the eye as you clink",
+        "Clink below the rim of the other person's glass",
+        "Take a drink before anyone else does",
+        "Clink using your left hand"
+      ],
+      "answer": 0,
+      "explain": "Eye contact during the clink is non-negotiable, person by person. Folklore threatens seven years of bad luck in bed if you skip it.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You're invited to a German colleague's flat at 19:00. When do you ring the bell?",
+      "options": [
+        "19:00, or a minute or two either side",
+        "19:15, to give them a little time",
+        "18:45, to be safely early",
+        "19:30, since nobody means seven"
+      ],
+      "answer": 0,
+      "explain": "Pünktlich means the time stated. Late without a message is genuinely rude; very early is only marginally better.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "It's your German friend's birthday tomorrow and you're seeing them tonight. What do you do?",
+      "options": [
+        "Wish them now, so you're first",
+        "Send a card a week ahead",
+        "Wait until the actual day — early wishes are bad luck",
+        "Mention it whenever you next see them"
+      ],
+      "answer": 2,
+      "explain": "Congratulating before the day is thought to invite bad luck, and people will actively stop you. The birthday person also brings the cake.",
+      "difficulty": 3,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "A German colleague says your plan 'doesn't work, and here's why'. What's happening?",
+      "options": [
+        "You've been personally attacked",
+        "The project is being cancelled",
+        "You're expected to retaliate in kind",
+        "You're getting a straight technical assessment"
+      ],
+      "answer": 3,
+      "explain": "Unpadded criticism is a mark of respect — you're being treated as someone who can handle facts. Reply with reasoning, not apology.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "A stranger tells you off for crossing on red at an empty junction. Why?",
+      "options": [
+        "They want money from you",
+        "Shared rules are everyone's business, especially with children watching",
+        "You were standing on private land",
+        "They've mistaken you for someone else"
+      ],
+      "answer": 1,
+      "explain": "Enforcement here is collective rather than personal, and adults crossing on red in front of children is the version people react to most.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You enter a German public sauna wearing swimming trunks. What's the problem?",
+      "options": [
+        "Trunks are correct, but you also need a cap",
+        "You must shower afterwards, not before",
+        "German saunas are textile-free; swimwear is the faux pas",
+        "You need to book a single-sex slot first"
+      ],
+      "answer": 2,
+      "explain": "Saunas are nude and often mixed, with a towel to sit on. Wearing a swimsuit inside the cabin is the actual breach of etiquette.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You buy novelty Lederhosen for a work night out in Hamburg. How does it land?",
+      "options": [
+        "As a costume mocking a region 600km away",
+        "As a friendly nod to German culture",
+        "As standard national dress",
+        "As smart enough for a business dinner"
+      ],
+      "answer": 0,
+      "explain": "Tracht is specifically Bavarian and worn properly around Oktoberfest. Cheap versions elsewhere read as making fun of a region, not honouring it.",
+      "difficulty": 3,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your Berlin meeting starts at 10:00. When should you walk in?",
+      "options": [
+        "By 09:55 at the latest",
+        "At 10:00 exactly",
+        "By 10:05, allowing for transport",
+        "At 09:30, to show commitment"
+      ],
+      "answer": 0,
+      "explain": "A few minutes early is the German definition of on time, because punctuality reads as reliability rather than eagerness.",
+      "difficulty": 1,
+      "category": "businessWork"
+    },
+    {
+      "q": "It's 17:30 and your German counterpart has packed up and gone. What does that mean?",
+      "options": [
+        "They aren't committed to the project",
+        "They're quietly looking for another job",
+        "They expect you to leave at exactly the same time",
+        "They finished their work — Feierabend is normal"
+      ],
+      "answer": 3,
+      "explain": "The end of the working day is a real boundary. Visible overtime can even suggest poor planning rather than dedication.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "Your bottle of water cost more than the shelf price said. What's the extra?",
+      "options": [
+        "A carrier bag levy",
+        "A sugar tax",
+        "A recycling penalty",
+        "Pfand — a deposit refunded when you return the bottle"
+      ],
+      "answer": 3,
+      "explain": "Most bottles and cans carry an 8 to 25 cent deposit, refunded by supermarket machines. Never bin one — leave it beside the bin if you don't want the money.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "It's Sunday morning in a German town and you need groceries. Where do you go?",
+      "options": [
+        "Any supermarket — Sunday trading is normal",
+        "The town hall kiosk",
+        "A supermarket, but only before noon",
+        "A railway station, an airport, or a Berlin Späti"
+      ],
+      "answer": 3,
+      "explain": "Shops close on Sundays and public holidays almost everywhere. Stations, airports, petrol stations and Berlin's Spätis are the exceptions.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "A visitor raises a straight-arm salute for a photo outside the Reichstag. What follows?",
+      "options": [
+        "Nothing — it's merely tasteless",
+        "A small on-the-spot fine at most",
+        "A quiet word from museum staff",
+        "Arrest — displaying Nazi symbols is a crime"
+      ],
+      "answer": 3,
+      "explain": "German law criminalises Nazi symbols and salutes, and tourists have genuinely been arrested for doing it as a joke.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "You're visiting Berlin and want to buy cannabis legally. Can you?",
+      "options": [
+        "Yes, in licensed high-street shops",
+        "Yes, by joining a cannabis club on the day",
+        "No — clubs need six months' residency and there are no shops",
+        "Yes, up to 25g from any pharmacy"
+      ],
+      "answer": 2,
+      "explain": "The 2024 law legalised possession and home growing for residents, but the only legal supply is member clubs requiring six months' residency in Germany.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Guten Tag",
+      "roman": "Guten Tag",
+      "english": "Good day / Hello",
+      "context": "Standard hello; try 'Moin' up north and 'Grüß Gott' in Bavaria"
+    },
+    {
+      "native": "Danke schön",
+      "roman": "Danke schoen",
+      "english": "Thank you",
+      "context": "The everyday thank you; 'vielen Dank' for something bigger"
+    },
+    {
+      "native": "Bitte",
+      "roman": "Bitte",
+      "english": "Please / You're welcome",
+      "context": "Triple duty: please, you're welcome, and 'here you go'"
+    },
+    {
+      "native": "Entschuldigung",
+      "roman": "Entschuldigung",
+      "english": "Excuse me / Sorry",
+      "context": "To get past someone, get attention, or apologise lightly"
+    },
+    {
+      "native": "Es tut mir leid",
+      "roman": "Es tut mir leid",
+      "english": "I'm sorry",
+      "context": "A real apology, when 'Entschuldigung' is too casual"
+    },
+    {
+      "native": "Auf Wiedersehen",
+      "roman": "Auf Wiedersehen",
+      "english": "Goodbye",
+      "context": "Formal goodbye; 'Tschüss' with anyone you're relaxed with"
+    },
+    {
+      "native": "Sprechen Sie Englisch?",
+      "roman": "Sprechen Sie Englisch?",
+      "english": "Do you speak English?",
+      "context": "Ask in German first; most people under 40 will say yes"
+    },
+    {
+      "native": "Zahlen, bitte",
+      "roman": "Zahlen, bitte",
+      "english": "The bill, please",
+      "context": "Say it to the server — you pay at the table, not a till"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Cross on green, even at 2am — someone is always watching",
+    "Carry cash: bakeries, Kneipen and market stalls may refuse cards",
+    "Return bottles and cans for the Pfand deposit; never bin them",
+    "Shops shut Sundays — buy on Saturday or find a station or Späti",
+    "Wait for everyone to be served, then say 'Guten Appetit'",
+    "Pack fast at the supermarket checkout; the cashier will not slow down",
+    "Separate your rubbish: paper, glass by colour, Bio and Restmüll",
+    "Quiet hours run 22:00-06:00 and all Sunday: no drilling, no mowing"
+  ],
+  "taboos": [
+    {
+      "title": "The Hitler salute and swastikas",
+      "why": "Displaying Nazi symbols or performing the salute is a criminal offence carrying fines or prison. Tourists have been arrested for doing it as a photo joke."
+    },
+    {
+      "title": "Casual Hitler comparisons",
+      "why": "Calling a strict manager or a traffic warden a Nazi trivialises a history Germans have worked hard to face honestly, and the room will go cold."
+    },
+    {
+      "title": "Ignoring the Ruhezeit quiet hours",
+      "why": "Drilling, mowing or loud music after 22:00 or on a Sunday gets neighbours calling the Ordnungsamt, and repeat noise can bring real fines."
+    },
+    {
+      "title": "Writing off the GDR years",
+      "why": "Telling East Germans that everything before 1990 was worthless erases the ordinary lives of millions, and it is the fastest way to end a friendly conversation."
+    },
+    {
+      "title": "Asking colleagues what they earn",
+      "why": "Income is treated as strictly private; people who have worked together for years often have no idea what the other is paid, and the question feels intrusive."
+    },
+    {
+      "title": "Putting rubbish in the wrong bin",
+      "why": "Mülltrennung is taken seriously and contaminated bins can bring charges for the whole building — expect a neighbour to fish your item out and return it."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Tapping your temple or forehead",
+      "meaning": "'Vogel zeigen' — calling someone crazy. Aimed at another driver it counts as an insult and can bring a fine.",
+      "warning": true
+    },
+    {
+      "gesture": "Knocking on the table",
+      "meaning": "Applause after a talk or a toast, and also a quick hello or goodbye to a whole table at a pub.",
+      "warning": false
+    },
+    {
+      "gesture": "Pressing your thumbs",
+      "meaning": "'Daumen drücken' is the German version of crossing your fingers — you press your thumbs inside your fists to wish someone luck.",
+      "warning": false
+    },
+    {
+      "gesture": "The middle finger",
+      "meaning": "Legally an insult, not just bad manners. Directed at another driver it has cost people several hundred euros.",
+      "warning": true
+    },
+    {
+      "gesture": "The straight-arm salute",
+      "meaning": "A criminal offence under German law with a prison sentence attached. Never, under any circumstances, even for a photo.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Good Friday is a legal 'Tanzverbot' day in most German states: clubs close and public dancing is actually banned.",
+    "Registered church members pay an extra 8-9% church tax on their income tax, and leaving the church means booking an appointment at a government office.",
+    "Around half the Autobahn network still has no general speed limit, though 130 km/h is the official advisory.",
+    "Currywurst was invented in Berlin in 1949 by Herta Heuwer, who got the ketchup and curry powder by trading spirits with British soldiers.",
+    "Germany has roughly 1,300 breweries and more than 1,500 named sausages, most of them loyal to a single region.",
+    "English simply borrowed Kindergarten, Rucksack, Zeitgeist, Doppelgänger and Schadenfreude whole, because there was nothing to replace them with."
+  ],
+  "tipping": {
+    "summary": "Round up and say the total out loud as you hand over the money — 5-10% is generous",
+    "restaurant": "Round up by 5-10%; state the full amount as you pay",
+    "taxi": "Round up to the next euro or two",
+    "hotel": "€1-2 per bag; a few euros for housekeeping",
+    "cafeBar": "Round the coffee up to the next euro; nothing at a club"
+  },
+  "bestPhrase": "Entschuldigung (Excuse me / sorry) — the one word that politely opens any request to a German stranger"
+}

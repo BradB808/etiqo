@@ -1,0 +1,464 @@
+{
+  "id": "na",
+  "tagline": "Greet slowly, drive carefully, leave no tracks",
+  "overview": "Namibia is about three million people spread across a country bigger than France and Germany combined, which shapes everything: people take their time, greetings are long, and the drive between two friends can be six hours. English is the official language but almost nobody's first — Oshiwambo, Afrikaans, Otjiherero, Khoekhoegowab, Kwangali and German all share the street. Manners are gentle, understated and formal enough that brashness stands out immediately.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 3,
+    "directness": 2,
+    "personalSpace": 3,
+    "hierarchy": 4,
+    "expressiveness": 2
+  },
+  "greeting": {
+    "native": "Wa lalapo?",
+    "roman": "Wa lalapo?",
+    "english": "Good morning (literally 'did you sleep?')",
+    "note": "Oshiwambo, and the morning greeting nearly half the country grew up with; it comes with a long, soft handshake that outlasts the sentence."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Nothing starts without a proper greeting — not a question, not an order, not a complaint. English will always work, but the language you choose signals something, so a word in Oshiwambo, Afrikaans or Khoekhoegowab goes a long way.",
+      "rules": [
+        {
+          "title": "Greet before you ask for anything",
+          "body": "Walking up to a shop assistant, official or stranger and starting with your question is the classic visitor mistake. 'Good morning, how are you?', a pause for the answer, then the request — every time, including at the petrol station and the police checkpoint. It changes the entire tone of what follows.",
+          "severity": "essential",
+          "do": "Open with 'Good morning, how are you?' and wait for the reply",
+          "dont": "Don't lead with 'do you have...' or 'where is...'"
+        },
+        {
+          "title": "The handshake takes its time",
+          "body": "Southern Africa's three-part handshake — normal grip, thumbs clasped, back to the grip — is common across Namibia, and people often keep holding your hand while they talk. Supporting your right forearm with your left hand adds respect and is expected with elders. Don't pull away early.",
+          "severity": "important",
+          "do": "Let the handshake run long and support your right arm with your left",
+          "dont": "Don't yank your hand back the moment the shake is done"
+        },
+        {
+          "title": "Pick your language with care",
+          "body": "'Wa lalapo' in the morning and 'wa uhala po' in the afternoon work across the Oshiwambo-speaking north and much of Windhoek; 'matisa' greets a Damara or Nama speaker; 'goeie môre' and 'howzit' cover the Afrikaans world. Afrikaans is a mother tongue for many Namibians and carries apartheid-era baggage for others, so follow the lead you're given.",
+          "severity": "important",
+          "do": "Learn one greeting in Oshiwambo and let people choose the language",
+          "dont": "Don't open in Afrikaans with someone you've just met in the north"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Namibian eating is a braai around a fire, kapana bought standing at a market grill, or oshifima eaten by hand at home — plus a German bakery tradition that produces excellent apple cake in the middle of the desert.",
+      "rules": [
+        {
+          "title": "A braai is an invitation to stand around",
+          "body": "'Come for a braai' means several hours by a fire before anyone eats, and the food lands late. The host runs the fire and does not want help with it. Bring meat, drinks, or both — 'bring and braai' is a normal instruction — and expect boerewors, kudu or oryx steaks and a heap of pap or salad.",
+          "severity": "important",
+          "do": "Bring meat or a case of Windhoek Lager, and let the host run the fire",
+          "dont": "Don't take over the tongs or ask when the food will be ready"
+        },
+        {
+          "title": "Kapana: point, pay, eat standing",
+          "body": "At Windhoek's Single Quarters market, beef is grilled over open fires and cut off in strips as you point at it. You dip the pieces in a chilli-salt mix, eat them with your fingers off the paper, and buy in small rounds from several grills. Cash only, small notes, and don't ask for a plate.",
+          "severity": "good-to-know",
+          "do": "Buy kapana in small rounds with cash and eat it standing at the grill",
+          "dont": "Don't ask for cutlery or a table — that isn't what kapana is"
+        },
+        {
+          "title": "Oshifima is eaten with the right hand",
+          "body": "Mahangu (pearl millet) porridge served with meat and omboga greens is the staple of the north, eaten by hand from a shared dish. Wash your hands from the bowl brought round, use only your right hand, take from the part of the dish nearest you, and try the oshikundu — a slightly sour fermented millet drink.",
+          "severity": "important",
+          "do": "Wash your hands, use your right hand, and eat from your side of the dish",
+          "dont": "Don't reach across a shared dish or eat with your left hand"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Hospitality here is generous and low-key. In town it usually means a braai; in a rural homestead it means being given the best chair and more food than the household can comfortably spare.",
+      "rules": [
+        {
+          "title": "Bring meat, drinks or the household basics",
+          "body": "For a town braai, a bag of boerewors, a case of Windhoek or Tafel, or a bottle of Amarula is exactly right. For a rural home, bring sugar, tea, maize meal or cooking oil, and something small for the children. Flowers are not a thing here; useful is the whole point.",
+          "severity": "important",
+          "do": "Take meat and drinks to a braai, groceries to a rural home",
+          "dont": "Don't arrive empty-handed, and don't bring flowers instead of food"
+        },
+        {
+          "title": "Elders first, and receive with both hands",
+          "body": "Greet the oldest person present before anyone else and wait to be told where to sit. Take anything offered — food, a drink, a gift — with both hands, or with the right hand while your left touches your forearm. Stand up when an older person enters the room.",
+          "severity": "important",
+          "do": "Greet the eldest first and accept anything offered with both hands",
+          "dont": "Don't take something one-handed from an older Namibian"
+        },
+        {
+          "title": "A homestead visit is arranged, not stumbled into",
+          "body": "Visits to Himba, Herero and Kavango homesteads go through a local guide or the headman, who will greet on your behalf and explain what's appropriate. Photography is negotiated openly beforehand, and a fee, or a gift of maize meal, sugar and tobacco, is normal. Nothing about this should be improvised.",
+          "severity": "essential",
+          "do": "Arrange homestead visits through a local guide and greet the headman",
+          "dont": "Don't drive into a homestead uninvited or start taking photographs"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Namibians are understated, quiet and patient, and they read loudness as a loss of control. A great deal is communicated in what isn't said, and in the Namibian English vocabulary that visitors consistently misread.",
+      "rules": [
+        {
+          "title": "'Now now' is sooner than 'just now'",
+          "body": "Namibian English has its own timetable: 'now now' means shortly, 'just now' means later today and possibly not at all, and 'now' means neither. 'Is it?' means 'really?', 'shame' is warm sympathy rather than an insult, and 'lekker' means great. Ask for a clock time if it actually matters.",
+          "severity": "good-to-know",
+          "do": "Confirm an actual time whenever someone says 'just now'",
+          "dont": "Don't hear 'just now' as immediately — it's the slower one"
+        },
+        {
+          "title": "Quiet beats loud, always",
+          "body": "Raised voices, visible impatience and public complaint make Namibians uncomfortable and quietly end the help you were receiving. Criticism is delivered softly and indirectly, and silence in a conversation is comfortable rather than awkward. Leave the gaps and let people finish slowly.",
+          "severity": "important",
+          "do": "Keep your voice low, leave silences alone, and be visibly patient",
+          "dont": "Don't complain loudly in public or push someone to hurry up"
+        },
+        {
+          "title": "History is recent and personal",
+          "body": "Germany's 1904-08 genocide of the Herero and Nama was formally recognised in 2021 and reparations remain contested; apartheid rule ended only in 1990. Colonial-era streets, monuments and names are actively argued about. Ask questions if you're genuinely curious, but don't romanticise the German period, especially in Swakopmund.",
+          "severity": "essential",
+          "do": "Ask about the history respectfully and listen to how people frame it",
+          "dont": "Don't call the German colonial era the good old days, even as a joke"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Namibians dress neatly and notice people who don't. Safari clothing is fine in a park and looks careless in a Windhoek restaurant or an Ondangwa office.",
+      "rules": [
+        {
+          "title": "Neat matters more than smart",
+          "body": "Clean, pressed and tidy is the standard, and looking scruffy reads as disrespect rather than as travel. Long trousers and a collared shirt for any office, a ministry or a nice restaurant; church on Sunday is properly dressed up. Nobody expects a suit outside government and banking.",
+          "severity": "good-to-know",
+          "do": "Pack one neat outfit for offices, restaurants and any church visit",
+          "dont": "Don't wear dusty safari gear to a meeting or a Windhoek restaurant"
+        },
+        {
+          "title": "Traditional dress is not a costume",
+          "body": "The Herero ohorokova — a Victorian-style gown adapted from missionary dress — and the otjikaiva headdress shaped like cattle horns are worn with real pride, as is Himba ochre and hair styling that signals age and marital status. Admire it, ask about it, buy the doll if you like. Don't dress up in it.",
+          "severity": "important",
+          "do": "Ask about the meaning of Herero dress rather than photographing it silently",
+          "dont": "Don't put on traditional dress for a photo or treat it as fancy dress"
+        },
+        {
+          "title": "Swimwear, sun and Sundays",
+          "body": "Swimwear belongs at Swakopmund or Lüderitz beach and the lodge pool, and topless sunbathing isn't done. Sunday mornings are church across most of the country, quiet and formally dressed. And Namibia's UV is among the highest on earth, so cover up for practical reasons as well as social ones.",
+          "severity": "good-to-know",
+          "do": "Cover up away from the water and dress properly for a Sunday service",
+          "dont": "Don't walk into a town shop in swimwear or sunbathe topless"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Windhoek's business world is small, polite and slower than it looks, and geography is a genuine constraint — the north is a day's drive away and everything runs on WhatsApp.",
+      "rules": [
+        {
+          "title": "Be on time, expect consensus",
+          "body": "Meetings in Windhoek start roughly on time and you should be punctual, but decisions take longer than you expect because they're built by consensus and cleared upward. Offices run 08:00 to 17:00 with a real lunch hour from 13:00, when smaller businesses genuinely close their doors.",
+          "severity": "important",
+          "do": "Arrive on time and plan around the 13:00 lunch hour closing",
+          "dont": "Don't push for a decision in the room — it will be made later"
+        },
+        {
+          "title": "Titles, seniority and surnames",
+          "body": "Use Mr, Ms or Dr with the surname until you're invited to first names, and 'Honourable' for MPs and ministers. Age carries real weight, so let the most senior person set the pace and don't interrupt them. Business cards are exchanged casually, but WhatsApp is where the actual work happens.",
+          "severity": "important",
+          "do": "Use surnames and titles first, and follow up on WhatsApp",
+          "dont": "Don't interrupt or contradict the most senior person in the room"
+        },
+        {
+          "title": "Plan around distance and December",
+          "body": "Windhoek to Ondangwa is seven hours, to Rundu eight, so a day trip usually isn't one. The country also winds down from mid-December to mid-January, and the public holidays that matter are Independence Day on 21 March, Cassinga Day on 4 May and Heroes' Day on 26 August.",
+          "severity": "good-to-know",
+          "do": "Build travel days into any schedule outside Windhoek",
+          "dont": "Don't expect much to move between mid-December and mid-January"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "The real risks in Namibia are on the road, not in the cities. Distances are enormous, gravel is unforgiving, and the animals come out at dusk.",
+      "rules": [
+        {
+          "title": "Gravel roads are the actual danger",
+          "body": "Namibia drives on the left, and rollovers on gravel are the accident that catches visitors: keep to about 80 km/h, never brake or steer sharply, and slow right down for oncoming traffic and blind rises. Carry two spare tyres on remote routes, fill up in every town, and tell someone your route before you leave.",
+          "severity": "essential",
+          "do": "Stay near 80 km/h on gravel and steer gently — no sudden corrections",
+          "dont": "Don't drive at dusk or after dark; kudu and warthog own the roads then"
+        },
+        {
+          "title": "Cash, rand, and the fuel attendant",
+          "body": "The Namibian dollar is pegged one-to-one with the South African rand and rand is accepted everywhere here — but Namibian dollars are not accepted back in South Africa, so spend them before you leave. Fuel stations are attended, often want cash, and the attendant gets N$5-10 for cleaning your windscreen.",
+          "severity": "important",
+          "do": "Carry cash for fuel and tip the attendant and car guards a few dollars",
+          "dont": "Don't leave the country holding Namibian dollars you can't spend"
+        },
+        {
+          "title": "Stay in the car; stay on the track",
+          "body": "In Etosha you get out only at designated fenced points, and gates close at sunset with real fines for late arrivals. Off-road driving in the Namib is illegal in parks and conservancies for a good reason: tyre tracks and crushed lichen fields in the desert are still visible decades later.",
+          "severity": "essential",
+          "do": "Stay inside the vehicle in Etosha and on marked tracks in the desert",
+          "dont": "Don't drive off-track for a photograph — the scar outlives your trip"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Namibia is about nine in ten Christian, with Lutheranism from the German and Finnish missions dominant, and alongside it a living respect for ancestors — the two sit together without contradiction in most households.",
+      "rules": [
+        {
+          "title": "The Himba holy fire is a boundary",
+          "body": "Each Himba homestead keeps okuruwo, an ancestral fire linking the family to their dead, on a line between the headman's hut and the cattle kraal. You never walk across that line, and you enter and leave the homestead where your guide does. Ask before touching or photographing anything at all.",
+          "severity": "essential",
+          "do": "Follow your guide's exact path and never cross the line to the holy fire",
+          "dont": "Don't walk between the holy fire and the main hut, or touch the shrine"
+        },
+        {
+          "title": "Sundays are church, and graves are sacred",
+          "body": "Sunday services run long and are the social centre of the week, especially in the north — if you're invited, dress properly, put something in the collection and stay to the end. Ancestral graves and burial sites are approached only with permission, and never photographed casually.",
+          "severity": "important",
+          "do": "Accept a church invitation, dress up, and contribute to the collection",
+          "dont": "Don't wander into a graveyard or photograph graves without asking"
+        },
+        {
+          "title": "Know what's actually illegal",
+          "body": "Buying ivory, rhino horn or pangolin products carries severe penalties and funds the poaching that Namibia's conservancies fight. Cannabis is illegal. Same-sex sexual activity was decriminalised by the High Court in 2024, but the legal position has moved back and forth in the courts and parliament, there's no domestic recognition of same-sex marriage, and attitudes outside Windhoek are conservative — most couples stay discreet.",
+          "severity": "essential",
+          "do": "Refuse any wildlife-product souvenir, however it's been carved or framed",
+          "dont": "Don't assume urban Windhoek attitudes apply in small rural towns"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You need a SIM card and approach a shop assistant in Windhoek. What do you say first?",
+      "options": [
+        "'Do you sell SIM cards?'",
+        "'Good morning, how are you?'",
+        "'Sorry to bother you...'",
+        "'Hi, quick question...'"
+      ],
+      "answer": 1,
+      "explain": "Greeting and waiting for the answer comes before any request in Namibia. Skipping it reads as rude however politely the question is phrased.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "A Namibian shakes your hand, then shifts to clasp thumbs and grips again. What do you do?",
+      "options": [
+        "Pull back — it's a gang or political sign",
+        "Copy it, and let them keep hold of your hand while you talk",
+        "Laugh and switch to a fist bump",
+        "Complete it quickly and take your hand away"
+      ],
+      "answer": 1,
+      "explain": "The three-part handshake is standard across southern Africa, and holding on while the conversation begins is warmth, not awkwardness.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "A colleague invites you to a braai on Saturday. What do you bring, and when does the food appear?",
+      "options": [
+        "A dessert, and dinner will be served on time",
+        "Nothing, and eat beforehand to be safe",
+        "Meat or drinks, and food lands hours after you arrive",
+        "A side salad, and eating starts as soon as guests arrive"
+      ],
+      "answer": 2,
+      "explain": "'Bring and braai' is a normal instruction, and standing around the fire is the event. The eating happens late and the host runs the coals alone.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "Someone in Windhoek tells you they'll sort your booking 'just now'. What does that mean?",
+      "options": [
+        "Immediately",
+        "Within the next five minutes",
+        "Never — it's a polite refusal",
+        "Later today, possibly much later"
+      ],
+      "answer": 3,
+      "explain": "'Now now' is the soon one; 'just now' means later and is elastic. If it matters, ask for an actual clock time.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You're offered a plate of food by an older woman at a homestead. How do you take it?",
+      "options": [
+        "With both hands, or right hand with your left touching your forearm",
+        "With your right hand only, and a nod",
+        "With whichever hand is free",
+        "Let her put it down, then pick it up yourself"
+      ],
+      "answer": 0,
+      "explain": "Two hands, or the right hand supported at the forearm by the left, is the standard mark of respect when giving or receiving anything.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You'd love a photo of a Herero woman in her full ohorokova and horned headdress. What's right?",
+      "options": [
+        "Take it from a distance so she isn't disturbed",
+        "Photograph her and offer money afterwards",
+        "Greet her, ask, and accept a no",
+        "Ask your guide to take it while you distract her"
+      ],
+      "answer": 2,
+      "explain": "Traditional dress is worn with pride, not for tourists. Greeting first and asking directly is the only version of this that isn't taking something.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your Windhoek meeting ends with warm agreement but no decision. What's happened?",
+      "options": [
+        "You've been politely turned down",
+        "They want a better price and won't say so",
+        "The decision gets built by consensus afterwards",
+        "You needed to push harder in the room"
+      ],
+      "answer": 2,
+      "explain": "Decisions are cleared upward and agreed quietly after the meeting. Pressing for a yes in the room only makes people uncomfortable.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "You're doing 110 km/h on a gravel road to Sesriem and a truck appears ahead. What now?",
+      "options": [
+        "Brake hard and pull to the left",
+        "Slow gradually to about 80 and steer gently",
+        "Speed up to get past the dust cloud quickly",
+        "Swing wide onto the verge to give room"
+      ],
+      "answer": 1,
+      "explain": "Rollovers on gravel are the accident that catches visitors, and they come from sharp braking or steering. Gentle inputs at around 80 km/h is the rule.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "You're leaving Namibia for Cape Town with N$800 in your wallet. What should you do?",
+      "options": [
+        "Nothing — the currencies are interchangeable both ways",
+        "Change it at the border for a small fee",
+        "Spend or change it before you go; South Africa won't take it",
+        "Keep it — most Cape Town shops accept Namibian dollars"
+      ],
+      "answer": 2,
+      "explain": "The Namibian dollar is pegged to the rand and rand is accepted in Namibia, but the relationship doesn't work in reverse across the border.",
+      "difficulty": 3,
+      "category": "publicLife"
+    },
+    {
+      "q": "Walking through a Himba homestead, you notice a small fire between the main hut and the kraal. What do you do?",
+      "options": [
+        "Photograph it — it's the most striking thing there",
+        "Step over it carefully to reach the other side",
+        "Warm your hands at it if you're invited to sit",
+        "Never cross the line it sits on, and follow your guide's path"
+      ],
+      "answer": 3,
+      "explain": "Okuruwo is the ancestral fire connecting the family to its dead, and the line between it and the headman's hut is not to be crossed by anyone.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Wa lalapo?",
+      "roman": "Wa lalapo?",
+      "english": "Good morning (Oshiwambo)",
+      "context": "Morning greeting; 'wa uhala po?' from the afternoon on"
+    },
+    {
+      "native": "Tangi unene",
+      "roman": "Tangi unene",
+      "english": "Thank you very much (Oshiwambo)",
+      "context": "Lands especially well in the north and in Windhoek"
+    },
+    {
+      "native": "Asseblief",
+      "roman": "Asseblief",
+      "english": "Please (Afrikaans)",
+      "context": "Understood almost everywhere, whatever the first language"
+    },
+    {
+      "native": "Jammer",
+      "roman": "Jammer",
+      "english": "Sorry (Afrikaans)",
+      "context": "For apologies; plain English 'sorry' works just as well"
+    },
+    {
+      "native": "Totsiens",
+      "roman": "Totsiens",
+      "english": "Goodbye (Afrikaans)",
+      "context": "The everyday farewell across most of the country"
+    },
+    {
+      "native": "Matisa?",
+      "roman": "Matisa?",
+      "english": "How are you? (Khoekhoegowab)",
+      "context": "Greets Damara and Nama speakers, and no clicks required"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Greet and ask 'how are you?' before every request",
+    "Let handshakes run long — three-part grip, no early pull-back",
+    "Right hand for food; both hands to give or receive anything",
+    "Gravel roads at 80 km/h, and never drive after dark",
+    "Ask before photographing any person, always",
+    "Carry cash for fuel, car guards and the windscreen attendant"
+  ],
+  "taboos": [
+    {
+      "title": "Treating a Himba village as a photo stop",
+      "why": "Turning up unannounced with a long lens reduces a family's home to scenery. Visits are arranged through a guide, greeted properly, and negotiated before a single photo."
+    },
+    {
+      "title": "Picking up stones near the diamond coast",
+      "why": "The restricted zone around Oranjemund and the southern coast is diamond ground, unauthorised possession of rough stones is a serious offence, and vehicles get searched."
+    },
+    {
+      "title": "Nostalgia for German South West Africa",
+      "why": "The 1904-08 genocide of the Herero and Nama is within family memory and was only formally recognised by Germany in 2021. Colonial charm is not a joke anyone here shares."
+    },
+    {
+      "title": "Booking a 'Bushman experience'",
+      "why": "Say San, or better, the specific community — Ju/'hoansi, Hai//om. Staged performances for tourists are a sore point; community-run conservancy visits are the respectful version."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "The long handshake",
+      "meaning": "Hands stay joined well into the conversation, and the grip may shift through the three-part thumb clasp. Letting go early reads as coldness.",
+      "warning": false
+    },
+    {
+      "gesture": "Left hand on your right forearm",
+      "meaning": "Supporting your giving arm with your left hand is the standard mark of respect when handing over money, a gift or a document, particularly to an elder.",
+      "warning": false
+    },
+    {
+      "gesture": "Pointing with one finger",
+      "meaning": "Jabbing an index finger at a person is aggressive here. Gesture with an open hand, or indicate direction with a nod or a lift of the chin.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "At independence Namibia made English its only official language precisely because hardly anyone spoke it at home — it belonged to no group, so it offended none.",
+    "Only Mongolia is more thinly populated: Namibia averages roughly three people per square kilometre, and the drive between two towns can be genuinely empty for hours.",
+    "It was the first country in the world to write environmental protection into its constitution, and today around a fifth of the country is community-run conservancy land.",
+    "Windhoek Lager is still brewed to the German purity law of 1516, and Windhoek throws a full Oktoberfest every year in the middle of the Kalahari's spring."
+  ],
+  "tipping": {
+    "summary": "10% in restaurants, and a few Namibian dollars for the many people who help you along the way",
+    "restaurant": "10%, more if the service was good",
+    "taxi": "Round up; agree the fare before setting off",
+    "hotel": "N$20-30 for a porter, N$20 a night for housekeeping",
+    "cafeBar": "Round up, plus N$5 for the car guard outside"
+  },
+  "bestPhrase": "Wa lalapo? (Oshiwambo for 'did you sleep?' — the morning greeting half the country grew up with)"
+}

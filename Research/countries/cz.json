@@ -1,0 +1,464 @@
+{
+  "id": "cz",
+  "tagline": "Greet the room, toast with your eyes, shoes at the door",
+  "overview": "Czechia is a Central European country that runs on small, precise courtesies and a deep suspicion of anyone who oversells. People are reserved with strangers, dry to the point of deadpan, and genuinely warm once you are past the front door — which you will walk through in your socks. Get three things right and everything else follows: say 'Dobrý den' out loud when you enter anywhere, hold eye contact when you clink a glass, and never assume that because Prague is full of tourists the local rules have been suspended.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 4,
+    "directness": 4,
+    "personalSpace": 4,
+    "hierarchy": 3,
+    "expressiveness": 2
+  },
+  "greeting": {
+    "native": "Dobrý den",
+    "roman": "Dobry den",
+    "english": "Good day",
+    "note": "Said to the whole room on entering — shop, waiting room, lift, train compartment — with a nod, and a firm, brief handshake with direct eye contact if you're being introduced."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "The greeting is a small ritual with hard edges here: you greet rooms rather than people, and the word you choose announces exactly how well you know someone. Almost every interaction that curdles for a visitor curdles in the first two seconds.",
+      "rules": [
+        {
+          "title": "Say Dobrý den to the room, not a person",
+          "body": "Walk into a bakery, a doctor's waiting room, a small shop, a lift or a train compartment and say 'Dobrý den' out loud to whoever is there. It is not optional politeness, it is the entry ticket, and silence reads as ill-mannered rather than shy. On the way out you say 'Na shledanou' — again, to the room.",
+          "severity": "essential",
+          "do": "Say 'Dobrý den' as you cross the threshold, and 'Na shledanou' as you leave",
+          "dont": "Don't open with your question, and don't walk into a lift in silence"
+        },
+        {
+          "title": "Stay on 'vy' until you're offered 'ty'",
+          "body": "Czech splits 'you' into formal vy and informal ty, and the move to ty (tykání) is offered, not assumed — by the older person, the woman, or the more senior colleague. Use vy with everyone you don't know, however friendly the conversation gets. 'Ahoj' is the informal hello that goes with ty; using it on a stranger, a shopkeeper or your new boss is the verbal equivalent of a slap on the back.",
+          "severity": "important",
+          "do": "Keep using vy and 'Dobrý den' until someone explicitly proposes tykání",
+          "dont": "Don't say 'Ahoj' to a shopkeeper, an official or anyone older than you"
+        },
+        {
+          "title": "Shake every hand, never in a doorway",
+          "body": "Handshakes are firm, short, one pump, with direct eye contact, and you shake everyone in the group including children — gloves off first. There is a live superstition against shaking hands across a threshold, so step fully into the room before you extend your hand. Address people as pan or paní plus surname, and note that women's surnames take an -ová ending, so Mr Novák's wife is paní Nováková.",
+          "severity": "important",
+          "do": "Step inside the room, take your glove off, shake firmly and look them in the eye",
+          "dont": "Don't shake hands over a doorstep or with a limp, wandering-eyed grip"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Czech food is heavy, cheap and much better than its reputation, but the real etiquette lives in the beer. Czechs drink more of it per person than anyone on earth, and the rituals around it are non-negotiable.",
+      "rules": [
+        {
+          "title": "Eye contact on every clink",
+          "body": "When someone says 'Na zdraví', you clink glasses individually with every person at the table and hold their eyes as the glasses touch — looking away mid-clink is the error people actually notice. Set the glass down or tap it on the table before your first sip. Never reach across someone else's arm to clink, and don't start drinking before the toast has gone all the way round.",
+          "severity": "important",
+          "do": "Clink each person separately, meet their eyes, tap the table, then drink",
+          "dont": "Don't look at the glasses instead of the person, or cross arms to reach someone"
+        },
+        {
+          "title": "The coaster is how you say stop",
+          "body": "In a traditional hospoda the waiter simply brings you another beer when yours is nearly gone, and keeps a paper slip on your table with a pencil stroke for each one — that slip is your bill, so don't move it, doodle on it or take it to the bar. When you've had enough, put your beer mat on top of the glass; that is the recognised signal to stop pouring. To pay, catch the waiter's eye and say 'Zaplatím' — you settle at the table, not at a till.",
+          "severity": "important",
+          "do": "Put your coaster over the glass to stop refills, and say 'Zaplatím' to pay",
+          "dont": "Don't take the paper tally slip to the bar or scribble on it — it's the bill"
+        },
+        {
+          "title": "Shared tables and 'Dobrou chuť'",
+          "body": "In a busy pub, strangers sit at your table; ask 'Je tu volno?' before taking a free chair and expect someone to do the same to you. Say 'Dobrou chuť' to your table before anyone eats, and order beer by size — velké is half a litre, malé is 0.3. The thick foam head on a Czech pour is deliberate and correct, so don't send it back.",
+          "severity": "good-to-know",
+          "do": "Ask 'Je tu volno?' before you sit, and wish the table 'Dobrou chuť'",
+          "dont": "Don't complain about the beer's foam head — it's how a proper pour looks"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "A Czech home is a private space, and being invited into one is a real step rather than a casual courtesy. What happens at the door is the part visitors get wrong.",
+      "rules": [
+        {
+          "title": "Shoes off, slippers on",
+          "body": "Shoes come off inside the front door of every Czech home without exception, and most households keep a basket of guest slippers (bačkory) by the door. Do it before anyone asks — walking into a Czech flat in outdoor shoes is the single most reliably remembered visitor mistake. Wear socks you'd be happy to be seen in.",
+          "severity": "important",
+          "do": "Step out of your shoes at the door and put on the guest slippers offered",
+          "dont": "Don't keep your shoes on because your host says 'it's fine' — they're being polite"
+        },
+        {
+          "title": "Odd flowers, never chrysanthemums",
+          "body": "Flowers, wine, good chocolate or a bottle from your own country all work. If you bring flowers, buy an odd number of stems — even numbers are for funerals and graves — and unwrap them before you hand them over. Chrysanthemums and calla lilies belong on graves, especially around All Souls' Day in early November, so leave them at the florist.",
+          "severity": "important",
+          "do": "Bring an odd number of stems and unwrap them on the doorstep before handing over",
+          "dont": "Don't bring chrysanthemums, lilies or an even-numbered bouquet to a home"
+        },
+        {
+          "title": "Take the shot you're offered",
+          "body": "Arriving at a Czech home, especially in Moravia, often means an immediate small glass of slivovice — plum brandy, frequently homemade and considerably stronger than it looks. Accepting the first one matters; after that you can nurse it. Expect to be fed far past the point you intended and to be told you've eaten nothing.",
+          "severity": "good-to-know",
+          "do": "Accept the first slivovice, clink, hold eye contact and sip the rest slowly",
+          "dont": "Don't wave away the welcome drink outright — take it even if you barely touch it"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Czechs are understated, ironic and allergic to enthusiasm that hasn't been earned. Silence is comfortable, complaining is a shared sport, and the warmth arrives later than you expect but is real when it does.",
+      "rules": [
+        {
+          "title": "A neutral face isn't a hostile one",
+          "body": "Czechs don't smile at strangers and service staff won't perform delight at you; a flat expression is the resting default, not a judgement on you. Ask 'Jak se máte?' and you will get a truthful, often gloomy answer rather than 'fine' — that is intimacy, not rudeness. Don't fill silences with chatter; a pause in a Czech conversation is not a problem that needs solving.",
+          "severity": "good-to-know",
+          "do": "Let silences sit, and take a blunt answer to 'how are you' as a good sign",
+          "dont": "Don't beam at strangers or read an unsmiling face as unfriendliness"
+        },
+        {
+          "title": "Czech first, then English or German",
+          "body": "A stumbling 'Dobrý den, mluvíte anglicky?' buys enormous goodwill before you switch. Under-forties in Prague and Brno generally speak good English; older people and those near the Austrian and German borders are often more comfortable in German. Czech is genuinely hard and nobody expects fluency — the attempt is the point.",
+          "severity": "good-to-know",
+          "do": "Open in Czech, then ask 'Mluvíte anglicky?' before switching languages",
+          "dont": "Don't assume English in a village pub or with anyone over sixty"
+        },
+        {
+          "title": "Irony in, enthusiasm out",
+          "body": "Humour here is dry, dark and delivered without a smile, and self-deprecation is the default register — a Czech who tells you their town is terrible is fishing for you to disagree gently, not agree loudly. American-style superlatives ('this is amazing, you guys are incredible') land as insincere. Keep your voice down in restaurants, trams and stairwells; volume is the loudest tourist tell there is.",
+          "severity": "important",
+          "do": "Underplay your praise and take deadpan jokes at your expense in good humour",
+          "dont": "Don't gush, and don't agree enthusiastically when a Czech runs down their own country"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Czechs dress neatly and unshowily, favouring dark, practical clothes and good shoes. There are two places where the rules tighten and one where they disappear entirely.",
+      "rules": [
+        {
+          "title": "Neat, dark, and dressed up for the concert",
+          "body": "Everyday dress is understated — tourists stand out in bright technical outdoor gear worn in the city centre. For the National Theatre, the Rudolfinum, the opera or a classical concert, Czechs dress properly: a jacket for men, no jeans, no trainers. Restaurants in the evening expect you to have changed out of whatever you hiked in.",
+          "severity": "good-to-know",
+          "do": "Pack one smart outfit and proper shoes for a concert or an evening restaurant",
+          "dont": "Don't wear hiking boots and a rain shell to dinner or to the opera"
+        },
+        {
+          "title": "Churches and synagogues have dress rules",
+          "body": "Cover shoulders and knees in St Vitus Cathedral and working churches, and men take hats off inside. In Prague's Jewish Quarter the rules reverse: men must cover their heads in the Old-New Synagogue and the Jewish Museum sites, and paper kippahs are handed out at the door. In the Old Jewish Cemetery stay on the path — the stones are graves stacked twelve deep, not scenery to stand on.",
+          "severity": "important",
+          "do": "Cover shoulders and knees in churches; cover your head in a synagogue",
+          "dont": "Don't step off the path or pose among the stones in the Old Jewish Cemetery"
+        },
+        {
+          "title": "The sauna is naked, and that's the rule",
+          "body": "Czech public saunas and many spa complexes are textile-free for hygiene reasons, often mixed-sex, and swimming costumes are frequently forbidden inside the cabin rather than merely unusual. You take a large towel to sit on and you use it. Nobody is looking; walking in wearing board shorts is the thing that gets you noticed.",
+          "severity": "good-to-know",
+          "do": "Take a big towel to sit on and leave the swimsuit in the locker",
+          "dont": "Don't wear swim shorts into a Czech sauna cabin — it's often explicitly banned"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Czech professional life is punctual, formal on first contact, sceptical of hype, and much looser once the meeting moves to the pub. Decisions are made carefully and rarely reversed.",
+      "rules": [
+        {
+          "title": "Five minutes early, and early in the day",
+          "body": "Arrive five minutes before a meeting; arriving on the dot is acceptable, arriving late without a message is read as disrespect rather than bad luck. The Czech working day starts early — offices fill from 7.30 or 8am and thin out from 4pm — so an 8.30 meeting is normal and a 6pm one is an imposition. Send a message if you are even ten minutes behind.",
+          "severity": "important",
+          "do": "Aim to arrive five minutes early and text immediately if you're delayed",
+          "dont": "Don't propose a late-afternoon or evening meeting; the office empties from four"
+        },
+        {
+          "title": "'To nejde' usually means it doesn't go",
+          "body": "Czechs say no directly and don't expect to be talked round, so treat a flat 'to nejde' as information rather than an opening position. Written communication starts formally — 'Vážený pane' plus surname and any professional title (Ing., Mgr., Dr.) — and stays that way until your counterpart relaxes it. Overselling backfires: understate the claim and bring the data.",
+          "severity": "important",
+          "do": "Take a direct no at face value and come back with a different proposal",
+          "dont": "Don't push past a clear refusal or pitch with superlatives you can't evidence"
+        },
+        {
+          "title": "August is gone, and so is Christmas week",
+          "body": "Czechs take long summer holidays and disappear to the family chata or chalupa, so August is a bad month to expect decisions, and the stretch from 23 December to 2 January is dead. Easter Monday, 1 and 8 May, 28 September and 28 October are public holidays that people bridge into long weekends. The real relationship-building happens at the pub afterwards, and turning down that invitation costs you more than the meeting gained.",
+          "severity": "good-to-know",
+          "do": "Schedule around August and the Christmas fortnight, and go for the beer after",
+          "dont": "Don't expect sign-off in August or in the week between Christmas and New Year"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Prague's transport is superb and completely unforgiving, and Czech public manners are enforced with a look rather than a word. Two of the ways visitors lose money here are entirely avoidable.",
+      "rules": [
+        {
+          "title": "Validate the ticket in the yellow box",
+          "body": "A paper ticket for the metro, tram or bus is worthless until you stamp it in the small yellow machine by the door or at the top of the escalator — the clock starts then. Plain-clothes inspectors board constantly, show a metal badge, and issue an on-the-spot fine of around 1,500 Kč, reduced if you pay immediately; 'I didn't know' has been heard several thousand times. Large luggage needs its own ticket, and priority seats are given up without discussion.",
+          "severity": "essential",
+          "do": "Stamp every paper ticket in the yellow box before you board or descend",
+          "dont": "Don't ride on an unstamped ticket, and don't sit in a priority seat when standing is fine"
+        },
+        {
+          "title": "Never change money on the street",
+          "body": "Central Prague's 'no commission' exchange booths are a long-running scam that hands you Hungarian forint or a rate a third below the real one. Use a bank ATM instead, and always decline when the machine offers to 'convert' the amount for you — that conversion is where the money goes. Czech law lets you cancel a currency exchange within three hours for amounts up to about 1,000 euros, so keep the receipt if you've been caught.",
+          "severity": "important",
+          "do": "Use a real bank ATM and always choose to be charged in Czech koruna",
+          "dont": "Don't use street exchange booths or accept the ATM's own conversion rate"
+        },
+        {
+          "title": "Quiet after ten, and no street drinking",
+          "body": "Night-time quiet from 10pm is taken seriously in residential buildings and Czech neighbours will call the police rather than knock. Drinking alcohol in public is banned across large parts of central Prague under city ordinance, and the city has been steadily restricting organised night-time pub crawls in the historic centre. Don't hail a taxi off the street in Prague either — use Bolt, Uber or Liftago, or ask the restaurant to call one.",
+          "severity": "important",
+          "do": "Book a ride through an app and keep the volume down after 10pm",
+          "dont": "Don't drink from a bottle in central Prague's streets or flag a taxi at a rank in Old Town"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Czechia is one of the least religious countries on earth and one of the most careful about its own twentieth century. The genuinely dangerous rules here are legal ones, and both involve things you might assume are relaxed.",
+      "rules": [
+        {
+          "title": "0.00% — one beer is over the limit",
+          "body": "Czechia has a zero-tolerance drink-driving law: the legal limit is 0.00 grams per litre, so a single small beer at lunch puts you over it. Random roadside breath tests are routine, penalties run to large fines and licence loss, and being a foreigner buys you nothing. In the country that drinks the most beer in the world, absolutely nobody drives after one.",
+          "severity": "essential",
+          "do": "Leave the car if you're drinking anything at all, even one small beer",
+          "dont": "Don't drive after a single beer or a shot of slivovice — the limit is literally zero"
+        },
+        {
+          "title": "Cannabis: legal to hold, illegal to buy",
+          "body": "Since 1 January 2026 adults may possess up to 25 grams in public and 100 grams at home, and residents over 21 may grow up to three plants on their own property. There is still no legal shop: selling and buying remain criminal offences, so every supply route is illegal, and driving after use is treated as drug-driving under the same zero-tolerance rule. Amsterdam-style coffeeshops do not exist here, whatever the man on Wenceslas Square tells you.",
+          "severity": "essential",
+          "do": "Understand that possessing a small amount is tolerated but every sale is a crime",
+          "dont": "Don't buy from a street dealer in Prague — it's a criminal offence and usually a rip-off"
+        },
+        {
+          "title": "A country that mostly doesn't do religion",
+          "body": "Around half of Czechs report no religious affiliation, one of the highest rates anywhere, so the churches are architecture and history to most people rather than places of worship. Don't assume faith, don't proselytise, and don't be surprised that the traditions survive anyway: fried carp and potato salad on Christmas Eve, presents brought by Ježíšek rather than Santa, and the braided willow whips of Easter Monday. Name days (svátek) are celebrated alongside birthdays, with flowers and a drink at the office.",
+          "severity": "important",
+          "do": "Treat Czech Christmas and Easter customs as folk tradition rather than church",
+          "dont": "Don't assume a Czech is Catholic or bring up religion as a get-to-know-you topic"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You step into a small pharmacy in Brno with three people waiting. What's the first thing out of your mouth?",
+      "options": [
+        "Your question, politely phrased",
+        "'Prosím' to get someone's attention",
+        "'Dobrý den' out loud to the room",
+        "'Ahoj' with a friendly wave"
+      ],
+      "answer": 2,
+      "explain": "You greet rooms, not individuals, in Czechia — shops, waiting rooms, lifts and train compartments all get a 'Dobrý den'. Silence reads as bad manners, not shyness.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "A Czech colleague twenty years your senior has used the formal 'vy' with you all week. When do you switch to 'ty'?",
+      "options": [
+        "Straight away — Czechs are informal once you've met",
+        "After you've had a couple of beers together",
+        "Once you've worked together for a month or so",
+        "When she offers it — the older or senior person proposes tykání"
+      ],
+      "answer": 3,
+      "explain": "The move from vy to ty is a small, deliberate step that the older, more senior person or the woman offers. Helping yourself to it is presumptuous.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "Six of you raise glasses in a Prague pub and someone says 'Na zdraví'. What do you do?",
+      "options": [
+        "Clink with each person while meeting their eyes, then tap the glass down before drinking",
+        "Clink everyone's glass in one go in the middle of the table",
+        "Take a sip first, then clink with whoever is nearest",
+        "Reach across to the person opposite so nobody is left out"
+      ],
+      "answer": 0,
+      "explain": "Eye contact on each individual clink is the part Czechs actually watch for, and reaching across someone else's arm is considered unlucky as well as clumsy.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You've had enough beer in a traditional hospoda, but the waiter keeps bringing fresh ones. How do you stop it?",
+      "options": [
+        "Turn your empty glass upside down",
+        "Put your beer mat on top of the glass",
+        "Hand the waiter the paper slip from your table",
+        "Leave the last one untouched and hope he notices"
+      ],
+      "answer": 1,
+      "explain": "The coaster over the glass is the recognised stop signal. The paper slip stays put — it's the running tally that becomes your bill when you say 'Zaplatím'.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You're invited to dinner at a Czech flat and stop to buy flowers on the way. What do you pick?",
+      "options": [
+        "A dozen red roses, gift-wrapped",
+        "An even number of stems so the bunch looks balanced",
+        "An odd number of stems, unwrapped before you hand them over",
+        "Chrysanthemums — they last for weeks"
+      ],
+      "answer": 2,
+      "explain": "Even-numbered bouquets and chrysanthemums are for graves and funerals in Czechia. Odd numbers, unwrapped at the door, are the correct gift for a home.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Your Czech supplier looks at your proposal and says 'to nejde' — that's not possible. How should you read it?",
+      "options": [
+        "An opening position; push harder and they'll move",
+        "A yes that's waiting for a bigger budget",
+        "A hint that you should escalate to their manager",
+        "Take it literally — Czechs say no plainly and don't expect to be argued round"
+      ],
+      "answer": 3,
+      "explain": "Czech business communication is direct. A clear refusal is information, not a negotiating tactic, and pressing it makes you look like you weren't listening.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You're heading into a Czech public sauna at a spa in Karlovy Vary. What do you wear inside the cabin?",
+      "options": [
+        "Your swimming shorts, as you would anywhere else",
+        "Nothing, with a large towel to sit on — swimsuits are often banned for hygiene",
+        "A t-shirt and shorts if it's a mixed sauna",
+        "Whatever you like; nobody has a preference"
+      ],
+      "answer": 1,
+      "explain": "Czech saunas are textile-free by rule rather than by custom, and frequently mixed. The big towel to sit on is the actual requirement.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your meeting in Ostrava is set for 09:00. When do you walk through the door?",
+      "options": [
+        "About five minutes early",
+        "At 09:00 exactly, or a minute or two after",
+        "Fifteen minutes late — that's normal here",
+        "Whenever; the real agenda starts later"
+      ],
+      "answer": 0,
+      "explain": "Czech professional life runs to the clock and the working day starts early. Five minutes early is the safe default, and a message is expected if you're delayed at all.",
+      "difficulty": 1,
+      "category": "businessWork"
+    },
+    {
+      "q": "You've bought a paper 30-minute ticket and you're boarding a tram in Prague. What now?",
+      "options": [
+        "Keep it in your pocket — it's valid from the moment you bought it",
+        "Show it to the tram driver as you get on",
+        "Nothing; trams inside the centre are free",
+        "Stamp it in the small yellow box by the door"
+      ],
+      "answer": 3,
+      "explain": "An unstamped ticket is an invalid ticket, and plain-clothes inspectors issue on-the-spot fines of around 1,500 Kč. The yellow validator starts your clock.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You've had one small beer with lunch and you're driving on to Český Krumlov. What's the position?",
+      "options": [
+        "Fine — one beer is comfortably under the Czech limit",
+        "Fine if you wait an hour before setting off",
+        "Don't drive — Czechia's legal limit is 0.00 and one beer puts you over it",
+        "Fine unless you're stopped, and police rarely test tourists"
+      ],
+      "answer": 2,
+      "explain": "Czechia enforces an absolute zero-tolerance drink-driving law with routine roadside testing. In the world's biggest beer-drinking country, nobody drives after one.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Dobrý den",
+      "roman": "Dobry den",
+      "english": "Good day / hello",
+      "context": "Say it aloud entering any shop, lift, waiting room or compartment"
+    },
+    {
+      "native": "Děkuji",
+      "roman": "Dekuji",
+      "english": "Thank you",
+      "context": "'Díky' is the casual version, for friends only"
+    },
+    {
+      "native": "Prosím",
+      "roman": "Prosim",
+      "english": "Please / you're welcome / pardon?",
+      "context": "Does four jobs: please, here you are, you're welcome and 'sorry?'"
+    },
+    {
+      "native": "Promiňte",
+      "roman": "Prominte",
+      "english": "Excuse me / sorry",
+      "context": "For squeezing past on a tram or getting someone's attention"
+    },
+    {
+      "native": "Na shledanou",
+      "roman": "Na shledanou",
+      "english": "Goodbye",
+      "context": "Said to the room on the way out; 'Ahoj' works only with friends"
+    },
+    {
+      "native": "Na zdraví",
+      "roman": "Na zdravi",
+      "english": "Cheers / to your health",
+      "context": "Clink with each person, eyes locked, before the first sip"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Say 'Dobrý den' the second you walk in anywhere — even a lift",
+    "Shoes off at the door of a Czech home, every time",
+    "Eye contact on every clink of 'Na zdraví', with every person",
+    "Stamp your tram ticket in the yellow box or expect a 1,500 Kč fine",
+    "0.00% if you're driving — that means not even one beer",
+    "Whistling at a concert is booing here, so just clap"
+  ],
+  "taboos": [
+    {
+      "title": "Calling it Eastern Europe or Czechoslovakia",
+      "why": "Prague sits west of Vienna and Czechs place themselves firmly in Central Europe; the Eastern Bloc was something done to the country, not an identity. Czechoslovakia ended in 1993, and using the name suggests you stopped paying attention around then."
+    },
+    {
+      "title": "Opening a conversation in Russian",
+      "why": "Russian was compulsory in schools until 1989 and is tied to the 1968 invasion that crushed the Prague Spring. Many Czechs understand it perfectly and will refuse to answer in it. Try Czech, English or German instead."
+    },
+    {
+      "title": "Casual jokes about Roma people",
+      "why": "Anti-Roma prejudice is a real and contested issue in Czech public life, and the word 'cikán' is a slur. A visitor repeating a joke they heard in a pub is not joining in — they are handing everyone in earshot a reason to end the conversation."
+    },
+    {
+      "title": "Treating Terezín or Lidice as a photo stop",
+      "why": "Terezín was a Nazi ghetto and transit camp, and Lidice was razed and its men shot in 1942 in reprisal for the assassination of Heydrich. Both are memorial sites with living descendants; smiling selfies there are noticed and remembered."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Counting on your fingers",
+      "meaning": "Czechs start counting with the thumb, so one is a raised thumb and two is thumb plus index finger. Hold up a lone index finger for 'one beer' and you may well be brought two.",
+      "warning": false
+    },
+    {
+      "gesture": "Tapping your temple or forehead",
+      "meaning": "A finger tapped against the forehead at someone means 'you're an idiot'. It's common between drivers and it is a genuine insult, not banter, when aimed at a stranger.",
+      "warning": true
+    },
+    {
+      "gesture": "Holding thumbs (držím palce)",
+      "meaning": "Czechs wish you luck by making a fist with the thumb tucked inside and holding it up, rather than crossing their fingers. If someone does this before your exam or interview, they're rooting for you.",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "The word 'robot' was invented in Prague for Karel Čapek's 1920 play R.U.R. — his brother Josef suggested it, from robota, meaning forced labour.",
+    "Czechs drink more beer per person than anyone on earth, and the pale lager that most of the world now drinks was invented in Plzeň in 1842.",
+    "Soft contact lenses were developed in Prague by Otto Wichterle, who spun his first working batch on a rig built from his son's Merkur construction set.",
+    "The country has something in the order of two thousand castles and châteaux, one of the densest concentrations anywhere in the world."
+  ],
+  "tipping": {
+    "summary": "Round up or add about 10%, and say the total out loud as you hand over the money",
+    "restaurant": "About 10%; state the total, don't leave coins behind",
+    "taxi": "Round up to the next 10 or 20 Kč",
+    "hotel": "20-50 Kč a bag; housekeeping optional",
+    "cafeBar": "Round up; nothing expected on a single beer"
+  },
+  "bestPhrase": "Dobrý den (good day) — say it out loud on entering any shop, lift or waiting room; skipping it is the classic visitor mistake"
+}

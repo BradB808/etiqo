@@ -1,0 +1,70 @@
+{
+  "code": "slovene",
+  "language": "Slovene",
+  "pronunciationTips": [
+    "c is the ts in cats, j is the y in yes, č is ch, š is sh, ž is the s in measure.",
+    "An l or v at the end of a syllable turns into a w. Bil sounds like beew, and v is a w glued to the next word.",
+    "Stress moves around and is not written. When in doubt, keep the word even rather than hammering one syllable.",
+    "r between consonants gets a small uh in front: prst is puhrst."
+  ],
+  "note": "Vi is the polite you for strangers, ti only for friends. Past tense and vegetarijanec mark gender: a woman says Izgubila sem se.",
+  "words": [
+    { "native": "Dober dan", "roman": "DOH-ber dahn", "english": "hello, good day", "category": "greetings" },
+    { "native": "Nasvidenje", "roman": "nahs-VEE-den-yeh", "english": "goodbye", "category": "greetings" },
+    { "native": "Prosim", "roman": "PROH-seem", "english": "please", "category": "greetings" },
+    { "native": "Hvala", "roman": "HVAH-lah", "english": "thank you", "category": "greetings" },
+    { "native": "Oprostite", "roman": "oh-PROS-tee-teh", "english": "sorry, excuse me", "category": "greetings" },
+    { "native": "Da", "roman": "dah", "english": "yes", "category": "greetings" },
+    { "native": "Ne", "roman": "neh", "english": "no", "category": "greetings" },
+
+    { "native": "voda", "roman": "VOH-dah", "english": "water", "category": "survival" },
+    { "native": "hrana", "roman": "HRAH-nah", "english": "food", "category": "survival" },
+    { "native": "stranišče", "roman": "strah-NEESH-cheh", "english": "toilet", "category": "survival" },
+    { "native": "pomoč", "roman": "POH-moch", "english": "help", "category": "survival" },
+    { "native": "Ne razumem", "roman": "neh rah-ZOO-mem", "english": "I don't understand", "category": "survival" },
+    { "native": "Govorite angleško?", "roman": "goh-VOH-ree-teh ahn-GLESH-koh", "english": "do you speak English?", "category": "survival" },
+    { "native": "Koliko stane?", "roman": "KOH-lee-koh STAH-neh", "english": "how much is it?", "category": "survival" },
+    { "native": "Kje je", "roman": "kyeh yeh", "english": "where is", "category": "survival" },
+
+    { "native": "ena", "roman": "EH-nah", "english": "one", "category": "numbers" },
+    { "native": "dva", "roman": "dvah", "english": "two", "category": "numbers" },
+    { "native": "tri", "roman": "tree", "english": "three", "category": "numbers" },
+    { "native": "štiri", "roman": "SHTEE-ree", "english": "four", "category": "numbers" },
+    { "native": "pet", "roman": "pet", "english": "five", "category": "numbers" },
+    { "native": "šest", "roman": "shest", "english": "six", "category": "numbers" },
+    { "native": "sedem", "roman": "SEH-dem", "english": "seven", "category": "numbers" },
+    { "native": "osem", "roman": "OH-sem", "english": "eight", "category": "numbers" },
+    { "native": "devet", "roman": "deh-VET", "english": "nine", "category": "numbers" },
+    { "native": "deset", "roman": "deh-SET", "english": "ten", "category": "numbers" },
+
+    { "native": "levo", "roman": "LEH-voh", "english": "left", "category": "directions" },
+    { "native": "desno", "roman": "DES-noh", "english": "right", "category": "directions" },
+    { "native": "naravnost", "roman": "nah-RAHV-nost", "english": "straight on", "category": "directions" },
+    { "native": "tukaj", "roman": "TOO-kigh", "english": "here", "category": "directions" },
+    { "native": "postaja", "roman": "pos-TAH-yah", "english": "station, stop", "category": "directions" },
+    { "native": "letališče", "roman": "leh-tah-LEESH-cheh", "english": "airport", "category": "directions" },
+
+    { "native": "račun", "roman": "rah-CHOON", "english": "the bill", "category": "food" },
+    { "native": "jedilni list", "roman": "yeh-DEEL-nee leest", "english": "menu", "category": "food" },
+    { "native": "vegetarijanec", "roman": "veh-geh-tah-ree-YAH-nets", "english": "vegetarian", "category": "food" },
+    { "native": "brez mesa", "roman": "brez MEH-sah", "english": "no meat", "category": "food" },
+    { "native": "odlično", "roman": "od-LEECH-noh", "english": "delicious", "category": "food" },
+    { "native": "kava", "roman": "KAH-vah", "english": "coffee", "category": "food" },
+    { "native": "alergija", "roman": "ah-ler-GHEE-yah", "english": "allergy", "category": "food" },
+
+    { "native": "denar", "roman": "deh-NAR", "english": "money", "category": "shopping" },
+    { "native": "gotovina", "roman": "goh-toh-VEE-nah", "english": "cash", "category": "shopping" },
+    { "native": "kartica", "roman": "KAR-tee-tsah", "english": "bank card", "category": "shopping" },
+    { "native": "drago", "roman": "DRAH-goh", "english": "expensive", "category": "shopping" },
+    { "native": "potrdilo o nakupu", "roman": "poh-tur-DEE-loh oh nah-KOO-poo", "english": "receipt", "category": "shopping" },
+
+    { "native": "danes", "roman": "DAH-nes", "english": "today", "category": "time" },
+    { "native": "jutri", "roman": "YOO-tree", "english": "tomorrow", "category": "time" },
+    { "native": "zdaj", "roman": "zdigh", "english": "now", "category": "time" },
+    { "native": "Koliko je ura?", "roman": "KOH-lee-koh yeh OO-rah", "english": "what time is it?", "category": "time" },
+
+    { "native": "policija", "roman": "poh-LEE-tsee-yah", "english": "police", "category": "emergency" },
+    { "native": "bolnišnica", "roman": "bol-NEESH-nee-tsah", "english": "hospital", "category": "emergency" },
+    { "native": "Izgubil sem se", "roman": "eez-GOO-beel sem seh", "english": "I'm lost", "category": "emergency" }
+  ]
+}

@@ -1,0 +1,464 @@
+{
+  "id": "fi",
+  "tagline": "Silence is not awkward — it's the conversation",
+  "overview": "Finland runs on a quiet social contract: you turn up when you said you would, you say what you actually mean, you leave people the space they need, and you take your shoes off. Silence isn't awkwardness here — it's someone thinking, and rushing to fill it is the visitor's classic mistake. Underneath the reserve is a warm, dry-witted, deeply egalitarian country that will show you all of it about ninety minutes into a sauna.",
+  "cultureProfile": {
+    "formality": 2,
+    "punctuality": 5,
+    "directness": 4,
+    "personalSpace": 5,
+    "hierarchy": 2,
+    "expressiveness": 2
+  },
+  "greeting": {
+    "native": "Hei",
+    "roman": "Hei",
+    "english": "Hello",
+    "note": "One brief firm handshake with steady eye contact, from an arm's length — no hugs, no cheek kisses, no 'how are you' unless you want the answer."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Finnish greetings are short, sincere and physically restrained. The warmth is real; it just doesn't arrive in the first thirty seconds.",
+      "rules": [
+        {
+          "title": "Handshake, eye contact, and stop there",
+          "body": "One firm shake with steady eye contact is the entire ritual, for men and women equally, and children get one too at a family introduction. Hugs are for close friends after a while, and cheek kisses are not a Finnish thing at all. 'Hei' works all day, 'moi' is more casual and 'terve' is the friendly one you'll hear between men.",
+          "severity": "important",
+          "do": "Shake once, hold eye contact, then let go and step back",
+          "dont": "Don't hug, kiss cheeks or clap a new acquaintance on the back"
+        },
+        {
+          "title": "First names from the first minute",
+          "body": "Finland is about as flat as societies get: you use first names with your professor, your surgeon and the chief executive, and the informal 'sinä' with almost everybody. Titles like herra and rouva are nearly extinct outside official letters. If you insist on Mr and Ms you'll make people uncomfortable rather than impressed.",
+          "severity": "important",
+          "do": "Use first names immediately and let people correct you if they prefer",
+          "dont": "Don't use titles, or defer loudly to the most senior person present"
+        },
+        {
+          "title": "Mitä kuuluu is a real question",
+          "body": "Ask a Finn how they are and you get an honest answer, occasionally a long one about their knee. There is no ritual 'fine thanks, and you?'. On the west coast and in Ostrobothnia you'll also meet Finland's Swedish-speaking five per cent, for whom 'hej' and 'tack' are the everyday words — both languages are official.",
+          "severity": "good-to-know",
+          "do": "Only ask how someone is if you're prepared to hear the actual answer",
+          "dont": "Don't use 'how are you' as a passing greeting on the street"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Finns eat early, drink an astonishing amount of coffee, and split the bill without discussion. Nobody will press food on you twice.",
+      "rules": [
+        {
+          "title": "Lunch at eleven, dinner at five",
+          "body": "The Finnish day starts early and eats early: lunch runs from about 11.00 to 12.30 and dinner from 16.30 to 18.00. The weekday 'lounas' buffet is the cheapest good meal in the country — salad, soup, a hot dish, bread and coffee for one price. Turn up at a small-town restaurant at nine at night and the kitchen will be shut.",
+          "severity": "important",
+          "do": "Take the lounas buffet on a weekday and eat dinner before seven",
+          "dont": "Don't plan a nine o'clock dinner outside central Helsinki"
+        },
+        {
+          "title": "Coffee is the social currency",
+          "body": "Finns drink more coffee per person than anyone on earth, mostly filter, all day, often with a cardamom pulla bun. Being asked 'for coffee' is a real invitation to spend an hour, and there will be a spread of pastries you're expected to work through. Refill your own cup — nobody is going to hover over you.",
+          "severity": "good-to-know",
+          "do": "Accept the coffee, take a pulla, and help yourself to the second cup",
+          "dont": "Don't refuse the coffee outright — ask for tea or water instead"
+        },
+        {
+          "title": "Alko, 8 per cent, and your own tab",
+          "body": "Supermarkets sell beer, cider and long drinks up to 8% ABV; anything stronger, including all wine and spirits, comes only from Alko, the state monopoly, which keeps shorter hours than the shops. Everyone pays for their own drinks, and buying rounds isn't a Finnish habit — it can look like you're keeping score. Say 'kippis' and meet people's eyes.",
+          "severity": "important",
+          "do": "Buy wine and spirits at Alko during the day, before it shuts",
+          "dont": "Don't hunt for wine in a supermarket, or insist on buying the round"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Visiting a Finnish home is simple: shoes off, bring something small, and be ready for the sauna.",
+      "rules": [
+        {
+          "title": "Shoes off, no exceptions",
+          "body": "Shoes come off inside the door of every Finnish home, every time, including at a formal dinner party in midwinter and including 'I'm only staying a minute'. Finns bring smart indoor shoes in a bag to dressy events. Take flowers, wine, chocolate or good coffee for the host — nothing lavish, because lavish is awkward here.",
+          "severity": "essential",
+          "do": "Take your shoes off at the door and wear socks you don't mind showing",
+          "dont": "Don't keep your shoes on because your host politely said 'no need'"
+        },
+        {
+          "title": "The sauna is the invitation",
+          "body": "Being asked into the sauna is being let in, not a spa upgrade. Shower thoroughly first, go in naked — a swimsuit in a home sauna reads as unhygienic and a bit odd — sit on a paper pefletti to protect the bench, and leave whenever you like. Ask before throwing löyly, the water on the stones, because everyone has an opinion about how hot is right.",
+          "severity": "important",
+          "do": "Wash first, sit on a pefletti, and step out to cool off as often as you need",
+          "dont": "Don't wear a swimsuit in a private sauna or treat it as a place to network"
+        },
+        {
+          "title": "The offer is made once",
+          "body": "A Finnish host offers you more food or another drink exactly once and takes your answer at face value. A polite refusal meant to be overruled simply ends the conversation and you go hungry. The flip side is a gift: when a Finn says yes, or no, or 'come and stay any time', they mean the words.",
+          "severity": "important",
+          "do": "Say yes the first time if you want it, and help yourself after that",
+          "dont": "Don't say 'oh no, I couldn't' expecting to be asked again"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Finns say less, mean all of it, and are entirely comfortable with a pause you would rush to fill.",
+      "rules": [
+        {
+          "title": "Let the silence sit",
+          "body": "A gap in a Finnish conversation is thinking time, not a failure. Nobody talks over anybody else, and interrupting to finish a sentence is genuinely rude. Ask a question, then wait — count to five if you have to — and you'll get a considered answer rather than the reflex one.",
+          "severity": "important",
+          "do": "Ask, then wait in silence until they've finished thinking",
+          "dont": "Don't fill pauses with chatter or finish a Finn's sentence for them"
+        },
+        {
+          "title": "Words are taken literally",
+          "body": "Finnish communication is low on hedging and lower on hyperbole. 'Not bad' is high praise, 'quite good' is excellent, and a promise to send something by Thursday means Thursday. Because of that, English-speaker enthusiasm — 'amazing', 'we must have dinner sometime' — either lands as insincere or gets put in the diary.",
+          "severity": "important",
+          "do": "Say exactly what you mean and expect to be held to it",
+          "dont": "Don't make vague social promises you have no intention of keeping"
+        },
+        {
+          "title": "Quiet voice, no boasting",
+          "body": "Public volume is low: trams, cafés and waiting rooms are notably hushed, and a loud group is immediately foreign. Understatement is the register for everything, and talking up your salary, your job title or your holiday reads as embarrassing rather than impressive. Let your achievements be discovered.",
+          "severity": "important",
+          "do": "Halve your volume in public and undersell everything you've done",
+          "dont": "Don't name-drop, brag, or announce what things cost you"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Finnish style is understated, functional and slightly technical. Nobody is impressed by a logo and everyone is impressed by the right boots.",
+      "rules": [
+        {
+          "title": "Quiet, dark and well made",
+          "body": "The default is good plain clothing in dark or muted colours, chosen for warmth and durability rather than display. Business dress is smart but soft — a jacket without a tie is standard and full suits mostly appear in law and banking. Conspicuous luxury makes Finns uneasy in a way that's hard to overstate.",
+          "severity": "good-to-know",
+          "do": "Wear plain, well-cut, weather-appropriate clothes in muted colours",
+          "dont": "Don't wear loud designer branding and expect it to open doors"
+        },
+        {
+          "title": "Winter kit, including the reflector",
+          "body": "From November to March you need real layers, a windproof outer and boots with grip, plus clip-on ice cleats for the polished pavement ice. Finnish road law expects pedestrians to wear a reflector in the dark, and in December the dark is most of the day — they cost a euro or two at any kiosk or supermarket.",
+          "severity": "important",
+          "do": "Clip a reflector to your coat and put ice grips in your bag by November",
+          "dont": "Don't walk unlit winter roads in dark clothes without a reflector"
+        },
+        {
+          "title": "The days Finns actually dress up",
+          "body": "There are only a handful and they matter: Independence Day on 6 December, when the whole country watches the presidential reception on television in dark suits and long dresses; graduations; and Vappu on 1 May, when everyone digs out the white student cap they earned at eighteen. Church and funerals are dark and formal. Everything else is casual.",
+          "severity": "good-to-know",
+          "do": "Pack one dark, sober outfit if you'll be there in December or May",
+          "dont": "Don't wear a white student cap you didn't earn — it's a real credential"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Finnish working life is punctual, flat and short on ceremony. The meeting starts when the invitation said and ends when the agenda does.",
+      "rules": [
+        {
+          "title": "On time means five minutes early",
+          "body": "A nine o'clock meeting starts at nine, not nine past, and the Finns are already seated. Ten minutes late without a message is a genuine mark against you; a text saying 'running seven minutes late' fixes it entirely. Trains, buses and appointments all run to the same standard, so you can plan on it.",
+          "severity": "essential",
+          "do": "Arrive five minutes early, and text ahead the moment you know you're late",
+          "dont": "Don't arrive fifteen minutes late and treat it as a rounding error"
+        },
+        {
+          "title": "The quiet one may be the boss",
+          "body": "Hierarchy is flat and almost invisible: managers sit in the open-plan office, everyone in the room is expected to contribute, and a junior engineer can disagree with a director without drama. Nobody performs seniority, so don't try to identify the decision-maker by who talks most. Once a decision is made, it's made.",
+          "severity": "important",
+          "do": "Ask everyone in the room for their view and take the answers seriously",
+          "dont": "Don't address only the senior person or expect deference to buy agreement"
+        },
+        {
+          "title": "July does not exist",
+          "body": "Finns take four weeks of summer holiday, most of it in July, and the country genuinely stops — decisions, replies and projects wait until August. Midsummer weekend empties the cities entirely for the mökki, the summer cottage. Email is correspondingly efficient: no 'Dear Sir', no throat-clearing, just the point.",
+          "severity": "important",
+          "do": "Schedule anything important for before Midsummer or after 1 August",
+          "dont": "Don't chase a Finnish decision during July and expect a fast answer"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Public life is quiet, orderly and lightly automated. The two things to learn are the number ticket and the arm's length.",
+      "rules": [
+        {
+          "title": "Take a number, keep your metre",
+          "body": "Pharmacies, post offices, banks, deli counters and government offices all run on a vuoronumero ticket from a machine by the door — take one before you queue or you don't exist. Where there's no machine, Finns space themselves out and simply remember who arrived first. On a half-empty bus, don't sit next to a stranger.",
+          "severity": "important",
+          "do": "Grab a number ticket on the way in and leave an arm's length of space",
+          "dont": "Don't stand at the counter without a ticket, or crowd the person ahead"
+        },
+        {
+          "title": "Cards everywhere, cash almost nowhere",
+          "body": "Finland is close to cashless: contactless cards and phones work on buses, at market stalls, in tiny village cafés and at the flea market, and plenty of places no longer take cash at all. Tap water is excellent and free everywhere, so buying bottled water mostly signals that you're a visitor.",
+          "severity": "good-to-know",
+          "do": "Carry one contactless card and a refillable water bottle",
+          "dont": "Don't change large amounts of cash expecting to need it"
+        },
+        {
+          "title": "Everyman's right, and its limits",
+          "body": "Jokaisenoikeudet lets anyone walk, ski, swim, pick berries and mushrooms and pitch a tent for a night on almost any land, private included — it's why Finns treat forests as public. The limits are firm: nothing near a house or yard, no open fires without the landowner's permission or during a wildfire warning, no damaging trees and no driving off-road.",
+          "severity": "important",
+          "do": "Walk, swim and pick freely, well away from houses, and take everything out",
+          "dont": "Don't light a fire, cut wood or camp in sight of somebody's home"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Finland's touchiest subjects are geography, history and being mistaken for its neighbours.",
+      "rules": [
+        {
+          "title": "Nordic yes, Scandinavian no",
+          "body": "Finland is Nordic; Scandinavia means Denmark, Norway and Sweden. Finnish is not a Germanic language at all — it's Finno-Ugric, a close cousin of Estonian and a distant relative of Hungarian, and it shares almost nothing with Swedish. Getting this right in the first conversation buys a surprising amount of goodwill.",
+          "severity": "good-to-know",
+          "do": "Say Nordic, and treat Finnish as its own language family",
+          "dont": "Don't call Finland Scandinavian or assume Finnish is like Swedish"
+        },
+        {
+          "title": "The war, Russia and NATO",
+          "body": "The Winter War of 1939-40 and the 1,340-kilometre border with Russia are not distant history — nearly every family has a grandparent's story, and Finland joined NATO in 2023. Finns will talk about it, often bluntly, but they don't want a foreigner's geopolitical analysis. Ask, listen, and don't make jokes about the Soviet Union.",
+          "severity": "important",
+          "do": "Ask what people's families went through and let them do the talking",
+          "dont": "Don't offer opinions on Russia policy or joke about the Winter War"
+        },
+        {
+          "title": "Lutheran on paper, liberal in law",
+          "body": "Around two-thirds of Finns belong to the Evangelical Lutheran church, mostly for weddings, funerals and Christmas, and the church tax comes out of their pay. Christmas Eve is the day that matters, with candles lit on family graves at dusk. Legally the country is firmly progressive: same-sex marriage has been legal since 2017 and same-sex couples travel without issue.",
+          "severity": "good-to-know",
+          "do": "Visit a churchyard on Christmas Eve — the candlelight is the real event",
+          "dont": "Don't assume church membership means anyone will discuss their faith"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You're introduced to a Finnish colleague's partner at a house party. What's the greeting?",
+      "options": [
+        "A hug, since it's a social occasion",
+        "A single firm handshake with eye contact",
+        "A kiss on each cheek",
+        "A wave from across the room"
+      ],
+      "answer": 1,
+      "explain": "Handshakes with eye contact cover almost every Finnish introduction, social or professional. Hugs are reserved for people you already know well.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "It's minus fifteen, you're in a suit, and your host says 'no need to take your shoes off'. What do you do?",
+      "options": [
+        "Keep them on — the host has said so",
+        "Keep them on but stay on the doormat",
+        "Take one off and see what happens",
+        "Take them off anyway; almost everyone does"
+      ],
+      "answer": 3,
+      "explain": "Shoes come off in Finnish homes without exception. The 'no need' is politeness, and Finns who dress up bring indoor shoes in a bag.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You ask a Finn a question and get eight seconds of complete silence. What's happening?",
+      "options": [
+        "They're composing an answer — wait",
+        "They didn't hear you; ask again louder",
+        "They're offended by the question",
+        "They expect you to keep talking"
+      ],
+      "answer": 0,
+      "explain": "Silence is thinking time in Finland, not discomfort. Filling it or repeating yourself is the most common thing visitors get wrong.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You want a bottle of red wine for dinner on a Tuesday. Where do you go?",
+      "options": [
+        "The supermarket, in the drinks aisle",
+        "A licensed restaurant, for takeaway",
+        "Alko, the state monopoly, before it closes",
+        "A kiosk — they stock wine until late"
+      ],
+      "answer": 2,
+      "explain": "Supermarkets stop at 8% ABV, which covers beer, cider and long drinks. Wine and spirits come only from Alko, which keeps shorter hours than the shops.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "Your Finnish host invites you into the home sauna. What do you wear?",
+      "options": [
+        "Your swimsuit, to be modest",
+        "Nothing, after a proper shower first",
+        "A towel wrapped around you the whole time",
+        "Whatever you had on — it's only fifteen minutes"
+      ],
+      "answer": 1,
+      "explain": "Home saunas are naked and washed-first; a swimsuit reads as unhygienic. Sit on a paper pefletti and step out to cool down whenever you want.",
+      "difficulty": 3,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Your Helsinki meeting is at 09:00 and traffic will make you seven minutes late. What do you do?",
+      "options": [
+        "Nothing — seven minutes is nothing",
+        "Arrive and apologise warmly at the door",
+        "Ask to move the meeting to the afternoon",
+        "Text ahead immediately with the new arrival time"
+      ],
+      "answer": 3,
+      "explain": "Finnish punctuality is to the minute, but a message ahead resolves it completely. Silence plus a late arrival is what actually damages you.",
+      "difficulty": 1,
+      "category": "businessWork"
+    },
+    {
+      "q": "You walk into a Finnish pharmacy and six people are standing around, not in a line. What now?",
+      "options": [
+        "Take a number ticket from the machine by the door",
+        "Join the nearest cluster of people",
+        "Go straight to the counter — there's no queue",
+        "Ask loudly who is last in line"
+      ],
+      "answer": 0,
+      "explain": "The vuoronumero ticket machine is the queue. Without a number you'll still be standing there long after everyone who arrived after you.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "You're walking back from a Helsinki restaurant at six in the evening in December. What should be on your coat?",
+      "options": [
+        "Nothing — the streets are lit",
+        "A hood, for the wind",
+        "A reflector, as Finnish road law expects",
+        "A pin showing the Finnish flag"
+      ],
+      "answer": 2,
+      "explain": "It's dark by mid-afternoon in December and Finnish road law expects pedestrians to carry a reflector. They cost a euro or two in any supermarket.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Over dinner you tell a Finn how much you love Scandinavia. What's the tactful correction you'll get?",
+      "options": [
+        "Finland is Baltic, not Scandinavian",
+        "Finland is Scandinavian but not Nordic",
+        "Only Lapland counts as Scandinavian",
+        "Finland is Nordic; Scandinavia is Denmark, Norway and Sweden"
+      ],
+      "answer": 3,
+      "explain": "Finland is Nordic but not Scandinavian, and Finnish is Finno-Ugric rather than Germanic. Getting this right early earns you real credit.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "You find a beautiful patch of blueberries in a forest that clearly belongs to someone. Can you pick them?",
+      "options": [
+        "No — private land means private berries",
+        "Yes, under everyman's right, as long as you're well away from the house",
+        "Only with a permit from the municipality",
+        "Only if you leave payment at the farmhouse"
+      ],
+      "answer": 1,
+      "explain": "Jokaisenoikeudet lets anyone pick wild berries and mushrooms on private land. The limits are proximity to homes, open fires and any damage to trees.",
+      "difficulty": 2,
+      "category": "publicLife"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Hei",
+      "roman": "Hei",
+      "english": "Hello",
+      "context": "Works all day with anyone; 'moi' is the casual version"
+    },
+    {
+      "native": "Kiitos",
+      "roman": "Kiitos",
+      "english": "Thank you (also: please)",
+      "context": "Add it to any order: 'yksi kahvi, kiitos' — one coffee, please"
+    },
+    {
+      "native": "Anteeksi",
+      "roman": "Anteeksi",
+      "english": "Sorry / excuse me",
+      "context": "For bumping someone, interrupting, or apologising properly"
+    },
+    {
+      "native": "Ole hyvä",
+      "roman": "Ole hyva",
+      "english": "Here you are / you're welcome",
+      "context": "Said when handing something over, and after a thank you"
+    },
+    {
+      "native": "Hei hei",
+      "roman": "Hei hei",
+      "english": "Bye",
+      "context": "The standard goodbye; 'näkemiin' is the formal one"
+    },
+    {
+      "native": "Kippis",
+      "roman": "Kippis",
+      "english": "Cheers",
+      "context": "Raise the glass, meet everyone's eyes, then drink"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Shoes off inside every home, however briefly you're staying",
+    "Shower before the sauna and sit on a paper pefletti, not the bare bench",
+    "Be on time to the minute, and text the moment you know you'll be late",
+    "Let silences sit — filling them is the visitor's habit, not the Finnish one",
+    "Clip on a reflector before walking anywhere after dark",
+    "Wine and spirits only from Alko; supermarkets stop at 8 per cent"
+  ],
+  "taboos": [
+    {
+      "title": "Calling Finland Scandinavian",
+      "why": "Finland is Nordic, and Finnish is Finno-Ugric rather than a Germanic language. It's a small error, but it lands as not having bothered to learn anything about the place."
+    },
+    {
+      "title": "Getting in the sauna without washing",
+      "why": "The pre-sauna shower is hygiene rather than ritual, and skipping it is noticed instantly. Wearing a swimsuit in a private sauna gets much the same reaction."
+    },
+    {
+      "title": "Driving after one drink",
+      "why": "The limit is 0.5 grams per litre, roadside breath tests are routine and random, and penalties include losing your licence and a criminal record. Finns simply don't do it."
+    },
+    {
+      "title": "Boasting about money or status",
+      "why": "Understatement is the whole social register here. Talking up your salary, title or possessions doesn't impress a Finn — it marks you as someone who needs to."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Standing close or touching an arm while talking",
+      "meaning": "Reads as intrusive; Finns hold roughly an arm's length even with friends",
+      "warning": true
+    },
+    {
+      "gesture": "Steady eye contact during a handshake or toast",
+      "meaning": "Expected and read as honesty; looking away suggests you're hiding something",
+      "warning": false
+    },
+    {
+      "gesture": "Saying 'joo' on an inhaled breath",
+      "meaning": "A soft inward-breath yes used while listening — it means 'go on, I'm with you'",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Finnish speeding fines are calculated from your income, which is how a Nokia executive once collected a ticket for well over a hundred thousand euros.",
+    "Every Finn's taxable income is published on the first of November each year — journalists call it National Jealousy Day.",
+    "There are roughly three million saunas for five and a half million Finns, which is more saunas than cars.",
+    "Finland hosts world championships in wife-carrying, air guitar and mobile-phone throwing, and takes at least two of them seriously."
+  ],
+  "tipping": {
+    "summary": "Service and tax are included and tipping genuinely isn't expected — round up if you like",
+    "restaurant": "Nothing required; round up or leave 5-10% for a special meal",
+    "taxi": "Round up to the nearest euro; no tip needed",
+    "hotel": "A euro or two for a porter; nothing for housekeeping",
+    "cafeBar": "No tipping; a tip jar by the till is the exception"
+  },
+  "bestPhrase": "Kiitos (thank you) — it doubles as 'please' when you order and never sounds wrong"
+}

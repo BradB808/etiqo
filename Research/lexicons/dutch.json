@@ -1,0 +1,70 @@
+{
+  "code": "dutch",
+  "language": "Dutch",
+  "pronunciationTips": [
+    "The g and ch are a scrape at the back of the throat, like the ch in Scottish loch. It is softer in the south and in Belgium.",
+    "ij and ei are the same sound, starting near the ay in hay and sliding toward eye.",
+    "w is closer to a soft v, and v itself sits halfway between English v and f.",
+    "oe is oo as in boot, u is a tight ew with rounded lips, and ui is roughly ow said with a smile."
+  ],
+  "note": "Default to the polite u forms (alstublieft, dank u) with strangers. Belgian Flemish uses the same written Dutch with a softer g.",
+  "words": [
+    { "native": "Hallo", "roman": "hah-LOH", "english": "hello", "category": "greetings" },
+    { "native": "Tot ziens", "roman": "tot ZEENS", "english": "goodbye", "category": "greetings" },
+    { "native": "Alstublieft", "roman": "ahl-stoo-BLEEFT", "english": "please", "category": "greetings" },
+    { "native": "Dank u wel", "roman": "dahnk oo VEL", "english": "thank you", "category": "greetings" },
+    { "native": "Pardon", "roman": "par-DON", "english": "sorry, excuse me", "category": "greetings" },
+    { "native": "Ja", "roman": "yah", "english": "yes", "category": "greetings" },
+    { "native": "Nee", "roman": "nay", "english": "no", "category": "greetings" },
+
+    { "native": "water", "roman": "VAH-ter", "english": "water", "category": "survival" },
+    { "native": "eten", "roman": "AY-ten", "english": "food", "category": "survival" },
+    { "native": "toilet", "roman": "twah-LET", "english": "toilet", "category": "survival" },
+    { "native": "help", "roman": "help", "english": "help", "category": "survival" },
+    { "native": "Ik begrijp het niet", "roman": "ik buh-GHRAYP het neet", "english": "I don't understand", "category": "survival" },
+    { "native": "Spreekt u Engels?", "roman": "spraykt oo ENG-els", "english": "do you speak English?", "category": "survival" },
+    { "native": "Hoeveel kost het?", "roman": "hoo-VAYL kost het", "english": "how much is it?", "category": "survival" },
+    { "native": "Waar is", "roman": "vahr is", "english": "where is", "category": "survival" },
+
+    { "native": "een", "roman": "ayn", "english": "one", "category": "numbers" },
+    { "native": "twee", "roman": "tvay", "english": "two", "category": "numbers" },
+    { "native": "drie", "roman": "dree", "english": "three", "category": "numbers" },
+    { "native": "vier", "roman": "veer", "english": "four", "category": "numbers" },
+    { "native": "vijf", "roman": "vayf", "english": "five", "category": "numbers" },
+    { "native": "zes", "roman": "zes", "english": "six", "category": "numbers" },
+    { "native": "zeven", "roman": "ZAY-ven", "english": "seven", "category": "numbers" },
+    { "native": "acht", "roman": "ahkht", "english": "eight", "category": "numbers" },
+    { "native": "negen", "roman": "NAY-ghen", "english": "nine", "category": "numbers" },
+    { "native": "tien", "roman": "teen", "english": "ten", "category": "numbers" },
+
+    { "native": "links", "roman": "links", "english": "left", "category": "directions" },
+    { "native": "rechts", "roman": "rekhts", "english": "right", "category": "directions" },
+    { "native": "rechtdoor", "roman": "REKHT-dohr", "english": "straight on", "category": "directions" },
+    { "native": "hier", "roman": "heer", "english": "here", "category": "directions" },
+    { "native": "station", "roman": "sta-SYON", "english": "station", "category": "directions" },
+    { "native": "luchthaven", "roman": "LUKHT-hah-ven", "english": "airport", "category": "directions" },
+
+    { "native": "de rekening", "roman": "duh RAY-kuh-ning", "english": "the bill", "category": "food" },
+    { "native": "menukaart", "roman": "muh-NEW-kahrt", "english": "menu", "category": "food" },
+    { "native": "vegetarisch", "roman": "vay-ghuh-TAH-rees", "english": "vegetarian", "category": "food" },
+    { "native": "geen vlees", "roman": "ghayn vlays", "english": "no meat", "category": "food" },
+    { "native": "lekker", "roman": "LEK-ker", "english": "delicious", "category": "food" },
+    { "native": "bier", "roman": "beer", "english": "beer", "category": "food" },
+    { "native": "allergie", "roman": "ah-ler-GHEE", "english": "allergy", "category": "food" },
+
+    { "native": "geld", "roman": "ghelt", "english": "money", "category": "shopping" },
+    { "native": "contant", "roman": "kon-TAHNT", "english": "cash", "category": "shopping" },
+    { "native": "pinpas", "roman": "PIN-pahs", "english": "bank card", "category": "shopping" },
+    { "native": "duur", "roman": "dyoor", "english": "expensive", "category": "shopping" },
+    { "native": "kassabon", "roman": "kah-sah-BON", "english": "receipt", "category": "shopping" },
+
+    { "native": "vandaag", "roman": "vahn-DAHKH", "english": "today", "category": "time" },
+    { "native": "morgen", "roman": "MOR-ghen", "english": "tomorrow", "category": "time" },
+    { "native": "nu", "roman": "noo", "english": "now", "category": "time" },
+    { "native": "Hoe laat is het?", "roman": "hoo laht is het", "english": "what time is it?", "category": "time" },
+
+    { "native": "politie", "roman": "poh-LEET-see", "english": "police", "category": "emergency" },
+    { "native": "ziekenhuis", "roman": "ZEE-ken-hows", "english": "hospital", "category": "emergency" },
+    { "native": "Ik ben verdwaald", "roman": "ik ben ver-DVAHLT", "english": "I'm lost", "category": "emergency" }
+  ]
+}

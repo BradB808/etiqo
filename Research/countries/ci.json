@@ -1,0 +1,464 @@
+{
+  "id": "ci",
+  "tagline": "Cocoa, coupé-décalé and a handshake for every person",
+  "overview": "Côte d'Ivoire is West Africa's loudest, best-dressed engine room — a country that grows most of the world's cocoa, exports its music to every club on the continent, and runs on a greeting ritual you cannot skip. The first rule of everything here is 'bonjour': you greet each person individually before you ask a question, buy a mango or start a meeting, and skipping it marks you instantly. Beneath the good humour sit two live seams — the Muslim north and Christian south, and the unresolved politics of who counts as Ivorian — so listen far more than you opine.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 2,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 5
+  },
+  "greeting": {
+    "native": "Bonjour, on dit quoi ?",
+    "roman": "Bonjour, on dit quoi ?",
+    "english": "Hello, what's up?",
+    "note": "A right-handed shake that often ends with a shared snap of the middle fingers between friends; for an elder, offer your right hand while your left touches your own forearm and dip your head slightly."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "In Côte d'Ivoire the greeting is the transaction. You greet the room, then each person in it, then you may finally say what you came to say — and a market seller will genuinely not serve you until you have.",
+      "rules": [
+        {
+          "title": "Bonjour before anything else, every time",
+          "body": "Entering a shop, a taxi, an office or a waiting room, you say 'Bonjour' and wait for the reply before you ask a single question. If there are six people in the room, you greet all six, working round the group and shaking hands. Walking up to a stallholder and opening with 'how much?' is the single most common foreigner error here and it visibly costs you goodwill and price.",
+          "severity": "essential",
+          "do": "Greet every person in the room individually before you say what you want",
+          "dont": "Don't open with your question, a price or a direction request"
+        },
+        {
+          "title": "On dit quoi, and the finger snap",
+          "body": "The real Ivorian hello is 'On dit quoi ?' — what's being said? — answered with 'On est là' (we're here) or 'Ça va un peu'. Between friends and peers the handshake ends with your middle fingers sliding apart and snapping together. Try it with people your own age; keep it plain and two-handed with elders, officials and anyone senior to you.",
+          "severity": "good-to-know",
+          "do": "Answer 'On dit quoi ?' with 'On est là' and let the snap happen naturally",
+          "dont": "Don't try the finger snap with an elder, a chief or a police officer"
+        },
+        {
+          "title": "Tonton, tantie, patron, chef",
+          "body": "Age outranks almost everything. Any adult noticeably older than you is 'Tonton' (uncle) or 'Tantie' (auntie) regardless of relation, a shop owner is 'Patron', and someone senior is 'Chef' or 'Doyen'. In formal or professional settings, use Monsieur or Madame with the surname and the job title — 'Monsieur le Directeur' is not sarcasm here. First names alone are for peers and friends.",
+          "severity": "important",
+          "do": "Call older people Tonton or Tantie — it's warm, not presumptuous",
+          "dont": "Don't use an older person's first name on its own after one meeting"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Eating out means a maquis: plastic chairs under a mango tree, a generator, speakers at full volume, and a fish you picked yourself off the ice. Nothing starts early — a maquis fills up around nine and empties around two.",
+      "rules": [
+        {
+          "title": "Order your fish before you sit",
+          "body": "At a maquis you go to the display, choose your fish or chicken by the piece, agree the price and the sides, and then sit down and wait — often forty minutes, because it's being grilled to order. Poisson braisé comes with attiéké, the fermented cassava couscous that UNESCO listed in 2024, and alloco, fried plantain. Order rounds of large beers to share rather than individual bottles.",
+          "severity": "good-to-know",
+          "do": "Pick your fish at the grill, agree the price, then sit and be patient",
+          "dont": "Don't sit down expecting a menu and fast service at a maquis"
+        },
+        {
+          "title": "Right hand, and wash it first",
+          "body": "Foutou, attiéké and rice with sauce are eaten by hand from a shared bowl, and a basin of water or a kettle is passed round first — wash, and don't dry your hands on your clothes. Use the right hand only: the left is for the bathroom and is never used to eat, pass a dish or hand over money. Take from the section of the bowl in front of you rather than reaching across.",
+          "severity": "essential",
+          "do": "Wash your hands from the basin offered and eat with your right hand only",
+          "dont": "Don't touch shared food or hand over money with your left hand"
+        },
+        {
+          "title": "Beer in the south, discretion in the north",
+          "body": "Alcohol is legal and thoroughly social across the Christian and coastal south — Flag, Bock and Ivoire beers, plus bangui palm wine tapped that morning. In the Muslim north around Korhogo and Odienné, drinking is much more discreet and offering a beer to someone who hasn't asked is awkward. Be wary of koutoukou, the distilled palm spirit; the quality is entirely unregulated.",
+          "severity": "important",
+          "do": "Share big bottles of beer in the south; let northerners raise it first",
+          "dont": "Don't offer alcohol to someone in the north, or drink unlabelled koutoukou"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Ivorian hospitality is emphatic and slightly competitive. You will be given the best chair, the biggest piece of fish and the last cold drink, and arguing about it gets you nowhere.",
+      "rules": [
+        {
+          "title": "Kola nuts for an elder, drinks for the house",
+          "body": "Never arrive empty-handed. A crate of soft drinks or beers, a bag of fruit or something from your own country all work. If you are being formally received by a village elder or a chief, kola nuts are the traditional offering across much of the country and carry real weight — buy them at any market and present them with both hands. Sweets for the children never miss.",
+          "severity": "important",
+          "do": "Present kola nuts with both hands when meeting a chief or an elder",
+          "dont": "Don't arrive at an Ivorian home with nothing in your hands"
+        },
+        {
+          "title": "Take the water they offer you",
+          "body": "A glass or sachet of water arrives before anything else in an Ivorian home — it is the first act of welcome, and waving it away is a small but real slight. Accept it, hold it, sip it. The same goes for food: you eat what is put in front of you, and 'I've already eaten' is heard as an excuse rather than a fact. Compliment the sauce specifically, not the meal generally.",
+          "severity": "important",
+          "do": "Accept the welcome water and at least taste whatever you're served",
+          "dont": "Don't refuse the first drink or claim you've already eaten"
+        },
+        {
+          "title": "Handle requests through your host",
+          "body": "As a visibly foreign guest you will be asked for help — school fees, phone credit, a contribution, a 'cadeau'. It is not a scam and it is not an insult; it reflects a real expectation that people who have more share it. Route anything you want to give through your host or the head of the household rather than handing money to individuals, and say a warm, joking no when the answer is no.",
+          "severity": "good-to-know",
+          "do": "Give through your host or the head of the household, not person by person",
+          "dont": "Don't get flustered or offended when you're asked to contribute"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Ivorians are warm, funny and expert at avoiding a flat refusal. The word 'non' exists; it is very rarely the one you will hear.",
+      "rules": [
+        {
+          "title": "'On va voir' usually means no",
+          "body": "Direct refusal is unkind here, so it arrives dressed up: 'on va voir' (we'll see), 'demain', 'y a pas drap' (no drama), 'je vais voir ce que je peux faire'. Listen for the absence of a time, a name or a next step — that absence is the answer. Push once, politely and cheerfully, and if nothing concrete appears, make another plan without making anyone lose face.",
+          "severity": "important",
+          "do": "Judge answers by whether a time and a name attach to them",
+          "dont": "Don't force a yes-or-no or embarrass someone into refusing you outright"
+        },
+        {
+          "title": "Politics: listen, never take a side",
+          "body": "The 2002 rebellion, the 2010-11 post-election crisis and the idea of 'ivoirité' — who is authentically Ivorian — cost thousands of lives and remain unresolved. Roughly a quarter of people here have family roots in Burkina Faso, Mali or Guinea, and questions of nationality are political rather than academic. People may be very frank with you; be interested, ask about their own life, and never adjudicate.",
+          "severity": "essential",
+          "do": "Ask about people's own lives and let them steer the politics",
+          "dont": "Don't offer verdicts on Gbagbo, Ouattara, ivoirité or who is 'really' Ivorian"
+        },
+        {
+          "title": "French, Nouchi, and Dioula in the market",
+          "body": "French is the official language and English is barely spoken outside international hotels, so bring whatever French you have — badly spoken French beats confident English every time. Abidjan runs on Nouchi, a street slang mixing French with local languages, and 'enjaillé' (delighted) or 'gaou' (a naive newcomer) will get a laugh. In markets and across the north, a few words of Dioula opens doors instantly.",
+          "severity": "important",
+          "do": "Use your French however rusty, and learn a greeting in Dioula",
+          "dont": "Don't assume anyone will switch to English to help you"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Ivorians dress with serious intent. Ironed clothes, real shoes and a well-chosen pagne are how you show respect for the occasion and the person in front of you, and how you get taken seriously.",
+      "rules": [
+        {
+          "title": "Scruffy costs you standing",
+          "body": "Turning up crumpled reads as low status rather than laid-back, and it changes how you are treated at a ministry, a bank or a hotel desk. Ivorians press their clothes even in the heat, keep shoes clean and dress up for anything social. A pagne or wax-print shirt bought locally is warmly received rather than seen as costume, especially at a wedding or a formal invitation.",
+          "severity": "important",
+          "do": "Pack one ironed smart outfit and keep your shoes clean",
+          "dont": "Don't wear crumpled travel clothes or flip-flops to an office or a dinner"
+        },
+        {
+          "title": "Beachwear ends where the sand ends",
+          "body": "Assinie, Grand-Bassam and the surf beaches are relaxed and swimwear is normal on them, but the moment you leave the sand you cover up. Adult men in shorts read as tourists everywhere except the coast and the sports ground. Away from the beach resorts, and particularly in the north, women should keep shoulders and knees covered; a light wrap in your bag handles it.",
+          "severity": "important",
+          "do": "Throw a shirt and long shorts or trousers on before leaving the beach",
+          "dont": "Don't walk through a town in swimwear or with no shirt on"
+        },
+        {
+          "title": "Church, mosque and the Basilica",
+          "body": "Sunday church in the south is a dressing-up event — suits, extraordinary hats, whole families in matching wax print — and visitors are welcome if they dress the part. Around mosques in the north, women cover arms and hair and everyone removes their shoes. The Basilica of Our Lady of Peace at Yamoussoukro enforces a dress code: shoulders and knees covered, no beachwear, whatever the temperature.",
+          "severity": "important",
+          "do": "Cover shoulders and knees for the Basilica, any church or any mosque",
+          "dont": "Don't turn up to Sunday service or the Basilica in shorts and sandals"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Abidjan is the commercial capital of francophone West Africa and its business culture is formal, French-speaking and hierarchical — with a social clock that runs on entirely different rules.",
+      "rules": [
+        {
+          "title": "Ivorian time is social, not professional",
+          "body": "A party at eight begins at ten and a wedding starts when it starts; nobody is being rude. Corporate Abidjan is different — arrive on time for a meeting at a bank, a ministry or a multinational, and expect that your counterpart may still be twenty minutes late. Confirm the day before and again on the morning, and build slack into any chain of appointments across the city's traffic.",
+          "severity": "important",
+          "do": "Be punctual yourself and reconfirm every meeting the morning it happens",
+          "dont": "Don't arrive on the dot for a social invitation — you'll be alone"
+        },
+        {
+          "title": "Greet the room, senior person first",
+          "body": "Every meeting opens with a full round of handshakes and enquiries about family and health, and it takes ten minutes you should not try to reclaim. Greet and address the most senior person first, hand over business cards with the right hand, and never contradict someone in front of their subordinates. Decisions travel upward, so the person across the table often cannot say yes today.",
+          "severity": "important",
+          "do": "Shake every hand in the room, starting with the most senior person",
+          "dont": "Don't push for a decision from someone who isn't authorised to give one"
+        },
+        {
+          "title": "Formal French on paper, WhatsApp for the rest",
+          "body": "Written correspondence is expected to be properly formal — full titles, complete sentences, the elaborate French sign-offs — and a casual email reads as disrespect. Everything faster than that happens on WhatsApp, including with senior people, often as voice notes. Offices generally run roughly 8am to noon and 2.30pm to 5.30pm, with a long real lunch and a quiet Saturday morning.",
+          "severity": "good-to-know",
+          "do": "Write formal French letters and do the day-to-day on WhatsApp",
+          "dont": "Don't send a one-line email to a senior contact and expect a reply"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Abidjan is a genuine city of five million with the traffic to match, and its transport hierarchy — orange taxi, woro-woro, gbaka — tells you exactly what you're paying for.",
+      "rules": [
+        {
+          "title": "Agree the fare before the door shuts",
+          "body": "Abidjan's orange taxis are metered in theory and the meter is broken in practice, so you name the fare before you get in and settle it firmly but cheerfully. Woro-woro are shared taxis running fixed routes within a commune, colour-coded by district and much cheaper; gbaka are the battered minibuses, cheapest and most chaotic. Carry small notes — nobody in a taxi has change for a 10,000 CFA bill.",
+          "severity": "important",
+          "do": "Fix the price out loud before you get into any taxi",
+          "dont": "Don't hand a driver a 10,000 note and expect him to have change"
+        },
+        {
+          "title": "Mobile money, not cards",
+          "body": "The CFA franc is pegged to the euro at a fixed 655.957, so the exchange rate never surprises you. Cards work in Abidjan hotels, big supermarkets and little else; outside the capital, assume cash. What the country actually runs on is mobile money — Orange Money, Wave, MTN and Moov — used for taxis, rent, market stalls and salaries alike. Break big notes whenever you get the chance.",
+          "severity": "essential",
+          "do": "Carry cash in small notes and set up mobile money if you're staying a while",
+          "dont": "Don't rely on your card outside Abidjan's hotels and supermarkets"
+        },
+        {
+          "title": "Carry ID for the checkpoints",
+          "body": "Police and gendarme checkpoints are routine on intercity roads and at night in Abidjan, and you are expected to produce identification. Carry a certified copy of your passport and visa page and keep the original in the hotel safe. Stay polite and unhurried; requests for a 'petit quelque chose' happen, and staying friendly and slightly vague usually resolves them faster than confrontation.",
+          "severity": "important",
+          "do": "Keep a certified copy of your passport on you and the original locked up",
+          "dont": "Don't argue at a checkpoint or photograph the officers stopping you"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Roughly two-fifths of Ivorians are Muslim and two-fifths Christian, with traditional practice threaded through both — the same family may go to Mass, keep Ramadan and consult a féticheur without anyone finding that contradictory.",
+      "rules": [
+        {
+          "title": "Ask before you point a camera at anyone",
+          "body": "Photographing soldiers, police, checkpoints, government buildings, the presidential palace, bridges, ports and airports is prohibited and taken seriously — cameras get confiscated. With people, always ask first, and expect to be asked for a small payment in markets; agree it before you shoot rather than after. Drones require prior authorisation and will otherwise be seized at customs.",
+          "severity": "essential",
+          "do": "Ask permission for every portrait and negotiate any fee beforehand",
+          "dont": "Don't photograph police, bridges, the palace or fly a drone without a permit"
+        },
+        {
+          "title": "Masks are sacred, not souvenirs",
+          "body": "The masks of the Dan and Wè around Man, the Senufo carvings of the north and the whirling Zaouli dance of the Guro are religious objects tied to initiation societies, not folklore. Some may not be seen or photographed by women or by the uninitiated at all. Never touch a mask in use, never photograph a masquerade without explicit permission, and never walk into a sacred grove, marked or not.",
+          "severity": "essential",
+          "do": "Ask your host or guide before photographing any masked performance",
+          "dont": "Don't touch a ceremonial mask or enter a sacred forest to look around"
+        },
+        {
+          "title": "Two faiths, one calendar, no jokes",
+          "body": "The south is largely Christian and Sunday genuinely stops; the north is largely Muslim and Friday midday prayer clears the streets, with Ramadan observed strictly. Traditional belief runs alongside both and is not superstition to be laughed at — comments about 'witch doctors' land very badly. Grand-Bassam's colonial quarter and the Yamoussoukro Basilica are showpieces; the sacred groves are not on the tour.",
+          "severity": "important",
+          "do": "Take both Sunday and Friday seriously depending on where you are",
+          "dont": "Don't joke about fetishes, gris-gris or traditional healers"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk up to a mango seller at a market in Treichville. What comes out of your mouth first?",
+      "options": [
+        "C'est combien ? — get straight to the price",
+        "Bonjour — and wait for the reply before anything else",
+        "A friendly wave and a point at the fruit",
+        "Excusez-moi, parlez-vous anglais ?"
+      ],
+      "answer": 1,
+      "explain": "The greeting is not a preamble in Côte d'Ivoire, it's the transaction. Opening with a price question marks you as rude and usually costs you a better one.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You're eating foutou from a shared bowl at a family lunch. What's the rule?",
+      "options": [
+        "Use whichever hand is free and reach for the best pieces",
+        "Wait for a spoon to be brought before you start",
+        "Wash first, use your right hand, take from your side of the bowl",
+        "Serve yourself onto a side plate before eating"
+      ],
+      "answer": 2,
+      "explain": "A basin of water is passed round first, the left hand is never used for food, and you eat from the part of the bowl nearest you rather than raking across it.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You've arrived at a maquis in Yopougon and sat down. What happens next?",
+      "options": [
+        "Get up, choose your fish at the grill, and agree a price",
+        "A waiter brings a menu and takes your order",
+        "You pay at the counter and collect a numbered ticket",
+        "The kitchen sends out whatever was cooked that evening"
+      ],
+      "answer": 0,
+      "explain": "A maquis works from the display: you pick your fish or chicken by the piece, agree the price and the sides, then wait while it's grilled to order.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You're being formally received by a village chief near Man. What do you bring?",
+      "options": [
+        "A bottle of imported whisky",
+        "Cash in an envelope for the community",
+        "Nothing — a gift would imply obligation",
+        "Kola nuts, presented with both hands"
+      ],
+      "answer": 3,
+      "explain": "Kola nuts are the traditional respect offering across much of Côte d'Ivoire, bought at any market and handed over with both hands. Sweets for the children never hurt either.",
+      "difficulty": 3,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You ask a contact to introduce you to a supplier and he says 'On va voir, y a pas drap'. What have you been told?",
+      "options": [
+        "It's arranged; expect a call today",
+        "He needs a payment before he can help",
+        "Probably no — there's no time, name or next step attached",
+        "He wants you to ask him again in writing"
+      ],
+      "answer": 2,
+      "explain": "Flat refusals are unkind here, so no arrives softly. Judge an answer by whether a date, a name or a next step comes with it — if none does, make another plan.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You're visiting the Basilica of Our Lady of Peace in Yamoussoukro on a 34-degree afternoon. What do you wear?",
+      "options": [
+        "Shorts and a t-shirt — it's a tourist site",
+        "Shoulders and knees covered; the dress code is enforced",
+        "Anything, but you must remove your shoes at the door",
+        "A head covering for women, otherwise no restrictions"
+      ],
+      "answer": 1,
+      "explain": "It's an active basilica with an enforced dress code, not a monument. Shoulders and knees covered, no beachwear, however hot the day is.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You've been invited to an Ivorian friend's birthday party at 8pm. When do you turn up?",
+      "options": [
+        "Ten minutes early, to be safe",
+        "Right on 8pm as invited",
+        "Around 9.30 or 10 — social time runs late",
+        "Whenever, but text an apology for being late"
+      ],
+      "answer": 2,
+      "explain": "L'heure ivoirienne applies to social events and nobody thinks it rude. Business is the opposite — be punctual for a meeting, and expect your counterpart may not be.",
+      "difficulty": 1,
+      "category": "businessWork"
+    },
+    {
+      "q": "You flag an orange taxi in Abidjan and the driver waves at the meter. What should you do?",
+      "options": [
+        "Agree a fixed fare out loud before you get in",
+        "Let the meter run and pay whatever it shows",
+        "Insist on the meter and refuse the ride otherwise",
+        "Pay by mobile money at the end to avoid haggling"
+      ],
+      "answer": 0,
+      "explain": "Abidjan taxis are metered in theory and rarely in practice. Naming and agreeing the fare before the door shuts saves the argument at the other end.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "How does most of the country actually pay for things day to day?",
+      "options": [
+        "Contactless bank cards, accepted almost everywhere",
+        "Cash and mobile money — Orange Money, Wave, MTN",
+        "Euros, since the CFA franc is pegged to them",
+        "Bank transfers arranged through a local branch"
+      ],
+      "answer": 1,
+      "explain": "Cards work in Abidjan hotels and big supermarkets and little else. Mobile money is the real payment rail, used for taxis, rent, market stalls and wages.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "A masked Zaouli dancer performs at a village celebration and you reach for your phone. What's the right move?",
+      "options": [
+        "Film freely — it's a public performance",
+        "Photograph the dancer but not the crowd",
+        "Ask your host or guide for permission first",
+        "Offer money to the dancer and then film"
+      ],
+      "answer": 2,
+      "explain": "Masks belong to initiation societies and are religious objects, not entertainment. Some may not be photographed at all, and permission comes from the community, not the performer.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Bonjour",
+      "roman": "Bonjour",
+      "english": "Hello / Good morning",
+      "context": "Non-negotiable before any question, purchase or request"
+    },
+    {
+      "native": "On dit quoi ?",
+      "roman": "On dit quoi ?",
+      "english": "What's up?",
+      "context": "The real Ivorian hello; answer 'On est là'"
+    },
+    {
+      "native": "Merci beaucoup",
+      "roman": "Merci beaucoup",
+      "english": "Thank you very much",
+      "context": "Universal thanks; add 'hein' for warmth, Ivorian-style"
+    },
+    {
+      "native": "S'il vous plaît",
+      "roman": "S'il vous plaît",
+      "english": "Please",
+      "context": "Attach it to every request, however small"
+    },
+    {
+      "native": "Pardon",
+      "roman": "Pardon",
+      "english": "Sorry / Excuse me",
+      "context": "Apology, and how you squeeze through a crowded market"
+    },
+    {
+      "native": "Au revoir",
+      "roman": "Au revoir",
+      "english": "Goodbye",
+      "context": "Standard farewell; friends say 'On se voit'"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Say bonjour to every single person before you ask anything",
+    "Right hand only for eating, greeting and handing things over",
+    "Agree the taxi fare out loud before you get in",
+    "Carry a certified passport copy for police checkpoints",
+    "Yellow fever certificate is required and malaria is year-round",
+    "Mobile money beats cards everywhere outside Abidjan"
+  ],
+  "taboos": [
+    {
+      "title": "Using your left hand",
+      "why": "The left hand is reserved for the bathroom, so eating, greeting, pointing or handing over money with it is genuinely unpleasant for the person on the other end. Even left-handers switch in public."
+    },
+    {
+      "title": "Photographing soldiers or the palace",
+      "why": "Military and police personnel, government buildings, the presidential palace, bridges and airports are all off limits, and cameras and phones are confiscated. Drones need a permit you won't get on arrival."
+    },
+    {
+      "title": "Taking sides on ivoirité",
+      "why": "The question of who counts as authentically Ivorian drove the 2002 rebellion and the 2010-11 crisis, and roughly a quarter of the population has roots elsewhere in the region. A foreigner's verdict helps nobody."
+    },
+    {
+      "title": "Public affection between same-sex partners",
+      "why": "Same-sex acts are not criminalised in Côte d'Ivoire, but there are no legal protections and documented mob attacks on LGBTQ+ people. Discretion outside private spaces is a safety matter, not a courtesy."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "The snapped handshake",
+      "meaning": "Shake, then slide your middle finger against theirs and snap as you release. Friendship between equals; not for elders, chiefs or officials.",
+      "warning": false
+    },
+    {
+      "gesture": "Offering anything with the left hand",
+      "meaning": "Money, food, a document or a handshake given with the left hand is an insult. If your right is full, apologise as you use the left or touch your right forearm with it.",
+      "warning": true
+    },
+    {
+      "gesture": "Beckoning with an upturned index finger",
+      "meaning": "That's how you call an animal or scold a child. Beckon instead with your palm facing down and all four fingers scooping toward you.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Côte d'Ivoire grows around forty percent of the world's cocoa, and most Ivorian farmers have never tasted a bar of chocolate.",
+    "The Basilica of Our Lady of Peace at Yamoussoukro is the largest church in the world by floor area — larger than St Peter's — and it stands in a town of a couple of hundred thousand people.",
+    "The government has asked since the 1980s that the country's name never be translated, so it is officially Côte d'Ivoire in every language on earth.",
+    "Attiéké, the tangy fermented cassava couscous served with almost everything, was added to UNESCO's intangible cultural heritage list in 2024 — and it is made almost entirely by women."
+  ],
+  "tipping": {
+    "summary": "Not expected but genuinely appreciated — small notes, in cash, handed over directly",
+    "restaurant": "5-10% in Abidjan restaurants; round up at a maquis",
+    "taxi": "Agree the fare first, then round up to the note",
+    "hotel": "500-1,000 CFA a bag; more for a driver or guide",
+    "cafeBar": "Leave the coins; 200-500 CFA for a car watchman"
+  },
+  "bestPhrase": "On est ensemble (We're together) — the Ivorian sign-off meaning we're good, I've got you, see you soon"
+}

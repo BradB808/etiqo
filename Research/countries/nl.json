@@ -1,0 +1,688 @@
+{
+  "id": "nl",
+  "tagline": "Say what you mean, and book it three weeks ahead",
+  "overview": "The Netherlands runs on directness, equality and the diary. Dutch people say the thing out loud — not to wound you but because hinting is considered a waste of everyone's time — and they distrust anyone who acts more important than the room. Underneath the bluntness sits gezelligheid, a warm, low-key conviviality that is the real point of Dutch social life, and above it sits the old proverb doe maar gewoon: just act normal, that's odd enough already.",
+  "cultureProfile": {
+    "formality": 2,
+    "punctuality": 5,
+    "directness": 5,
+    "personalSpace": 4,
+    "hierarchy": 1,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "Hoi",
+    "roman": "Hoi",
+    "english": "Hi",
+    "note": "A firm handshake with eye contact and your own first name is the default; friends and family get three alternating cheek kisses, starting on the right."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Dutch greetings are brisk, egalitarian and name-based — you introduce yourself with your first name and shake hands with everyone present, including the children. Titles are for envelopes, not conversation.",
+      "rules": [
+        {
+          "title": "Shake everyone's hand, say your own name",
+          "body": "Walking into a Dutch room means going round it: handshake, eye contact, and your first name said clearly as you shake. Greeting the group with a collective wave and skipping individuals reads as slightly aloof.",
+          "severity": "important",
+          "do": "Say your first name out loud as you shake each person's hand",
+          "dont": "Don't wave at a room of six people and sit down"
+        },
+        {
+          "title": "Three kisses, right cheek first",
+          "body": "Close friends and family exchange three alternating cheek kisses — right, left, right — not two. It is for people you know; a first introduction, and almost anything work-related, stays a handshake.",
+          "severity": "good-to-know",
+          "do": "Start on your right and expect a third when it's friends or family",
+          "dont": "Don't stop at two and leave someone leaning into empty air"
+        },
+        {
+          "title": "First names, all the way up",
+          "body": "You call your boss, your professor and your landlord by their first name. \"U\" (formal you) still exists for the elderly, officials and strangers over about sixty, but \"je\" is the norm and insisting on formality can look like you're putting on airs.",
+          "severity": "important",
+          "do": "Use first names at work from day one, and 'u' with older strangers",
+          "dont": "Don't address a Dutch colleague as Mr or Mrs Surname"
+        },
+        {
+          "title": "It's the Netherlands, not Holland",
+          "body": "Holland is two of the twelve provinces — North and South Holland — and calling the whole country by their name grates on Frisians, Limburgers and Brabanders. The government itself dropped 'Holland' as official branding in 2020.",
+          "severity": "good-to-know",
+          "do": "Say the Netherlands, and Dutch for the language and people",
+          "dont": "Don't tell someone from Groningen you love their little Holland"
+        },
+        {
+          "title": "Congratulate the whole birthday circle",
+          "body": "At a Dutch birthday you congratulate not only the birthday person but every relative in the room — \"gefeliciteerd met je moeder\" (congratulations on your mother). Chairs really are arranged in a circle, and you really do work your way round it.",
+          "severity": "good-to-know",
+          "do": "Say 'gefeliciteerd' to each family member as you're introduced",
+          "dont": "Don't congratulate only the birthday person and then hide in the kitchen"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "The Dutch eat early, cheaply at lunch and sociably at borrel. Meals are less about the food than about the sitting-around part, and the bill is split to the cent without anyone finding that awkward.",
+      "rules": [
+        {
+          "title": "Dinner is at six, and it's early",
+          "body": "Dutch households eat around 18:00, and restaurant kitchens outside the big-city centres often stop taking orders by 21:00. Turning up at a neighbourhood restaurant at 21:30 hoping for a meal is the single most common visitor miscalculation.",
+          "severity": "important",
+          "do": "Book dinner between 18:00 and 20:00, especially outside Amsterdam",
+          "dont": "Don't plan a 22:00 dinner in Utrecht or a small town"
+        },
+        {
+          "title": "Lunch is a cold sandwich, standing up",
+          "body": "The Dutch working lunch is a boterham — bread, cheese or ham, maybe a glass of milk — eaten in about fifteen minutes. A long, hot, wine-accompanied lunch is a foreign import that will make a Dutch colleague visibly restless.",
+          "severity": "good-to-know",
+          "do": "Grab a broodje and keep lunch under half an hour on a workday",
+          "dont": "Don't propose a two-hour lunch to seal a deal"
+        },
+        {
+          "title": "Split it exactly, with a Tikkie",
+          "body": "Going Dutch is not a stereotype, it's the default — everyone pays their own share, calculated properly, and the person who fronted it sends a Tikkie payment link afterwards. Grandly paying for the whole table can read as showing off rather than generous.",
+          "severity": "important",
+          "do": "Offer to split evenly, or pay and send Tikkies without embarrassment",
+          "dont": "Don't insist on covering everyone unless it's genuinely your event"
+        },
+        {
+          "title": "One biscuit with the coffee",
+          "body": "Coffee comes with exactly one biscuit from the tin, the tin then closes, and that is the whole ritual — taking a second unprompted is a running national joke about Dutch thrift, and also basically true. Coffee is offered constantly; accept it.",
+          "severity": "good-to-know",
+          "do": "Take the one koekje you're offered and enjoy the coffee",
+          "dont": "Don't help yourself to a handful from the biscuit tin"
+        },
+        {
+          "title": "Borrel is the real social event",
+          "body": "The Friday-evening borrel — beers, bitterballen, no agenda — is where Dutch colleagues actually bond, and skipping it repeatedly costs you more socially than missing a meeting. Bitterballen are volcanically hot inside; mustard, and patience.",
+          "severity": "important",
+          "do": "Stay for the Friday borrel and buy your round",
+          "dont": "Don't bite straight into a bitterbal — the ragout inside is scalding"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Dutch hospitality is warm but rule-bound: visits are scheduled, gifts are modest, and 'staying for dinner' is a genuine invitation rather than an assumption. Turning up unannounced is the fastest way to be politely, firmly, redirected.",
+      "rules": [
+        {
+          "title": "Never drop by unannounced",
+          "body": "Dutch social life runs on the agenda — even close friends text or call before coming over, and coffee gets scheduled a fortnight ahead. An unplanned doorbell is not a nice surprise; it is an intrusion into a booked evening.",
+          "severity": "essential",
+          "do": "Message ahead and agree a time, even for a ten-minute visit",
+          "dont": "Don't ring a Dutch friend's bell 'because you were nearby'"
+        },
+        {
+          "title": "Bring flowers or wine, not extravagance",
+          "body": "Flowers from a market stall — the Netherlands is the world's flower shop — or a decent bottle of wine is exactly right for dinner. Expensive gifts create discomfort rather than delight, because they imply an obligation to reciprocate.",
+          "severity": "important",
+          "do": "Grab a bunch of tulips or a €12 bottle on the way",
+          "dont": "Don't arrive with a lavish gift that outclasses the occasion"
+        },
+        {
+          "title": "Shoes usually stay on, but look",
+          "body": "Unlike Scandinavia, most Dutch homes let you keep your shoes on, though households with small children or pale floors will ask. Glance at the hallway and at your host's feet — the answer is always visible within three seconds.",
+          "severity": "good-to-know",
+          "do": "Check the hall for a shoe pile and ask if it's ambiguous",
+          "dont": "Don't stand in the doorway making a production of the decision"
+        },
+        {
+          "title": "Bring your own cake to your birthday",
+          "body": "In the Netherlands the birthday person supplies the treat — you bring cake or taart to your own office, class or club on your birthday, rather than being treated. Forgetting is remembered.",
+          "severity": "good-to-know",
+          "do": "Bring cake to the office on your own birthday",
+          "dont": "Don't wait for colleagues to organise something for you"
+        },
+        {
+          "title": "The dinner invitation is literal",
+          "body": "If you are invited for coffee at 15:00, you will be having coffee, and around 17:30 people will start looking at the clock — the Dutch don't fold a guest into dinner unless dinner was the invitation. It isn't coldness, it's the same planning instinct applied to food.",
+          "severity": "important",
+          "do": "Ask what the invitation covers, and leave when the visit winds down",
+          "dont": "Don't linger past 17:30 hoping to be fed"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Dutch directness is the country's most misread trait. Criticism is delivered flat and fast because the Dutch consider vagueness dishonest — and they expect you to push back just as plainly, not to be wounded.",
+      "rules": [
+        {
+          "title": "Take the blunt feedback at face value",
+          "body": "\"That won't work\" or \"I don't agree\" is analysis, not attack, and it's usually followed by the reason. The Dutch save the emotional register for people they dislike; a straight critique of your idea generally means they take your idea seriously.",
+          "severity": "essential",
+          "do": "Answer the argument, and disagree back just as plainly",
+          "dont": "Don't read Dutch criticism as personal hostility and go quiet"
+        },
+        {
+          "title": "Say no when you mean no",
+          "body": "A soft British 'maybe' or an American 'we should do that sometime' will be diarised as a commitment. If you don't want to, say so — the Dutch prefer a clean no now to a vague yes that evaporates later.",
+          "severity": "important",
+          "do": "Give a direct no with a one-line reason",
+          "dont": "Don't say 'let's see' when you already know the answer is no"
+        },
+        {
+          "title": "Don't oversell yourself",
+          "body": "\"Doe maar gewoon, dan doe je al gek genoeg\" — act normal, that's crazy enough. Big claims about your salary, title or achievements land badly; understatement and self-deprecation are the accepted way of being impressive here.",
+          "severity": "important",
+          "do": "Understate your credentials and let the work speak",
+          "dont": "Don't lead with your job title or how much your house cost"
+        },
+        {
+          "title": "Yes, they speak English — ask anyway",
+          "body": "English is spoken almost universally, and Dutch people will switch the moment they detect an accent. Opening with 'Spreekt u Engels?' or a stumbled 'goedemorgen' is still noticed and appreciated, particularly outside the Randstad.",
+          "severity": "good-to-know",
+          "do": "Open in Dutch, then switch to English when they inevitably do",
+          "dont": "Don't assume English is owed to you and skip the greeting entirely"
+        },
+        {
+          "title": "Watch the volume, keep the curtains open",
+          "body": "Public volume is moderate — loud groups on a train or a terrace get flat, unamused stares rather than complaints. And the famously curtain-free Dutch front windows are a real thing: looking in as you pass is fine, staring is not.",
+          "severity": "good-to-know",
+          "do": "Match the ambient volume on trains, terraces and in shops",
+          "dont": "Don't hold a loud phone call in a train's silence carriage"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Dutch dress is practical, understated and weather-led — this is a country where the CEO cycles to work in a raincoat. Flashiness reads as insecurity rather than success.",
+      "rules": [
+        {
+          "title": "Dress for the bike and the rain",
+          "body": "Everything you wear has to survive a horizontal shower and a twenty-minute ride. Locals wear layers, waterproofs and flat shoes, and carry the smart shoes in a pannier — nobody is impressed by the person who took an Uber to stay dry.",
+          "severity": "important",
+          "do": "Pack a proper rain jacket and shoes you can pedal in",
+          "dont": "Don't rely on an umbrella — the wind will destroy it by day two"
+        },
+        {
+          "title": "Business smart-casual, rarely a tie",
+          "body": "Outside law, banking and government, Dutch offices run on smart trousers and a good shirt or knitwear; ties are increasingly ceremonial. Overdressing for a startup meeting in Amsterdam Noord is a more common mistake than underdressing.",
+          "severity": "important",
+          "do": "Ask what the office wears, then aim one notch below your instinct",
+          "dont": "Don't wear a three-piece suit to a Dutch tech meeting"
+        },
+        {
+          "title": "Wear orange on King's Day",
+          "body": "On 27 April the entire country dresses in orange for Koningsdag, and the vrijmarkt street market takes over every town. Wearing normal clothes is permitted but you will feel like the only person who didn't get the memo.",
+          "severity": "good-to-know",
+          "do": "Buy something absurdly orange the day before Koningsdag",
+          "dont": "Don't try to drive or park anywhere in a city on 27 April"
+        },
+        {
+          "title": "Churches are quiet, not strict",
+          "body": "The Netherlands is heavily secular, and historic churches like the Oude Kerk operate as much as museums and venues as places of worship — no dress code beyond common sense. Working churches in the Bible Belt villages of Zeeland and Veluwe are more conservative on Sundays.",
+          "severity": "good-to-know",
+          "do": "Cover up and stay quiet in a rural Sunday service",
+          "dont": "Don't wander through a service in a city church taking photos"
+        },
+        {
+          "title": "Naked saunas are the norm",
+          "body": "Dutch spa and sauna culture is textile-free and usually mixed-gender, and wearing swimwear in the sauna cabin is the thing that stands out. Bring a towel to sit on — that part is compulsory and hygienic, not optional.",
+          "severity": "good-to-know",
+          "do": "Bring a large towel to sit on and check for 'badkledingdag'",
+          "dont": "Don't wear swimwear into a Dutch sauna cabin"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Dutch business is flat, consensual and diarised. The 'polder model' means decisions are ground out by discussion until everyone can live with the answer — slower to decide, then very fast to execute.",
+      "rules": [
+        {
+          "title": "On time means five minutes early",
+          "body": "A 10:00 meeting starts at 10:00, with the coffee already poured. Arriving at 10:05 requires an apology; arriving at 10:15 without messaging ahead does real damage to how reliable people think you are.",
+          "severity": "essential",
+          "do": "Message immediately if you'll be even ten minutes late",
+          "dont": "Don't stroll in late and expect a friendly wave-through"
+        },
+        {
+          "title": "The junior person will disagree with you",
+          "body": "Dutch hierarchy is genuinely flat: interns contradict directors, and a manager who pulls rank instead of arguing the case loses authority. Decisions need buy-in from the room, not just from the person paying.",
+          "severity": "important",
+          "do": "Invite objections openly and answer the most junior one seriously",
+          "dont": "Don't try to win a point by citing your seniority"
+        },
+        {
+          "title": "Everything goes in the agenda",
+          "body": "Dutch professionals live by their calendar, and 'can we grab a coffee this week?' is often answered with a slot three weeks out. That is not a brush-off — it is the highest form of Dutch commitment.",
+          "severity": "important",
+          "do": "Send a calendar invite with a clear agenda and an end time",
+          "dont": "Don't drop by a colleague's desk expecting an unplanned hour"
+        },
+        {
+          "title": "Meetings end, then the work starts",
+          "body": "Consensus-building means long discussion, but once the polder produces an answer, it is treated as settled and reopening it is poor form. Write the decision down and circulate it — Dutch teams follow the note, not the vibe.",
+          "severity": "important",
+          "do": "Summarise agreed actions in writing straight after the meeting",
+          "dont": "Don't reopen a settled decision in the next meeting"
+        },
+        {
+          "title": "Wednesdays are papadag country",
+          "body": "Part-time and compressed weeks are normal at every level — 'papadag' (daddy day) means many parents, of all genders, don't work Wednesdays or Fridays. Emailing at 20:00 and expecting a reply marks you as someone with no boundaries.",
+          "severity": "good-to-know",
+          "do": "Check who works which days before scheduling anything",
+          "dont": "Don't chase a colleague on their non-working day"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Public life in the Netherlands is bicycle-shaped. Getting the bike-lane rules right is the difference between being a visitor and being an obstacle — and Dutch cyclists have no patience for obstacles.",
+      "rules": [
+        {
+          "title": "Get out of the bike lane",
+          "body": "The red or reddish-brown asphalt strip is a road, not a wide pavement, and cyclists travel fast and will not swerve. Standing on it to check a map or take a photo is the number-one tourist sin in Amsterdam, and the bell you hear means move now.",
+          "severity": "essential",
+          "do": "Look left and right for bikes before stepping off any kerb",
+          "dont": "Don't stop, stand or photograph in the red bike lane"
+        },
+        {
+          "title": "Cycle like a local or don't cycle",
+          "body": "Lights front and rear are legally required after dark, holding a phone while cycling is illegal, and you signal turns with your arm. Ride on the right, overtake on the left, and never cycle two-abreast across a busy lane.",
+          "severity": "important",
+          "do": "Check your rental has working lights before evening",
+          "dont": "Don't hold your phone while riding — it's a fine of over €150"
+        },
+        {
+          "title": "Check in AND check out",
+          "body": "Trains, trams, metros and buses all use the OV-chipkaart system or contactless bank card, and you must tap both on entry and on exit — forgetting to check out charges you the maximum fare. NS train stations have gates; trams have posts inside the doors.",
+          "severity": "essential",
+          "do": "Tap out every single time, including changing between operators",
+          "dont": "Don't walk off a tram without touching the reader again"
+        },
+        {
+          "title": "Cards yes, but check which card",
+          "body": "The Netherlands is nearly cashless, but many shops, markets and even some supermarkets are 'pin only' and take Dutch debit cards while refusing credit cards or American Express. Carry a little cash and a debit card with Maestro or V-Pay if you can.",
+          "severity": "important",
+          "do": "Ask 'do you take credit cards?' before you load your basket",
+          "dont": "Don't assume your Amex or a foreign credit card will work"
+        },
+        {
+          "title": "Never buy a bike on the street",
+          "body": "The €50 bike a stranger offers you near a station is stolen, and buying it is an offence — bike theft is endemic and the resale trade is exactly this. Rent from a shop, and always use two locks including one through the frame to something fixed.",
+          "severity": "important",
+          "do": "Rent from a proper shop and lock the frame to a solid object",
+          "dont": "Don't buy a cheap bike from someone on the street"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "The Netherlands is one of the world's most secular and socially liberal countries, but liberal does not mean lawless — the tolerated things are tolerated within precise limits, and stepping outside them gets expensive fast.",
+      "rules": [
+        {
+          "title": "Cannabis is tolerated, not legal",
+          "body": "Coffeeshops may sell up to 5 grams to adults over 18 under a policy of gedoogbeleid — official tolerance — but cannabis is not legal, and possession outside those limits is an offence. You must show a passport or ID card to buy.",
+          "severity": "essential",
+          "do": "Buy only in a licensed coffeeshop, with ID, and consume inside",
+          "dont": "Don't take cannabis across a border — that's straightforward trafficking"
+        },
+        {
+          "title": "No smoking weed in central Amsterdam",
+          "body": "Since 2023 smoking cannabis outdoors is banned in De Wallen, Dam Square, the Damrak and Nieuwmarkt, with an on-the-spot fine of around €100. Coffeeshop lounges and private accommodation are where it belongs — and many hotels ban it too.",
+          "severity": "essential",
+          "do": "Smoke inside the coffeeshop where you bought it",
+          "dont": "Don't light a joint walking through the Red Light District"
+        },
+        {
+          "title": "Never photograph sex workers",
+          "body": "Sex work is legal and regulated, and the women in the windows of De Wallen are at work — photographing them is prohibited, aggressively enforced by minders, and has genuinely ended with phones in the canal. The same goes for filming through windows.",
+          "severity": "essential",
+          "do": "Put the phone away entirely on the Wallen's window streets",
+          "dont": "Don't take a 'discreet' photo of a window — you will be seen"
+        },
+        {
+          "title": "Tread carefully on Zwarte Piet",
+          "body": "The Sinterklaas companion Zwarte Piet has been the country's most bitter cultural argument for a decade, splitting families along generational and regional lines. Most cities have shifted to sooty-faced Pieten; asking what someone thinks is fine, lecturing them is not.",
+          "severity": "important",
+          "do": "Ask about it with genuine curiosity if a Dutch friend raises it",
+          "dont": "Don't open with a verdict on Dutch racism at a first dinner"
+        },
+        {
+          "title": "The colonial past is live history",
+          "body": "The Dutch are actively reckoning with slavery, Suriname, the Antilles and the Indonesian independence war — King Willem-Alexander formally apologised for slavery in 2023. Treat it as a serious current conversation rather than a museum topic or a punchline.",
+          "severity": "important",
+          "do": "Visit the Rijksmuseum's slavery-history material and ask real questions",
+          "dont": "Don't joke about the VOC or wave off the topic as ancient history"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "A Dutch colleague reviews your proposal and says flatly, 'No, this doesn't work.' What's happening?",
+      "options": [
+        "They dislike you and are signalling it",
+        "They're inviting you to argue the point back",
+        "They want you to withdraw the proposal entirely",
+        "It's a formality and they'll approve it anyway"
+      ],
+      "answer": 1,
+      "explain": "Dutch directness treats vagueness as dishonest, so blunt critique is engagement rather than hostility. The expected response is to defend your reasoning just as plainly.",
+      "difficulty": 1,
+      "category": "communication"
+    },
+    {
+      "q": "You're in Amsterdam and you stop to check your phone map. Where do you stand?",
+      "options": [
+        "On the red asphalt strip — it's wide and empty",
+        "In the tram lane, briefly",
+        "Well back on the pavement, out of the red lane",
+        "On the kerb between the two"
+      ],
+      "answer": 2,
+      "explain": "The red asphalt is a bike road with fast, unswerving traffic. Standing in it is the classic visitor error and the ringing bell behind you is not a friendly hello.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "A Dutch friend invites you for coffee at 15:00 on Saturday. It's now 17:45 and nobody has mentioned dinner. What's going on?",
+      "options": [
+        "They're waiting for you to offer to cook",
+        "They forgot to shop and are embarrassed",
+        "Dinner is coming, Dutch people just eat late",
+        "The invitation was for coffee — it's time to go"
+      ],
+      "answer": 3,
+      "explain": "Dutch invitations are literal and dinner is a separate, scheduled thing. It isn't stinginess — the household has a plan for 18:00 and you weren't part of it.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Six of you have dinner in Rotterdam. How does the bill work?",
+      "options": [
+        "Split exactly, then a Tikkie link settles it",
+        "The most senior person pays for everyone",
+        "The person who suggested the restaurant pays",
+        "Whoever ordered least pays a token amount"
+      ],
+      "answer": 0,
+      "explain": "Going Dutch is genuinely the default and the Tikkie payment app makes the maths painless. Grandly covering the table can read as showing off rather than generous.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You buy cannabis in a licensed Amsterdam coffeeshop. Where can you legally smoke it?",
+      "options": [
+        "Anywhere outdoors — it's legal in the Netherlands",
+        "On Dam Square, but not inside buildings",
+        "Inside the coffeeshop or in private accommodation",
+        "Anywhere except directly outside a school"
+      ],
+      "answer": 2,
+      "explain": "Cannabis is tolerated rather than legal, and since 2023 outdoor smoking is banned in De Wallen, Dam Square, Damrak and Nieuwmarkt with a fine of about €100. Many hotels ban it too.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "You get off a tram in Utrecht and head straight for the exit. What have you forgotten?",
+      "options": [
+        "Nothing — you tapped on when you boarded",
+        "To tap out on the reader by the door",
+        "To validate a paper ticket with the driver",
+        "To show your card to the conductor"
+      ],
+      "answer": 1,
+      "explain": "Dutch public transport requires checking in and checking out on every leg. Skipping the check-out charges you the maximum fare for the line, which is a memorably bad way to learn this.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "It's your birthday and you work in a Dutch office. What's expected?",
+      "options": [
+        "Your team organises a cake for you",
+        "Nothing — Dutch offices don't mark birthdays",
+        "You take the day off as birthday leave",
+        "You bring cake in for everyone else"
+      ],
+      "answer": 3,
+      "explain": "In the Netherlands the birthday person supplies the treat — at work, at school and at the sports club. Forgetting is noticed and gently mentioned for weeks.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You're introduced to your new Dutch manager, Dr Anneke van der Berg. How do you address her?",
+      "options": [
+        "Anneke",
+        "Doctor van der Berg",
+        "Mrs van der Berg",
+        "Mevrouw Doctor"
+      ],
+      "answer": 0,
+      "explain": "Dutch workplaces are first-name from day one, all the way up. Insisting on titles reads as putting on airs rather than showing respect.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "Your 10:00 meeting in Eindhoven — you'll arrive at 10:12. What do you do?",
+      "options": [
+        "Say nothing; twelve minutes is within tolerance",
+        "Arrive and apologise warmly at the door",
+        "Message the moment you know, then apologise on arrival",
+        "Ask them to push the meeting back an hour"
+      ],
+      "answer": 2,
+      "explain": "Dutch punctuality is real and a meeting genuinely starts at the stated minute. The message ahead is what protects your reputation for reliability — the apology alone doesn't.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You're walking through De Wallen and want a photo of the atmosphere. What's the rule?",
+      "options": [
+        "Photos are fine if you don't use a flash",
+        "You may photograph windows but not faces",
+        "Photography is fine before 22:00",
+        "Never photograph the windows or the women in them"
+      ],
+      "answer": 3,
+      "explain": "Sex work is legal and regulated, and the women in the windows are simply at work. Photographing them is prohibited and enforced on the spot — phones have genuinely ended up in canals.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "At an Amsterdam startup, an intern openly contradicts the founder in a meeting. What does everyone think?",
+      "options": [
+        "The intern is being reckless with their job",
+        "This is normal — the argument gets judged on merit",
+        "The founder will address it privately afterwards",
+        "It's tolerated but quietly counts against the intern"
+      ],
+      "answer": 1,
+      "explain": "Dutch hierarchy is genuinely flat, and consensus needs the room's buy-in rather than the boss's decree. A manager who pulls rank instead of answering the argument loses standing.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "Your Dutch host offers coffee and puts out the biscuit tin. What's the move?",
+      "options": [
+        "Decline the biscuit to be polite",
+        "Take a handful for the table",
+        "Take one biscuit and let the tin close",
+        "Wait until the tin is offered a second time"
+      ],
+      "answer": 2,
+      "explain": "One koekje with the coffee is the actual ritual and the tin goes straight back in the cupboard. It's a national joke about Dutch thrift precisely because it's accurate.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "A Dutch friend takes you to a spa near Nijmegen. What do you wear into the sauna cabin?",
+      "options": [
+        "Swim shorts or a swimsuit, as at home",
+        "A robe, kept on throughout",
+        "Nothing, with a large towel to sit on",
+        "Whatever the sauna's rental kit provides"
+      ],
+      "answer": 2,
+      "explain": "Dutch sauna culture is textile-free and usually mixed-gender, and swimwear in the cabin is the thing that stands out. The towel to sit on, however, is compulsory.",
+      "difficulty": 3,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You're chatting to someone from Maastricht and refer to their country as Holland. What's the reaction?",
+      "options": [
+        "Delight — Holland is the affectionate local name",
+        "Neutral — the terms are officially interchangeable",
+        "Confusion, because Holland is a city",
+        "Mild irritation — Holland is two of twelve provinces"
+      ],
+      "answer": 3,
+      "explain": "North and South Holland are two provinces, and Limburgers, Frisians and Brabanders notice the erasure. The government itself dropped 'Holland' as official branding in 2020.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "You're pitching to a Dutch bank in Amsterdam Zuid. What do you wear?",
+      "options": [
+        "Smart trousers and a good shirt or jacket, no tie needed",
+        "A three-piece suit with a pocket square",
+        "Jeans and trainers — the Netherlands is casual",
+        "Whatever you'd wear to a Milan meeting"
+      ],
+      "answer": 0,
+      "explain": "Finance and law are the dressiest Dutch sectors, but understated smart is still the target. Visible expense reads as insecurity here rather than success.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "A Dutch friend asks whether you'd like to visit their family in Friesland next month. You don't want to. What do you say?",
+      "options": [
+        "'Maybe — let's see how things are looking'",
+        "'That sounds amazing, I'll try'",
+        "'No thanks, that's not for me — but let's do something here'",
+        "Accept, then cancel closer to the date"
+      ],
+      "answer": 2,
+      "explain": "A vague maybe will go straight into the agenda as a plan. The Dutch far prefer a clean no with a reason now to a soft yes that dissolves later.",
+      "difficulty": 3,
+      "category": "communication"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Hallo / Goedemorgen",
+      "roman": "HAH-loh / khoo-de-MOR-khen",
+      "english": "Hello / Good morning",
+      "context": "Entering a shop or café — say it, Dutch staff greet first"
+    },
+    {
+      "native": "Dank je wel",
+      "roman": "Dahnk yuh vel",
+      "english": "Thank you",
+      "context": "Everyday thanks; 'dank u wel' is the formal version"
+    },
+    {
+      "native": "Alsjeblieft",
+      "roman": "AHLS-yuh-bleeft",
+      "english": "Please / here you go",
+      "context": "Both a request and what you say handing something over"
+    },
+    {
+      "native": "Sorry / Pardon",
+      "roman": "SOR-ree / par-DON",
+      "english": "Sorry / excuse me",
+      "context": "Squeezing past on a train or apologising for a bump"
+    },
+    {
+      "native": "Doei",
+      "roman": "Dooey",
+      "english": "Bye",
+      "context": "Casual goodbye; 'tot ziens' is the polite version"
+    },
+    {
+      "native": "Spreekt u Engels?",
+      "roman": "Spraykt oo ENG-uls",
+      "english": "Do you speak English?",
+      "context": "The courteous opener before switching — they almost always do"
+    },
+    {
+      "native": "Gezellig",
+      "roman": "khuh-ZELL-ikh",
+      "english": "Cosy, convivial, good company",
+      "context": "The national compliment — use it about an evening or a bar"
+    },
+    {
+      "native": "De rekening, alsjeblieft",
+      "roman": "duh RAY-kuh-ning ahls-yuh-bleeft",
+      "english": "The bill, please",
+      "context": "Ask for it — Dutch staff won't bring it unprompted"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Stay out of the red bike lanes — they are roads, not pavements",
+    "Tap in AND tap out on every tram, bus, metro and train",
+    "Eat dinner by 20:00; kitchens close earlier than you expect",
+    "Say your first name out loud when you shake hands",
+    "Never drop in unannounced — message and agree a time",
+    "Carry a debit card; plenty of places refuse credit cards",
+    "Split the bill exactly and expect a Tikkie afterwards",
+    "It's the Netherlands — Holland is only two of twelve provinces"
+  ],
+  "taboos": [
+    {
+      "title": "Photographing sex workers in De Wallen",
+      "why": "It is prohibited, actively policed by the women and their minders, and one of the few things that reliably turns a friendly street hostile. Phones have been taken and thrown into the canal."
+    },
+    {
+      "title": "Standing in the bike lane",
+      "why": "Cyclists travel fast and expect the lane to be clear, so you become an obstacle rather than a tourist. It causes genuine crashes, which is why the reaction is so sharp."
+    },
+    {
+      "title": "Boasting about money or status",
+      "why": "Dutch egalitarianism runs deep — 'act normal, that's odd enough' is the operating instruction. Flaunting income or title makes people trust you less, not more."
+    },
+    {
+      "title": "Turning up late without a message",
+      "why": "Lateness reads as disorganisation and disrespect for someone's carefully planned day. A single unexplained fifteen minutes can genuinely reshape how reliable colleagues think you are."
+    },
+    {
+      "title": "Taking cannabis across a border",
+      "why": "Tolerance stops at the Dutch frontier and every neighbouring country treats it as trafficking. Belgian and German border police specifically watch traffic coming out of the Netherlands."
+    },
+    {
+      "title": "Lecturing the Dutch about Zwarte Piet",
+      "why": "It is the country's rawest internal argument and Dutch people are already having it, loudly, with each other. Arriving with a verdict shuts down a conversation that is genuinely worth having."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Three cheek kisses, right cheek first",
+      "meaning": "Standard greeting between friends and family — two is a half-finished greeting",
+      "warning": false
+    },
+    {
+      "gesture": "Ringing a bike bell behind you",
+      "meaning": "Move, now — it's a warning, not a greeting, and you are in the way",
+      "warning": true
+    },
+    {
+      "gesture": "Tapping the side of your forehead at a driver",
+      "meaning": "'Are you insane?' — a genuine insult and a fineable offence toward police",
+      "warning": true
+    },
+    {
+      "gesture": "Hand flapped side to side, palm down",
+      "meaning": "'So-so' or 'not great' — the standard Dutch verdict on weather, food and plans",
+      "warning": false
+    },
+    {
+      "gesture": "Raising a glass and making eye contact for 'proost'",
+      "meaning": "You look each person in the eye as you clink; skipping the eye contact is noticed",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "There are more bicycles than people in the Netherlands, and around 15,000 of them are fished out of Amsterdam's canals every year.",
+    "The Dutch are the tallest people on earth on average, which is why hotel showers and stair treads in old canal houses feel wildly mismatched.",
+    "Breakfast routinely involves hagelslag — chocolate sprinkles on buttered bread — eaten by adults, in offices, without irony.",
+    "About a quarter of the country sits below sea level, and the Dutch phrase for it is disarmingly casual: God made the world, but the Dutch made the Netherlands.",
+    "The Netherlands was the first country in the world to legalise same-sex marriage, in April 2001, in a ceremony held at Amsterdam's city hall just after midnight.",
+    "Dutch front rooms famously go curtain-free, a habit often traced to Calvinist ideas about having nothing to hide — and now mostly maintained out of sheer stubbornness."
+  ],
+  "tipping": {
+    "summary": "Service is included by law — tipping is rounding up, not a percentage obligation",
+    "restaurant": "Round up, or 5–10% for genuinely good service",
+    "taxi": "Round up to the next euro or two",
+    "hotel": "€1–2 a bag; nothing expected for housekeeping",
+    "cafeBar": "Leave the coins from your change, or nothing at all"
+  },
+  "bestPhrase": "Gezellig (khuh-ZELL-ikh) — 'cosy, convivial, in good company': the untranslatable word the whole culture is built on"
+}

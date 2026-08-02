@@ -1,0 +1,464 @@
+{
+  "id": "be",
+  "tagline": "Mind the language line, and never say French fries",
+  "overview": "Belgium is three language communities sharing one small, prosperous, extremely well-fed country: Dutch in Flanders to the north, French in Wallonia to the south, a bilingual Brussels in the middle and a small German-speaking corner in the east. Belgians are private, understated and allergic to showing off — warmth is earned slowly, compromise is the national reflex, and self-mockery is the default humour. Get the language right in each region and everything else here is easy, generous and unexpectedly delicious.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 4,
+    "directness": 3,
+    "personalSpace": 4,
+    "hierarchy": 3,
+    "expressiveness": 2
+  },
+  "greeting": {
+    "native": "Goedendag / Bonjour",
+    "roman": "KHOO-den-dakh / bon-ZHOOR",
+    "english": "Good day",
+    "note": "Dutch in Flanders, French in Wallonia, either in Brussels — and a single kiss on the cheek between friends, not two and not three."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Belgian greetings are polite, brief and slightly reserved. The complication isn't the gesture, it's picking the right language before you open your mouth.",
+      "rules": [
+        {
+          "title": "Get the language right before the greeting",
+          "body": "Flanders speaks Dutch, Wallonia speaks French, Brussels is officially bilingual and largely French-speaking, and there's a small German-speaking community around Eupen. Opening in French in Antwerp, Ghent or Bruges is the classic visitor error and lands somewhere between clumsy and pointed — this is a country whose politics have turned on language for a century. English is the neutral escape hatch and almost everyone in Flanders speaks it well.",
+          "severity": "essential",
+          "do": "Open in English or the region's own language, and ask before switching",
+          "dont": "Don't start in French anywhere in Flanders, however good your French is"
+        },
+        {
+          "title": "One kiss, not two and not three",
+          "body": "Between friends and family the greeting is a single kiss on the cheek, which catches out anyone arriving from France or the Netherlands and leaves them hovering for a second one. Three kisses appear for special occasions and with older relatives, but one is the default. For first meetings and all business, it's a handshake with everyone in the room, including the quiet person in the corner.",
+          "severity": "important",
+          "do": "Offer one kiss to friends and shake hands with everyone new individually",
+          "dont": "Don't go in for a second kiss unless the other person clearly starts it"
+        },
+        {
+          "title": "Greet the room, then say goodbye to it",
+          "body": "You say bonjour or dag on entering a bakery, a small shop, a doctor's waiting room and often a lift, and you say goodbye on the way out — skipping either is read as brusque rather than efficient. At a gathering you greet each person individually rather than waving at the room, and you do the same round again when you leave. Leaving a party without saying goodbye to everyone is noticed.",
+          "severity": "good-to-know",
+          "do": "Greet and farewell shopkeepers, and go round the room individually",
+          "dont": "Don't slip out of a Belgian gathering without a proper goodbye circuit"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Belgium takes food more seriously than almost anywhere its size — more Michelin stars per head than France, a beer culture on the UNESCO list, and fries invented and perfected here. Eat when Belgians eat and order like you know what you're doing.",
+      "rules": [
+        {
+          "title": "Order the beer by name, and respect the glass",
+          "body": "Asking for 'a beer' gets you a puzzled look and a follow-up question, because there are hundreds and each comes in its own branded glass that the café will not substitute. A pintje is a small lager; a Trappist like Westmalle, Chimay, Orval or Rochefort can run to 9 or 10 percent and is sipped slowly. Say the name, expect the right glass, and do not treat a Tripel like a session beer.",
+          "severity": "important",
+          "do": "Name the beer you want and drink the strong ones slowly",
+          "dont": "Don't just ask for 'a beer', or complain about the specific glass it comes in"
+        },
+        {
+          "title": "Belgian fries, and they come with mayonnaise",
+          "body": "Fries belong to a frituur or friterie — a standalone chip shop, often a shed on a square — where they're fried twice, served in a paper cone and eaten with a small fork and one of a dozen sauces, most commonly mayonnaise, andalouse or samurai. It's a proper meal, not a side. Calling them French fries in front of a Belgian is a running national grievance you'll hear about at length.",
+          "severity": "good-to-know",
+          "do": "Eat fries from a frituur with mayonnaise and a little wooden fork",
+          "dont": "Don't call them French fries, or expect ketchup to be the default"
+        },
+        {
+          "title": "Kitchens close, so eat when Belgium eats",
+          "body": "Lunch runs roughly noon to two and dinner from seven, and outside those windows most kitchens are genuinely shut rather than reluctant — turning up hungry at five is a common visitor mistake. Book ahead for anything good, even midweek. The bill arrives only when you ask for it, and lingering over the table afterwards is expected rather than rude.",
+          "severity": "important",
+          "do": "Book a table and aim for noon or after seven for a proper meal",
+          "dont": "Don't expect a kitchen to serve you at five in the afternoon"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Belgians are private people who socialise in cafés long before they socialise at home. When the invitation to the house finally comes, it means something.",
+      "rules": [
+        {
+          "title": "An invitation home is a milestone",
+          "body": "Belgian friendships build slowly and mostly in public — the café, the club, the neighbourhood — so being asked to someone's house is a genuine step rather than a casual gesture. Be punctual to within about fifteen minutes, and don't extend the evening much past the point where your hosts start tidying. Reciprocate the invitation within a reasonable time; it's how the relationship continues.",
+          "severity": "important",
+          "do": "Arrive within fifteen minutes of the time given and return the invitation",
+          "dont": "Don't turn up an hour late or stay long after the coffee has been cleared"
+        },
+        {
+          "title": "Flowers: odd numbers, no chrysanthemums",
+          "body": "Bring wine, good chocolates from an actual chocolatier rather than a supermarket, or flowers in an odd number — and never chrysanthemums, which are the flowers Belgians lay on graves at All Saints' on 1 November. A tart or pastry from a proper patisserie is always a safe answer. If children live in the house, something small for them is remembered.",
+          "severity": "important",
+          "do": "Bring pralines from a chocolatier, wine, or an odd number of flowers",
+          "dont": "Don't bring chrysanthemums — they are strictly funeral flowers here"
+        },
+        {
+          "title": "Shoes stay on, and so do you",
+          "body": "Unlike the Netherlands or Scandinavia, Belgian homes generally keep shoes on unless your host says otherwise, so wait to be told rather than kicking them off in the hall. You'll be shown to the sitting room and you stay there — wandering the house, opening doors or asking for a tour is intrusive in a country where the home is properly private. Wait to be offered a drink rather than helping yourself.",
+          "severity": "good-to-know",
+          "do": "Keep your shoes on unless asked, and stay in the room you're shown to",
+          "dont": "Don't wander through a Belgian house or ask for a tour of it"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Belgians undersell everything, including themselves and their country. Loudness, certainty and self-promotion all read badly, and the humour is dry to the point of deadpan.",
+      "rules": [
+        {
+          "title": "Modesty is the local dialect",
+          "body": "Talking about your salary, your house price, your title or your achievements is the surest way to lose a Belgian table. Success is mentioned sideways if at all, and the person who owns the company will describe themselves as working in logistics. Flemish humour is dry and self-deprecating and Brussels has its own tradition of self-mockery called zwanze — join in at your own expense, not at theirs.",
+          "severity": "important",
+          "do": "Undersell yourself and let your work come out gradually",
+          "dont": "Don't lead with your title, your earnings or what your house cost"
+        },
+        {
+          "title": "Belgium runs on compromise",
+          "body": "This is a country built on negotiated settlements between communities, and it shows in conversation: disagreement is expressed carefully, confrontation is avoided, and a genuine 'no' often arrives as 'that will be difficult' or 'we'll see'. Pushing for a hard yes in the room usually gets you a softer no later. Listen for the qualifiers rather than the headline.",
+          "severity": "good-to-know",
+          "do": "Read 'we'll have to look at it' as a polite no and ask again differently",
+          "dont": "Don't force a confrontation to get clarity — it hardens the answer"
+        },
+        {
+          "title": "Belgians can mock Belgium; you can't",
+          "body": "The language divide, the tangle of governments, the weather and the national football team are all fair game between Belgians and a source of considerable comic material. A visitor joining in — especially by taking a side between Flemish and Walloon, or suggesting the country should just split — turns the mood immediately. Ask questions about how it all works and enjoy the answer instead.",
+          "severity": "important",
+          "do": "Ask genuinely how the regions and communities fit together",
+          "dont": "Don't take a side in the language debate or joke about Belgium splitting up"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Belgian style is quiet, dark and well made rather than flashy — Antwerp built a global fashion reputation on exactly that. There is also one dress law here that visitors need to know about.",
+      "rules": [
+        {
+          "title": "Understated and well made",
+          "body": "Neutral colours, good coats, decent shoes and no visible logos is the general register, and Belgians dress a notch smarter than their neighbours for ordinary occasions like dinner or the office. Nobody is judging you for jeans, but sportswear outside sport, and flip-flops anywhere but the coast, mark you out instantly. Quality over quantity is the actual national aesthetic.",
+          "severity": "good-to-know",
+          "do": "Pack dark, simple clothes and one decent pair of shoes",
+          "dont": "Don't wear tracksuits or gym gear to a restaurant, an office or a museum"
+        },
+        {
+          "title": "Covering your face in public is illegal",
+          "body": "Belgium has banned face coverings in public spaces since 2011 — a law upheld by the European Court of Human Rights — and it applies to full-face veils, balaclavas and masks alike, with fines and, in principle, short detention. Carnival exemptions exist for a handful of days in specific towns. This is a real and enforced law rather than a formality, and it catches visitors out.",
+          "severity": "essential",
+          "do": "Keep your face uncovered in public streets, transport and buildings",
+          "dont": "Don't wear a full-face covering in public outside a carnival exemption"
+        },
+        {
+          "title": "Dress for rain, cobbles and cold restaurants",
+          "body": "It rains on around two days in three across the year and it's the fine, sideways sort, so a waterproof with a hood beats an umbrella and waterproof shoes beat both. Bruges, Ghent and the Grand Place are cobbled, which ends heels quickly. Cafés and old buildings are often cooler than you expect, so a layer you can keep on indoors is more useful than a huge coat you have to hang up.",
+          "severity": "good-to-know",
+          "do": "Bring a hooded waterproof and flat shoes that survive wet cobbles",
+          "dont": "Don't rely on an umbrella or pack heels for a weekend in Bruges"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Belgian business is punctual, formal at the start and consensus-driven all the way through. Brussels adds an entire international layer on top of it that runs mostly in English.",
+      "rules": [
+        {
+          "title": "Punctual, prepared, and by surname",
+          "body": "Turn up on time or slightly early, dress smartly, shake hands with everyone individually and use Monsieur/Madame or Meneer/Mevrouw plus surname with the formal 'vous' or 'u' until you're invited to switch. Meetings follow the agenda and papers are read in advance. Business cards are exchanged without ritual, but a hard sell or an aggressive pitch will kill the room.",
+          "severity": "important",
+          "do": "Arrive on time, shake every hand, and use surnames until invited otherwise",
+          "dont": "Don't open with first names or a high-pressure pitch in a first meeting"
+        },
+        {
+          "title": "Write in their language, or in English",
+          "body": "Check where a company actually sits before you write: French to a firm in Kortrijk or Antwerp is a misstep, Dutch to one in Namur or Liège is the same in reverse, and English is the neutral choice everywhere. Brussels institutions and the international sector work in English and French. Companies' own websites tell you which language they operate in — use it.",
+          "severity": "important",
+          "do": "Check the region first, then write in that language or in English",
+          "dont": "Don't assume French works for the whole country — half of it doesn't"
+        },
+        {
+          "title": "Decisions are consensus, and lunch matters",
+          "body": "Belgian decision-making is collective and unhurried: expect several rounds, quiet internal consultation and no dramatic moment of agreement. Long lunches are working time rather than a break, and a great deal gets settled over one. July, August and the fortnight around Christmas are effectively dead for decisions, so plan around them.",
+          "severity": "good-to-know",
+          "do": "Accept the long lunch invitation — that's where progress happens",
+          "dont": "Don't push for a decision in the room, or expect answers in August"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Belgium is dense, well connected and full of bicycles, and its road rules include one genuine trap that has caught foreign drivers for decades.",
+      "rules": [
+        {
+          "title": "Priority to the right will catch you out",
+          "body": "At an unmarked junction, traffic coming from your right has priority — including from a tiny side street onto a road that feels obviously more important. It applies unless a sign or road marking says otherwise, and Belgians use it confidently. Low-emission zones in Brussels, Antwerp and Ghent also require foreign vehicles to register in advance, and the cameras fine you automatically if you don't.",
+          "severity": "essential",
+          "do": "Slow at every unmarked junction and give way to anything from your right",
+          "dont": "Don't drive into Brussels, Antwerp or Ghent without registering for the LEZ"
+        },
+        {
+          "title": "The bike lane is not the pavement",
+          "body": "Cycling is serious infrastructure here, especially in Flanders, and the red-surfaced strips beside the road are for bikes moving fast and not for standing in with a camera. Step into one in Ghent or Antwerp and you'll get a bell, a shout and possibly a collision. Look both ways before crossing one, and don't stand on tram tracks in Brussels for a photograph either.",
+          "severity": "important",
+          "do": "Check for the red bike lane before you step off any Flemish kerb",
+          "dont": "Don't walk, stand or wait in a cycle lane, even for a moment"
+        },
+        {
+          "title": "Bancontact, coins for toilets, closed Sundays",
+          "body": "Cards are universal but the domestic Bancontact debit system is what many places actually take, and some cafés and frituren still refuse credit cards and almost all refuse American Express. Carry coins: public toilets in stations, motorway stops and many cafés cost around fifty cents to a euro, often with an attendant collecting it. Most shops close on Sundays and many close Monday mornings too.",
+          "severity": "good-to-know",
+          "do": "Carry cash and coins, and shop on Saturday rather than Sunday",
+          "dont": "Don't count on Amex, or on finding a free public toilet"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Belgium is largely secular and legally liberal, but it carries two heavy pieces of history — the colonial record in Congo and two world wars fought across Flanders — that are handled with care.",
+      "rules": [
+        {
+          "title": "Congo and Leopold II are not a joke",
+          "body": "The Congo Free State was Leopold II's personal property and its exploitation killed people on an enormous scale, a history Belgium spent a century not teaching properly and is now arguing about publicly. Statues have come down, the King expressed regret in 2020, and there's a large Congolese-Belgian community, particularly in Brussels. If it comes up, listen; a flippant remark will end the conversation and the goodwill.",
+          "severity": "essential",
+          "do": "Visit the AfricaMuseum at Tervuren and listen to how Belgians discuss it",
+          "dont": "Don't joke about Leopold II, or dismiss the colonial debate as overdone"
+        },
+        {
+          "title": "At the Menin Gate, you are silent",
+          "body": "The Last Post has been sounded at the Menin Gate in Ypres at eight every evening since 1928, and the Flanders Fields cemeteries hold hundreds of thousands of graves across what is now farmland. Stand still, stay quiet, don't take selfies at the headstones and don't climb on memorials. Farmers still turn up unexploded shells every spring, so stay on marked paths.",
+          "severity": "important",
+          "do": "Arrive early for the Last Post at eight and stay silent throughout",
+          "dont": "Don't take selfies among the war graves or handle anything metal in a field"
+        },
+        {
+          "title": "Liberal laws, but not on drugs",
+          "body": "Belgium was the second country in the world to open marriage to same-sex couples, in 2003, with adoption rights, legal gender recognition and strong anti-discrimination protection — Antwerp, Brussels and Ghent all have visible scenes and same-sex couples are unremarkable. Cannabis, though, is illegal: possession of up to three grams by an adult is the lowest enforcement priority but remains an offence, the coffeeshops are over the Dutch border, and bringing anything back across it is exactly what the police watch for. The drink-drive limit is 0.5 grams per litre and roadside testing is routine.",
+          "severity": "essential",
+          "do": "Travel as an out couple with confidence, and nominate a driver before drinking",
+          "dont": "Don't buy cannabis in Maastricht and drive it back over the border"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a bakery in Ghent. What do you say?",
+      "options": [
+        "Nothing until you're served",
+        "Bonjour",
+        "Hallo, ça va?",
+        "Goedendag, or simply hello"
+      ],
+      "answer": 3,
+      "explain": "Ghent is in Flanders, where the language is Dutch and opening in French lands badly. English is the safe neutral everywhere in the country.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "An old friend in Brussels leans in to greet you. How many kisses?",
+      "options": [
+        "One",
+        "Two, one on each cheek",
+        "Three, like the Dutch",
+        "None — Belgians only shake hands"
+      ],
+      "answer": 0,
+      "explain": "A single cheek kiss is the Belgian standard between friends and family. Three appears for special occasions and older relatives, but one is the default.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "You sit down in an Antwerp café and ask for 'a beer'. What happens?",
+      "options": [
+        "You get the house lager without discussion",
+        "You're served a Trappist by default",
+        "You're asked which one — there are hundreds, and each has its own glass",
+        "They refuse to serve you"
+      ],
+      "answer": 2,
+      "explain": "Belgian beer culture is on the UNESCO list for a reason: naming your beer is normal and the branded glass is part of the drink, not a gimmick.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "Where do Belgians actually buy their fries?",
+      "options": [
+        "At a frituur or friterie — twice fried, in a paper cone, with mayonnaise",
+        "Only in restaurants, alongside mussels",
+        "From carts on the Grand Place",
+        "In the supermarket freezer aisle"
+      ],
+      "answer": 0,
+      "explain": "The standalone chip shop is a national institution and the fries are a meal in themselves. Mayonnaise, andalouse or samurai; ketchup is an afterthought.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You're invited to dinner in Liège and stop at a florist on the way. What do you buy?",
+      "options": [
+        "Chrysanthemums — cheap and cheerful",
+        "A dozen red roses",
+        "Nothing; Belgians don't do flowers",
+        "An odd number of almost anything except chrysanthemums, which are for graves"
+      ],
+      "answer": 3,
+      "explain": "Chrysanthemums are laid on graves at All Saints' on 1 November and read as funeral flowers year-round. Odd numbers, or good chocolates instead.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Over dinner a Belgian asks what you do. Which answer lands worst?",
+      "options": [
+        "Your title, your salary and what your house cost",
+        "A short, plain description of the work",
+        "A joke at your own expense about it",
+        "A question straight back about their work"
+      ],
+      "answer": 0,
+      "explain": "Belgian modesty is close to absolute: money and status talk kills a table. Understatement and self-deprecation are the register that works.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You're planning to wear a full face covering while walking around a Belgian city. What's the position?",
+      "options": [
+        "It's a personal choice with no legal implication",
+        "Covering your face in public has been illegal since 2011, with fines and possible detention",
+        "It's restricted only inside government buildings",
+        "It's banned only during carnival season"
+      ],
+      "answer": 1,
+      "explain": "Belgium's 2011 ban covers public spaces generally and was upheld by the European Court of Human Rights. Carnival exemptions are narrow and local.",
+      "difficulty": 3,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You're emailing a company in Kortrijk for the first time. Which language?",
+      "options": [
+        "French, because it's Belgium",
+        "German, to be safe",
+        "A polite mix of French and Dutch",
+        "Dutch or English — Kortrijk is in Flanders"
+      ],
+      "answer": 3,
+      "explain": "Check the region before you write. French to a Flemish company reads as careless at best and pointed at worst; English is always a safe fallback.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "Driving in rural Wallonia, a car edges out from a small road on your right at an unmarked junction. Who has priority?",
+      "options": [
+        "You do — you're on the bigger road",
+        "Whoever arrives first",
+        "Flash your lights and keep going",
+        "The car on the right, unless a sign says otherwise — brake"
+      ],
+      "answer": 3,
+      "explain": "Priorité de droite gives way to traffic from the right at unmarked junctions regardless of road size, and Belgian drivers take it confidently.",
+      "difficulty": 3,
+      "category": "publicLife"
+    },
+    {
+      "q": "Conversation turns to Leopold II and the Congo. What's the right register?",
+      "options": [
+        "A colonial adventure story worth a joke",
+        "Ancient history nobody here cares about",
+        "A live and painful national debate — listen rather than quip",
+        "A matter of straightforward national pride"
+      ],
+      "answer": 2,
+      "explain": "Belgium is publicly reckoning with the Congo Free State, statues have been removed and the King expressed regret in 2020. Flippancy ends the conversation.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Goedendag / Bonjour",
+      "roman": "KHOO-den-dakh / bon-ZHOOR",
+      "english": "Hello / good day",
+      "context": "Dutch in Flanders, French in Wallonia; English is safe in Brussels"
+    },
+    {
+      "native": "Dank u wel / Merci",
+      "roman": "dahnk-ew-VEL / mair-SEE",
+      "english": "Thank you",
+      "context": "'Merci' is used constantly in Flanders too, in shops and cafés"
+    },
+    {
+      "native": "Alstublieft / S'il vous plaît",
+      "roman": "AHL-stoo-bleeft / seel-voo-PLEH",
+      "english": "Please (and 'here you are')",
+      "context": "Alstublieft doubles as what you say when handing something over"
+    },
+    {
+      "native": "Pardon / Sorry",
+      "roman": "par-DON / SOR-ee",
+      "english": "Excuse me / sorry",
+      "context": "Both are used in both languages for a bump or a small apology"
+    },
+    {
+      "native": "Tot ziens / Au revoir",
+      "roman": "tot-ZEENS / oh-ruh-VWAR",
+      "english": "Goodbye",
+      "context": "Say it to the shopkeeper on the way out, not just on the way in"
+    },
+    {
+      "native": "Proost / Santé",
+      "roman": "prohst / sahn-TAY",
+      "english": "Cheers",
+      "context": "Meet everyone's eye around the table before the first sip"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Open in English in Brussels — it sidesteps the language question",
+    "Never call them French fries; they're Belgian, with mayonnaise",
+    "Order beer by name — each one has its own glass",
+    "Carry coins: station and café toilets charge to use",
+    "At an unmarked junction, the car on your right goes first",
+    "Kitchens close by two and reopen at seven — plan around it"
+  ],
+  "taboos": [
+    {
+      "title": "Calling a Belgian French or Dutch",
+      "why": "Belgium has its own state, monarchy, cuisine and comprehensively separate sense of itself, and being folded into a bigger neighbour is the standard national irritation. It also implies you can't tell the two halves of the country apart."
+    },
+    {
+      "title": "Speaking French first in Flanders",
+      "why": "Language rights were fought over for a century and the divide still shapes Belgian politics. Opening in French in Antwerp or Ghent reads as either ignorance or a statement, and you may get a colder response than English would have earned."
+    },
+    {
+      "title": "Joking about Leopold II and the Congo",
+      "why": "The Congo Free State was run as one man's private property and the death toll was catastrophic. Belgium is arguing about that legacy openly and painfully; a punchline from a visitor is not welcome in it."
+    },
+    {
+      "title": "Talking about money and status",
+      "why": "Salaries, house prices and job titles are private in a way that surprises Americans in particular, and volunteering yours reads as boasting. Belgians signal success by conspicuously not mentioning it."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "The single cheek kiss",
+      "meaning": "One kiss, right cheek, barely touching — between friends and family. Going in for a second leaves you both hovering awkwardly.",
+      "warning": false
+    },
+    {
+      "gesture": "Counting from the thumb",
+      "meaning": "One is a thumb, two is thumb plus index. Hold up index and middle finger for two beers and you may well be brought three.",
+      "warning": false
+    },
+    {
+      "gesture": "Tapping a finger to the temple",
+      "meaning": "Calling someone crazy or stupid. Common in traffic disputes and genuinely insulting rather than jokey between strangers.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Belgium went 541 days without a federal government in 2010-11, then broke its own record with an even longer stretch a decade later, and daily life barely noticed.",
+    "The filled chocolate praline was invented in Brussels in 1912, when Jean Neuhaus II decided to put something inside the shell instead of medicine.",
+    "The saxophone is Belgian: Adolphe Sax was born in Dinant, where the bridge over the Meuse is lined with giant painted saxophones.",
+    "Manneken Pis has a wardrobe of more than a thousand costumes, his own dresser and a museum devoted to his outfits."
+  ],
+  "tipping": {
+    "summary": "Service and VAT are included by law — tipping is optional, small and appreciated",
+    "restaurant": "Round up, or 5% for genuinely good service",
+    "taxi": "Round up to the nearest euro or two",
+    "hotel": "€1-2 a bag; nothing is compulsory",
+    "cafeBar": "Leave the coins; nothing for a beer at the bar"
+  },
+  "bestPhrase": "Spreekt u Engels? / Parlez-vous anglais? (do you speak English?) — asking first is how you sidestep the language line entirely"
+}

@@ -1,0 +1,464 @@
+{
+  "id": "mz",
+  "tagline": "Greet first, ask second — everything begins with hello",
+  "overview": "Mozambique is 2,500 km of Indian Ocean coastline holding together a Portuguese-speaking south, a Swahili-influenced Muslim north, and more than twenty local languages in between. Manners are soft-spoken, unhurried and built on greeting people properly before you want anything from them. Nobody here is impressed by hurry, and the fastest way to slow everything down is to show that you're in one.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 2,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "Bom dia, como está?",
+    "roman": "Bom dia, como está?",
+    "english": "Good morning, how are you?",
+    "note": "A soft, unhurried handshake, often with your left hand resting on your own right forearm as a mark of respect — and never let go too quickly."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Portuguese is the language of the street in Maputo and of officialdom everywhere, but the rhythm of greeting is entirely Mozambican: slow, warm, and never skipped. 'Bom dia', 'boa tarde' and 'boa noite' open every single interaction, including with the person you're about to ask for directions.",
+      "rules": [
+        {
+          "title": "Never open with your question",
+          "body": "Walking up to a shopkeeper, guard, official or stranger and immediately asking something is genuinely rude here. Lead with 'Bom dia, como está?', wait for the answer, then ask. It costs eight seconds and changes the entire quality of the response you get.",
+          "severity": "essential",
+          "do": "Say 'Bom dia, como está?' and wait for the reply before asking anything",
+          "dont": "Don't launch straight into 'where is...' or 'how much is...'"
+        },
+        {
+          "title": "The soft handshake with a forearm touch",
+          "body": "Handshakes are gentle rather than crushing and last longer than you expect — people often keep holding your hand while they talk. Touching your own right forearm with your left hand while shaking, or using both hands, marks extra respect and is the norm with elders.",
+          "severity": "important",
+          "do": "Shake softly, hold it, and touch your right forearm with your left hand",
+          "dont": "Don't deliver a brisk crushing handshake and pull away"
+        },
+        {
+          "title": "One local word buys enormous goodwill",
+          "body": "Portuguese is a second language for most Mozambicans, and the language of home is Xichangana around Maputo, Emakhuwa across the north, Sena in the centre. 'Kanimambo' — thank you in Xichangana — is understood and enjoyed nationwide, and 'Avuxeni' is the Xichangana good morning in the south.",
+          "severity": "good-to-know",
+          "do": "Learn 'kanimambo' and use it instead of 'obrigado' at least once a day",
+          "dont": "Don't assume everyone's Portuguese is fluent — speak slowly and clearly"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "The food is a genuine Indian Ocean hybrid: Portuguese bread and wine, Bantu maize and cassava, Arab and Indian spice, and peri-peri chilli in everything. Lunch is the serious meal and nothing at all arrives quickly.",
+      "rules": [
+        {
+          "title": "Eat xima with your right hand",
+          "body": "Xima — stiff maize porridge — is the staple, eaten with matapa (cassava leaves with peanut and coconut) or a meat or fish stew. Roll a small ball in your right hand, press a dent into it and scoop. A bowl of water comes round for washing hands before and after; use it, and keep the left hand out of the food.",
+          "severity": "important",
+          "do": "Wash your hands from the bowl offered, then eat with your right hand only",
+          "dont": "Don't scoop with your left hand or refuse the hand-washing bowl"
+        },
+        {
+          "title": "Lunch is the meal, and it takes hours",
+          "body": "The main meal is lunch, roughly 12:30 to 14:00, and much of Maputo genuinely stops for it. Dinner runs late, from about 19:30. In restaurants, food arriving an hour after you ordered is normal rather than a failure — order a 2M, accept it, and don't summon the waiter twice.",
+          "severity": "good-to-know",
+          "do": "Order a drink first and treat a long wait for food as standard",
+          "dont": "Don't chase the kitchen or show visible impatience with staff"
+        },
+        {
+          "title": "Piri-piri on the side, toast with 'à nossa'",
+          "body": "Peri-peri chicken, grilled prawns and frango à zambeziana (coconut and lime) are the dishes to chase, and the chilli sauce comes separately so you control it. Beer is 2M or Laurentina, and Tipo Tinto rum with raspberry soda — 'R&R' — is the coastal drink. Raise the glass with 'à nossa'.",
+          "severity": "good-to-know",
+          "do": "Ask for the piri-piri 'à parte' and toast the table with 'à nossa'",
+          "dont": "Don't drown the plate in chilli to prove something — nobody's watching"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Households will feed you the best of whatever they have, which in many homes is a real sacrifice. Accepting graciously matters more than what you bring, but bring something anyway.",
+      "rules": [
+        {
+          "title": "Bring something useful, not something showy",
+          "body": "Sugar, cooking oil, rice, tea, bread or a crate of 2M all land far better than an expensive object that puts your host in an awkward position. Wine works in a Maputo apartment; in a rural home, something for the children and something for the kitchen is exactly right.",
+          "severity": "important",
+          "do": "Take groceries, a crate of beer, or something small for the children",
+          "dont": "Don't arrive with an expensive gift that can't be reciprocated"
+        },
+        {
+          "title": "Greet the eldest person first",
+          "body": "Work round the room from the oldest to the youngest, greeting each person individually — skipping the grandmother in the corner is the mistake visitors make. Wait to be shown where to sit, let elders start eating, and stand up when an older person joins the group.",
+          "severity": "important",
+          "do": "Greet the eldest person in the room before anyone else, every time",
+          "dont": "Don't sit down before you've been offered a seat"
+        },
+        {
+          "title": "Accept the food, even a little",
+          "body": "If a household has cooked for you, refusing outright is a real slight, and 'I've already eaten' won't get you out of it. Take a small portion, eat it slowly, praise it, and stop when you're finished. A guest who eats nothing is the story the family tells for a year.",
+          "severity": "important",
+          "do": "Accept a small portion and tell the cook it's good, by name",
+          "dont": "Don't turn down food outright or say you're on a diet"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Mozambicans are indirect, calm and conflict-averse — the country negotiated its way out of a sixteen-year civil war and it shows. Volume and confrontation destroy your standing instantly.",
+      "rules": [
+        {
+          "title": "'Talvez' and 'vamos ver' usually mean no",
+          "body": "A direct refusal embarrasses everyone, so you'll get 'maybe', 'we'll see', 'tomorrow', or an agreeable yes that produces nothing. Don't mistake politeness for commitment: ask open questions, offer a face-saving way out, and confirm arrangements again the day before.",
+          "severity": "important",
+          "do": "Confirm plans again the day before, and give people an easy way to decline",
+          "dont": "Don't take a soft 'sim' as a firm commitment"
+        },
+        {
+          "title": "Never raise your voice",
+          "body": "Shouting at a waiter, a border official or a police officer marks you as someone who has lost control, and everything slows down accordingly. Calm, smiling persistence is the tool that works — 'com licença, pode ajudar-me?' repeated patiently gets further than any amount of volume.",
+          "severity": "essential",
+          "do": "Stay calm and smile, however long it takes — patience is the local currency",
+          "dont": "Don't shout, swear or make a scene with officials or staff"
+        },
+        {
+          "title": "Politics is not small talk",
+          "body": "Frelimo and Renamo, the civil war that ended in 1992, the protests that followed the 2024 election and the conflict in Cabo Delgado are all live and personal. Ordinary people can pay a price for a conversation you can walk away from. Listen if someone raises it, keep your opinions light, and never go near a demonstration.",
+          "severity": "essential",
+          "do": "Let Mozambicans raise politics, and keep your own views to yourself",
+          "dont": "Don't join, film or walk through a political demonstration"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Mozambicans dress carefully and notice people who don't — scruffiness reads as disrespect rather than as travel. Modesty expectations rise sharply as you go north into the Muslim coastal provinces.",
+      "rules": [
+        {
+          "title": "Buy a capulana on day one",
+          "body": "The capulana is a two-metre printed cloth and the most useful thing you'll own here: skirt, towel, sunshade, baby carrier, picnic blanket. Women wrap one over trousers or shorts when visiting a home, a village or anywhere near a mosque, and it instantly solves the modesty question.",
+          "severity": "good-to-know",
+          "do": "Buy a capulana at the market and keep it in your daypack",
+          "dont": "Don't step off a bus into a village in short shorts"
+        },
+        {
+          "title": "Cover up in the Muslim north",
+          "body": "From Nampula and Ilha de Moçambique up through Pemba, most people are Muslim and expectations are clear: knees and shoulders covered for women and men, no beachwear away from the beach. To enter a mosque you need permission, and women need a headscarf as well as covered arms and legs.",
+          "severity": "important",
+          "do": "Keep knees and shoulders covered in northern towns and villages",
+          "dont": "Don't walk through Ilha de Moçambique in a vest and shorts"
+        },
+        {
+          "title": "Swimwear stops where the sand does",
+          "body": "Tofo, Vilanculos and Bazaruto are relaxed on the beach itself, but topless sunbathing isn't acceptable anywhere public, and walking into a shop or a restaurant in a bikini or bare-chested causes real offence. Maputo goes the other way in the evening — people dress up properly to go out.",
+          "severity": "important",
+          "do": "Throw on a shirt and a capulana the moment you leave the sand",
+          "dont": "Don't sunbathe topless or wander into a village in swimwear"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Business runs in formal Portuguese, on personal relationships, and through a great deal of paper. Hierarchy is real: the person with the authority to say yes is usually the only person who will.",
+      "rules": [
+        {
+          "title": "Titles and formal Portuguese in writing",
+          "body": "Address people as 'Senhor' or 'Senhora' with the surname, and use 'Doutor', 'Doutora' or 'Engenheiro' where someone holds the qualification — these titles are taken seriously. Emails open with the full formal salutation. Day-to-day, everything operational actually happens on WhatsApp.",
+          "severity": "important",
+          "do": "Use Senhor/Senhora and any professional title until told otherwise",
+          "dont": "Don't fire off a first-name email to someone you've never met"
+        },
+        {
+          "title": "Only the top of the chain decides",
+          "body": "Juniors will be helpful, agreeable, and completely unable to commit to anything. Pressing them for a decision only produces a polite yes that evaporates. Work out who actually signs, get to them through an introduction, and be patient about the meeting you need.",
+          "severity": "important",
+          "do": "Identify the decision-maker and get properly introduced to them",
+          "dont": "Don't push a junior for a commitment they can't make"
+        },
+        {
+          "title": "You be punctual; the meeting won't be",
+          "body": "Arrive on time — being late yourself is still noticed — but build an hour of slack around everything and don't stack three meetings in a day. Paperwork moves at its own pace: anything requiring stamps, notarised copies or a ministry signature takes far longer than you were told.",
+          "severity": "good-to-know",
+          "do": "Arrive on time, then budget an hour of slack around every appointment",
+          "dont": "Don't schedule back-to-back meetings across Maputo traffic"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Mozambique drives on the left, runs on cash and mobile money, and has a police force that stops vehicles constantly. None of this is dangerous if you're prepared, calm and carrying the right paperwork.",
+      "rules": [
+        {
+          "title": "Carry a certified copy of your passport",
+          "body": "Police checks on foot and at roadblocks are routine and you're required to be able to identify yourself. Carry a notarised copy (cópia autenticada) plus your visa page and leave the original in the hotel safe. Stay polite, ask for the officer's name, and ask for any fine in writing.",
+          "severity": "essential",
+          "do": "Carry a notarised passport copy and keep the original locked away",
+          "dont": "Don't hand over your original passport at a routine roadblock"
+        },
+        {
+          "title": "Photography can get you arrested",
+          "body": "Photographing bridges, ports, airports, government buildings, the presidency, police or soldiers is prohibited and people do get detained for it — the Maputo–Katembe bridge is a classic trap. Ask before photographing anyone, and expect to be asked for money at markets.",
+          "severity": "essential",
+          "do": "Ask permission before photographing any person, market stall or building",
+          "dont": "Don't photograph police, soldiers, bridges, ports or official buildings"
+        },
+        {
+          "title": "Drive left, and carry the two triangles",
+          "body": "Mozambique drives on the left, and traffic police check that you're carrying two reflective warning triangles and a high-vis vest — missing them is the most common fine handed to foreigners. Potholes, unlit vehicles and pedestrians make night driving genuinely dangerous, so don't.",
+          "severity": "important",
+          "do": "Check the hire car has two triangles and a reflective vest before leaving",
+          "dont": "Don't drive between towns after dark"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Roughly half the country is Christian and a quarter Muslim, concentrated along the northern coast, and alongside both runs a deep everyday respect for ancestors and traditional healers. All three coexist in the same household without anyone finding it odd.",
+      "rules": [
+        {
+          "title": "Ancestors and curandeiros are taken seriously",
+          "body": "Traditional healers (curandeiros) are consulted by educated city people as readily as by villagers, and misfortune is often explained in terms of ancestors or witchcraft. Treat it as you would anyone's religion: don't joke about it, don't argue, and don't ask to photograph a ceremony.",
+          "severity": "important",
+          "do": "Take beliefs about ancestors and healers at face value and stay curious",
+          "dont": "Don't laugh at or debate someone's belief in spirits or witchcraft"
+        },
+        {
+          "title": "Ask the chief before you wander",
+          "body": "Villages have a régulo or community leader, and the courteous move — expected of Mozambicans too — is to greet them before walking around, camping, or photographing. Sacred groves, certain trees and burial sites are off-limits and won't always be signposted, so take a local guide.",
+          "severity": "important",
+          "do": "Greet the village leader before exploring, camping or taking photos",
+          "dont": "Don't walk into a homestead or sacred grove uninvited"
+        },
+        {
+          "title": "Know the law before you test it",
+          "body": "Mozambique decriminalised same-sex relations in its 2015 penal code and bans workplace discrimination, but there is no legal recognition of same-sex couples and society is conservative — public affection draws stares for anyone. Drug offences carry heavy sentences, and buying or exporting ivory, rhino horn or pangolin products is a serious crime.",
+          "severity": "essential",
+          "do": "Keep public affection minimal and refuse any wildlife-product souvenir",
+          "dont": "Don't buy ivory or pangolin scales, and don't touch drugs here"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You need directions in Maputo and stop a woman on the street. How do you open?",
+      "options": [
+        "'Desculpe, onde fica...?'",
+        "'Bom dia, como está?' — then ask",
+        "'Fala inglês?'",
+        "Point at the map and smile"
+      ],
+      "answer": 1,
+      "explain": "Greeting properly and waiting for the answer comes before any request in Mozambique. Skipping it reads as rude no matter how polite the question itself is.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "A family serves you xima and matapa with no cutlery. What now?",
+      "options": [
+        "Ask politely for a fork and spoon",
+        "Wait for someone else to start and copy them exactly",
+        "Use both hands to break the xima",
+        "Wash your hands in the bowl offered, then eat with your right hand"
+      ],
+      "answer": 3,
+      "explain": "The water bowl that comes round is for washing before eating. You roll xima into a ball with the right hand and scoop the stew — the left hand stays out of the food.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You ordered forty minutes ago and the food hasn't come. What's the right move?",
+      "options": [
+        "Order another drink and wait",
+        "Call the waiter over and ask firmly how long",
+        "Ask to speak to the manager",
+        "Cancel and go somewhere quicker"
+      ],
+      "answer": 0,
+      "explain": "Long waits are simply how restaurants work here, and visible impatience costs you standing without speeding anything up. Calm patience is the local currency.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You're invited to a family home in Inhambane. What's the best thing to bring?",
+      "options": [
+        "An expensive bottle of imported whisky",
+        "Nothing — the invitation is the gift",
+        "Rice, oil or sugar, and something small for the children",
+        "Cash in an envelope for the household"
+      ],
+      "answer": 2,
+      "explain": "Practical groceries are generous without embarrassing a household that can't reciprocate an extravagant gift. A crate of 2M works too.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Your fixer says 'talvez amanhã' about a permit he promised today. What should you assume?",
+      "options": [
+        "It'll be ready tomorrow morning",
+        "He's negotiating for more money",
+        "He's annoyed with you about something",
+        "It probably won't happen, and he's avoiding saying no"
+      ],
+      "answer": 3,
+      "explain": "Direct refusals embarrass everyone, so 'maybe' and 'tomorrow' often carry the no. Re-confirm gently and give people an easy way to tell you the truth.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You're spending a day walking around Ilha de Moçambique in November heat. What do you wear?",
+      "options": [
+        "Shoulders and knees covered, light fabric",
+        "A vest and shorts — it's an island",
+        "Swimwear with a shirt over the top",
+        "Whatever's coolest; it's a tourist site"
+      ],
+      "answer": 0,
+      "explain": "Ilha and the northern coast are predominantly Muslim and conservative. Covered shoulders and knees are expected of visitors and locals alike, away from the water.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "A junior manager in Maputo enthusiastically agrees to your whole proposal. What have you got?",
+      "options": [
+        "A deal — get it in writing today",
+        "Politeness, not a decision — the authority sits above him",
+        "A negotiating opening, so push for more",
+        "A signal to bypass him and email the CEO directly"
+      ],
+      "answer": 1,
+      "explain": "Hierarchies are steep and juniors rarely have authority to commit, but they also won't refuse you. Find out who actually signs and get introduced properly.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You want a photograph of the spectacular Maputo–Katembe suspension bridge. What's the risk?",
+      "options": [
+        "None — it's the city's landmark",
+        "You'll be asked for a small photography fee",
+        "Photographing bridges and infrastructure can get you detained",
+        "Only drone photography is restricted"
+      ],
+      "answer": 2,
+      "explain": "Bridges, ports, airports, government buildings, police and soldiers are all off-limits, and foreigners are regularly stopped and questioned over exactly this shot.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "Traffic police stop your hire car outside Xai-Xai. What should you already have?",
+      "options": [
+        "Your original passport in the glovebox",
+        "US dollars ready for the fine",
+        "An International Driving Permit and nothing else",
+        "A notarised copy of your passport, two triangles and a hi-vis vest"
+      ],
+      "answer": 3,
+      "explain": "A certified passport copy keeps the original safe, and missing warning triangles or a reflective vest is the classic fine issued to foreign drivers.",
+      "difficulty": 3,
+      "category": "publicLife"
+    },
+    {
+      "q": "A colleague explains that his cousin's illness was diagnosed by a curandeiro. How do you respond?",
+      "options": [
+        "Take it seriously and ask about it respectfully",
+        "Gently explain what modern medicine would say",
+        "Treat it as a joke he's making",
+        "Change the subject to avoid encouraging him"
+      ],
+      "answer": 0,
+      "explain": "Traditional healers are consulted across every class and education level in Mozambique. Curiosity is welcome; correcting someone's belief system is not.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Bom dia",
+      "roman": "Bom dia",
+      "english": "Good morning",
+      "context": "Opens every interaction; 'boa tarde' from about midday"
+    },
+    {
+      "native": "Obrigado / Obrigada",
+      "roman": "Obrigado / Obrigada",
+      "english": "Thank you (m / f speaker)",
+      "context": "Match it to your own gender, not the person you're thanking"
+    },
+    {
+      "native": "Por favor",
+      "roman": "Por favor",
+      "english": "Please",
+      "context": "Softens any request; 'com licença' to squeeze past someone"
+    },
+    {
+      "native": "Desculpe",
+      "roman": "Desculpe",
+      "english": "Sorry / excuse me",
+      "context": "For apologies and for interrupting someone politely"
+    },
+    {
+      "native": "Até logo",
+      "roman": "Ate logo",
+      "english": "See you later",
+      "context": "The everyday goodbye; 'adeus' sounds rather final"
+    },
+    {
+      "native": "Kanimambo",
+      "roman": "Kanimambo",
+      "english": "Thank you (Xichangana)",
+      "context": "Understood and appreciated countrywide — use it at least once"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Greet before you ask — 'bom dia, como está?' every time",
+    "Right hand only for food; use the hand-washing bowl offered",
+    "Carry a notarised passport copy, not your original",
+    "Never photograph police, soldiers, bridges or government buildings",
+    "Buy a capulana — it solves modesty, sun and picnics in one",
+    "Keep your voice down with officials; calm always beats loud"
+  ],
+  "taboos": [
+    {
+      "title": "Losing your temper with an official",
+      "why": "Shouting marks you as someone with no self-control and guarantees the slowest possible outcome. Calm politeness is the only thing that moves a Mozambican bureaucracy."
+    },
+    {
+      "title": "Photographing people without asking",
+      "why": "Especially at markets and in villages, an unasked photograph is treated as theft and can turn a street corner hostile very quickly. Ask, and accept a no."
+    },
+    {
+      "title": "Treating Cabo Delgado as an adventure",
+      "why": "The insurgency in the far north has displaced hundreds of thousands of people. Travelling there for the story puts you, and anyone who helps you, in real danger."
+    },
+    {
+      "title": "Handing something over with the left hand",
+      "why": "The left hand is for washing, and using it to give money, food or a gift reads as an insult — particularly to elders and in the Muslim north."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Cupped-hand clapping",
+      "meaning": "A few soft claps with cupped hands is a thank-you and a mark of respect when receiving something, especially in rural southern and central Mozambique.",
+      "warning": false
+    },
+    {
+      "gesture": "Left hand on your right forearm",
+      "meaning": "Touching your own right forearm with the left hand while giving, receiving or shaking hands signals respect. It's the single easiest gesture to borrow.",
+      "warning": false
+    },
+    {
+      "gesture": "Beckoning with the palm up",
+      "meaning": "A crooked finger or upturned palm is how you call a dog. Beckon with your palm facing down and all four fingers scooping instead.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Mozambique's flag is the only national flag in the world with a modern assault rifle on it — an AK-47, crossed with a hoe over an open book.",
+    "It joined the Commonwealth in 1995 as the first member that had never been a British colony, having asked to join on the strength of its neighbours.",
+    "Women on Ilha de Moçambique wear mussiro, a white paste ground from a tree root, as both sunscreen and a beauty treatment — and have for centuries.",
+    "In 2015 Mozambique was declared free of landmines after clearing more than 170,000 of them, two decades after the war that laid them ended."
+  ],
+  "tipping": {
+    "summary": "Around 10% in restaurants where no service charge appears; small notes everywhere else",
+    "restaurant": "10%, in cash, straight to the waiter",
+    "taxi": "Round up; agree the fare before you set off",
+    "hotel": "50-100 MT for a porter",
+    "cafeBar": "Round up, or leave the coins"
+  },
+  "bestPhrase": "Bom dia, como está? (good morning, how are you? — the door that opens everything here)"
+}

@@ -1,0 +1,464 @@
+{
+  "id": "td",
+  "tagline": "Long greetings, sweet tea, and no such thing as hurry",
+  "overview": "Chad runs from Saharan desert in the north to green savannah in the south, and its social rules shift with the landscape: Muslim, Arabic-speaking and more formal as you go north, Christian, French-speaking and looser as you go south. What holds everywhere is the length of a proper greeting, the seriousness of hospitality, and a deep dislike of visible impatience or anger. It is also a country where the state watches closely, so cameras, politics and paperwork all need care.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 2,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "السلام عليكم",
+    "roman": "As-salaam alaykum",
+    "english": "Peace be upon you",
+    "note": "Answer 'Wa alaykum as-salaam', shake with the right hand, and expect several more questions about your health and your family before anyone gets to the point."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Chadian greetings are a sequence, not a word: health, family, journey and work, each asked and answered before anything else happens. Arabic greetings work almost everywhere; French mainly in the south and in offices.",
+      "rules": [
+        {
+          "title": "Salaam first, everywhere",
+          "body": "'As-salaam alaykum' opens interactions across the whole country, Muslim or not, and the reply is 'Wa alaykum as-salaam'. Then comes the volley — 'Kef halak?' (how are you), how is the family, how was the road — each answered 'Al-hamdulillah'. Answering the first question and moving straight on marks you as somebody in a hurry, which is not a compliment here.",
+          "severity": "essential",
+          "do": "Return the salaam and answer three or four rounds of questions before your own",
+          "dont": "Don't cut a greeting short because you already know all the answers"
+        },
+        {
+          "title": "Let a woman offer her hand first",
+          "body": "Between men, a right-hand handshake, often long, sometimes followed by touching your own hand to your chest. Between a man and a woman, many observant Muslims don't shake hands at all: wait, and if no hand comes, place your right hand flat on your heart and nod. That is a complete, warm greeting, not a snub.",
+          "severity": "essential",
+          "do": "Wait for a woman to extend her hand; if she doesn't, hand to heart and nod",
+          "dont": "Don't put your hand out to a woman first or read the refusal as coldness"
+        },
+        {
+          "title": "Elders first, and by title",
+          "body": "In any group you start with the oldest person and work down, and age outranks almost everything else here, including your job title. Respectful forms include 'Hajji' for a man who has made the pilgrimage to Mecca and 'Hajja' for a woman, plus full French titles in offices. If you must guess a title, guess upward.",
+          "severity": "important",
+          "do": "Greet the oldest person present first, and use 'Hajji' or 'Hajja' where it applies",
+          "dont": "Don't start with the person you came to see if someone older is in the room"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "The staple across Chad is 'la boule', a stiff millet or sorghum dough eaten by hand from a shared bowl with a sauce of okra, meat or greens. Meals are communal, often at floor level, and the guest is fed first and best.",
+      "rules": [
+        {
+          "title": "Right hand, shared bowl, shoes off",
+          "body": "Food comes in one big dish, often set on a mat on the floor, and you sit round it and eat with your right hand from the section directly in front of you. Take your shoes off before stepping onto the mat, tuck your feet away so your soles point at nobody, and never dig across to the far side of the bowl.",
+          "severity": "essential",
+          "do": "Take your shoes off, tuck your feet away, and eat from the part of the bowl nearest you",
+          "dont": "Don't eat with your left hand, point your soles at anyone, or reach across the dish"
+        },
+        {
+          "title": "Tea is the invitation you don't refuse",
+          "body": "Sweet black tea in small glasses — in the north poured and repoured through several rounds — is how hospitality gets expressed, and accepting means you're staying a while, which is the point. If you genuinely can't stay, take the first glass, praise it, and explain rather than waving it away.",
+          "severity": "important",
+          "do": "Take at least the first glass and stay long enough to drink it properly",
+          "dont": "Don't decline the tea outright or gulp it standing on your way out"
+        },
+        {
+          "title": "Alcohol is southern, not northern",
+          "body": "Bili-bili, the home-brewed millet beer, and the Gala lager brewed down in Moundou are part of everyday life in the mostly Christian south. In the Muslim north and east, and in observant households anywhere, alcohol is genuinely unwelcome and drinking in public will offend. Never arrive at a home with a bottle unless you know the household drinks.",
+          "severity": "essential",
+          "do": "Follow your host's lead and keep drinking to the south and to licensed venues",
+          "dont": "Don't drink in public in the north or bring alcohol into a Muslim home"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Hospitality in Chad is close to a moral obligation — a household will feed a stranger before it feeds itself. It also comes with a script about shoes, seating and how long you're expected to stay.",
+      "rules": [
+        {
+          "title": "Shoes off at the mat or the door",
+          "body": "Homes usually have a carpeted or matted area where people sit and eat, and shoes come off before you step onto it — watch for the pile by the door. Sit where you're put; the guest's place is usually furthest from the entrance. Never sit or put anything down on someone's prayer mat.",
+          "severity": "important",
+          "do": "Leave your shoes with the others and sit exactly where your host points",
+          "dont": "Don't step onto a mat in shoes or sit down on a prayer rug"
+        },
+        {
+          "title": "Bring tea, sugar or dates",
+          "body": "Tea, sugar, dates, fruit or a bag of rice are the standard gifts, handed over quietly rather than presented with a speech. If there are children in the house, small sweets go down well. Don't bring alcohol, and don't bring something so expensive that your host feels obliged to match it.",
+          "severity": "important",
+          "do": "Bring tea, sugar, dates or fruit and hand it over without ceremony",
+          "dont": "Don't bring alcohol, or a gift so lavish it creates an obligation"
+        },
+        {
+          "title": "Refuse three times, then mean it",
+          "body": "Offers here are repeated, and a single 'no thank you' is heard as good manners rather than as a decision. If you genuinely mean it, say so warmly two or three times; if you don't, accepting on the second offer is the graceful move. The same rhythm applies to being pressed to eat more or stay longer.",
+          "severity": "good-to-know",
+          "do": "Repeat a refusal warmly two or three times if you actually mean it",
+          "dont": "Don't assume one refusal has been taken as final, in either direction"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Chadians talk around difficult things, are comfortable with silence, and read a raised voice as a loss of self-control. Nothing useful is achieved by being blunt here.",
+      "rules": [
+        {
+          "title": "Anger loses you the argument",
+          "body": "Losing your temper with an official, a driver or a shopkeeper is socially disastrous, and with anyone in uniform it can be unsafe. Chadians handle friction with calm, patience and a smile that outlasts yours. If you feel yourself heating up, stop talking, sit down, and start again in five minutes.",
+          "severity": "essential",
+          "do": "Stay calm and quiet-voiced however long you have been kept waiting",
+          "dont": "Don't raise your voice, swear, or make a scene in a public place"
+        },
+        {
+          "title": "Insha'Allah is a real answer",
+          "body": "'Insha'Allah' — God willing — attaches to almost any future plan, and it sits somewhere between 'I hope so' and 'that's out of my hands'. It isn't evasion, but it isn't a commitment either. Re-confirm arrangements on the day rather than treating something agreed last week as fixed.",
+          "severity": "important",
+          "do": "Re-confirm every arrangement on the morning it's meant to happen",
+          "dont": "Don't treat 'insha'Allah' as a firm yes, or mock it as an excuse"
+        },
+        {
+          "title": "Family questions are warmth",
+          "body": "Expect to be asked whether you're married, how many children you have and how your parents are, within minutes of meeting. Answering briefly and asking the same back is exactly right. Asking a Chadian man about his wife by name, though, is too personal — ask about 'the family' or 'the house' instead.",
+          "severity": "good-to-know",
+          "do": "Ask after someone's family and health as a matter of course",
+          "dont": "Don't ask a man about his wife specifically, or press on family size"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Chad dresses modestly and, in the north, with real elegance — men in long embroidered jellabiyas, women in bright wrapped cloth. Modesty is expected of visitors everywhere, and one dress rule here is actual law.",
+      "rules": [
+        {
+          "title": "The full-face veil is banned by law",
+          "body": "Chad outlawed the burqa and every other full-face covering nationwide in 2015, after suicide bombings in N'Djamena, and it applies in public everywhere rather than only in government buildings. Headscarves are entirely normal; a covered face is not, and the police enforce it. This is one of the few countries where covering too much is the legal risk.",
+          "severity": "essential",
+          "do": "Wear a headscarf if you'd like to, but keep your face uncovered in public",
+          "dont": "Don't wear a niqab, burqa or any face-covering veil anywhere in Chad"
+        },
+        {
+          "title": "Knees and shoulders, countrywide",
+          "body": "For women, long skirts or loose trousers with sleeves that cover the shoulder are the norm across Chad, and a scarf for the hair is useful in the north and near mosques. For men, long trousers rather than shorts — shorts on an adult man read as sportswear or army kit, not street clothes. N'Djamena's expat bars are the exception, not the rule.",
+          "severity": "important",
+          "do": "Cover shoulders and knees, and carry a scarf for the north and for mosques",
+          "dont": "Don't wear shorts, vests or anything tight outside a hotel compound"
+        },
+        {
+          "title": "No camouflage, no military look",
+          "body": "Camouflage-pattern clothing is reserved for the armed forces and wearing it as a civilian is an offence. In a country with a large, visible army and frequent road checkpoints, this is genuinely enforced, and it covers bags, caps and jackets as well as clothes. Pack plain colours instead.",
+          "severity": "essential",
+          "do": "Pack plain colours and leave every camouflage item behind at home",
+          "dont": "Don't wear or carry anything in military pattern, even a small accessory"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Business in Chad runs on personal relationships, patience and stamps, and the working week bends around Friday prayers. N'Djamena's oil and aid economies are small worlds where everyone knows everyone.",
+      "rules": [
+        {
+          "title": "Friday midday stops everything",
+          "body": "Offices, shops and ministries empty for Friday prayers from roughly noon to mid-afternoon, and plenty of them simply don't reopen. Working hours also start early — from about seven — with a long break through the worst of the heat. Book meetings for the morning, and never for a Friday afternoon.",
+          "severity": "important",
+          "do": "Schedule meetings before 11am and write off Friday afternoon entirely",
+          "dont": "Don't try to get anything official done on a Friday afternoon"
+        },
+        {
+          "title": "Bring paper, and bring copies",
+          "body": "Everything official needs a printed letter, a signature and a stamp, and you'll be asked for photocopies of your passport, visa and yellow-fever card repeatedly. Foreign visitors have also been required to register with the immigration authorities after arrival — check the current rule with your hotel or embassy and do it. Carry spare passport photos too.",
+          "severity": "important",
+          "do": "Carry passport photocopies, spare photos and your yellow fever card at all times",
+          "dont": "Don't assume an emailed PDF or a photo on your phone will be accepted"
+        },
+        {
+          "title": "Meetings build trust, not decisions",
+          "body": "A first meeting is tea, family questions and the taking of your measure; the decision comes later, from the most senior person present, who may have said very little. Never contradict a senior figure in front of their juniors, and never assume the person doing the talking is the one deciding. Follow up in person rather than by email.",
+          "severity": "important",
+          "do": "Identify the decision-maker, address them directly, and follow up face to face",
+          "dont": "Don't push for a commitment in a first meeting or correct a boss in public"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Chad is a cash country with checkpoints on every intercity road, punishing heat, and very firm rules about cameras. The Harmattan dust from November to February gets into everything you own.",
+      "rules": [
+        {
+          "title": "Photography needs permission, sometimes on paper",
+          "body": "Photographing government buildings, the presidential palace, the airport, bridges, military and police, and checkpoints is prohibited and taken extremely seriously — cameras get confiscated and people get detained. Chad has also required photography permits for visitors, so check before you travel with a serious camera. With people, ask first, every single time.",
+          "severity": "essential",
+          "do": "Ask before every portrait and check whether you need a photography permit",
+          "dont": "Don't photograph soldiers, police, checkpoints, bridges or official buildings"
+        },
+        {
+          "title": "Cash, small notes and ID copies",
+          "body": "The CFA franc is cash-in-hand almost everywhere; cards work at a couple of N'Djamena hotels and nowhere else, and ATMs are unreliable, so bring euros to change. On the road you'll meet police and army checkpoints regularly — greet the officer, hand over a photocopy, stay unhurried, and switch your engine off while you wait.",
+          "severity": "important",
+          "do": "Carry euros to change, small CFA notes, and photocopies for the checkpoints",
+          "dont": "Don't rely on cards or ATMs, or let impatience show at a checkpoint"
+        },
+        {
+          "title": "Heat and Harmattan set the timetable",
+          "body": "Between March and May N'Djamena regularly passes 45°C and all social life shifts to early morning and after dark. From November to February the Harmattan blows Saharan dust across the country, hazing the sky and grounding flights. Plan around the heat rather than fighting it, and carry far more water than feels necessary.",
+          "severity": "good-to-know",
+          "do": "Move early, rest through the afternoon, and carry water absolutely everywhere",
+          "dont": "Don't schedule anything demanding between noon and four in the hot season"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Chad is roughly half Muslim with a large Christian minority, and its politics, its north-south geography and its recent history are all sensitive ground. Religious observance is visible and taken seriously on both sides.",
+      "rules": [
+        {
+          "title": "Ramadan changes the whole country",
+          "body": "During Ramadan most of the country fasts from dawn to sunset, restaurants in Muslim areas close by day, and everything shifts to the evening. Eating, drinking or smoking in public during daylight is a serious offence to the people around you even where it isn't illegal. Eat indoors and out of sight, and expect anything official to run slower.",
+          "severity": "essential",
+          "do": "Eat, drink and smoke out of public view during daylight hours in Ramadan",
+          "dont": "Don't drink water or smoke on the street in front of people who are fasting"
+        },
+        {
+          "title": "Politics and the army are not conversation",
+          "body": "Chad has been through coups, insurgency and a contested transition after President Idriss Déby was killed in 2021, and criticism of the government, the president's family or the army carries real risk — mostly for whoever is standing next to you. Journalists and activists have been detained. Listen; don't opine, and don't press people for their views.",
+          "severity": "essential",
+          "do": "Let Chadians steer any political conversation and leave it where they leave it",
+          "dont": "Don't criticise the president, the army or the transition, even in private"
+        },
+        {
+          "title": "Same-sex relations are criminalised",
+          "body": "Chad's penal code criminalised same-sex intimacy in 2017 under Article 354, with three months to two years in prison and a fine of up to 500,000 CFA francs. There is no legal protection and social attitudes are hostile. Public affection between any couple, same-sex or not, is unusual here and best avoided entirely.",
+          "severity": "essential",
+          "do": "Travel informed: LGBTQ+ visitors should expect to be discreet in public",
+          "dont": "Don't assume N'Djamena's international scene offers any legal shelter"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a shop in N'Djamena to buy water. What do you say?",
+      "options": [
+        "'Bonjour' and your order together, to save everyone time",
+        "'As-salaam alaykum', then wait for the reply and the questions that follow",
+        "Nothing — you hand over the money and point at what you want",
+        "'Kef halak?' straight away, skipping the salaam"
+      ],
+      "answer": 1,
+      "explain": "The salaam opens everything in Chad, Muslim or not, and it's followed by several rounds of questions about health and family before any business.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You're introduced to a Chadian woman in a headscarf at a meeting. What do you do?",
+      "options": [
+        "Offer your hand firmly — a handshake is universal",
+        "Kiss her once on each cheek, as in francophone offices",
+        "Nod without speaking and move on to the next person",
+        "Wait; if no hand comes, put your right hand on your heart and nod"
+      ],
+      "answer": 3,
+      "explain": "Many observant Muslim women don't shake hands with men. The hand-to-heart is a complete and warm greeting, not a consolation prize.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "Dinner is served on a mat on the floor from one large communal bowl. What's correct?",
+      "options": [
+        "Shoes off, feet tucked back, right hand, eat only from the part in front of you",
+        "Shoes on, kneel up, and take the best pieces from the centre as the guest",
+        "Ask for your own plate so you aren't sharing germs with everyone",
+        "Use your left hand for the boule and your right for the sauce"
+      ],
+      "answer": 0,
+      "explain": "You eat from your own arc of the shared bowl with the right hand only, and soles of feet pointed at people are a real insult.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "Where in Chad is a beer with dinner an unremarkable thing?",
+      "options": [
+        "Anywhere — Chad has no religious norms around drinking",
+        "Only in hotels licensed to serve foreigners",
+        "Mainly in the largely Christian south; not in the Muslim north and east",
+        "Only in the dry season, when clean water is scarce"
+      ],
+      "answer": 2,
+      "explain": "Bili-bili millet beer and Gala lager are part of southern life, but drinking in the Muslim north or in an observant household will offend.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "Your host presses a third helping on you and you're genuinely full. What do you do?",
+      "options": [
+        "Say 'no thank you' once and firmly; it will be respected",
+        "Refuse warmly two or three times, praising the food each time",
+        "Accept it and leave it untouched on your plate",
+        "Say you have a stomach problem so nobody insists again"
+      ],
+      "answer": 1,
+      "explain": "A single refusal is heard as politeness rather than a decision. Repeating it warmly is how a real 'no' gets communicated here.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Your driver says he'll collect you at eight tomorrow, insha'Allah. What should you do?",
+      "options": [
+        "Nothing — it's a firm commitment with a religious flourish on top",
+        "Find another driver; it means he isn't planning to come",
+        "Take it as a genuine intention, and confirm again the same morning",
+        "Offer more money to turn it into a definite yes"
+      ],
+      "answer": 2,
+      "explain": "'Insha'Allah' sits between 'I hope so' and 'that's out of my hands'. Re-confirming on the day is normal here, not distrustful.",
+      "difficulty": 1,
+      "category": "communication"
+    },
+    {
+      "q": "Which piece of clothing is actually illegal to wear in public in Chad?",
+      "options": [
+        "A full-face veil such as a niqab or burqa",
+        "A headscarf covering the hair",
+        "A long embroidered jellabiya",
+        "A knee-length skirt"
+      ],
+      "answer": 0,
+      "explain": "Chad banned all full-face coverings nationwide in 2015 after suicide bombings in N'Djamena. Headscarves are completely normal.",
+      "difficulty": 3,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "When is the worst time to schedule a meeting at a Chadian ministry?",
+      "options": [
+        "Early on a Monday morning",
+        "Mid-morning on a Tuesday",
+        "First thing on a Wednesday",
+        "Friday around midday"
+      ],
+      "answer": 3,
+      "explain": "Friday prayers empty offices from about noon and many don't reopen at all. Mornings are the productive part of the Chadian day.",
+      "difficulty": 1,
+      "category": "businessWork"
+    },
+    {
+      "q": "You want a photo of the bridge over the Chari on your way out of N'Djamena. What do you do?",
+      "options": [
+        "Take it from the car window without stopping",
+        "Don't — bridges, checkpoints and official sites are strictly off limits",
+        "Ask the soldier on duty to be in the shot so it's clearly allowed",
+        "Take it and delete it if anyone objects"
+      ],
+      "answer": 1,
+      "explain": "Photographing bridges, military, police, the airport or government buildings gets cameras seized and people detained, and Chad has required tourist photo permits.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "It's Ramadan and you're walking through N'Djamena at two in the afternoon, very thirsty. What do you do?",
+      "options": [
+        "Drink discreetly from a bottle while you keep walking",
+        "Ask a shopkeeper for water; shops are exempt from the fast",
+        "Wait until you're indoors and out of public view",
+        "Drink openly — the fast only applies to Chadian citizens"
+      ],
+      "answer": 2,
+      "explain": "Eating, drinking or smoking in front of people who are fasting is a genuine offence to them, and the whole day's rhythm shifts to after sunset.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "السلام عليكم",
+      "roman": "As-salaam alaykum",
+      "english": "Peace be upon you (hello)",
+      "context": "The universal opener; the reply is 'Wa alaykum as-salaam'"
+    },
+    {
+      "native": "كيف حالك",
+      "roman": "Kef halak?",
+      "english": "How are you?",
+      "context": "Follows the salaam; answer 'Al-hamdulillah' — thanks be to God"
+    },
+    {
+      "native": "شكرا",
+      "roman": "Shukran",
+      "english": "Thank you",
+      "context": "Add 'jazilan' — 'shukran jazilan' — for thank you very much"
+    },
+    {
+      "native": "من فضلك",
+      "roman": "Min fadlak",
+      "english": "Please",
+      "context": "Say 'min fadlik' if you're speaking to a woman"
+    },
+    {
+      "native": "عفوا",
+      "roman": "Afwan",
+      "english": "Excuse me / you're welcome",
+      "context": "To squeeze past, get attention, or answer someone's thank you"
+    },
+    {
+      "native": "مع السلامة",
+      "roman": "Ma'a as-salaama",
+      "english": "Goodbye",
+      "context": "Literally 'go with safety'; said to whoever is leaving"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Return the salaam and give the greeting its full three or four rounds",
+    "Right hand only for eating, giving and receiving — the left is unclean",
+    "Face coverings are illegal in public; shoulders and knees stay covered",
+    "Camera away near bridges, checkpoints, soldiers and government buildings",
+    "Bring euros in cash — cards and ATMs are near useless outside big hotels",
+    "Yellow fever certificate is required on entry; carry passport copies too"
+  ],
+  "taboos": [
+    {
+      "title": "Eating or drinking in public during Ramadan",
+      "why": "Roughly half the country is fasting from dawn to sunset, and doing it visibly is a real offence that will sour a whole street's welcome."
+    },
+    {
+      "title": "Wearing a full-face veil",
+      "why": "Chad banned burqas and niqabs nationwide in 2015 after suicide bombings in the capital, and the police enforce the ban on the street."
+    },
+    {
+      "title": "Criticising the president or the army",
+      "why": "Chad's politics are tightly policed and people have been detained over less. It also puts the Chadian you're talking to at risk, not just you."
+    },
+    {
+      "title": "Giving or receiving with the left hand",
+      "why": "The left hand is reserved for the bathroom, so using it to hand over food, money or a gift reads as a deliberate insult."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Showing the soles of your feet",
+      "meaning": "Deeply rude when sitting on a mat or cushions. Tuck your feet under you or off to one side.",
+      "warning": true
+    },
+    {
+      "gesture": "Beckoning with an upturned palm and a crooked finger",
+      "meaning": "How you summon an animal. Wave with the whole hand held palm down instead.",
+      "warning": true
+    },
+    {
+      "gesture": "Right hand flat on the heart after greeting",
+      "meaning": "The polite alternative to a handshake, especially between men and women. Learn it and use it.",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "The oldest known hominin skull, nicknamed Toumaï and roughly seven million years old, was dug out of Chad's Djurab desert in 2001.",
+    "Lake Chad, once one of Africa's largest lakes, has shrunk by around 90 per cent since the 1960s, and the fishing villages moved with the water.",
+    "In the Ennedi desert, the Guelta d'Archei gorge shelters a stranded population of crocodiles — survivors from when the Sahara was green.",
+    "Emi Koussi in the Tibesti mountains, at 3,415 metres, is the highest point in the entire Sahara."
+  ],
+  "tipping": {
+    "summary": "Not a Chadian custom, but expected in hotels and by guides and drivers who work with visitors",
+    "restaurant": "Round up; 10% in N'Djamena's international places",
+    "taxi": "Agree the fare before you get in; no tip on top",
+    "hotel": "500 CFA a bag; more for a driver who waits all day",
+    "cafeBar": "Leave the small coins, or nothing at all"
+  },
+  "bestPhrase": "As-salaam alaykum (Peace be upon you) — the greeting that works in every corner of Chad"
+}

@@ -1,0 +1,464 @@
+{
+  "id": "bs",
+  "tagline": "Say good morning first — everything else follows",
+  "overview": "The Bahamas is an Atlantic archipelago of some 700 islands that is far more formal, more Christian and more conservative than the beach photographs suggest. Courtesy is the currency: you greet before you ask, you dress like you respect yourself, and you let a conversation take the time it takes. Nassau and Freeport run on cruise ships and offshore banking, while the Family Islands run on everybody knowing everybody's grandmother.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 2,
+    "directness": 3,
+    "personalSpace": 3,
+    "hierarchy": 3,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "Good mornin'",
+    "roman": "Good mornin'",
+    "english": "Good morning",
+    "note": "Said out loud to the whole room — the shop, the bus, the waiting room — before you say anything else, followed by a warm handshake for an introduction."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Bahamian manners are formal in a way that surprises visitors who came for the beach. The greeting is not a nicety, it is the price of admission to any conversation at all.",
+      "rules": [
+        {
+          "title": "Greet the room before you ask anything",
+          "body": "Walk into a shop, a bank, a government office or a jitney and say 'Good morning' or 'Good afternoon' out loud to the room before you say another word. Launching straight into your question is heard as rude, and you will often be served slowly or not at all until you fix it. The greeting switches at noon and again in the evening, and people do keep track.",
+          "severity": "essential",
+          "do": "Say 'Good morning' to the whole room, then ask your question",
+          "dont": "Open with 'Excuse me, where's the...' before greeting anyone"
+        },
+        {
+          "title": "Sir, ma'am, Mr and Miss",
+          "body": "Titles are used generously and sincerely — sir and ma'am to strangers, Mr or Miss plus a first name for people you know slightly, so Miss Sandra rather than Sandra. Anyone older than you is never addressed by bare first name. Church titles like Pastor, Deacon and Bishop are used in ordinary conversation too, not only inside the building.",
+          "severity": "important",
+          "do": "Use sir and ma'am with strangers, Mr or Miss plus first name locally",
+          "dont": "First-name an older Bahamian you have only just met"
+        },
+        {
+          "title": "Slow down and finish the pleasantries",
+          "body": "'How you doin'?' expects a real answer, and even a two-minute transaction is preceded by a short exchange about the weather, the day or the traffic. Rushing a cashier or a taxi driver straight to the point is the most common visitor mistake in Nassau. Handshakes are warm and often held; friends greet each other with a fist bump or a hand on the shoulder.",
+          "severity": "important",
+          "do": "Answer 'How you doin'?' properly and ask it back before business",
+          "dont": "Cut a greeting short because you are in a hurry"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Bahamian eating is social, generous and built on conch, and the best of it happens at plastic tables outdoors. Alcohol is easy to find; the culture around it is not rowdy.",
+      "rules": [
+        {
+          "title": "It's conch, and it's pronounced konk",
+          "body": "Conch is the national food — cracked conch, conch fritters, conch salad chopped raw in front of you with lime, sour orange, onion and goat pepper — and the ending is hard: konk. Say it with a soft 'ch' and you have announced yourself before the order lands. Eat it at a fish fry rather than a hotel buffet.",
+          "severity": "good-to-know",
+          "do": "Order conch salad at Arawak Cay and watch them chop it fresh",
+          "dont": "Ask for 'conch' with a soft ch and expect to be understood"
+        },
+        {
+          "title": "Wait for grace",
+          "body": "In many Bahamian homes and at plenty of gatherings, someone says grace before anyone eats and the whole table waits. Sit still with your hands in your lap whether or not you share the faith; a bowed head is enough. Starting before the host, or before grace, is the clearest possible sign you were not raised right.",
+          "severity": "important",
+          "do": "Sit still and let someone say grace before you lift a fork",
+          "dont": "Start eating the moment the plate lands in front of you"
+        },
+        {
+          "title": "Sunday runs on a different clock",
+          "body": "Sunday morning belongs to church: many shops and restaurants open late or not at all, and liquor stores generally stay closed. Sunday dinner at home is the big meal of the week — peas n' rice, baked macaroni, chicken, potato salad, guava duff — and an invitation to it is a real compliment. Shop on Saturday and plan Sunday around the island's rhythm.",
+          "severity": "important",
+          "do": "Buy your food and drink on Saturday and treat Sunday as slow",
+          "dont": "Count on shops or a liquor store being open Sunday morning"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Bahamian homes are opened readily and fed enormously, and the expectations sit closer to the American South than to the Caribbean stereotype.",
+      "rules": [
+        {
+          "title": "Never arrive empty-handed",
+          "body": "Turning up to a Bahamian home with nothing in your hands is noticed. A cake, a bottle of rum, a bag of fruit or something for the children all work, and imported chocolate or wine goes down well because it is expensive here. Greet every person in the house individually rather than only your host.",
+          "severity": "important",
+          "do": "Bring rum, a cake or a gift for the kids, and greet each person",
+          "dont": "Arrive with nothing and greet only the person who invited you"
+        },
+        {
+          "title": "Compliment the cook, and eat",
+          "body": "Portions are large and a refusal is heard as a comment on the cooking. Take a modest first plate so you can accept a second, and say specifically what you liked — the peas n' rice, the mac, the duff. Bahamian macaroni is a baked, sliceable dish that people take seriously; treating it as an afterthought will be noticed.",
+          "severity": "good-to-know",
+          "do": "Take seconds of one dish and name what you liked about it",
+          "dont": "Wave the food away because you are full — it lands as a slight"
+        },
+        {
+          "title": "Don't be the loud guest",
+          "body": "Hospitality here comes with decorum: you don't help yourself to the fridge, you don't wander into other rooms, and you don't get visibly drunk in someone's house. Plenty of church-going families do not drink at all, so ask before you produce a bottle. Offer to help clear up — the offer counts even when it is refused.",
+          "severity": "important",
+          "do": "Ask before opening a bottle and offer to help with the dishes",
+          "dont": "Roam the house or raid the fridge like you are at home"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Bahamian English is a full dialect with its own grammar, and conversation is warm, direct and unhurried. Volume rises fast in fun and drops fast when someone feels disrespected.",
+      "rules": [
+        {
+          "title": "Don't imitate the dialect",
+          "body": "Bahamian dialect — 'ain no', 'errbody', 'bey' for a mate, 'sip sip' for gossip — is a real language variety and locals switch in and out of it fluently. Visitors who try it on sound like they are doing an impression, and it lands badly. Enjoy it, ask what a word means, and speak your own English.",
+          "severity": "important",
+          "do": "Ask what a word means — people enjoy explaining 'sip sip' and 'bey'",
+          "dont": "Mimic the accent, however affectionately you mean it"
+        },
+        {
+          "title": "The Bahamas is not the Caribbean",
+          "body": "Geographically the islands sit in the Atlantic, north of Cuba, rather than in the Caribbean Sea, and Bahamians will correct you. They are also not Jamaican: jerk is not the national dish, reggae is not the local sound, and rake-and-scrape and Junkanoo are. Lumping the country into a generic 'the islands' is the quickest way to look uninterested.",
+          "severity": "important",
+          "do": "Say 'the Bahamas' and ask which island someone is from",
+          "dont": "Call it the Caribbean or assume everything here is Jamaican"
+        },
+        {
+          "title": "Family Islands, not Out Islands",
+          "body": "The islands beyond New Providence and Grand Bahama are the Family Islands; the older brochure term 'Out Islands' sounds like out of the way and is not how people describe home. Ask which island someone's family is from and you will get a real conversation, because almost every Nassau resident has roots in Eleuthera, Cat Island, Andros or Exuma.",
+          "severity": "good-to-know",
+          "do": "Ask 'which island your family from?' — it opens people right up",
+          "dont": "Say 'Out Islands', or treat Nassau as the whole country"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "This is a country that dresses. Neat, pressed and covered is the default off the sand, and swimwear has a very short leash indeed.",
+      "rules": [
+        {
+          "title": "Swimwear stays at the beach",
+          "body": "Bikinis, board shorts and bare chests are for the beach and the pool, and nowhere else. Walking into a shop, a restaurant or downtown Nassau in swimwear or shirtless reads as genuine disrespect and is one of the loudest tourist tells there is. Keep a shirt and a cover-up in your bag for the walk back.",
+          "severity": "essential",
+          "do": "Cover up the second you step off the beach or the boat",
+          "dont": "Wander Bay Street shirtless or in a bikini top"
+        },
+        {
+          "title": "Church means your best clothes",
+          "body": "Bahamian congregations dress magnificently — suits, hats, heels — and visitors are genuinely welcome but expected to make the effort. That means covered shoulders and knees, no jeans or shorts, and shoes rather than flip-flops. Photographing the congregation during a service is not on; ask afterwards if you want a picture.",
+          "severity": "important",
+          "do": "Wear a collared shirt or a dress and put your camera away",
+          "dont": "Slide into a Sunday service in shorts and flip-flops"
+        },
+        {
+          "title": "Neatness beats comfort",
+          "body": "Bahamians dress carefully even in the heat — pressed shirts, real shoes, hair done — and looking scruffy reads as carelessness rather than as being on holiday. Nassau's banking and legal district is properly formal, with suits and ties despite forty degrees outside. Scruffy visitors get slower service almost everywhere.",
+          "severity": "good-to-know",
+          "do": "Pack one smart outfit for dinner, church or any office visit",
+          "dont": "Assume a resort country means you can dress like a backpacker"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Nassau is a serious offshore financial centre with a British-derived professional culture, wrapped around a much more relaxed social clock.",
+      "rules": [
+        {
+          "title": "Formal on paper, relaxed on the clock",
+          "body": "Meetings are suited, titled and procedurally correct — this is a Westminster-derived legal and banking world — but start times drift, and 'just now' can mean ten minutes or tomorrow. Be punctual yourself, build slack into the day, and confirm the afternoon before. Government offices in particular run at their own speed.",
+          "severity": "important",
+          "do": "Arrive on time, confirm the day before and pad your schedule",
+          "dont": "Show visible frustration when things run late — it costs you"
+        },
+        {
+          "title": "Introductions open the doors",
+          "body": "The Bahamas is small enough that everyone in a given sector knows everyone, so a warm introduction from the right person beats any cold approach. Expect the first meeting to be substantially social, and expect your reputation to cross the island by that afternoon. Never criticise a competitor by name.",
+          "severity": "important",
+          "do": "Get introduced by someone local before approaching a firm cold",
+          "dont": "Speak badly of a rival — it will get back within the day"
+        },
+        {
+          "title": "Bahamians run the room",
+          "body": "Bahamianisation policy reserves many roles for citizens and foreign workers need permits, so the person across the table is very likely a Bahamian professional with a UK or US degree. Assuming the expat in the room is the decision-maker, or treating local staff as junior, is a serious misread that people notice immediately.",
+          "severity": "important",
+          "do": "Address the senior Bahamian in the room as the decision-maker",
+          "dont": "Assume a foreign consultant outranks the local executive"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Getting around is cheap and slightly improvised, money is easy because US dollars work everywhere, and the rules of the road come as a genuine surprise.",
+      "rules": [
+        {
+          "title": "Drive on the left in an American car",
+          "body": "The Bahamas drives on the left as a British legacy, but most cars are imported from Florida with the steering wheel on the left as well, so you sit on the wrong side of the car for the side of the road. Overtaking and roundabouts take real concentration, and roundabouts run clockwise with traffic already on them having priority.",
+          "severity": "essential",
+          "do": "Say 'left, left, left' out loud at every junction on day one",
+          "dont": "Pull out to the right out of habit, especially after a beach day"
+        },
+        {
+          "title": "Jitneys: wave it down, pay on the way out",
+          "body": "Nassau's jitney minibuses run fixed numbered routes for a little over a dollar, stop wherever you flag them, and you pay the driver in cash as you get off rather than when you board. Say 'Bus stop, driver' when you want out. They stop running in the early evening and don't cross to Paradise Island, so plan the way home.",
+          "severity": "good-to-know",
+          "do": "Carry small bills and pay the driver on your way off the bus",
+          "dont": "Stand at a marked stop waiting for a timetable that doesn't exist"
+        },
+        {
+          "title": "US dollars in, Bahamian change out",
+          "body": "The Bahamian dollar is pegged one-to-one to the US dollar and both circulate interchangeably, so you can pay in US notes and get a mix of both back. Spend the Bahamian notes before you fly out, because they are difficult to change abroad. There is 10% VAT on almost everything and a service charge is often already on the bill.",
+          "severity": "good-to-know",
+          "do": "Spend your Bahamian notes locally before you leave the country",
+          "dont": "Take a wad of Bahamian dollars home expecting to change it"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "The Bahamas is intensely Christian and socially conservative underneath the resort veneer, and the law is stricter than the beach bar suggests.",
+      "rules": [
+        {
+          "title": "Church is the centre of everything",
+          "body": "The Bahamas has one of the highest densities of churches anywhere on earth, and faith runs through politics, schooling, music and daily speech — 'God willing' and 'blessed' are ordinary conversation, not performance. Baptist, Anglican, Catholic and Pentecostal congregations all carry weight. Mocking religion, or arguing atheism at a dinner table, ends the evening.",
+          "severity": "important",
+          "do": "Take an invitation to church as the compliment that it is",
+          "dont": "Joke about religion or push back hard on someone's faith"
+        },
+        {
+          "title": "Cannabis is illegal, whatever you heard",
+          "body": "Reform legislation passed in 2024 but has not been brought into force, so possession is still prosecuted under the Dangerous Drugs Act and visitors are arrested for small amounts, often with a night in custody. A foreign medical card counts for nothing. Whoever is offering on the beach is either the risk or the reason you get caught, and harder drugs carry very long sentences.",
+          "severity": "essential",
+          "do": "Turn down every beach offer, however casual it sounds",
+          "dont": "Assume decriminalisation happened, or that a medical card helps"
+        },
+        {
+          "title": "LGBTQ+: legal, not embraced",
+          "body": "Same-sex activity has been legal since 1991 and the age of consent is equal, but there is no same-sex marriage, no anti-discrimination protection, and public opinion is strongly conservative on the subject. Resorts and cruise ships are comfortable; a settlement on a Family Island is a very different environment. Discretion in public is the practical advice.",
+          "severity": "essential",
+          "do": "Keep affection for the resort and read the room everywhere else",
+          "dont": "Assume Family Island communities share resort attitudes"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a hardware shop in Nassau needing directions. What comes out of your mouth first?",
+      "options": [
+        "'Sorry to bother you, could you help me?'",
+        "'Good morning' — to the room, before anything else",
+        "'Excuse me, where's Bay Street?'",
+        "'Hi there, quick question for you'"
+      ],
+      "answer": 1,
+      "explain": "The greeting is compulsory, said aloud to everyone present. Skipping it is read as rudeness and you will be helped slowly, if at all.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You come off Cable Beach and want lunch at a restaurant a street inland. What do you do?",
+      "options": [
+        "Go as you are — it's a beach country",
+        "Sit outside so nobody minds the swimwear",
+        "Pull on a shirt and a cover-up before you leave the sand",
+        "Ask the restaurant whether swimwear is acceptable"
+      ],
+      "answer": 2,
+      "explain": "Swimwear off the beach reads as genuine disrespect in the Bahamas, not as casual holiday dress. Cover up the moment you leave the sand.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You have rented a car in Nassau. What is the arrangement on the road?",
+      "options": [
+        "Drive on the left, in a car with the wheel on the left",
+        "Drive on the right, like in Florida",
+        "Drive on the left, in a right-hand-drive car",
+        "Either side is acceptable outside built-up areas"
+      ],
+      "answer": 0,
+      "explain": "The Bahamas keeps British left-hand driving but imports American left-hand-drive cars, so you sit on the wrong side of the car. Junctions need real concentration.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "It's Sunday morning in Nassau and you want to buy beer and groceries. What's the reality?",
+      "options": [
+        "Everything opens at the usual time",
+        "Only the cruise-port shops are open",
+        "Shops are open but bars are closed",
+        "Most shops open late and liquor stores are generally shut"
+      ],
+      "answer": 3,
+      "explain": "Sunday morning belongs to church. Buy what you need on Saturday and treat Sunday as a genuinely slow day everywhere except the resorts.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "A friendly man on the beach quietly offers you weed. What is the legal position?",
+      "options": [
+        "Decriminalised since 2024 — a small fine at worst",
+        "Still illegal and prosecuted; tourists do get arrested",
+        "Legal for personal use, illegal to buy",
+        "Legal if you hold a medical card from home"
+      ],
+      "answer": 1,
+      "explain": "The 2024 reform law was never brought into force, so the old Dangerous Drugs Act still applies and small-quantity arrests of visitors continue.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "How should you refer to Eleuthera, Andros and Exuma when talking to Bahamians?",
+      "options": [
+        "The Out Islands",
+        "The Lesser Bahamas",
+        "The Family Islands",
+        "The Caribbean islands"
+      ],
+      "answer": 2,
+      "explain": "Family Islands is the term Bahamians use; 'Out Islands' is a dated brochure phrase that sounds like out of the way. And the Bahamas sits in the Atlantic, not the Caribbean.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You've been invited to Sunday dinner at a Bahamian home. What's the right approach?",
+      "options": [
+        "Bring a cake or rum, greet everyone, and wait for grace",
+        "Arrive empty-handed so nobody feels obliged to reciprocate",
+        "Bring nothing but offer to pay toward the food",
+        "Bring wine and start eating when your plate is filled"
+      ],
+      "answer": 0,
+      "explain": "Arriving with something is expected, every person present gets greeted individually, and nobody touches food until grace has been said.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Your Nassau meeting was set for 10am and at 10:25 nobody has appeared. What now?",
+      "options": [
+        "Leave and send a firm email about professionalism",
+        "Call repeatedly until someone picks up",
+        "Ask reception to page the whole department",
+        "Wait comfortably — lateness is normal and visible irritation costs you"
+      ],
+      "answer": 3,
+      "explain": "Bahamian business is formal in form but relaxed on time. Showing frustration damages the relationship far more than the delay damages your day.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "You get on a Nassau jitney heading downtown. When and how do you pay?",
+      "options": [
+        "Cash to the driver as you get off, not when you board",
+        "Card tap on the reader by the door as you board",
+        "Cash into the box beside the driver on boarding",
+        "Buy a ticket in advance at a kiosk"
+      ],
+      "answer": 0,
+      "explain": "Jitneys take cash paid to the driver on the way out. Carry small bills and say 'Bus stop, driver' when you want to get off.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "You want to order the national dish. How do you say the word?",
+      "options": [
+        "'Conch' with a soft ch, as in 'church'",
+        "'Con-sha'",
+        "'Konk', with a hard k ending",
+        "'Coansh'"
+      ],
+      "answer": 2,
+      "explain": "It's konk. The pronunciation is the single fastest way to sound like you have been here before, and it opens a conversation every time.",
+      "difficulty": 1,
+      "category": "dining"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Good mornin'",
+      "roman": "Good mornin'",
+      "english": "Good morning",
+      "context": "The compulsory opener; switches to 'good afternoon' at noon"
+    },
+    {
+      "native": "How you doin'?",
+      "roman": "How you doin'?",
+      "english": "How are you?",
+      "context": "Expects a real answer — 'I'm good, and you?' keeps it going"
+    },
+    {
+      "native": "Thank you, ma'am",
+      "roman": "Thank you, ma'am",
+      "english": "Thank you",
+      "context": "Sir and ma'am are standard here, not stiff — use them freely"
+    },
+    {
+      "native": "Excuse me, please",
+      "roman": "Excuse me, please",
+      "english": "Excuse me / please",
+      "context": "Opens a request politely, once you have greeted the room"
+    },
+    {
+      "native": "Sorry 'bout that",
+      "roman": "Sorry 'bout that",
+      "english": "Sorry",
+      "context": "Everyday apology; a real mistake earns 'I'm very sorry'"
+    },
+    {
+      "native": "God bless",
+      "roman": "God bless",
+      "english": "Goodbye (blessing)",
+      "context": "A very common Bahamian parting, from strangers as well as friends"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Greet the room before you ask anything — 'Good morning' opens doors",
+    "Cover up the moment you leave the sand; swimwear in town offends",
+    "Drive on the left in a left-hand-drive car — take junctions slowly",
+    "Pay the jitney driver on your way off, in small bills",
+    "Check every bag for stray ammunition before you fly in",
+    "Spend Bahamian dollars before you leave — US dollars work anyway"
+  ],
+  "taboos": [
+    {
+      "title": "Carrying ammunition, even a single round",
+      "why": "The Bahamas prosecutes possession of any ammunition and visitors have been jailed over one forgotten round in a bag. Empty and check every pocket of your luggage before you fly."
+    },
+    {
+      "title": "Taking conch or shells home",
+      "why": "Queen conch is a protected, CITES-listed species with size limits and a closed season. Taking meat or shells out without a permit means confiscation at the airport and a fine."
+    },
+    {
+      "title": "Photographing people without asking",
+      "why": "Bahamians are not scenery. Pointing a lens at a market vendor, a fisherman or someone's children without a word causes real offence, and Junkanoo close-ups still need a nod."
+    },
+    {
+      "title": "Making light of Hurricane Dorian",
+      "why": "The 2019 storm killed dozens, left hundreds missing and flattened much of Abaco and Grand Bahama. Families are still rebuilding; it is not a weather anecdote."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Sucking the teeth (steups)",
+      "meaning": "A wet sucking sound through the teeth signalling contempt or exasperation. You will hear it constantly — never aim it at anyone.",
+      "warning": true
+    },
+    {
+      "gesture": "A raised hand from a passing car",
+      "meaning": "Drivers wave at other drivers and at pedestrians, especially on the Family Islands. Not returning it reads as unfriendly.",
+      "warning": false
+    },
+    {
+      "gesture": "Pointing a finger at a person",
+      "meaning": "Escalates any disagreement fast. Use an open hand, palm up, if you need to indicate someone.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "The Bahamas has around 700 islands and 2,000 cays, but only about 30 are inhabited — an empty beach is genuinely easy to find.",
+    "Junkanoo, the Boxing Day and New Year parade, is judged like a sport: groups spend all year and serious money on crepe-paper costumes, then argue about the results for months.",
+    "Andros sits beside one of the world's largest barrier reefs and is riddled with blue holes, flooded vertical caves that drop hundreds of metres.",
+    "The swimming pigs of Big Major Cay in the Exumas are feral, excellent swimmers, and nobody can agree on how they got there."
+  ],
+  "tipping": {
+    "summary": "15% is standard and often already added — read the bill before you tip twice",
+    "restaurant": "15%, unless gratuity is already printed on the bill",
+    "taxi": "15% of the agreed fare",
+    "hotel": "$1-2 a bag; $3-5 a day for housekeeping",
+    "cafeBar": "$1 a drink at the bar; coins in the jar at a cafe"
+  },
+  "bestPhrase": "Good mornin' (good morning) — said to the whole room, before anything else"
+}

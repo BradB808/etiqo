@@ -1,0 +1,464 @@
+{
+  "id": "kp",
+  "tagline": "Two guides, one script — follow it exactly",
+  "overview": "North Korea is the most tightly scripted country you will ever visit: you arrive on an organised tour, you travel with two Korean guides and a driver, and the itinerary is agreed long before you land. Inside that frame the etiquette is recognisably Korean — age and rank order everything, you pour for others and never for yourself, and the older person's hand comes first. What is unique here is that respect for the Kim family is not a social preference but an enforced rule, and almost everything that gets visitors into serious trouble comes down to two things: photographs, and images of the leaders.",
+  "cultureProfile": {
+    "formality": 5,
+    "punctuality": 5,
+    "directness": 2,
+    "personalSpace": 3,
+    "hierarchy": 5,
+    "expressiveness": 2
+  },
+  "greeting": {
+    "native": "안녕하십니까",
+    "roman": "Annyonghasimnikka",
+    "english": "Hello (formal)",
+    "note": "A short bow from the waist with your arms at your sides; handshakes happen with foreigners, but let the Korean offer their hand first."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Greetings here are Korean and pitched at the highest politeness level in the language — the DPRK kept the formal speech endings the South has largely softened. Everything you hear will sound more ceremonious than the Korean you may have learned in Seoul.",
+      "rules": [
+        {
+          "title": "Bow first, shake hands second",
+          "body": "A short bow from the waist, arms at your sides, is the default opening for everyone from your guide to a factory manager. Handshakes are common with foreigners but let the Korean offer first, and when you shake with someone older or senior, support your right forearm with your left hand. Sustained eye contact during the bow is not expected and reads as challenging.",
+          "severity": "important",
+          "do": "Bow from the waist and let the older person offer their hand first",
+          "dont": "Don't hug, backslap or use first names when you meet someone"
+        },
+        {
+          "title": "Use the full title, never just 'Kim'",
+          "body": "Kim Il Sung is referred to as President Kim Il Sung, Kim Jong Il as General or Chairman Kim Jong Il, and Kim Jong Un as Marshal or Respected Comrade Kim Jong Un. Surnames alone, first names alone, nicknames and anything jokey land as a deliberate insult. This is the single most common way well-meaning visitors put their guides in an impossible position.",
+          "severity": "essential",
+          "do": "Say 'President Kim Il Sung' and 'Marshal Kim Jong Un' in full, every time",
+          "dont": "Don't shorten the leaders' names or make jokes about them, ever"
+        },
+        {
+          "title": "Dongmu means comrade, and it's literal",
+          "body": "North Koreans address each other as 동무 (dongmu, comrade) among equals and 동지 (dongji) for someone senior — a usage that has all but vanished from South Korean speech. People are also addressed by role rather than name: teacher, director, driver, guide. Foreigners aren't expected to use dongmu and shouldn't try it as a joke, but you'll hear it constantly.",
+          "severity": "good-to-know",
+          "do": "Address people by their role — guide, teacher, director — rather than first name",
+          "dont": "Don't call someone 'comrade' as a gag; it isn't a costume here"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Meals are set menus in state restaurants, usually laid out in individual brass or stainless dishes with a spoon and flat metal chopsticks. The drinking is a far bigger part of the evening than most visitors expect, and it is where guides relax.",
+      "rules": [
+        {
+          "title": "Spoon for rice and soup, chopsticks for the rest",
+          "body": "Korean table logic splits the work: the spoon handles rice and soup, the flat metal chopsticks handle the side dishes, and you don't hold both at once. The rice bowl stays on the table — lifting it to your mouth is a Chinese or Japanese habit, not a Korean one. Never stand chopsticks upright in rice; that is how food is offered to the dead.",
+          "severity": "important",
+          "do": "Eat rice with the spoon and leave the bowl flat on the table",
+          "dont": "Don't lift your rice bowl or plant chopsticks upright in it"
+        },
+        {
+          "title": "Two hands to receive, never pour your own",
+          "body": "The senior person pours for you and you take the glass with two hands, or with your right hand while your left touches your forearm. You then watch their glass all evening and refill it before they ask. Drinking beside someone clearly older, turn your head slightly away as you swallow. Soju, ginseng liquor and Taedonggang beer come out fast, and the toast is 위하여 (wihayo).",
+          "severity": "important",
+          "do": "Receive drinks with two hands and refill everyone's glass but your own",
+          "dont": "Don't top up your own glass while an older person's sits empty"
+        },
+        {
+          "title": "Naengmyeon is Pyongyang's signature",
+          "body": "Pyongyang naengmyeon — buckwheat noodles in chilled beef broth with pear, cucumber and a slice of egg — is the dish the city is famous for, and Okryu-gwan is the restaurant everyone is taken to. A small bowl of warm noodle-cooking water arrives first and you drink it. Add the vinegar and mustard yourself, mix hard, and eat quickly while it's still properly cold.",
+          "severity": "good-to-know",
+          "do": "Drink the warm noodle water served first, then dress and mix your naengmyeon",
+          "dont": "Don't let the cold noodles sit — they're at their best in the first minutes"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "You will not be invited into a private home, so hospitality happens in restaurants, on the bus and around your guides. The gift culture that actually matters is what you decided to put in your suitcase before you flew.",
+      "rules": [
+        {
+          "title": "Pack small gifts for guides and driver",
+          "body": "Foreign cigarettes, good chocolate, instant coffee, whisky, cosmetics and children's stationery are all genuinely welcome and entirely normal. Hand them over quietly towards the end of the trip rather than on arrival, give with two hands, and don't turn it into a public presentation in front of the whole group.",
+          "severity": "good-to-know",
+          "do": "Pack chocolate, coffee or a bottle of whisky and hand it over with two hands",
+          "dont": "Don't distribute gifts publicly on day one like you're handing out aid"
+        },
+        {
+          "title": "No religious or foreign political material",
+          "body": "Bibles and religious tracts, foreign books about the Kim family or North Korea, and South Korean films and music are confiscated at minimum and can lead to detention. Missionary activity is prosecuted as a serious crime rather than treated as a misunderstanding. Your bag and your phone's contents are inspected on arrival, and the officers know exactly what they are looking for.",
+          "severity": "essential",
+          "do": "Leave religious texts, books about Korea and South Korean media at home",
+          "dont": "Don't attempt to hand out anything religious — it is treated as a crime"
+        },
+        {
+          "title": "Buy the flowers at Mansudae",
+          "body": "The visit to Mansudae Grand Monument, where the bronze figures of Kim Il Sung and Kim Jong Il stand, includes buying a bouquet from the stall nearby for a few euros, laying it at their feet as a group, then stepping back and bowing together. This is on essentially every itinerary and is not presented as optional. Buy the flowers before anyone has to ask you to.",
+          "severity": "essential",
+          "do": "Buy a bouquet at the stand and bow with the group at Mansudae",
+          "dont": "Don't opt out of the group bow and leave your guides to explain you"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Conversation is warmer than most visitors expect and narrower than they hope. Guides are well-read, funny and genuinely curious about your country; a defined set of subjects is simply closed, and pushing at them costs them, not you.",
+      "rules": [
+        {
+          "title": "Don't test your guides with politics",
+          "body": "Questions about famine, prison camps, defectors, the succession or whether people actually believe the official history put your guides at real risk — they are accountable for everything said in front of them, long after you have flown home. Ask instead about military service, housing, school, what their apartment is like, what they cook. You will learn considerably more.",
+          "severity": "essential",
+          "do": "Ask about daily life — housing, schooling, food, what they do at weekends",
+          "dont": "Don't push on camps, famine or defectors just to see what they'll say"
+        },
+        {
+          "title": "Don't talk up the South",
+          "body": "The state calls itself 조선 (Choson) and refers to the South as 남조선 (Nam Choson). Praising South Korean wealth, films or music is a bad idea for everyone in the room, and the political line has hardened — Kim Jong Un has publicly abandoned the unification goal and reframed the South as a separate, hostile state, so it is no longer even a hopeful subject.",
+          "severity": "important",
+          "do": "Say 'the DPRK' or 'Choson' and let your guides raise the South if they wish",
+          "dont": "Don't praise South Korea's economy, dramas or music in conversation"
+        },
+        {
+          "title": "Joke about soju, not the system",
+          "body": "North Koreans joke constantly — about drinking, football, the driver's parking, foreigners' inability to handle a third soju. What does not translate is irony aimed at the state, the leaders or the guides' script, including the sarcastic aside you think only your friend heard. Tour buses carry other tourists, and other tourists have reported people before.",
+          "severity": "important",
+          "do": "Joke about soju, football and your own country as much as you like",
+          "dont": "Don't make sarcastic asides about the propaganda, even under your breath"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Nobody expects a suit on the bus, but there are specific places where your clothing is inspected at the door. 'Smart' here means covered, neat and clean rather than fashionable — look at how carefully Pyongyang residents dress and match it.",
+      "rules": [
+        {
+          "title": "Kumsusan means your best clothes",
+          "body": "The Kumsusan Palace of the Sun, where Kim Il Sung and Kim Jong Il lie in state, enforces its dress code at the door: men in a collared shirt and trousers, ideally jacket and tie; women in a dress, skirt or smart trousers. Jeans, shorts, trainers, sportswear and anything ripped will get you turned back, and the whole group waits while it is sorted out.",
+          "severity": "essential",
+          "do": "Pack one smart outfit — collar, trousers, closed shoes — for the mausoleum",
+          "dont": "Don't turn up at Kumsusan in jeans or trainers; you will be refused entry"
+        },
+        {
+          "title": "No slogans, no flags, nothing ripped",
+          "body": "Clothing with political or military slogans, national flags, or anything that could read as mocking Korea will be picked up at customs or quietly flagged by your guides. Day to day, keep shoulders and knees covered, skip vests and very short shorts, and keep your shoes clean. Locals dress carefully in public, and scruffiness reads as disrespect for the occasion rather than as casual.",
+          "severity": "important",
+          "do": "Keep shoulders and knees covered and your shoes visibly clean",
+          "dont": "Don't wear slogan T-shirts, flags or anything jokey about Korea"
+        },
+        {
+          "title": "The lapel badge is not a souvenir",
+          "body": "The small red badge with the leaders' portraits worn on the left breast is issued to citizens, not sold, and asking to buy one — let alone pinning one on yourself for a photograph — is a serious misstep. The same applies to military caps and uniform items hawked at border markets. Stamps, propaganda posters, ginseng and Taedonggang beer are the sanctioned souvenirs.",
+          "severity": "essential",
+          "do": "Buy stamps, propaganda posters or ginseng products as souvenirs",
+          "dont": "Don't ask to buy, or try to wear, a leaders' portrait badge"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Almost nobody comes here on ordinary business — trade is heavily sanctioned and banking is closed. The professionals who do visit are diplomats, aid workers, academics, sports delegations and journalists, all working inside a tight, pre-agreed programme.",
+      "rules": [
+        {
+          "title": "Everything runs through a state body",
+          "body": "There is no independent counterpart to deal with. Tours go through the Korea International Travel Company or a partner agency; anything else goes through a ministry, and the programme is settled in writing weeks ahead. Adding a stop on the day is not a small ask — someone has to seek permission upwards, and a flat no is usually the fastest available answer.",
+          "severity": "important",
+          "do": "Submit every request in writing well in advance, then allow time for it",
+          "dont": "Don't spring an itinerary change on your guides and expect a yes"
+        },
+        {
+          "title": "Sanctions follow you home",
+          "body": "UN and national sanctions restrict what can move in and out, and carrying goods or money on behalf of anyone can create serious legal problems in your own country. Small souvenir purchases are generally fine; anything commercial is not. The DPRK usually issues visas on a separate slip rather than stamping your passport, but a visit still makes you ineligible for the US visa waiver scheme.",
+          "severity": "essential",
+          "do": "Check your own country's sanctions and declaration rules before you book",
+          "dont": "Don't carry anything commercial out for a third party, however small"
+        },
+        {
+          "title": "Rank speaks, and cards go with two hands",
+          "body": "Meetings are formal, seating follows rank, and the most senior person speaks for the group — cutting across them undoes the meeting. Business cards are offered and received with two hands and read properly before being placed on the table, never pocketed immediately. The closing dinner and its toasts do more relationship work than the meeting itself.",
+          "severity": "important",
+          "do": "Give and take cards with two hands and let the senior person lead",
+          "dont": "Don't direct your questions at the best English speaker instead of the boss"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Independent movement is the thing visitors most consistently misjudge. You do not walk out of the hotel and explore, and the rules around cameras and cash are the ones with real teeth.",
+      "rules": [
+        {
+          "title": "You don't leave the hotel alone",
+          "body": "Tourists stay in designated hotels — the Yanggakdo sits on an island in the Taedong River for a reason — and go out with guides on a route approved beforehand. Slipping away for a wander is the classic incident: it ends your trip and it lands your guides in trouble that outlasts your flight home. If you want a walk, ask; guides can often arrange one.",
+          "severity": "essential",
+          "do": "Ask your guides to arrange a walk rather than taking one yourself",
+          "dont": "Don't leave the hotel or the group unaccompanied, even for ten minutes"
+        },
+        {
+          "title": "Photograph only what you're cleared to",
+          "body": "The rules are specific: no soldiers, no checkpoints, no construction sites, nothing from a moving vehicle or train without permission, and nothing that reads as documenting poverty or disorder. Statues and portraits of the leaders must be framed whole — cropping a head, cutting off the legs or posing beside them is treated as desecration. Delete immediately if asked.",
+          "severity": "essential",
+          "do": "Ask before every photograph of people, soldiers or anything unscheduled",
+          "dont": "Don't crop a leader's statue, pose with it, or shoot from the bus window"
+        },
+        {
+          "title": "No internet, no cards, cash in euros",
+          "body": "There is no usable international internet, roaming or ATM; a Koryolink tourist SIM will call abroad but not to local numbers. Bring euros in small denominations for the whole trip — Chinese yuan and US dollars are also taken in tourist shops — and don't expect change in won. Do ride the Pyongyang metro: at around 110 metres deep it doubles as a bomb shelter.",
+          "severity": "essential",
+          "do": "Carry enough euros in small notes to cover the entire trip",
+          "dont": "Don't count on an ATM, a card, roaming or hotel Wi-Fi anywhere in the country"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "The state ideology is Juche — self-reliance — and the veneration of the Kim family operates with the seriousness of religion. The practical rule is simple: treat every image of a leader the way you would treat a sacred object, because that is precisely how it is treated here.",
+      "rules": [
+        {
+          "title": "Never fold, sit on or bin a leader's image",
+          "body": "Newspapers, magazines and pamphlets carry portraits of the leaders, and folding one across a face, sitting on it, using it to wrap something or throwing it in a bin is a genuine offence. Hand printed matter back to your guides rather than leaving it in a seat pocket or a hotel wastebasket. This is the rule most often broken by accident.",
+          "severity": "essential",
+          "do": "Hand any newspaper or leaflet back to your guides to dispose of properly",
+          "dont": "Don't fold, crumple, sit on or bin anything showing a leader's face"
+        },
+        {
+          "title": "Do not take anything, from anywhere",
+          "body": "In 2016 an American student took a propaganda banner from a staff area of his Pyongyang hotel and was sentenced to fifteen years' hard labour; he was released home in a coma and died. No poster, sign, stone or 'abandoned' object is worth that risk, and there is no consular protection here worth relying on. Buy from the state shops and touch nothing else.",
+          "severity": "essential",
+          "do": "Buy souvenirs from official shops and leave everything else where it is",
+          "dont": "Don't take a poster, sign or discarded object as a memento"
+        },
+        {
+          "title": "Faith and queer life stay entirely private",
+          "body": "The constitution names freedom of religion, but practice is confined to a handful of state-supervised churches and temples and missionary work is prosecuted as espionage. Same-sex relations are not explicitly criminalised, but there is no recognition, no public conversation and an official line that homosexuality does not occur here — so discretion is total, for visitors and locals alike.",
+          "severity": "essential",
+          "do": "Keep faith and relationships entirely private for the length of the trip",
+          "dont": "Don't hold a service, hand out tracts, or be openly affectionate in public"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Your guide mentions the founder of the country. How should you refer to him in reply?",
+      "options": [
+        "Kim, to keep it brief and neutral",
+        "President Kim Il Sung, in full",
+        "The Great Kim, which sounds respectful enough",
+        "Il Sung, using the given name as a sign of warmth"
+      ],
+      "answer": 1,
+      "explain": "The leaders are always named with their full title — President Kim Il Sung, General Kim Jong Il, Marshal Kim Jong Un. Shortening or nicknaming reads as a deliberate insult.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "At dinner your soju glass is empty and the older guide beside you has nearly finished hers. What do you do?",
+      "options": [
+        "Fill your own glass, then hers, to save her the trouble",
+        "Wait silently — pouring is the restaurant's job",
+        "Fill her glass first and let someone else fill yours",
+        "Ask the waiter to bring a fresh bottle for each of you"
+      ],
+      "answer": 2,
+      "explain": "Korean drinking runs on reciprocity: you never pour your own, you watch other people's glasses, and you receive with two hands when someone pours for you.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "Your group arrives at Mansudae Grand Monument. What is expected of you?",
+      "options": [
+        "Nothing — foreigners observe while Koreans lay flowers",
+        "A photograph with the statues, taken from close up",
+        "A donation in euros handed to your guide instead of flowers",
+        "Buying a bouquet at the stall, laying it, and bowing with the group"
+      ],
+      "answer": 3,
+      "explain": "Buying flowers and bowing together is a scheduled part of almost every itinerary. Sitting it out is a public problem for your guides, not a private choice.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Over dinner you're curious about the famine of the 1990s. What's the smart move?",
+      "options": [
+        "Ask your guide directly — she's been friendly all day",
+        "Ask a waiter instead, so your guide isn't put on the spot",
+        "Don't raise it; ask about housing, schooling or military service",
+        "Raise it as a joke so it can be laughed off if it lands badly"
+      ],
+      "answer": 2,
+      "explain": "Guides are accountable for everything said in front of them, long after you leave. Questions about daily life get you far more, at no cost to them.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "It's the morning of your visit to Kumsusan Palace of the Sun. What are you wearing?",
+      "options": [
+        "Collared shirt, trousers and closed shoes, ideally a jacket",
+        "Clean jeans and a smart jumper, which reads as respectful",
+        "Whatever you have — the dress code applies to Koreans only",
+        "Hiking clothes, since the approach involves a long walk"
+      ],
+      "answer": 0,
+      "explain": "Kumsusan enforces its dress code at the door. Jeans, trainers, shorts and sportswear get you turned away while the rest of the group waits.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You want to add an unscheduled stop at a market tomorrow. How do you ask?",
+      "options": [
+        "Mention it on the bus in the morning — guides can improvise",
+        "Skip asking and suggest it to the driver directly",
+        "Offer your guide a tip to make it happen quietly",
+        "Request it well in advance and accept that permission may not come"
+      ],
+      "answer": 3,
+      "explain": "Every stop is pre-approved through a state agency. Same-day changes require permission from above, so the honest answer is usually no.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "It's 9pm, you're bored, and the hotel lobby doors are open. What do you do?",
+      "options": [
+        "Take a short walk nearby and be back within twenty minutes",
+        "Stay in, or ask your guides to arrange a walk with you",
+        "Go out but leave your camera and passport behind",
+        "Ask another tourist to come along so you're not alone"
+      ],
+      "answer": 1,
+      "explain": "Leaving the hotel unaccompanied is the classic incident. It ends your trip and creates lasting problems for the guides responsible for you.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You want a photo of the bronze statues at Mansudae. Which framing is acceptable?",
+      "options": [
+        "A close crop on Kim Il Sung's face, which is the striking shot",
+        "You leaning in beside the statues for a fun pose",
+        "Both figures shown whole, head to foot, from a respectful distance",
+        "A shot from the waist up, taken quickly from the bus"
+      ],
+      "answer": 2,
+      "explain": "Images of the leaders must be complete. Cropping, cutting off limbs or posing alongside them is treated as desecration rather than as a photographic choice.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "You've finished with the Pyongyang Times in your hotel room. What do you do with it?",
+      "options": [
+        "Fold it into your bag as a souvenir of the trip",
+        "Leave it in the room bin like any other newspaper",
+        "Use it to wrap a fragile souvenir for the flight",
+        "Hand it back to your guides to dispose of"
+      ],
+      "answer": 3,
+      "explain": "The paper carries portraits of the leaders. Folding, binning or wrapping anything in it is a real offence, and it's the rule most often broken by accident.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "There's an unattended propaganda poster on a corridor wall at your hotel. What now?",
+      "options": [
+        "Leave it completely alone and buy a poster from the state shop",
+        "Photograph it, then quietly roll it up — nobody is watching",
+        "Ask a hotel worker if you can take it in exchange for cigarettes",
+        "Take it and declare it on the way out so it's above board"
+      ],
+      "answer": 0,
+      "explain": "A student who removed a banner from a Pyongyang hotel in 2016 was sentenced to fifteen years' hard labour and returned home in a coma. Nothing is worth that.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "안녕하십니까",
+      "roman": "Annyonghasimnikka",
+      "english": "Hello (formal)",
+      "context": "The all-purpose formal hello, and the register used here"
+    },
+    {
+      "native": "반갑습니다",
+      "roman": "Pangapsumnida",
+      "english": "Pleased to meet you",
+      "context": "The classic North Korean greeting; always gets a smile"
+    },
+    {
+      "native": "고맙습니다",
+      "roman": "Komapsumnida",
+      "english": "Thank you",
+      "context": "For anything from a poured drink to a day of guiding"
+    },
+    {
+      "native": "실례합니다",
+      "roman": "Sillyehamnida",
+      "english": "Excuse me / please forgive me",
+      "context": "To interrupt politely or squeeze past someone"
+    },
+    {
+      "native": "미안합니다",
+      "roman": "Mianhamnida",
+      "english": "I'm sorry",
+      "context": "A genuine apology, not a nudge past someone in a corridor"
+    },
+    {
+      "native": "안녕히 계십시오",
+      "roman": "Annyonghi kyesipsio",
+      "english": "Goodbye (to someone staying)",
+      "context": "Say it as you leave; 'annyonghi kasipsio' to someone departing"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Bring every euro you'll need in small notes — no cards, no ATMs",
+    "Pack one smart outfit for Kumsusan: collar, trousers, closed shoes",
+    "Ask before every photo, and never crop or pose with a leader's statue",
+    "Hand newspapers back to your guides rather than binning them",
+    "Leave Bibles, books on Korea and South Korean media at home",
+    "Take gifts for your guides and driver: coffee, chocolate, whisky"
+  ],
+  "taboos": [
+    {
+      "title": "Cropping or posing with a leader's image",
+      "why": "Portraits and statues must be photographed whole. Cutting off a head or striking a pose beside one is treated as desecration, and guides will make you delete it on the spot."
+    },
+    {
+      "title": "Discarding printed matter with a portrait",
+      "why": "Folding a newspaper across a leader's face, sitting on it or dropping it in a bin is a genuine offence — and the easiest mistake to make without noticing."
+    },
+    {
+      "title": "Wandering off from the group",
+      "why": "Unaccompanied movement ends your trip immediately and leaves your guides answering for you long after you've flown out. It is never worth the twenty minutes."
+    },
+    {
+      "title": "Interrogating guides about camps or defectors",
+      "why": "They are personally accountable for what is said in front of them. You will get the official answer, and they may get a problem that lasts far beyond your visit."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Giving or receiving with two hands",
+      "meaning": "The respectful form for anything handed over — a glass, a card, a gift. One hand alone, especially to someone older, reads as casual bordering on dismissive.",
+      "warning": false
+    },
+    {
+      "gesture": "Pointing a finger at a portrait or statue",
+      "meaning": "Jabbing a finger towards an image of a leader reads as disrespectful. Gesture with a flat open hand instead, the way your guides will.",
+      "warning": true
+    },
+    {
+      "gesture": "Beckoning palm-up with a crooked finger",
+      "meaning": "Used for animals across Korea and insulting when aimed at a person. Beckon with your palm facing down and all four fingers scooping.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "North Korea runs its own calendar: years are counted from Kim Il Sung's birth in 1912, so 2026 is Juche 115, printed beside the Gregorian date on newspapers and receipts.",
+    "The Pyongyang Metro sits around 110 metres underground — among the deepest systems on earth — with chandeliers, socialist-realist mosaics and an escalator ride of about three minutes.",
+    "In 2015 the country invented its own time zone, Pyongyang Time, putting itself thirty minutes behind Seoul, then quietly abolished it in 2018 to match the South again.",
+    "The 105-storey Ryugyong Hotel, a concrete pyramid begun in 1987, still dominates the Pyongyang skyline and has never opened to guests."
+  ],
+  "tipping": {
+    "summary": "Not official, near-universal in practice — budget 5-10 euros a day each for guides and driver",
+    "restaurant": "Included in your tour cost; nothing extra expected",
+    "taxi": "Not applicable — you travel by assigned coach or car",
+    "hotel": "A euro or two for porters; nothing else is expected",
+    "cafeBar": "Round up in euros at the hotel bar"
+  },
+  "bestPhrase": "반갑습니다 (Pangapsumnida) — 'pleased to meet you', the classic North Korean greeting and the fastest way to get a smile out of a stranger"
+}

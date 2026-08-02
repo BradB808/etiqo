@@ -1,0 +1,688 @@
+{
+  "id": "se",
+  "tagline": "Lagom — just enough is exactly right",
+  "overview": "Sweden runs on two quiet engines: lagom, the belief that the correct amount of anything is the moderate amount, and jantelagen, the old northern instinct that nobody should behave as if they are better than anyone else. The result is a country that is flat, punctual, scrupulously fair and deeply uncomfortable with fuss, where a great deal gets communicated by what nobody says out loud. Visitors read the reserve as coldness for about three days, then get invited to a summer house and quietly recalibrate.",
+  "cultureProfile": {
+    "formality": 2,
+    "punctuality": 5,
+    "directness": 3,
+    "personalSpace": 5,
+    "hierarchy": 1,
+    "expressiveness": 2
+  },
+  "greeting": {
+    "native": "Hej",
+    "roman": "Hej",
+    "english": "Hi / Hello",
+    "note": "Say it with a firm handshake and steady eye contact when you're introduced — to every adult in the room and to the children too — and expect a hug instead once you count as a friend."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Sweden abolished formality in the 1960s and never went back. The du-reformen swept away titles and the formal 'ni' in a single generation, leaving a country where the prime minister and the person restocking the milk fridge get the same word.",
+      "rules": [
+        {
+          "title": "Hej works on everyone, from toddlers to kings",
+          "body": "Swedish has a formal 'ni', but using it on an adult now sounds either archaic or faintly sarcastic — older Swedes in particular may hear it as being called old. Everyone is 'du' and everyone is on first-name terms, including your client's chief executive and the surgeon operating on you. Titles like doctor or director are simply never spoken aloud.",
+          "severity": "important",
+          "do": "Use hej and first names with absolutely everyone, whatever their age or rank",
+          "dont": "Don't reach for 'ni' or a job title thinking it sounds respectful — it lands as odd"
+        },
+        {
+          "title": "Handshake now, hug later",
+          "body": "A first meeting means a firm handshake with unbroken eye contact, given individually to each person present rather than waved at the group. Children get a handshake too, and they will offer their hand. Once you're friends the handshake is replaced by a hug — but you wait to be hugged first, and cheek-kissing is a French import that never took.",
+          "severity": "important",
+          "do": "Shake every hand in the room individually, children included, and hold eye contact",
+          "dont": "Don't go in for cheek kisses or a hug on a first meeting — it reads as pushy"
+        },
+        {
+          "title": "Never leave without saying hejdå",
+          "body": "Slipping out of a party unnoticed is considered genuinely rude in Sweden, however crowded the room. You do a lap, say hejdå or tack för idag to each person, and thank the host at the door. The same applies to a shared office at the end of the day.",
+          "severity": "important",
+          "do": "Do a goodbye lap before you leave any gathering, however small",
+          "dont": "Don't do the disappearing act — it gets noticed and it gets mentioned"
+        },
+        {
+          "title": "Small talk isn't the warm-up act",
+          "body": "Swedes generally don't chat to strangers in queues, lifts or bus seats, and the silence is not a judgement on you — it's considered a courtesy, leaving people alone. Conversation starts once there's an actual reason for it. If you do want to talk, weather, football and complaining about train delays are safe openers.",
+          "severity": "good-to-know",
+          "do": "Let the silence be, and open with something practical rather than performed cheer",
+          "dont": "Don't read the quiet as hostility — nobody is ignoring you on purpose"
+        },
+        {
+          "title": "Tack för senast: thank them for last time",
+          "body": "When you next see someone who fed you, hosted you or took you out — even six months later — you open with 'tack för senast'. It closes the loop on the hospitality, and Swedes notice its absence more than they notice its presence. A text the morning after is the modern shortcut, but the phrase still gets said in person.",
+          "severity": "good-to-know",
+          "do": "Say 'tack för senast' the next time you meet anyone who hosted you",
+          "dont": "Don't assume a thank-you at the door settled it — the phrase is a ritual"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Swedish eating runs early and runs on schedule: lunch between 11:30 and 13:00, dinner often on the table by six. The two things that carry real ceremony are fika and the toast, and both are about the group rather than the food.",
+      "rules": [
+        {
+          "title": "Fika is an event, not a coffee break",
+          "body": "Fika is coffee plus something sweet — a kanelbulle, a slice of cake, seven kinds of biscuit if someone's grandmother is involved — taken sitting down with other people, often twice a day. Workplaces schedule it, and skipping it to look industrious reads as antisocial rather than committed. If a Swede invites you to fika, they are offering you an hour of their attention.",
+          "severity": "important",
+          "do": "Say yes to every fika invitation and sit down properly for it",
+          "dont": "Don't take your coffee back to your desk while everyone else is at the table"
+        },
+        {
+          "title": "Lock eyes for the whole skål",
+          "body": "At a Swedish table you do not touch your glass until the host says skål. When it comes, you raise the glass, meet the eyes of each person in turn, drink, and meet their eyes again before setting it down. It is done unhurriedly and slightly solemnly, and at a formal dinner the host toasts first and the guest of honour replies.",
+          "severity": "important",
+          "do": "Make eye contact before and after the sip, going round the whole table",
+          "dont": "Don't drink your first glass before the host has raised theirs"
+        },
+        {
+          "title": "Dinner is at six, not nine",
+          "body": "Swedes eat middag early: a family dinner at 17:00 is unremarkable and an invitation for 19:00 is already on the late side. Lunch is a full hot meal, and every town has restaurants doing 'dagens lunch' — a set plate with salad, bread and coffee — for a fixed price between about 11:30 and 13:30. Outside Stockholm and Gothenburg, kitchens can close by 21:00.",
+          "severity": "good-to-know",
+          "do": "Eat a proper hot lunch and take the dagens deal — best value in the country",
+          "dont": "Don't turn up hungry at 21:30 in a small town expecting a kitchen to be open"
+        },
+        {
+          "title": "Systembolaget is the only bottle shop",
+          "body": "Anything over 3.5% alcohol is sold exclusively by Systembolaget, the state monopoly. It opens roughly 10:00 to 18:00 or 19:00 on weekdays, closes at 15:00 on Saturdays and does not open on Sundays or public holidays — so Friday afternoon is genuinely busy. You must be 20 to buy there and 18 to drink in a bar or restaurant, and staff card anyone who looks under 25.",
+          "severity": "essential",
+          "do": "Buy your wine before 15:00 on Saturday and carry photo ID",
+          "dont": "Don't expect supermarkets to sell anything stronger than 3.5% folköl"
+        },
+        {
+          "title": "Split it to the krona",
+          "body": "Swedes split bills precisely and without embarrassment, usually by one person paying and everyone Swishing their exact share within the minute. Nobody performs a fight over the bill, and grandly picking up the tab for a group can make people uncomfortable rather than grateful. If you genuinely want to pay, say 'jag bjuder' before the meal, not after it.",
+          "severity": "good-to-know",
+          "do": "Offer to split, and settle up on the spot rather than promising to sort it later",
+          "dont": "Don't grab the whole bill as a gesture unless you announced it beforehand"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "A Swedish home is a private place and an invitation into one is a real step, not a throwaway. Everything about the visit — the hour, the shoes, the amount of food — will have been planned in advance, and the best guest works with the plan.",
+      "rules": [
+        {
+          "title": "Shoes off just inside the door",
+          "body": "Shoes come off in the hall of every Swedish home, at a dinner party as much as a casual visit, and this holds even when your host politely says you can keep them on. Nobody does. Six months of slush and gravel makes it non-negotiable, so wear socks you're happy to be seen in, and for a dressy occasion bring indoor shoes in a bag and change at the door.",
+          "severity": "essential",
+          "do": "Take your shoes off in the hall before you go any further in",
+          "dont": "Don't take 'oh, you don't have to' literally — you really do have to"
+        },
+        {
+          "title": "Seven o'clock means seven o'clock",
+          "body": "Swedish social invitations are treated like appointments. Arriving fifteen minutes early is worse than arriving fifteen minutes late, because your host is still in the shower and the plan doesn't have a slot for you yet. Walking around the block until the exact minute is normal, widely practised Swedish behaviour.",
+          "severity": "important",
+          "do": "Ring the bell on the hour, not before it",
+          "dont": "Don't turn up early to be helpful — nobody is ready and nobody wants help yet"
+        },
+        {
+          "title": "Flowers, unwrapped, at the door",
+          "body": "Bring flowers, a bottle from Systembolaget, or good chocolate. Swedish florists wrap in paper for transport, and you take the paper off before you hand the bouquet over. Avoid white lilies and chrysanthemums, which are funeral flowers, and don't bring a dish of food unless you were asked to — it implies the catering needed rescuing.",
+          "severity": "important",
+          "do": "Strip the wrapping off flowers before handing them to your host",
+          "dont": "Don't arrive with white lilies or an uninvited casserole"
+        },
+        {
+          "title": "Say tack för maten before you stand up",
+          "body": "Every guest, including small children, says 'tack för maten' to the person who cooked before leaving the table. Offer to help clear and wash up; the offer is usually refused but it is expected. Compliment the food plainly and once — extravagant praise makes a Swedish host squirm.",
+          "severity": "important",
+          "do": "Thank the cook by name with 'tack för maten' and offer to clear the table",
+          "dont": "Don't leave the table in silence or pile on theatrical compliments"
+        },
+        {
+          "title": "Meals are planned for the invited",
+          "body": "Swedish households cook for the exact number of people expected, and dropping in unannounced at six o'clock puts your host in a genuinely awkward spot. Text first, even to close friends, even to say you're two streets away. Older households were known for sending visiting children off to play while the family ate; that's fading fast in cities, but the planning instinct behind it isn't.",
+          "severity": "good-to-know",
+          "do": "Message before you visit and be explicit about whether food is involved",
+          "dont": "Don't just ring someone's doorbell around a mealtime and hope"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Swedes are direct about facts and indirect about conflict. Information is delivered plainly, disagreement is softened almost out of existence, and silence is a working part of the conversation rather than a gap in it.",
+      "rules": [
+        {
+          "title": "Let the silence sit there",
+          "body": "A pause of several seconds after you speak is normal and means the person is genuinely thinking, not stalling or disagreeing. Interrupting is treated as rude in a way it isn't in Britain or Italy, and talking over a pause makes you look nervous. Wait, and you'll usually get a more considered answer than you would have got anywhere else.",
+          "severity": "important",
+          "do": "Count to five in your head before filling a gap in the conversation",
+          "dont": "Don't talk over the pause or repeat your point louder to fill it"
+        },
+        {
+          "title": "Nobody here is impressed by impressive",
+          "body": "Jantelagen is the unwritten rule that you shouldn't think you're special, and it still shapes how Swedes present themselves: achievements get mentioned in passing or not at all, and 'det var inget' — it was nothing — is the standard response to praise. Selling yourself hard in a Swedish room actively costs you credibility. Let the work show and let someone else say it's good.",
+          "severity": "important",
+          "do": "Understate your successes and give credit to the team you worked with",
+          "dont": "Don't open with your job title, your salary band or a list of your wins"
+        },
+        {
+          "title": "'Vi får se' is a polite no",
+          "body": "Swedes avoid a flat refusal, so no arrives wrapped: 'vi får se' (we'll see), 'det kan vi kanske titta på' (we could maybe look at that), or a thoughtful hum followed by a change of subject. None of these means yes, and none of them means come back and push harder. Read the enthusiasm level rather than the words.",
+          "severity": "important",
+          "do": "Treat a lukewarm 'we'll see' as a decline and move on gracefully",
+          "dont": "Don't press for a clear yes or no — it forces a confrontation nobody wants"
+        },
+        {
+          "title": "Two clicks quieter than you think",
+          "body": "Swedish public volume is low. A conversation at a Stockholm café that would be perfectly ordinary in New York or Naples will turn heads, and speakerphone anywhere in public is a small social crime. Long-distance trains have a designated tyst avdelning, the quiet carriage, where phone calls are genuinely not tolerated.",
+          "severity": "important",
+          "do": "Drop your voice indoors and take calls outside or in the train vestibule",
+          "dont": "Don't make a call in the tyst avdelning, even a short one"
+        },
+        {
+          "title": "The humour is dry to the point of flat",
+          "body": "Swedish comedy runs on understatement, irony and a completely straight face, and the punchline often arrives with no signal that a joke has been made. Self-deprecation always lands; teasing an individual in front of a group usually doesn't. If you can't tell whether a Swede is joking, they probably are.",
+          "severity": "good-to-know",
+          "do": "Play along with the deadpan and aim your jokes at yourself",
+          "dont": "Don't take a straight-faced absurdity at face value or repeat a joke twice"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "The Swedish look is quiet money without the money: well-cut, well-maintained, mostly monochrome, and built around whatever the weather is doing. Effort is fine, flashiness isn't.",
+      "rules": [
+        {
+          "title": "Black, navy, grey, and no logos",
+          "body": "Swedish dressing is minimal and unfussy: good denim, clean trainers, a well-cut coat, very little pattern. Visible designer branding, heavy jewellery and a deep tan read as trying too hard rather than as success. Nobody will comment — that's rather the point — but you'll notice you're the brightest thing on the metro.",
+          "severity": "good-to-know",
+          "do": "Dress well but plainly, and keep the palette dark and simple",
+          "dont": "Don't wear anything with a large visible logo expecting it to impress"
+        },
+        {
+          "title": "No bad weather, only bad clothes",
+          "body": "'Det finns inget dåligt väder, bara dåliga kläder' is a genuine national article of faith, and it means outdoor plans happen in rain, sleet and darkness. Swedes layer properly, own waterproof boots, and wear reflective strips in winter when it's dark by three in the afternoon. Turning up to a walk in a fashion coat marks you instantly.",
+          "severity": "important",
+          "do": "Bring waterproof boots, real layers and something reflective for the dark months",
+          "dont": "Don't cancel an outdoor plan because of rain — nobody else will"
+        },
+        {
+          "title": "Smart casual beats a suit",
+          "body": "Swedish offices are famously informal: knitwear, a shirt without a tie, decent trainers, and this goes right up to senior management in tech, media and much of industry. Full suits appear mainly in law, banking and government. Overdressing for a first meeting doesn't signal respect here, it signals that you've misread the room.",
+          "severity": "good-to-know",
+          "do": "Aim for smart casual and add a jacket only if the sector is genuinely formal",
+          "dont": "Don't wear a three-piece suit to a Stockholm startup"
+        },
+        {
+          "title": "Naked in the sauna is normal",
+          "body": "In a Swedish sauna — at a gym, a hotel, a friend's summer house — you sit on a towel with nothing on, and single-sex saunas are almost always textile-free. Mixed public saunas usually ask for swimwear, so check the sign or ask. Nudity here is unremarkable and non-sexual, and skinny-dipping in a lake afterwards is a national pastime rather than a scandal.",
+          "severity": "good-to-know",
+          "do": "Sit on a towel, and do whatever the other people in the sauna are doing",
+          "dont": "Don't wear swimming shorts in a single-sex sauna, and don't stare at anyone"
+        },
+        {
+          "title": "Coat off, hat off, into the garderob",
+          "body": "Outdoor coats come off indoors — in restaurants, bars, theatres and homes — and many Stockholm venues run a compulsory cloakroom charging around 30 to 50 kronor. Hats come off inside too. Keeping your coat on at a restaurant table looks like you're about to leave.",
+          "severity": "good-to-know",
+          "do": "Budget a small cloakroom fee and hand your coat over on the way in",
+          "dont": "Don't drape a bulky winter coat over your chair in a busy restaurant"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Swedish working life is flat, consensual and jealously protective of the hours outside it. Decisions take longer than you expect and then stick, because by the time they're announced everybody has already agreed.",
+      "rules": [
+        {
+          "title": "Meetings start and end on the minute",
+          "body": "A 10:00 meeting starts at 10:00 with everyone seated, and a meeting booked until 11:00 ends at 11:00 whether or not you're finished. Agendas are circulated in advance and people read them. Arriving five minutes late without a message is genuinely noticed, and 'the traffic' is not a currency here.",
+          "severity": "essential",
+          "do": "Be in the room two minutes early, and message immediately if you'll be late",
+          "dont": "Don't run over the booked end time — the next calendar entry is real"
+        },
+        {
+          "title": "The boss facilitates, you decide together",
+          "body": "Swedish hierarchy is the flattest in Europe. A manager chairs, summarises and unblocks rather than issuing instructions, and a junior person contradicting a director in an open meeting is normal rather than career-limiting. If you want the room's real view, ask the quietest person directly — they'll tell you.",
+          "severity": "important",
+          "do": "Invite the whole table to speak, including the most junior people present",
+          "dont": "Don't go over someone's head to their manager — it destroys trust instantly"
+        },
+        {
+          "title": "Förankring: the slow yes that sticks",
+          "body": "Förankring means anchoring a decision with everyone it touches before it is made. That is why a Swedish company will take three weeks to say yes and then execute faster than anyone else. Pushing for a decision in the room forces a no, because the person opposite you cannot commit on behalf of colleagues who haven't been consulted.",
+          "severity": "important",
+          "do": "Build in consultation time and ask who else needs to be brought along",
+          "dont": "Don't apply deadline pressure to force a decision — it reads as bad faith"
+        },
+        {
+          "title": "Everyone leaves at half four",
+          "body": "Swedish offices empty between 16:00 and 17:00 because nursery pickup is a hard stop and nobody apologises for it. Evening and weekend email is not expected and mostly not answered. Parental leave is long and taken by both parents, so colleagues vanish for months without it being remarkable, and July is a write-off — most of the country is at a summer house.",
+          "severity": "important",
+          "do": "Schedule anything important between September and June, and before 16:00",
+          "dont": "Don't plan a Swedish deal push in July, or expect replies after hours"
+        },
+        {
+          "title": "Skip the business-card ritual",
+          "body": "Cards are handed over casually or not at all; you'll more often just connect on LinkedIn or swap emails. Corporate gifts and lavish hospitality are actively awkward, and Sweden's bribery rules are strict enough that public-sector counterparts may decline even a paid lunch. A good coffee and a clear proposal outperform anything you could wrap.",
+          "severity": "good-to-know",
+          "do": "Send a short follow-up email with the details rather than handing over gifts",
+          "dont": "Don't bring a gift to a public-sector meeting — it can create a real problem"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Sweden is a country of orderly systems that mostly go unexplained because everyone already knows them. Learn the ticket machine, the payment app and the recycling bins and you'll pass for a local from behind.",
+      "rules": [
+        {
+          "title": "Take a number before you queue",
+          "body": "Pharmacies, Systembolaget, bakeries, post counters, tyre shops and government offices all run on kölappar — numbered tickets from a small machine near the door. There is no visible line, just people standing around watching a screen, and waiting at the counter without a number means you'll be politely ignored forever. Look for the machine before you look for the queue.",
+          "severity": "important",
+          "do": "Find the ticket machine on the way in and check which category you need",
+          "dont": "Don't walk up to a free counter without a number — you'll be sent back"
+        },
+        {
+          "title": "Bring a card; cash is nearly dead",
+          "body": "Sweden is one of the most cashless countries on earth. Cafés, museums, buses and even some churches display a 'vi hanterar inte kontanter' sign and genuinely cannot take notes, and locals settle everything between themselves with Swish. A contactless card or phone covers you everywhere, a wallet full of kronor doesn't, and rounding up is all the tip anyone expects.",
+          "severity": "essential",
+          "do": "Carry a contactless card or phone as your main payment method",
+          "dont": "Don't rely on cash — plenty of places are unable to accept it at all"
+        },
+        {
+          "title": "Never take the seat beside a stranger",
+          "body": "On a bus or train, Swedes fill the empty double seats first and only sit next to someone once there is no alternative. At a bus stop people space themselves along the pavement rather than bunching up. None of this is unfriendliness — it is the same instinct that makes people say tack when the doors open — so give people the metre they're giving you.",
+          "severity": "good-to-know",
+          "do": "Take an empty pair of seats if one exists, and stand for elderly passengers",
+          "dont": "Don't sit right beside someone when half the carriage is free"
+        },
+        {
+          "title": "Sorting your rubbish is not optional",
+          "body": "Every building has separate bins for food waste, paper, plastic, metal, coloured and clear glass, and general waste, and putting the wrong thing in the wrong bin is the sort of thing neighbours leave notes about. Cans and plastic bottles carry a pant deposit of one to two kronor: feed them into the machine at any supermarket and you get a voucher back.",
+          "severity": "important",
+          "do": "Sort your waste properly and return cans and bottles at the supermarket pant machine",
+          "dont": "Don't bin deposit cans or dump mixed rubbish in the nearest container"
+        },
+        {
+          "title": "Allemansrätten: the right to roam",
+          "body": "The right of public access lets you walk, swim, ski, forage berries and mushrooms and pitch a tent for a single night on almost any uncultivated land, including private property — provided you stay out of sight of houses, disturb nothing and leave nothing behind. It does not cover gardens, crops, driving off-road, or fires during a summer eldningsförbud, which is announced regularly and enforced.",
+          "severity": "important",
+          "do": "Camp one night well away from homes, carry everything out, and check fire bans",
+          "dont": "Don't pitch within sight of a house, cross a garden, or light a fire during a ban"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Sweden is one of the most secular societies in the world and one of the most rule-abiding, an unusual combination that surprises visitors. Very little here is sacred; quite a lot is nonetheless simply not done.",
+      "rules": [
+        {
+          "title": "Church on the calendar, not on Sunday",
+          "body": "Around half the population still belongs to the Church of Sweden, but weekly attendance is tiny and faith is treated as a private matter you don't raise with strangers. What survives is the calendar: Lucia processions on 13 December, Christmas celebrated at lunchtime on the 24th, and Midsummer, which most Swedes would defend more fiercely than Easter. Sweden also has a large Muslim minority, and Ramadan is very visible in Malmö and Södertälje.",
+          "severity": "good-to-know",
+          "do": "Get yourself invited to a Midsummer lunch — it is the real national holiday",
+          "dont": "Don't ask a Swede about their religious beliefs on a first meeting"
+        },
+        {
+          "title": "Drugs: zero tolerance means zero",
+          "body": "Sweden's drug policy is among the strictest in Europe, and unlike most of its neighbours it criminalises consumption itself, not merely possession. Police can require a blood or urine test on reasonable suspicion alone, and testing positive is an offence even if you carry nothing and smoked it in Copenhagen. Cannabis is included, with no soft edge whatsoever, and a conviction can end a visa.",
+          "severity": "essential",
+          "do": "Treat all drugs as entirely off the table for the whole trip",
+          "dont": "Don't assume Nordic liberalism extends to cannabis — it does the opposite"
+        },
+        {
+          "title": "One beer puts you over the limit",
+          "body": "The drink-driving limit is 0.02% blood alcohol, effectively zero and a fraction of the UK or US threshold. Roadside breath tests are routine, including mid-morning, and penalties run from heavy income-scaled fines to prison for higher readings. Swedes simply don't drink if they're driving, and 'I'll only have one' is not a plan anyone here recognises.",
+          "severity": "essential",
+          "do": "Nominate a driver who drinks nothing at all, or take the train",
+          "dont": "Don't drive the morning after a heavy night — you may still be over"
+        },
+        {
+          "title": "Tread carefully on immigration and Sápmi",
+          "body": "Two subjects run hot: immigration and integration, which dominate Swedish politics and split opinion hard, sometimes within the same family; and the rights of the Sami, the Indigenous people of Sápmi in the north, whose reindeer-herding land is in genuine legal conflict with mining and forestry. Both are worth asking about with curiosity; neither is worth an outsider's hot take.",
+          "severity": "important",
+          "do": "Ask open questions and listen — Swedes will discuss both at length if you're genuine",
+          "dont": "Don't arrive with a settled opinion about Swedish immigration policy"
+        },
+        {
+          "title": "Equality is law, not opinion",
+          "body": "Gender equality is built into the structure of Swedish life, from shared parental leave to who does the school run, and a casually sexist remark will kill a room faster than swearing would. The same goes for homophobia: same-sex marriage has been legal since 2009, Sweden was the first country in the world to allow legal gender change in 1972, and Stockholm Pride is a mainstream civic event. Same-sex couples hold hands anywhere in the country without concern.",
+          "severity": "essential",
+          "do": "Assume equality as the baseline in every conversation and every joke",
+          "dont": "Don't try out a 'harmless' gendered joke to break the ice — it won't"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You're introduced to the chief executive of a Swedish company at a conference. How do you address her?",
+      "options": [
+        "Fru Direktör, using her formal title",
+        "By her first name, with a handshake",
+        "Fru plus her surname, until told otherwise",
+        "As 'ni', the formal Swedish you"
+      ],
+      "answer": 1,
+      "explain": "The du-reformen of the 1960s wiped out titles and the formal 'ni'. First names go all the way to the top, and reaching for a title sounds strange rather than respectful.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "A Swedish colleague who cooked you dinner last month walks into the office. What's the standard opener?",
+      "options": [
+        "'Hur mår du?' before anything else",
+        "'Tack så mycket' for the invitation",
+        "'Tack för senast'",
+        "'Förlåt' for not being in touch"
+      ],
+      "answer": 2,
+      "explain": "'Tack för senast' thanks someone for the last time you met, however long ago. It closes the hospitality loop, and its absence gets noticed.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "Your Swedish host raises a glass and says skål. What exactly do you do?",
+      "options": [
+        "Drink first, then look around the table",
+        "Clink every glass before drinking",
+        "Say skål back and drink quickly",
+        "Meet each person's eyes, drink, meet them again"
+      ],
+      "answer": 3,
+      "explain": "The Swedish skål is an eye-contact ritual: you look at each person before the sip and again after it, unhurriedly. Clinking is optional; the eye contact isn't.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "It's 16:00 on a Saturday and you want a bottle of wine for dinner. Where do you go?",
+      "options": [
+        "Nowhere — Systembolaget shut at 15:00 and shops sell only weak beer",
+        "Any supermarket, where wine is sold until 20:00",
+        "A restaurant, which can sell you a bottle to take away",
+        "Systembolaget, which is open until 19:00 on Saturdays"
+      ],
+      "answer": 0,
+      "explain": "Systembolaget has a monopoly on anything above 3.5% and closes at 15:00 on Saturdays and all day Sunday. Supermarkets stock only folköl at 3.5% or less.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You step into a Swedish flat for dinner. What's the first thing you do?",
+      "options": [
+        "Hand over the wine before anything else",
+        "Ask where to put your coat",
+        "Take your shoes off",
+        "Compliment the flat and sit down"
+      ],
+      "answer": 2,
+      "explain": "Shoes come off in the hall of every Swedish home, at every kind of gathering, even when the host says you don't have to. Nobody takes that offer.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You're invited to a Swedish home at 19:00 and reach the street door at 18:52. What now?",
+      "options": [
+        "Ring the bell — early is polite",
+        "Wait outside until 19:00, then ring",
+        "Ring and apologise for being early",
+        "Text to say you'll be twenty minutes late"
+      ],
+      "answer": 1,
+      "explain": "Early is worse than late in Sweden, because the plan has a slot for you at exactly seven. Circling the block until the hour is completely normal behaviour here.",
+      "difficulty": 3,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You pitch an idea in a Swedish meeting and get several seconds of total silence. What's happening?",
+      "options": [
+        "They disagree and are being polite about it",
+        "They didn't follow your English",
+        "They're waiting for you to keep talking",
+        "They're thinking — the pause is normal"
+      ],
+      "answer": 3,
+      "explain": "Swedish conversation leaves genuine thinking room after someone speaks. Filling the gap makes you look nervous; waiting gets you a more considered answer.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You ask a Swedish colleague to join your project and she says 'vi får se'. What did you just hear?",
+      "options": [
+        "A soft no",
+        "A yes, pending a date",
+        "A request for more detail",
+        "An invitation to ask her manager"
+      ],
+      "answer": 0,
+      "explain": "Swedes avoid flat refusals, so no arrives as 'we'll see' or 'we could maybe look at that'. Pushing harder forces the confrontation the phrase exists to avoid.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You arrive at a Stockholm restaurant on a January evening in a heavy coat. What happens to it?",
+      "options": [
+        "It stays on the back of your chair",
+        "You fold it into your bag",
+        "It goes to the cloakroom, often for a small fee",
+        "You hang it on a hook by your table"
+      ],
+      "answer": 2,
+      "explain": "Many Swedish venues run a compulsory garderob charging around 30 to 50 kronor. Keeping a bulky coat at the table looks like you're about to leave.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "A Swedish friend invites you into the sauna at her family's summer house. What do you wear?",
+      "options": [
+        "Swimming shorts, always",
+        "Nothing — nudity is standard and unremarkable",
+        "A towel wrapped around you throughout",
+        "Whatever you were wearing outside"
+      ],
+      "answer": 1,
+      "explain": "Single-sex Swedish saunas are textile-free and nobody thinks anything of it. You sit on a towel rather than wear one; mixed public saunas usually ask for swimwear.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "A Swedish meeting is booked 10:00 to 11:00 and at 10:58 there's still no decision. What happens?",
+      "options": [
+        "It runs on until the matter is settled",
+        "The most senior person decides on the spot",
+        "Everyone votes to break the deadlock",
+        "It ends on time and picks up later"
+      ],
+      "answer": 3,
+      "explain": "The booked end time is as real as the start time, and everyone's next calendar entry is genuine. Decisions get anchored between meetings, not forced inside one.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You need a decision from a Swedish company by Friday. What's the smart move?",
+      "options": [
+        "Give them room to consult everyone involved",
+        "Escalate to the CEO, who can override the team",
+        "Set a hard deadline and apply pressure",
+        "Take the senior manager for a long lunch"
+      ],
+      "answer": 0,
+      "explain": "Förankring means anchoring a decision with everyone it touches first. The yes takes longer, then holds — and going over someone's head destroys trust instantly.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "You walk into a Swedish pharmacy where six people are standing around vaguely. First move?",
+      "options": [
+        "Join the back of the line",
+        "Take a numbered ticket from the machine",
+        "Ask who was last in",
+        "Go straight to a free counter"
+      ],
+      "answer": 1,
+      "explain": "Swedish queues are invisible because they run on kölappar. Without a number you can stand at a free counter indefinitely and be politely ignored.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You want to wild camp in a Swedish forest under allemansrätten. Which of these is actually allowed?",
+      "options": [
+        "Staying a week in the same spot",
+        "Pitching within sight of a farmhouse",
+        "One night, out of sight of homes, leaving no trace",
+        "A campfire on bare rock during a July fire ban"
+      ],
+      "answer": 2,
+      "explain": "The right of public access covers a single night on uncultivated land, away from dwellings, with everything carried out again. Fire bans are announced often and enforced.",
+      "difficulty": 3,
+      "category": "publicLife"
+    },
+    {
+      "q": "You've had two beers with dinner and the hotel is a short drive away. What's the legal position?",
+      "options": [
+        "Fine — the limit is 0.05%",
+        "Over it — Sweden's limit is 0.02%, effectively zero",
+        "Fine if you wait an hour first",
+        "Legal, but you'd lose your licence if stopped"
+      ],
+      "answer": 1,
+      "explain": "At 0.02% the Swedish limit is a fraction of most countries'. Roadside tests are routine at all hours and penalties escalate quickly towards prison.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "Which of these is actually a criminal offence in Sweden?",
+      "options": [
+        "Buying a beer in a bar at nineteen",
+        "Crossing the road away from a crossing",
+        "Testing positive for cannabis you smoked abroad",
+        "Swimming naked at a public lake"
+      ],
+      "answer": 2,
+      "explain": "Sweden criminalises consumption itself, not just possession, and police can demand a test on suspicion. Bars serve at eighteen, and lake skinny-dipping raises no eyebrows.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Hej",
+      "roman": "Hej",
+      "english": "Hi / Hello",
+      "context": "Works on everyone from a toddler to a government minister"
+    },
+    {
+      "native": "Tack så mycket",
+      "roman": "Tack sa mycket",
+      "english": "Thank you very much",
+      "context": "The all-purpose thanks; plain 'tack' is fine everywhere"
+    },
+    {
+      "native": "En kaffe, tack",
+      "roman": "En kaffe, tack",
+      "english": "A coffee, please",
+      "context": "Swedish has no word for please — tack does that job"
+    },
+    {
+      "native": "Ursäkta",
+      "roman": "Ursakta",
+      "english": "Excuse me",
+      "context": "Getting attention, getting past, or interrupting politely"
+    },
+    {
+      "native": "Förlåt",
+      "roman": "Forlat",
+      "english": "Sorry",
+      "context": "A real apology, for when you've actually done something"
+    },
+    {
+      "native": "Hejdå",
+      "roman": "Hejda",
+      "english": "Goodbye",
+      "context": "Say it to each person individually before you leave"
+    },
+    {
+      "native": "Tack för maten",
+      "roman": "Tack for maten",
+      "english": "Thanks for the food",
+      "context": "Said to the cook before you get up from the table"
+    },
+    {
+      "native": "Skål",
+      "roman": "Skal",
+      "english": "Cheers",
+      "context": "Raise, meet every eye, drink, meet every eye again"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Shoes off inside the front door of every home, every time",
+    "Ring the bell on the hour — early is ruder than late",
+    "Meet everyone's eyes before and after a skål",
+    "Take a numbered ticket before you join any queue",
+    "Carry a card; many places no longer accept cash at all",
+    "Say tack för maten to the cook before leaving the table",
+    "Systembolaget shuts at 15:00 Saturday and all day Sunday",
+    "Let silences run — nobody needs you to fill them"
+  ],
+  "taboos": [
+    {
+      "title": "Ignoring the number-ticket system",
+      "why": "It is one of the very few things that will make a Swede confront a stranger out loud, and you will not enjoy the experience."
+    },
+    {
+      "title": "Talking up your salary, title or house",
+      "why": "Jantelagen runs deep: self-promotion reads as a character flaw rather than confidence, and it quietly costs you credibility in the room."
+    },
+    {
+      "title": "Phone calls in the quiet carriage",
+      "why": "The tyst avdelning is enforced by fellow passengers rather than staff, and taking a call there is the fastest way to be told off in Sweden."
+    },
+    {
+      "title": "Turning up at someone's door unannounced",
+      "why": "Swedish households plan meals and time for exactly who is expected, so an unarranged visit lands as stressful rather than spontaneous."
+    },
+    {
+      "title": "Any drug use at all, cannabis included",
+      "why": "Consumption itself is a criminal offence, police can demand a test on suspicion alone, and a conviction can end your right to stay."
+    },
+    {
+      "title": "Treating Sami culture as fancy dress",
+      "why": "Wearing a gákti as a costume or buying fake souvenir handicraft is a live grievance; genuine work carries the Sámi Duodji mark."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Thumbs up",
+      "meaning": "Straightforward yes or agreement, used constantly and read as friendly",
+      "warning": false
+    },
+    {
+      "gesture": "A sharp inward gasp while saying 'jo' or 'ja'",
+      "meaning": "Yes. It is an ordinary Swedish inhaled affirmative, especially in the north, not shock or pain",
+      "warning": false
+    },
+    {
+      "gesture": "Counting on your fingers from the thumb",
+      "meaning": "Two is thumb plus index finger, not index plus middle — hold up the wrong pair and you get one drink too few",
+      "warning": false
+    },
+    {
+      "gesture": "Pointing at a person with your index finger",
+      "meaning": "Accusatory and confrontational; use an open hand instead",
+      "warning": true
+    },
+    {
+      "gesture": "Clicking fingers or waving to summon staff",
+      "meaning": "Reads as treating someone as a servant, which cuts against everything Swedish egalitarianism stands for",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Swedish tax records are public, so anyone can ring Skatteverket and find out what their neighbour earns — and yet asking that neighbour directly is still considered rude.",
+    "Sweden switched from driving on the left to driving on the right overnight on 3 September 1967, an operation known as Dagen H, and accidents actually fell for a while afterwards.",
+    "The cinnamon bun has its own national day, Kanelbullens dag on 4 October, invented by the baking industry in 1999 and now observed with total sincerity.",
+    "Snus, the moist tobacco pouch tucked under the lip, is banned from sale everywhere else in the EU — Sweden negotiated a permanent exemption as a condition of joining in 1995.",
+    "February is widely nicknamed 'vabruari' because so many parents take their paid days off to look after sick children that it visibly dents national productivity.",
+    "Friday night in Sweden means fredagsmys — sofa, television and, improbably, tacos, which have made Swedes some of Europe's biggest per-head eaters of Tex-Mex."
+  ],
+  "tipping": {
+    "summary": "Service is in the price — rounding up is generous and nobody thinks less of you for skipping it",
+    "restaurant": "Round up, or 5–10% for a genuinely good sit-down meal",
+    "taxi": "Round up to the nearest ten kronor; agree the fare first",
+    "hotel": "Not expected; 20–50 kr for a porter if you want to",
+    "cafeBar": "Nothing — the card terminal may still suggest it"
+  },
+  "bestPhrase": "Tack (thank you) — Swedish has no word for 'please', so tack quietly does that job as well"
+}

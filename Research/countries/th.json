@@ -1,0 +1,688 @@
+{
+  "id": "th",
+  "tagline": "Cool heart wins — the calm person always gets their way",
+  "overview": "Thailand runs on jai yen, a cool heart: whoever stays calmest and smiles longest holds the moral high ground, and public anger destroys the credibility of the person shouting. Underneath the easy warmth sits a strict vertical order — age, rank, monks and the monarchy all sit above you, and the body has a geography where the head is sacred and the feet are the lowest thing you own. Visitors are forgiven a great deal, but the two things that are never overlooked are losing your temper and disrespecting the King.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 3,
+    "directness": 2,
+    "personalSpace": 3,
+    "hierarchy": 5,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "สวัสดีครับ",
+    "roman": "Sawatdee khrap",
+    "english": "Hello",
+    "note": "Palms pressed together at your chest with a small bow of the head — the wai — and men end the phrase with khrap, women with kha."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "The wai looks like one gesture but it is really a ranking system carried out with your hands. Getting the height roughly right, and knowing who you should not wai at all, is most of what a visitor needs.",
+      "rules": [
+        {
+          "title": "Wai back, but not to everyone",
+          "body": "Press your palms together and dip your head; the higher your hands, the more respect you show. Chest height for peers, thumbs at your chin for elders and bosses, thumbs at your nose or brow for monks and Buddha images. Crucially, you do not initiate a wai to someone younger or junior to you — a hotel doorman or a shop cashier gets a warm smile and a nod, not a wai back.",
+          "severity": "important",
+          "do": "Return an elder's wai with your thumbs at your chin and your head dipped",
+          "dont": "Wai a child, a waiter or the 7-Eleven cashier — a smile and nod is the reply"
+        },
+        {
+          "title": "Khrap and kha end every sentence",
+          "body": "Thai politeness particles go on the end of almost everything, and they follow the speaker's gender, not the listener's: men say khrap, women say kha. Sawatdee khrap, khop khun kha, chai khrap. Leaving them off makes even a correct sentence sound blunt and slightly childish.",
+          "severity": "important",
+          "do": "Add khrap (men) or kha (women) to every greeting, thanks and yes",
+          "dont": "Swap the particles by gender — a man saying kha will get a delighted laugh"
+        },
+        {
+          "title": "Khun plus first name, always",
+          "body": "Thais address each other by first name with the honorific Khun in front — Khun Somchai, never Khun Rojanasathien. Surnames are long, recently invented and mostly reserved for paperwork. Almost everyone also has a one-syllable nickname given in childhood, so don't be startled when a bank manager introduces herself as Ploy or Bank.",
+          "severity": "important",
+          "do": "Use Khun plus their first name until they hand you a nickname",
+          "dont": "Reach for the surname — Thais themselves rarely use each other's"
+        },
+        {
+          "title": "Greet the oldest person first",
+          "body": "In any group, seniority is read instantly and age usually trumps job title. Greet and wai the eldest or most senior person before anyone else, and if you're walking past someone seated and senior, dip your head and shoulders slightly as you pass rather than towering over them.",
+          "severity": "good-to-know",
+          "do": "Scan for the eldest person in the room and greet them first",
+          "dont": "Walk upright and close past a seated elder or a monk"
+        },
+        {
+          "title": "Handshakes are a loan word",
+          "body": "Thai businesspeople who work with foreigners will often offer a hand, and you should take it — but keep the grip light, because a crushing handshake reads as aggressive rather than confident. Hugging, back-slapping and cheek-kissing are not part of the greeting repertoire and will make a new Thai acquaintance visibly uncomfortable.",
+          "severity": "good-to-know",
+          "do": "Shake softly if a hand is offered, and add a small nod",
+          "dont": "Hug or cheek-kiss someone you've just met, however warm the mood feels"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Thai meals are shared, rice-centred and eaten with a spoon — chopsticks are the exception, not the rule. Ordering is done for the table, and the person who invited you is almost certainly paying.",
+      "rules": [
+        {
+          "title": "Fork pushes, spoon eats",
+          "body": "The spoon in your right hand is the utensil that goes to your mouth; the fork in your left is a bulldozer that loads it. Putting the fork in your mouth is the single most visible foreign table habit in Thailand and looks roughly the way eating with a knife looks in Europe. Sticky rice in the north is the exception — that's rolled into a ball with your right hand.",
+          "severity": "important",
+          "do": "Load the spoon with the fork and eat only from the spoon",
+          "dont": "Spear food and put the fork in your mouth"
+        },
+        {
+          "title": "Chopsticks are for noodles only",
+          "body": "Chopsticks arrive with noodle soup, and with Chinese and Japanese dishes — nothing else. Asking for chopsticks to eat pad kraprao with rice is like asking for a spoon to eat a steak. If you do get chopsticks, never plant them upright in a bowl of rice, which mimics incense at a funeral.",
+          "severity": "good-to-know",
+          "do": "Take the fork and spoon you're given and ask for nothing else",
+          "dont": "Request chopsticks for a rice dish because it feels more authentic"
+        },
+        {
+          "title": "Order for the table, not for yourself",
+          "body": "Dishes are chosen collectively to balance the meal — something spicy, something mild, a soup, a stir-fry, maybe a salad — and land in the middle for everyone. You get your own plate of rice and take a couple of spoonfuls of a curry onto it at a time. Piling one dish onto your plate as though it's yours reads as greedy.",
+          "severity": "important",
+          "do": "Take small amounts onto your rice and go back for more",
+          "dont": "Order a single main course for yourself and eat it alone"
+        },
+        {
+          "title": "Mai phet is only the opening bid",
+          "body": "Thai spice tolerance is genuinely high, and 'not spicy' often means 'not spicy for a Thai person'. Say mai phet for no chilli, phet nit noi for a little, and be aware that som tam and any dish described as isaan-style is calibrated for people raised on it. Sugar, not water, kills the burn — and a spoonful of plain rice works better than either.",
+          "severity": "good-to-know",
+          "do": "Say mai phet khrap and still take the first mouthful cautiously",
+          "dont": "Ask for it Thai spicy to prove a point at a som tam stall"
+        },
+        {
+          "title": "Fill their glass before your own",
+          "body": "Whisky and soda over ice is the standard shared drink, poured from a bottle bought for the table, and someone should always be topping up someone else. Watch the glasses around you and refill the most senior person's first; pouring only for yourself is the small rudeness everyone notices. When it's time to go, catch the server's eye and say check bin.",
+          "severity": "important",
+          "do": "Keep an eye on your neighbours' glasses and top them up first",
+          "dont": "Split the bill item by item when someone has clearly invited you"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Thai homes have a clear boundary at the door and a clear hierarchy inside. Hosts will over-provide and never tell you what they need, which puts most of the work of being a good guest on you.",
+      "rules": [
+        {
+          "title": "Shoes come off at the threshold",
+          "body": "Homes, temples, many guesthouses, massage shops, tailors and small boutiques all expect bare feet or socks. The signal is a pile of shoes by the door, and it is never optional. In older wooden houses, step over the raised door sill rather than on it — treading on the threshold is considered unlucky.",
+          "severity": "essential",
+          "do": "Leave your shoes with the pile at the door and step over the sill",
+          "dont": "Walk into a Thai home in shoes because nobody explicitly asked"
+        },
+        {
+          "title": "Bring fruit, cakes or something for the kids",
+          "body": "A nicely boxed fruit basket, a box of cakes from a department store, imported chocolate or good coffee all land well; the packaging matters almost as much as the contents. Avoid marigolds and white flowers, which belong at funerals and shrines, and skip knives or scissors, which symbolically cut a relationship.",
+          "severity": "important",
+          "do": "Bring a wrapped box of fruit or cakes from a proper shop",
+          "dont": "Turn up with marigolds, white flowers or anything with a blade"
+        },
+        {
+          "title": "Give with the right hand, opened later",
+          "body": "Hand the gift over with your right hand while your left lightly supports your right forearm — the same motion used for money and business cards. Your host will thank you and set it aside rather than tearing into it in front of you, which is politeness, not indifference. Do the same if you're given something.",
+          "severity": "good-to-know",
+          "do": "Pass gifts with your right hand, left hand touching your right forearm",
+          "dont": "Push someone to open your gift in front of you"
+        },
+        {
+          "title": "Never touch the spirit house",
+          "body": "That miniature ornate house on a pillar in the corner of the garden or outside the hotel is a san phra phum, home to the spirit of the land, and it is a functioning shrine. Don't put your bag or drink on it, don't rearrange the offerings, don't take the red Fanta, and don't build anything that casts a shadow over it.",
+          "severity": "essential",
+          "do": "Walk around a spirit house and leave the offerings exactly as they are",
+          "dont": "Use the spirit house ledge as a handy shelf for your camera"
+        },
+        {
+          "title": "Greng jai means they'll never say no",
+          "body": "Greng jai is the deep reluctance to impose on or inconvenience anyone, and it means a Thai host will agree to things they can't easily do rather than let you feel refused. Ask for less than you want, notice what's actually available, and don't test the limits of hospitality. Say your goodbyes early rather than making a host stay up.",
+          "severity": "important",
+          "do": "Offer to leave first and let your host insist you stay",
+          "dont": "Make requests and assume a yes means it was no trouble"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Thai conversation protects everyone's dignity, including yours. Directness, volume and visible frustration all cost far more here than they gain, and the smile you're getting is doing more work than you think.",
+      "rules": [
+        {
+          "title": "Losing your temper loses everything",
+          "body": "Raising your voice in Thailand is the fastest way to make a problem permanent. Public anger makes the person shouting look out of control and forces everyone watching into a loss of face, after which nobody will help you, however right you were. Drop your volume, keep smiling, restate the problem simply, and if that fails, come back later or ask for someone senior — calmly.",
+          "severity": "essential",
+          "do": "Lower your voice and smile when something goes wrong — it works",
+          "dont": "Raise your voice at staff to speed things up; it stops them entirely"
+        },
+        {
+          "title": "A smile is punctuation, not agreement",
+          "body": "Thai has a whole vocabulary of smiles, including ones that mean 'I'm embarrassed', 'I don't understand', 'this is awkward' and 'I'm sorry'. A smile paired with a yes may simply be someone declining to embarrass you with a no. Confirm important things a second way — repeat it back, get it written down, or ask an open question rather than a yes-or-no one.",
+          "severity": "important",
+          "do": "Ask 'what time will it be ready?' rather than 'will it be ready?'",
+          "dont": "Treat a smiling yes as a confirmed commitment"
+        },
+        {
+          "title": "Never correct anyone in public",
+          "body": "Face is a shared resource in Thailand, and criticising someone in front of colleagues, family or customers damages it permanently. If something needs fixing, take the person aside, frame it as your own confusion, and give them a way to agree without admitting they were wrong. This applies to complaints in restaurants as much as it does to the office.",
+          "severity": "important",
+          "do": "Take the problem aside quietly and frame it as your misunderstanding",
+          "dont": "Point out someone's mistake in front of their colleagues or boss"
+        },
+        {
+          "title": "Personal questions are warmth, not nosiness",
+          "body": "How old are you, are you married, how much do you earn, have you put on weight — these arrive within minutes and are genuinely friendly, an attempt to place you in the social order so people know how to treat you. Age in particular determines who defers to whom. Answer loosely with a laugh, or deflect and ask the same back.",
+          "severity": "good-to-know",
+          "do": "Answer with a vague number and a joke, then ask them back",
+          "dont": "Bristle at a salary or age question — it's placing you, not judging you"
+        },
+        {
+          "title": "Farang isn't an insult; volume is",
+          "body": "You'll hear farang constantly — it's the ordinary Thai word for a white foreigner and carries no more sting than 'tourist'. What does mark you out badly is noise: Thai public spaces are quiet, phone calls are taken softly, and a loud group in a restaurant reads the way a drunk group reads at home.",
+          "severity": "good-to-know",
+          "do": "Match the room's volume, especially on trains and in restaurants",
+          "dont": "Take offence at the word farang or assume it's being said about you"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Thailand is hot, but it is not casual. Thais dress carefully and read scruffiness as a lack of self-respect, and temples run genuine dress codes with staff at the gate turning people away.",
+      "rules": [
+        {
+          "title": "Shoulders and knees at every temple",
+          "body": "Every wat expects covered shoulders and knees, and the Grand Palace in Bangkok is the strictest in the country — no shorts, no ripped jeans, no leggings worn as trousers, no see-through fabric, and staff turn away hundreds of people a day. Sarongs and wraps can be rented or bought at the gate, but arriving covered saves you an hour of queuing.",
+          "severity": "essential",
+          "do": "Carry a light scarf or sarong in your bag on any sightseeing day",
+          "dont": "Turn up at the Grand Palace in shorts assuming you can talk your way in"
+        },
+        {
+          "title": "Swimwear stops at the sand",
+          "body": "Bikinis and board shorts are for the beach and the pool, not the beach road, the minimart or the restaurant. Topless sunbathing is illegal in Thailand, and walking shirtless through a shop or a temple town genuinely offends people even where they're too polite to say so. Throw on a shirt for the walk back.",
+          "severity": "important",
+          "do": "Pull on a T-shirt and shorts before leaving the sand",
+          "dont": "Sunbathe topless or wander into a 7-Eleven shirtless"
+        },
+        {
+          "title": "Buddha is not decoration",
+          "body": "Buddha images are sacred objects, not ornaments. Tattoos of the Buddha below the waist are considered a serious insult, T-shirts and bar signage using the Buddha's face are frowned on, and taking an antique Buddha image out of the country requires a permit from the Fine Arts Department. If you have a Buddha tattoo on a leg, cover it at temples.",
+          "severity": "essential",
+          "do": "Cover any Buddha tattoo below the waist before entering a temple",
+          "dont": "Buy a Buddha head to hang on your wall or export one without a permit"
+        },
+        {
+          "title": "Thais dress up, so dress up",
+          "body": "Bangkok office workers are immaculate in 35-degree heat and grooming is taken seriously across the class spectrum. Turning up to a restaurant, a government office or a business meeting in vest and flip-flops gets you visibly worse service. Smart, tidy and covered will get you further here than expensive and casual.",
+          "severity": "good-to-know",
+          "do": "Pack one smart outfit and closed shoes for offices and good restaurants",
+          "dont": "Assume tropical heat licenses beachwear in a city"
+        },
+        {
+          "title": "Yellow on royal days",
+          "body": "Each day of the week has a colour and each royal is associated with the colour of the day they were born; the current King was born on a Monday, so yellow shirts appear everywhere on royal birthdays and anniversaries. During an official mourning period the country wears black or muted colours. If you see a sea of one colour, it isn't a coincidence.",
+          "severity": "good-to-know",
+          "do": "Wear something plain and dark if the country is in official mourning",
+          "dont": "Wear bright party colours to a royal commemoration or a funeral"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Thai offices are hierarchical, relationship-led and much more formal than the country's holiday image. Seniority is read by age as much as job title, and nothing is agreed at the first meeting.",
+      "rules": [
+        {
+          "title": "Age outranks the org chart",
+          "body": "The most senior person in a Thai meeting is often the oldest, and juniors will not contradict them in the room whatever they privately think. Address your questions and your greeting to that person first, and don't read a room's silence as agreement — it may be deference. If you need honest feedback from a junior, get it one to one.",
+          "severity": "important",
+          "do": "Direct your opening and your key questions to the most senior person",
+          "dont": "Expect a junior to challenge their boss in front of you"
+        },
+        {
+          "title": "Cards with two hands, read before pocketing",
+          "body": "Business cards are exchanged with both hands, or with the right hand while the left touches the forearm. Take a genuine moment to read the card, then place it on the table in front of you for the meeting. Writing on it, folding it or shoving it into a back pocket puts someone's name and status next to your backside, which is exactly as bad as it sounds.",
+          "severity": "important",
+          "do": "Take the card with both hands, read it, and lay it on the table",
+          "dont": "Slide a card straight into a back pocket or scribble notes on it"
+        },
+        {
+          "title": "Be on time; forgive the traffic",
+          "body": "Bangkok business meetings start punctually and being late marks you as unserious. Bangkok traffic, on the other hand, is a genuine natural disaster, so a twenty-minute delay with a call ahead is normal and forgiven, and the BTS Skytrain or MRT beats a car almost every time. Social invitations run far looser — arriving thirty minutes after the stated time is ordinary.",
+          "severity": "important",
+          "do": "Take the Skytrain to meetings and text ahead if you're delayed",
+          "dont": "Arrive an hour late to a business meeting and blame the traffic"
+        },
+        {
+          "title": "Deals are made over dinner",
+          "body": "Thai business is built on personal trust, so expect to be taken out for a long meal with whisky and possibly karaoke before anything is signed. Turning down the invitation to get to the point is a genuine setback. Talk about family, food and travel; let the Thai side raise the business, and never push for a commitment at the table.",
+          "severity": "important",
+          "do": "Accept the dinner invitation and let them steer to business",
+          "dont": "Push for a decision over the meal or leave straight after eating"
+        },
+        {
+          "title": "LINE is the office",
+          "body": "Thailand runs on LINE, not WhatsApp or email — project groups, client chats, invoices and approvals all arrive there, often with enormous cartoon stickers that are entirely professional in context. Get the app before you land and add your counterparts on day one. Messages land late at night and replies are expected faster than an email.",
+          "severity": "good-to-know",
+          "do": "Install LINE before you arrive and swap IDs at the first meeting",
+          "dont": "Insist on email threads and wonder why nothing is moving"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Bangkok queues better than most European capitals and enforces small rules with real fines. It also has laws around alcohol, vapes and cannabis that catch out visitors who assume Thailand is permissive.",
+      "rules": [
+        {
+          "title": "Stand still for the anthem",
+          "body": "The national anthem plays over public address systems at 08:00 and 18:00 in parks, train stations, schools and public squares, and everyone within earshot stops walking and stands still until it finishes. The royal anthem is also played in cinemas before the film, with the audience standing. Just stop, stand, and stay quiet — nobody expects you to sing.",
+          "severity": "essential",
+          "do": "Stop and stand still the moment the anthem starts, wherever you are",
+          "dont": "Keep walking, chatting or filming while the anthem plays"
+        },
+        {
+          "title": "Queue on the lines, eat nothing on the train",
+          "body": "BTS and MRT platforms have painted queueing lines and Thais use them properly — stand aside and let passengers off before boarding. Eating and drinking on the trains is fined, including water and sweets. Seats at the end of the carriage are reserved for monks, elderly passengers and pregnant women, and you should vacate one without being asked.",
+          "severity": "important",
+          "do": "Queue on the painted lines and give up the priority seats for monks",
+          "dont": "Sip a coffee or eat on the Skytrain — it's a fineable offence"
+        },
+        {
+          "title": "Meter or Grab, never a quoted price",
+          "body": "Bangkok taxis are cheap on the meter and expensive on a quote. Say 'meter, khrap' as you get in, and if the driver refuses, close the door and take the next one — Grab and Bolt remove the argument entirely. Tuk-tuks have no meter, so agree a price first, and treat any stranger who tells you a temple is closed today but knows a gem shop as a scam in progress.",
+          "severity": "important",
+          "do": "Say meter khrap before you sit down, or just open Grab",
+          "dont": "Accept a flat-rate quote or a friendly detour to a tailor or gem shop"
+        },
+        {
+          "title": "Alcohol has legal hours and blackout days",
+          "body": "Shops and convenience stores can only sell alcohol from 11:00 to 14:00 and 17:00 to midnight, so the 3pm beer run fails at the till. Sales stop nationwide on major Buddhist holy days such as Visakha Bucha and the start of Buddhist Lent, and on election days, when even hotel bars go dry. Drinking in temples, public parks and on public transport is banned outright.",
+          "severity": "important",
+          "do": "Buy your beer before 2pm or after 5pm, and stock up before holy days",
+          "dont": "Assume a hotel bar will serve on a Buddhist holy day"
+        },
+        {
+          "title": "Vapes are illegal; cannabis needs a prescription",
+          "body": "E-cigarettes and vaping devices are banned in Thailand — importing, selling or possessing one can mean confiscation, a heavy fine, and occasionally worse, and police do check at airports and in tourist areas. Cannabis, briefly a free-for-all, was reclassified as a controlled herb in June 2025 and now requires a prescription from a licensed practitioner; smoking it in public is a separate public nuisance offence. Smoking tobacco is also banned on many popular beaches.",
+          "severity": "essential",
+          "do": "Leave the vape at home and check beach signs before lighting up",
+          "dont": "Assume the old dispensary free-for-all still applies — it ended in 2025"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Thailand is around ninety-five percent Theravada Buddhist, with a deep animist layer underneath and the monarchy sitting above everything. Two of these carry criminal penalties, so treat them as law rather than etiquette.",
+      "rules": [
+        {
+          "title": "Say nothing at all about the monarchy",
+          "body": "Article 112 of the Thai criminal code makes defaming, insulting or threatening the King, Queen, heir or regent punishable by three to fifteen years in prison per count, and it applies to foreigners, to jokes, and to old social media posts written outside Thailand. Anyone can file a complaint. There is no upside to having an opinion here: don't debate it, don't repeat what someone else said, and don't post.",
+          "severity": "essential",
+          "do": "Stay entirely out of any conversation about the royal family",
+          "dont": "Make a joke, share a meme or repeat gossip about the monarchy"
+        },
+        {
+          "title": "Never step on money",
+          "body": "Thai banknotes and coins carry the King's image, so stopping a rolling banknote with your foot puts the lowest part of your body on the highest person in the country. Chase it and pick it up with your hand instead. The same logic makes defacing, tearing or drawing on currency a genuinely serious matter rather than a bit of vandalism.",
+          "severity": "essential",
+          "do": "Grab a blowing banknote with your hand, never your foot",
+          "dont": "Tear, scribble on or step on Thai currency, even as a joke"
+        },
+        {
+          "title": "Head sacred, feet profane",
+          "body": "The head is the most spiritually elevated part of the body and the feet the lowest, and Thai social space is organised around that. Don't touch anyone's head, including a child's; don't point your feet at a person, a Buddha image or a shrine; don't step over someone lying down or over food on the floor; and when you sit on a temple floor, tuck your feet behind you rather than crossing your legs towards the altar.",
+          "severity": "essential",
+          "do": "Tuck your feet behind you when sitting in front of a Buddha image",
+          "dont": "Ruffle anyone's hair or prop your feet on a seat, table or dashboard"
+        },
+        {
+          "title": "Women never touch a monk",
+          "body": "Monks take a vow not to make physical contact with women, and that includes accidental brushes on a crowded bus. A woman handing a monk an offering should place it on a cloth he holds out, set it down for him to pick up, or pass it through a man. Everyone should avoid sitting higher than a monk, and monks board buses and trains first.",
+          "severity": "essential",
+          "do": "Place an offering on the monk's cloth rather than into his hands",
+          "dont": "Sit down beside a monk on the bus if you're a woman — move seats"
+        },
+        {
+          "title": "Don't climb on the Buddha for a photo",
+          "body": "Sitting on, straddling or climbing a Buddha image for a photograph has landed visitors with fines, deportations and viral shaming, and turning your back on a large Buddha image for a selfie is close behind. Kneel or stand to one side, keep your head lower than the image, and never pose in a temple in swimwear or with a drink.",
+          "severity": "essential",
+          "do": "Stand to one side of a Buddha image and keep your head below it",
+          "dont": "Climb onto a statue or turn your back on the Buddha for a selfie"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You check into a hotel in Chiang Mai and the receptionist greets you with a wai. What's the right response?",
+      "options": [
+        "Wai back with your thumbs level with your forehead",
+        "Ignore it — a staff wai is just company policy",
+        "Smile, nod, and if you like, a light wai at chest height",
+        "Shake her hand firmly and say sawatdee"
+      ],
+      "answer": 2,
+      "explain": "You don't initiate or over-perform a wai to someone serving you. A warm smile and nod is entirely correct, and a chest-height wai is a friendly bonus.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You're introduced to Somchai Rojanasathien, a 60-year-old company director. How do you address him?",
+      "options": [
+        "Khun Somchai",
+        "Khun Rojanasathien",
+        "Mr Rojanasathien",
+        "Director Somchai"
+      ],
+      "answer": 0,
+      "explain": "Thais use first names with the honorific Khun. Surnames are long, relatively recent, and mostly confined to official documents.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "A plate of rice, a shared curry and a fork and spoon arrive. How do you eat?",
+      "options": [
+        "Fork in your right hand, spoon for the sauce",
+        "Spoon in your right hand to eat, fork in your left to push food onto it",
+        "Ask for chopsticks — you're in Asia",
+        "With your fingers, the way northern Thais eat sticky rice"
+      ],
+      "answer": 1,
+      "explain": "The spoon is the utensil that goes to your mouth and the fork is a loader. Fingers are correct only for sticky rice in the north and northeast.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You're at a table sharing a bottle of whisky. Your colleague's glass is half empty and yours is nearly full. What do you do?",
+      "options": [
+        "Finish yours first so you can both be topped up together",
+        "Nothing — pouring is the server's job",
+        "Ask him to pour for you both",
+        "Top up his glass before you touch your own"
+      ],
+      "answer": 3,
+      "explain": "Shared bottles come with a shared duty to watch other people's glasses, and the senior person's glass gets filled first. Pouring only for yourself is the classic slip.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You've been invited to a Thai family's home in Chiang Mai. What do you bring, and how do you go in?",
+      "options": [
+        "A bottle of Sangsom, and straight in — shoes are fine indoors",
+        "A boxed gift of fruit or cakes, leaving your shoes with the pile at the door",
+        "A marigold garland and a good kitchen knife set",
+        "Nothing — a gift implies your host can't provide"
+      ],
+      "answer": 1,
+      "explain": "Boxed fruit or cakes from a proper shop is the standard gift, and shoes always come off at the door. Marigolds belong at shrines and funerals, and blades symbolically cut a relationship.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "There's a small ornate house on a pillar in your guesthouse garden, with drinks and flowers on it. What is it and what should you do?",
+      "options": [
+        "A shrine to the owner's ancestors — light incense to thank them",
+        "A decorative birdhouse — a handy place to hang a wet towel",
+        "A spirit house — leave it completely alone, offerings included",
+        "A donation box for the local temple — put in 20 baht"
+      ],
+      "answer": 2,
+      "explain": "A san phra phum houses the spirit of the land and is a working shrine. Don't rest anything on it, move the offerings, or drink the red Fanta.",
+      "difficulty": 3,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Your hotel has charged your card twice and reception is stalling. What actually gets it fixed fastest?",
+      "options": [
+        "Raise your voice so they see you're serious",
+        "Write a one-star review and show it to the receptionist",
+        "Demand the owner's phone number immediately",
+        "Stay calm, keep smiling, and explain the problem quietly"
+      ],
+      "answer": 3,
+      "explain": "Public anger makes everyone lose face and the room stops helping you. The calm, smiling complainant is the one who gets the refund in Thailand.",
+      "difficulty": 1,
+      "category": "communication"
+    },
+    {
+      "q": "You ask a Thai colleague whether a tight deadline is possible. She smiles and says 'yes, maybe'. What does that mean?",
+      "options": [
+        "Probably no — she's avoiding an embarrassing refusal",
+        "Yes, with the normal uncertainty about exact timing",
+        "She didn't hear you and is covering politely",
+        "Yes, and she'd like you to confirm it again tomorrow"
+      ],
+      "answer": 0,
+      "explain": "Greng jai makes a flat no feel rude, so hedged agreement often is the refusal. Ask what would need to change, or ask for a specific date, and read the answer.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "It's 35 degrees and you're heading to the Grand Palace in Bangkok. What do you wear?",
+      "options": [
+        "Shorts and a vest — it's a tourist site and it's boiling",
+        "Anything; sarongs are handed out free at the gate",
+        "Trousers or a long skirt and a top covering your shoulders",
+        "Swimwear with a sarong tied over the top"
+      ],
+      "answer": 2,
+      "explain": "The Grand Palace runs the strictest dress code in Thailand and turns away hundreds a day. Wraps can be rented, but the queue costs you an hour.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You have a large Buddha tattoo on your calf and you're visiting a temple. What's the sensible move?",
+      "options": [
+        "Nothing — tattoos are a Thai tradition and sak yant is everywhere",
+        "Cover it with long trousers; Buddha imagery below the waist offends",
+        "Show it to the monks as a mark of devotion",
+        "Photograph it in front of the main Buddha image"
+      ],
+      "answer": 1,
+      "explain": "Sak yant tattoos are indeed Thai, but a Buddha image below the waist puts the sacred on the lowest part of the body. Long trousers solve it.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "A Thai executive hands you her business card with both hands. What do you do?",
+      "options": [
+        "Take it, glance at it and slip it into your back pocket",
+        "Take it with your left hand and write her mobile number on it",
+        "Take it with both hands, read it properly, and set it on the table",
+        "Take it and pass yours over at the same time, one-handed"
+      ],
+      "answer": 2,
+      "explain": "Cards carry a person's name and status. Two hands, a real look, and a place on the table for the meeting — never a back pocket, which sits under you.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "After a Bangkok meeting your counterpart asks for your contact details. What does she mean?",
+      "options": [
+        "Your email — Thai business runs on formal email threads",
+        "Your WhatsApp number",
+        "Just your business card",
+        "Your LINE ID — it's the default work channel in Thailand"
+      ],
+      "answer": 3,
+      "explain": "LINE dominates Thai communication, work included. Projects, approvals and invoices all move through it, complete with giant cartoon stickers.",
+      "difficulty": 1,
+      "category": "businessWork"
+    },
+    {
+      "q": "It's 18:00 and the national anthem starts playing over the speakers in a Bangkok park. What do you do?",
+      "options": [
+        "Stop walking and stand still until it finishes",
+        "Keep walking but lower your voice",
+        "Put your hand on your heart and sing along",
+        "Sit down on the nearest bench out of the way"
+      ],
+      "answer": 0,
+      "explain": "The anthem plays at 08:00 and 18:00 in public spaces and everyone freezes where they stand. Nobody expects you to sing — just stop and stay quiet.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "It's 3pm and you stop at a 7-Eleven for beers to take to the beach. What happens?",
+      "options": [
+        "You buy them — convenience stores sell alcohol around the clock",
+        "The till refuses — shop alcohol sales stop between 2pm and 5pm",
+        "You need to show your passport, but the sale goes through",
+        "It's fine as long as you don't drink them on the beach"
+      ],
+      "answer": 1,
+      "explain": "Retail alcohol sales are legally restricted to 11:00–14:00 and 17:00–24:00, and stop entirely on major Buddhist holy days and election days.",
+      "difficulty": 3,
+      "category": "publicLife"
+    },
+    {
+      "q": "A 100-baht note blows off your café table towards the road. What do you do?",
+      "options": [
+        "Step on it before it blows further",
+        "Kick it back towards your chair",
+        "Chase it and pick it up with your hand",
+        "Leave it — picking up dropped money is unlucky"
+      ],
+      "answer": 2,
+      "explain": "Thai banknotes carry the King's image, so putting your foot on one puts the lowest part of you on the highest person in the country.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "You're a woman and want to give a small donation to a monk collecting alms. How do you hand it over?",
+      "options": [
+        "Directly to him with your right hand",
+        "Place it on the cloth he holds out, or set it down for him to pick up",
+        "Into his bowl, touching his arm in thanks",
+        "With both hands and a deep wai as you pass it"
+      ],
+      "answer": 1,
+      "explain": "Monks vow not to touch women, so the offering goes onto a receiving cloth, onto a surface, or through a man. The wai afterwards is welcome.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "สวัสดีครับ",
+      "roman": "Sawatdee khrap",
+      "english": "Hello",
+      "context": "Men say khrap, women say kha — works for hello and goodbye"
+    },
+    {
+      "native": "ขอบคุณครับ",
+      "roman": "Khop khun khrap",
+      "english": "Thank you",
+      "context": "Add a small wai for anything more than a transaction"
+    },
+    {
+      "native": "ขอโทษครับ",
+      "roman": "Kho thot khrap",
+      "english": "Excuse me / I'm sorry",
+      "context": "Getting past someone, apologising, or getting attention politely"
+    },
+    {
+      "native": "ลาก่อน",
+      "roman": "La kon",
+      "english": "Goodbye",
+      "context": "Formal farewell; day to day, sawatdee does goodbye too"
+    },
+    {
+      "native": "เท่าไหร่",
+      "roman": "Tao rai",
+      "english": "How much?",
+      "context": "Markets, tuk-tuks and street stalls — add khrap or kha"
+    },
+    {
+      "native": "ไม่เผ็ด",
+      "roman": "Mai phet",
+      "english": "Not spicy",
+      "context": "Say it at the stall before you order, not after"
+    },
+    {
+      "native": "อร่อยมาก",
+      "roman": "Aroi mak",
+      "english": "Very delicious",
+      "context": "The compliment that makes a street cook's day"
+    },
+    {
+      "native": "เช็คบิล",
+      "roman": "Check bin",
+      "english": "The bill, please",
+      "context": "Borrowed from English and used everywhere from stalls to hotels"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Wai back to elders; a smile and nod is right for staff and children",
+    "Shoes off wherever you see a pile of shoes by the door",
+    "Spoon does the eating, fork does the pushing — never fork to mouth",
+    "Never raise your voice; the calm person wins every Thai argument",
+    "Shoulders and knees covered at every temple, no exceptions",
+    "Stand still if the anthem plays at 08:00 or 18:00",
+    "Say nothing about the King — the law reaches jokes and old posts",
+    "Vapes are illegal to bring in; leave the e-cigarette at home"
+  ],
+  "taboos": [
+    {
+      "title": "Any comment about the monarchy",
+      "why": "Lèse-majesté carries three to fifteen years per count, applies to foreigners, and can be triggered by a joke, a shared meme or a years-old post. Anyone at all can file the complaint."
+    },
+    {
+      "title": "Stepping on money to stop it rolling",
+      "why": "Every note and coin carries the King's image, so a foot on it is a direct insult to the monarchy. Use your hand, however undignified the chase looks."
+    },
+    {
+      "title": "Feet on seats, tables or dashboards",
+      "why": "The feet are the lowest and dirtiest part of the body in Thai thinking. Propping them on a train seat or pointing them at someone reads as contempt, not relaxation."
+    },
+    {
+      "title": "Treating Buddha images as decoration",
+      "why": "Buddha heads as wall art, Buddha tattoos below the waist and posing on statues all cause real offence, and exporting an antique image without a permit is illegal."
+    },
+    {
+      "title": "Shouting to get your way",
+      "why": "Public anger makes both sides lose face and immediately ends any goodwill. The staff will stay perfectly polite while quietly making sure nothing gets resolved."
+    },
+    {
+      "title": "Joining a political demonstration",
+      "why": "Foreigners taking part in Thai political activity risk arrest, deportation and a re-entry ban. Photographing riot police at a protest is enough to draw attention."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "The wai (palms together, head bowed)",
+      "meaning": "Hello, thank you, sorry and respect all at once — the height of your hands signals the other person's status.",
+      "warning": false
+    },
+    {
+      "gesture": "Thumbs up",
+      "meaning": "Positive and completely safe here, used the same way it is at home, including in shops and on apps.",
+      "warning": false
+    },
+    {
+      "gesture": "Beckoning palm up with one finger",
+      "meaning": "How you call a dog. The Thai beckon is palm down, whole hand, fingers scooping towards you.",
+      "warning": true
+    },
+    {
+      "gesture": "Touching someone's head or hair",
+      "meaning": "The head is the most sacred part of the body. Even ruffling a child's hair affectionately makes Thai adults wince.",
+      "warning": true
+    },
+    {
+      "gesture": "Crossing your legs so a sole faces someone",
+      "meaning": "Pointing the lowest part of you at a person, a shrine or a Buddha image. Cross at the ankle or tuck your feet behind you.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Bangkok's full ceremonial name runs to 168 letters and holds the record for the longest place name on earth — Thais just say Krung Thep.",
+    "Thailand is the only country in Southeast Asia never colonised by a European power, and the name itself means 'land of the free'.",
+    "Almost every Thai carries a one-syllable nickname given in infancy — Ploy, Bank, Beer, Golf, Mint — and colleagues sometimes never learn each other's legal names.",
+    "Thai receipts, newspapers and beer bottles run on the Buddhist Era calendar, which is 543 years ahead of the Gregorian one.",
+    "Thailand became the first country in Southeast Asia to recognise same-sex marriage when its Marriage Equality Act took effect in January 2025.",
+    "Songkran, the Thai new year in mid-April, is effectively a three-day nationwide water fight, with pickup trucks carrying oil drums of ice water through the streets."
+  ],
+  "tipping": {
+    "summary": "Never obligatory, always noticed — round up and leave the coins behind",
+    "restaurant": "10% if no service charge; leave the coins at street stalls",
+    "taxi": "Round up to the next 10 baht; drivers rarely carry change",
+    "hotel": "20–50 baht for porters; 20 baht a day for housekeeping",
+    "cafeBar": "Coins in the jar; nothing expected at 7-Eleven"
+  },
+  "bestPhrase": "ไม่เป็นไร (Mai pen rai) — 'never mind, it's fine', the phrase the entire country runs on"
+}

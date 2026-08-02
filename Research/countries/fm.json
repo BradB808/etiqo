@@ -1,0 +1,464 @@
+{
+  "id": "fm",
+  "tagline": "Greet everyone, ask before you walk, drink the sakau",
+  "overview": "The Federated States of Micronesia is four states — Yap, Chuuk, Pohnpei and Kosrae — strung across more than 2,500 kilometres of Pacific, and they differ from one another more than most neighbouring countries do. What holds everywhere is that land, reef and even footpaths belong to somebody, that age and inherited title outrank money and job title, and that church shapes the week. English is the official language, but the real currency is being unhurried, quiet and generous.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 1,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 5,
+    "expressiveness": 2
+  },
+  "greeting": {
+    "native": "Kaselehlie",
+    "roman": "Kaselehlie",
+    "english": "Hello (Pohnpeian)",
+    "note": "A soft, unhurried handshake, often held while you keep talking, plus a quick flash of the eyebrows — which here means yes."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "English is the official language, but every state has its own — Pohnpeian, Chuukese, Yapese, Kosraean and several outer-island languages — and greetings are unhurried by design. On islands this small, walking past someone without acknowledging them is a statement.",
+      "rules": [
+        {
+          "title": "Greet everyone you pass",
+          "body": "On a road, a jungle path, a hotel corridor or a boat, you acknowledge every person you pass — a hello, a nod, or just the eyebrow flash. Striding somewhere with headphones in and eyes forward reads as arrogance. In a place where everyone will know who you are by lunchtime, that impression sticks.",
+          "severity": "important",
+          "do": "Say hello or nod to every person you pass, including children",
+          "dont": "Don't walk past people in silence because you're in a hurry"
+        },
+        {
+          "title": "Keep the handshake soft and slow",
+          "body": "Handshakes here are light and often lingering — sometimes still held while the conversation carries on. A crushing grip and a brisk pump reads as aggression rather than confidence. Let the other person decide when the shake ends rather than pulling your hand back on a count of two.",
+          "severity": "good-to-know",
+          "do": "Offer a soft hand and let them decide when to let go",
+          "dont": "Don't grip hard or pump vigorously to seem friendly"
+        },
+        {
+          "title": "Ask for the title before the first name",
+          "body": "Pohnpei runs a living system of chiefly titles — the Nahnmwarki and Nahnken of each of the five traditional chiefdoms, and dozens of ranked titles beneath them, awarded at feasts. Titled people are addressed by title, not by first name, and a stranger who gets that right is immediately taken seriously. If you're unsure, quietly ask your host how someone should be addressed.",
+          "severity": "important",
+          "do": "Ask your host how to address anyone senior before you speak to them",
+          "dont": "Don't use a first name for a titled person or an elder"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Food is abundance made visible: a feast means far more than anyone present can eat, and you go home carrying a plate. The drink that matters most on Pohnpei isn't alcohol — it's sakau.",
+      "rules": [
+        {
+          "title": "Drink the sakau in one, with both hands",
+          "body": "On Pohnpei, sakau (kava) is pounded on a flat basalt stone — that rhythmic knocking you hear across the island at dusk — strained through hibiscus bark and served in a coconut shell. Take the shell with both hands, drink the whole thing without stopping, and hand it straight back. The first cup goes to the highest-titled person present, not to the thirstiest guest.",
+          "severity": "important",
+          "do": "Take the shell with both hands and drink it down in one go",
+          "dont": "Don't sip, grimace and hand back a half-full shell"
+        },
+        {
+          "title": "Elders and titles are served first",
+          "body": "At a feast, food is distributed by rank: titled men and elders first, then everyone else, and portions are handed to you rather than taken. Wait to be served, take some of everything offered, and accept the wrapped leftovers you'll be sent home with. Leaving that parcel behind is a small but real insult.",
+          "severity": "important",
+          "do": "Wait to be served, and take home the leftovers you're given",
+          "dont": "Don't help yourself from the table before elders are served"
+        },
+        {
+          "title": "Chuuk is dry — leave the alcohol behind",
+          "body": "Chuuk has been legally dry since 1978, with prohibition in force in most municipalities including Weno, the main island. Bringing alcohol in, buying it or drinking it openly is a legal problem rather than a technicality. Pohnpei and Kosrae do sell alcohol, but Kosrae closes almost everything on Sunday and drinking generally stays quiet and private.",
+          "severity": "essential",
+          "do": "Check the alcohol rules of the specific state before you fly in",
+          "dont": "Don't carry alcohol into Chuuk or offer it to people there"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "You will be fed, and then fed again. Hospitality is treated as an obligation owed to visitors, and the only thing that goes badly wrong is a guest who keeps saying no.",
+      "rules": [
+        {
+          "title": "Shoes off, and stoop as you pass",
+          "body": "Sandals come off at the door of a house. Inside, when you cross a room where people are sitting on the floor, bend low — shoulders and head down — rather than walking upright past seated elders. In Chuuk you say 'tirow' as you go by, a word that works as both an apology and a mark of respect.",
+          "severity": "important",
+          "do": "Bend low and say excuse me when you pass anyone seated",
+          "dont": "Don't stride upright through a room of seated people"
+        },
+        {
+          "title": "Bring goods, not ornaments",
+          "body": "Almost everything is imported and expensive, so useful things are the real gift: rice, sugar, coffee, tinned fish, cooking oil, batteries, phone credit, sweets for the children. Souvenirs from home miss the point entirely, and wine is worse than useless in Chuuk. For a funeral or a feast, a contribution of food or cash to the family is normal and expected.",
+          "severity": "important",
+          "do": "Turn up with a bag of rice, coffee or sugar for the household",
+          "dont": "Don't bring decorative souvenirs instead of something usable"
+        },
+        {
+          "title": "Never refuse what you're offered",
+          "body": "A refused plate, cup or gift reads as a refusal of the person holding it. If you genuinely can't eat or drink something, take it anyway, taste a little and set it down — that satisfies the obligation completely. Saying 'no thank you' flatly, twice, is how visitors accidentally offend an entire household.",
+          "severity": "important",
+          "do": "Accept, taste a little, then set it down if you can't finish",
+          "dont": "Don't decline food or drink outright, however politely"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Conversation is quiet, indirect and slow, and a raised voice is a far bigger event than whatever caused it. Hearing what isn't said matters more than parsing what is.",
+      "rules": [
+        {
+          "title": "Silence and 'maybe' both mean no",
+          "body": "A flat refusal embarrasses everyone, so a request that won't happen gets a long pause, a vague 'maybe', or a change of subject. Push hard enough for a firm yes and you'll get one — and it still won't happen. Read the hesitation as the answer and offer the person an easy way out.",
+          "severity": "important",
+          "do": "Treat a pause or a vague 'maybe' as a polite no",
+          "dont": "Don't press someone until they say yes to end the conversation"
+        },
+        {
+          "title": "Never raise your voice",
+          "body": "Public anger — shouting at a hotel desk, an airline agent or a boat driver — is genuinely shocking here and does lasting damage to how you're seen. Delays are constant: the plane is late, the boat left without you, the office is shut. The expected response is a shrug and patience. If you do snap, apologise quickly and specifically.",
+          "severity": "essential",
+          "do": "Stay calm when plans collapse, and apologise fast if you slip",
+          "dont": "Don't shout or make a scene in public, ever"
+        },
+        {
+          "title": "Island, family and church are the small talk",
+          "body": "The standard opening questions are which island you come from, who your family is, and which church you attend — and you'll be asked the equivalent. Answer generously, because that's how people place you. Politics, including the Compact of Free Association with the United States, is discussed openly, but it isn't a subject for visitor jokes.",
+          "severity": "good-to-know",
+          "do": "Ask which island and village someone is from — it's the real opener",
+          "dont": "Don't make jokes about American aid or the Compact"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Modesty here is about the lower half of the body, not the upper — a rule that catches visitors out completely. Church clothes are a separate and serious category of their own.",
+      "rules": [
+        {
+          "title": "Thighs are the taboo, not shoulders",
+          "body": "Across Micronesia, and in Yap most strictly, a woman's thighs are the part that must stay covered — knee-length or longer, in the water as well as out of it. In some traditional Yapese villages women go bare-breasted and it carries no charge at all; the visitor staring or photographing is the actual offence. Short shorts read as immodest in places where a bikini top would not.",
+          "severity": "essential",
+          "do": "Wear knee-length or longer skirts and shorts away from resorts",
+          "dont": "Don't wear short shorts, or stare at traditional dress"
+        },
+        {
+          "title": "Swim in a T-shirt and shorts",
+          "body": "Off the resort beach — at a village shore, a river, a swimming hole — people swim in clothes, and so should you. A bikini is fine on a dive boat or a hotel beach and out of place anywhere else. Men wandering shirtless through a village is more conspicuous than you'd expect, too.",
+          "severity": "important",
+          "do": "Keep a T-shirt and shorts on when swimming near a village",
+          "dont": "Don't walk through a village in swimwear or shirtless"
+        },
+        {
+          "title": "Sunday is a dressing-up day",
+          "body": "Church is the social centre of the week and people wear their best: dresses or skirts and blouses, collared shirts for men. On Kosrae the Sabbath goes furthest — shops shut, no work, no swimming, no loud music — and arriving at a service in beach clothes is noticed by everyone. If you're invited to church, go, and dress the part; the unaccompanied harmony singing alone is worth the morning.",
+          "severity": "important",
+          "do": "Pack one smart outfit for church and dress up on Sunday",
+          "dont": "Don't swim, work or play loud music on Kosrae's Sunday"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Business runs at the speed of consultation and, more literally, at the speed of the Island Hopper. Both are considerably slower than your calendar.",
+      "rules": [
+        {
+          "title": "The plane, not the diary, sets the schedule",
+          "body": "United's Island Hopper — Guam to Honolulu via Chuuk, Pohnpei, Kosrae, Kwajalein and Majuro — runs only a few days a week, and when a leg is skipped for weather you wait days rather than hours. Build slack around everything, and never put a meeting that matters on the day you fly. Locals shrug at delays that would wreck your week elsewhere.",
+          "severity": "important",
+          "do": "Leave spare days around flights and avoid tight connections",
+          "dont": "Don't schedule a meeting for the day you're due to fly out"
+        },
+        {
+          "title": "Nothing is decided in the room",
+          "body": "A meeting is where information is shared; the decision happens afterwards, in consultation with family, community and titled leaders. Pushing for a signature on the day marks you as someone who doesn't understand how anything works here. Present well, follow up gently, and expect the answer to arrive through a relationship rather than an email.",
+          "severity": "important",
+          "do": "Present, then leave room for consultation before expecting a yes",
+          "dont": "Don't push for a decision or a signature in the meeting itself"
+        },
+        {
+          "title": "Four states, four sets of rules",
+          "body": "Yap, Chuuk, Pohnpei and Kosrae have strong constitutional autonomy, separate governments, separate land law and genuinely different customs. A permission or a relationship in Pohnpei carries almost no weight in Yap. Treat each state as its own jurisdiction and build a local contact in every one you'll actually work in.",
+          "severity": "important",
+          "do": "Build a separate local contact in each state you'll work in",
+          "dont": "Don't assume a national permission covers all four states"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Almost nothing here is public property in the way you're used to — land, paths, beaches and stretches of reef all have owners. The rest of public life is quiet, slow and shaped around the church calendar.",
+      "rules": [
+        {
+          "title": "Ask before you walk anywhere",
+          "body": "Beaches, footpaths, mangrove channels, waterfalls and reef belong to families and villages, and in Yap this is enforced socially with real force. Wandering off to explore isn't adventurous here, it's trespass, and it lands your hosts in an argument they didn't ask for. Go with a local guide or ask the landowner, and expect a small customary fee to be part of the permission.",
+          "severity": "essential",
+          "do": "Hire a local guide or ask the landowner before exploring",
+          "dont": "Don't wander onto a beach, path or waterfall unaccompanied"
+        },
+        {
+          "title": "Betel nut, and where not to spit",
+          "body": "In Yap especially, chewing betel nut (buw) with lime and a pepper leaf is constant and sociable, and the red-stained smiles are not blood. Being offered a chew is friendly; accepting or declining lightly are both fine. What matters is the spitting — never onto someone's land, a building or a path. Carry a bottle, like everyone else does.",
+          "severity": "good-to-know",
+          "do": "Carry a bottle to spit into if you accept a betel chew",
+          "dont": "Don't spit betel juice onto anyone's land, floor or path"
+        },
+        {
+          "title": "The Chuuk Lagoon wrecks are war graves",
+          "body": "Chuuk Lagoon holds the Japanese fleet sunk in February 1944, and the wrecks still contain human remains. They are legally protected: taking an artefact, a bone or a souvenir will end your trip badly. Japanese families come here to hold memorial services, so dive it with the seriousness you'd bring to a cemetery.",
+          "severity": "essential",
+          "do": "Dive the wrecks with a licensed operator and take nothing",
+          "dont": "Don't touch or remove artefacts or remains from the wrecks"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Christianity arrived in the 1800s and settled deep, but it sits on top of older systems of rank, land and sacred places that are still entirely alive.",
+      "rules": [
+        {
+          "title": "Sunday belongs to church",
+          "body": "Most Micronesians are Protestant or Catholic, and Sunday is properly observed — long services, and unaccompanied harmony singing that is one of the finest things you'll hear anywhere. Kosrae takes it furthest: no commerce, no work, no swimming, no noise. Plan travel, diving and shopping around Sunday everywhere, and around Kosrae's Sunday absolutely.",
+          "severity": "essential",
+          "do": "Assume everything closes on Sunday and plan around it",
+          "dont": "Don't book a dive, a boat or a shopping run for a Sunday"
+        },
+        {
+          "title": "Don't step over people or food",
+          "body": "Stepping over someone lying down, or over a mat with food on it, is an insult rather than a minor clumsiness. Walk around, or ask people to shift. The same instinct covers reaching over someone's head and standing over a seated elder while you talk down at them.",
+          "severity": "important",
+          "do": "Walk around people and food mats, however inconvenient",
+          "dont": "Don't step over a person, a food mat or someone's legs"
+        },
+        {
+          "title": "Stone money and ruins are not props",
+          "body": "Yap's rai stone discs still belong to specific families and stay exactly where they stand — you look, you don't touch, lean on or climb. Nan Madol, the basalt city on Pohnpei, is a chiefly and spiritual site: you need permission, you pay a customary fee to the traditional owner, you go with a guide, and you take nothing away.",
+          "severity": "essential",
+          "do": "Pay the customary fee and take a guide to Nan Madol",
+          "dont": "Don't climb the ruins or lean on stone money for a photo"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You're walking a road on Pohnpei and pass three people you've never met. What do you do?",
+      "options": [
+        "Nod and say hello to each of them",
+        "Keep walking — you don't know them",
+        "Wave enthusiastically from a distance",
+        "Stop and introduce yourself properly to each one"
+      ],
+      "answer": 0,
+      "explain": "On islands this small, acknowledging everyone you pass is basic courtesy, and silence reads as arrogance. A nod or a quiet hello is enough.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You're handed a coconut shell of sakau at a Pohnpeian gathering. What's the right move?",
+      "options": [
+        "Sip a little, then pass it on to the next person",
+        "Take it with both hands and drink it down in one",
+        "Decline politely — it's very much an acquired taste",
+        "Wait until the highest-titled person has finished theirs"
+      ],
+      "answer": 1,
+      "explain": "Sakau is drunk in one go and the shell handed straight back. The order of serving is already settled by title, so when the cup reaches you, it's yours.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You're flying into Chuuk with a bottle of duty-free rum for your hosts. Good idea?",
+      "options": [
+        "Yes — spirits are a standard gift across the Pacific",
+        "Yes, as long as you don't drink any of it in public",
+        "No — Chuuk has been legally dry since 1978",
+        "No, but only because rum is thought of as a cheap gift"
+      ],
+      "answer": 2,
+      "explain": "Prohibition has been in force across most of Chuuk, including Weno, since 1978. Bring rice, coffee or sugar instead and save the drinking for Pohnpei.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "Your host on Kosrae piles a plate you could not possibly finish. What do you do?",
+      "options": [
+        "Finish all of it, however uncomfortable that gets",
+        "Explain that you've already eaten and hand it back",
+        "Quietly leave the plate untouched to avoid wasting it",
+        "Eat what you can and take the rest with you when you go"
+      ],
+      "answer": 3,
+      "explain": "Abundance is the whole point, and guests are meant to leave carrying food. Taking the leftovers completes the exchange rather than wasting it.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You ask a boat driver if he can take you out tomorrow. He pauses, then says 'maybe'. What has he told you?",
+      "options": [
+        "He's opening a negotiation and wants a better price",
+        "He needs you to confirm a departure time first",
+        "It's most likely a no, delivered politely",
+        "It's a yes, subject only to the weather"
+      ],
+      "answer": 2,
+      "explain": "Flat refusals embarrass everyone, so a long pause or a vague 'maybe' usually is the no. Offer an easy alternative rather than pressing for a firm yes.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You're a woman visiting a village on Yap. Which outfit works?",
+      "options": [
+        "Shorts and a vest top — it's hot and extremely humid",
+        "A bikini top with a sarong thrown over your shorts",
+        "Anything at all, as long as your shoulders are covered",
+        "A knee-length skirt or long shorts with a T-shirt"
+      ],
+      "answer": 3,
+      "explain": "In Yap it's the thighs that must be covered, not the shoulders or chest. Knee-length or longer is the rule, in the water as well as out of it.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your meeting in Pohnpei is on the same day your Island Hopper flight leaves. What's the risk?",
+      "options": [
+        "The flight runs only a few days a week, so any slip costs days",
+        "Meetings never start on time, so you'll simply arrive late",
+        "None at all — the airport is a short drive from town",
+        "You'll be expected to sign everything before you board"
+      ],
+      "answer": 0,
+      "explain": "The Island Hopper runs on a limited schedule and legs get skipped for weather. Leave spare days either side of anything that actually matters.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You spot an empty beach on Yap and fancy a swim. What's the correct move?",
+      "options": [
+        "Swim, but keep your belongings where you can see them",
+        "Photograph it and move on — beaches are entirely off limits",
+        "Ask a local guide or the landowner first",
+        "Check first whether it sits inside a marine reserve"
+      ],
+      "answer": 2,
+      "explain": "Beaches, paths and even stretches of reef are family-owned. Turning up uninvited is trespass; asking, and paying a small customary fee, is the norm.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "It's Sunday morning on Kosrae and you'd like to go diving. What happens?",
+      "options": [
+        "Operators run a reduced Sunday schedule for visitors",
+        "Nothing runs — the Sabbath is strictly observed",
+        "You can dive, but not from a village beach",
+        "You need written permission from the local church"
+      ],
+      "answer": 1,
+      "explain": "Kosrae keeps the Sabbath seriously: no commerce, no work, no swimming, no loud noise. Treat Sunday as a rest day and go to a service instead.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "You're at Nan Madol on Pohnpei and want a photo from the top of a basalt wall. Should you climb?",
+      "options": [
+        "Yes, once you've paid the entry fee at the gate",
+        "Yes, but only while your guide is standing with you",
+        "No — it's a sacred chiefly site, and the walls are unstable",
+        "No, unless the national tourism office approves it"
+      ],
+      "answer": 2,
+      "explain": "Nan Madol belongs to a traditional owner who receives a customary fee, and it's treated as a spiritual place. Go with a guide, stay off the walls, take nothing.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Kaselehlie",
+      "roman": "Kaselehlie",
+      "english": "Hello (Pohnpeian)",
+      "context": "Pohnpei's all-purpose greeting — use it with everyone you pass"
+    },
+    {
+      "native": "Kaselehlie maing",
+      "roman": "Kaselehlie maing",
+      "english": "Hello / goodbye, sir or madam (Pohnpeian)",
+      "context": "The respectful form for elders and titled people, coming or going"
+    },
+    {
+      "native": "Kalahngan",
+      "roman": "Kalahngan",
+      "english": "Thank you (Pohnpeian)",
+      "context": "Say it for the plate, the lift, the cup of sakau — anything"
+    },
+    {
+      "native": "Menlau",
+      "roman": "Menlau",
+      "english": "Please (Pohnpeian)",
+      "context": "Softens any request, and works as a gentle 'if you would'"
+    },
+    {
+      "native": "Tirow",
+      "roman": "Tirow",
+      "english": "Excuse me, with respect (Chuukese)",
+      "context": "Said as you stoop past anyone seated — apology and deference at once"
+    },
+    {
+      "native": "Mogethin",
+      "roman": "Mogethin",
+      "english": "Hello (Yapese)",
+      "context": "Yap has its own language entirely; kammagar is thank you"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Say hello to everyone you pass — silence reads as arrogance",
+    "Cover your thighs; shoulders matter far less here",
+    "Ask a landowner or guide before setting foot on any beach or path",
+    "Chuuk is legally dry — don't bring alcohol in",
+    "Very little happens on Sunday, and nothing at all on Kosrae",
+    "Drink the sakau shell in one and hand it straight back"
+  ],
+  "taboos": [
+    {
+      "title": "Walking onto land without asking",
+      "why": "Beaches, paths, waterfalls and reef all have family owners, so wandering off is trespass rather than exploration. It causes genuine anger, and it lands whoever brought you in an argument."
+    },
+    {
+      "title": "Souveniring from the Chuuk Lagoon wrecks",
+      "why": "The sunken fleet still holds human remains and is legally protected. Taking an artefact or a bone is a crime, and an insult to the Japanese families who hold memorial services there."
+    },
+    {
+      "title": "Treating Kosrae's Sunday as a day off",
+      "why": "The Sabbath is observed strictly — no work, no shops, no swimming, no noise. Splashing about at the shore on a Sunday morning is the visitor mistake people remember for years."
+    },
+    {
+      "title": "Losing your temper in public",
+      "why": "Shouting at someone over a delay is genuinely shocking and permanently changes how you are seen. Everyone will have heard about it before you get back to your hotel."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Raised eyebrows",
+      "meaning": "A quick eyebrow flash means yes, or 'I hear you' — you can answer the same way",
+      "warning": false
+    },
+    {
+      "gesture": "Pointing with an index finger",
+      "meaning": "Reads as rude and confrontational; people indicate with an open hand or a chin lift",
+      "warning": true
+    },
+    {
+      "gesture": "Stooping as you pass seated people",
+      "meaning": "Bending low with your head down as you cross a room is the standard mark of respect",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Yap's rai stone money discs — some nearly four metres across — change owner without ever being moved, and one that sank on the voyage home is still counted as somebody's wealth.",
+    "The four states are spread across more than 2,500 kilometres of ocean, yet all the land added together is smaller than New York City.",
+    "Chuuk Lagoon holds around sixty Japanese ships and hundreds of aircraft sunk over two days in February 1944 — the largest ship graveyard on earth.",
+    "Nan Madol on Pohnpei was built from basalt logs floated into place across nearly a hundred artificial islets — the only ancient city raised on a coral reef."
+  ],
+  "tipping": {
+    "summary": "Not a tipping culture — the US dollar is the currency, but the habit didn't travel with it",
+    "restaurant": "Not expected; round up at a resort restaurant",
+    "taxi": "Shared taxis run a flat fare — no tip needed",
+    "hotel": "Nothing expected; do tip dive guides and boat crew",
+    "cafeBar": "Leave your change if you like; nobody expects it"
+  },
+  "bestPhrase": "Kaselehlie (Hello) — Pohnpei's all-purpose greeting; say it to everyone you pass, and add 'maing' for anyone older or titled"
+}

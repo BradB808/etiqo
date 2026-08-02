@@ -1,0 +1,607 @@
+import SwiftUI
+import Observation
+
+// MARK: - Memory model
+//
+// Each module carries a review interval. Mastery is modelled recall, not a checkbox,
+// so "I read it three months ago" and "I read it today" are honestly different.
+
+struct ModuleMemory: Codable, Hashable {
+    var strength: Double = 10          // days
+    var lastReviewed: Date = Date()
+
+    static let ladder: [Double] = [10, 20, 45, 90, 180]
+
+    func mastery(at now: Date = Date()) -> Double {
+        let days = max(0, now.timeIntervalSince(lastReviewed) / 86_400)
+        return min(1, exp(-days / max(1, strength)))
+    }
+
+    /// A pass climbs one rung, a miss drops exactly one rung — never to zero.
+    mutating func review(passed: Bool, at now: Date = Date()) {
+        let i = Self.ladder.firstIndex { $0 >= strength } ?? 0
+        strength = passed ? Self.ladder[min(i + 1, Self.ladder.count - 1)] : Self.ladder[max(i - 1, 0)]
+        lastReviewed = now
+    }
+}
+
+/// Missed questions come back on a short 3-box schedule. The trip horizon is two weeks,
+/// not two years, so this deliberately isn't a full spaced-repetition scheduler.
+struct ReviewCard: Codable, Hashable, Identifiable {
+    var countryId: String
+    var questionId: String
+    var box: Int = 1                   // 1 → +1 day, 2 → +3 days, 3 → +7 days
+    var dueDay: Int
+
+    var id: String { "\(countryId)|\(questionId)" }
+    static let intervals = [1, 1, 3, 7]
+
+    mutating func answered(correct: Bool, today: Int) {
+        box = correct ? min(3, box + 1) : 1
+        dueDay = today + ReviewCard.intervals[box]
+    }
+}
+
+// MARK: - Country state
+
+enum CountryState: String, Codable, Comparable {
+    case unvisited, briefed, stamped, sealed
+
+    private var order: Int {
+        switch self {
+        case .unvisited: return 0
+        case .briefed:   return 1
+        case .stamped:   return 2
+        case .sealed:    return 3
+        }
+    }
+    static func < (a: CountryState, b: CountryState) -> Bool { a.order < b.order }
+
+    var label: String {
+        switch self {
+        case .unvisited: return "Not started"
+        case .briefed:   return "Briefed"
+        case .stamped:   return "Stamped"
+        case .sealed:    return "Sealed"
+        }
+    }
+    var symbol: String {
+        switch self {
+        case .unvisited: return "circle.dotted"
+        case .briefed:   return "book.pages"
+        case .stamped:   return "checkmark.seal.fill"
+        case .sealed:    return "seal.fill"
+        }
+    }
+    var tint: Color {
+        switch self {
+        case .unvisited: return CU.C.textFaint
+        case .briefed:   return CU.C.brand
+        case .stamped:   return CU.C.jade
+        case .sealed:    return CU.C.gold
+        }
+    }
+}
+
+// MARK: - Persisted model
+
+struct CountryProgress: Codable, Hashable {
+    var rulesRead: Set<String> = []
+    var modulesOpened: Set<String> = []          // ModuleCategory.rawValue
+    var memory: [String: ModuleMemory] = [:]     // ModuleCategory.rawValue → memory
+    var phrasesLearned: Set<String> = []
+    var bestQuizPercent: Int = 0
+    var lastQuizPercent: Int = 0
+    var quizAttempts: Int = 0
+    var stampedAt: Date? = nil
+    var sealedAt: Date? = nil
+    var sealCheckPassedAt: Date? = nil
+    var lastStudied: Date? = nil
+    var isFavourite: Bool = false
+
+    /// Mean modelled recall across all 8 modules. Modules never completed count as zero.
+    func mastery(at now: Date = Date()) -> Double {
+        let total = ModuleCategory.allCases.count
+        let sum = ModuleCategory.allCases.reduce(0.0) { acc, cat in
+            acc + (memory[cat.rawValue]?.mastery(at: now) ?? 0)
+        }
+        return sum / Double(total)
+    }
+
+    func moduleMastery(_ cat: ModuleCategory, at now: Date = Date()) -> Double {
+        memory[cat.rawValue]?.mastery(at: now) ?? 0
+    }
+
+    var allModulesCompleted: Bool { memory.count >= ModuleCategory.allCases.count }
+    var allModulesOpened: Bool { modulesOpened.count >= ModuleCategory.allCases.count }
+
+    /// A stamp, once earned, is permanent — it records "I learned this", not "I'd pass right now".
+    func state(at now: Date = Date()) -> CountryState {
+        if sealedAt != nil { return .sealed }
+        if stampedAt != nil { return .stamped }
+        if allModulesOpened { return .briefed }
+        return .unvisited
+    }
+
+    /// Sealing needs a genuine delayed recall check, so it can't be crammed in one sitting.
+    func sealEligible(at now: Date = Date()) -> Bool {
+        guard let stamped = stampedAt, sealedAt == nil else { return false }
+        guard bestQuizPercent >= 90, allModulesCompleted else { return false }
+        return now.timeIntervalSince(stamped) >= 14 * 86_400
+    }
+}
+
+struct DailyRecord: Codable, Hashable {
+    var day: Int
+    var miles: Int
+    var challengeDone: Bool
+}
+
+struct UserProgress: Codable {
+    var miles: Int = 0
+    var countries: [String: CountryProgress] = [:]
+    var badges: [String: Date] = [:]
+    var reviewQueue: [ReviewCard] = []
+
+    // Streak — kept, but deliberately de-fanged.
+    var currentStreak: Int = 0
+    var longestStreak: Int = 0
+    var lastActiveDay: Int? = nil
+    var streakFreezes: Int = 2
+
+    var history: [DailyRecord] = []
+    var lastChallengeDay: Int? = nil
+
+    var totalCorrect: Int = 0
+    var totalAnswered: Int = 0
+    var perfectQuizzes: Int = 0
+    var bestCombo: Int = 0
+
+    var homeCountryId: String? = nil
+    var focusCountryId: String? = nil
+    var hasOnboarded: Bool = false
+    var hasSeenIntro: Bool = false
+    var soundEnabled: Bool = true
+    var hapticsEnabled: Bool = true
+    var reduceCelebration: Bool = false
+
+    var accuracy: Double { totalAnswered == 0 ? 0 : Double(totalCorrect) / Double(totalAnswered) }
+}
+
+// MARK: - Levels & rank
+
+enum Levels {
+    static let cap = 60
+    static func milesRequired(for level: Int) -> Int {
+        guard level > 1 else { return 0 }
+        return 25 * (level - 1) * level
+    }
+    static func level(for miles: Int) -> Int {
+        var l = 1
+        while l < cap && milesRequired(for: l + 1) <= miles { l += 1 }
+        return l
+    }
+    static func progress(for miles: Int) -> Double {
+        let l = level(for: miles)
+        guard l < cap else { return 1 }
+        let lo = milesRequired(for: l), hi = milesRequired(for: l + 1)
+        return hi > lo ? Double(miles - lo) / Double(hi - lo) : 1
+    }
+    static func milesIntoLevel(_ miles: Int) -> Int { miles - milesRequired(for: level(for: miles)) }
+    static func milesForLevelSpan(_ miles: Int) -> Int {
+        let l = level(for: miles)
+        guard l < cap else { return 1 }
+        return milesRequired(for: l + 1) - milesRequired(for: l)
+    }
+}
+
+/// Identity comes from breadth of travel, never from grinding Miles.
+struct TravellerRank {
+    let title: String
+    let symbol: String
+    let stampsNeeded: Int
+    let regionsNeeded: Int
+    let isGold: Bool
+
+    static let ladder: [TravellerRank] = [
+        .init(title: "Newcomer",   symbol: "figure.stand",                        stampsNeeded: 0,   regionsNeeded: 0, isGold: false),
+        .init(title: "Tourist",    symbol: "figure.walk",                          stampsNeeded: 1,   regionsNeeded: 1, isGold: false),
+        .init(title: "Sightseer",  symbol: "binoculars.fill",                      stampsNeeded: 3,   regionsNeeded: 1, isGold: false),
+        .init(title: "Traveller",  symbol: "suitcase.fill",                        stampsNeeded: 8,   regionsNeeded: 2, isGold: false),
+        .init(title: "Voyager",    symbol: "airplane",                             stampsNeeded: 20,  regionsNeeded: 3, isGold: false),
+        .init(title: "Navigator",  symbol: "location.north.circle.fill",           stampsNeeded: 40,  regionsNeeded: 4, isGold: false),
+        .init(title: "Envoy",      symbol: "globe.europe.africa.fill",             stampsNeeded: 70,  regionsNeeded: 5, isGold: false),
+        .init(title: "Consul",     symbol: "building.columns.fill",                stampsNeeded: 110, regionsNeeded: 5, isGold: false),
+        .init(title: "Diplomat",   symbol: "person.crop.circle.badge.checkmark",   stampsNeeded: 160, regionsNeeded: 5, isGold: false),
+        .init(title: "Ambassador", symbol: "crown.fill",                           stampsNeeded: 200, regionsNeeded: 5, isGold: false),
+    ]
+
+    static func current(stamps: Int, regions: Int) -> TravellerRank {
+        ladder.last { stamps >= $0.stampsNeeded && regions >= $0.regionsNeeded } ?? ladder[0]
+    }
+    static func next(after rank: TravellerRank) -> TravellerRank? {
+        guard let i = ladder.firstIndex(where: { $0.title == rank.title }), i + 1 < ladder.count else { return nil }
+        return ladder[i + 1]
+    }
+}
+
+// MARK: - Miles
+
+enum Miles {
+    static let ruleRead = 4
+    static let moduleComplete = 20
+    static let correctFirstTry = 8
+    static let correctRequeued = 2
+    static let reviewCorrect = 8
+    static let perfectQuizBonus = 40
+    static let dailyChallenge = 30
+    static let weeklyRing = 60
+    static let stamped = 120
+    static let sealed = 250
+    static let phrase = 3
+
+    /// No timer, ever. Breaking a combo is silent.
+    static func comboMultiplier(_ combo: Int) -> Double {
+        switch combo {
+        case ..<3: return 1.00
+        case ..<5: return 1.15
+        case ..<8: return 1.30
+        default:   return 1.50
+        }
+    }
+}
+
+enum DayIndex {
+    static func today(_ date: Date = Date()) -> Int {
+        Int(Calendar.current.startOfDay(for: date).timeIntervalSince1970 / 86_400)
+    }
+    static func date(from day: Int) -> Date { Date(timeIntervalSince1970: Double(day) * 86_400) }
+}
+
+// MARK: - Store
+
+@Observable
+final class ProgressStore {
+
+    private(set) var data: UserProgress
+    private let url: URL
+
+    var pendingCelebrations: [Celebration] = []
+
+    struct Celebration: Identifiable, Equatable {
+        enum Kind: Equatable {
+            case miles(Int)
+            case levelUp(Int)
+            case badge(Badge)
+            case stamp(String)
+            case seal(String)
+            case rank(String)
+            case streak(Int)
+        }
+        let id = UUID()
+        let kind: Kind
+    }
+
+    /// Region lookup so rank can require breadth. Populated once content loads.
+    nonisolated(unsafe) static var regionIndex: [String: String] = [:]
+
+    init(filename: String = "etiqo-progress.json") {
+        let dir = (try? FileManager.default.url(for: .applicationSupportDirectory, in: .userDomainMask, appropriateFor: nil, create: true))
+            ?? URL.documentsDirectory
+        url = dir.appendingPathComponent(filename)
+        if let d = try? Data(contentsOf: url), let p = try? JSONDecoder().decode(UserProgress.self, from: d) {
+            data = p
+        } else {
+            data = UserProgress()
+        }
+    }
+
+    private func save() {
+        guard let d = try? JSONEncoder().encode(data) else { return }
+        try? d.write(to: url, options: .atomic)
+    }
+
+    func resetEverything() {
+        data = UserProgress()
+        save()
+    }
+
+    // MARK: Derived
+
+    var level: Int { Levels.level(for: data.miles) }
+    var levelProgress: Double { Levels.progress(for: data.miles) }
+
+    func progress(for id: String) -> CountryProgress { data.countries[id] ?? CountryProgress() }
+    func mastery(of country: Country) -> Double { progress(for: country.id).mastery() }
+    func state(of country: Country) -> CountryState { progress(for: country.id).state() }
+    func hasStamp(_ country: Country) -> Bool { state(of: country) >= .stamped }
+
+    var stampedIds: [String] { data.countries.filter { $0.value.stampedAt != nil }.map(\.key) }
+    var sealedIds: [String] { data.countries.filter { $0.value.sealedAt != nil }.map(\.key) }
+    var regionsCovered: Set<String> { Set(stampedIds.compactMap { Self.regionIndex[$0] }) }
+
+    var rank: TravellerRank { TravellerRank.current(stamps: stampedIds.count, regions: regionsCovered.count) }
+
+    var startedCountryIds: [String] {
+        data.countries.filter { !$0.value.rulesRead.isEmpty || $0.value.quizAttempts > 0 }.map(\.key)
+    }
+
+    var todayMiles: Int { data.history.first { $0.day == DayIndex.today() }?.miles ?? 0 }
+    var challengeDoneToday: Bool { data.lastChallengeDay == DayIndex.today() }
+
+    /// Active days in the current 7-day window — the weekly ring.
+    var activeDaysThisWeek: Int {
+        let today = DayIndex.today()
+        return data.history.filter { $0.day > today - 7 && $0.day <= today && $0.miles > 0 }.count
+    }
+    static let weeklyTarget = 5
+
+    var dueReviews: [ReviewCard] {
+        let today = DayIndex.today()
+        return data.reviewQueue.filter { $0.dueDay <= today }.prefix(5).map { $0 }
+    }
+
+    func isFavourite(_ id: String) -> Bool { progress(for: id).isFavourite }
+
+    func toggleFavourite(_ id: String) {
+        var p = progress(for: id)
+        p.isFavourite.toggle()
+        data.countries[id] = p
+        save()
+    }
+
+    // MARK: Miles
+
+    private func award(_ amount: Int, celebrate: Bool = false) {
+        guard amount > 0 else { return }
+        let before = level
+        data.miles += amount
+        let day = DayIndex.today()
+        if let i = data.history.firstIndex(where: { $0.day == day }) {
+            data.history[i].miles += amount
+        } else {
+            data.history.append(DailyRecord(day: day, miles: amount, challengeDone: false))
+            if data.history.count > 400 { data.history.removeFirst(data.history.count - 400) }
+        }
+        if celebrate { pendingCelebrations.append(.init(kind: .miles(amount))) }
+        let after = Levels.level(for: data.miles)
+        if after > before { pendingCelebrations.append(.init(kind: .levelUp(after))) }
+    }
+
+    /// Content already mastered pays nothing — the grind exploit is removed rather than policed.
+    private func milesAreFree(country: Country, category: ModuleCategory) -> Bool {
+        progress(for: country.id).moduleMastery(category) >= 0.8
+    }
+
+    // MARK: Streak
+
+    func touchStreak() {
+        let today = DayIndex.today()
+        guard data.lastActiveDay != today else { return }
+        if let last = data.lastActiveDay {
+            let gap = today - last
+            if gap == 1 {
+                data.currentStreak += 1
+            } else if gap > 1 {
+                let missed = gap - 1
+                if missed <= data.streakFreezes {
+                    data.streakFreezes -= missed
+                    data.currentStreak += 1
+                } else {
+                    data.currentStreak = 1
+                }
+            }
+        } else {
+            data.currentStreak = 1
+        }
+        data.lastActiveDay = today
+        data.longestStreak = max(data.longestStreak, data.currentStreak)
+        if data.currentStreak % 5 == 0 { data.streakFreezes = min(3, data.streakFreezes + 1) }
+        save()
+    }
+
+    // MARK: Learning
+
+    func openModule(country: Country, category: ModuleCategory) {
+        var p = progress(for: country.id)
+        guard !p.modulesOpened.contains(category.rawValue) else { return }
+        p.modulesOpened.insert(category.rawValue)
+        p.lastStudied = Date()
+        data.countries[country.id] = p
+        evaluateState(country)
+        save()
+    }
+
+    func markRuleRead(country: Country, rule: Rule, module: Module) {
+        var p = progress(for: country.id)
+        let isNew = !p.rulesRead.contains(rule.id)
+        p.rulesRead.insert(rule.id)
+        p.modulesOpened.insert(module.category.rawValue)
+        p.lastStudied = Date()
+
+        var gained = 0
+        if isNew && !milesAreFree(country: country, category: module.category) { gained += Miles.ruleRead }
+
+        let allRead = Set(module.rules.map(\.id)).isSubset(of: p.rulesRead)
+        let wasComplete = p.memory[module.category.rawValue] != nil
+        if allRead && !wasComplete {
+            p.memory[module.category.rawValue] = ModuleMemory(strength: 10, lastReviewed: Date())
+            gained += Miles.moduleComplete
+        }
+        data.countries[country.id] = p
+        if gained > 0 { award(gained) }
+        touchStreak()
+        evaluateState(country)
+        checkBadges()
+        save()
+    }
+
+    func markPhraseLearned(country: Country, phrase: Phrase) {
+        var p = progress(for: country.id)
+        guard !p.phrasesLearned.contains(phrase.native) else { return }
+        p.phrasesLearned.insert(phrase.native)
+        p.lastStudied = Date()
+        data.countries[country.id] = p
+        award(Miles.phrase)
+        touchStreak()
+        save()
+    }
+
+    // MARK: Quiz
+
+    /// Records a single answer. Returns Miles awarded (0 when it was wrong or already mastered).
+    @discardableResult
+    func recordAnswer(country: Country, question: QuizQuestion, correct: Bool, combo: Int, wasRequeued: Bool) -> Int {
+        data.totalAnswered += 1
+        let today = DayIndex.today()
+
+        if correct {
+            data.totalCorrect += 1
+            data.bestCombo = max(data.bestCombo, combo)
+            if let i = data.reviewQueue.firstIndex(where: { $0.countryId == country.id && $0.questionId == question.id }) {
+                data.reviewQueue[i].answered(correct: true, today: today)
+                if data.reviewQueue[i].box >= 3 { data.reviewQueue.remove(at: i) }
+            }
+            guard !milesAreFree(country: country, category: question.category) else { save(); return 0 }
+            let base = wasRequeued ? Miles.correctRequeued : Miles.correctFirstTry
+            let gained = Int((Double(base) * Miles.comboMultiplier(combo)).rounded())
+            award(gained)
+            save()
+            return gained
+        } else {
+            // A miss schedules a revisit rather than punishing.
+            if let i = data.reviewQueue.firstIndex(where: { $0.countryId == country.id && $0.questionId == question.id }) {
+                data.reviewQueue[i].answered(correct: false, today: today)
+            } else {
+                data.reviewQueue.append(ReviewCard(countryId: country.id, questionId: question.id, box: 1, dueDay: today + 1))
+            }
+            if data.reviewQueue.count > 300 { data.reviewQueue.removeFirst(data.reviewQueue.count - 300) }
+            save()
+            return 0
+        }
+    }
+
+    /// Finishes a country quiz and returns any session bonus.
+    @discardableResult
+    func finishQuiz(country: Country, correct: Int, total: Int, categories: [ModuleCategory]) -> Int {
+        guard total > 0 else { return 0 }
+        let percent = Int((Double(correct) / Double(total) * 100).rounded())
+        var p = progress(for: country.id)
+        p.quizAttempts += 1
+        p.lastQuizPercent = percent
+        p.bestQuizPercent = max(p.bestQuizPercent, percent)
+        p.lastStudied = Date()
+
+        // A quiz is a review of every module it touched.
+        let passed = percent >= 70
+        for cat in Set(categories) {
+            if var m = p.memory[cat.rawValue] {
+                m.review(passed: passed)
+                p.memory[cat.rawValue] = m
+            }
+        }
+        data.countries[country.id] = p
+
+        var bonus = 0
+        if correct == total, total >= 5 {
+            data.perfectQuizzes += 1
+            bonus += Miles.perfectQuizBonus
+        }
+        if bonus > 0 { award(bonus) }
+        touchStreak()
+        evaluateState(country)
+        checkBadges()
+        save()
+        return bonus
+    }
+
+    /// The delayed recall check that turns a Stamp into a Seal.
+    func recordSealCheck(country: Country, passed: Bool) {
+        var p = progress(for: country.id)
+        guard p.sealedAt == nil else { return }
+        if passed {
+            p.sealCheckPassedAt = Date()
+            data.countries[country.id] = p
+            evaluateState(country)
+        } else {
+            for cat in ModuleCategory.allCases {
+                if var m = p.memory[cat.rawValue] { m.review(passed: false); p.memory[cat.rawValue] = m }
+            }
+            data.countries[country.id] = p
+        }
+        save()
+    }
+
+    /// Promotes state and fires the (rare, earned) celebrations.
+    private func evaluateState(_ country: Country) {
+        var p = progress(for: country.id)
+        let before = p.state()
+
+        if p.stampedAt == nil, p.allModulesCompleted, p.bestQuizPercent >= 70 {
+            p.stampedAt = Date()
+            award(Miles.stamped)
+            pendingCelebrations.append(.init(kind: .stamp(country.id)))
+        }
+        if p.sealedAt == nil, p.stampedAt != nil, p.sealCheckPassedAt != nil,
+           p.bestQuizPercent >= 90, p.allModulesCompleted {
+            p.sealedAt = Date()
+            award(Miles.sealed)
+            pendingCelebrations.append(.init(kind: .seal(country.id)))
+        }
+        data.countries[country.id] = p
+
+        if p.state() > before {
+            let r = rank
+            if r.title != TravellerRank.current(stamps: max(0, stampedIds.count - 1), regions: regionsCovered.count).title {
+                pendingCelebrations.append(.init(kind: .rank(r.title)))
+            }
+        }
+    }
+
+    // MARK: Daily
+
+    func completeDailyChallenge() {
+        let today = DayIndex.today()
+        guard data.lastChallengeDay != today else { return }
+        data.lastChallengeDay = today
+        if let i = data.history.firstIndex(where: { $0.day == today }) { data.history[i].challengeDone = true }
+        award(Miles.dailyChallenge)
+        touchStreak()
+        if activeDaysThisWeek == Self.weeklyTarget { award(Miles.weeklyRing) }
+        checkBadges()
+        save()
+    }
+
+    // MARK: Preferences
+
+    func completeOnboarding(home: String?, focus: String?) {
+        data.homeCountryId = home
+        data.focusCountryId = focus
+        data.hasOnboarded = true
+        touchStreak()
+        save()
+    }
+    func markIntroSeen() { data.hasSeenIntro = true; save() }
+    func setFocus(_ id: String?) { data.focusCountryId = id; save() }
+    func setHome(_ id: String?) { data.homeCountryId = id; save() }
+    func setSound(_ on: Bool) { data.soundEnabled = on; save() }
+    func setHaptics(_ on: Bool) { data.hapticsEnabled = on; Haptics.enabled = on; save() }
+    func setReduceCelebration(_ on: Bool) { data.reduceCelebration = on; save() }
+
+    // MARK: Badges
+
+    func hasBadge(_ id: String) -> Bool { data.badges[id] != nil }
+
+    func checkBadges() {
+        for badge in Badge.all where !hasBadge(badge.id) {
+            if badge.isEarned(self) {
+                data.badges[badge.id] = Date()
+                pendingCelebrations.append(.init(kind: .badge(badge)))
+            }
+        }
+    }
+
+    func consumeCelebration() -> Celebration? {
+        pendingCelebrations.isEmpty ? nil : pendingCelebrations.removeFirst()
+    }
+}

@@ -1,0 +1,688 @@
+{
+  "id": "eg",
+  "tagline": "Hospitality is a competition you will lose graciously",
+  "overview": "Egypt is loud, generous and intensely social — you will be offered tea within minutes of meeting almost anyone, and the offer is sincere. Islam sets the rhythm of the week and the year, respect for elders and family sets the tone of conversation, and small cash tips called baksheesh oil nearly every transaction. The country is also far more varied than a Nile cruise suggests: cosmopolitan Cairo, the resort bubbles of the Red Sea, ancient Coptic communities and the villages of Upper Egypt each expect something slightly different from you.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 2,
+    "directness": 3,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 5
+  },
+  "greeting": {
+    "native": "السلام عليكم",
+    "roman": "As-salaamu alaykum",
+    "english": "Peace be upon you",
+    "note": "The reply is 'wa alaykum as-salaam'; men shake hands warmly and at length, but wait for a woman to offer her hand first."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Egyptian greetings are long, warm and layered, and rushing them is the clearest way to mark yourself as a stranger with no time for people.",
+      "rules": [
+        {
+          "title": "As-salaamu alaykum, and the answer",
+          "body": "'As-salaamu alaykum' is the universal opener and 'wa alaykum as-salaam' is the required reply — memorise both, because you will use them fifty times a day. Egyptian Christians use and return the greeting too, so it isn't a religious test. 'Sabah el kheir' works for mornings, and 'ahlan wa sahlan' is the warm welcome you'll hear on every threshold.",
+          "severity": "important",
+          "do": "Learn the reply as well as the greeting — 'wa alaykum as-salaam'",
+          "dont": "Don't leave the greeting hanging unanswered; it's a small rudeness"
+        },
+        {
+          "title": "Let a woman offer her hand first",
+          "body": "Many observant Egyptian men and women do not shake hands across genders. The safe move is to smile, nod, and place your right hand flat on your heart, which is a warm and completely standard alternative. If a hand is offered to you, take it; if it isn't, the hand on the heart covers you with nobody embarrassed.",
+          "severity": "essential",
+          "do": "Put your right hand on your heart with a nod if no hand is offered",
+          "dont": "Don't push a handshake on someone of the opposite gender"
+        },
+        {
+          "title": "Greetings run several rounds",
+          "body": "'Izzayak?' — how are you — is asked and answered repeatedly, with 'el hamdulillah' (praise God) as the standard reply, followed by questions about your health, your family and your journey. This can go on for a full minute before anyone reaches the point. Cutting it short to get to business reads as cold and faintly insulting.",
+          "severity": "important",
+          "do": "Answer 'el hamdulillah' and ask the same questions back before business",
+          "dont": "Don't lead with your request — greet and enquire properly first"
+        },
+        {
+          "title": "Ustaz, hagg, doktor and bashmohandes",
+          "body": "Titles are used constantly and generously. 'Ustaz' or 'ustaza' works for any adult you don't know, 'hagg' or 'hagga' is respectful for older people, and 'doktor' and 'bashmohandes' (chief engineer) are used for anyone educated or in charge, sometimes flatteringly. A friendly 'ya basha' or 'ya rayyes' is how you address a driver or a waiter without sounding curt.",
+          "severity": "important",
+          "do": "Call an older man 'hagg' and a professional 'doktor' — it's warm, not fawning",
+          "dont": "Don't address an older Egyptian by first name alone on first meeting"
+        },
+        {
+          "title": "Men greet men very warmly",
+          "body": "Egyptian men shake hands for a long time, kiss each other on both cheeks once they're friends, and will happily hold a friend's hand or link arms walking down the street. It is ordinary friendship with no romantic content whatsoever, and flinching from it is more conspicuous than going along with it. Physical closeness in conversation is likewise standard.",
+          "severity": "good-to-know",
+          "do": "Let the handshake last, and accept cheek kisses from male friends",
+          "dont": "Don't pull your hand back early — the long handshake is the point"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Egyptian meals are generous to the point of insistence, and hospitality is a contest you are not supposed to win. Bread does most of the work at the table.",
+      "rules": [
+        {
+          "title": "Right hand only, always",
+          "body": "Eat, tear bread, pass dishes, hand over money and receive anything with your right hand — the left is reserved for bathroom hygiene, and using it to hand someone food is genuinely unpleasant to watch. Left-handed visitors need to consciously override the habit at the table. If your right hand is full, put something down rather than reaching with the left.",
+          "severity": "essential",
+          "do": "Use your right hand for food, money and handing anything to anyone",
+          "dont": "Don't pass bread, dishes or cash with your left hand"
+        },
+        {
+          "title": "Lunch at two, dinner after nine",
+          "body": "The main meal is lunch, eaten somewhere between 2pm and 4pm when people get home from work, and dinner is a much later, lighter affair from around 9pm onwards. Breakfast is ful medames and ta'ameya, eaten early and heartily. Restaurants in Cairo fill up around 10pm, which is why an 8pm dinner reservation feels oddly empty.",
+          "severity": "good-to-know",
+          "do": "Eat your big meal mid-afternoon and plan dinner for 9pm or later",
+          "dont": "Don't expect a busy restaurant at 7pm — Cairo eats much later"
+        },
+        {
+          "title": "Bread is 'aish' — life",
+          "body": "The word for the flat baladi loaf is 'aish', which also means life, and the subsidised loaf has been a matter of politics and survival for generations. Never bin bread, never drop it on the floor, and if you see a discarded piece on a wall it was put there deliberately for someone or something to eat. Bread is also your scoop — tear a piece and use it for ful, ta'ameya and molokhia rather than reaching for a spoon.",
+          "severity": "important",
+          "do": "Tear bread with your right hand and use it to scoop dips and stews",
+          "dont": "Don't throw bread away or leave it on the floor — it's treated as sacred"
+        },
+        {
+          "title": "Refuse twice, accept the third time",
+          "body": "Offers of food, tea and second helpings come with real insistence, and a first 'no thank you' is heard as politeness rather than an answer. Refuse gently twice and accept on the third round, or accept a small amount immediately. Leave a little food on the plate — clearing it completely signals you weren't given enough, and a fresh serving will appear.",
+          "severity": "important",
+          "do": "Accept a small portion rather than refusing outright, and leave a little",
+          "dont": "Don't clear your plate completely unless you want it refilled"
+        },
+        {
+          "title": "Tea and coffee are the punctuation",
+          "body": "Shai is black tea served scaldingly sweet in a glass; ask for it 'mazbout' for medium sugar or 'min gheir sokkar' for none, though the sugar is half the point. Turkish-style ahwa comes 'saada' (no sugar), 'mazbout' or 'ziyada' (very sweet) and the grounds stay in the bottom — stop drinking before you reach them. In an ahwa, the shisha and the backgammon are as much the order as the drink.",
+          "severity": "good-to-know",
+          "do": "Order shai 'mazbout' and leave the last centimetre of coffee grounds",
+          "dont": "Don't stir a Turkish coffee before drinking or you'll get a mouthful of silt"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Egyptian hospitality is emphatic and slightly overwhelming, and being a good guest is mostly about accepting graciously rather than repaying immediately.",
+      "rules": [
+        {
+          "title": "Shoes off, slippers on",
+          "body": "Most Egyptian homes are shoes-off, and a pair of guest slippers will usually be produced for you at the door. Follow whatever your host does and check the floor for a pile of shoes as you walk in. Take a look at your socks before you go out for the evening, because they are going to be seen.",
+          "severity": "important",
+          "do": "Slip your shoes off at the door and put on the slippers you're offered",
+          "dont": "Don't walk through an Egyptian home in outdoor shoes"
+        },
+        {
+          "title": "Bring sweets, not wine",
+          "body": "A box of oriental pastries — baklava, basbousa, konafa — from a well-known patisserie is the standard and always welcome gift, and good-quality fruit works too. Don't bring alcohol unless you know for certain your hosts drink, because for most Muslim families it would be an awkward thing to receive. Small presents for the children are noticed and appreciated.",
+          "severity": "important",
+          "do": "Turn up with a box of pastries from a good patisserie",
+          "dont": "Don't bring alcohol to a home unless you know the family drinks"
+        },
+        {
+          "title": "Say 'ma sha' Allah' when you compliment",
+          "body": "Belief in the evil eye is widespread and a bare compliment about a child, a car or a home can be felt as attracting bad luck. Adding 'ma sha' Allah' turns it into a blessing instead, and it costs you nothing. Also avoid admiring one specific object too intently — a generous host may well insist that you take it home.",
+          "severity": "important",
+          "do": "Add 'ma sha' Allah' to any compliment about a child or a possession",
+          "dont": "Don't praise a single object repeatedly or you'll be given it"
+        },
+        {
+          "title": "Take the tea, wherever you are",
+          "body": "Tea appears within minutes in homes, offices, workshops and shops, and refusing it flatly is a real snub — accept even if you only hold the glass. In a bazaar, though, be aware that accepting tea from a carpet or papyrus seller creates a soft obligation to stay and look, which is exactly what it's for. Accept happily if you're browsing and decline politely if you're not.",
+          "severity": "important",
+          "do": "Accept tea in homes and offices, even if you barely touch the glass",
+          "dont": "Don't take a shopkeeper's tea if you have no intention of looking properly"
+        },
+        {
+          "title": "'Bukra, insha'Allah' is not a deadline",
+          "body": "Time is elastic and social plans especially so. 'Bukra' means tomorrow and 'insha'Allah' means God willing, and together they often mean 'probably not, and let's not make this awkward'. Confirm arrangements the same day, expect a two-hour window rather than a time, and let 'ma'alesh' — never mind, don't worry about it — carry the small failures.",
+          "severity": "important",
+          "do": "Reconfirm plans on the day and build slack into everything",
+          "dont": "Don't treat 'bukra insha'Allah' as a firm commitment to tomorrow"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Egyptians are expressive, funny and famously quick with a comeback. What sounds like an argument usually isn't, and what sounds like a yes sometimes isn't either.",
+      "rules": [
+        {
+          "title": "Yes can mean 'I don't want to disappoint you'",
+          "body": "Saying no outright feels ungracious, so refusal arrives as 'insha'Allah', 'bukra', or a vague agreement that never materialises. Read the enthusiasm rather than the word: a flat 'insha'Allah' with no follow-up detail is usually a no. Ask an open question — when exactly, and what would need to happen — rather than pushing for a firmer yes.",
+          "severity": "essential",
+          "do": "Ask 'when exactly?' and watch the detail rather than trusting the yes",
+          "dont": "Don't corner someone into a direct no — you'll get a softer lie instead"
+        },
+        {
+          "title": "Ask after the family, not the wife",
+          "body": "'Izzay el 'ayla?' — how is the family — is the correct and warm enquiry. Asking a man specifically about his wife by name, or asking pointed questions about the women in his household, is intrusive in more traditional circles. Family, children and hospitality are the safest and most rewarding conversational ground you have.",
+          "severity": "important",
+          "do": "Ask generally after the family and the children — it's always welcome",
+          "dont": "Don't ask a man detailed questions about his wife or sisters"
+        },
+        {
+          "title": "Loud is not angry",
+          "body": "Cairo is a city of eighteen million people conducted at volume, and a street exchange that looks like the start of a fight will usually end in laughter and tea. Egyptians gesture broadly, interrupt affectionately and raise their voices to make a point. Don't read animation as aggression, and don't lower your own energy to a whisper — it reads as coldness or displeasure.",
+          "severity": "good-to-know",
+          "do": "Match the energy of a conversation; animation is warmth, not conflict",
+          "dont": "Don't assume a loud exchange in the street is a fight breaking out"
+        },
+        {
+          "title": "Never lose your temper in public",
+          "body": "Shouting at someone in front of others makes them lose face, and once that happens you have lost the negotiation permanently — the person will dig in regardless of who was right. Stay calm, smile, repeat your position patiently and let 'ma'alesh' cover the friction. Firm and good-humoured beats angry and correct every single time here.",
+          "severity": "essential",
+          "do": "Stay smiling and repeat yourself calmly however long it takes",
+          "dont": "Don't raise your voice or humiliate anyone publicly — you'll never recover it"
+        },
+        {
+          "title": "God is in every other sentence",
+          "body": "'Insha'Allah', 'el hamdulillah', 'ma sha' Allah' and 'bismillah' pepper ordinary Egyptian speech from Muslims and Christians alike, and they function as conversational furniture rather than declarations of faith. Using them yourself is welcomed and gets you smiles. Treating them as a joke, or mimicking them ironically, is the one thing that lands badly.",
+          "severity": "important",
+          "do": "Pick up 'el hamdulillah' and 'insha'Allah' — Egyptians love hearing them",
+          "dont": "Don't mock religious phrases or use them as a punchline"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Egypt runs two dress codes at once: the resort bubbles of the Red Sea, and everywhere else. Judging which one you're in is most of the skill.",
+      "rules": [
+        {
+          "title": "Shoulders and knees covered off-resort",
+          "body": "In Cairo, Alexandria, Luxor, Aswan and every village in between, loose clothing covering shoulders and knees is the norm for women and long trousers are standard for men — adult Egyptian men rarely wear shorts outside a beach. Lightweight linen and cotton keep you cool while covered, and covering up markedly reduces unwanted attention. Hurghada, Sharm el-Sheikh and Dahab resort grounds are the exception, where normal beachwear is fine.",
+          "severity": "important",
+          "do": "Wear loose long sleeves and trousers or a long skirt away from resorts",
+          "dont": "Don't wear vests, short shorts or crop tops in Cairo or Upper Egypt"
+        },
+        {
+          "title": "Mosques: shoes off, hair covered",
+          "body": "At the great mosques — Sultan Hassan, Ibn Tulun, Al-Azhar, Muhammad Ali in the Citadel — remove your shoes at the entrance, cover your hair if you're a woman, and wear long sleeves and long trousers or a skirt. Robes are often lent at the door, sometimes for a small tip. Avoid visiting during the five prayer times, and never walk in front of someone praying.",
+          "severity": "essential",
+          "do": "Take shoes off, cover your hair, and step around anyone at prayer",
+          "dont": "Don't enter a mosque in shorts or during the Friday midday prayer"
+        },
+        {
+          "title": "Coptic churches want covered too",
+          "body": "Egypt's Coptic churches and monasteries — the Hanging Church in Old Cairo, St Anthony's and St Paul's by the Red Sea — expect the same modest dress as mosques, with shoulders and knees covered. Women are not required to cover their hair in most churches, though a scarf is welcome in monasteries. Photography inside is sometimes restricted; look for the signs or ask.",
+          "severity": "important",
+          "do": "Dress the same for a Coptic church as you would for a mosque",
+          "dont": "Don't assume a church is more relaxed about dress than a mosque"
+        },
+        {
+          "title": "Beaches: read the beach, not the country",
+          "body": "Bikinis are completely normal on Red Sea resort beaches and hotel pools, while on public beaches in Alexandria or Port Said many Egyptian women swim fully dressed or in a burkini, and a two-piece will attract stares. Topless sunbathing is not acceptable anywhere in Egypt. Look at what the other women in the water are wearing before you decide.",
+          "severity": "important",
+          "do": "Copy what local women are wearing at any beach that isn't a resort",
+          "dont": "Don't sunbathe topless anywhere in Egypt, including resort beaches"
+        },
+        {
+          "title": "Business dress stays conservative",
+          "body": "Cairo business culture is formal despite the heat: a suit and tie for men in banking, government and law, and for women a tailored outfit with covered arms and a skirt below the knee or trousers. Lightweight fabrics are the only concession the climate gets. Being visibly well-dressed carries real weight in how seriously you are taken here.",
+          "severity": "good-to-know",
+          "do": "Wear a lightweight suit to meetings and keep arms covered",
+          "dont": "Don't turn up to a Cairo meeting in smart casual and expect it to pass"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Business in Egypt is personal, hierarchical and patient. Nothing moves before trust does, and almost nothing happens in a single meeting.",
+      "rules": [
+        {
+          "title": "The week runs Sunday to Thursday",
+          "body": "Friday is the Muslim holy day and the weekend is Friday and Saturday, so the working week starts on Sunday morning. Banks and government offices close Friday and Saturday, and Friday midday prayers empty offices and streets entirely. Christians may also take Sunday, so confirm rather than assume when scheduling with a Coptic-owned business.",
+          "severity": "essential",
+          "do": "Schedule meetings Sunday to Thursday and avoid Friday midday entirely",
+          "dont": "Don't expect to reach anyone official on a Friday or Saturday"
+        },
+        {
+          "title": "Relationships and wasta open doors",
+          "body": "'Wasta' — connections and who will vouch for you — is a genuine feature of Egyptian business, and a warm introduction from a mutual contact is worth more than any deck. Expect several meetings of tea, family questions and general conversation before anything commercial gets decided. Budget far more time than the agenda suggests and don't visibly count the hours.",
+          "severity": "essential",
+          "do": "Get an introduction from a mutual contact before approaching anyone cold",
+          "dont": "Don't push for a decision in a first meeting — that isn't what it's for"
+        },
+        {
+          "title": "Meetings are interrupted, and that's normal",
+          "body": "Phones get answered mid-sentence, other visitors walk in and are served tea, and side conversations run in parallel — none of it means you are unimportant, it's simply how an Egyptian office works. Stay relaxed, pick up where you left off, and don't make a point of the interruption. You should still arrive on time yourself, even if your counterpart doesn't.",
+          "severity": "important",
+          "do": "Arrive punctually and stay patient through interruptions and tea rounds",
+          "dont": "Don't show irritation when a meeting is interrupted — it's not about you"
+        },
+        {
+          "title": "Decisions come from the top",
+          "body": "Egyptian organisations are strongly hierarchical, and the most senior person present makes the call while juniors defer publicly and rarely contradict. Identify that person early, address your case to them, and use their title. A room of enthusiastic middle managers cannot approve anything, however positive the meeting felt.",
+          "severity": "important",
+          "do": "Work out who the decision-maker is and direct your case to them",
+          "dont": "Don't mistake junior enthusiasm for authority to sign anything"
+        },
+        {
+          "title": "Paperwork takes as long as it takes",
+          "body": "Permits, customs, registrations and approvals move through many hands and many stamps, and impatience buys you nothing. Build long timelines, keep hard copies of everything, use a local agent or fixer for anything official, and get commitments in writing even after a warm handshake. 'Ma'alesh' and a smile will get you further than any amount of escalating.",
+          "severity": "good-to-know",
+          "do": "Carry paper copies of everything and use a local agent for official processes",
+          "dont": "Don't set a tight deadline that depends on Egyptian bureaucracy"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Egyptian public life is dense, transactional and negotiable. Small notes, patience and a sense of humour will get you through almost anything.",
+      "rules": [
+        {
+          "title": "Baksheesh is a system, not a courtesy",
+          "body": "Small cash tips are how a great deal of service work is paid: the man who shows you the way, the bathroom attendant, the guard who opens a locked tomb, the person who carries your bag. Keep a thick fold of 10 and 20 pound notes in an accessible pocket and hand them over with your right hand. Not everyone who helps expects money, but assume most do and you'll rarely be wrong.",
+          "severity": "essential",
+          "do": "Carry a stack of 10 and 20 EGP notes and tip with your right hand",
+          "dont": "Don't pull out a big note or a fat wallet in front of people"
+        },
+        {
+          "title": "There are things you cannot photograph",
+          "body": "Military installations, soldiers, police, checkpoints, bridges, airports and the Suez Canal are all off-limits, and photographing them can mean detention and a wiped phone. Drones are effectively banned without a permit and are routinely confiscated at customs on arrival. Museums and archaeological sites often charge a separate camera or photo ticket, so buy it rather than sneaking a shot.",
+          "severity": "essential",
+          "do": "Buy the camera ticket at sites, and ask before photographing any person",
+          "dont": "Don't photograph soldiers, police, bridges, airports or the Suez Canal"
+        },
+        {
+          "title": "Crossing the road is a negotiation",
+          "body": "Cairo traffic does not stop for pedestrians; you step out steadily and predictably and the cars flow around you, ideally with a local beside you the first few times. Never run, never change your mind halfway, and treat the constant honking as ordinary communication rather than rage. On the Cairo Metro, the first two carriages are reserved for women — a genuinely useful option, since street harassment is a real and openly acknowledged problem that most women handle by not engaging and walking on.",
+          "severity": "important",
+          "do": "Cross beside a local at a steady pace and use the women-only metro carriages",
+          "dont": "Don't run or hesitate mid-road — drivers are reading your speed"
+        },
+        {
+          "title": "Haggle in the bazaar, not the pharmacy",
+          "body": "In Khan el-Khalili, Aswan's souk and with taxi drivers and camel handlers, the first price is an opening bid; counter at roughly a third, stay cheerful, and be genuinely willing to walk away. In supermarkets, pharmacies, chain cafés and ticket offices, prices are fixed and haggling is odd. Use Uber or Careem in Cairo and Alexandria to skip the taxi negotiation entirely.",
+          "severity": "important",
+          "do": "Counter at about a third of the opening price and keep it good-humoured",
+          "dont": "Don't start a negotiation you're not prepared to walk away from"
+        },
+        {
+          "title": "Keep affection private",
+          "body": "Kissing, cuddling or lying together in public draws disapproval and occasionally police attention, even for married couples; holding hands is broadly tolerated in Cairo and among the young. For LGBTQ+ travellers the situation is more serious: same-sex activity is not named in the penal code, but people are regularly prosecuted under 'debauchery' laws, and dating apps have been used for entrapment. Egypt is visited safely by LGBTQ+ travellers every year, but discretion is not optional.",
+          "severity": "essential",
+          "do": "Keep displays of affection to a minimum in public, whoever you're with",
+          "dont": "Don't use dating apps in Egypt — they have been used to entrap people"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Faith structures the Egyptian day, week and year, and a few subjects — politics, the army, alcohol and drugs — carry real legal weight for a visitor.",
+      "rules": [
+        {
+          "title": "Ramadan changes everything for a month",
+          "body": "During Ramadan, which moves about eleven days earlier each year, Muslims fast from dawn to sunset and visitors should not eat, drink, smoke or chew gum in public during daylight — it's deeply disrespectful and in some places you can be moved on for it. Expect short tempers in the late afternoon, offices on reduced hours and cities that come alive after the iftar cannon. If you're invited to break the fast with a family, say yes; it's one of the best meals you will ever eat.",
+          "severity": "essential",
+          "do": "Eat and drink out of sight in daylight, and accept every iftar invitation",
+          "dont": "Don't eat, drink or smoke in the street during Ramadan daylight hours"
+        },
+        {
+          "title": "Alcohol is legal but not casual",
+          "body": "Alcohol is sold in licensed hotels, bars, and shops such as Drinkies, and Stella and Sakara beer are Egyptian institutions. Drinking in the street, arriving drunk anywhere public or being visibly intoxicated can get you arrested, and sales are restricted during Ramadan and religious holidays. Don't offer a drink to an Egyptian unless you know they drink, and never bring alcohol into a mosque area or a conservative neighbourhood.",
+          "severity": "essential",
+          "do": "Drink in licensed bars and hotels, and go home sober enough to be quiet",
+          "dont": "Don't drink in public spaces or offer alcohol to someone who may not drink"
+        },
+        {
+          "title": "Drug penalties are severe",
+          "body": "Egypt punishes drug offences harshly, with long prison sentences for possession and trafficking penalties that reach the death penalty on the statute books. Airport screening is thorough. Just as importantly, common prescription medicines containing tramadol, codeine or strong painkillers are controlled substances here, and travellers have been arrested carrying them — bring a doctor's letter and the original packaging or leave them at home.",
+          "severity": "essential",
+          "do": "Carry a doctor's letter and original packaging for any prescription medicine",
+          "dont": "Don't bring tramadol, codeine or recreational drugs into Egypt at all"
+        },
+        {
+          "title": "Egypt is not entirely Muslim",
+          "body": "Roughly one in ten Egyptians is a Coptic Orthodox Christian, part of a church that traces itself to St Mark in Alexandria in the first century, and Coptic communities are strong in Upper Egypt and old Cairo. Many Copts have a small cross tattooed on the inside of the wrist. Don't assume everyone you meet is Muslim, and don't treat Christian Egyptians as a curiosity — they've been here longer than Islam has.",
+          "severity": "important",
+          "do": "Ask nothing, assume nothing, and visit Coptic Cairo with the same respect",
+          "dont": "Don't assume everyone fasts at Ramadan or that all Egyptians are Muslim"
+        },
+        {
+          "title": "Politics and the army are not small talk",
+          "body": "Criticism of the president, the government or the military is genuinely risky in Egypt, and people have been detained over social media posts. Egyptians will often steer away from the subject, and you should let them. Avoid protests entirely, don't photograph them, and be aware that a foreigner pressing an Egyptian for political opinions can put that person, not you, in a difficult position.",
+          "severity": "essential",
+          "do": "Let Egyptians choose the subject and follow their lead on politics",
+          "dont": "Don't criticise the president or the army in public, or post it online"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "An Egyptian businesswoman is introduced to you at a Cairo meeting. She doesn't extend her hand. What do you do?",
+      "options": [
+        "Extend your hand anyway — she'll take it to be polite",
+        "Give her a small nod and say nothing at all",
+        "Place your right hand on your heart, smile and nod",
+        "Wait in silence until someone else breaks the moment"
+      ],
+      "answer": 2,
+      "explain": "Many observant Egyptians don't shake hands across genders. The hand on the heart is warm, standard and leaves nobody embarrassed.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "Someone greets you with 'as-salaamu alaykum'. What's the correct reply?",
+      "options": [
+        "'Wa alaykum as-salaam'",
+        "'Ahlan wa sahlan'",
+        "'El hamdulillah'",
+        "'Insha'Allah'"
+      ],
+      "answer": 0,
+      "explain": "The greeting has a fixed answer: peace be upon you too. 'Ahlan wa sahlan' is a welcome and 'el hamdulillah' answers 'how are you'.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You're eating ful with a family in Cairo and you're left-handed. How do you handle the bread?",
+      "options": [
+        "Use whichever hand is comfortable; nobody is watching",
+        "Tear and scoop with your right hand only",
+        "Ask for a spoon so the question doesn't come up",
+        "Use the left hand for bread and the right for the dish"
+      ],
+      "answer": 1,
+      "explain": "The left hand is reserved for bathroom hygiene, so food, money and anything handed to another person go through the right hand.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "Your host has piled your plate high and you've eaten as much as you can. What's the right move?",
+      "options": [
+        "Finish every last bite to show your appreciation",
+        "Push the plate away decisively and say you're full",
+        "Ask to take the rest home in a container",
+        "Leave a little on the plate and thank them warmly"
+      ],
+      "answer": 3,
+      "explain": "A completely clean plate suggests you weren't given enough, and a refill will arrive. Leaving a little signals you've been well fed.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You're visiting an Egyptian family's home for the first time. What do you take?",
+      "options": [
+        "A box of pastries from a good patisserie",
+        "A bottle of Egyptian red wine from Drinkies",
+        "Nothing — gifts embarrass Egyptian hosts",
+        "Cash in an envelope for the household"
+      ],
+      "answer": 0,
+      "explain": "Sweets from a known patisserie are the standard gift. Alcohol is risky unless you know the family drinks, and cash would be insulting.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You tell your host their little boy is beautiful. What should you add?",
+      "options": [
+        "'Insha'Allah', to wish him a good future",
+        "'El hamdulillah', to give thanks for him",
+        "'Ma sha' Allah', to keep the evil eye away",
+        "Nothing — the compliment stands on its own"
+      ],
+      "answer": 2,
+      "explain": "A bare compliment can be felt as attracting the evil eye. 'Ma sha' Allah' turns it into a blessing and is expected.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You ask a contractor if the work will be done by Thursday. He says 'insha'Allah, bukra'. What have you learned?",
+      "options": [
+        "It will definitely be finished by tomorrow",
+        "He wants more money to hit that deadline",
+        "He has already finished and is being modest",
+        "Very little — reconfirm on the day and build in slack"
+      ],
+      "answer": 3,
+      "explain": "'God willing, tomorrow' is a graceful way of not committing. Watch for concrete detail rather than treating the phrase as a deadline.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "A shopkeeper has overcharged you and won't back down in front of his friends. What works?",
+      "options": [
+        "Raise your voice so the other customers hear about it",
+        "Stay calm and smiling, and repeat your position patiently",
+        "Threaten to call the tourist police immediately",
+        "Walk out mid-sentence to show how annoyed you are"
+      ],
+      "answer": 1,
+      "explain": "Making someone lose face publicly means they will dig in whatever the merits. Calm, cheerful persistence is the tool that actually works in Egypt.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You're going from your Luxor hotel to the Karnak temple in August. What do you wear?",
+      "options": [
+        "Shorts and a vest — it's 42 degrees and it's a ruin",
+        "Loose long trousers and a light long-sleeved top",
+        "Swimwear with a sarong, as at your hotel pool",
+        "A full abaya, since anything less causes offence"
+      ],
+      "answer": 1,
+      "explain": "Away from Red Sea resorts, covered shoulders and knees are the norm. Loose light fabric is also cooler than bare skin in that heat.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You want to visit the Sultan Hassan mosque in Cairo. What do you need to get right?",
+      "options": [
+        "Buy a ticket in advance and arrive at midday on Friday",
+        "Wear shoes throughout; bare feet are considered unhygienic",
+        "Cover your hair only if you plan to enter the prayer hall",
+        "Shoes off, hair covered for women, long sleeves and legs"
+      ],
+      "answer": 3,
+      "explain": "Shoes come off at the door, women cover their hair, and everyone covers arms and legs. Friday midday prayer is the time to stay away.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You want to set up meetings for your Cairo trip. Which days work?",
+      "options": [
+        "Monday to Friday, as in most of Europe",
+        "Saturday to Wednesday, with Thursday as a half day",
+        "Sunday to Thursday, avoiding Friday midday entirely",
+        "Any day; the Egyptian week has no fixed weekend"
+      ],
+      "answer": 2,
+      "explain": "The Egyptian weekend is Friday and Saturday, and Friday midday prayers empty offices and streets across the country.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "Halfway through your pitch, your host answers his phone and a colleague walks in for tea. What's going on?",
+      "options": [
+        "Nothing unusual — Egyptian meetings run with interruptions",
+        "He's signalling politely that the meeting is over",
+        "You've said something that offended him badly",
+        "He's stalling because he can't make the decision"
+      ],
+      "answer": 0,
+      "explain": "Open-door offices, parallel conversations and constant tea are normal in Egypt and carry no message about your importance.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "A friendly man at Giza offers to show you a 'special view' of the pyramids. He then asks for money. What's happening?",
+      "options": [
+        "A scam that the tourist police will prosecute",
+        "An unusual event you should report to your hotel",
+        "A misunderstanding caused by your poor Arabic",
+        "Ordinary baksheesh — pay a small note and move on"
+      ],
+      "answer": 3,
+      "explain": "Small cash tips are how a lot of service work gets paid in Egypt. Carry small notes, decide early whether you want the help, and pay modestly.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "Which of these can you photograph freely in Egypt?",
+      "options": [
+        "The Suez Canal from the road beside it",
+        "The interior of a temple, with a camera ticket bought",
+        "A police checkpoint on the desert road to Siwa",
+        "The apron at Cairo airport from your departure gate"
+      ],
+      "answer": 1,
+      "explain": "Sites sell separate photo tickets and that's the legitimate route. Military and police installations, bridges, airports and the canal are strictly off-limits.",
+      "difficulty": 3,
+      "category": "publicLife"
+    },
+    {
+      "q": "It's the middle of Ramadan and you're walking through Aswan at 2pm with a bottle of water. What do you do?",
+      "options": [
+        "Drink it discreetly indoors or out of public view",
+        "Drink openly — the fast applies to Muslims, not visitors",
+        "Offer it to passers-by to show goodwill",
+        "Throw it away; carrying water is itself offensive"
+      ],
+      "answer": 0,
+      "explain": "Eating, drinking and smoking in public during daylight in Ramadan is disrespectful to people who have been fasting since dawn, and in some places you'll be moved on.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "You have prescription painkillers containing codeine and you're flying to Cairo. What should you do?",
+      "options": [
+        "Nothing; prescription medicines are exempt everywhere",
+        "Decant them into an unlabelled bottle to avoid questions",
+        "Carry a doctor's letter and the original labelled packaging",
+        "Post them ahead to your hotel to avoid airport screening"
+      ],
+      "answer": 2,
+      "explain": "Codeine and tramadol are controlled substances in Egypt and travellers have been arrested carrying them. Documentation and original packaging are essential.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "السلام عليكم",
+      "roman": "As-salaamu alaykum",
+      "english": "Peace be upon you (hello)",
+      "context": "The universal greeting; the reply is 'wa alaykum as-salaam'"
+    },
+    {
+      "native": "شكراً",
+      "roman": "Shukran",
+      "english": "Thank you",
+      "context": "The reply is 'afwan' — you're welcome"
+    },
+    {
+      "native": "لو سمحت",
+      "roman": "Law samaht",
+      "english": "If you please / excuse me",
+      "context": "How you get a waiter's or a stranger's attention politely"
+    },
+    {
+      "native": "من فضلك",
+      "roman": "Min fadlak",
+      "english": "Please",
+      "context": "Say 'min fadlik' to a woman; attach it to any request"
+    },
+    {
+      "native": "آسف",
+      "roman": "Aasif",
+      "english": "Sorry",
+      "context": "Women say 'aasfa'; use it for a genuine apology"
+    },
+    {
+      "native": "مع السلامة",
+      "roman": "Ma'a as-salama",
+      "english": "Goodbye",
+      "context": "Literally 'go with safety' — the standard farewell"
+    },
+    {
+      "native": "بكام ده؟",
+      "roman": "Bikam da?",
+      "english": "How much is this?",
+      "context": "Your opening move in every bazaar negotiation"
+    },
+    {
+      "native": "معلش",
+      "roman": "Ma'lesh",
+      "english": "Never mind / no worries",
+      "context": "Smooths over anything from a spilt tea to a missed day"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Carry a fold of 10 and 20 pound notes — baksheesh runs on small change",
+    "Eat, pay and hand things over with your right hand only",
+    "Never photograph soldiers, police, bridges, airports or the Suez Canal",
+    "Cover shoulders and knees everywhere except Red Sea resort beaches",
+    "Refuse food politely twice, then accept on the third offer",
+    "Add 'ma sha' Allah' when you compliment a child or a possession",
+    "Don't eat, drink or smoke in public in daylight during Ramadan",
+    "The working week is Sunday to Thursday; Friday is the holy day"
+  ],
+  "taboos": [
+    {
+      "title": "Pointing the sole of your shoe at someone",
+      "why": "Shoes are unclean, so crossing your legs so a sole faces a person, or resting feet on furniture, is a pointed insult."
+    },
+    {
+      "title": "Using the left hand for food or money",
+      "why": "The left hand is reserved for bathroom hygiene, so handing someone bread or cash with it is genuinely off-putting."
+    },
+    {
+      "title": "Flying a drone anywhere in Egypt",
+      "why": "Drones are effectively banned without a permit, are routinely confiscated at customs, and flying one near a site or a bridge invites detention."
+    },
+    {
+      "title": "Criticising the president or the army in public",
+      "why": "Political criticism carries real legal risk in Egypt, and pressing an Egyptian for their opinion puts them in danger rather than you."
+    },
+    {
+      "title": "Climbing on the pyramids or the monuments",
+      "why": "It is illegal, prosecuted, and tourists have been arrested and deported for it. The stones are also lethally slippery."
+    },
+    {
+      "title": "Bringing codeine or tramadol without paperwork",
+      "why": "Both are controlled substances in Egypt, and travellers carrying them without a doctor's letter and original packaging have been detained."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Tilting the head back with a short 'tsk'",
+      "meaning": "A simple 'no' — it carries no irritation or disgust at all",
+      "warning": false
+    },
+    {
+      "gesture": "Fingertips pinched upward, hand rocked gently",
+      "meaning": "'Wait a moment' or 'take it easy' — you'll see it in every traffic jam",
+      "warning": false
+    },
+    {
+      "gesture": "Beckoning palm-down with a scooping motion",
+      "meaning": "The polite way to call someone over; a palm-up crooked finger is for animals",
+      "warning": true
+    },
+    {
+      "gesture": "Showing the sole of your shoe",
+      "meaning": "A clear insult — keep both feet flat and off the furniture",
+      "warning": true
+    },
+    {
+      "gesture": "Right hand placed flat on the heart",
+      "meaning": "Warm respect, and the standard greeting when a handshake isn't appropriate",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Egyptians call their country Masr, and most also call Cairo Masr — the capital and the nation share a name.",
+    "About 95% of Egypt's population lives on roughly 5% of its land, packed along the Nile and its delta.",
+    "The Grand Egyptian Museum opened beside the Giza plateau in November 2025 and is the largest museum on earth devoted to a single civilisation, with Tutankhamun's full collection together for the first time.",
+    "The word for bread, 'aish', also means life, and the subsidised baladi loaf has been a matter of national politics since the 1970s.",
+    "Cairo's metro was the first in Africa and the Arab world, and its first two carriages are still reserved for women.",
+    "Egypt's Coptic Church keeps its own calendar counting from AD 284, the Year of the Martyrs, so Coptic dates run several centuries behind the ones on your phone."
+  ],
+  "tipping": {
+    "summary": "Baksheesh is constant and expected — carry small notes and tip in cash for almost everything",
+    "restaurant": "10–12% in cash, even if service is on the bill",
+    "taxi": "Round up, or agree the fare first; Uber avoids it",
+    "hotel": "20–50 EGP a bag; similar per night for housekeeping",
+    "cafeBar": "Round up, or 5–10 EGP for table service"
+  },
+  "bestPhrase": "لو سمحت (Law samaht — 'if you please'; the polite way to get anyone's attention)"
+}

@@ -1,0 +1,464 @@
+{
+  "id": "lb",
+  "tagline": "Three kisses, four languages, and always fight for the bill",
+  "overview": "Lebanon runs on two engines: extravagant hospitality and a political system that carves every office, court and neighbourhood along the lines of eighteen officially recognised religious sects. Beirut will feed you, argue with you, switch between Arabic, French and English inside a single sentence, and physically prevent you from paying — all while the state electricity cuts out and the currency does something new. Arrive with cash dollars, an empty stomach and no opinions about the civil war, and the country opens fast.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 2,
+    "directness": 3,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 5
+  },
+  "greeting": {
+    "native": "مرحبا",
+    "roman": "Marhaba",
+    "english": "Hello",
+    "note": "Between friends it comes with three kisses on alternating cheeks starting on your right; in formal, rural or observant settings a handshake or a hand on the heart replaces them."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Lebanese greetings are physical, repetitive and multilingual. You will be kissed, asked how you are four times, and addressed in three languages before anyone gets to the reason you came.",
+      "rules": [
+        {
+          "title": "Three kisses, starting on your right",
+          "body": "Among friends, family and most social circles in Beirut, greeting means three kisses on alternating cheeks — right, left, right — light and mostly air. In more conservative or observant Muslim settings, and with older women, a handshake or simply a hand on the heart is correct instead. Watch what the other person offers and mirror it rather than launching in.",
+          "severity": "important",
+          "do": "Start on your right cheek and go three, mirroring what the other person offers",
+          "dont": "Don't go in for kisses with an older or observant woman before she moves first"
+        },
+        {
+          "title": "Hi, kifak, ca va — all three at once",
+          "body": "Lebanese conversation genuinely code-switches between Arabic, French and English mid-sentence, and the phrase 'Hi, kifak, ca va?' is a national in-joke about exactly that. 'Kifak' is how are you to a man, 'kifik' to a woman — get the ending right and people notice. It isn't showing off; it's how the country talks, so use whatever words you have and nobody will mind the mix.",
+          "severity": "good-to-know",
+          "do": "Say 'kifak' to a man and 'kifik' to a woman, and mix languages freely",
+          "dont": "Don't assume French is more respectful — plenty of Lebanese don't speak it"
+        },
+        {
+          "title": "Titles carry more weight than first names",
+          "body": "First names are used quickly here, but almost always with something in front. 'Ustaz' for a professional man, 'Madame' or 'Mademoiselle' for a woman, 'Doctor' for anyone with a doctorate or medical degree, 'Hajj' or 'Hajji' for an older Muslim man or woman who has made the pilgrimage, and 'Abouna' for a Christian priest. Dropping the title with someone older reads as familiarity you haven't earned.",
+          "severity": "important",
+          "do": "Use Ustaz, Madame, Doctor or Hajj with the first name until told otherwise",
+          "dont": "Don't use a bare first name for someone a generation older than you"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Lunch lands at two or three, dinner rarely starts before nine, and both are shared. Nobody orders 'their' dish — the table orders, and the table eats.",
+      "rules": [
+        {
+          "title": "Mezze is a marathon, not a starter",
+          "body": "A proper Lebanese meal opens with dozens of small plates — hummus, tabbouleh that is mostly parsley, moutabal, kibbeh nayyeh, batata harra, arayes — and they keep coming for an hour before the grilled meat arrives. Take a little of everything, pace yourself, and never fill up in the first twenty minutes. Everything is shared and reaching across the table with your fork is entirely normal.",
+          "severity": "good-to-know",
+          "do": "Take small amounts from many plates and save room for the grill at the end",
+          "dont": "Don't order a single main course for yourself while everyone else shares"
+        },
+        {
+          "title": "Fight for the bill, then lose gracefully",
+          "body": "Splitting the bill is close to unheard of and asking for separate cheques will visibly deflate the table. Whoever issued the invitation pays, full stop — but you are still expected to argue for it, loudly and with feeling, before conceding. The correct move is to put up a real fight, lose, thank them properly, and invite them somewhere yourself next time.",
+          "severity": "important",
+          "do": "Argue hard for the bill, concede to your host, and reciprocate the next time",
+          "dont": "Don't ask to split the bill or calculate what you personally ate"
+        },
+        {
+          "title": "Arak: spirit, then water, then ice",
+          "body": "The anise spirit that accompanies mezze must be built in that order — arak into the glass, cold water on top to turn it milky white, ice last. Ice first shocks the anise and ruins it, and every Lebanese at the table will tell you so. Alcohol is legal, cheap and everywhere, Bekaa wine is excellent, and Ramadan makes little difference in Christian areas but a great deal in Muslim ones.",
+          "severity": "good-to-know",
+          "do": "Pour arak, add water until it clouds, then drop the ice in last",
+          "dont": "Don't put ice in first, and don't shoot arak — it's sipped through the meal"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Being fed is not optional. A Lebanese home will produce coffee within ninety seconds of your arrival and fruit within five minutes, and refusing either is treated as a comment on the household.",
+      "rules": [
+        {
+          "title": "Arrive with sweets from a named shop",
+          "body": "Never turn up empty-handed. A box of baklava or knefeh from a patisserie people know — Hallab in Tripoli, Bohsali or Douaihy in Beirut — is the safe, unbeatable gift, and the shop name matters as much as the contents. Flowers work for a hostess, chocolate for the household, and something small for the children always lands. Skip wine unless you know the family drinks.",
+          "severity": "important",
+          "do": "Bring a box of sweets from a patisserie your hosts will recognise by name",
+          "dont": "Don't arrive empty-handed, and don't bring alcohol to a home you don't know"
+        },
+        {
+          "title": "Refuse once, then say yes",
+          "body": "Coffee, fruit, nuts and a second dinner will be pressed on you repeatedly, and the first 'no thank you' is heard as manners rather than an answer. Decline once for form and then accept — you will not outlast a Lebanese host. One detail worth knowing: Turkish coffee is served sweet at happy occasions and deliberately bitter and unsweetened at a wake, so take it as it comes.",
+          "severity": "important",
+          "do": "Decline once out of politeness, then accept the coffee and settle in",
+          "dont": "Don't keep refusing — it reads as rejecting the house, not the food"
+        },
+        {
+          "title": "Leaving takes three attempts",
+          "body": "Announcing that you should go is the opening move of a negotiation, not a departure. Expect to say it, be talked out of it, say it again over more coffee, and finally get up on the third round — with the whole family walking you to the car and continuing the conversation through the window. Standing up and walking straight out is startlingly abrupt here.",
+          "severity": "good-to-know",
+          "do": "Signal your departure early and expect to still be there twenty minutes later",
+          "dont": "Don't announce you're leaving and then actually leave in the same minute"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Conversation here is loud, overlapping, extremely funny and utterly merciless about the state of the country. There are precisely two areas where the volume drops, and both concern who did what to whom.",
+      "rules": [
+        {
+          "title": "Never ask someone their sect outright",
+          "body": "Eighteen confessions are officially recognised, the presidency is Maronite, the prime minister Sunni and the speaker Shia by convention, and personal status law runs through religious courts. Lebanese quietly place each other by surname and home village within seconds — but asking a new acquaintance directly whether they are Sunni, Shia, Maronite or Druze is blunt in a way that stops a conversation dead.",
+          "severity": "important",
+          "do": "Ask where someone's family is from and let them volunteer the rest",
+          "dont": "Don't ask anyone which sect they belong to, however casually"
+        },
+        {
+          "title": "The war and the blast are not small talk",
+          "body": "The 1975 to 1990 civil war has no agreed national narrative and isn't taught in schools past independence, so the version you hear depends entirely on who is speaking. The Beirut port explosion of 4 August 2020 killed more than 200 people and flattened half the city; for many families it is raw, unresolved grief with no accountability. Let people raise either, then listen.",
+          "severity": "essential",
+          "do": "Let Lebanese raise the war or the port blast themselves, and then just listen",
+          "dont": "Don't treat the port explosion as a sightseeing curiosity or a photo backdrop"
+        },
+        {
+          "title": "Join the self-mockery, not the criticism",
+          "body": "Lebanese comedy about their own politicians, banks, generators and traffic is savage and constant, and it is a genuine national coping mechanism. Laugh along, ask questions, enjoy it. What doesn't work is a foreigner leading the charge — the same joke told by a visitor about how broken the country is lands as condescension rather than solidarity.",
+          "severity": "good-to-know",
+          "do": "Laugh hard at Lebanese jokes about Lebanon and ask them to explain the rest",
+          "dont": "Don't be the visitor who opens with how badly the country is run"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Beirut is one of the most style-conscious cities in the region and grooming is treated as basic courtesy. Ten minutes north or south, the expectations change completely.",
+      "rules": [
+        {
+          "title": "Beirut dresses up, and notices",
+          "body": "In Mar Mikhael, Gemmayzeh, Badaro and Hamra, people dress carefully to go out — good shoes, pressed clothes, hair done — and turning up to dinner in hiking gear reads as not bothering rather than as casual. Smart casual is the floor for restaurants and bars. Nobody expects a suit, but they do expect that you looked in a mirror.",
+          "severity": "good-to-know",
+          "do": "Pack one properly smart outfit and decent shoes for evenings in Beirut",
+          "dont": "Don't wear beachwear, gym clothes or muddy boots to a Beirut restaurant"
+        },
+        {
+          "title": "Cover up outside the cosmopolitan pockets",
+          "body": "What passes in Achrafieh does not pass in Tripoli, Saida, the southern suburbs, the Bekaa or the south. Shoulders and knees covered, nothing tight or sheer, and a scarf in your bag for hair. The shift can happen inside a single twenty-minute drive, so dress for where you're going rather than where you started the day.",
+          "severity": "important",
+          "do": "Carry a scarf and cover shoulders and knees outside central Beirut and Jounieh",
+          "dont": "Don't wear shorts or a vest top in Tripoli, Saida, the Bekaa or the south"
+        },
+        {
+          "title": "Mosques lend robes; churches expect covering",
+          "body": "The Mohammad Al-Amin mosque in downtown Beirut welcomes visitors outside prayer times and keeps robes and headscarves at the door for women to borrow. Shoes come off, hair is covered, and you step away when the call to prayer goes. Christian sites — Harissa, the Qadisha valley monasteries — are less strict but still expect covered shoulders and quiet.",
+          "severity": "important",
+          "do": "Borrow the robe at the mosque door and cover your hair before entering",
+          "dont": "Don't wander into a mosque during prayers or photograph people worshipping"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Lebanese business is entrepreneurial, multilingual, fast-talking and built almost entirely on personal introduction. The hard part is not the negotiation — it is getting paid in a currency everyone agrees on.",
+      "rules": [
+        {
+          "title": "Nothing moves without an introduction",
+          "body": "Wasta — connections — is not corruption so much as the operating system. A cold email to a Lebanese company will usually die unopened; the same request routed through a mutual contact gets a meeting the same week. Spend your first days meeting people who can introduce you onward, and treat every coffee as a business activity, because it is.",
+          "severity": "important",
+          "do": "Get introduced by a mutual contact before you approach anyone directly",
+          "dont": "Don't rely on cold emails or web forms to reach a decision-maker"
+        },
+        {
+          "title": "Agree the currency before the price",
+          "body": "Since the 2019 collapse Lebanon runs on cash US dollars — 'fresh dollars' — while the lira floats and many prices are quoted in dollars but settled in lira at whatever rate applies that day. Bank transfers are widely distrusted and card acceptance is patchy. Put the currency, the rate and the payment method in writing before you discuss the number, or you will end up arguing about both.",
+          "severity": "essential",
+          "do": "Fix currency, exchange rate and payment method in writing before agreeing a price",
+          "dont": "Don't assume a quoted price in dollars means you'll be paid in dollars"
+        },
+        {
+          "title": "Turn up on time, expect to wait",
+          "body": "Meetings start late, run long and get interrupted by phone calls that will absolutely be taken in front of you — none of it is a slight. You, however, should arrive on time. The working week is Monday to Friday with a Saturday-Sunday weekend, offices thin out badly in August, and daily power cuts mean many people work around their generator hours rather than the clock.",
+          "severity": "important",
+          "do": "Arrive punctually, allow the meeting to run over, and confirm the day before",
+          "dont": "Don't take a late start or a mid-meeting phone call as disrespect"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Three practicalities shape a Lebanese trip more than any point of manners: how you carry money, how you get a taxi, and how you behave at a checkpoint.",
+      "rules": [
+        {
+          "title": "Bring clean US dollars in small notes",
+          "body": "Lebanon is a cash economy running largely on physical US dollars. ATMs are unreliable and often dispense at poor rates, cards are accepted in some Beirut venues and almost nowhere else, and torn or heavily marked notes get refused. Bring crisp dollars in small denominations — nobody has change for a hundred — and keep a separate stash of lira for taxis, markets and tips.",
+          "severity": "essential",
+          "do": "Carry crisp small-denomination US dollars plus some lira for daily spending",
+          "dont": "Don't count on ATMs or cards, and don't offer torn or scribbled-on notes"
+        },
+        {
+          "title": "Say 'servees' before you open the door",
+          "body": "Shared taxis, called servees, are the cheap way across Beirut: you lean to the window, say your destination, and if the driver nods you climb in and pay a fixed low fare per seat, sharing with strangers. Get in without saying the word and you have silently hired the whole car as a private taxi at several times the price. Say 'servees?' first, every single time.",
+          "severity": "important",
+          "do": "Say your destination and the word 'servees' through the window before getting in",
+          "dont": "Don't get into a taxi without agreeing servees or a fare in advance"
+        },
+        {
+          "title": "Checkpoints: slow down, hands visible",
+          "body": "Lebanese Army checkpoints are routine on intercity roads and around sensitive areas. Slow right down, switch on the interior light at night, keep your hands where they can be seen, hand over your passport if asked, and answer plainly. It is almost always a ten-second wave-through. What turns it into an incident is a raised phone camera or an argument.",
+          "severity": "essential",
+          "do": "Slow down, put the interior light on at night, and keep your passport handy",
+          "dont": "Don't photograph or film a checkpoint, a soldier, or any military vehicle"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Lebanon feels liberal in places and is legally anything but. Three hard facts are worth knowing before you land, and none of them is negotiable at the border.",
+      "rules": [
+        {
+          "title": "An Israeli stamp means refused entry",
+          "body": "Lebanon has no relations with Israel and Lebanese law criminalises contact with Israelis. Any Israeli stamp, visa, or evidence of a visit in your passport — including a Jordanian or Egyptian land-border stamp from an Israeli crossing — will get you refused entry and possibly questioned at length. If your passport carries one, travel on a clean passport instead.",
+          "severity": "essential",
+          "do": "Travel on a passport with no Israeli stamps or border evidence of any kind",
+          "dont": "Don't discuss visits to Israel with officials, or bring anything Israeli-branded"
+        },
+        {
+          "title": "Some neighbourhoods are camera-free",
+          "body": "In the southern suburbs of Beirut, parts of the Bekaa, the south, and around Palestinian camps, photographing buildings, checkpoints, offices or martyr posters can get you detained, questioned and stripped of your phone by people who are not the police. There is no sign telling you where the line is. Put the camera away, ask a local before you take anything, and accept a no.",
+          "severity": "essential",
+          "do": "Ask a local before photographing anything in Dahieh, the Bekaa or the south",
+          "dont": "Don't photograph militia offices, posters of fighters, or any armed personnel"
+        },
+        {
+          "title": "LGBTQ+ status is legally unresolved",
+          "body": "Article 534 of the penal code punishes 'sexual intercourse contrary to the order of nature' with up to a year in prison. A run of court rulings from 2007 to 2018 found that consensual same-sex relations are not covered, but those precedents don't bind other judges and the article is still on the books and still used in arrests. Since 2023 events have been banned and raided. Beirut has a real queer scene; discretion outside it is genuinely safer.",
+          "severity": "essential",
+          "do": "Keep relationships private outside trusted spaces and be careful on dating apps",
+          "dont": "Don't assume Beirut's visible scene means legal protection — there is none"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You're introduced to a friend's cousin at a family lunch in Achrafieh. How does the greeting go?",
+      "options": [
+        "One kiss on the right cheek only",
+        "Two kisses, one on each cheek",
+        "Three kisses on alternating cheeks, starting on your right",
+        "A firm handshake and no cheek contact at all"
+      ],
+      "answer": 2,
+      "explain": "Three is the Lebanese number, starting on your right and going right-left-right. In conservative or observant settings, mirror a handshake or a hand on the heart instead.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "Dinner ends and the bill lands on the table between you and the friend who invited you. What do you do?",
+      "options": [
+        "Suggest splitting it evenly between everyone",
+        "Quietly work out your share and leave the cash",
+        "Say nothing and let your host quietly pay",
+        "Argue loudly to pay it, lose, and invite them out next time"
+      ],
+      "answer": 3,
+      "explain": "The inviter pays — but the fight over the bill is the ritual, not the obstacle. Put up a real effort, concede, and reciprocate on another night.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "Someone hands you a bottle of arak and an empty glass at a mezze table. What order do things go in?",
+      "options": [
+        "Ice first, then arak, then a splash of water",
+        "Arak first, then water until it clouds, then ice",
+        "Arak and ice only — water dilutes the flavour",
+        "Water first, then ice, then arak poured on top"
+      ],
+      "answer": 1,
+      "explain": "Ice before water shocks the anise and spoils the drink. Spirit, water, ice — and it's sipped slowly alongside the food, never shot.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You've been invited to Sunday lunch at a family home in the hills above Beirut. What's in your hands at the door?",
+      "options": [
+        "A box of sweets from a patisserie they'll know by name",
+        "A bottle of arak, since the meal will be long",
+        "Nothing — bringing something implies they can't provide",
+        "An expensive gift for the head of the household"
+      ],
+      "answer": 0,
+      "explain": "Named sweet shops carry real weight here, and the box on the table gets discussed. Skip alcohol for a family you don't know well.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You're getting on well with someone you've just met and want to understand their background. Which question is a mistake?",
+      "options": [
+        "Which part of Lebanon is your family originally from?",
+        "Do you have family who left during the war years?",
+        "Which sect are you — Sunni, Shia, Maronite or Druze?",
+        "Did you grow up in Beirut or somewhere else?"
+      ],
+      "answer": 2,
+      "explain": "Lebanese place each other by surname and home village without ever asking. Putting the question directly is blunt in a way that stops the conversation.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You want to visit the Mohammad Al-Amin mosque in downtown Beirut and you're a woman in a T-shirt. What happens?",
+      "options": [
+        "Non-Muslims aren't admitted at any time",
+        "There are robes and headscarves at the door to borrow",
+        "You need to book a guided tour several days ahead",
+        "It's a modern mosque, so ordinary clothing is fine"
+      ],
+      "answer": 1,
+      "explain": "The mosque welcomes respectful visitors outside prayer times and keeps coverings at the entrance. Shoes off, hair covered, and step out when the adhan sounds.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You're agreeing a fee with a supplier in Beirut. What absolutely has to be nailed down in writing?",
+      "options": [
+        "Which day of the week you'll hold review meetings",
+        "Whether they prefer email or WhatsApp for updates",
+        "The delivery deadline and the penalty for missing it",
+        "The currency, the exchange rate and how you'll actually pay"
+      ],
+      "answer": 3,
+      "explain": "Lebanon runs on cash dollars alongside a floating lira, and a price quoted in dollars may still be settled in lira at a rate you didn't agree to.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "You want the cheap way across Beirut and a battered old Mercedes slows beside you. What do you say?",
+      "options": [
+        "Your destination, plus the word 'servees', before opening the door",
+        "Nothing — get in and tell the driver once you're seated",
+        "Nothing now; negotiate the fare when you arrive",
+        "Ask him to switch the meter on before you set off"
+      ],
+      "answer": 0,
+      "explain": "Say 'servees' and you pay a fixed low fare for one seat and share the car. Get in silently and you've hired the whole taxi at several times the price.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "Your passport contains an Israeli entry stamp from a trip two years ago. What should you expect in Beirut?",
+      "options": [
+        "No issue — Lebanon only checks your visa and onward ticket",
+        "A fine payable at the immigration desk on arrival",
+        "Refusal of entry, and possibly lengthy questioning",
+        "Entry, provided you declare the stamp in advance"
+      ],
+      "answer": 2,
+      "explain": "Lebanon has no relations with Israel and contact with Israelis is criminalised. Any evidence of an Israeli visit — including related land-border stamps — means refusal.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "A friend drives you through the southern suburbs of Beirut and you reach for your phone to film the street. What's the risk?",
+      "options": [
+        "Nothing much — street photography is unrestricted in Lebanon",
+        "Being stopped, questioned and having your phone taken",
+        "A fine, since you don't hold a Lebanese press card",
+        "Nothing, as long as you avoid photographing individual people"
+      ],
+      "answer": 1,
+      "explain": "In parts of the southern suburbs, the Bekaa and the south, filming buildings, posters or checkpoints draws attention from people who aren't the police. Ask a local first.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "مرحبا",
+      "roman": "Marhaba",
+      "english": "Hello",
+      "context": "The all-purpose greeting; reply 'marhabteen' to double it back"
+    },
+    {
+      "native": "شكرا",
+      "roman": "Shukran",
+      "english": "Thank you",
+      "context": "Lebanese say 'merci' just as often — both are completely normal"
+    },
+    {
+      "native": "من فضلك",
+      "roman": "Min fadlak",
+      "english": "Please",
+      "context": "Add to any request; use 'min fadlik' when speaking to a woman"
+    },
+    {
+      "native": "بعد إذنك",
+      "roman": "Ba'd iznak",
+      "english": "Excuse me",
+      "context": "To squeeze past, interrupt politely, or leave a table"
+    },
+    {
+      "native": "آسف",
+      "roman": "Aasef",
+      "english": "Sorry",
+      "context": "A genuine apology; 'aasfeh' if you are a woman speaking"
+    },
+    {
+      "native": "بخاطرك",
+      "roman": "Bkhatrak",
+      "english": "Goodbye",
+      "context": "Literally 'by your leave'; 'yalla bye' is the street version"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Bring crisp small US dollar notes — cards and ATMs will let you down",
+    "Say 'servees' through the window before you get into any taxi",
+    "Three kisses, starting on your right cheek, among friends",
+    "Never split a bill — the person who invited pays, and you fight them for it",
+    "Pack a scarf: Tripoli, Saida and the Bekaa expect covered shoulders",
+    "No photos of checkpoints, soldiers, or anything in the southern suburbs"
+  ],
+  "taboos": [
+    {
+      "title": "Asking someone's religious sect",
+      "why": "Eighteen confessions divide the state, the courts and the map, and everyone works each other out silently. Asking outright is blunt enough to end a conversation on the spot."
+    },
+    {
+      "title": "Treating the port blast as sightseeing",
+      "why": "The 4 August 2020 explosion killed over 200 people, injured thousands and has produced no accountability. Posing for photos at the silos is read as tourism at a grave."
+    },
+    {
+      "title": "Anything Israeli in your passport or luggage",
+      "why": "Contact with Israelis is a criminal offence and any Israeli stamp means refusal at the border. Israeli-made products and apps are also best left at home."
+    },
+    {
+      "title": "Photographing armed men or their posters",
+      "why": "In the southern suburbs, the Bekaa and the south, a raised phone can mean detention and a wiped device by people with no obligation to explain themselves."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Head tilted back with a single tongue click ('tss')",
+      "meaning": "No. It is not rude or dismissive — it is simply the Levantine way of saying no, and you will hear it constantly.",
+      "warning": false
+    },
+    {
+      "gesture": "Fingertips gathered together, pointing up, hand bobbing",
+      "meaning": "Wait, hold on, one moment. Drivers, waiters and shopkeepers all use it and none of them are being impatient with you.",
+      "warning": false
+    },
+    {
+      "gesture": "Right hand flat on the heart",
+      "meaning": "Warmth and sincerity after a greeting — and the correct contact-free alternative when a handshake or kiss would be unwelcome.",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "There is still no civil marriage performed in Lebanon — your religious court handles your wedding and divorce, so couples fly to Cyprus for a ceremony the state then recognises.",
+    "Byblos has been lived in for around 7,000 years and gave Greek its word for papyrus, biblos, which is how the Bible ended up named after a Lebanese port town.",
+    "Lebanon has no working railway at all; the last trains stopped during the civil war and the stations now sit rusting behind fences in the middle of towns.",
+    "The foundation stones under Baalbek's Temple of Jupiter weigh roughly 800 tonnes each — the largest blocks ever quarried and moved by anyone, and nobody is quite sure how."
+  ],
+  "tipping": {
+    "summary": "Tip in cash US dollars where you can — a service charge on the bill rarely reaches the staff",
+    "restaurant": "10% in cash, even if service is already on the bill",
+    "taxi": "Round up; agree servees or a fare before you set off",
+    "hotel": "$1-2 a bag, and a few dollars for housekeeping",
+    "cafeBar": "Leave the coins, or a dollar for a round of drinks"
+  },
+  "bestPhrase": "كيفك؟ (Kifak to a man, kifik to a woman) — 'how are you', and the hinge of the famously trilingual 'Hi, kifak, ca va?'"
+}

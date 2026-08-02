@@ -1,0 +1,464 @@
+{
+  "id": "lr",
+  "tagline": "Snap the handshake, eat the rice, greet the elders first",
+  "overview": "Liberia was founded in 1822 by freed and free-born Black Americans, never colonised by a European power, and named its capital after a US president — so the flag looks familiar, the English sounds unfamiliar, and the settler-versus-indigenous history still runs under everything. Sixteen indigenous groups, a fiercely Christian Sunday, an equally strong Muslim minority and an unshakeable conviction that a meal without rice is not a meal make up the actual daily culture. Greet everybody, snap the handshake, carry small notes in two currencies, and let people bring up the war themselves.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 2,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "How de body?",
+    "roman": "How de body?",
+    "english": "How are you? (literally, how is the body)",
+    "note": "Shake right hands normally, then as you draw apart hook middle fingers and thumbs and snap — the Liberian snap handshake, and the answer you want is 'De body fine-o'."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Liberians greet at length, individually, and with a sound effect. Walking into a room and addressing it collectively, or skipping straight to your question, marks you out immediately.",
+      "rules": [
+        {
+          "title": "Learn the snap handshake",
+          "body": "Shake hands in the ordinary way, then as your hands separate, hook your middle finger against theirs, press and pull so both fingers snap loudly off the thumb. It is Liberia's signature greeting, taught to children, and the story attached to it is that freed slaves invented it to answer the breaking of fingers under slavery. You will fumble it for a week; keep trying, because everyone will keep offering.",
+          "severity": "important",
+          "do": "Shake, hook middle fingers on the way out, and snap — practise until it sounds",
+          "dont": "Don't pull your hand straight back out of a handshake without the snap"
+        },
+        {
+          "title": "'Ma' and 'Pa' are respect, not age jokes",
+          "body": "An older woman is 'Ma' or 'Old Ma', an older man is 'Pa' or 'Old Pa', and 'Chief' works for a man of standing. These are honorifics, not comments on someone's years, and they are how you address a market seller, a neighbour or your friend's mother. Using a bare first name across a generation gap is one of the quickest ways to look badly raised.",
+          "severity": "important",
+          "do": "Call older women Ma and older men Pa, and use them warmly and often",
+          "dont": "Don't use an older Liberian's bare first name unless they insist on it"
+        },
+        {
+          "title": "Greet the room one person at a time",
+          "body": "Entering an office, a shop or a family compound, you greet each person individually, starting with the eldest, and you ask after the body, the family and the night before you say why you came. A collective 'hi everyone' from the doorway reads as brushing people off. Budget a full minute for a room of six — it is the single most valuable minute of your day.",
+          "severity": "essential",
+          "do": "Work round the room, eldest first, with a handshake and a question each",
+          "dont": "Don't announce your business before you've greeted everyone present"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Rice is not a side dish in Liberia; it is the definition of a meal. Everything else — cassava leaf, potato greens, palm butter, jollof, pepper soup — is what goes on top of it.",
+      "rules": [
+        {
+          "title": "If there's no rice, you haven't eaten",
+          "body": "The saying is literal: a Liberian who has had a sandwich for lunch will tell you they haven't eaten yet. Country rice with cassava leaf, palm butter or potato greens is the national plate, and refusing rice at someone's table needs an explanation. Portions are generous and being urged to take more is standard — take a little, praise it, and accept the second serving.",
+          "severity": "good-to-know",
+          "do": "Say yes to rice, praise the cassava leaf, and accept a second helping",
+          "dont": "Don't call a plate of rice 'a lot of carbs' or ask for it to be left off"
+        },
+        {
+          "title": "Fufu is pinched, dipped and swallowed",
+          "body": "Fufu and dumboy — pounded cassava — are eaten with the right hand: pinch off a piece, roll it, press a dent, scoop up the soup and swallow it whole rather than chewing. A bowl of water comes round for hand-washing first. The left hand stays out of the food and out of any exchange of dishes, plates or money.",
+          "severity": "important",
+          "do": "Wash your hands from the bowl, then eat with your right hand only",
+          "dont": "Don't chew dumboy or reach into a communal bowl with your left hand"
+        },
+        {
+          "title": "Pepper here is not a suggestion",
+          "body": "Liberian cooking runs genuinely fierce — habanero-family peppers go into almost everything, and 'a little hot' from a Liberian kitchen will still take the roof off. Asking for 'small pepper' is completely normal and nobody will think less of you. Palm wine tapped that morning, cane juice and Club beer are all widely available; alcohol is legal and sold openly, including on Sundays.",
+          "severity": "good-to-know",
+          "do": "Say 'small pepper' when you order and build up from there",
+          "dont": "Don't assume 'mild' means mild, or drain the pepper soup to prove a point"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Liberian households feed guests regardless of what they can spare, and the word for the small gift that oils everything — a tip, a favour, a handout — is 'dash'.",
+      "rules": [
+        {
+          "title": "Bring food, not ornaments",
+          "body": "Visiting a home, arrive with a bag of rice, cooking oil, sugar, a crate of soft drinks or something for the children. It is practical, it is expected, and it offsets the fact that you are about to be fed generously by a household that may be stretched. Hand it over with your right hand, and give it to the woman running the kitchen rather than leaving it by the door.",
+          "severity": "important",
+          "do": "Take rice, oil, drinks or sweets for the children, and hand them over directly",
+          "dont": "Don't arrive empty-handed at a family home, however casual the invitation"
+        },
+        {
+          "title": "Refusing food is refusing the household",
+          "body": "You will be fed whether or not you said you were hungry, and turning the plate down flat reads as a judgement on the kitchen. Eat a token amount at minimum. If you genuinely can't, ask them to pack it for the road — 'let me carry it' — which they will do happily and which keeps everyone's dignity intact.",
+          "severity": "important",
+          "do": "Eat at least a token portion, or ask for it wrapped to take with you",
+          "dont": "Don't wave away a plate you've been offered without giving a reason"
+        },
+        {
+          "title": "You will be asked, so learn to answer",
+          "body": "Requests for money, help with school fees, a phone, a visa reference or a job are normal and constant, and they are not necessarily a hustle — obligation flows in every direction here, and Liberians ask each other the same things. What is respected is a clear answer, warmly given: a specific yes to something you can actually do, or a straight no. A vague promise you never intend to keep is what damages the relationship.",
+          "severity": "important",
+          "do": "Give a clear, friendly yes to something specific or an honest no",
+          "dont": "Don't say 'maybe' or 'I'll see what I can do' when you mean no"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "The official language is English and almost nobody speaks it the way you do. Liberian Kolokwa is its own thing, and getting your ear in is the difference between a trip and a conversation.",
+      "rules": [
+        {
+          "title": "Get your ear in for Kolokwa",
+          "body": "Liberian English drops final consonants, adds '-o' as a warm emphasis tag, and carries its own vocabulary: 'I'm coming' means I'll be back shortly, 'small small' means a little or gradually, 'take time' means go carefully, 'ya' softens anything it's attached to. Ask people to repeat — nobody is offended, and Liberians switch to a more international register the moment they realise you're lost.",
+          "severity": "good-to-know",
+          "do": "Ask people to repeat, and pick up 'small small', 'take time' and '-o'",
+          "dont": "Don't nod along pretending to follow, or correct anyone's English"
+        },
+        {
+          "title": "'I will try' usually means no",
+          "body": "A flat refusal is considered harsh, so no arrives dressed up: 'I will try', 'let me see', 'tomorrow', or simple silence. Take any of them as a probable no and reconfirm separately rather than treating it as agreement. Equally, when you need to decline something, softening it the same way is heard as courtesy rather than evasion.",
+          "severity": "important",
+          "do": "Reconfirm anything answered with 'I will try' on the day, in person",
+          "dont": "Don't treat 'I will try' or 'tomorrow' as a commitment you can plan around"
+        },
+        {
+          "title": "The war and Ebola are theirs to raise",
+          "body": "Two civil wars between 1989 and 2003 killed around a quarter of a million people, and the 2014 to 2016 Ebola epidemic killed nearly 5,000 more and stopped people from touching each other for a year. Everybody has a story and many do not want to tell it to a visitor. Never ask what someone did during the war or who they lost. Politics, by contrast, is argued about loudly, constantly and in public.",
+          "severity": "essential",
+          "do": "Let people volunteer their war or Ebola stories, and then listen properly",
+          "dont": "Don't ask a Liberian what they did in the war or how many they lost"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Liberians dress carefully and notice when you don't. Creased, scruffy or grubby clothing is read as a statement about how seriously you take the people in front of you.",
+      "rules": [
+        {
+          "title": "Iron your shirt — seriously",
+          "body": "Presentation carries real weight here, and a wrinkled shirt in an office, a church or a government building is genuinely embarrassing to the people you're meeting. Liberians will iron a T-shirt. Shoes get polished, clothes get pressed, and turning up rumpled after a long drive is the kind of thing that gets quietly mentioned.",
+          "severity": "important",
+          "do": "Press your clothes and clean your shoes before any meeting or church visit",
+          "dont": "Don't turn up to an office or a service in creased or dirty clothing"
+        },
+        {
+          "title": "Sunday is the best-dressed day of the week",
+          "body": "Church is the social centre of Liberian life for the Christian majority, and services are long, loud, musical and immaculately dressed — hats, suits, elaborate outfits. If you're invited, go, dress at your very best, and expect to be introduced from the front. The significant Muslim minority, strongest among the Mandingo and Vai, fills the mosques on Friday with the same care.",
+          "severity": "good-to-know",
+          "do": "Dress at your smartest for church, and expect to be welcomed publicly",
+          "dont": "Don't slip out of a service early or dress down because it's hot"
+        },
+        {
+          "title": "Lappa on Fridays, long trousers elsewhere",
+          "body": "Many Liberian offices wear African print — a lappa suit or shirt — on Fridays and for national occasions, and having something made by a local tailor is welcomed rather than treated as appropriation. Otherwise: long trousers or a skirt below the knee for offices, government buildings, churches and upcountry towns. Shorts are fine on the beach and increasingly in central Monrovia, less so anywhere formal.",
+          "severity": "good-to-know",
+          "do": "Have a lappa shirt or outfit made by a local tailor and wear it on a Friday",
+          "dont": "Don't wear shorts to a ministry, a church, or a town upcountry"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Liberian business is relationship-first, hierarchy-conscious and conducted in two currencies at once. Meetings start with greetings and often a prayer, and end whenever they end.",
+      "rules": [
+        {
+          "title": "Two currencies, all day, every day",
+          "body": "The Liberian dollar and the US dollar are both legal tender and circulate side by side — a price may be quoted in one and settled in the other, and your change will often come back mixed. Carry small US notes and Liberian notes, because nobody has change for a fifty. Mobile money on Orange or MTN is frequently smoother than either, and is how a lot of Liberians actually pay each other.",
+          "severity": "essential",
+          "do": "Carry small notes in both currencies and set up mobile money if you're staying",
+          "dont": "Don't rely on cards outside big Monrovia hotels, or expect change for large notes"
+        },
+        {
+          "title": "Seniority sets the room",
+          "body": "Address the most senior person present, use their title, and never go around someone to their boss or contradict them in front of their staff. Decisions rest at the top and may take several meetings to surface. Formal meetings frequently open with a prayer and a full round of introductions; sit through it rather than steering people toward the agenda.",
+          "severity": "important",
+          "do": "Greet and address the most senior person first, and let the prayer happen",
+          "dont": "Don't leapfrog a hierarchy or push a junior to commit to something"
+        },
+        {
+          "title": "Learn the calendar before you plan",
+          "body": "Offices run roughly eight or nine to five, Monday to Friday, with Friday afternoons thinning out and government offices stopping early. Liberia keeps an unusually long list of national holidays, including Independence Day on 26 July and its own Thanksgiving on the first Thursday of November, inherited from the settlers. Check the holiday list before you book anything tight.",
+          "severity": "good-to-know",
+          "do": "Check Liberia's public holiday list before scheduling — there are a lot",
+          "dont": "Don't schedule anything important for a Friday afternoon or a holiday week"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Monrovia moves on motorbikes, three-wheelers and shared taxis, and for half the year on water. Both facts should shape your plans more than any guidebook itinerary.",
+      "rules": [
+        {
+          "title": "Agree the fare before you sit down",
+          "body": "Pen-pen (motorbike taxis), keke (three-wheelers) and shared taxis all work on negotiated or fixed route fares, and in a shared taxi you are buying one seat, not the car. Say your destination, agree the price and say 'one way' if you want the vehicle to yourself. Pen-pens are restricted on some central Monrovia routes and helmets are rare — think hard before using them at night or in the rain.",
+          "severity": "important",
+          "do": "Name your destination and agree the fare before you get on or in",
+          "dont": "Don't take a pen-pen at night or in heavy rain, and don't skip the fare talk"
+        },
+        {
+          "title": "Nothing official gets photographed",
+          "body": "The Executive Mansion, ministries, the airport, bridges, police officers and soldiers are all off limits, and pointing a camera at any of them can mean your phone is taken and your afternoon disappears. Ask before photographing anyone, expect some people to ask for a dash, and accept a refusal without argument.",
+          "severity": "essential",
+          "do": "Ask permission for every portrait and lower the camera near anything official",
+          "dont": "Don't photograph the Executive Mansion, the airport, police or soldiers"
+        },
+        {
+          "title": "The rains rewrite your itinerary",
+          "body": "Monrovia is among the wettest capitals on earth and the rainy season runs roughly May to October, with July and August relentless. Upcountry laterite roads turn to deep mud, a four-hour drive becomes twelve, and bridges wash out. Travel in the dry season if you have a choice; if you don't, build in spare days, travel in daylight and take a driver who knows the route.",
+          "severity": "important",
+          "do": "Travel upcountry in daylight with spare days built into the plan",
+          "dont": "Don't commit to a tight upcountry schedule between May and October"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Liberia is loudly religious and quietly esoteric — Christianity and Islam on the surface, and the Poro and Sande societies still running much of rural social life underneath.",
+      "rules": [
+        {
+          "title": "When the masked figure comes, go inside",
+          "body": "The Poro (men's) and Sande (women's) societies remain active upcountry, and masked ancestral figures — commonly called country devils — appear on the road with drumming and an escort. Non-initiates, and often all women, are expected to move indoors or step well aside and look away. Never photograph one, follow one, or ask what is under the mask. This is not folklore for tourists; it is a serious offence to intrude.",
+          "severity": "essential",
+          "do": "Step aside or go indoors, look away, and put your camera out of sight",
+          "dont": "Don't photograph, film, follow or ask questions about a masked society figure"
+        },
+        {
+          "title": "Faith is public and assumed",
+          "body": "Meetings, journeys, football matches and business deals open with prayer, and 'God willing' punctuates ordinary conversation. Christianity dominates, with a strong Muslim minority especially among Mandingo and Vai communities, and interfaith friction is real but usually contained. Saying you have no religion will get you a startled and persistent conversation rather than hostility, so decide how you want to handle it.",
+          "severity": "good-to-know",
+          "do": "Sit respectfully through opening prayers and answer faith questions plainly",
+          "dont": "Don't mock anyone's beliefs or argue against religion in a public setting"
+        },
+        {
+          "title": "LGBTQ+ status: illegal and unpopular",
+          "body": "'Voluntary sodomy' is a first-degree misdemeanour under the Liberian penal code, carrying up to a year in prison, and there have been repeated legislative attempts to increase the penalties. Social hostility is strong and public outing by media or neighbours has happened. There is no legal protection of any kind. LGBTQ+ visitors do travel here, but complete discretion is a safety matter, not a preference.",
+          "severity": "essential",
+          "do": "Keep relationships entirely private and be careful with apps and social media",
+          "dont": "Don't show affection to a same-sex partner in public anywhere in Liberia"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You're introduced to a Liberian colleague and he offers his hand. How does the handshake finish?",
+      "options": [
+        "With a slight bow as you release",
+        "With your left hand clasped over both",
+        "With your middle fingers hooked and snapped",
+        "With a fist bump after you let go"
+      ],
+      "answer": 2,
+      "explain": "The Liberian snap handshake ends with both parties hooking middle fingers and snapping them off the thumb. Skipping it feels, locally, like not really greeting at all.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You buy fish every morning from a woman about thirty years older than you. What do you call her?",
+      "options": [
+        "Ma, or Old Ma",
+        "Her first name, once she's told you it",
+        "Miss, followed by her surname",
+        "Auntie, but only if you're introduced by family"
+      ],
+      "answer": 0,
+      "explain": "Ma and Pa are honorifics, not comments on age. Using a bare first name across a generation gap reads as badly raised rather than friendly.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "A Liberian friend asks whether you've eaten, and you say you had a sandwich. What's the reaction?",
+      "options": [
+        "Approval — light food makes sense in the heat",
+        "Confusion, since sandwiches aren't sold in Monrovia",
+        "Concern that you're unwell or on a diet",
+        "Amusement, because without rice you haven't eaten"
+      ],
+      "answer": 3,
+      "explain": "The line 'if you haven't eaten rice, you haven't eaten' is meant literally. Rice is the meal; cassava leaf, palm butter and jollof are what goes on it.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "A bowl of dumboy and pepper soup arrives, plus a basin of water. How do you eat it?",
+      "options": [
+        "Cut it with a knife and fork and chew thoroughly",
+        "Wash, then pinch with the right hand, dip and swallow whole",
+        "Break it into the soup and drink the bowl",
+        "Use the spoon provided, keeping your hands clean"
+      ],
+      "answer": 1,
+      "explain": "Water is for washing your hands first. Dumboy is pinched with the right hand, dented, dipped in soup and swallowed rather than chewed.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "A friend's cousin asks you to cover his school fees. You can't. What's the respected answer?",
+      "options": [
+        "Say nothing and change the subject quickly",
+        "Say you'll look into it and then let it drop",
+        "Give a warm, clear no, and offer something you actually can do",
+        "Explain that requests like this are inappropriate"
+      ],
+      "answer": 2,
+      "explain": "Asking is normal and flows in every direction in Liberia. A straight, friendly no is respected; a vague promise you never keep is what damages the relationship.",
+      "difficulty": 3,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You ask a contractor whether the work will be finished tomorrow and he says 'I will try'. What is that?",
+      "options": [
+        "A soft no — reconfirm separately and plan around it",
+        "A firm commitment, phrased modestly",
+        "An invitation to negotiate a higher price",
+        "A polite complaint about your deadline"
+      ],
+      "answer": 0,
+      "explain": "Flat refusals are considered harsh in Liberia, so no arrives as 'I will try', 'let me see' or 'tomorrow'. Confirm on the day, in person.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You've been invited to a Sunday service in Monrovia. What do you wear?",
+      "options": [
+        "Clean jeans and a plain T-shirt",
+        "Whatever is coolest — it's over thirty degrees",
+        "Sandals and shorts; services are informal here",
+        "Your smartest, sharply pressed outfit"
+      ],
+      "answer": 3,
+      "explain": "Sunday is the best-dressed day of the Liberian week. Creased or casual clothing at a service reads as a comment on how seriously you take the invitation.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You're paying a taxi driver in Monrovia. What's in your pocket?",
+      "options": [
+        "Only Liberian dollars — US dollars aren't accepted for transport",
+        "Small notes in both Liberian and US dollars",
+        "Only US dollars, which everyone prefers",
+        "A contactless card, accepted in most vehicles"
+      ],
+      "answer": 1,
+      "explain": "Both currencies are legal tender and circulate together, with change often coming back mixed. Small notes matter because nobody has change for a large bill.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You'd like a photograph of the Executive Mansion in Monrovia. What should you do?",
+      "options": [
+        "Nothing — government buildings, police and the airport are off limits",
+        "Shoot from across the street, which is legally fine",
+        "Get a same-day permit from the information ministry",
+        "Photograph freely as long as you don't use a tripod"
+      ],
+      "answer": 0,
+      "explain": "Pointing a camera at the Executive Mansion, ministries, the airport, police or soldiers can cost you your phone and your afternoon. Ask before any portrait, too.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "Upcountry, drumming approaches and a masked figure comes down the road with an escort. What do you do?",
+      "options": [
+        "Follow at a distance and take photographs discreetly",
+        "Walk up and ask politely what the mask represents",
+        "Step well aside or go indoors, look away, camera down",
+        "Join the crowd behind it and follow the procession"
+      ],
+      "answer": 2,
+      "explain": "Poro and Sande society figures are sacred, not spectacle. Non-initiates are expected to withdraw, and photographing or following one is a serious offence.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "How de body?",
+      "roman": "How de body?",
+      "english": "Hello / how are you?",
+      "context": "The standard opener; reply 'De body fine-o', with a snap handshake"
+    },
+    {
+      "native": "Thank you-ya",
+      "roman": "Thank you-ya",
+      "english": "Thank you",
+      "context": "The '-ya' tag warms anything it's attached to; use it constantly"
+    },
+    {
+      "native": "I beg you",
+      "roman": "I beg you",
+      "english": "Please / may I ask you",
+      "context": "How you soften a request or get someone's attention politely"
+    },
+    {
+      "native": "Sorry-o",
+      "roman": "Sorry-o",
+      "english": "Sorry / oh no",
+      "context": "Both an apology and sympathy when someone trips or drops something"
+    },
+    {
+      "native": "I gone-o",
+      "roman": "I gone-o",
+      "english": "Goodbye, I'm off",
+      "context": "The everyday farewell; 'take time' means go carefully"
+    },
+    {
+      "native": "Small small",
+      "roman": "Small small",
+      "english": "A little / gradually",
+      "context": "How much pepper you want, and how much Kolokwa you speak"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Greet every person in the room individually, eldest first, before business",
+    "Practise the snap handshake before you land — everyone will offer it",
+    "Carry small notes in both Liberian and US dollars; nobody has change",
+    "Call older women Ma and older men Pa, always",
+    "Never ask a Liberian what they did during the war",
+    "Iron your clothes — creased shirts read as disrespect here"
+  ],
+  "taboos": [
+    {
+      "title": "Photographing a masked society figure",
+      "why": "Poro and Sande masked figures are sacred and closed to non-initiates. Raising a camera, following the procession or asking who is inside the mask is a serious violation, not a cultural curiosity."
+    },
+    {
+      "title": "Asking what someone did in the war",
+      "why": "Two civil wars between 1989 and 2003 killed around 250,000 people and left almost nobody untouched. The question forces people to place themselves as victim or perpetrator in front of a stranger."
+    },
+    {
+      "title": "Photographing anything official",
+      "why": "The Executive Mansion, ministries, the airport, bridges, police and soldiers are all off limits. A raised phone usually means confiscation and a long conversation you didn't plan for."
+    },
+    {
+      "title": "Calling Liberia 'basically America'",
+      "why": "The settler-versus-indigenous divide fed a 1980 coup and two wars, and sixteen indigenous groups have their own languages and histories. The US-flavoured surface is one strand, not the whole country."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "The snap handshake",
+      "meaning": "Hook middle fingers on the way out of a handshake and snap them off the thumb. It is the national greeting and the sound is the point.",
+      "warning": false
+    },
+    {
+      "gesture": "Beckoning with the palm up and one finger curling",
+      "meaning": "Reads as summoning an animal. Beckon with your whole hand, palm facing down, fingers waving toward yourself instead.",
+      "warning": true
+    },
+    {
+      "gesture": "Handing something over with the left hand",
+      "meaning": "The left hand is considered unclean, so passing money, food or a document with it reads as a deliberate slight. Use the right, or both.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "The Vai people invented their own writing system in the 1830s — a syllabary of around 200 characters, one of very few scripts ever created independently in Africa, and still taught today.",
+    "Liberia holds its own Thanksgiving on the first Thursday of November, a settler import that stuck, complete with church services, roast chicken and a national day off.",
+    "Ellen Johnson Sirleaf was Africa's first elected woman head of state, and shared the 2011 Nobel Peace Prize with Leymah Gbowee, whose women's movement helped force the warring sides to a settlement.",
+    "More of the world's merchant shipping flies the Liberian flag than almost any other, because its open ship registry is one of the two largest on the planet."
+  ],
+  "tipping": {
+    "summary": "Not obligatory, but a small 'dash' oils everything — carry small notes for it",
+    "restaurant": "10% at a sit-down restaurant if service isn't added",
+    "taxi": "Agree the fare first; round up rather than tipping",
+    "hotel": "US$1 a bag; a few dollars for housekeeping",
+    "cafeBar": "Leave the small change, or dash the barman a dollar"
+  },
+  "bestPhrase": "De body fine-o ('I'm well') — the answer to every greeting in Liberia, delivered with a snap handshake"
+}

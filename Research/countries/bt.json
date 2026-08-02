@@ -1,0 +1,464 @@
+{
+  "id": "bt",
+  "tagline": "Walk clockwise, speak softly, and never drop the 'la'",
+  "overview": "Bhutan runs on Vajrayana Buddhism and a written code of manners called Driglam Namzha, which actually prescribes how you dress, greet and behave inside a dzong — so etiquette here is unusually explicit and unusually noticed. It is a small, hierarchical, quiet country where volume reads as loss of control, rank is real, and the physical rules (clockwise, both hands, shoes off, no pointing) matter more than anything you say. Tourism is deliberately limited and mostly guided, which means you will almost always have a Bhutanese companion who can tell you what to do next — ask them.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 3,
+    "directness": 2,
+    "personalSpace": 3,
+    "hierarchy": 5,
+    "expressiveness": 2
+  },
+  "greeting": {
+    "native": "ཀུ་ཟུ་བཟང་པོ་ལགས།",
+    "roman": "Kuzuzangpo la",
+    "english": "Hello",
+    "note": "Say it with a small bow of the head; with monks and senior officials, bow lower and bring your palms together rather than offering a handshake."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Bhutanese manners are codified in Driglam Namzha, the national code of conduct, and the practical version is easy to learn: soften every sentence with 'la', use two hands for everything, and let rank go first. English is widely spoken — it is the medium of instruction in schools — so the Dzongkha you attempt is pure goodwill.",
+      "rules": [
+        {
+          "title": "Add 'la' to everything",
+          "body": "'La' is the honorific particle that turns a blunt sentence polite: kuzuzangpo la, kadrinchey la, 'yes la', 'no la'. Bhutanese attach it to their English too, and visitors who pick it up sound instantly more civilised. It costs nothing and it changes the temperature of every exchange.",
+          "severity": "important",
+          "do": "End greetings, thanks and answers with 'la'",
+          "dont": "Don't bark a bare 'yes' or 'thanks' at someone older or more senior"
+        },
+        {
+          "title": "Two hands for anything you pass",
+          "body": "Give and receive with both hands — money, a card, a cup, a gift — or with the right hand while your left touches your right forearm. One-handed passing to an elder, a monk or an official reads roughly the way tossing it would read at home. Stand up when an elder enters the room.",
+          "severity": "important",
+          "do": "Pass and receive with both hands, and stand when an elder comes in",
+          "dont": "Don't hand anything over one-handed, least of all to a monk or official"
+        },
+        {
+          "title": "Names, not surnames",
+          "body": "Most Bhutanese have two given names chosen by a lama and no family surname at all, so siblings may share neither name and you cannot address someone by 'the second one'. Use both names, or the first name plus 'la'. Only the royal family carries Wangchuck as a dynastic name.",
+          "severity": "good-to-know",
+          "do": "Use a person's full two-part name, or their first name plus 'la'",
+          "dont": "Don't treat the second name as a surname and use it on its own"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Bhutanese food is chilli-led: ema datshi, the national dish, is whole chillies stewed in soft cheese, where the chilli is the vegetable rather than the seasoning. Meals are served by the host onto red rice, traditionally eaten sitting cross-legged with the right hand.",
+      "rules": [
+        {
+          "title": "Refuse twice, then accept",
+          "body": "When food or drink is offered you are expected to demur first, covering your mouth lightly and saying 'meshu meshu', before accepting on the second or third offer. Taking the first offer instantly looks greedy; refusing three times will genuinely get the plate carried away again.",
+          "severity": "important",
+          "do": "Say 'meshu meshu' once or twice, then take what you are offered",
+          "dont": "Don't grab the first offer, and don't keep refusing something you want"
+        },
+        {
+          "title": "Chillies are the vegetable, not the spice",
+          "body": "Ema datshi is chillies and cheese and it turns up at nearly every meal; kewa datshi (potato) and shamu datshi (mushroom) are the gentler cousins. Ask for those if your tolerance is ordinary, and keep the red rice coming — it does more than water ever will.",
+          "severity": "good-to-know",
+          "do": "Order kewa datshi or shamu datshi if your chilli tolerance is normal",
+          "dont": "Don't assume the green things in the bowl are peppers you can eat whole"
+        },
+        {
+          "title": "Tuesday is dry, nationwide",
+          "body": "Bhutan keeps a national dry day: bars close and shops will not sell alcohol on Tuesdays, so plan ahead if you want a drink. Tobacco sales became legal again in 2021 but smoking in public places remains prohibited, and lighting up in a dzong or temple is unthinkable.",
+          "severity": "essential",
+          "do": "Buy your drink on Monday if you want one on Tuesday",
+          "dont": "Don't argue with a hotel bar about the dry day — it is law, not policy"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Bhutanese homes are warm and formal at the same time: butter tea and puffed rice arrive within a minute of you sitting down. The etiquette is mostly about deference — shoes, seating, and who gets served first.",
+      "rules": [
+        {
+          "title": "Shoes off, hat off, sit where you're put",
+          "body": "Shoes come off at the door of a home and at the threshold of any shrine room. Seating follows seniority, so wait to be shown where to go rather than taking the nearest cushion, and never point the soles of your feet at the family altar or at an elder.",
+          "severity": "important",
+          "do": "Leave shoes at the door and wait to be shown your seat",
+          "dont": "Don't sit with your soles pointing at the altar or at an older person"
+        },
+        {
+          "title": "Drink some of the butter tea",
+          "body": "Suja — tea churned with butter and salt — is what hospitality looks like here, and your cup will be topped up every time you sip. Take some even if it is not to your taste; an untouched cup is a visible refusal, while leaving it slightly full at the end politely signals you are done.",
+          "severity": "good-to-know",
+          "do": "Sip the suja, then leave the cup a little full when you have had enough",
+          "dont": "Don't drain the cup unless you want it refilled immediately"
+        },
+        {
+          "title": "Bring something from home",
+          "body": "Small gifts from your own country are genuinely valued, as are fruit, good biscuits, or a khadar — the white ceremonial scarf — for a formal occasion. Present it with both hands, and expect it to be accepted with both hands and set aside unopened rather than torn into.",
+          "severity": "good-to-know",
+          "do": "Bring a small gift from home and offer it with both hands",
+          "dont": "Don't press your hosts to open the gift in front of you"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Bhutanese communication is quiet, deferential and slow to disagree. Volume and confrontation read as a loss of self-control, and 'no' arrives wrapped in several layers of politeness — or as a very long pause.",
+      "rules": [
+        {
+          "title": "Loud is the rudest thing you can be",
+          "body": "Voices stay low in dzongs, on buses and in offices. Complaining loudly at a hotel desk or a checkpoint produces polite, immovable silence rather than speed — and in a country this small, a story that quietly follows you from valley to valley.",
+          "severity": "important",
+          "do": "Keep your voice down and frame requests as questions",
+          "dont": "Don't raise your voice to speed things up; it achieves the opposite"
+        },
+        {
+          "title": "The royal family is not up for debate",
+          "body": "Affection for the Kings, particularly the Fourth King and the current King, is genuine and deep, and their portraits hang in homes, shops and taxis. Criticism, clever questions or affectionate jokes about the monarchy will end the conversation and can cause real trouble.",
+          "severity": "essential",
+          "do": "Treat royal portraits and any talk of the King with plain respect",
+          "dont": "Don't make jokes about the monarchy, even fond ones"
+        },
+        {
+          "title": "The Lhotshampa question needs care",
+          "body": "Bhutan is not only Ngalop and Sharchop: in the early 1990s over 100,000 Nepali-speaking Lhotshampa left or were expelled, and most were later resettled abroad. It is a real and painful subject that Bhutanese rarely raise with visitors, and pressing a guide for a verdict puts them in an impossible position.",
+          "severity": "good-to-know",
+          "do": "Let a Bhutanese friend raise the subject before you do",
+          "dont": "Don't push a guide or official for an opinion on the refugee question"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Bhutan is one of the few countries where national dress is required in some settings: the gho for men and the kira for women, worn in dzongs, government offices, schools and at formal events, with a kabney or rachu scarf whose colour signals rank. Visitors aren't expected to wear it, but are expected to look like they respect it.",
+      "rules": [
+        {
+          "title": "Long sleeves and long trousers in a dzong",
+          "body": "To enter a dzong or temple you need covered shoulders and legs, closed shoes, no hat and no sunglasses — shorts, vests and flip-flops will get you turned back at the gate. Everyone else walking in will be in full national dress, so make some visible effort.",
+          "severity": "essential",
+          "do": "Carry a long-sleeved layer and long trousers for every dzong visit",
+          "dont": "Don't wear a hat, sunglasses or shorts through a dzong gate"
+        },
+        {
+          "title": "Shoes off at the shrine-room threshold",
+          "body": "Shoes come off before you step into the lhakhang itself, not at the courtyard gate, and you will be walking on very cold stone — take socks. Photography inside shrine rooms is almost always forbidden even without flash, while the courtyards are usually fine.",
+          "severity": "good-to-know",
+          "do": "Wear socks you don't mind walking on cold stone floors in",
+          "dont": "Don't take photographs inside a shrine room, flash or no flash"
+        },
+        {
+          "title": "Modest and tidy, everywhere",
+          "body": "Thimphu is relaxed but never casual. Tight or revealing clothing, gym wear on the street and visible sunbathing dress stand out badly in a landlocked country with a strong sense of decorum. Pack for layers rather than looks: valleys can swing twenty degrees between dawn and afternoon.",
+          "severity": "good-to-know",
+          "do": "Dress warm, covered and tidy, and layer for a big daily temperature swing",
+          "dont": "Don't wander town in crop tops, very short shorts or workout gear"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Bhutan's working world is small, hierarchical and courteous, and it moves through relationships and rank. Government sets the tempo, and Gross National Happiness is a genuine policy screen rather than a slogan for tourists.",
+      "rules": [
+        {
+          "title": "Rank decides who speaks",
+          "body": "In a meeting the most senior person is greeted, seated and served first, and junior colleagues will rarely contradict them in the room. Address your questions upward, and expect decisions to travel back up the chain before anyone confirms anything.",
+          "severity": "important",
+          "do": "Greet and address the most senior person first, then work downward",
+          "dont": "Don't put a junior colleague on the spot to disagree with their boss"
+        },
+        {
+          "title": "Dasho is a title you should recognise",
+          "body": "Senior figures awarded the red scarf by the King carry the title 'Dasho', and it is used in place of a name. Business cards are exchanged with both hands and read properly before being put away, and your Bhutanese counterparts will be in full national dress for anything formal.",
+          "severity": "good-to-know",
+          "do": "Use 'Dasho' if someone is introduced that way, and take cards with both hands",
+          "dont": "Don't pocket a business card without reading it first"
+        },
+        {
+          "title": "Dates can be astrological",
+          "body": "Important dates — launches, openings, signings, moving house — are often set by an astrologer, so a day can shift for reasons that have nothing to do with you or your deadline. Build slack into every itinerary and read a change of date as scheduling, not indifference.",
+          "severity": "good-to-know",
+          "do": "Confirm the day before and leave slack around every fixed commitment",
+          "dont": "Don't press for a locked date without asking if it has been checked"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Bhutan has no traffic lights — Thimphu famously uses a white-gloved policeman in a painted pavilion instead — and a tourism system built on a nightly fee and a licensed guide. Both shape your trip more than anything else.",
+      "rules": [
+        {
+          "title": "Budget the Sustainable Development Fee",
+          "body": "Most international visitors pay a Sustainable Development Fee of USD 100 per person per night on top of all other costs; Indian, Bangladeshi and Maldivian nationals pay a lower regional rate and under-fives are exempt. Visas are arranged in advance and a licensed guide is required for travel beyond Thimphu and Paro.",
+          "severity": "essential",
+          "do": "Book through a licensed operator and budget USD 100 a night for the SDF",
+          "dont": "Don't turn up expecting a visa on arrival or free-range travel upcountry"
+        },
+        {
+          "title": "Walk clockwise around everything sacred",
+          "body": "Chortens, temples, mani walls and prayer wheels are always circled clockwise — keep them on your right — and prayer wheels are spun clockwise with the right hand. Going the wrong way round a chorten in front of a line of elderly pilgrims is the most visible mistake a visitor makes.",
+          "severity": "essential",
+          "do": "Keep every chorten, mani wall and temple on your right as you pass",
+          "dont": "Don't spin a prayer wheel anticlockwise or cut across a kora path"
+        },
+        {
+          "title": "Litter, smoke and drone rules are enforced",
+          "body": "Smoking in public places is prohibited, littering carries fines, and flying a drone needs prior permission that tourists are rarely granted. Bhutan is carbon-negative and takes the tidiness of the place personally, so carry your rubbish out with you.",
+          "severity": "important",
+          "do": "Pack your rubbish out and leave the drone at home",
+          "dont": "Don't smoke in public or fly a drone over a dzong or a festival"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Vajrayana Buddhism is the state religion and it is visible everywhere — prayer flags on ridgelines, protective phalluses painted on farmhouse walls, monks in every town. A short list of physical don'ts covers almost all the risk.",
+      "rules": [
+        {
+          "title": "Never point a finger — or a foot",
+          "body": "Indicate statues, murals and people with an open hand, palm upward, rather than a finger. Feet are the lowest part of the body: don't stretch them towards an altar, a monk or an elder, and don't step over anyone sitting on the floor to get past.",
+          "severity": "important",
+          "do": "Point with a flat open hand and tuck your feet under you when seated",
+          "dont": "Don't step over a seated person or point your soles at a shrine"
+        },
+        {
+          "title": "Don't touch heads, monks or sacred objects",
+          "body": "The head is the most sacred part of the body, so patting a child's head is not the compliment it is elsewhere. Monks and nuns are not touched casually, and women avoid physical contact with them altogether. Statues, ritual objects and religious texts are never handled or sat beside carelessly.",
+          "severity": "important",
+          "do": "Keep your hands to yourself around monks, statues and ritual objects",
+          "dont": "Don't pat a child's head or brush past a monk to get your photograph"
+        },
+        {
+          "title": "The mountains are not for climbing",
+          "body": "Bhutan's peaks are understood to be the homes of deities, and mountaineering above 6,000 metres has been banned since 2003. Gangkhar Puensum, at 7,570 metres, is the highest unclimbed mountain on earth and is meant to stay that way. Trekking is welcome; summit ambition is not.",
+          "severity": "good-to-know",
+          "do": "Trek the marked routes and admire the peaks from below",
+          "dont": "Don't ask a guide to get you to a summit — it is illegal, not just frowned on"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "A Bhutanese elder hands you a cup of tea. How do you take it?",
+      "options": [
+        "With your right hand only",
+        "With both hands, or the right hand supported at the forearm by the left",
+        "With your left hand, keeping the right free to gesture",
+        "Wait for them to set it down rather than taking it directly"
+      ],
+      "answer": 1,
+      "explain": "Two hands is the standard for giving and receiving anything in Bhutan; the right-hand-supported-by-left version is the polite one-handed alternative.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "Your host offers you a second helping of ema datshi. What's the correct sequence?",
+      "options": [
+        "Accept immediately — refusing would be rude",
+        "Refuse firmly; second helpings are for family",
+        "Say 'meshu meshu' and demur once or twice, then accept",
+        "Say nothing and let them serve you"
+      ],
+      "answer": 2,
+      "explain": "The 'meshu meshu' ritual refusal is expected before you accept. Take the first offer instantly and you look greedy; refuse three times and the food goes away.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "It's Tuesday and you'd like a beer in Thimphu. What happens?",
+      "options": [
+        "Bars serve as usual but shops can't sell take-away alcohol",
+        "You need to show your passport to buy alcohol on Tuesdays",
+        "Only imported beer is sold on Tuesdays",
+        "Nothing is sold anywhere — Tuesday is the national dry day"
+      ],
+      "answer": 3,
+      "explain": "Bhutan closes bars and liquor shops nationwide on Tuesdays. It's a legal restriction, so no amount of charm at the hotel bar will help.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You reach a chorten on a mountain path. How do you pass it?",
+      "options": [
+        "Clockwise, keeping it on your right",
+        "Anticlockwise, keeping it on your left",
+        "Whichever side the path is easier on",
+        "Straight through the middle if there's a gap"
+      ],
+      "answer": 0,
+      "explain": "Everything sacred in Bhutan is circumambulated clockwise. Walking the wrong way round a chorten is the most conspicuous mistake a visitor can make.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You're visiting Punakha Dzong on a hot afternoon. What are you wearing?",
+      "options": [
+        "Long trousers, long sleeves, no hat, no sunglasses",
+        "Shorts and a t-shirt — much of it is open courtyard",
+        "A borrowed gho or kira, which is compulsory for tourists",
+        "Anything, as long as you take your shoes off at the gate"
+      ],
+      "answer": 0,
+      "explain": "Dzongs require covered arms and legs and no headwear or sunglasses. Bhutanese entering will be in full national dress with a ceremonial scarf.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "A monk is coming towards you in a narrow corridor and you'd like his photo. What's the right move?",
+      "options": [
+        "Take it quickly — monks are used to being photographed",
+        "Touch his robe for a blessing, then ask",
+        "Step aside, ask first, and don't touch him or his robes",
+        "Photograph him from behind so he doesn't notice"
+      ],
+      "answer": 2,
+      "explain": "Monks are given way to and not touched casually — especially by women — and consent for photographs is expected rather than assumed.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "Why can't you climb Gangkhar Puensum, the world's highest unclimbed peak?",
+      "options": [
+        "It's technically impossible with current equipment",
+        "The permits are prohibitively expensive",
+        "It sits in a disputed border zone closed to everyone",
+        "Climbing above 6,000 metres is banned — the peaks are homes of deities"
+      ],
+      "answer": 3,
+      "explain": "Bhutan banned high-altitude mountaineering in 2003 out of respect for the deities believed to live on the summits, leaving Gangkhar Puensum unclimbed.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "A hotel booking has gone wrong and you want it fixed quickly. What works in Bhutan?",
+      "options": [
+        "Raise your voice so staff know it matters",
+        "Ask calmly and quietly, and let your guide handle it",
+        "Threaten a bad review in front of other guests",
+        "Demand to speak to the owner immediately"
+      ],
+      "answer": 1,
+      "explain": "Volume reads as a loss of control here and produces polite paralysis. Quiet requests, ideally via your Bhutanese guide, move much faster.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "Your Bhutanese counterpart moves a signing date at short notice, citing an auspicious day. What's going on?",
+      "options": [
+        "Important dates are commonly set by astrologers here",
+        "A polite excuse for a decision they haven't made",
+        "A negotiating tactic to improve the price",
+        "A public holiday you should have known about"
+      ],
+      "answer": 0,
+      "explain": "Astrological consultation for significant dates is completely normal in Bhutan and has nothing to do with your proposal or your deadline.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "You bring a gift to a Bhutanese home. What should you expect to happen?",
+      "options": [
+        "It will be opened and admired immediately",
+        "It will be refused three times before being taken",
+        "It will be accepted with both hands and set aside unopened",
+        "It will be handed straight to the eldest child"
+      ],
+      "answer": 2,
+      "explain": "Gifts are received with both hands and put aside rather than opened in front of the giver — nothing is wrong, and pressing them to open it is awkward.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "ཀུ་ཟུ་བཟང་པོ་ལགས།",
+      "roman": "Kuzuzangpo la",
+      "english": "Hello",
+      "context": "Works all day, with everyone, from a shopkeeper to a minister"
+    },
+    {
+      "native": "བཀའ་དྲིན་ཆེ་ལགས།",
+      "roman": "Kadrinchey la",
+      "english": "Thank you",
+      "context": "The first phrase to learn; say it with a small bow of the head"
+    },
+    {
+      "native": "La",
+      "roman": "La",
+      "english": "Honorific particle (sir/madam)",
+      "context": "Bhutan's politeness marker — attach it to anything, in English too"
+    },
+    {
+      "native": "Tsip maza",
+      "roman": "Tsip maza",
+      "english": "Excuse me / sorry",
+      "context": "Dzongkha has no exact apology; most people also just say 'sorry'"
+    },
+    {
+      "native": "Meshu meshu",
+      "roman": "Meshu meshu",
+      "english": "Oh no, I couldn't (polite refusal)",
+      "context": "Say it while covering your mouth before accepting food or drink"
+    },
+    {
+      "native": "Log jay gay la",
+      "roman": "Log jay gay la",
+      "english": "Goodbye / see you again",
+      "context": "The warm parting line at the end of a visit"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Add 'la' to the end of greetings, thanks and answers",
+    "Walk clockwise around chortens, temples and prayer wheels",
+    "Long sleeves, long trousers and no hat inside a dzong",
+    "Give and receive everything with both hands",
+    "No alcohol sold on Tuesdays — buy the day before",
+    "Carry socks: shoes come off at every shrine-room door"
+  ],
+  "taboos": [
+    {
+      "title": "Climbing on a chorten for a photograph",
+      "why": "Chortens and mani walls contain relics and prayers, and standing on one is straightforward desecration. Bhutanese will intervene, politely and immediately."
+    },
+    {
+      "title": "Photographing inside a lhakhang",
+      "why": "Shrine rooms and protector chapels are almost always off limits to cameras, and a guide who lets it happen can be reported and lose their licence. Ask outside, and accept no."
+    },
+    {
+      "title": "Wearing gho or kira as fancy dress",
+      "why": "National dress is regulated, and the scarf worn with it signals rank awarded by the King. If a Bhutanese friend dresses you properly for an occasion that is a compliment; wearing it as a novelty costume is not."
+    },
+    {
+      "title": "Killing anything, insects included",
+      "why": "Taking life is a serious matter in a Buddhist country where slaughter is restricted and most meat is imported. Stamping on or swatting creatures in front of people genuinely distresses them."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Pointing with one finger",
+      "meaning": "Rude towards people, and worse towards statues and murals. Use a flat open hand, palm upward, to indicate anything.",
+      "warning": true
+    },
+    {
+      "gesture": "Touching someone's head",
+      "meaning": "The head is the most sacred part of the body — patting a child's head is not the affectionate gesture it is at home.",
+      "warning": true
+    },
+    {
+      "gesture": "Bow with palms pressed together",
+      "meaning": "The respectful greeting for monks and senior figures: a slight bow with hands together at the chest. Handshakes are fine between peers.",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Bhutan measures progress with Gross National Happiness, and it is not decoration — there is a GNH index, a GNH Commission, and proposed policies get screened against it.",
+    "Thimphu is the only national capital on earth with no traffic lights; one was briefly installed, everyone hated it, and the white-gloved policeman was reinstated.",
+    "Bhutan is carbon-negative — its forests absorb more than the country emits, and the constitution requires at least 60 percent forest cover for all time.",
+    "The phalluses painted on farmhouse walls are protective charms honouring the 15th-century 'Divine Madman', Drukpa Kunley, who is remembered fondly for scandalising absolutely everyone."
+  ],
+  "tipping": {
+    "summary": "Not traditional, but tipping your guide and driver at the end of a trip is now standard practice",
+    "restaurant": "10% at tourist restaurants; not expected elsewhere",
+    "taxi": "Round up to the nearest Nu. 10",
+    "hotel": "Nu. 100-200 for a porter",
+    "cafeBar": "Leave small change; nobody is waiting for it"
+  },
+  "bestPhrase": "Kuzuzangpo la (hello — and the 'la' is the whole point)"
+}

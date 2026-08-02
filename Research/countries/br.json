@@ -1,0 +1,688 @@
+{
+  "id": "br",
+  "tagline": "Stand close, arrive late, never a flat no",
+  "overview": "Brazil runs on warmth and physical closeness — people stand near you, touch your arm mid-sentence, and greet strangers like old friends. Relationships outrank rules and schedules: an invitation for 20:00 means 21:00, a refusal gets softened into 'we'll see', and knowing the right person often matters more than the official process. It is also continent-sized, so Rio's beach informality, São Paulo's grinding business formality and Salvador's Afro-Brazilian rhythms can feel like three different countries.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 2,
+    "directness": 2,
+    "personalSpace": 1,
+    "hierarchy": 4,
+    "expressiveness": 5
+  },
+  "greeting": {
+    "native": "Oi, tudo bem?",
+    "roman": "Oy, TOO-doo beng",
+    "english": "Hi, everything good?",
+    "note": "One cheek kiss in São Paulo, two in Rio, sometimes three in Minas Gerais — men shake hands and add a back-slapping hug."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Brazilian greetings are physical, universal and repeated with everyone in the room. The two things visitors get wrong are the number of kisses and the ending of 'obrigado'.",
+      "rules": [
+        {
+          "title": "Count the kisses by city",
+          "body": "Cheeks touch, lips make the sound in the air, and you start on the right. São Paulo does one, Rio does two, and parts of Minas Gerais do three. Men greet men with a handshake plus a hug and a back pat rather than kisses.",
+          "severity": "important",
+          "do": "Watch the person in front of you and copy their count",
+          "dont": "Don't pull away after one kiss in Rio, or lean in for two in São Paulo"
+        },
+        {
+          "title": "Greet everyone, including the doorman",
+          "body": "Entering a shop, lift, waiting room or office, you say 'bom dia' or 'oi' to the room. Walking past a porteiro, a cleaner or a shop assistant without acknowledging them reads as arrogant, and in a country this class-conscious it is noticed instantly.",
+          "severity": "important",
+          "do": "Say 'bom dia' to the room and to anyone working the door",
+          "dont": "Don't walk past staff without eye contact and a greeting"
+        },
+        {
+          "title": "Obrigado changes with your gender",
+          "body": "A man always says obrigado; a woman always says obrigada, regardless of who is being thanked. It matches the speaker, not the listener. Getting this right is the single fastest way to sound like you have been here before.",
+          "severity": "good-to-know",
+          "do": "Pick your ending once — obrigado if male, obrigada if female — and stick to it",
+          "dont": "Don't switch the ending based on the gender of the person you're thanking"
+        },
+        {
+          "title": "First names, with senhor for elders",
+          "body": "Brazilians move to first names almost immediately, even with a boss, and often pair a title with a first name — Doutor Paulo, Dona Maria. Use senhor or senhora for people notably older or in authority until they tell you not to.",
+          "severity": "good-to-know",
+          "do": "Use first names quickly, but senhor/senhora with elders and officials",
+          "dont": "Don't use surnames alone; they're rarely used in address here"
+        },
+        {
+          "title": "Don't greet them in Spanish",
+          "body": "Brazil is the only Portuguese-speaking country in the Americas, and being addressed with 'hola' or 'gracias' is a small, constant irritation that visitors deliver daily. If you have no Portuguese, English is far better received than approximate Spanish.",
+          "severity": "important",
+          "do": "Learn oi, por favor and obrigado/obrigada before you land",
+          "dont": "Don't reach for Spanish on the assumption it's close enough"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Lunch is the main meal, dinner is late, and beer arrives cold enough to hurt. The most visible foreigner tell at a Brazilian table is touching food with bare hands.",
+      "rules": [
+        {
+          "title": "Nothing is eaten with bare hands",
+          "body": "Pizza slices, burgers, sandwiches and even chicken drumsticks are held in a folded paper napkin or eaten with a knife and fork. There's a napkin dispenser on every table for exactly this reason. Reaching bare-handed for a slice marks you out immediately.",
+          "severity": "important",
+          "do": "Wrap a napkin round anything you pick up, or use cutlery",
+          "dont": "Don't grab a pizza slice or a burger with bare fingers"
+        },
+        {
+          "title": "Lunch is the big meal, dinner is late",
+          "body": "Almoço runs from 12:00 to 14:00 and is the real event: rice, beans, meat and salad, often at a por quilo buffet where you pay by the weight of your plate. Dinner starts around 20:00 and runs late. Feijoada, the black bean and pork stew, is a Wednesday or Saturday lunch and will finish your afternoon.",
+          "severity": "good-to-know",
+          "do": "Eat your main meal at lunch and pace yourself before feijoada",
+          "dont": "Don't pile a por quilo plate high — you're paying for every gram"
+        },
+        {
+          "title": "At a rodízio, flip the disc",
+          "body": "In a churrascaria, waiters circulate with skewers until you stop them, using a small disc on your table: green side up means keep the meat coming, red means give me a minute. Pace yourself, because picanha and the best cuts tend to come round later.",
+          "severity": "good-to-know",
+          "do": "Flip the disc to red between rounds and hold out for the picanha",
+          "dont": "Don't fill up on the first three skewers and the buffet salads"
+        },
+        {
+          "title": "Beer is shared and served freezing",
+          "body": "A large bottle arrives in an insulated sleeve with small glasses, and you pour for everyone at the table before yourself. Chopp, the draught version, is drunk fast from small glasses so it stays cold. Letting a neighbour's glass sit empty is genuinely bad form.",
+          "severity": "good-to-know",
+          "do": "Top up everyone else's glass before your own",
+          "dont": "Don't order a large bottle and pour only for yourself"
+        },
+        {
+          "title": "A 10% service charge is on the bill",
+          "body": "Restaurants add a taxa de serviço of 10 percent. It's legally optional but almost always paid, and it is the tip. In bars you're handed a comanda, a tab card, that everything gets written on — lose it and you'll pay a hefty penalty on the way out.",
+          "severity": "important",
+          "do": "Pay the 10% service charge and guard your comanda like a passport",
+          "dont": "Don't add a second tip on top, and don't misplace the tab card"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Brazilian hosts feed you relentlessly and expect you to be late. Arriving on time is the mistake; arriving empty-handed is the other one.",
+      "rules": [
+        {
+          "title": "Bring dessert, wine or good beer",
+          "body": "A bottle of wine, decent beer, a cake or a box of brigadeiros all work. Avoid purple and black flowers, which are associated with funerals, and avoid knives or anything sharp, which carry an old superstition about cutting a friendship.",
+          "severity": "good-to-know",
+          "do": "Turn up with dessert or drinks, gift-wrapped if you can",
+          "dont": "Don't bring purple or black flowers, or anything with a blade"
+        },
+        {
+          "title": "Arrive at least half an hour late",
+          "body": "Turning up at the stated time for a house party or dinner means catching your host still getting ready. Thirty to sixty minutes after is normal and expected. Business lunches and meetings are the exception — be on time for those.",
+          "severity": "important",
+          "do": "Add 30 to 60 minutes to any social start time",
+          "dont": "Don't ring the bell at the hour and expect anyone else to be there"
+        },
+        {
+          "title": "Expect to be fed relentlessly",
+          "body": "Food will keep arriving, and refusing repeatedly reads as refusing the host rather than the dish. Take a little of what's offered, and when you truly can't, say 'estou satisfeito' or 'estou satisfeita' — I'm satisfied — rather than a bare 'não'.",
+          "severity": "good-to-know",
+          "do": "Accept a small portion of everything and say 'estou satisfeito/a' at the end",
+          "dont": "Don't refuse a dish outright with a flat 'não, obrigado'"
+        },
+        {
+          "title": "Accept the cafezinho",
+          "body": "The tiny, very sweet coffee is offered in homes, offices, shops and even garages, and accepting it is a small act of accepting the relationship. Turning it down turns down the person a little too, so take it even if you only sip.",
+          "severity": "good-to-know",
+          "do": "Take the cafezinho and drink at least half of it",
+          "dont": "Don't wave it away or ask for it without sugar on a first visit"
+        },
+        {
+          "title": "Freshening up is normal, not rude",
+          "body": "Brazilians typically shower at least twice a day, and personal freshness carries more social weight here than in most of Europe. Arriving sweaty from the street and asking to wash your hands and face is completely normal and will be read as good manners.",
+          "severity": "good-to-know",
+          "do": "Ask where the bathroom is and freshen up on arrival in the heat",
+          "dont": "Don't skip the shower before a dinner invitation in a Brazilian summer"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Brazilians are expressive and loud but rarely blunt. Almost no request gets a flat refusal, so the skill is hearing the no inside the yes.",
+      "rules": [
+        {
+          "title": "A soft no is still a no",
+          "body": "Direct refusal embarrasses everyone, so it gets dressed up: 'vamos ver' (we'll see), 'talvez' (maybe), 'vou tentar' (I'll try), or enthusiastic agreement followed by total silence. Pushing for a hard yes or no makes the situation worse rather than clearer.",
+          "severity": "important",
+          "do": "Treat 'vamos ver' as no and quietly build a plan B",
+          "dont": "Don't press someone for a definite answer they've already implied"
+        },
+        {
+          "title": "Stand closer than feels natural",
+          "body": "Conversation happens at close range with frequent touching of the arm or shoulder. Stepping back to reclaim your space is read as coldness or dislike, not as manners. Hold your ground for a day or two and it stops feeling strange.",
+          "severity": "important",
+          "do": "Stay put when someone steps in close or touches your arm",
+          "dont": "Don't keep retreating to restore your usual personal bubble"
+        },
+        {
+          "title": "Volume and interruption are warmth",
+          "body": "Brazilians talk loudly, overlap each other and laugh a great deal. It isn't an argument and nobody is upset. Staying quiet and measured to appear dignified generally reads as unfriendly or as being unhappy with the company.",
+          "severity": "good-to-know",
+          "do": "Match the energy of the table and jump into the conversation",
+          "dont": "Don't sit silently waiting for a polite gap in the talking"
+        },
+        {
+          "title": "Small talk before substance, always",
+          "body": "Emails and meetings that open with a request and no pleasantries land as brusque. Ask how someone is, mention their weekend or family, then get to the point. And expect it on WhatsApp rather than email, which is where most Brazilian communication actually lives.",
+          "severity": "important",
+          "do": "Open every message with a greeting and a personal line",
+          "dont": "Don't fire off a one-line request with no hello attached"
+        },
+        {
+          "title": "Skip politics, don't lecture on the Amazon",
+          "body": "Brazilian politics has been bitterly polarised since 2013 and splits families and workplaces. Deforestation is equally loaded: Brazilians argue about it fiercely among themselves but bristle at foreigners who arrive with a verdict. Ask questions instead of offering conclusions.",
+          "severity": "important",
+          "do": "Ask what people think and let the answers surprise you",
+          "dont": "Don't announce your position on Brazilian politics or the rainforest"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Brazilians dress with care across every income level, and grooming is read as self-respect. The beach reputation is also more modest than outsiders expect.",
+      "rules": [
+        {
+          "title": "Swimwear is for the sand only",
+          "body": "In Rio it's normal to walk to and from the beach in a bikini or sunga with a cover-up over it, but wearing swimwear into a shop, a restaurant or a mall inland is not done. Men mostly wear sungas or fitted shorts; long baggy board shorts read as foreign.",
+          "severity": "good-to-know",
+          "do": "Pull on a kanga, shorts or a shirt the moment you leave the sand",
+          "dont": "Don't walk into a supermarket or take the metro in swimwear"
+        },
+        {
+          "title": "Topless is not a thing here",
+          "body": "Despite the reputation, Brazilian beaches are not topless beaches. Bikinis are small but tops stay on, and full nudity is legal only at a handful of designated naturist beaches. Sunbathing topless will attract exactly the attention you didn't want.",
+          "severity": "important",
+          "do": "Keep your top on at Copacabana, Ipanema and everywhere else",
+          "dont": "Don't assume European topless norms apply on a Brazilian beach"
+        },
+        {
+          "title": "Grooming carries real weight",
+          "body": "Neat hair, clean nails, pressed clothes and good shoes matter across every social class, and scruffiness reads as not caring rather than as being relaxed. A crumpled shirt costs you more in a Brazilian meeting than it would in London or Sydney.",
+          "severity": "good-to-know",
+          "do": "Iron the shirt, clean the shoes, and get a haircut before a work trip",
+          "dont": "Don't turn up to a meeting looking deliberately dressed-down"
+        },
+        {
+          "title": "Dress down for the street, not up",
+          "body": "In big cities, expensive watches, jewellery and a visible phone invite theft. Locals dress well but leave the good things at home when they're walking around, especially at night and especially near the beach. Take the cheap watch.",
+          "severity": "important",
+          "do": "Leave the jewellery in the hotel safe and carry only what you'd lose",
+          "dont": "Don't wear an obvious luxury watch or chain on the street"
+        },
+        {
+          "title": "Regions and religious spaces differ",
+          "body": "São Paulo business dress is formal and dark, Rio is lighter and more relaxed, and the Northeast is hotter and more casual again. Churches expect covered shoulders and knees, and visitors to a Candomblé terreiro are usually asked to wear white and to avoid black.",
+          "severity": "good-to-know",
+          "do": "Pack one dark outfit for São Paulo and something white for a terreiro visit",
+          "dont": "Don't assume Rio's beach informality carries into a São Paulo boardroom"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Brazilian business is personal, hierarchical and slower than the schedule suggests. The person who likes you most is often not the person who decides.",
+      "rules": [
+        {
+          "title": "Relationships are the deal",
+          "body": "A first meeting exists to work out whether you are someone worth working with. Expect coffee, personal questions and no decisions. Sending a junior colleague to a first meeting signals that you don't value the relationship, and that impression is hard to undo.",
+          "severity": "important",
+          "do": "Go in person, go senior, and plan several meetings before terms",
+          "dont": "Don't send a deputy to the first meeting or push for a same-day decision"
+        },
+        {
+          "title": "Be punctual, expect flexibility",
+          "body": "Turn up on time — São Paulo business punctuality is genuinely expected — and then accept that you may be kept waiting fifteen to thirty minutes. Outside the southeast the tolerance is wider still. Commenting on it is the mistake, not the wait.",
+          "severity": "important",
+          "do": "Arrive on time and build slack into the rest of the day",
+          "dont": "Don't make a joke about Brazilian timekeeping when they arrive late"
+        },
+        {
+          "title": "Hierarchy decides, quietly",
+          "body": "Titles and seniority carry real weight, and junior staff will not contradict a senior in front of a visitor. That means visible agreement in the room may not be agreement at all. Find out who signs off and make sure they're actually present.",
+          "severity": "important",
+          "do": "Ask who approves the decision and get them into the next meeting",
+          "dont": "Don't read enthusiastic nodding from the room as a decision"
+        },
+        {
+          "title": "Everything runs on WhatsApp",
+          "body": "Meetings get rescheduled, documents get sent and deals get chased on WhatsApp, frequently as voice notes. Not being on it means being out of the loop entirely. Expect messages in the evening and at weekends, and don't treat that as an emergency.",
+          "severity": "good-to-know",
+          "do": "Share a WhatsApp number and get comfortable with voice notes",
+          "dont": "Don't rely on email alone and then wonder why nothing is moving"
+        },
+        {
+          "title": "Bureaucracy is real; bribery is not the fix",
+          "body": "Brazilian paperwork is extraordinary — you may need a CPF tax number for ordinary transactions — and the jeitinho, the creative workaround, is a celebrated national skill. But paying an official to speed something up is bribery under Brazilian and international law, with serious consequences for you and your company.",
+          "severity": "essential",
+          "do": "Use a licensed despachante to handle paperwork legitimately",
+          "dont": "Don't offer money to an official, however casually it seems to be invited"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Brazil is further ahead on digital payments than most of Europe and further behind on street safety. Both facts shape how you move around a city here.",
+      "rules": [
+        {
+          "title": "Pix and cards run the country",
+          "body": "Cards are taken almost everywhere, and Pix — instant bank transfer by QR code — has largely replaced cash, right down to market stalls and coconut sellers. Carry a small amount of cash for buses and tiny vendors, but you won't need much of it.",
+          "severity": "good-to-know",
+          "do": "Carry a card plus a little cash and expect QR codes everywhere",
+          "dont": "Don't bring a thick roll of cash or rely on changing dollars on the street"
+        },
+        {
+          "title": "Keep your phone out of sight",
+          "body": "Phone snatching, often by two people on a motorbike, is common in Rio, São Paulo and Salvador and takes about two seconds. Don't walk along navigating on your phone — step into a shop or a café to check the map, and carry only what you'd accept losing.",
+          "severity": "essential",
+          "do": "Check the map inside a shop, then put the phone away before walking",
+          "dont": "Don't walk down the street with your phone in your hand at all"
+        },
+        {
+          "title": "Priority queues are the law",
+          "body": "Banks, supermarkets, buses, airports and public offices have a fila preferencial for elderly people, pregnant women, disabled people and adults with small children. It's a legal entitlement, not a courtesy, and using it when you don't qualify will get you called out.",
+          "severity": "important",
+          "do": "Look for the preferencial sign and use the ordinary queue instead",
+          "dont": "Don't take a priority seat on a bus or metro without qualifying for it"
+        },
+        {
+          "title": "Ask before photographing people",
+          "body": "This matters most in favelas, at religious ceremonies and at Candomblé terreiros, where photography may be forbidden outright. If you want to visit a favela, book with a community-based guide from that community; walking in uninvited is genuinely unsafe as well as rude.",
+          "severity": "important",
+          "do": "Ask permission, and book favela visits with a community-run guide",
+          "dont": "Don't photograph people's homes, ceremonies or children without asking"
+        },
+        {
+          "title": "Buildings have doormen and rules",
+          "body": "Apartment blocks and offices have a porteiro who will sign you in and often photograph your ID, so carry it. Many older buildings still have separate 'social' and 'service' lifts, a legacy of Brazil's class divisions — as an invited guest, you take the social one.",
+          "severity": "good-to-know",
+          "do": "Carry photo ID and greet the porteiro before you sign in",
+          "dont": "Don't bypass reception or take the service lift by mistake"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Brazil is Catholic, rapidly evangelical, and home to living Afro-Brazilian religions that outsiders routinely mistake for folklore. Race, class and politics are all live wires — the safest posture is curiosity.",
+      "rules": [
+        {
+          "title": "Afro-Brazilian religion is real religion",
+          "body": "Candomblé and Umbanda are practised by millions and carry Yoruba, Bantu and Indigenous roots. Offerings called despachos — candles, flowers, food, sometimes a small figure — are left at crossroads, beaches and the base of trees. Never step over them, kick them, or photograph them close up.",
+          "severity": "essential",
+          "do": "Walk around an offering and treat a terreiro like any place of worship",
+          "dont": "Don't move, touch or photograph a despacho, or call it superstition"
+        },
+        {
+          "title": "Race is complicated and unresolved",
+          "body": "Brazil has the largest Black population of any country outside Africa and abolished slavery in 1888, later than anywhere else in the Americas. The old idea of a 'racial democracy' is heavily contested, and inequality is stark and visible. Listen rather than mapping it onto your own country's history.",
+          "severity": "important",
+          "do": "Ask how people see it and accept that the categories differ from yours",
+          "dont": "Don't declare Brazil more or less racist than wherever you're from"
+        },
+        {
+          "title": "Don't romanticise or gawp at favelas",
+          "body": "Roughly one in five residents of Rio lives in a favela. They're ordinary neighbourhoods with shops, churches, schools and samba schools, not attractions and not war zones. Treat a visit as you would any neighbourhood: invited, guided, and with the camera down by default.",
+          "severity": "important",
+          "do": "Go with a guide who lives there, and spend money in local businesses",
+          "dont": "Don't take a drive-through 'poverty tour' or photograph from a car window"
+        },
+        {
+          "title": "Politics splits families — stay out",
+          "body": "The left-right divide has been ferocious since 2013 and cuts through households, churches and workplaces. People will ask what you think, sometimes within an hour of meeting. 'I'm just here to enjoy your country' is a complete and perfectly acceptable answer.",
+          "severity": "important",
+          "do": "Deflect warmly and ask them about their own view instead",
+          "dont": "Don't name a Brazilian politician approvingly to a table you don't know"
+        },
+        {
+          "title": "Progressive laws, uneven safety",
+          "body": "Same-sex marriage has been legal since 2013, the Supreme Court criminalised homophobia in 2019, and São Paulo's Pride is one of the world's largest. At the same time Brazil records very high numbers of murders of trans people, and small interior towns are far less tolerant in practice than Rio, São Paulo or Salvador.",
+          "severity": "important",
+          "do": "Expect openness in the big cities and read the room in the interior",
+          "dont": "Don't assume the legal protections translate into equal safety everywhere"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You're introduced to a woman at a party in Rio de Janeiro. What's the greeting?",
+      "options": [
+        "A firm handshake and a nod",
+        "One kiss on the right cheek",
+        "Two air kisses, right cheek first",
+        "A hug with a back pat"
+      ],
+      "answer": 2,
+      "explain": "Rio does two, São Paulo does one and parts of Minas Gerais do three. When in doubt, follow whatever the person ahead of you in the room just did.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You're a woman thanking a Brazilian man for directions. What do you say?",
+      "options": [
+        "Obrigado",
+        "Obrigada",
+        "Obrigados",
+        "Gracias"
+      ],
+      "answer": 1,
+      "explain": "The ending agrees with the speaker, not the listener — a woman always says obrigada and a man always says obrigado, whoever they're thanking.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "A pizza arrives at a São Paulo table. How do Brazilians eat it?",
+      "options": [
+        "With a knife and fork, or held in a folded napkin",
+        "Folded in half and eaten straight from the hand",
+        "With the chopsticks the restaurant provides",
+        "Torn from the shared board with fingers"
+      ],
+      "answer": 0,
+      "explain": "Food doesn't touch bare hands here — that's what the napkin dispenser on every table is for. It applies to burgers and sandwiches too.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You're at a churrascaria and the waiters keep bringing skewers. How do you pause them?",
+      "options": [
+        "Cover your plate with a napkin",
+        "Say 'não, obrigado' to each waiter in turn",
+        "Turn the small table disc to the red side",
+        "Push your chair back from the table"
+      ],
+      "answer": 2,
+      "explain": "The green-and-red disc is the whole system. Flip it to red between rounds and hold out — picanha and the best cuts tend to come round later.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You're invited to a Brazilian friend's home for dinner at 20:00. When do you arrive?",
+      "options": [
+        "19:50, to be helpfully early",
+        "20:00 exactly, as invited",
+        "Between 20:30 and 21:00",
+        "22:00, once you're sure it has started"
+      ],
+      "answer": 2,
+      "explain": "Thirty to sixty minutes after the stated time is normal and expected socially. Business meetings are the opposite — turn up on the hour for those.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "A Brazilian office offers you a tiny, very sweet cafezinho. You've already had three coffees today.",
+      "options": [
+        "Decline firmly — they'll respect the honesty",
+        "Ask for it without sugar, to be polite",
+        "Take it and at least sip it; refusing reads as refusing them",
+        "Ask whether they have tea instead"
+      ],
+      "answer": 2,
+      "explain": "The cafezinho is an offer of relationship as much as caffeine. Taking it and drinking half is the whole ritual; nobody is counting how much you finish.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You ask a Brazilian supplier if they can deliver by Friday. They say 'vamos ver'. What does that mean?",
+      "options": [
+        "Yes, it's confirmed",
+        "They need the deadline restated in writing",
+        "They're asking you to choose the date",
+        "Probably no — a soft refusal that avoids embarrassing anyone"
+      ],
+      "answer": 3,
+      "explain": "'Vamos ver', 'talvez' and 'vou tentar' are all polite ways of declining. Pressing for a hard yes or no makes the situation worse, not clearer.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "A Brazilian colleague keeps stepping closer as you talk. What should you do?",
+      "options": [
+        "Hold your position — close range is normal, and retreating reads as cold",
+        "Step back to a comfortable distance and hold it there",
+        "Turn side-on to create a little space",
+        "Explain that you need more personal space"
+      ],
+      "answer": 0,
+      "explain": "Conversational distance here is much closer than in northern Europe or North America, and backing away is read as dislike rather than as manners.",
+      "difficulty": 1,
+      "category": "communication"
+    },
+    {
+      "q": "You're leaving Copacabana beach for lunch at a restaurant three streets inland. What do you do?",
+      "options": [
+        "Go as you are — swimwear is fine anywhere in Rio",
+        "Pull on a cover-up, shorts and a shirt over your swimwear",
+        "Change into full business casual first",
+        "Eat on the beach instead; restaurants won't serve you"
+      ],
+      "answer": 1,
+      "explain": "Swimwear belongs on the sand and the walk to it. Cariocas cover up the moment they're off the beach, and inland venues expect it.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You've been invited to visit a Candomblé terreiro. What's the safest thing to wear?",
+      "options": [
+        "Black, as a mark of respect",
+        "Whatever you'd wear to a beach bar",
+        "White, with shoulders and knees covered",
+        "Bright colours, to show enthusiasm"
+      ],
+      "answer": 2,
+      "explain": "White is the customary colour for visitors and members, and black is generally avoided. Ask your host about photography — it's often not allowed at all.",
+      "difficulty": 3,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "In a São Paulo meeting, everyone in the room agrees enthusiastically with your proposal. What should you check?",
+      "options": [
+        "Nothing — that's a clear green light",
+        "Whether the person who actually approves it is in the room",
+        "Whether they understood your English",
+        "Whether you should raise your price"
+      ],
+      "answer": 1,
+      "explain": "Hierarchy is strong and junior staff won't contradict a senior colleague in front of a guest, so visible agreement in the room isn't the same as a decision.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "A Brazilian official hints that a small payment could speed your paperwork along. What do you do?",
+      "options": [
+        "Pay it — it's the famous jeitinho and everyone does it",
+        "Offer half and negotiate from there",
+        "Refuse, and use the official process or a licensed despachante",
+        "Pay it and record it as an ordinary expense"
+      ],
+      "answer": 2,
+      "explain": "Paying an official to bypass a process is bribery under Brazilian law and under foreign anti-corruption law, with serious consequences for you and your employer.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "You want to pay a street food vendor in São Paulo. What's most likely to work?",
+      "options": [
+        "A foreign contactless credit card",
+        "US dollars in small notes",
+        "Pix, by scanning the QR code taped to their stall",
+        "Exact change in coins only"
+      ],
+      "answer": 2,
+      "explain": "Pix, the instant bank transfer system, is taken almost everywhere including market stalls and coconut sellers. Cash is now the backup, not the default.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You've used the bathroom in a Brazilian restaurant. What do you do with the paper?",
+      "options": [
+        "Flush it — the bin is for other waste",
+        "Put it in the bin beside the toilet",
+        "Take it out with you",
+        "Flush it and run the tap afterwards"
+      ],
+      "answer": 1,
+      "explain": "Most Brazilian plumbing uses narrow pipes that block easily, so the lidded bin beside the toilet is there for exactly this and is emptied frequently.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "You want to signal 'all good' to a Brazilian shopkeeper. Which gesture?",
+      "options": [
+        "Thumbs up",
+        "The OK sign, thumb and forefinger in a circle",
+        "A raised open palm",
+        "A wink"
+      ],
+      "answer": 0,
+      "explain": "The OK ring is an obscene insult in Brazil, roughly equivalent to the middle finger. The thumbs up is the national all-purpose yes and gets used constantly.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "You come across candles, flowers and food left at a crossroads in Salvador. What's the right response?",
+      "options": [
+        "Move them aside so they don't cause an accident",
+        "Photograph them up close; it's public street art",
+        "Walk around them and leave them alone — it's a religious offering",
+        "Take one as a souvenir; they're left for anyone"
+      ],
+      "answer": 2,
+      "explain": "These are despachos, offerings in Candomblé or Umbanda. Stepping over one, moving it or photographing it close up is treated as a genuine desecration.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Oi",
+      "roman": "oy",
+      "english": "Hi",
+      "context": "The default informal hello; 'olá' is slightly more formal"
+    },
+    {
+      "native": "Tudo bem?",
+      "roman": "TOO-doo beng",
+      "english": "All good? / How are you?",
+      "context": "Question and answer both — reply 'tudo bem' straight back"
+    },
+    {
+      "native": "Por favor",
+      "roman": "por fa-VOR",
+      "english": "Please",
+      "context": "Attach it to every request; it softens anything"
+    },
+    {
+      "native": "Obrigado / Obrigada",
+      "roman": "oh-bree-GAH-doo / oh-bree-GAH-da",
+      "english": "Thank you",
+      "context": "Men say obrigado, women say obrigada — it matches you, not them"
+    },
+    {
+      "native": "Com licença",
+      "roman": "kong lee-SEN-sa",
+      "english": "Excuse me",
+      "context": "Squeezing past someone, or entering a room, lift or shop"
+    },
+    {
+      "native": "Desculpa",
+      "roman": "des-KOOL-pa",
+      "english": "Sorry",
+      "context": "Apologising for a bump, a mistake or arriving late"
+    },
+    {
+      "native": "Tchau",
+      "roman": "chow",
+      "english": "Bye",
+      "context": "Casual goodbye; 'até logo' means see you shortly"
+    },
+    {
+      "native": "A conta, por favor",
+      "roman": "ah KON-ta por fa-VOR",
+      "english": "The bill, please",
+      "context": "The 10% service charge already on it is the tip"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Say obrigado if you're male, obrigada if you're female",
+    "Two cheek kisses in Rio, one in São Paulo — watch and copy",
+    "Hold pizza and burgers in a napkin, never with bare hands",
+    "Arrive 30 to 60 minutes after the stated time for a party",
+    "Paper goes in the bin beside the toilet, not down it",
+    "The 10% service charge on the bill is the tip",
+    "Never make the OK hand sign — it's obscene here",
+    "Keep your phone out of sight while walking city streets"
+  ],
+  "taboos": [
+    {
+      "title": "Driving after a single drink",
+      "why": "The Lei Seca sets an effectively zero alcohol limit, with roadblocks in every city. A positive test means the car impounded, a heavy fine and a suspended licence — and refusing the test carries the same penalty."
+    },
+    {
+      "title": "Buying drugs, however relaxed it looks",
+      "why": "Since 2024 the Supreme Court has treated possession of up to 40 grams of cannabis for personal use as a non-criminal matter, but it is not legal and buying is not covered. Trafficking charges are severe and pre-trial detention is long."
+    },
+    {
+      "title": "Praising Argentina's football team",
+      "why": "It's the oldest and sharpest rivalry in South America. Ranking Messi above Pelé and Ronaldo in a Brazilian bar is a decision rather than an observation, and everyone will treat it as one."
+    },
+    {
+      "title": "Asking what someone earns",
+      "why": "Class is a live and sensitive dimension of Brazilian life. Money questions that pass unremarked in Australia or the US land here as probing at someone's exact place in a very unequal country."
+    },
+    {
+      "title": "Whistling or clicking at a waiter",
+      "why": "Staff are summoned with eye contact, a raised hand or a quiet 'por favor'. Whistling, clapping or clicking is read as treating someone as a servant, which lands very badly indeed."
+    },
+    {
+      "title": "Flushing toilet paper",
+      "why": "Most Brazilian plumbing uses narrow pipes that block quickly. The lidded bin beside every toilet is there for the paper, in homes and restaurants alike, and it is emptied often."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "The OK sign — thumb and forefinger in a circle",
+      "meaning": "An obscene insult, roughly equivalent to the middle finger; never use it for 'good' or to order one of something",
+      "warning": true
+    },
+    {
+      "gesture": "Thumbs up",
+      "meaning": "The all-purpose yes, thanks, good and understood — used constantly, including through car windows",
+      "warning": false
+    },
+    {
+      "gesture": "Pinching your own earlobe",
+      "meaning": "'That was delicious' — a direct compliment to the cook or the restaurant",
+      "warning": false
+    },
+    {
+      "gesture": "The figa — a fist with the thumb between index and middle finger",
+      "meaning": "A good-luck charm sold as a wooden pendant everywhere; harmless and positive here, though obscene in some other countries",
+      "warning": false
+    },
+    {
+      "gesture": "Snapping a loose hand so the middle finger cracks against the index",
+      "meaning": "'A lot', 'really fast', 'wow' — the standard Brazilian emphasis gesture",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "São Paulo has the largest Japanese-descended population outside Japan, and its Liberdade district has been feeding the city since the 1910s.",
+    "Brazil is the only country to have played in every single football World Cup, and the only one to have won five.",
+    "Pix, the instant payment system launched in 2020, went from nothing to near-universal — street vendors and coconut sellers take it by QR code.",
+    "Brazilians shower more than almost anyone on earth: twice a day is unremarkable and three times in a Rio summer is entirely normal.",
+    "Carnival isn't one festival but several — Rio's stadium samba parades, Salvador's street trucks and Olinda's giant papier-mâché puppets are completely different parties happening at once.",
+    "The Amazon basin carries around a fifth of all the river water flowing on the planet, and no bridge crosses the main stem of the river anywhere in Brazil."
+  ],
+  "tipping": {
+    "summary": "A 10% service charge is added to most bills — that is the tip, and simply paying it is correct",
+    "restaurant": "10% is already on the bill; nothing extra is expected",
+    "taxi": "Round up to the nearest real; no percentage expected",
+    "hotel": "A few reais per bag for porters; housekeeping optional",
+    "cafeBar": "Coins for a coffee; 10% is added at bars that run tabs"
+  },
+  "bestPhrase": "Tudo bem? (All good? — greeting, question and answer in two words)"
+}

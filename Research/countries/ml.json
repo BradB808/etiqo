@@ -1,0 +1,464 @@
+{
+  "id": "ml",
+  "tagline": "Greet, swap surnames, get insulted — that's friendship",
+  "overview": "Mali runs on greetings that go on far longer than you expect and on sinankunya, the joking cousinship that lets a Traore and a Coulibaly insult each other's bean-eating within seconds of meeting. It is an overwhelmingly Muslim country where age, hospitality and three glasses of green tea structure the day. It is also, right now, a country in armed conflict: most governments advise against travel to almost all of it, and that is the first fact any visitor needs.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 1,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 5,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "I ni ce",
+    "roman": "I ni ce",
+    "english": "Hello",
+    "note": "Say it 'ee nee chay'; a man answers 'Nba' and a woman 'Nse', and you shake hands lightly while the questions about family roll on."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "French is official but Bambara is what the country actually speaks, and the greeting is a set piece: a run of questions about your family, your night and your work, all answered with the same phrase whether or not anything is wrong.",
+      "rules": [
+        {
+          "title": "The greeting is a script — learn it",
+          "body": "'I ni ce' gets 'Nba' from a man and 'Nse' from a woman. Then come the questions: 'Somogow be di?' — how is the family — answered 'Tooro si te', no evil. Everybody is fine, always, even when they are not; the answer is a ritual rather than a health report. Run the whole thing before you say what you came for.",
+          "severity": "essential",
+          "do": "Answer every 'how is' question with 'Tooro si te' and ask three back",
+          "dont": "Don't ask your actual question until the greeting has run its course"
+        },
+        {
+          "title": "Swap surnames and take the abuse",
+          "body": "Early on somebody will ask your jamu, your family name. Give one, ask theirs, and you have opened the sinankunya, the joking cousinship: Coulibaly are accused of eating too many beans, Traore and Diarra insult each other on sight. The abuse is affection, it defuses real conflict, and the correct answer is to give it straight back.",
+          "severity": "important",
+          "do": "Offer a Malian surname when asked and return the teasing with a straight face",
+          "dont": "Don't take a bean joke as an insult or apologise your way out of it"
+        },
+        {
+          "title": "Greet the eldest first, and greet everyone",
+          "body": "Work from the oldest person in the courtyard down to the youngest and do not skip anybody, because greeting only the person you came to see is genuinely rude. Older men and women are addressed as 'N'fa' — my father — and 'N'ba' — my mother — as a mark of respect, whether or not you know them.",
+          "severity": "important",
+          "do": "Shake every hand in the courtyard, starting with the oldest person there",
+          "dont": "Don't greet only your contact and ignore everyone sitting around them"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Meals come in one big bowl set down on a mat and eaten with the right hand: rice with tigadegena, the groundnut sauce, or to, the millet porridge, or riz au gras. The green tea afterwards is an event in its own right.",
+      "rules": [
+        {
+          "title": "Eat from the wedge in front of you",
+          "body": "Everyone sits around one communal bowl and eats only from the section directly in front of them; reaching across, or digging into the middle for the best bits, is bad manners. The host will push meat and fish toward the guests as the meal goes on. Sit with your feet tucked away rather than pointing at the food.",
+          "severity": "important",
+          "do": "Stay in your own wedge of the bowl and take the meat that is pushed to you",
+          "dont": "Don't reach across the bowl or pick the meat out for yourself"
+        },
+        {
+          "title": "Right hand only — this one is absolute",
+          "body": "You eat, give, receive and pay with your right hand. The left is reserved for the toilet, and using it to hand over money or take a plate is genuinely offensive rather than a technicality. Wash your right hand at the kettle that comes round before the meal, and left-handers get no exemption.",
+          "severity": "essential",
+          "do": "Wash your right hand when the kettle comes round and use it for everything",
+          "dont": "Don't hand over money, food or a gift with your left hand"
+        },
+        {
+          "title": "Stay for all three glasses of tea",
+          "body": "Attaya is gunpowder green tea brewed three times over coals and poured from a height into small glasses to build a head of foam. The first glass is bitter, the second milder, the third sweet — Malians say strong as death, mild as life, sweet as love. Leaving after one rejects the whole occasion.",
+          "severity": "important",
+          "do": "Sit through all three glasses; it takes an hour and that is rather the point",
+          "dont": "Don't drink the first glass and stand up to go"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Malian hospitality is unconditional — a stranger who arrives at midday will be fed, however little there is. The obligation runs both ways, so turn up with something and do not take more than the household can bear.",
+      "rules": [
+        {
+          "title": "Bring kola nuts, tea or sugar",
+          "body": "Kola nuts are the classic offering to an elder or a village chief, and green tea, sugar and cooking oil are always welcome in a household. In Bamako, pastries or fruit do the job. Present the gift with both hands and expect it to be set aside rather than opened in front of you.",
+          "severity": "important",
+          "do": "Buy kola nuts, tea and sugar at the market before visiting a family or a chief",
+          "dont": "Don't bring alcohol to a Malian home unless you know for certain they drink"
+        },
+        {
+          "title": "Griots expect to be paid",
+          "body": "Jeliw — griots — are hereditary praise-singers and oral historians, and if one sings your name or your host's at a wedding or a naming ceremony, a cash gift is the expected response, not a tip for a nice performance. Ask your host in advance what is appropriate; being caught empty-handed embarrasses them as much as you.",
+          "severity": "good-to-know",
+          "do": "Ask your host what to give a griot, and keep small notes ready for it",
+          "dont": "Don't applaud a griot's praise song and then give nothing"
+        },
+        {
+          "title": "Say yes to the food, at least a little",
+          "body": "Refusing a meal outright implies you think the household is unclean or beneath you. Take a few mouthfuls even if you have eaten, and if you truly cannot, say you have just eaten and accept the tea instead. The family often eats after the guests, so do not clear the bowl either.",
+          "severity": "important",
+          "do": "Eat a little of whatever appears and praise it out loud",
+          "dont": "Don't refuse a meal at the door or empty the communal bowl"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Malians are warm, funny and physically close in conversation, but real disagreement is handled indirectly — through an intermediary, or through the joking relationship, rather than head on.",
+      "rules": [
+        {
+          "title": "Anger in public loses you everything",
+          "body": "Shouting at an official, a driver or a market trader reads as a loss of self-control, which in Mali is a loss of standing. The person who stays calm and cheerful is the one people help. When something goes wrong, find someone senior, explain it quietly, and let them fix it in their own time.",
+          "severity": "essential",
+          "do": "Keep your voice level and your face pleasant, however long it takes",
+          "dont": "Don't lose your temper in public — you will never recover the room"
+        },
+        {
+          "title": "Men holding hands means friendship",
+          "body": "Malian men walk down the street holding hands or with an arm across a shoulder, and it carries no romantic meaning at all — it is ordinary friendship. If a friend takes your hand, take it. Between men and women, though, public affection is not done, and couples keep their distance in the street.",
+          "severity": "good-to-know",
+          "do": "Take a friend's hand if it is offered; it is a mark of trust",
+          "dont": "Don't kiss or embrace a partner in public, even in Bamako"
+        },
+        {
+          "title": "Requests come with obligations",
+          "body": "You will be asked for money, a visa, a phone or a job, often within minutes of meeting and usually without embarrassment, because a person with means is expected to share. A cheerful, direct 'not this time' is fine and rarely causes offence. Vague promises to help later cause a great deal.",
+          "severity": "important",
+          "do": "Say no clearly and warmly, then carry on the conversation as normal",
+          "dont": "Don't make a promise you won't keep just to escape an awkward moment"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Mali is Muslim and very hot, and the answer to both is loose, covered clothing — which is precisely what the flowing embroidered boubou has been doing for centuries.",
+      "rules": [
+        {
+          "title": "Long trousers for men, covered legs for women",
+          "body": "Adult men in Mali do not wear shorts outside sport, and turning up to a meeting, a mosque or a family compound in them reads as childish. Women should cover shoulders and knees, with a long skirt or loose trousers and a scarf that can go over the head. Tight is more of a problem here than short.",
+          "severity": "important",
+          "do": "Wear long, loose trousers or a long skirt, and carry a scarf for your head",
+          "dont": "Don't wear shorts, vests or tight clothing outside a hotel pool"
+        },
+        {
+          "title": "Get a boubou made",
+          "body": "Tailors are everywhere and cheap, and a locally made boubou or a bazin shirt in indigo or bogolan mudcloth is received with genuine pleasure — Malians take enormous care over dress and notice when a foreigner does too. For a wedding or a naming ceremony, it is the right thing to be wearing.",
+          "severity": "good-to-know",
+          "do": "Buy cloth at the market and have a tailor make something up in a day or two",
+          "dont": "Don't turn up to a Malian wedding in your travelling clothes"
+        },
+        {
+          "title": "Cover up on Fridays and near mosques",
+          "body": "Friday midday prayer empties the offices and fills the streets with men in white boubous. Non-Muslims generally cannot enter mosques in Mali, and the Great Mosque of Djenne has been closed to non-Muslims since 1996. Dress conservatively around them and admire the architecture from outside.",
+          "severity": "important",
+          "do": "Dress up and step aside around Friday prayers; look at mosques from outside",
+          "dont": "Don't wander into a mosque as a non-Muslim without an explicit invitation"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Business is personal, hierarchical and conducted in French. Nothing is agreed at a first meeting, and the person you actually need is usually a generation older than the person you are talking to.",
+      "rules": [
+        {
+          "title": "French, in person, on paper",
+          "body": "Meetings, contracts and every piece of administration happen in French; English is rare outside international organisations. Bring a French speaker, put agreements in writing, and get them stamped — the cachet, the rubber stamp, carries more weight in Malian bureaucracy than a signature does.",
+          "severity": "important",
+          "do": "Work in French and get every document stamped, not merely signed",
+          "dont": "Don't rely on English or on a purely verbal agreement"
+        },
+        {
+          "title": "Time is elastic; you should not be",
+          "body": "Meetings begin when the senior person arrives, and an appointment can slide by an hour or a day without anyone thinking it rude. Turn up on time yourself, bring something to do, and never let impatience show. Ramadan slows everything further, and so does the April heat.",
+          "severity": "important",
+          "do": "Arrive punctually, expect to wait, and confirm the meeting again that morning",
+          "dont": "Don't schedule tight back-to-back meetings or complain about the wait"
+        },
+        {
+          "title": "Decisions live at the top",
+          "body": "Hierarchy is steep. The person across the table may be entirely unable to decide anything, and pressing them produces agreement that later evaporates. Find out who the decision-maker is, get introduced properly by someone they respect, and accept that it will take several visits.",
+          "severity": "important",
+          "do": "Get an introduction to the real decision-maker from someone they trust",
+          "dont": "Don't mistake a junior's enthusiasm for an actual decision"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Bamako moves by green sotrama minibus and yellow taxi, in cash, through traffic and dust. Away from the capital, the security situation dictates where you can go far more than any timetable does.",
+      "rules": [
+        {
+          "title": "Check the security situation first",
+          "body": "Most Western governments advise against all travel to the great majority of Mali — including Timbuktu, Mopti, Djenne and the Dogon country — because of armed conflict, kidnapping of foreigners and banditry, and several advise against all travel to the whole country. States of emergency and curfews apply in places. Read your government's current advice and your insurer's exclusions before you book anything.",
+          "severity": "essential",
+          "do": "Read your government's travel advice and check your insurance still covers you",
+          "dont": "Don't travel overland outside Bamako without current local security advice"
+        },
+        {
+          "title": "Never photograph anything official",
+          "body": "Photographing soldiers, police, checkpoints, government buildings, bridges, the airport or the presidential palace will get you detained and your phone searched. Even in Bamako's markets, ask before photographing people; many older Muslim women will refuse, and a refusal is final.",
+          "severity": "essential",
+          "do": "Put the camera away near any uniform, and ask individuals before you shoot",
+          "dont": "Don't photograph checkpoints, soldiers, bridges or government buildings"
+        },
+        {
+          "title": "Bargain, but keep it good-humoured",
+          "body": "Market prices are opening positions and the negotiation is meant to be enjoyable: greet, chat, laugh, name a figure around half and meet nearer the middle. Walking away is a legitimate move and so is coming back. Taxis are negotiated before you get in; sotrama minibuses have a fixed low fare.",
+          "severity": "good-to-know",
+          "do": "Greet and joke first, then bargain; agree taxi fares before you get in",
+          "dont": "Don't bargain aggressively over small sums or storm off in irritation"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Mali is around 95% Muslim, historically Sufi and relaxed with it, and Islam sits over older practice — masks, sacred sites and hereditary roles that still shape social life. Politics and security, by contrast, are minefields.",
+      "rules": [
+        {
+          "title": "Ramadan changes everything for a month",
+          "body": "Most adults fast from dawn to sunset, tempers shorten by mid-afternoon and business hours collapse. Eating, drinking or smoking in front of people who are fasting is rude even though it is not illegal, so do it out of sight. If you are invited to break the fast at sunset, go — iftar is Mali at its warmest.",
+          "severity": "important",
+          "do": "Eat and drink discreetly during daylight, and accept any iftar invitation",
+          "dont": "Don't eat in the street or offer food to someone who is fasting"
+        },
+        {
+          "title": "Same-sex acts are now a crime",
+          "body": "Mali criminalised same-sex sexual activity for the first time in its history in a penal code adopted by the transitional legislature in late 2024, with penalties of around seven years' imprisonment, and the law also targets advocacy. There is no public LGBTQ+ life and social hostility is severe.",
+          "severity": "essential",
+          "do": "Understand the legal risk before travelling and keep private life private",
+          "dont": "Don't assume the old absence of a law still protects anyone here"
+        },
+        {
+          "title": "Politics is not small talk",
+          "body": "Mali has been under military rule since the coups of 2020 and 2021, has expelled UN and French forces, and left ECOWAS alongside Burkina Faso and Niger. Criticising the government, the army or its foreign partners in public puts your Malian friends at real risk, not only you. Ask questions; do not offer verdicts.",
+          "severity": "essential",
+          "do": "Listen to what Malians say about politics and leave your own views at home",
+          "dont": "Don't criticise the army or the government in a bar, a taxi or online"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You arrive at a family courtyard in Bamako to see one person. Eight adults are sitting outside. What do you do?",
+      "options": [
+        "Greet your contact and get straight to business",
+        "Wave at the group and shake your contact's hand",
+        "Shake every hand, starting with the oldest person",
+        "Wait to be introduced by your contact"
+      ],
+      "answer": 2,
+      "explain": "Skipping anyone in the courtyard is genuinely rude, and the order runs oldest to youngest. Two minutes of greeting buys you everything.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You give a new acquaintance your surname and he immediately says your family eats too many beans. What is this?",
+      "options": [
+        "A test of whether you will stand up for yourself",
+        "A genuine insult; walk away",
+        "Bamako street slang you should ignore",
+        "The sinankunya joking cousinship — insult him straight back"
+      ],
+      "answer": 3,
+      "explain": "Joking cousinship pairs certain family names and obliges them to mock each other. Returning fire is the correct and expected response.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "A big communal bowl of rice and groundnut sauce arrives on a mat. Where do you eat from?",
+      "options": [
+        "Wherever the best meat happens to be",
+        "The wedge of the bowl directly in front of you",
+        "The centre, which is shared by everyone",
+        "You wait for the host to serve you a portion"
+      ],
+      "answer": 1,
+      "explain": "You stay in your own segment; reaching across or mining the middle for meat is poor manners. The host pushes meat toward the guests.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "Your host starts brewing attaya over the coals after the meal. How long are you staying?",
+      "options": [
+        "For all three glasses — roughly an hour",
+        "One glass; the rest is for the family",
+        "Until the second glass, then it is polite to leave",
+        "Just long enough to accept and then decline"
+      ],
+      "answer": 0,
+      "explain": "The three brews from the same leaves — bitter, milder, sweet — are the occasion itself. Leaving after one cuts the whole thing short.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You are a man heading to a ministry meeting in Bamako in 40-degree heat. What do you wear?",
+      "options": [
+        "Smart shorts and a polo — everyone understands the heat",
+        "A short-sleeved shirt with knee-length shorts",
+        "Long, loose trousers and a shirt, or a locally made boubou",
+        "Whatever is coolest; formality is a European concern"
+      ],
+      "answer": 2,
+      "explain": "Adult men do not wear shorts in Mali outside sport. Loose long trousers or a boubou are both cooler and correct.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You are visiting a village chief with your host. What do you take?",
+      "options": [
+        "A bottle of French wine and some chocolates",
+        "Kola nuts, green tea and sugar",
+        "Cash in an envelope, handed over privately",
+        "Nothing — your host is covering it"
+      ],
+      "answer": 1,
+      "explain": "Kola nuts are the classic offering to an elder, and tea and sugar are always welcome. Alcohol would be a serious misstep in a Muslim household.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Your Malian counterpart agrees enthusiastically at the first meeting, then nothing happens. What went wrong?",
+      "options": [
+        "He changed his mind after you left",
+        "The price was too high to say so out loud",
+        "You should have followed up faster by email",
+        "He was not the decision-maker, and saying so would have been awkward"
+      ],
+      "answer": 3,
+      "explain": "Hierarchy is steep and refusing outright is rude, so you get agreement from people with no authority. Get introduced to whoever actually decides.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "You want a photo of the bridge over the Niger in Bamako. What do you do?",
+      "options": [
+        "Put the camera away — bridges count as strategic sites",
+        "Take it quickly from a moving taxi",
+        "Ask a police officer for permission first",
+        "Shoot it from the far bank, at a distance"
+      ],
+      "answer": 0,
+      "explain": "Bridges, checkpoints, soldiers, airports and government buildings are all off-limits, and phones get searched at checkpoints.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "It is the middle of Ramadan and you are thirsty on a Bamako street at two in the afternoon. What do you do?",
+      "options": [
+        "Drink discreetly; the fast does not apply to visitors",
+        "Offer your bottle around first, then drink",
+        "Wait until you are indoors and out of sight",
+        "Buy a drink from a street vendor; some are still open"
+      ],
+      "answer": 2,
+      "explain": "Public eating and drinking is not illegal for non-Muslims in Mali, but doing it in front of people who are fasting is a needless slight.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "You are planning a trip to see Djenne and the Dogon country. What is the current reality?",
+      "options": [
+        "Fine with a good local guide and an early start",
+        "Most governments advise against all travel there because of armed conflict",
+        "Open, but you need a permit from the ministry in Bamako",
+        "Accessible in the dry season only"
+      ],
+      "answer": 1,
+      "explain": "Central and northern Mali have been in armed conflict for years, with kidnapping of foreigners a live risk. Check your government's advice and your insurance first.",
+      "difficulty": 3,
+      "category": "publicLife"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "I ni ce",
+      "roman": "I ni ce",
+      "english": "Hello",
+      "context": "Say 'ee nee chay'; a man replies Nba, a woman replies Nse"
+    },
+    {
+      "native": "I ni ce kosɛbɛ",
+      "roman": "I ni ce kosebe",
+      "english": "Thank you very much",
+      "context": "The same words do hello and thanks; kosebe means a lot"
+    },
+    {
+      "native": "S'il vous plaît",
+      "roman": "S'il vous plait",
+      "english": "Please",
+      "context": "French carries the politeness formulas in Bamako"
+    },
+    {
+      "native": "Hakɛ to",
+      "roman": "Hake to",
+      "english": "Excuse me / sorry",
+      "context": "For squeezing past someone or apologising for a mistake"
+    },
+    {
+      "native": "K'an bɛn",
+      "roman": "K'an ben",
+      "english": "Goodbye, until we meet",
+      "context": "The everyday sign-off; add sini to make it see you tomorrow"
+    },
+    {
+      "native": "Tɔɔrɔ si tɛ",
+      "roman": "Tooro si te",
+      "english": "I'm fine (no evil)",
+      "context": "The answer to every question in the greeting sequence"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Check your government's travel advice — most of Mali is advised against",
+    "Right hand for everything: eating, paying, greeting and giving",
+    "Greet everyone present, oldest first, before you say what you want",
+    "Give a surname when asked — it opens the joking cousinship",
+    "Carry small CFA notes; cards work in a handful of Bamako hotels only",
+    "Never photograph soldiers, checkpoints, bridges or government buildings"
+  ],
+  "taboos": [
+    {
+      "title": "Using the left hand",
+      "why": "It is the toilet hand. Handing over money, food or a greeting with it is one of the very few things a Malian will visibly react to."
+    },
+    {
+      "title": "Pointing your soles at someone",
+      "why": "Feet are unclean. Crossing your legs so a sole faces a person, or worse the communal bowl, is a real slight. Sit with your feet tucked under you."
+    },
+    {
+      "title": "Photographing a checkpoint or a soldier",
+      "why": "Security forces will detain you and search your phone. Under military rule this is not a conversation that goes your way."
+    },
+    {
+      "title": "Debating Islam or someone's fasting",
+      "why": "Faith is assumed rather than argued about. Questioning why someone fasts or prays, however curiously, reads as an attack rather than an interest."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Beckoning palm up with a curled finger",
+      "meaning": "How you would call an animal. Beckon palm down with the fingers scooping, or with the whole hand.",
+      "warning": true
+    },
+    {
+      "gesture": "Handing anything over with the left hand",
+      "meaning": "An insult, including with money and change. Use the right hand, or support your right wrist with your left.",
+      "warning": true
+    },
+    {
+      "gesture": "Hand to the heart after a handshake",
+      "meaning": "A warm, sincere sign-off, and the respectful alternative when a woman does not shake hands with men.",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "The Great Mosque of Djenne is the largest mud-brick building on earth, and the whole town replasters it by hand in a single-day festival each year.",
+    "Ask a Malian their surname and you may be insulted on the spot: sinankunya pairs certain families and obliges them to mock each other, and it has been used to defuse real conflict.",
+    "When jihadists took Timbuktu in 2012, librarians smuggled hundreds of thousands of medieval manuscripts out to Bamako in rice sacks and on motorbikes.",
+    "The Niger river towns produced Ali Farka Toure, Salif Keita and Tinariwen, and musicologists routinely trace the roots of the blues back to this stretch of the Sahel."
+  ],
+  "tipping": {
+    "summary": "Not a Malian custom, but expected in hotels and tourism — small CFA notes, right hand",
+    "restaurant": "5-10% at restaurants that serve foreigners",
+    "taxi": "Not expected — agree the fare before you set off",
+    "hotel": "500-1,000 CFA a bag; more for a guide or a driver",
+    "cafeBar": "Round up; nobody expects a percentage"
+  },
+  "bestPhrase": "I ni ce (hello, and also thank you — say 'ee nee chay' and you are already ahead)"
+}

@@ -1,0 +1,688 @@
+{
+  "id": "jp",
+  "tagline": "Harmony first — read the room before you speak",
+  "overview": "Japan runs on wa, social harmony, and on the assumption that everyone in a space is quietly reading it and adjusting. Rules are absorbed rather than enforced: you queue, you keep your voice down, you avoid inconveniencing strangers, and you apologise early and often. Visitors are forgiven almost everything, but visible effort is noticed instantly and rewarded with real warmth.",
+  "cultureProfile": {
+    "formality": 5,
+    "punctuality": 5,
+    "directness": 2,
+    "personalSpace": 4,
+    "hierarchy": 4,
+    "expressiveness": 2
+  },
+  "greeting": {
+    "native": "こんにちは",
+    "roman": "Konnichiwa",
+    "english": "Hello",
+    "note": "Bow from the waist with your hands at your sides — roughly 15 degrees for a casual hello, 30 for a client — and let your eyes follow your head down rather than holding a stare."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Greeting in Japan is a physical grammar with a vocabulary of angles. Nobody expects you to get the depth exactly right, but they will notice whether you tried.",
+      "rules": [
+        {
+          "title": "Bow first, shake second",
+          "body": "The default greeting is a bow, not a handshake, and the deeper and slower the bow, the more respect it carries. Keep your back straight, hands flat against your thighs (men) or clasped in front (women), and bow to roughly the same depth as the other person. If they extend a hand, shake it, but keep the grip light and add a small bow at the same time.",
+          "severity": "important",
+          "do": "Mirror the depth of their bow and lower your eyes as you go down",
+          "dont": "Bow with a hand in your pocket or while still walking towards them"
+        },
+        {
+          "title": "Surname plus -san, always",
+          "body": "Japanese order is family name first, so Tanaka Hiroshi is Tanaka-san, not Hiroshi-san. Use -san for everyone until invited otherwise; -sensei for teachers, doctors and lawmakers, -sama for customers in shops. Never attach -san to your own name — it is like calling yourself Mister.",
+          "severity": "important",
+          "do": "Default to surname + san for colleagues, hosts, shopkeepers and strangers",
+          "dont": "Jump to first names because you got on well over one dinner"
+        },
+        {
+          "title": "Your greeting changes with the clock",
+          "body": "Ohayou gozaimasu covers the morning, konnichiwa the middle of the day, konbanwa from dusk. In workplaces ohayou gozaimasu is used whenever your shift starts, even at 10pm, so you will hear it in kitchens and TV studios at odd hours. Konnichiwa on the phone or as a shop greeting sounds slightly off — staff say irasshaimase to you, and you do not need to answer it.",
+          "severity": "good-to-know",
+          "do": "Switch to konbanwa once the light goes and to ohayou gozaimasu at any shift start",
+          "dont": "Answer a shop's irasshaimase — it is a welcome, not a question"
+        },
+        {
+          "title": "Keep your hands to yourself",
+          "body": "Hugs, cheek kisses, backslaps and arm-grabbing are not part of the greeting repertoire and will land as startling rather than friendly. This holds even with people you have known for years. The bow does all the work that touch does elsewhere.",
+          "severity": "important",
+          "do": "Leave an arm's length of space and let the bow carry the warmth",
+          "dont": "Hug a Japanese friend goodbye at the station because it feels natural to you"
+        },
+        {
+          "title": "Close every introduction the same way",
+          "body": "After names are exchanged, say yoroshiku onegaishimasu — roughly 'please treat me favourably' or 'I look forward to working with you'. It is the phrase that formally opens a relationship, and it is used at first meetings, at the start of projects and at the top of emails. Skipping it leaves the introduction feeling unfinished.",
+          "severity": "good-to-know",
+          "do": "End every first meeting with yoroshiku onegaishimasu and a small bow",
+          "dont": "Finish an introduction with only 'nice to meet you' in English"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Japanese table manners are mostly about the chopsticks, the drink and the noise. Two of the three biggest mistakes involve funerals, which is why the room goes quiet when a visitor makes them.",
+      "rules": [
+        {
+          "title": "Chopstick moves that stop a room",
+          "body": "Never stand chopsticks upright in a bowl of rice — that is how rice is offered to the dead at a funeral altar. Never pass food chopstick-to-chopstick either, because that mirrors the passing of bones after a cremation; put the food on a plate and let the other person lift it. Also avoid spearing food, waving chopsticks while talking or using them to drag a dish towards you.",
+          "severity": "essential",
+          "do": "Rest chopsticks on the hashioki or across the edge of your tray between bites",
+          "dont": "Plant chopsticks upright in rice or hand food across from tips to tips"
+        },
+        {
+          "title": "Bookend the meal with two phrases",
+          "body": "Say itadakimasu with a small bow of the head before the first bite — it thanks everyone and everything that got the food to the table, not just the cook. At the end, say gochisousama deshita to your host or the chef on the way out. In a small restaurant, calling it towards the counter as you leave is genuinely appreciated.",
+          "severity": "important",
+          "do": "Say itadakimasu before eating and gochisousama deshita as you leave",
+          "dont": "Start eating the moment food arrives while others are still being served"
+        },
+        {
+          "title": "Slurp yes, sniff no",
+          "body": "Slurping ramen, soba and udon is normal and even functional — it cools the noodles and aerates the broth. Lifting a rice or miso bowl to your mouth is correct, not greedy. What is genuinely offensive at the table is blowing your nose, so step away to do it, and never at a sushi counter.",
+          "severity": "good-to-know",
+          "do": "Slurp your noodles and lift the small bowls to your mouth",
+          "dont": "Blow your nose at the table, even quietly into a napkin"
+        },
+        {
+          "title": "Never pour your own drink",
+          "body": "At any table with alcohol, you fill other people's glasses and they fill yours, checking on each other as the meal goes. Hold the bottle with two hands when pouring for someone senior, and lift your glass slightly with both hands when receiving. Wait for kanpai before the first sip, and if you do not want more, leave your glass full rather than empty.",
+          "severity": "important",
+          "do": "Watch your neighbours' glasses and top them up before they ask",
+          "dont": "Refill your own beer while everyone else's glass sits empty"
+        },
+        {
+          "title": "Pay at the register, cash on the tray",
+          "body": "In most restaurants you take the slip from your table to the register by the door rather than paying at your seat. There will be a small tray by the till: put your cash or card on it instead of into the cashier's hand, and your change comes back the same way. Splitting a bill item by item is unusual — warikan, an even split, is the norm.",
+          "severity": "good-to-know",
+          "do": "Carry your bill slip to the front register and place money on the tray",
+          "dont": "Wave a card at your table or press cash into the cashier's palm"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Homes are private and rarely opened to outsiders, so an invitation is a real event. Almost everything you need to know is decided in the first two metres inside the door.",
+      "rules": [
+        {
+          "title": "The genkan step is the shoe line",
+          "body": "Just inside the door is the genkan, a sunken entrance area, and the step up to the wooden floor is the boundary between outside and inside. Take your shoes off in the genkan, step up onto the floor without letting your socked foot touch the lower level, then turn your shoes so the toes face the door. Guest slippers are for wooden and tiled floors only — take them off before stepping onto tatami, and swap into the dedicated toilet slippers in the bathroom, then swap back.",
+          "severity": "essential",
+          "do": "Turn your shoes to face the door after you step up into the house",
+          "dont": "Walk onto tatami in slippers or wander back out in the toilet slippers"
+        },
+        {
+          "title": "Bring omiyage, not just yourself",
+          "body": "Guests arrive with a gift, and the classic choice is a boxed regional food speciality from wherever you have travelled from — station and department store gift counters exist precisely for this. Present it with both hands after you have been shown in, not on the doorstep, and understate it with something like tsumaranai mono desu ga, 'this is a trifling thing'. Individually wrapped sweets are ideal because they can be shared out.",
+          "severity": "important",
+          "do": "Buy a wrapped, boxed regional sweet and hand it over with both hands",
+          "dont": "Bring something bulky, homemade or obviously bought at the corner shop"
+        },
+        {
+          "title": "Avoid fours, nines and white flowers",
+          "body": "Four is pronounced shi, a homophone for death, and nine is ku, which sounds like suffering, so gifts and sets never come in those numbers. White chrysanthemums and lilies belong at funerals, and potted plants are avoided for anyone unwell because the roots suggest illness taking root. Anything sharp implies severing a relationship.",
+          "severity": "important",
+          "do": "Give in sets of three or five and stick to sweets, tea, fruit or good sake",
+          "dont": "Hand over four of anything, white chrysanthemums, or a knife set"
+        },
+        {
+          "title": "Gifts get opened later",
+          "body": "Your gift will usually be accepted with thanks and set aside rather than unwrapped in front of you, which is politeness, not indifference. Expect a light refusal or two before it is taken — offer it a second time. If someone gives you something, follow the same script and open it once you are alone unless they insist.",
+          "severity": "good-to-know",
+          "do": "Offer the gift twice and let your host put it aside unopened",
+          "dont": "Push someone to open your present at the table so you can watch"
+        },
+        {
+          "title": "Wash before you get in the bath",
+          "body": "In a Japanese home, ryokan or onsen, the tub is for soaking, not cleaning, and the same hot water is shared by everyone in sequence. Sit on the stool at the shower, wash and rinse every trace of soap off, then get in. Never drain the tub, never put your small towel in the water, and tie long hair up.",
+          "severity": "essential",
+          "do": "Shower and rinse completely at the stool before stepping into the tub",
+          "dont": "Pull the plug after your bath or dip your towel in the water"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Meaning in Japan sits in the gaps: in what was almost said, in the pause before the answer, in the level of politeness chosen. Listening for the shape of a sentence matters more than its dictionary content.",
+      "rules": [
+        {
+          "title": "'Chotto' is how no arrives",
+          "body": "A flat refusal is avoided because it makes both sides lose face, so no comes dressed as hesitation. Sore wa chotto ('that's a little...'), a slow intake of breath through the teeth, kangaete okimasu ('I'll think it over') and muzukashii desu ne ('that would be difficult') all mean no. Push for a firmer answer and you will just get a more elaborate no.",
+          "severity": "important",
+          "do": "Treat hesitation, teeth-sucking and 'difficult' as a decline and move on",
+          "dont": "Ask 'so is that a yes or a no?' to force a decision in the room"
+        },
+        {
+          "title": "Nodding is not agreeing",
+          "body": "Japanese listeners produce a constant stream of aizuchi — hai, ee, sou desu ne, naruhodo, plus nods — that means 'I am with you', not 'I agree'. A whole pitch met with enthusiastic hai can still end in nothing. Do the same when you listen: total silence from you reads as disengagement or displeasure.",
+          "severity": "important",
+          "do": "Give small nods and 'hai' while listening so they know you're following",
+          "dont": "Read a stream of hai as approval and start planning the contract"
+        },
+        {
+          "title": "Let the silence sit",
+          "body": "A pause after a question is thinking time, and filling it is treated as pressure. Japanese meetings and conversations tolerate several seconds of quiet without anyone finding it awkward. Count to five before you jump in with a rephrase or a concession.",
+          "severity": "good-to-know",
+          "do": "Wait through the pause and let them finish forming the answer",
+          "dont": "Fill every silence with a new offer or a rephrased question"
+        },
+        {
+          "title": "Volume is a public courtesy",
+          "body": "Trains, buses, lifts, waiting rooms and most restaurants run at a much lower volume than you are used to. Phone calls on public transport are effectively banned by convention, and phones stay on manner mode with the sound off. A group of foreigners laughing at normal volume in a carriage is the single most common quiet complaint about visitors.",
+          "severity": "important",
+          "do": "Set your phone to manner mode and drop your voice on any train",
+          "dont": "Take a call, play video without headphones or shout across a carriage"
+        },
+        {
+          "title": "Apologise before you explain",
+          "body": "Sumimasen and moushiwake gozaimasen are used constantly, not as admissions of fault but as social lubricant for having taken up someone's time or space. Leading with an apology and then explaining defuses almost any situation, from a late arrival to a wrong order. Arguing your case first, however reasonable, makes the situation harder to resolve.",
+          "severity": "important",
+          "do": "Open with sumimasen, then explain what went wrong",
+          "dont": "Defend yourself first and apologise only if you're proven wrong"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Japanese dress leans neat, understated and season-appropriate, and grooming is read as consideration for other people. The one hard barrier for visitors is ink.",
+      "rules": [
+        {
+          "title": "Understated beats expressive",
+          "body": "Clean lines, muted colours and clothes that fit will always read better than a statement piece. Scruffy trainers, visible logos, gym clothes off the gym and anything crumpled will be noticed, especially in Tokyo. Nobody will comment, but service subtly improves when you look put together.",
+          "severity": "good-to-know",
+          "do": "Pack neutral, well-pressed clothes and one smart pair of shoes",
+          "dont": "Wear sportswear or beach clothes into restaurants, temples or offices"
+        },
+        {
+          "title": "Tattoos close doors at the onsen",
+          "body": "Tattoos still carry an association with organised crime, and many public onsen, sento, swimming pools, gyms and some beaches refuse entry to anyone with visible ink. Small tattoos can be covered with waterproof patches sold in convenience stores, and an increasing number of places are explicitly tattoo-friendly. The reliable workaround is a private bath, kashikiri or an in-room rotenburo.",
+          "severity": "essential",
+          "do": "Book a private bath or check the tattoo policy before you pay to enter",
+          "dont": "Assume nobody minds and strip off in a public bath with a sleeve tattoo"
+        },
+        {
+          "title": "Wear shoes you can kick off",
+          "body": "You will take your shoes off far more often than you expect: homes, ryokan, temple halls, some restaurants, changing rooms, even some clinics and schools. Laces and knee-high boots turn every threshold into a production. Wear socks without holes, because everyone will see them.",
+          "severity": "important",
+          "do": "Travel in slip-ons or loafers and pack spare, intact socks",
+          "dont": "Wear complicated boots on a day that includes a temple or a ryokan"
+        },
+        {
+          "title": "Cool Biz is real from June to September",
+          "body": "Japanese summers are brutally humid, and since 2005 the government's Cool Biz campaign has made no-jacket, no-tie office dress standard from roughly June to September. Short-sleeved dress shirts and open collars are normal in that window, even for client meetings. Outside it, dark suit, white shirt and conservative tie is the safe default for business.",
+          "severity": "good-to-know",
+          "do": "Follow your counterpart's lead — if they're tieless in August, be tieless",
+          "dont": "Sweat through a three-piece suit in Tokyo in July to look serious"
+        },
+        {
+          "title": "Cover up at shrines and temples",
+          "body": "There is no formal dress code at most shrines and temples, but very short shorts, crop tops and beachwear read badly, and some halls will stop you. Remove your hat before entering a building, and take your shoes off where a rack or step indicates. Wear something you can move in — you will kneel or sit on tatami more than once.",
+          "severity": "good-to-know",
+          "do": "Cover shoulders and knees and take your hat off before entering a hall",
+          "dont": "Wander a temple complex in a bikini top or a football shirt"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Japanese business runs on preparation, hierarchy and ritual, and the meeting is usually where a decision is confirmed rather than made. The card ceremony is the first test and everyone is watching it.",
+      "rules": [
+        {
+          "title": "Meishi is a ceremony, not a handover",
+          "body": "Business cards are exchanged standing, with both hands, your card turned so they can read it, junior offering first and bowing slightly. Receive theirs with both hands, actually read it, say something about it, then lay it on the table in front of you for the whole meeting, most senior person's card at the top. Writing on a card, folding it, or pocketing it immediately treats the person, not the paper, as disposable.",
+          "severity": "essential",
+          "do": "Take the card with both hands, read it, and set it on the table before you",
+          "dont": "Slide a card into your back pocket or scribble a note on it in the room"
+        },
+        {
+          "title": "Early is on time",
+          "body": "Arrive five to ten minutes before a meeting starts, and treat that as the real start time. Trains here run to the second and issue written delay certificates for a five-minute hold-up, so 'the train was late' is only an excuse if you have the slip. If you are going to be even slightly late, phone ahead rather than turning up apologising.",
+          "severity": "essential",
+          "do": "Aim to be in reception ten minutes early and call the moment you slip",
+          "dont": "Roll in at exactly the appointed minute and count that as punctual"
+        },
+        {
+          "title": "Wait to be seated — kamiza matters",
+          "body": "Seating is ranked: the kamiza, the seat furthest from the door, goes to the most senior guest, and the shimoza nearest the door goes to the most junior host, who handles the door and the tea. The same logic applies in taxis, where the seat behind the driver is the honour seat. Hover, and let someone show you where to sit.",
+          "severity": "important",
+          "do": "Wait by the table until your host points you to a seat",
+          "dont": "Take the best chair in the room because you got there first"
+        },
+        {
+          "title": "Decisions happen before the meeting",
+          "body": "Consensus is built quietly in advance through nemawashi, one-to-one groundwork with each stakeholder, and then formalised on paper through the ringi approval circuit. Nobody in the room, including the most senior person, will commit on the spot. Expect slow agreement followed by fast, reliable execution, and use the pre-meeting conversations rather than the meeting to actually persuade.",
+          "severity": "important",
+          "do": "Brief each stakeholder individually before you present to the group",
+          "dont": "Push for a yes in the room or read caution as a lack of interest"
+        },
+        {
+          "title": "Nomikai is where the work lands",
+          "body": "After-work drinking is where hierarchy loosens and people say what they actually think, and skipping every one marks you as uninterested. Pour for others, do not pour for yourself, and let the most senior person set the pace. When you need to leave first, say osaki ni shitsurei shimasu — 'excuse me for going ahead of you' — rather than slipping out.",
+          "severity": "good-to-know",
+          "do": "Say yes to the first nomikai and leave with osaki ni shitsurei shimasu",
+          "dont": "Decline every invitation and expect the relationship to progress anyway"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Public space in Japan is treated as a shared resource with unwritten choreography attached. Follow the lines painted on the ground and you will be right about 80 per cent of the time.",
+      "rules": [
+        {
+          "title": "Nobody tips, ever",
+          "body": "There is no tipping culture in Japan, and leaving money on a table can genuinely confuse staff, who may chase you down the street to return it. Good service is standard and already priced in. The one adjacent charge is otoshi, a small compulsory appetiser at izakaya that functions as a cover charge — it is not optional and not a tip.",
+          "severity": "important",
+          "do": "Pay the exact bill and say gochisousama deshita on the way out",
+          "dont": "Leave a 15 per cent tip or press cash on a guide or driver"
+        },
+        {
+          "title": "Trains have their own choreography",
+          "body": "Queue on the painted marks on the platform, stand aside to let everyone off before you board, and take your backpack off and hold it in front of you or put it on the rack. Priority seats near the doors are for elderly, pregnant, injured and disabled passengers, and phones should be silenced entirely near them. Eating is fine on long-distance shinkansen and frowned on in commuter carriages.",
+          "severity": "important",
+          "do": "Queue on the platform marks and take your backpack off inside the carriage",
+          "dont": "Push on before passengers have got off or sprawl across two seats"
+        },
+        {
+          "title": "Carry cash and an IC card",
+          "body": "Japan has moved fast on cashless payment, but plenty of excellent small restaurants, shrines, markets, rural buses and coin lockers are still cash-only, and ATMs at 7-Eleven and post offices are the reliable ones for foreign cards. A Suica, Pasmo or Icoca card covers almost all trains, buses and convenience stores nationwide and saves you fumbling for fares. Note that Japan is very much a coin economy — you will accumulate ¥500 pieces fast.",
+          "severity": "important",
+          "do": "Keep ¥10,000 in cash on you and load an IC card at the airport",
+          "dont": "Assume a card will work at a ramen counter or a mountain shrine"
+        },
+        {
+          "title": "Take your rubbish with you",
+          "body": "Public bins are genuinely rare, a legacy of security measures in the 1990s, so people carry their litter home. The exceptions are recycling bins beside vending machines, and bins inside convenience stores, which are strictly for things bought there. Eating while walking is also mildly frowned on outside festivals and designated food streets — stand beside the shop and finish it there.",
+          "severity": "good-to-know",
+          "do": "Carry a small plastic bag for rubbish and use vending machine recycling bins",
+          "dont": "Leave a coffee can neatly beside a lamppost and call it tidy"
+        },
+        {
+          "title": "Left in Tokyo, right in Osaka",
+          "body": "On escalators, Tokyo and most of eastern Japan stand on the left and walk on the right, while Osaka and much of Kansai do the opposite. Several stations now ask everyone to stand still on both sides for safety, so watch the signs and the crowd. The same instinct applies on pavements and stairs — follow the arrows and keep to the flow.",
+          "severity": "good-to-know",
+          "do": "Copy whichever side the locals are standing on and keep the other clear",
+          "dont": "Stand two abreast on an escalator and block the walking lane"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Most Japanese people describe themselves as not religious while still visiting shrines at New Year and holding Buddhist funerals — practice matters more than belief. The genuinely dangerous ground for visitors is legal, not spiritual.",
+      "rules": [
+        {
+          "title": "Cannabis is a prison offence",
+          "body": "Japan's drug laws are among the strictest in the developed world and there is no tolerance for personal amounts. Possession carries up to five years, and since the Cannabis Control Act amendment took effect in December 2024 the act of using cannabis is itself a crime, with a maximum of seven years. A prescription or legal purchase in your own country is not a defence, and even CBD products can be seized if they contain any THC.",
+          "severity": "essential",
+          "do": "Leave every cannabis product, including gummies and CBD oil, at home",
+          "dont": "Assume a legal edible from home is a minor customs issue in Japan"
+        },
+        {
+          "title": "Two bows, two claps, one bow",
+          "body": "At a Shinto shrine, rinse your left hand, then right, then your mouth from your cupped left hand at the temizuya, then at the main hall toss a coin, bow twice, clap twice, pray, and bow once more. At a Buddhist temple you do not clap — you press your palms together silently. Walk to the side of the path through a torii gate rather than down the centre, which is reserved for the deity.",
+          "severity": "important",
+          "do": "Purify at the water basin, then bow twice, clap twice and bow once",
+          "dont": "Clap at a Buddhist temple or stroll down the middle of a shrine path"
+        },
+        {
+          "title": "Four and nine are the bad numbers",
+          "body": "Shi (four) sounds like death and ku (nine) sounds like suffering, so hospitals skip room 4, some hotels skip floors, and gifts never come in fours. It is superstition rather than doctrine, but it is observed widely enough that ignoring it looks careless. If you are giving or ordering in quantity, round to three or five.",
+          "severity": "good-to-know",
+          "do": "Order or give in threes and fives rather than fours and nines",
+          "dont": "Buy a set of four teacups as a thank-you present"
+        },
+        {
+          "title": "Ask before you photograph anyone",
+          "body": "Photographing strangers, and particularly children, without permission is taken seriously, and Japanese camera phones are legally required to make a shutter sound. Kyoto's Gion district bans photography in its private lanes with fines around ¥10,000 after years of tourists chasing maiko down alleys. Many temples, museums, shops and restaurants ban photography inside — look for the crossed-out camera sign.",
+          "severity": "essential",
+          "do": "Ask 'shashin, ii desu ka?' before pointing a camera at any person",
+          "dont": "Chase a maiko through Gion's private lanes for a photo"
+        },
+        {
+          "title": "LGBTQ+: legal, but no marriage yet",
+          "body": "Same-sex relationships have never been criminalised in Japan, and Tokyo's Shinjuku Ni-chome and Osaka's Doyamacho have long-established scenes. Same-sex marriage is still not recognised nationally, though municipal partnership certificates now cover most of the population and several courts have found the ban unconstitutional. Public affection of any kind, gay or straight, is muted here, so discretion in public reads as normal rather than as hiding.",
+          "severity": "good-to-know",
+          "do": "Expect legal safety and social discretion rather than open hostility",
+          "dont": "Assume a partnership certificate carries the rights of a marriage"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You meet a Japanese colleague for the first time and she bows. What do you do?",
+      "options": [
+        "Extend your hand for a firm handshake and hold her gaze",
+        "Bow noticeably deeper than she did to show extra respect",
+        "Bow to a similar depth with your eyes lowered and hands at your sides",
+        "Wave and say konnichiwa cheerfully"
+      ],
+      "answer": 2,
+      "explain": "Mirroring the depth is the safe move — going far deeper can read as sarcastic or awkward, and eyes stay down rather than locked on.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "Your new counterpart's name is Tanaka Hiroshi. How do you address him at the office?",
+      "options": [
+        "Hiroshi",
+        "Hiroshi-san",
+        "Mr Hiroshi",
+        "Tanaka-san"
+      ],
+      "answer": 3,
+      "explain": "Japanese order is family name first, so Tanaka is the surname. Surname plus -san is the default until you are explicitly invited to use anything else.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "You pause halfway through a rice bowl and need to put your chopsticks down. Where do they go?",
+      "options": [
+        "Standing upright in the rice so you don't lose them",
+        "Handed tip-to-tip to your neighbour who wants to try the dish",
+        "On the hashioki rest, or laid across the edge of your tray",
+        "Crossed on top of the bowl to show you're pausing"
+      ],
+      "answer": 2,
+      "explain": "Upright chopsticks recreate a funeral rice offering and tip-to-tip passing mirrors the bone-passing at a cremation — both stop a table cold.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You're at an izakaya with Japanese colleagues and your beer glass is empty. What happens next?",
+      "options": [
+        "You pour your own — nobody is watching that closely",
+        "You signal the waiter directly for a fresh one",
+        "You call kanpai again and drink from whatever is nearest",
+        "You wait; someone will fill yours, and you watch theirs in return"
+      ],
+      "answer": 3,
+      "explain": "Pouring is reciprocal care: you keep an eye on other people's glasses and they keep an eye on yours. Filling your own quietly says nobody is looking after you.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You're invited to a Japanese family's home for dinner. What do you bring?",
+      "options": [
+        "A bottle of spirits from the airport, unwrapped",
+        "A set of four matching glasses so the family can use them together",
+        "A wrapped, boxed regional sweet from the city you travelled from",
+        "Nothing — turning up empty-handed is expected of guests"
+      ],
+      "answer": 2,
+      "explain": "Omiyage from where you have been is the classic gift, and it is shareable. Sets of four are avoided because shi, four, sounds like death.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You step into a ryokan entrance and there's a raised wooden floor ahead of you. What do you do?",
+      "options": [
+        "Keep your shoes on until you reach your own room",
+        "Take your shoes off in the genkan and turn them to face the door",
+        "Step up in your shoes and remove them at the room's threshold",
+        "Leave your shoes on the raised step and climb over them"
+      ],
+      "answer": 1,
+      "explain": "The step up is the boundary between outside and inside. Shoes come off below it, and turning them towards the door is the small courtesy that marks a practised guest.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You propose a deadline and your counterpart says 'sore wa chotto...' then trails off. What have you heard?",
+      "options": [
+        "A yes with one small reservation attached",
+        "A request for more detail before they decide",
+        "A no, delivered politely",
+        "An invitation to improve the price"
+      ],
+      "answer": 2,
+      "explain": "A flat no makes both sides lose face, so refusal arrives as hesitation. Chotto, teeth-sucking and 'that would be difficult' all mean the same thing.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You're on a packed Tokyo commuter train and your phone rings. What do you do?",
+      "options": [
+        "Let it ring — phones stay silent and calls wait until you're off",
+        "Answer quietly with a hand cupped over the mouthpiece",
+        "Answer, then move towards the doors to talk",
+        "Answer in your own language so fewer people can follow"
+      ],
+      "answer": 0,
+      "explain": "Talking on the phone in a carriage is one of the few things that will actually get you spoken to. Manner mode is the default the moment you board.",
+      "difficulty": 1,
+      "category": "communication"
+    },
+    {
+      "q": "You have a large forearm tattoo and you're heading to a public onsen. What's the move?",
+      "options": [
+        "Go straight in — tattoos are fashionable now and nobody minds",
+        "Cover it with a waterproof patch, or book a private or tattoo-friendly bath",
+        "Wear a T-shirt in the water so it stays hidden",
+        "Ask the front desk for a towel to wrap around your arm in the bath"
+      ],
+      "answer": 1,
+      "explain": "Plenty of onsen still refuse visible ink because of its old association with organised crime. Towels and clothing never go into the water, so covering up is not an option.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "It's 34°C in Tokyo in August and you have a client meeting. What do you wear?",
+      "options": [
+        "Shorts and a linen shirt — everyone dresses for the heat",
+        "A dark three-piece suit and tie regardless of temperature",
+        "Cool Biz: dress trousers and a pressed open-necked shirt, no tie",
+        "A polo shirt and clean trainers"
+      ],
+      "answer": 2,
+      "explain": "The government's Cool Biz campaign made jacketless, tieless summer office dress standard from roughly June to September. Follow your counterpart's lead.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Someone hands you a business card with both hands and a small bow. What do you do?",
+      "options": [
+        "Take it with both hands, read it, and set it on the table in front of you",
+        "Take it, glance at it, and slide it into your back pocket",
+        "Take it and write their nickname on the back so you remember",
+        "Take it with one hand while passing yours over with the other"
+      ],
+      "answer": 0,
+      "explain": "The card stands in for the person. Reading it and laying it out for the meeting shows you are taking them seriously; pocketing or writing on it does the opposite.",
+      "difficulty": 1,
+      "category": "businessWork"
+    },
+    {
+      "q": "Your Japanese counterparts nod through your entire pitch and say 'hai' repeatedly. What does that mean?",
+      "options": [
+        "They agree, and you can expect a decision before you leave",
+        "They're following you — agreement is a separate, slower internal process",
+        "They're bored and being polite about it",
+        "They want you to stop and take questions"
+      ],
+      "answer": 1,
+      "explain": "Aizuchi are listening signals, not approval. Real agreement is built one-to-one beforehand through nemawashi and confirmed on paper afterwards.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "A taxi driver has just carried your bags to the hotel door. How much do you tip?",
+      "options": [
+        "Ten per cent, rounded up to the nearest hundred yen",
+        "A few coins left on the back seat",
+        "¥1,000 for the extra effort with the bags",
+        "Nothing — tipping isn't done and can cause real confusion"
+      ],
+      "answer": 3,
+      "explain": "There is no tipping culture in Japan and staff may chase you down the street to return money you left. A clear thank-you is the accepted currency.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You've finished a canned coffee on the street and there's no bin in sight. What do you do?",
+      "options": [
+        "Leave it neatly beside a lamppost where it's easy to collect",
+        "Slip it into the bin in a convenience store's toilet",
+        "Carry it until you find a recycling bin, usually beside a vending machine",
+        "Hand it to a shop assistant to deal with"
+      ],
+      "answer": 2,
+      "explain": "Public bins are genuinely scarce, so people carry their rubbish. The reliable exception is the recycling bin next to the vending machine that sold you the drink.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "You arrive at a Shinto shrine's main hall. What's the sequence?",
+      "options": [
+        "Clap three times, bow once, then pray silently",
+        "Rinse hands and mouth at the temizuya, then bow twice, clap twice, bow once",
+        "Light incense and bow deeply three times",
+        "Ring the bell, kneel, and clap once"
+      ],
+      "answer": 1,
+      "explain": "Two bows, two claps, one bow is the Shinto pattern. At a Buddhist temple you press your palms together in silence and do not clap at all.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "A friend offers you a legally bought cannabis edible to take with you to Tokyo. What's the actual risk?",
+      "options": [
+        "None — personal amounts are decriminalised in Japan",
+        "A customs fine and confiscation at the airport",
+        "Possession carries up to five years, and since December 2024 use itself is a crime carrying up to seven",
+        "It's fine as long as you have a prescription from your home country"
+      ],
+      "answer": 2,
+      "explain": "Japan's Cannabis Control Act was amended in December 2024 to criminalise use, not just possession. Foreign legality and prescriptions are not a defence.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "こんにちは",
+      "roman": "Konnichiwa",
+      "english": "Hello / good afternoon",
+      "context": "Daytime greeting; use ohayou gozaimasu before mid-morning"
+    },
+    {
+      "native": "ありがとうございます",
+      "roman": "Arigatou gozaimasu",
+      "english": "Thank you (polite)",
+      "context": "The full polite form — use it with staff and strangers"
+    },
+    {
+      "native": "すみません",
+      "roman": "Sumimasen",
+      "english": "Excuse me / sorry / thank you",
+      "context": "Getting attention, squeezing past, or a light apology"
+    },
+    {
+      "native": "ごめんなさい",
+      "roman": "Gomen nasai",
+      "english": "I'm sorry",
+      "context": "A real apology when you've actually done something wrong"
+    },
+    {
+      "native": "お願いします",
+      "roman": "Onegaishimasu",
+      "english": "Please / if you would",
+      "context": "Tack onto any request: 'kore, onegaishimasu' — this one, please"
+    },
+    {
+      "native": "さようなら",
+      "roman": "Sayounara",
+      "english": "Goodbye",
+      "context": "A weighty goodbye; friends say ja mata or bai bai instead"
+    },
+    {
+      "native": "いただきます",
+      "roman": "Itadakimasu",
+      "english": "I gratefully receive",
+      "context": "Say it with a small head bow before your first bite"
+    },
+    {
+      "native": "大丈夫です",
+      "roman": "Daijoubu desu",
+      "english": "It's fine / no thank you",
+      "context": "The polite decline for a bag, a receipt or a second helping"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Carry cash — great small restaurants and shrines are still cash-only",
+    "Get a Suica or Pasmo card at the airport; it works nationwide",
+    "Wear slip-on shoes and intact socks — you'll be shoeless often",
+    "Pack a small bag for rubbish; public bins barely exist",
+    "Phone on manner mode the second you board a train",
+    "Learn sumimasen — it summons, apologises and thanks",
+    "Stand left on Tokyo escalators, right in Osaka",
+    "Never tip; put cash on the little tray at the register"
+  ],
+  "taboos": [
+    {
+      "title": "Chopsticks standing upright in rice",
+      "why": "It recreates the rice offering made to the dead at a funeral altar. The whole table will visibly flinch, and someone will quietly move them."
+    },
+    {
+      "title": "Blowing your nose at the table",
+      "why": "Clearing your nose in front of people, especially while eating, is genuinely revolting here. Sniffing is tolerated; step out to a bathroom instead."
+    },
+    {
+      "title": "Taking a phone call on a train",
+      "why": "The carriage is treated as shared quiet space. You will get stares, and near the priority seats someone may actually ask you to stop."
+    },
+    {
+      "title": "Photographing maiko in Gion",
+      "why": "Kyoto banned photography in Gion's private lanes with fines around ¥10,000 after years of tourists blocking apprentice geisha on their way to work."
+    },
+    {
+      "title": "Bringing common cold or ADHD medication",
+      "why": "Pseudoephedrine decongestants and amphetamine-based drugs like Adderall are banned narcotics in Japan. Travellers have been detained at the airport carrying an ordinary home prescription."
+    },
+    {
+      "title": "Making a scene in public",
+      "why": "Meiwaku, causing trouble for others, is the cardinal sin. Raising your voice at staff or blocking a doorway is judged far more harshly than whatever caused it."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Beckoning with the palm down, fingers scooping",
+      "meaning": "The standard 'come here' in Japan — it looks like waving someone away to outsiders, but it isn't",
+      "warning": false
+    },
+    {
+      "gesture": "Beckoning with a single crooked index finger",
+      "meaning": "Reads as summoning an animal or picking a fight — avoid it entirely",
+      "warning": true
+    },
+    {
+      "gesture": "Pointing at a person with your index finger",
+      "meaning": "Rude and confrontational; gesture with a flat open hand instead",
+      "warning": true
+    },
+    {
+      "gesture": "Flat hand held vertically, sawing gently in front of you",
+      "meaning": "'Excuse me, coming through' as you cut across a crowd or a room",
+      "warning": false
+    },
+    {
+      "gesture": "Forearms crossed in an X in front of the chest",
+      "meaning": "Batsu — 'no', 'closed', 'not allowed'; staff use it constantly",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Japan has roughly four million vending machines, about one for every thirty people, dispensing everything from hot corn soup to fresh eggs.",
+    "If a train is more than five minutes late, staff hand out chien shoumeisho — printed delay certificates to prove to your boss that it wasn't your fault.",
+    "A 1974 marketing campaign made KFC the traditional Christmas dinner, and families now pre-order their buckets weeks in advance.",
+    "Japanese law calls the 'go' light ao, blue, because classical Japanese used one word for blue and green — so lights are made the bluest shade of green legally allowed.",
+    "Hand a lost wallet to a police box and the odds are good it finds its owner: Tokyo police return the large majority of the cash handed in every year.",
+    "Falling asleep in a meeting is inemuri, and it can read as proof you have been working yourself into the ground rather than as laziness."
+  ],
+  "tipping": {
+    "summary": "No tipping anywhere — leaving coins can get you chased down the street to have them returned",
+    "restaurant": "None. Izakaya add otoshi, a small compulsory seat dish.",
+    "taxi": "None. Drivers hand back every yen of change.",
+    "hotel": "None. A ryokan envelope for the nakai-san is optional.",
+    "cafeBar": "None. Tip jars are essentially unknown here."
+  },
+  "bestPhrase": "すみません (Sumimasen) — 'excuse me', 'sorry' and 'over here, please' in a single word"
+}

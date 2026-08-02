@@ -1,0 +1,464 @@
+{
+  "id": "md",
+  "tagline": "Say yes to the third glass of homemade wine",
+  "overview": "Moldova is a small, deeply rural country wedged between Romania and Ukraine where almost every family has a vineyard, a cellar and a firm opinion about identity. The state language is Romanian — formally renamed from 'Moldovan' in law in 2023 — while Russian is still widely spoken in Chișinău, Bălți, Gagauzia and the breakaway left bank, and which one you hear tells you a lot about where you are standing. Public faces are unsmiling and private hospitality is overwhelming; the switch between the two happens the moment you sit down at somebody's table.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 3,
+    "directness": 3,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "Bună ziua",
+    "roman": "Buna ziua",
+    "english": "Good day / Hello",
+    "note": "A firm handshake with eye contact — men shake with every man present, on arrival and again on leaving; women get a handshake or a nod, and friends swap two cheek kisses."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Moldovan greetings are formal first and warm later, and they are physical: hands get shaken a lot. Which language you open in is the single most loaded choice you'll make all day.",
+      "rules": [
+        {
+          "title": "Bună ziua, then shake every hand",
+          "body": "'Bună ziua' by day, 'bună seara' in the evening, 'salut' or 'bună' with people your own age. Men then shake hands with every other man in the room — on arrival and again on the way out — and missing someone is noticed. One superstition worth knowing: never shake hands across a doorway; step fully inside first.",
+          "severity": "important",
+          "do": "Shake every man's hand as you arrive and again as you leave",
+          "dont": "Don't shake hands over a threshold — step inside the room first"
+        },
+        {
+          "title": "Dumneavoastră until you're invited",
+          "body": "Romanian has a formal 'you' — dumneavoastră — and you use it with anyone older, anyone official, and anyone you've just met, along with 'domnule' or 'doamnă' plus their surname. First names and the informal 'tu' arrive when the other person offers them, usually after the first shared meal. In Russian-speaking company the equivalent is the name plus patronymic.",
+          "severity": "important",
+          "do": "Use dumneavoastră and domnule/doamnă until you're told otherwise",
+          "dont": "Don't switch to first names because the conversation got friendly"
+        },
+        {
+          "title": "Sărut mâna for older women",
+          "body": "Men greet older women with 'sărut mâna' — literally 'I kiss your hand' — sometimes with an actual light kiss on the knuckles, and children say it to grandparents. It sounds antique translated into English and is completely ordinary here. Saying it to a friend's mother will land better than anything else you do that evening.",
+          "severity": "good-to-know",
+          "do": "Say 'sărut mâna' when greeting an older woman or a friend's mother",
+          "dont": "Don't use it with women your own age — it reads as teasing"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "The masa — the table — is where Moldova actually happens, and it runs for hours on plăcinte, sarmale, mămăligă and wine the host made himself. Pace yourself early, because nobody is going to help you later.",
+      "rules": [
+        {
+          "title": "The table is the whole evening",
+          "body": "A meal at someone's home is not a stage in the evening, it is the evening: plăcinte (pastries stuffed with cheese, cabbage or pumpkin), zeamă soup, sarmale, mămăligă, cold cuts, cake, and refills you didn't ask for. Take at least a little of everything offered, since a dish declined is a dish the cook made for nothing. Standing up to leave after ninety minutes reads as a walkout.",
+          "severity": "important",
+          "do": "Take a small amount of every dish and settle in for several hours",
+          "dont": "Don't fill your plate at the first course — five more are coming"
+        },
+        {
+          "title": "Mămăligă is cut with a thread",
+          "body": "Moldova's cornmeal staple is turned out as a solid golden mound and traditionally cut with a length of thread or a wooden knife, then eaten with a wooden spoon or torn by hand, with brânză (sheep's cheese) and smântână. Reaching over with the steel knife from your place setting is the classic outsider move. Watch what your host picks up and copy it.",
+          "severity": "good-to-know",
+          "do": "Let your host cut the mămăligă and eat it with the wooden spoon",
+          "dont": "Don't slice mămăligă with a metal knife from your place setting"
+        },
+        {
+          "title": "Noroc, eye contact, and refills",
+          "body": "Nobody drinks alone: each round starts with a toast, usually 'Noroc!', and you look people in the eye as you drink. You fill everyone else's glass and let someone fill yours — topping up your own reads as impatient. When a toast is raised for someone who has died, glasses are not clinked; watch the table and follow.",
+          "severity": "important",
+          "do": "Toast with 'Noroc', meet people's eyes, and refill your neighbour",
+          "dont": "Don't pour your own glass or drink before the toast is finished"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Guests are treated as something close to a blessing on the house, which means you will be overfed, overpoured and sent home loaded. Your side of the bargain is turning up with something and accepting everything.",
+      "rules": [
+        {
+          "title": "Odd flowers, and never chrysanthemums",
+          "body": "Flowers are the standard gift, but the number matters absolutely: odd stems for the living, even numbers for graves. Hand over a dozen roses and you have brought a funeral arrangement into somebody's kitchen. Chrysanthemums and white lilies carry the same funerary weight and should stay in the shop.",
+          "severity": "essential",
+          "do": "Buy five, seven or nine stems — always an odd number",
+          "dont": "Don't give an even number of flowers, or chrysanthemums at all"
+        },
+        {
+          "title": "Bring for the table, leave with jars",
+          "body": "Good cognac or wine, a cake from a proper patisserie, coffee, chocolates, or something small for the children all work. What comes back the other way is more generous still — jars of preserves, a plastic bottle of last year's wine, a bag of walnuts or apples from the garden. Take all of it; refusing the parcel is refusing the relationship.",
+          "severity": "important",
+          "do": "Arrive with cake, coffee or cognac and accept whatever you're sent home with",
+          "dont": "Don't turn down the jars and bottles pressed on you at the door"
+        },
+        {
+          "title": "Shoes off, slippers on",
+          "body": "Shoes come off inside the front door of every home and flat, and a pair of papuci — house slippers — will be produced for you, often a spare set kept exactly for guests. Walking through someone's rooms in outdoor shoes is close to unthinkable, particularly in winter when everything outside is mud or salt. Wear socks you're happy to be seen in.",
+          "severity": "important",
+          "do": "Take your shoes off at the door and put on the slippers offered",
+          "dont": "Don't keep your shoes on because you're 'only staying a minute'"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Moldovans are direct without being loud, and they do not perform friendliness for strangers. The warmth is real, it just arrives after the introduction rather than before it.",
+      "rules": [
+        {
+          "title": "Not smiling isn't unfriendliness",
+          "body": "Shop assistants, bus drivers and officials will deal with you flatly and without a smile, and none of it is aimed at you — smiling at strangers is simply not the social currency it is in Britain or the US. Overdoing the cheeriness can read as insincere or a bit odd. Be polite, be plain, and watch the same person become extraordinarily warm the moment there's a reason to be.",
+          "severity": "good-to-know",
+          "do": "Be polite and matter-of-fact with strangers and service staff",
+          "dont": "Don't read an unsmiling face as rudeness or hostility"
+        },
+        {
+          "title": "Let people choose the language",
+          "body": "Romanian is the state language, and Russian remains widely spoken in Chișinău, Bălți, Gagauzia and Transnistria, with Gagauz spoken in the south. Ask which the other person prefers and follow their lead rather than assuming. What you should never do is tell a Moldovan what their language is, or what nationality they really are — that argument has been running for a century and a visitor's verdict is unwelcome.",
+          "severity": "essential",
+          "do": "Ask 'Română sau rusă?' and use whichever they answer with",
+          "dont": "Don't tell people their language is 'really' Romanian or Russian"
+        },
+        {
+          "title": "Personal questions are normal here",
+          "body": "Expect to be asked your salary, your rent, why you aren't married and whether you have children, often within an hour of meeting. It isn't nosiness, it's how people place each other. You can answer vaguely without offence, and you'll get equally frank answers back — including about how many of the family are working in Italy or Germany, which is true of an enormous number of households.",
+          "severity": "good-to-know",
+          "do": "Answer directly or deflect lightly, and ask the same things back",
+          "dont": "Don't act offended at questions about money, age or marriage"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Chișinău dresses considerably better than most European capitals its size, and rural Moldova dresses conservatively. Churches have their own strict code, and there is no seaside to relax it.",
+      "rules": [
+        {
+          "title": "Chișinău dresses up",
+          "body": "City Moldovans put real effort into how they look: pressed shirts, heels, good coats, hair done. Turning up to a restaurant, a bar or the National Opera in a tracksuit and trainers marks you out immediately, and the opera is genuinely cheap and genuinely dressy. Smart casual is the floor, not the ceiling.",
+          "severity": "good-to-know",
+          "do": "Pack one smart outfit — dinner and the opera both deserve it",
+          "dont": "Don't wear sportswear or flip-flops to a restaurant or a bar"
+        },
+        {
+          "title": "Scarf and covered legs in church",
+          "body": "In an Orthodox church women cover their hair with a headscarf and wear a skirt below the knee — wraps are often available in a basket at the door — and men remove hats and cover their legs. Nobody sits; there are few pews and people stand for the whole liturgy. Monasteries such as Căpriana and the cave complex at Orheiul Vechi apply this strictly.",
+          "severity": "important",
+          "do": "Carry a scarf and something to cover your knees when visiting churches",
+          "dont": "Don't enter a church or monastery in shorts or a strappy top"
+        },
+        {
+          "title": "No coast, and no beachwear in town",
+          "body": "Moldova is landlocked, so summer swimming means the Nistru river beaches like Vadul lui Vodă or a reservoir near a village. Swimwear stays at the water: pull clothes back on before you walk into the village, the shop or the bus. Rural Moldova reads a bikini on the street the way it would anywhere else in the countryside — as a visitor who wasn't paying attention.",
+          "severity": "good-to-know",
+          "do": "Cover up the moment you step away from the river or lake",
+          "dont": "Don't walk into a village shop or bus in swimwear"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Business here is hierarchical, relationship-driven and paperwork-heavy, and the important part of the day often happens over lunch rather than in the meeting room.",
+      "rules": [
+        {
+          "title": "Check which language the contract is in",
+          "body": "Official documents and contracts are in Romanian, but a lot of commercial conversation still happens in Russian, and English is common among professionals under thirty-five and rarer above fifty. Sort out translation and interpreting before you arrive rather than assuming the room will cope. Getting a document notarised and stamped is a real step, not a formality — build in the day.",
+          "severity": "important",
+          "do": "Arrange a Romanian interpreter and Romanian contract copies in advance",
+          "dont": "Don't assume everyone in the meeting will be comfortable in English"
+        },
+        {
+          "title": "On time for work, late for dinner",
+          "body": "Business punctuality is expected and taken seriously — turn up at the stated hour for a meeting, and apologise if you're late. Private hospitality runs on the opposite clock: an invitation home for 18:00 means somewhere between 18:15 and 18:30, and arriving early catches your host mid-preparation. Learn to hold the two standards at once.",
+          "severity": "good-to-know",
+          "do": "Be on the dot for business, fifteen minutes late for a home dinner",
+          "dont": "Don't arrive early at someone's house — they're not ready"
+        },
+        {
+          "title": "The director decides, over lunch",
+          "body": "Organisations are top-down and the person with the title signs; junior staff in the room will not commit to anything, however enthusiastic they sound. Expect the first meeting to be coffee, cognac and personal questions before business is raised at all, and expect the real progress to come at a long lunch or a cellar visit afterwards. Rushing that sequence slows everything down.",
+          "severity": "important",
+          "do": "Get the decision-maker in the room and accept the lunch invitation",
+          "dont": "Don't treat the social part of the meeting as time you can skip"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Public life runs on cash, minibuses and a great deal of patience. One region on the map is not really under Chișinău's control at all, and that changes how you travel.",
+      "rules": [
+        {
+          "title": "Marshrutka: pass the money forward",
+          "body": "The white minibuses — marshrutke or rutiere — go everywhere and cost very little. You climb in, sit down, and hand your fare forward through the other passengers to the driver; change comes back the same way, hand to hand, and nobody thinks twice about it. Say 'la stație, vă rog' when you want to get off, and give up your seat instantly to anyone elderly.",
+          "severity": "important",
+          "do": "Pass your fare forward and say 'la stație, vă rog' to be let off",
+          "dont": "Don't sit in a seat while an older person is standing"
+        },
+        {
+          "title": "Transnistria is a separate reality",
+          "body": "Crossing to Tiraspol or Bender means a checkpoint, a passport and a paper migration slip with a time limit on it — keep it, and extend it in Tiraspol if you're staying more than the hours you were given. Moldovan consular help does not effectively reach the left bank, cards and foreign ATMs generally don't work, and you'll need to change money into Transnistrian roubles that are worthless the moment you leave.",
+          "severity": "essential",
+          "do": "Keep your migration slip safe and carry enough cash for the day",
+          "dont": "Don't photograph checkpoints, soldiers or government buildings there"
+        },
+        {
+          "title": "Zero tolerance behind the wheel",
+          "body": "Moldova enforces drink-driving hard, and with wine on every table the safest rule is not to drive at all on a day you have drunk anything. Police stops are routine, so keep your passport, licence and vehicle papers to hand. Never offer money to an officer to make a problem disappear — bribery is prosecuted, and offering it is an offence in itself.",
+          "severity": "essential",
+          "do": "Book a driver or a taxi on any day you plan to taste wine",
+          "dont": "Don't offer cash to a police officer at a roadside stop"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Orthodox Christianity structures the year, from Easter through to the memorial days when whole villages eat lunch in the cemetery. Politics and identity sit just beneath the surface of ordinary conversation.",
+      "rules": [
+        {
+          "title": "Orthodox churches have their own rules",
+          "body": "Cross yourself right shoulder first if you cross yourself at all, keep hands out of pockets, don't cross your legs while seated, and don't turn your back on the altar as you leave — people step backwards. Photography during the liturgy is intrusive; ask afterwards. A week after Orthodox Easter comes Paștele Blajinilor, when families eat and drink at the graves of relatives, and a visitor who happens by will be offered food and should accept it.",
+          "severity": "important",
+          "do": "Stand quietly through the liturgy and put your camera away",
+          "dont": "Don't turn your back on the altar or photograph during the service"
+        },
+        {
+          "title": "Language, union and 1992 split households",
+          "body": "Whether the country should unite with Romania, how close it should sit to the EU or to Russia, and what happened in the 1992 war over Transnistria are live disagreements that run through families, not just parliaments. People will discuss all of it openly with you. What lands badly is a visitor delivering a verdict — especially the joke that Moldova is 'really just Romania' or 'still basically Russian'.",
+          "severity": "essential",
+          "do": "Ask questions about politics and history, and listen to the answers",
+          "dont": "Don't joke that the country is really Romanian, or really Russian"
+        },
+        {
+          "title": "LGBTQ+ travellers: legal, not always easy",
+          "body": "Same-sex relations have been legal since 1995 and discrimination in employment is prohibited by the 2012 equality law, but there is no recognition of same-sex partnerships and social attitudes are conservative. Chișinău Pride takes place under heavy police protection and draws organised counter-protest. Same-sex couples holding hands will attract attention in the capital and can meet hostility in small towns and villages.",
+          "severity": "essential",
+          "do": "Expect discretion outside Chișinău's small handful of friendly venues",
+          "dont": "Don't assume rural Moldova reads public affection the way a city does"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You arrive at a Moldovan office for a meeting with five people. What's expected of you?",
+      "options": [
+        "Shake hands with the most senior person only",
+        "Shake every man's hand, and again as you leave",
+        "A general 'bună ziua' to the room is plenty",
+        "Two cheek kisses with everyone, as in France"
+      ],
+      "answer": 1,
+      "explain": "Handshakes go round the whole room and are repeated on departure. Skipping someone is noticed, and shaking across a doorway is thought to bring an argument.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "Your host in a village pours you homemade wine from a plastic bottle. You don't really drink. Now what?",
+      "options": [
+        "Refuse firmly — it's better to be clear from the start",
+        "Turn it down and ask for water instead",
+        "Accept the glass, join the toast and take a sip",
+        "Accept it and quietly tip it away when nobody's looking"
+      ],
+      "answer": 2,
+      "explain": "House wine stands in for the household itself, so a flat no reads as rejecting the family. A raised glass and a sip discharges the obligation entirely.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "A mound of mămăligă arrives at the table. Which of these should you not do?",
+      "options": [
+        "Eat it with the wooden spoon provided",
+        "Spoon sheep's cheese and sour cream over it",
+        "Cut it with a length of thread",
+        "Slice it with the steel knife from your place setting"
+      ],
+      "answer": 3,
+      "explain": "Mămăligă is traditionally cut with thread or a wooden knife and eaten with a wooden spoon or by hand. The metal knife is the giveaway outsider move.",
+      "difficulty": 3,
+      "category": "dining"
+    },
+    {
+      "q": "You're buying flowers for a Moldovan host on the way to dinner. How many stems?",
+      "options": [
+        "A round dozen — it looks generous",
+        "An odd number: five, seven or nine",
+        "Eight, arranged in neat pairs",
+        "It doesn't matter, as long as they're fresh"
+      ],
+      "answer": 1,
+      "explain": "Odd numbers are for the living and even numbers are for graves. An even bunch, or chrysanthemums in any number, reads as a funeral arrangement.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "A shop assistant in Chișinău serves you without smiling once. What does that mean?",
+      "options": [
+        "Nothing — strangers simply aren't smiled at here",
+        "She's annoyed that you opened in English",
+        "You've queued in the wrong place",
+        "The service is poor and a complaint is expected"
+      ],
+      "answer": 0,
+      "explain": "Smiling at strangers isn't the social convention it is in Britain or the US. The same person can be extraordinarily warm once there's a reason to be.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You want to visit a monastery church at Orheiul Vechi on a Sunday. What do you wear?",
+      "options": [
+        "Anything clean — Orthodox churches are relaxed about dress",
+        "Shorts are fine for men, but women need long sleeves",
+        "Covered shoulders and knees, plus a headscarf for women",
+        "Black, since Sunday services are formal occasions"
+      ],
+      "answer": 2,
+      "explain": "Women cover their hair and wear a skirt below the knee; men remove hats and cover their legs. Wraps and scarves are often kept in a basket at the door.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "A Moldovan colleague invites you to their home for 18:00. When should you knock?",
+      "options": [
+        "17:55, to show that you respect their time",
+        "18:00 exactly, as you would at the office",
+        "Around 18:15 to 18:30",
+        "After 19:00 — dinner runs late here"
+      ],
+      "answer": 2,
+      "explain": "Business punctuality is strict, but a home invitation runs on a softer clock. Turning up early catches your host still cooking and still changing.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You're on a marshrutka out of Chișinău and need to pay. How does it work?",
+      "options": [
+        "Tap a card on the reader beside the door",
+        "Pass your fare forward through the other passengers",
+        "Pay a conductor at the back of the minibus",
+        "Buy a ticket at the stop before you board"
+      ],
+      "answer": 1,
+      "explain": "Money travels hand to hand up the bus to the driver and change comes back the same way. Say 'la stație, vă rog' when you want to be let off.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You're crossing into Transnistria for a day trip to Tiraspol. What matters most?",
+      "options": [
+        "A visa arranged in advance through Moldova's foreign ministry",
+        "Nothing special — it's an ordinary internal journey",
+        "Your passport, the migration slip, and no photos of checkpoints",
+        "Euros in cash, which are accepted everywhere there"
+      ],
+      "answer": 2,
+      "explain": "You're issued a time-limited paper slip at the checkpoint and you need it to leave. Photographing checkpoints, soldiers or official buildings gets people detained.",
+      "difficulty": 3,
+      "category": "publicLife"
+    },
+    {
+      "q": "A week after Orthodox Easter you find a cemetery full of families eating and drinking at the graves. What's happening?",
+      "options": [
+        "A funeral you should quietly stay well clear of",
+        "Paștele Blajinilor — Memorial Easter, and you may be waved over",
+        "A saint's day observed only in that one village",
+        "A protest about which church calendar to follow"
+      ],
+      "answer": 1,
+      "explain": "Memorial Easter brings whole villages to the graves to share food with the dead and each other. If food is pressed on you, take it — refusing is the rude move.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Bună ziua",
+      "roman": "Buna ziua",
+      "english": "Good day / Hello",
+      "context": "The safe formal opener for shops, offices and strangers"
+    },
+    {
+      "native": "Mulțumesc",
+      "roman": "Multumesc",
+      "english": "Thank you",
+      "context": "Add 'frumos' — mulțumesc frumos — to make it warmer"
+    },
+    {
+      "native": "Vă rog",
+      "roman": "Va rog",
+      "english": "Please / here you are",
+      "context": "Attach it to any request; also means 'you're welcome'"
+    },
+    {
+      "native": "Scuzați-mă",
+      "roman": "Scuzati-ma",
+      "english": "Excuse me / I'm sorry",
+      "context": "For squeezing off a packed marshrutka or getting attention"
+    },
+    {
+      "native": "La revedere",
+      "roman": "La revedere",
+      "english": "Goodbye",
+      "context": "Formal farewell; 'pa' is the casual version with friends"
+    },
+    {
+      "native": "Noroc!",
+      "roman": "Noroc!",
+      "english": "Good luck! / Cheers!",
+      "context": "The toast at every round, and a friendly hello between men"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Shake every man's hand on arrival and again on the way out",
+    "Flowers in odd numbers only — even numbers are for graves",
+    "Shoes off at the door and put on the slippers you're handed",
+    "Carry cash lei — village shops and marshrutkas don't take cards",
+    "Say 'Noroc' and hold eye contact before you drink",
+    "Women cover their hair in church; nobody wears shorts inside"
+  ],
+  "taboos": [
+    {
+      "title": "Giving an even number of flowers",
+      "why": "Even-numbered bunches are what you take to a grave. Hand a host twelve roses and you have carried a funeral arrangement into their kitchen, which is exactly how it will land."
+    },
+    {
+      "title": "Photographing Transnistrian checkpoints",
+      "why": "Cameras pointed at checkpoints, soldiers or official buildings on the left bank get people detained and phones searched. Moldovan consular assistance does not effectively reach you there."
+    },
+    {
+      "title": "Telling Moldovans what they really are",
+      "why": "Whether Moldovan is a language or a dialect, and whether the country belongs with Romania, divides actual families. A visitor announcing the answer is not welcome in any of them."
+    },
+    {
+      "title": "Refusing the host's homemade wine",
+      "why": "Nearly every rural family makes its own, and the bottle on the table represents the household. A flat refusal reads as rejecting them; a sip and a thank you does not."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Shaking hands across a doorway",
+      "meaning": "Widely believed to bring bad luck or an argument — step fully inside or out first",
+      "warning": true
+    },
+    {
+      "gesture": "Flicking a finger against the side of the neck",
+      "meaning": "A Soviet-era signal for 'shall we have a drink?', or that someone has had several",
+      "warning": false
+    },
+    {
+      "gesture": "Thumb pushed between index and middle finger",
+      "meaning": "The fig sign — a rude 'you'll get nothing from me', not a children's game",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Mileștii Mici keeps close to two million bottles in 200 kilometres of limestone galleries — the Guinness record for the world's largest wine collection, and you tour it by car.",
+    "Cricova's cellars have named underground streets with real road signs and traffic rules, and visitors ride around them on an electric train.",
+    "On 1 March everyone pins on a mărțișor — a red-and-white twisted tassel — wears it all month, then ties it to a blossoming tree for luck.",
+    "Moldova is landlocked apart from a few hundred metres of Danube frontage at Giurgiulești, which is just enough room for a working seaport."
+  ],
+  "tipping": {
+    "summary": "Around 10% in Chișinău restaurants, handed over in cash — a service charge is rare",
+    "restaurant": "10% in cash; check the bill for a rare service charge",
+    "taxi": "Round up to the next 10 lei",
+    "hotel": "20-50 lei for a porter, 50 lei a day for housekeeping",
+    "cafeBar": "Round up, or leave 5-10 lei on the table"
+  },
+  "bestPhrase": "Noroc! (Good luck / Cheers) — the toast that opens every glass of house wine, and a friendly hello between men"
+}

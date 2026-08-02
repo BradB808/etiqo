@@ -1,0 +1,464 @@
+{
+  "id": "fj",
+  "tagline": "Say bula to everyone, and take your hat off",
+  "overview": "Fiji runs on two things a visitor can learn fast: the greeting and the village. Bula is shouted at strangers on the road, in shops and out of passing buses, and failing to return it is the closest thing here to real rudeness. Underneath the resort brochure is a layered society — iTaukei villages run by chiefs and the Methodist church, and a large Indo-Fijian population with its own temples, mosques and food — and the polite visitor learns to move between both.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 2,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "Bula",
+    "roman": "Bula",
+    "english": "Hello (literally: life, health)",
+    "note": "Say it loudly and cheerfully with a soft, unhurried handshake that the Fijian will end when they are ready."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Fijians greet constantly and expect it back. The words are easy; the thing to learn is that nobody passes anybody in silence.",
+      "rules": [
+        {
+          "title": "Bula is not optional",
+          "body": "You greet the security guard, the woman at the next table and the entire bus. 'Bula' alone is fine, 'Bula vinaka' is warmer, and 'Ni sa bula' is the formal version you will hear at check-in. Walking past someone without a word is the one thing that genuinely reads as rude.",
+          "severity": "important",
+          "do": "Return every bula you're given, with a smile, even from a moving bus",
+          "dont": "Don't walk through a village or shop without greeting the people in it"
+        },
+        {
+          "title": "The handshake is soft and slow",
+          "body": "The grip is light, the shake is unhurried, and men often keep holding your hand while they talk to you — that is friendliness, not a misunderstanding. Women may offer a hand or simply a smile and a raised eyebrow. Let the Fijian set the pace and don't pull away first.",
+          "severity": "good-to-know",
+          "do": "Keep your grip light and let them decide when the handshake ends",
+          "dont": "Don't crush a hand or yank it back after one businesslike pump"
+        },
+        {
+          "title": "Learn the Indo-Fijian hello too",
+          "body": "Around a third of Fiji is Indo-Fijian, descended from labourers brought for the sugar plantations, and in Nadi, Lautoka and the cane belt you will meet them constantly. 'Namaste' with palms together works everywhere, and older Hindu men often say 'Ram Ram'. Some Muslim and Hindu women prefer not to shake hands with men, so wait and see whether a hand is offered.",
+          "severity": "important",
+          "do": "Greet with palms together and a small nod if no hand is offered",
+          "dont": "Don't assume every Fijian is iTaukei, or that bula covers every household"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Two food cultures share the islands, and one drink — kava — sits at the centre of iTaukei social life with a set of moves you can learn in a minute.",
+      "rules": [
+        {
+          "title": "The kava bowl has a script",
+          "body": "Yaqona — kava, or 'grog' — is drunk from a coconut-shell bilo passed round a wooden tanoa. Clap once with cupped hands, take the bilo in both hands, say 'Bula', drink the whole thing in one go, hand it back and clap three times, saying 'maca' (mah-tha, meaning empty). Ask for 'low tide' if you want a small cup; nobody minds at all.",
+          "severity": "important",
+          "do": "Clap once, drink the bilo in one, clap three times and say maca",
+          "dont": "Don't sip the bilo slowly or put it down half-finished"
+        },
+        {
+          "title": "Wait for the prayer, then eat",
+          "body": "Most iTaukei meals open with a grace, and in many homes the guest is served first while the family eats afterwards — don't wait for them if they wave you on. Take a second helping; it tells the cook the food was good. A lovo, where meat and root crops steam underground on hot stones, is a whole afternoon rather than a course.",
+          "severity": "important",
+          "do": "Let the host say grace, take what you're offered, then go back for more",
+          "dont": "Don't start eating first or leave a polite little pile on the plate"
+        },
+        {
+          "title": "Right hand at an Indo-Fijian table",
+          "body": "Roti and curry are eaten with the fingers of the right hand, tearing the roti and using it as the scoop, while the left hand stays off the food and the shared dishes. Beef is off the table in Hindu homes and pork in Muslim ones, so let the host serve you. Cutlery is always available if you ask and nobody will think less of you.",
+          "severity": "important",
+          "do": "Tear roti with your right hand and scoop from your own side of the dish",
+          "dont": "Don't reach into a shared bowl with your left hand or a used spoon"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "A Fijian village is not public space, and there is a formal way in. Get that right and you stop being a tourist and start being a guest of the chief.",
+      "rules": [
+        {
+          "title": "Bring waka — the sevusevu",
+          "body": "You don't just wander into a Fijian village. Buy a bundle of waka (dried kava root) at any market for around F$20 to F$40, hand it to the turaga ni koro, the village headman, and sit through the short ceremony that accepts you on behalf of the chief. From that moment the village is responsible for you.",
+          "severity": "essential",
+          "do": "Buy half a kilo of waka before you set off and present it on arrival",
+          "dont": "Don't turn up at a village unannounced, or bring alcohol instead"
+        },
+        {
+          "title": "Sit down, and say tulou",
+          "body": "Shoes come off at the door of a bure or house, and everyone sits cross-legged on the woven mat — standing while others sit puts your head above theirs, which is the whole problem. If you must pass in front of a seated person, stoop low and say 'tulou' (too-LOH), the all-purpose excuse-me. Keep the soles of your feet pointed away from people.",
+          "severity": "essential",
+          "do": "Kick off your shoes, sit on the mat and murmur tulou when you pass anyone",
+          "dont": "Don't stand over seated people or stretch your legs out towards them"
+        },
+        {
+          "title": "Kerekere, and how to say no",
+          "body": "Kerekere is the old obligation to give what a relative asks for, and it still shapes daily life — which is why a new friend might ask for your sunglasses, your phone number or help with school fees. It is not a con; it is how resources circulate here. A warm, specific 'not this time, but let me buy the grog' keeps everyone's dignity intact.",
+          "severity": "good-to-know",
+          "do": "Decline warmly and offer something smaller you're actually happy to give",
+          "dont": "Don't get offended, and don't say yes to something you'll resent later"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Fijians avoid embarrassing anyone, including you, which means the word 'no' is almost never used and a lot of meaning travels by eyebrow.",
+      "rules": [
+        {
+          "title": "Nobody will say no to your face",
+          "body": "A flat refusal embarrasses both parties, so 'yes' can mean anything from yes to 'I have heard you'. Listen for 'maybe', 'we'll try', a long pause or a change of subject — all of those are no. Ask open questions like 'when could this work?' rather than yes-or-no ones.",
+          "severity": "important",
+          "do": "Ask how and when something can happen, not whether it can",
+          "dont": "Don't treat an agreeable yes as a commitment without confirming details"
+        },
+        {
+          "title": "The eyebrow flash means yes",
+          "body": "A quick raise of both eyebrows is Fiji's silent yes, hello and 'I agree' all at once, and you will get it far more often than a spoken answer. Conversations also carry a lot of comfortable silence. Match the low, unhurried volume you hear around you.",
+          "severity": "good-to-know",
+          "do": "Watch for the eyebrow raise and use it back — it reads as fluent",
+          "dont": "Don't fill every pause or repeat yourself louder when nobody answers"
+        },
+        {
+          "title": "Personal questions are friendliness",
+          "body": "Within ten minutes a stranger may ask whether you are married, how many children you have, which church you go to and what you earn. None of it is nosy here — it is how Fijians place you in a web of relationships. Answer lightly, ask the same back, and you will be introduced to half a village.",
+          "severity": "good-to-know",
+          "do": "Ask about their family and church in return — it's the expected exchange",
+          "dont": "Don't bristle or refuse to answer; a vague friendly reply is enough"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Resorts are relaxed and everywhere else is not. One length of cloth in your bag solves almost every problem.",
+      "rules": [
+        {
+          "title": "A sulu covers a multitude",
+          "body": "The sulu is the wraparound cloth everyone wears, and one in your day bag fixes most dress problems: knees covered for a village, shoulders covered for church, something over your swimsuit for the walk back. Women visiting a village should cover knees and shoulders, and men should wear a sulu or long shorts rather than a singlet.",
+          "severity": "important",
+          "do": "Buy a sulu at the market for a few dollars and keep it in your day bag",
+          "dont": "Don't visit a village or church in a vest top, short shorts or a bikini"
+        },
+        {
+          "title": "Swimwear stops at the resort",
+          "body": "Bikinis and boardshorts are fine on resort beaches and nowhere else. Fijian women mostly swim in shorts and a T-shirt, topless sunbathing is genuinely not done, and walking through Nadi town or a village in beachwear is the classic tourist mistake.",
+          "severity": "important",
+          "do": "Throw a shirt and a sulu on before you leave the sand",
+          "dont": "Don't sunbathe topless, even on a quiet resort beach"
+        },
+        {
+          "title": "Hats and bags come off in a village",
+          "body": "In a Fijian village only the chief wears a head covering, so caps, hats and sunglasses on your head come off at the boundary. A bag slung over the shoulder reads the same way — carry yours in your hand. It takes five seconds and it is noticed immediately.",
+          "severity": "essential",
+          "do": "Take off your hat and sunglasses and carry your bag in your hand",
+          "dont": "Don't wear a cap, hat or backpack inside a village or church"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Suva offices are more punctual than the phrase 'Fiji time' suggests, but the relationship still comes before the deal.",
+      "rules": [
+        {
+          "title": "Fiji time is social, not professional",
+          "body": "Parties, village events and rural buses run on their own rhythm and nobody apologises for it. A Suva office meeting, a government appointment or a domestic flight does not — turn up on time and expect to wait a little. Nobody will tell you that you are late, which is exactly why you shouldn't be.",
+          "severity": "important",
+          "do": "Be punctual yourself and build slack into anything with a village in it",
+          "dont": "Don't complain publicly about waiting; it costs you more than it gains"
+        },
+        {
+          "title": "The sulu is business dress",
+          "body": "Fijian men in government, law and banking wear the tailored sulu vakataga, a pocketed wrap worn with a shirt and often a tie, and it is entirely formal. Visitors are fine in trousers and a shirt, and a pressed bula shirt — the Fijian equivalent of an aloha shirt — is proper office wear, especially on Fridays. Jackets are rare and rarely missed.",
+          "severity": "good-to-know",
+          "do": "Wear a pressed bula shirt or a plain shirt and trousers to any meeting",
+          "dont": "Don't turn up to a Suva office in shorts, however hot it is"
+        },
+        {
+          "title": "Talanoa before you talk business",
+          "body": "Talanoa is the unhurried, story-shaped conversation Fijians use to build trust, and it comes before the agenda rather than after it. Decisions also travel upwards to a chief, a board or an elder, so the person across the table may genuinely not be able to say yes today. Push for a same-day answer and you will get a polite one that means nothing.",
+          "severity": "important",
+          "do": "Spend the first meeting on people and let the deal come to the second",
+          "dont": "Don't open a first meeting with your proposal and a deadline"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "The rhythm of the week is set by church, the buses have canvas instead of glass, and the taxi meter is your friend.",
+      "rules": [
+        {
+          "title": "Sunday is properly stopped",
+          "body": "The Methodist Sabbath still governs iTaukei life: villages go to church in the morning, cook and rest in the afternoon, and in many of them swimming, fishing, loud music and work are simply not done. Shops and services thin out nationwide and rural bus timetables shrink. Plan your Sunday around a long lunch and a church service you are genuinely welcome at.",
+          "severity": "important",
+          "do": "Ask your host what's allowed on Sunday and go to the singing at church",
+          "dont": "Don't swim off a village beach or play music there on a Sunday"
+        },
+        {
+          "title": "Buses, meters and small notes",
+          "body": "Local buses have canvas roll-down blinds instead of windows and cost a couple of dollars to almost anywhere; in Suva they take the eTransport card and elsewhere small cash. In town, insist the taxi meter goes on — it is required in Suva, Nadi and Lautoka — and only agree a fixed price for longer trips. Nobody carries change for a F$50 note.",
+          "severity": "important",
+          "do": "Ask for the meter, and keep coins and small notes for buses and stalls",
+          "dont": "Don't accept a flat 'special price' for a short trip across town"
+        },
+        {
+          "title": "Ask before the camera comes out",
+          "body": "People will almost always say yes, but ask — especially in villages, at church services and around children. Don't photograph inside a church during worship, and check with your host before photographing a kava ceremony. A printed photo posted back afterwards is remembered for years.",
+          "severity": "good-to-know",
+          "do": "Ask, show them the photo afterwards, and offer to send a copy",
+          "dont": "Don't shoot long-lens pictures of villagers or funerals from a boat"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Chiefly authority, the church and a complicated political history all sit close to the surface, and one part of the body is off limits entirely.",
+      "rules": [
+        {
+          "title": "The head is the sacred part",
+          "body": "In Fijian thinking the head is tapu, and the higher the rank the more so, which is why you never touch anyone's head — including a child's — and never pass an object over someone's head. It is also why standing while a chief sits is a problem. If you do it by accident, say 'tulou' and lower yourself.",
+          "severity": "essential",
+          "do": "Say tulou and duck if you have to reach over or past someone",
+          "dont": "Don't ruffle a child's hair or pat anyone on the head, ever"
+        },
+        {
+          "title": "Coups and race are live wires",
+          "body": "Fiji has had four coups since 1987, and the politics of land, chiefly authority and the relationship between iTaukei and Indo-Fijian communities remain raw. Fijians will discuss it, often frankly, but a visitor delivering a verdict lands badly. Ask questions, listen, and don't repeat one community's version to the other.",
+          "severity": "important",
+          "do": "Ask people about their own experience and leave your opinions at home",
+          "dont": "Don't take sides on land rights, the coups or 'who really runs Fiji'"
+        },
+        {
+          "title": "LGBTQ+: legal, but read the room",
+          "body": "Fiji decriminalised same-sex relations in 2010, and its 2013 constitution explicitly bans discrimination on sexual orientation, gender identity and gender expression — unusual anywhere, let alone in the Pacific. Same-sex marriage is not recognised and village and church life is conservative. Resorts and Suva are relaxed; public affection of any kind is out of place in a village.",
+          "severity": "important",
+          "do": "Be as open as you like in Suva and resorts; be low-key in villages",
+          "dont": "Don't expect village or church attitudes to match the constitution"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "A bus rattles past you on the Coral Coast and half the passengers shout 'Bula!' out of the window. What do you do?",
+      "options": [
+        "Shout 'Bula!' back and wave",
+        "Smile politely and keep walking",
+        "Assume they want something and ignore it",
+        "Wave but say nothing — you don't speak Fijian"
+      ],
+      "answer": 0,
+      "explain": "Bula is a call-and-response, not a formality. Returning it is the single easiest thing you can do to be liked in Fiji.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You've been invited to spend the afternoon in a village on Viti Levu. What goes in your bag?",
+      "options": [
+        "A bottle of Fijian rum for the chief",
+        "Sweets and pens for the children",
+        "A half-kilo bundle of waka (kava root) from the market",
+        "Nothing — showing up is the gift"
+      ],
+      "answer": 2,
+      "explain": "Waka is presented in the sevusevu ceremony, which formally makes you a guest of the chief. Alcohol is the wrong gift, and many villages ban it outright.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "The bilo of kava is handed to you at a sevusevu. What's the sequence?",
+      "options": [
+        "Sip it, pass it to the next person, clap twice",
+        "Say vinaka, drink half, put the bilo down",
+        "Clap three times, drink slowly, clap once more",
+        "Clap once, drink it all in one go, clap three times and say maca"
+      ],
+      "answer": 3,
+      "explain": "One clap to receive, drink it down in a single go, three claps and 'maca' — empty — to finish. Ask for 'low tide' if you want a smaller cup.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You're walking from your resort to the village next door for lunch. What changes?",
+      "options": [
+        "Nothing — you're a paying guest either way",
+        "Cap and sunglasses off, knees and shoulders covered, bag in your hand",
+        "Swap sandals for closed shoes and keep the hat on for the sun",
+        "Put on your smartest resort wear, hat included"
+      ],
+      "answer": 1,
+      "explain": "In a village only the chief wears headwear, shoulder-slung bags read as disrespectful, and knees and shoulders stay covered. A cheap sulu solves all of it.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You ask a Fijian colleague whether the boat can leave at seven. He smiles and says 'we'll see'. What has he told you?",
+      "options": [
+        "Yes, seven is confirmed",
+        "He didn't understand the question",
+        "It probably can't happen, and he's being gentle about it",
+        "He's waiting for you to offer more money"
+      ],
+      "answer": 2,
+      "explain": "Direct refusal embarrasses both people, so a soft 'maybe' or 'we'll see' is usually a no. Ask when it could work instead of whether it will.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "A friend's small son proudly shows you his drawing and you're delighted with it. What do you not do?",
+      "options": [
+        "Ruffle his hair",
+        "Crouch down to his height",
+        "Say vinaka vakalevu",
+        "Ask him to explain the picture"
+      ],
+      "answer": 0,
+      "explain": "The head is tapu in Fijian thinking, and that applies to children too. Praise the drawing, not the hair.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "It's Sunday morning in a village on Taveuni and it's thirty degrees. What's the plan?",
+      "options": [
+        "A swim off the village beach, then lunch",
+        "A snorkelling trip with music on the boat",
+        "A long run through the village and back",
+        "Church, then a big lunch and a very slow afternoon"
+      ],
+      "answer": 3,
+      "explain": "The Methodist Sabbath still shapes village Sundays — swimming, fishing, work and loud music mostly stop. Visitors are genuinely welcome at the singing.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "First meeting with a Suva company. Forty minutes in, you've talked about rugby, families and the weather. What now?",
+      "options": [
+        "Cut in and put your proposal on the table",
+        "Stay with it — this is talanoa, and the business comes next time",
+        "Apologise for wasting their time and leave",
+        "Ask for a decision before you fly out tomorrow"
+      ],
+      "answer": 1,
+      "explain": "Talanoa builds the relationship the deal will sit on, and decisions usually travel up to someone not in the room. Pushing for a same-day yes gets you an empty one.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "An Indo-Fijian family in Nadi serves you roti and curry, and there's no cutlery on the table. What do you do?",
+      "options": [
+        "Ask for a knife and fork straight away",
+        "Eat with whichever hand is more comfortable",
+        "Tear the roti with your right hand and scoop with it",
+        "Wait until someone else starts, then copy their left hand"
+      ],
+      "answer": 2,
+      "explain": "The right hand does all the eating and the left stays off the food. Cutlery is available if you ask, but the roti is the spoon.",
+      "difficulty": 3,
+      "category": "dining"
+    },
+    {
+      "q": "A Suva taxi driver offers you a flat 'special price' for a ten-minute ride across town. What's the right response?",
+      "options": [
+        "Ask him to use the meter",
+        "Accept — it's what everyone pays",
+        "Halve the number and negotiate from there",
+        "Get out and take the bus instead"
+      ],
+      "answer": 0,
+      "explain": "Meters are required for town trips in Suva, Nadi and Lautoka, and the metered fare is almost always cheaper than the offered flat rate.",
+      "difficulty": 2,
+      "category": "publicLife"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Bula",
+      "roman": "Bula",
+      "english": "Hello (literally: life, health)",
+      "context": "The universal greeting — shout it back at anyone who shouts it at you"
+    },
+    {
+      "native": "Vinaka vakalevu",
+      "roman": "Vinaka vakalevu",
+      "english": "Thank you very much",
+      "context": "'Vinaka' alone is fine; add vakalevu when you really mean it"
+    },
+    {
+      "native": "Kerekere",
+      "roman": "Kerekere",
+      "english": "Please / I ask a favour",
+      "context": "Softens any request; it's also the name of Fiji's sharing custom"
+    },
+    {
+      "native": "Tulou",
+      "roman": "Tulou",
+      "english": "Excuse me (passing close by)",
+      "context": "Say it as you stoop past anyone seated on a mat or on the ground"
+    },
+    {
+      "native": "Vosoti au",
+      "roman": "Vosoti au",
+      "english": "Sorry / forgive me",
+      "context": "For a real apology; a quick 'sori' covers small bumps"
+    },
+    {
+      "native": "Moce",
+      "roman": "Moce",
+      "english": "Goodbye",
+      "context": "Said on leaving and at bedtime; c is pronounced 'th', so MOH-thay"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Buy half a kilo of waka before any village visit — it's your entry ticket",
+    "Hat off, sunglasses off, bag in hand, knees and shoulders covered in a village",
+    "Say tulou and stoop whenever you pass in front of someone sitting down",
+    "One clap, drink the bilo in one go, three claps, say maca",
+    "Keep Sunday gentle — church, lunch, and no swimming off a village beach",
+    "Carry small notes; buses, markets and taxis rarely break a F$50"
+  ],
+  "taboos": [
+    {
+      "title": "Cannabis and other drugs",
+      "why": "Fiji prosecutes drug possession hard, including small amounts of cannabis, and visitors do go to prison for it. There is no medical or recreational carve-out."
+    },
+    {
+      "title": "Turtle shell, coral and clam souvenirs",
+      "why": "Sea turtle products, giant clam shells and hard coral are protected species. Buying them funds the trade and they will be seized at customs on the way home, with fines attached."
+    },
+    {
+      "title": "A flat refusal of the kava bowl",
+      "why": "The bilo is the village's welcome in physical form. If you can't drink it, say so warmly before the ceremony starts and ask for 'low tide' — a hard no mid-ceremony reads as rejecting the whole household."
+    },
+    {
+      "title": "Losing your temper in public",
+      "why": "Raised voices are shocking here and cost you every ounce of goodwill. Fijians go quiet and formal when shouted at, and whatever you wanted quietly stops being possible."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Quick raise of both eyebrows",
+      "meaning": "Yes, hello, or 'I agree' — Fiji's most common silent reply",
+      "warning": false
+    },
+    {
+      "gesture": "Beckoning with one finger, palm up",
+      "meaning": "Reads as summoning an animal; use your whole hand, palm down, fingers scooping",
+      "warning": true
+    },
+    {
+      "gesture": "Touching or patting someone's head",
+      "meaning": "The head is tapu, so this offends even with children and close friends",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Fiji's rugby sevens gold in Rio was the country's first Olympic medal of any colour — the government declared a public holiday and put the whole team on a commemorative seven-dollar banknote.",
+    "The 180th meridian runs straight through Taveuni, where a painted signpost lets you stand with one foot in today and one in tomorrow.",
+    "The Sawau clan on Beqa island walk barefoot across white-hot stones, an ability their ancestors are said to have received from a spirit trapped in an eel.",
+    "Fijian spelling is a pronunciation guide in disguise: c is 'th', b is 'mb' and q is 'ngg' — which is why Nadi is 'Nandi' and Beqa is 'Mbengga'."
+  ],
+  "tipping": {
+    "summary": "Not a Fijian custom — resorts run a shared staff fund instead of individual tips",
+    "restaurant": "Not expected; round up in tourist restaurants if you like",
+    "taxi": "Round up to the next dollar; no tip on a metered fare",
+    "hotel": "Put it in the resort's shared staff fund box",
+    "cafeBar": "Leave the coins from your change, or nothing at all"
+  },
+  "bestPhrase": "Bula vinaka (hello and good health) — greeting, toast and icebreaker in one"
+}

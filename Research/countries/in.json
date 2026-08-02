@@ -1,0 +1,688 @@
+{
+  "id": "in",
+  "tagline": "Left hand down, shoes off, and never refuse the chai",
+  "overview": "India isn't one culture, it's a couple of dozen stacked on top of each other, and the distance between Kerala and Punjab is roughly the distance between Portugal and Poland. What holds nearly everywhere: age and status earn visible deference, the right hand does all the work, and hospitality is close to a religious obligation. Expect noise, warmth, personal questions within ten minutes, and far more generosity than you'll be comfortable accepting.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 2,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 5,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "नमस्ते",
+    "roman": "Namaste",
+    "english": "Hello",
+    "note": "Palms pressed together at chest height, fingers pointing up, with a small bow of the head — no touching required, which is exactly why it works with everyone."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "A greeting in India quietly places people: who is older, who is senior, where you're from. Get the gesture and the title right and doors open remarkably fast.",
+      "rules": [
+        {
+          "title": "Namaste beats a handshake",
+          "body": "Press your palms together at chest height and say namaste with a slight bow of the head. It crosses every religion, gender and age gap without anyone touching, which is precisely why it's the safe default. Men shake hands with men freely in cities and offices, and a handshake plus namaste is common in business.",
+          "severity": "important",
+          "do": "Press palms together at your chest and say namaste with a small bow",
+          "dont": "Don't put your hand out to a woman — wait to see if she offers hers first"
+        },
+        {
+          "title": "Switch greetings by region and faith",
+          "body": "Namaste is the Hindi-belt default, but Tamil Nadu says vanakkam, Maharashtra and Bengal say namaskar, Sikhs greet with sat sri akal, and Muslims with assalamu alaikum (you reply walaikum assalam). Using the local one is a tiny effort with an outsized payoff. Assuming Hindi works everywhere is the mistake — much of the south simply doesn't speak it.",
+          "severity": "good-to-know",
+          "do": "Learn the greeting of the state you're in — vanakkam in Tamil Nadu",
+          "dont": "Don't open in Hindi in Chennai or Bengaluru and expect a warm response"
+        },
+        {
+          "title": "Add -ji to almost every name",
+          "body": "The suffix -ji is India's all-purpose respect marker: Sharma-ji, Anil-ji, even haan-ji for a polite yes. It costs nothing and instantly moves you from foreigner to someone who's been paying attention. Sir and madam are used sincerely here, never sarcastically, and you'll be called both constantly.",
+          "severity": "important",
+          "do": "Say Sharma-ji, or sir and madam, to anyone older or senior to you",
+          "dont": "Don't first-name someone twenty years your senior at a first meeting"
+        },
+        {
+          "title": "Everyone is Uncle, Aunty, Bhaiya or Didi",
+          "body": "Kinship terms get used with strangers all day long. Anyone your parents' age is Uncle or Aunty; a slightly older shopkeeper, driver or waiter is bhaiya (brother) or didi (sister). It reads as warm rather than presumptuous, and it beats shouting 'excuse me' across a shop.",
+          "severity": "good-to-know",
+          "do": "Call the auto driver bhaiya and your host's mother Aunty",
+          "dont": "Don't use Uncle or Aunty for someone roughly your own age"
+        },
+        {
+          "title": "Greet the eldest person first",
+          "body": "Walk into a room and your eyes should find the oldest person before anyone else. At family gatherings younger Indians bend to touch an elder's feet for a blessing; you are not expected to, and a namaste with a deeper bow is your equivalent. Going straight to your own-age friend and leaving the grandmother unacknowledged is the thing people notice and remember.",
+          "severity": "important",
+          "do": "Find the oldest person in the room and greet them before anyone else",
+          "dont": "Don't stay seated when an elder walks into the room — stand up"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Indian meals are communal, relentlessly generous and run late — dinner at a home rarely lands before nine. The mechanics of eating matter more here than the manners of the table.",
+      "rules": [
+        {
+          "title": "Right hand only, always",
+          "body": "The left hand is reserved for the bathroom and for shoes, so it never touches food, never passes a dish and never hands over money. Eat, serve, pay and receive with your right. If you're left-handed, say so once and do your best — people notice, and they'll forgive the effort.",
+          "severity": "essential",
+          "do": "Eat, pass dishes and hand over money with your right hand",
+          "dont": "Don't reach into a shared bowl or hand anyone anything with your left hand"
+        },
+        {
+          "title": "Fingertips, not your whole palm",
+          "body": "In the north you tear roti with the fingers of your right hand and pinch up curry with it, keeping the food at your fingertips rather than smeared to your wrist. South India is more relaxed: rice, sambar and curd get mixed and scooped with the whole hand and nobody blinks. Cutlery exists everywhere and using it is fine, but wash your hands at the basin first and try the local way at least once.",
+          "severity": "important",
+          "do": "Wash at the basin, tear roti one-handed, and scoop with your fingertips",
+          "dont": "Don't lick your fingers mid-meal or wipe them on the tablecloth"
+        },
+        {
+          "title": "Nothing off your plate is shareable",
+          "body": "Once your lips or fingers have touched food it becomes jhoota — echil in Tamil, engili in Telugu — and is considered unfit for anyone else. Break a piece off before you bite if you want to share it, and when a water bottle goes round, pour into your mouth without letting your lips touch the rim.",
+          "severity": "important",
+          "do": "Break off a piece before you bite it if you intend to share",
+          "dont": "Don't offer a half-eaten samosa or return a licked spoon to a shared dish"
+        },
+        {
+          "title": "Ask what the table eats before ordering",
+          "body": "Vegetarianism here is a rule rather than a preference, and in some households food that has merely shared a kitchen with meat is a problem. Most Hindus won't eat beef, most Muslims won't eat pork, and Jains also avoid onion, garlic and root vegetables. Ask first, then order, and never wave a piece of chicken at someone to be sociable.",
+          "severity": "essential",
+          "do": "Ask whether anyone is vegetarian or Jain before ordering for the table",
+          "dont": "Don't order beef in a mixed group or push meat towards a vegetarian"
+        },
+        {
+          "title": "Dinner is late and the host pays",
+          "body": "An eight o'clock invitation means snacks, drinks and two hours of conversation before food appears around nine-thirty or ten, and guests often leave shortly after eating. Whoever invited you pays and will physically wrestle you for the bill; a token protest is polite, actually winning is not. Eat something in the afternoon so you're still standing when dinner arrives.",
+          "severity": "important",
+          "do": "Snack at four so you can survive until the food lands at ten",
+          "dont": "Don't insist on splitting the bill when someone has invited you out"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Atithi devo bhava — the guest is god — is not just a tourism slogan. Being fed, watered and fussed over is the entire point of your visit, and your job is to receive it graciously.",
+      "rules": [
+        {
+          "title": "Shoes come off at the door",
+          "body": "Look for the pile of sandals outside the doorway and add yours to it. This covers homes, temples, gurdwaras, mosques, many small shops and plenty of offices. Socks are fine indoors and genuinely worth carrying for temple courtyards that hit fifty degrees by midday.",
+          "severity": "essential",
+          "do": "Leave your shoes outside with everyone else's, without waiting to be asked",
+          "dont": "Don't walk into a home, temple or prayer room with shoes on"
+        },
+        {
+          "title": "Bring mithai, not a bottle",
+          "body": "A box of mithai (Indian sweets), dry fruits or good chocolate is the standard house gift and always right at festivals. Skip alcohol unless you know for certain your hosts drink, skip leather for Hindu hosts, and skip white flowers, which belong at funerals. Wrap in red, green or yellow rather than black or white.",
+          "severity": "important",
+          "do": "Bring a box of mithai or dry fruits, handed over with your right hand",
+          "dont": "Don't bring whisky, leather goods or white flowers to a family home"
+        },
+        {
+          "title": "Cash gifts end in one rupee",
+          "body": "At weddings, birthdays and festivals money is given as shagun in odd amounts: 101, 501, 1,100, 2,100 rupees. The extra rupee keeps the number indivisible so the blessing keeps going, which makes a flat 500 read as both unlucky and slightly lazy. Decorated envelopes for exactly this are sold at every stationery shop.",
+          "severity": "good-to-know",
+          "do": "Give 501 or 1,100 rupees rather than 500 or 1,000",
+          "dont": "Don't hand over a round-numbered cash gift at a wedding"
+        },
+        {
+          "title": "Gifts get set aside, not opened",
+          "body": "Hand a gift over with your right hand or both hands and expect it to be placed quietly to one side rather than unwrapped in front of you. That isn't indifference — tearing into a present while the giver watches looks greedy. Younger urban families increasingly open things immediately, so read the room and follow.",
+          "severity": "good-to-know",
+          "do": "Present a gift with both hands and let your host put it aside",
+          "dont": "Don't press your host to open your gift while you watch"
+        },
+        {
+          "title": "Say yes to the chai",
+          "body": "You'll be offered tea, then water, then biscuits, then a full meal, and a flat refusal reads as refusing the person rather than the tea. Decline once if you must and expect to be asked twice more; the graceful move is accepting a small amount and leaving a little in the cup. Leaving an Indian home having consumed nothing at all genuinely upsets a host.",
+          "severity": "important",
+          "do": "Accept at least a cup of chai or a glass of water in someone's home",
+          "dont": "Don't say 'no thanks' once and assume the negotiation is over"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Indians rarely say no outright, and the directness that feels efficient to you can land as brutal here. Listen to how something is said rather than only to the words.",
+      "rules": [
+        {
+          "title": "Learn to hear a soft no",
+          "body": "'I'll try', 'we'll see', 'maybe', 'let me check' and a long pause are all polite refusals. A flat no would embarrass both parties, so it gets dressed up, and pressing for a firm answer usually produces a firmer-sounding yes rather than the truth. Ask when something will happen and by what date, not whether it will.",
+          "severity": "important",
+          "do": "Ask 'by which date?' instead of 'can you do this?'",
+          "dont": "Don't treat 'I'll try' as a commitment or demand a blunt yes or no"
+        },
+        {
+          "title": "The head wobble is not a no",
+          "body": "The side-to-side tilt of the head is one of India's great communication tools and means, depending on speed and context, yes, okay, I understand, go on, or fair enough. A slow gentle wobble is warm agreement; a quick one is 'sure, fine'. Nobody will ever explain it to you and everybody will use it.",
+          "severity": "good-to-know",
+          "do": "Read the head tilt as agreement, then confirm the detail in words",
+          "dont": "Don't read the head wobble as confusion, refusal or disagreement"
+        },
+        {
+          "title": "Personal questions are friendliness",
+          "body": "Within ten minutes a stranger may ask your salary, your marital status, why you have no children, your religion and what your father does. It's how rapport gets built rather than an interrogation, and vagueness delivered with a laugh is a perfectly acceptable answer. Ask the same questions back and you'll be considered excellent company.",
+          "severity": "good-to-know",
+          "do": "Deflect with humour — 'not enough!' handles the salary question",
+          "dont": "Don't act offended or lecture anyone about privacy; it lands badly"
+        },
+        {
+          "title": "Speak Indian English, not yours",
+          "body": "Indian English is a confident dialect of its own: do the needful, kindly revert, prepone (the opposite of postpone), out of station, what is your good name. The real trap is numbers — a lakh is 100,000 and a crore is 10 million, and prices, salaries and news headlines are all quoted that way. Learn those two words before you negotiate anything.",
+          "severity": "important",
+          "do": "Convert lakh (100,000) and crore (10 million) instantly in your head",
+          "dont": "Don't correct anyone's English or mimic the phrasing for laughs"
+        },
+        {
+          "title": "Criticise in private, praise in public",
+          "body": "Publicly correcting an employee, a driver or a junior colleague causes a loss of face that long outlasts whatever you were trying to fix. Take the person aside instead, and stay calm — raising your voice loses you the room even when you are completely right. A junior lowering their eyes with a senior is deference, not evasion.",
+          "severity": "important",
+          "do": "Raise problems one to one, and hand out praise in front of others",
+          "dont": "Don't dress anyone down in front of colleagues, family or customers"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "India reads clothing as a statement about how seriously you take yourself. The metros are increasingly relaxed; step outside them and covered shoulders and knees stop being optional.",
+      "rules": [
+        {
+          "title": "Cover shoulders and knees by default",
+          "body": "In Mumbai's Bandra or south Delhi you'll see everything, but across most of the country women in strappy tops or short shorts draw sustained staring, and men in shorts read as either a schoolboy or a labourer. Loose long trousers and a sleeved top are cooler than you expect and remove the problem entirely. Small towns and pilgrimage cities are stricter than anywhere else.",
+          "severity": "important",
+          "do": "Wear loose long trousers and cover your shoulders outside the big cities",
+          "dont": "Don't wear short shorts or a strappy top in a small town or holy city"
+        },
+        {
+          "title": "Temples have a door protocol",
+          "body": "Shoes come off outside, usually at a counter for a few rupees, and at many Hindu temples leather belts, wallets and bags must be left behind too. At a Sikh gurdwara everyone covers their head, men included, and scarves are handed out at the entrance. At a mosque, women cover their hair and everyone covers their legs.",
+          "severity": "essential",
+          "do": "Cover your head at a gurdwara and leave leather at the temple counter",
+          "dont": "Don't wear shoes, a leather belt or a short skirt into a place of worship"
+        },
+        {
+          "title": "Some temples don't admit non-Hindus",
+          "body": "The Jagannath temple in Puri, Guruvayur in Kerala and a number of other major temples restrict entry to Hindus, and it's posted on a sign at the gate rather than open to discussion. Several South Indian temples also require men to remove their shirt and wear a dhoti or mundu inside, hired at the gate. Read the sign before you queue, and don't argue with the man on the door.",
+          "severity": "essential",
+          "do": "Read the entry sign, and hire a dhoti at the gate if men are asked to",
+          "dont": "Don't try to talk your way past a Hindus-only sign at a temple"
+        },
+        {
+          "title": "Swimwear stops at the sand",
+          "body": "Bikinis are unremarkable on the tourist beaches of Goa, Gokarna and parts of Kerala; topless sunbathing is not acceptable anywhere in India. The moment you leave the sand, put clothes on — wandering through a fishing village in swimwear is the classic tourist misstep. You'll notice local women swimming fully dressed, salwar kameez and all.",
+          "severity": "important",
+          "do": "Throw a kurta or shirt over your swimwear the second you leave the beach",
+          "dont": "Don't sunbathe topless or walk around a beach town in only swimwear"
+        },
+        {
+          "title": "A dupatta is your most useful item",
+          "body": "One long light scarf covers your head at a gurdwara, your shoulders at a temple, your face on a dusty auto ride and your legs on an over-air-conditioned bus. Buying and wearing a kurta or salwar kameez reads as respect rather than dress-up, and you'll be complimented for it constantly. Stick to cotton and linen; synthetics are unbearable from March to October.",
+          "severity": "good-to-know",
+          "do": "Carry a cotton dupatta or scarf in your day bag every single day",
+          "dont": "Don't pack synthetic fabrics for travel between March and October"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Indian business runs on relationships, hierarchy and WhatsApp, in that order. Dress smart — shirt and trousers as a minimum, suits in Mumbai finance, jeans and a collar in Bengaluru tech.",
+      "rules": [
+        {
+          "title": "You be on time; the meeting won't be",
+          "body": "Indian Stretchable Time is a joke Indians make about themselves, and it holds socially — arrive thirty to sixty minutes after a party's stated start. Business is different: multinationals and Bengaluru tech run to the clock, and being late as the visitor marks you as unserious. Build slack into the day, because Mumbai and Bengaluru traffic will eat an hour without warning.",
+          "severity": "important",
+          "do": "Be punctual for business and an hour late for a house party",
+          "dont": "Don't stack back-to-back meetings across a city; traffic will destroy it"
+        },
+        {
+          "title": "Talk to the most senior person",
+          "body": "Decisions sit at the top and juniors will not contradict a boss in the room, so a meeting where everyone nods may have decided precisely nothing. Work out who actually signs, address them directly as sir or madam, and don't route around them to a junior who seems more responsive. Wait for the senior person to sit first and to end the meeting.",
+          "severity": "important",
+          "do": "Identify who really signs off and invest the relationship there",
+          "dont": "Don't go around a senior contact to their junior for a faster yes"
+        },
+        {
+          "title": "Cards go out with the right hand",
+          "body": "Offer and accept business cards with your right hand or both hands, take a moment to genuinely read the card, then place it on the table in front of you rather than in a back pocket. Titles and degrees are printed on them for a reason: they tell you the seniority you're dealing with. Bring far more cards than you think you'll need.",
+          "severity": "good-to-know",
+          "do": "Read the card, register the title, and set it on the table beside you",
+          "dont": "Don't take a card with your left hand or push it into a back pocket"
+        },
+        {
+          "title": "Chai first, business second",
+          "body": "A first meeting is often mostly tea, family, cricket and where you studied, and opening your laptop to skip that reads as cold and slightly insulting. Deals take several meetings, and terms you thought were settled can reopen at the final stage — that's normal negotiation here, not bad faith. Trust in the individual matters more than the logo on your card.",
+          "severity": "important",
+          "do": "Accept the chai and give twenty minutes to personal conversation first",
+          "dont": "Don't push for a decision in the first meeting or turn down the tea"
+        },
+        {
+          "title": "WhatsApp is the office",
+          "body": "Numbers get exchanged at the first meeting and the real work happens in WhatsApp groups, frequently outside working hours and frequently with good-morning graphics attached. Email is slower and far more formal, with 'Dear Sir' and 'kindly do the needful' as standard furniture. Don't schedule anything critical in Diwali week — the country effectively closes.",
+          "severity": "important",
+          "do": "Share your number and expect to be added to a project WhatsApp group",
+          "dont": "Don't rely on email alone for anything urgent, or plan a deal for Diwali"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Indian public space is dense, loud and improvisational, and it works far better than it looks. Adjust your expectations of queues, silence and personal space sharply downwards.",
+      "rules": [
+        {
+          "title": "Queues compress, so hold your place",
+          "body": "Lines at ticket counters, temples and security exist but they're elastic, and standing back politely simply moves you backwards. Stand close to the person in front, keep your bag between your feet, and reclaim your spot with a friendly word rather than outrage. Many counters run a separate and much shorter ladies' queue.",
+          "severity": "good-to-know",
+          "do": "Stand close, keep contact with the queue, use the ladies' line if eligible",
+          "dont": "Don't leave a polite metre of space and expect to keep your place"
+        },
+        {
+          "title": "Women-only carriages are enforced",
+          "body": "The first coach of the Delhi Metro and the ladies' compartments on Mumbai's local trains are legally reserved for women, and men who board are fined and loudly ejected. There are also women-only seats on buses and separate, faster security queues at every station. Women travellers should use them: they're markedly calmer at rush hour.",
+          "severity": "essential",
+          "do": "Look for the pink signage and use the women's carriage, seats and queue",
+          "dont": "Don't board the women's coach as a man, even for a single stop"
+        },
+        {
+          "title": "Fix the fare before you move",
+          "body": "Use Uber, Ola or Rapido where they operate; where they don't, agree the auto-rickshaw price before you sit down or insist on the meter. Prepaid taxi booths at airports and big stations are the least stressful option going. Bargain in markets and with drivers, never in malls, branded shops or restaurants, and never over a fifty-rupee plate of street food.",
+          "severity": "important",
+          "do": "Agree the fare or start the meter before the auto pulls away",
+          "dont": "Don't haggle over street food or in a fixed-price shop"
+        },
+        {
+          "title": "Ask before you photograph anyone",
+          "body": "Photographing people, especially women and children, without asking is the fastest way to turn a friendly street hostile, and 'no' does happen. Military installations, some bridges and border areas are legally off limits, many temple sanctums ban cameras outright, and drones need prior permission. When strangers ask for a selfie with you, and they will, that's a compliment rather than a scam.",
+          "severity": "important",
+          "do": "Ask first, show them the photo afterwards, and stop if told no",
+          "dont": "Don't photograph soldiers, airports, bridges or inside a temple sanctum"
+        },
+        {
+          "title": "Public affection reads differently here",
+          "body": "Two men holding hands or walking arm in arm is ordinary friendship with nothing romantic implied, while a couple kissing in public draws stares and occasionally police attention under public obscenity law. Hand-holding between couples is fine in the metros and Goa and awkward almost everywhere else. Car horns, meanwhile, mean 'I am here', not 'I am furious' — nobody is having a road-rage incident.",
+          "severity": "important",
+          "do": "Keep couple affection to hand-holding, and mostly to cities and beaches",
+          "dont": "Don't kiss or embrace a partner in public, especially outside the metros"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "India is majority Hindu with roughly two hundred million Muslims and large Sikh, Christian, Jain, Buddhist and Parsi populations. Religion is visible, everyday, and not a subject that wants your opinions.",
+      "rules": [
+        {
+          "title": "Feet are the bottom of everything",
+          "body": "Don't point the soles of your feet at a person, a shrine or an altar, don't step over someone lying on the floor, and never touch a book, money or a musical instrument with your foot. If you do it by accident, touch the object then your forehead or chest — everyone sees the apology and the matter closes instantly. Feet are washed before entering a temple for exactly this reason.",
+          "severity": "important",
+          "do": "Tuck your feet under you when sitting on the floor near a shrine",
+          "dont": "Don't stretch your legs towards a person, a deity or a stack of books"
+        },
+        {
+          "title": "Beef is a legal issue, not a diet choice",
+          "body": "Cows are sacred to most Hindus, and slaughter or possession of beef is a criminal offence in Uttar Pradesh, Gujarat, Haryana, Madhya Pradesh, Maharashtra and other states, carrying years in prison. Beef is legally and openly eaten in Kerala, Goa, West Bengal and the northeast. Mob violence over cattle transport has killed people, so this is not a subject to be casual about.",
+          "severity": "essential",
+          "do": "Eat beef only where it's legal and normal — Kerala, Goa, Nagaland",
+          "dont": "Don't buy, carry or joke about beef in northern and western states"
+        },
+        {
+          "title": "Drug laws will ruin your trip",
+          "body": "The NDPS Act treats even modest quantities of hashish or charas seriously, with mandatory minimum sentences of ten years for commercial amounts and months on remand before you see a courtroom. Goa, Manali and Kasol see regular busts of foreigners and bail is slow and difficult. Whatever the friendly guy on the beach implies, none of this is tolerated.",
+          "severity": "essential",
+          "do": "Say no, walk away, and never let anyone put anything in your bag",
+          "dont": "Don't buy charas in Goa, Manali or Kasol however casually it's offered"
+        },
+        {
+          "title": "Alcohol rules change at the state line",
+          "body": "Gujarat, Bihar, Nagaland and Mizoram are dry states; in Gujarat foreign visitors can obtain a permit through licensed hotels, while Bihar enforces its ban hard. Legal drinking ages run from eighteen to twenty-five depending on the state, national holidays are 'dry days' with every bar shut, and drinking in public or in a moving car is illegal almost everywhere.",
+          "severity": "essential",
+          "do": "Check the state's rules before you land, and get a permit in Gujarat",
+          "dont": "Don't carry alcohol into Bihar or Gujarat, or drink openly in the street"
+        },
+        {
+          "title": "LGBTQ+ India: legal, not yet equal",
+          "body": "The Supreme Court decriminalised gay sex in 2018, transgender people have legal recognition, and Delhi, Mumbai and Bengaluru have visible Pride events and a real social scene. Same-sex marriage is not recognised, and attitudes outside the big cities are considerably more conservative, with plenty of Indians not out to their own families. Hotels rarely question two men or two women sharing a room.",
+          "severity": "essential",
+          "do": "Apply the same public discretion any couple uses here and you'll be fine",
+          "dont": "Don't assume small-town India shares the metros' comfort with being out"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You're introduced to a colleague's grandmother at a family dinner in Delhi. What's the safest greeting?",
+      "options": [
+        "Offer a firm handshake and say hello",
+        "Kiss her lightly on both cheeks",
+        "Press your palms together and say namaste with a small bow",
+        "Wave from the doorway and take a seat"
+      ],
+      "answer": 2,
+      "explain": "Namaste crosses every gender, age and religious line without physical contact, which is why it never misfires. A deeper bow signals extra respect for an elder.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "Your host is Anil Sharma and he's twenty years your senior. How do you address him?",
+      "options": [
+        "Anil, straight away",
+        "Mister Anil",
+        "Sharma, no title needed",
+        "Anil-ji or Sharma-ji"
+      ],
+      "answer": 3,
+      "explain": "The -ji suffix is the standard marker of respect and is used constantly. Sir also works; bare first names for elders do not.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "A thali arrives and there's no cutlery on the table. Which hand do you eat with?",
+      "options": [
+        "Whichever is more comfortable",
+        "Left, keeping the right clean for your glass",
+        "Right hand only",
+        "Both, tearing the bread between them"
+      ],
+      "answer": 2,
+      "explain": "The left hand is reserved for the bathroom, so it never touches food or a shared dish. Left-handed visitors should mention it once and then do their best.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You've taken one bite of a samosa and want to offer the rest to your friend. What's the move?",
+      "options": [
+        "Break a piece off before you bite, then hand that over",
+        "Offer the rest — sharing is a compliment",
+        "Wipe it clean and pass it along",
+        "Ask the waiter to cut it in half"
+      ],
+      "answer": 0,
+      "explain": "Food your mouth has touched becomes jhoota and can't be given to anyone else. Split it before you bite and the problem never arises.",
+      "difficulty": 3,
+      "category": "dining"
+    },
+    {
+      "q": "You're invited to a Mumbai family's home for Diwali. What do you bring?",
+      "options": [
+        "A good bottle of whisky",
+        "White lilies wrapped in cellophane",
+        "A box of mithai or dried fruit",
+        "A leather wallet"
+      ],
+      "answer": 2,
+      "explain": "Sweets and dry fruits are the standard festival gift. Alcohol assumes your hosts drink, white flowers belong at funerals, and leather is a problem in Hindu homes.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You're giving cash at an Indian wedding. Which amount looks right?",
+      "options": [
+        "5,000 rupees exactly",
+        "5,001 rupees",
+        "4,999 rupees",
+        "5,050 rupees"
+      ],
+      "answer": 1,
+      "explain": "Shagun money ends in one rupee so the number stays indivisible and the blessing continues. Round numbers read as unlucky and a bit thoughtless.",
+      "difficulty": 3,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You ask a station clerk whether your ticket can be changed. He tilts his head side to side. What does that mean?",
+      "options": [
+        "He's saying no",
+        "He didn't hear the question",
+        "He's irritated with you",
+        "Roughly yes — he's with you"
+      ],
+      "answer": 3,
+      "explain": "The head wobble covers yes, okay, I understand and fair enough. It is almost never disagreement, though it's always worth confirming the detail in words.",
+      "difficulty": 1,
+      "category": "communication"
+    },
+    {
+      "q": "Your Indian supplier says 'we'll try our best' about your deadline. How should you read it?",
+      "options": [
+        "A firm commitment",
+        "A polite no, or serious doubt",
+        "A request for more money",
+        "A hint that he wants it in writing"
+      ],
+      "answer": 1,
+      "explain": "A flat no would embarrass both sides, so refusal arrives softened. Ask for a specific date rather than a yes-or-no answer.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You're visiting the Golden Temple, a Sikh gurdwara in Amritsar. What must you do?",
+      "options": [
+        "Cover your head and remove your shoes",
+        "Wear black or dark clothing",
+        "Pay a cash offering to enter",
+        "Fast beforehand"
+      ],
+      "answer": 0,
+      "explain": "Everyone covers their head at a gurdwara, men included, and scarves are provided at the entrance. Shoes go to the counter outside, as at temples.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You're walking from your Goa beach into the village shop in your swimwear. What's the issue?",
+      "options": [
+        "Nothing — Goa is relaxed everywhere",
+        "Swimwear is illegal anywhere in Goa",
+        "Fine on the sand, not in town — throw on a shirt and shorts",
+        "You're required to wear Indian clothing outside your hotel"
+      ],
+      "answer": 2,
+      "explain": "Beachwear is unremarkable on the sand and conspicuous the moment you leave it. Locals will be swimming fully dressed a few metres away.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You're handed a business card in a Bengaluru meeting. What do you do?",
+      "options": [
+        "Take it with your left hand and pocket it",
+        "Take it with your right or both hands, read it, place it on the table",
+        "Write your mobile number on it straight away",
+        "Nod and leave it where it is in front of them"
+      ],
+      "answer": 1,
+      "explain": "The right hand does all giving and receiving, and actually reading the card acknowledges the title on it — which tells you the seniority you're dealing with.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "A friend's house party in Delhi is called for 8pm. When do you turn up?",
+      "options": [
+        "7:55pm, to be safe",
+        "8:15pm, then leave by nine",
+        "Around 9pm — food won't appear until ten",
+        "Any time after midnight"
+      ],
+      "answer": 2,
+      "explain": "Social timing stretches: drinks and snacks fill hours before dinner lands late. Business meetings are the opposite, so be punctual for those.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You're a man on the Delhi Metro and the first carriage is noticeably emptier. Why?",
+      "options": [
+        "It's a first-class carriage",
+        "It's reserved for women",
+        "It's for luggage only",
+        "It's closed for maintenance"
+      ],
+      "answer": 1,
+      "explain": "The first coach is legally women-only, and men who board are fined and ejected. Mumbai's local trains have the same arrangement in ladies' compartments.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You want a photo of a woman in a bright sari at a Rajasthan market. What do you do?",
+      "options": [
+        "Shoot from the hip so she doesn't notice",
+        "Hand over a hundred rupees and start shooting",
+        "Photograph her from behind instead",
+        "Ask first, and take no for an answer"
+      ],
+      "answer": 3,
+      "explain": "Asking costs you nothing and often gets you a better picture plus a conversation. Shooting people covertly is what turns a warm street cold.",
+      "difficulty": 3,
+      "category": "publicLife"
+    },
+    {
+      "q": "You accidentally nudge a book on the floor with your foot. What do people expect next?",
+      "options": [
+        "Nothing at all — it's only a book",
+        "Push it aside and carry on",
+        "Touch the book, then your forehead or chest",
+        "Apologise loudly to the whole room"
+      ],
+      "answer": 2,
+      "explain": "Books and money are treated as carrying knowledge and blessing, and feet are the lowest part of the body. The touch-and-forehead gesture settles it instantly.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "You land in Ahmedabad, Gujarat, and fancy a beer. What's the situation?",
+      "options": [
+        "Gujarat is dry; foreign visitors can apply for a liquor permit",
+        "Beer is sold in every supermarket",
+        "Alcohol is served only in restaurants after 8pm",
+        "Alcohol is available only during festivals"
+      ],
+      "answer": 0,
+      "explain": "Gujarat has been dry since 1961, alongside Bihar, Nagaland and Mizoram. Foreign visitors can get a permit through licensed hotels; Bihar allows no such thing.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "नमस्ते",
+      "roman": "Namaste",
+      "english": "Hello",
+      "context": "Works as hello, goodbye and thank you, with anyone, anywhere"
+    },
+    {
+      "native": "धन्यवाद",
+      "roman": "Dhanyavaad",
+      "english": "Thank you",
+      "context": "Formal thank you; shukriya is the warmer everyday alternative"
+    },
+    {
+      "native": "सुनिए",
+      "roman": "Suniye",
+      "english": "Excuse me (listen)",
+      "context": "The polite way to catch a waiter's or a stranger's attention"
+    },
+    {
+      "native": "माफ़ कीजिए",
+      "roman": "Maaf kijiye",
+      "english": "Sorry / pardon me",
+      "context": "For apologies, and for squeezing past someone in a crowd"
+    },
+    {
+      "native": "फिर मिलेंगे",
+      "roman": "Phir milenge",
+      "english": "See you again",
+      "context": "The friendly way to leave a shop, an office or a home"
+    },
+    {
+      "native": "कितने का है?",
+      "roman": "Kitne ka hai?",
+      "english": "How much is it?",
+      "context": "The opening four words of any market negotiation"
+    },
+    {
+      "native": "ठीक है",
+      "roman": "Theek hai",
+      "english": "OK / fine / agreed",
+      "context": "Probably the most-used phrase in the country — use it freely"
+    },
+    {
+      "native": "थोड़ा कम कीजिए",
+      "roman": "Thoda kam kijiye",
+      "english": "Lower it a little",
+      "context": "Bargaining, said with a smile rather than a frown"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Eat, pass and pay with your right hand only",
+    "Carry socks — shoes come off and temple stone gets blistering",
+    "Pack a cotton scarf: instant temple head cover and dust mask",
+    "Agree the auto fare before you get in, or insist on the meter",
+    "Learn lakh and crore: 100,000 and 10 million",
+    "Say yes to the chai — refusing reads as refusing the person",
+    "Keep 10 and 20 rupee notes for tips, toilets and change",
+    "If you're a man, never board the women's metro carriage"
+  ],
+  "taboos": [
+    {
+      "title": "Asking someone their caste",
+      "why": "Caste is a live, painful and legally charged subject, and the question reads as either an insult or an audit. Educated Indians go out of their way not to raise it."
+    },
+    {
+      "title": "Debating Kashmir or Pakistan",
+      "why": "Both are tied to national identity and to real wars, and a casual foreign opinion is heard as arrogance. Listen if it comes up; never be the one who starts it."
+    },
+    {
+      "title": "Photographing cremations at the ghats",
+      "why": "Families at Varanasi's burning ghats are grieving in public, and photography is forbidden and policed by the families themselves. Guides who offer you a sneaky shot are selling you a confrontation."
+    },
+    {
+      "title": "Patting an adult on the head",
+      "why": "The head is considered the most sacred part of the body, so touching it, even affectionately, is a genuine breach. Ruffling a stranger's child's hair lands badly too."
+    },
+    {
+      "title": "Refusing prasad at a temple",
+      "why": "Prasad is food that has been offered and blessed, so turning it down rejects the blessing rather than the sweet. Accept it in your right palm and eat at least a little."
+    },
+    {
+      "title": "Blowing your nose at the table",
+      "why": "Doing it in front of food is regarded roughly the way spitting at the table would be in Europe. Step away, deal with it, wash your hands and come back."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "The head wobble",
+      "meaning": "A side-to-side tilt meaning yes, okay, I follow you, or fair enough. Almost never disagreement.",
+      "warning": false
+    },
+    {
+      "gesture": "Palm-down beckon",
+      "meaning": "Fingers scooping downward with the palm facing the ground is how you call a person over. The palm-up crooked finger is how you call a dog.",
+      "warning": true
+    },
+    {
+      "gesture": "Namaste hands",
+      "meaning": "Palms together at the chest: hello, goodbye, thank you and sorry in a single move, and never wrong in any setting.",
+      "warning": false
+    },
+    {
+      "gesture": "Touching an elder's feet",
+      "meaning": "Pranam — a younger person bends to touch an elder's feet and the elder rests a hand on their head in blessing. Common at weddings and festivals.",
+      "warning": false
+    },
+    {
+      "gesture": "Winking or whistling",
+      "meaning": "Directed at a woman, both read as an explicit sexual advance and can escalate quickly. Keep them entirely to yourself.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Indian banknotes carry the denomination in seventeen languages — Hindi and English on the front, fifteen more on a panel on the back.",
+    "Indian Railways moves around twenty-four million passengers a day, roughly the population of Australia, every single day.",
+    "The Kumbh Mela is the largest gathering of humans on earth; the 2025 Prayagraj mela counted attendances in the hundreds of millions.",
+    "India has no national language — Hindi and English are the official languages of the Union, and each state sets its own alongside them.",
+    "The word shampoo comes from the Hindi champo, to press or knead, and entered English through an Indian-run bathhouse in Brighton.",
+    "India processes more real-time digital payments than any other country, and the same QR code works at a bank and at a roadside chai stall."
+  ],
+  "tipping": {
+    "summary": "Expected in cities but modest — round up everywhere, 5-10% at sit-down restaurants",
+    "restaurant": "5-10%; check whether service charge is already on the bill",
+    "taxi": "Round up to the next 10 rupees; nothing needed on apps",
+    "hotel": "50-100 rupees per bag, 100 a day for housekeeping",
+    "cafeBar": "Leave the coins; nothing at all at a chai stall"
+  },
+  "bestPhrase": "Namaste (नमस्ते) — hello, goodbye and thank you in one gesture, palms together at your chest"
+}

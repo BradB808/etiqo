@@ -1,0 +1,464 @@
+{
+  "id": "af",
+  "tagline": "A guest is sacred — and the rules are not optional",
+  "overview": "Afghanistan runs on two forces at once: an extraordinary, almost overwhelming tradition of hospitality, and a strict religious and political order enforced by the current authorities. A stranger who behaves respectfully will be fed, sheltered and defended by people with very little to spare — but the room for error on dress, alcohol, photography and politics is close to zero. Move slowly, follow your host's lead, and let someone local tell you what is safe today, because it changes.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 2,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 5,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "السلام علیکم",
+    "roman": "As-salaam alaikum",
+    "english": "Peace be upon you",
+    "note": "Men shake with the right hand and often add the left hand on the heart; nobody offers a hand across the gender line."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "A greeting here is a conversation, not a word. The salaam opens it, and then come several rounds of enquiry about your health, your journey and your family before anyone says why they came.",
+      "rules": [
+        {
+          "title": "Salaam first, then ask after everything",
+          "body": "Say 'As-salaam alaikum' and wait for 'Wa alaikum as-salaam' back. Then come the layers — 'Chetor astid?' (how are you), 'Jan-e jur astid?' (are you well), how was the road, how is the house — asked and answered several times over without anyone actually listening to the answers. That circling is the greeting; skipping it is what feels rude.",
+          "severity": "important",
+          "do": "Return the salaam and let two or three rounds of pleasantries run their course",
+          "dont": "Don't say hello once and go straight to what you want"
+        },
+        {
+          "title": "Men: hand on heart, not on her hand",
+          "body": "Men do not shake hands with, hug or kiss women they are introduced to, and most Afghan women will not offer a hand. The correct move is a small nod with your right hand flat on your chest, from a comfortable distance. Foreign women meeting Afghan men should do exactly the same and wait to see if a hand is extended.",
+          "severity": "essential",
+          "do": "Nod with your right hand on your heart when greeting the opposite sex",
+          "dont": "Don't offer your hand, hug or kiss anyone across the gender line"
+        },
+        {
+          "title": "Greet the eldest first, with his title",
+          "body": "Age outranks everything. Stand when an older man enters, greet him before anyone else, and use the title rather than a bare name — Haji for someone who has made the pilgrimage, Ustad for a teacher or master of a craft, Kaka (uncle) for an older man you know. Between male friends, expect a handshake that becomes a light embrace with three alternating shoulder touches.",
+          "severity": "important",
+          "do": "Stand up when an elder walks in and greet the oldest person in the room first",
+          "dont": "Don't call a much older man by his first name with no title"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Meals are eaten sitting on cushions around a dastarkhan — a long cloth spread on the floor — with shared platters of rice and stew and a constant supply of naan. The rice mountain in front of you is qabuli palaw, and yes, you are expected to finish an unreasonable amount of it.",
+      "rules": [
+        {
+          "title": "Shoes off, sit low, feet tucked away",
+          "body": "Leave your shoes at the door and sit cross-legged or kneeling at the edge of the dastarkhan. Never stretch your legs out so the soles of your feet point at the food or at another guest — the sole is considered unclean and pointing it at someone is a genuine insult. If your knees give out, tuck your feet behind you rather than in front.",
+          "severity": "essential",
+          "do": "Sit cross-legged with your feet tucked under or behind you",
+          "dont": "Don't point the soles of your feet at the food, the elders or anyone else"
+        },
+        {
+          "title": "Right hand only, and never bin the naan",
+          "body": "Eat, pass and receive with the right hand; the left is reserved for washing and is not used at the cloth. Naan is treated with real reverence — you tear it and use it as a scoop, and if a piece falls, you pick it up, touch it to your lips or forehead and set it aside rather than treading on it or throwing it out. Bread in the bin genuinely upsets people.",
+          "severity": "essential",
+          "do": "Tear naan with your right hand and scoop rice and stew with it",
+          "dont": "Don't eat with your left hand or throw leftover bread away"
+        },
+        {
+          "title": "The teapot never stops on its own",
+          "body": "Green tea (chai sabz) in the north and west, black (chai siyah) in the south, poured into small handleless cups and refilled the instant they empty — often with a sugared almond or a raisin waiting at the bottom. To stop the cycle, cover the cup with your palm, leave it half full, or say 'bas, tashakor' with your hand on your heart. Draining it is read as asking for more.",
+          "severity": "good-to-know",
+          "do": "Cover your cup with your palm or leave it part-full when you've had enough",
+          "dont": "Don't empty the cup unless you want it filled again immediately"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Melmastia — hospitality offered to anyone who arrives, regardless of who they are — is a pillar of the Pashtunwali code and is taken just as seriously by Tajik, Hazara and Uzbek households. A guest is under the protection of the house, and hosts routinely spend far more than they can afford on you.",
+      "rules": [
+        {
+          "title": "You will be fed. Don't fight it",
+          "body": "Refusing a meal outright is close to refusing the household's honour, and offering money afterwards is worse — it turns a sacred duty into a transaction. Eat what you're given, praise it loudly, and repay the debt later with a gift, an invitation or a favour rather than cash. If you genuinely cannot stay, accept at least tea and a piece of bread.",
+          "severity": "important",
+          "do": "Accept the food, praise it, and repay the kindness later with a gift",
+          "dont": "Don't offer cash to a host who has fed you — it insults the whole house"
+        },
+        {
+          "title": "Bring sweets or dried fruit, never alcohol",
+          "body": "The right gift is a box of pastries from a good bakery, fresh fruit in season, or the dried fruit and nuts Afghanistan is famous for — almonds, pistachios, mulberries, raisins. Toys or sweets for the children always land well. Give and receive with the right hand or both hands, and don't be surprised if your gift is set aside unopened; opening it in front of you would look greedy.",
+          "severity": "important",
+          "do": "Arrive with pastries, seasonal fruit or a box of dried fruit and nuts",
+          "dont": "Don't bring alcohol, pork, or packaging with dogs, pigs or people on it"
+        },
+        {
+          "title": "Don't ask a man about his wife",
+          "body": "In many households the women of the family will not appear before a male guest at all, and the men's and women's areas of the house are separate. Ask after 'your family' or 'the house' in general terms rather than about a specific woman by name, and never ask to meet or photograph them. Foreign women are often the exception and may be invited into the women's side, which is a real privilege.",
+          "severity": "essential",
+          "do": "Ask after 'your family' or 'the house' rather than naming a man's wife",
+          "dont": "Don't request to meet or photograph the women of the household"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Conversation is warm, poetic and heavily cushioned. Direct refusal is avoided, commitments are hedged with God's will, and — under the current authorities — a great deal is deliberately left unsaid.",
+      "rules": [
+        {
+          "title": "The first refusal is usually politeness",
+          "body": "Dari speakers in particular practise a ritual courtesy close to Iranian taarof: offers are declined once or twice before being accepted, and prices, favours and last portions are all subject to a round of theatrical modesty. Offer three times before you believe a no, and decline once yourself before accepting something generous. Nobody is being difficult; it's the choreography.",
+          "severity": "important",
+          "do": "Offer two or three times before accepting a refusal at face value",
+          "dont": "Don't withdraw an offer the moment it's politely declined"
+        },
+        {
+          "title": "Inshallah is a real answer",
+          "body": "'Inshallah' — God willing — attaches to almost every future plan, and it can mean yes, maybe, or a gentle no depending on the tone. Nobody is lying to you; certainty about tomorrow is simply not something people claim here, and in a country where roads close and permissions change, they have a point. Confirm the morning of, and keep your schedule loose.",
+          "severity": "important",
+          "do": "Reconfirm plans on the day and build slack into every itinerary",
+          "dont": "Don't treat 'inshallah, nine o'clock' as a signed commitment"
+        },
+        {
+          "title": "Let Afghans set the political agenda",
+          "body": "People will speak carefully about the government, women's education, the previous republic and the foreign forces, and with good reason — conversations are overheard and the consequences land on them, not on you. Let your host raise politics if they want to, change the subject the moment they go quiet, and never record, quote or post what an Afghan told you privately.",
+          "severity": "essential",
+          "do": "Let your host raise politics first and drop it the moment they hesitate",
+          "dont": "Don't post, film or quote an Afghan's political views — it endangers them"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Dress is the first thing anyone reads about you, and under the current authorities it is also enforced. Modest, loose and covered is the baseline everywhere, and it tightens as you move from Kabul into the provinces.",
+      "rules": [
+        {
+          "title": "Women: loose clothes and a headscarf",
+          "body": "A long, loose tunic or abaya over trousers, sleeves to the wrist, and a headscarf covering your hair — put it on before you leave the aircraft, not after. Face covering is not required of foreign women, but carry a scarf you can pull across if you're somewhere conservative or being stared at. Black or dark, unfussy colours draw the least attention.",
+          "severity": "essential",
+          "do": "Wear a long loose tunic over trousers with your hair fully covered",
+          "dont": "Don't go out with hair uncovered or in anything tight, short or sheer"
+        },
+        {
+          "title": "Men: long trousers, sleeves, no shorts",
+          "body": "Long trousers and a sleeved shirt regardless of the temperature, and shorts only inside your own room. The local perahan tunban — a long shirt over loose trousers — is cool, cheap, easy to buy in any bazaar and makes you far less conspicuous. Avoid clothing with slogans, logos of people, or anything that looks military or tactical.",
+          "severity": "important",
+          "do": "Buy a perahan tunban in the bazaar — it's cooler and far less conspicuous",
+          "dont": "Don't wear shorts, vests, or anything camouflage or tactical-looking"
+        },
+        {
+          "title": "At a mosque or shrine, ask before entering",
+          "body": "Shoes off, everything covered, and always ask a caretaker whether non-Muslims may go in — access varies enormously, and at major shrines like the Blue Mosque in Mazar-i-Sharif it can change from week to week. Walk behind people who are praying, never in front of them or across a prayer mat, and don't photograph anyone mid-prayer.",
+          "severity": "essential",
+          "do": "Ask a caretaker whether visitors may enter, and remove your shoes first",
+          "dont": "Don't walk in front of someone praying or step on a prayer mat"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Business runs on personal trust built over tea, and on a strict seniority that decides who speaks and who decides. Nothing important is settled in a first meeting, and almost nothing is settled by email.",
+      "rules": [
+        {
+          "title": "Tea and family come before the file",
+          "body": "Expect at least twenty minutes of tea, health, family and road conditions before anyone touches the reason you're there — and expect to come back a second and third time. Deals here are made with a person, not an organisation, so the relationship is the work. Bring a local intermediary if you can; an introduction from someone trusted is worth more than any credential.",
+          "severity": "important",
+          "do": "Budget two or three meetings for what you'd do in one at home",
+          "dont": "Don't open a laptop or a proposal in the first ten minutes"
+        },
+        {
+          "title": "Friday is off, and midday stops everything",
+          "body": "Friday is the day of congregational prayer and the weekly day off; Thursday afternoon is already winding down in many offices. Around midday on Friday, everything closes for jumah. During Ramadan working hours shrink dramatically and nobody has the energy for a long meeting after about two in the afternoon.",
+          "severity": "important",
+          "do": "Schedule meetings Saturday to Wednesday, in the morning where possible",
+          "dont": "Don't ask for anything on a Friday, least of all around midday"
+        },
+        {
+          "title": "The senior man decides, the room agrees",
+          "body": "Address your remarks to the most senior person present and let him direct who speaks; juniors will not contradict him in the room even when they disagree. If you need a real objection surfaced, get it privately and afterwards. Publicly correcting a senior person costs them face and will quietly end the negotiation.",
+          "severity": "important",
+          "do": "Address the most senior person and let him route the discussion",
+          "dont": "Don't correct or contradict a senior person in front of their juniors"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Practical life here is unlike anywhere else you have travelled: no working cards, constant checkpoints, and a camera that can get you detained. Foreigners generally travel with a registered guide and a local SIM, and that is not an over-caution.",
+      "rules": [
+        {
+          "title": "Cash only — your bank does not reach here",
+          "body": "International cards, ATMs and ordinary bank transfers do not function for visitors; the banking system is cut off from the global one. Bring clean, uncreased US dollars for your whole trip and change small amounts at a licensed money exchange such as Kabul's Sarai Shahzada. Split your cash across bags and keep the day's spend in afghanis.",
+          "severity": "essential",
+          "do": "Carry crisp US dollars and change small amounts at a licensed exchange",
+          "dont": "Don't rely on ATMs, cards or wire transfers — they will not work"
+        },
+        {
+          "title": "The camera is the fastest way into trouble",
+          "body": "Photographing checkpoints, soldiers, police, government buildings, airports and bridges is prohibited and gets people detained. Ask permission for every portrait, accept a no gracefully, and never photograph a woman or a girl. Several provinces have gone further and restricted photography of living beings altogether, so take your cue from your guide rather than from what you got away with yesterday.",
+          "severity": "essential",
+          "do": "Ask permission for every portrait and put the camera down at checkpoints",
+          "dont": "Don't photograph women, soldiers, checkpoints or government buildings"
+        },
+        {
+          "title": "Stay on the tarmac, carry your papers",
+          "body": "Checkpoints are frequent and routine — have your passport, visa and any permits to hand, keep your hands visible and let your guide do the talking. Off the paved surface, landmines and unexploded ordnance remain a genuine hazard in much of the country, including at picnic spots and ruins that look perfectly innocent. Do not wander onto unmarked ground for a better photo.",
+          "severity": "essential",
+          "do": "Keep passport, visa and permit copies on you and let your guide speak",
+          "dont": "Don't step off paved or well-worn paths — mines are still live"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Islam structures the day, the week and the year, and since 2021 religious rules are also state rules, enforced by the Ministry for the Propagation of Virtue and the Prevention of Vice. These are not social preferences you can quietly opt out of.",
+      "rules": [
+        {
+          "title": "Alcohol, drugs and pork are illegal",
+          "body": "There is no tourist exemption, no hotel bar and no discreet private drink. Possession of alcohol or narcotics is treated as a criminal offence and foreigners have been detained for it. Don't buy duty free on the way in, don't accept an offer from a stranger who claims to have some, and don't carry pork products in your luggage.",
+          "severity": "essential",
+          "do": "Arrive dry and stay dry for the whole trip, including in private",
+          "dont": "Don't bring duty-free alcohol, pork, or any recreational drug into the country"
+        },
+        {
+          "title": "Same-sex relationships are criminalised",
+          "body": "Consensual same-sex relations are illegal and punished severely under the authorities' interpretation of sharia; there is no legal protection whatsoever and no community you can safely seek out. LGBTQ+ travellers do visit, but do so with complete discretion — separate rooms, no dating apps installed, nothing on your phone that could be read as evidence.",
+          "severity": "essential",
+          "do": "Travel with total discretion and clear dating apps from your phone",
+          "dont": "Don't come out to anyone, or show affection to a same-sex partner"
+        },
+        {
+          "title": "Prayer, Friday and Ramadan run the clock",
+          "body": "Five daily prayer calls stop shops, meetings and conversations; wait them out rather than pressing on. During Ramadan, eating, drinking, smoking or chewing gum in public during daylight is prohibited for everyone, visitors included, and enforcement is real. Eat in your room, keep water out of sight, and be ready for a spectacular iftar the moment the sun goes down.",
+          "severity": "essential",
+          "do": "Eat and drink out of public sight during Ramadan daylight hours",
+          "dont": "Don't smoke, drink water or eat in the street while others are fasting"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Your host introduces you to his brother and his brother's wife. What do you do?",
+      "options": [
+        "Shake hands with both of them warmly",
+        "Shake the brother's hand; nod to his wife with your hand on your heart",
+        "Kiss both of them once on each cheek",
+        "Wait for your guide to introduce you formally to each"
+      ],
+      "answer": 1,
+      "explain": "Handshakes don't cross the gender line here. The right hand flat on your chest with a small nod is the respectful, contact-free greeting.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "A piece of naan slips off the cloth onto the floor during dinner. What now?",
+      "options": [
+        "Nudge it aside with your foot and carry on eating",
+        "Leave it — the host will clear up afterwards",
+        "Pick it up with your right hand, touch it to your lips, set it aside",
+        "Drop it discreetly into the bin on your way out"
+      ],
+      "answer": 2,
+      "explain": "Bread is treated with reverence in Afghanistan. You lift a fallen piece, touch it to your lips or forehead, and set it aside — you never bin it or step on it.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "Your host has refilled your tea four times. How do you signal that you've had enough?",
+      "options": [
+        "Turn the cup upside down on the dastarkhan",
+        "Drink it down fast so they get the hint",
+        "Say no thank you and step outside for some air",
+        "Cover the cup with your palm, or leave it half full"
+      ],
+      "answer": 3,
+      "explain": "An empty cup is a request for more. A palm over the cup — or simply leaving it part-full — politely closes the round.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You've been invited to an Afghan family's home for dinner. What do you take?",
+      "options": [
+        "A good bottle of something from the duty free",
+        "A box of pastries or dried fruit and nuts, plus sweets for the kids",
+        "Cash, discreetly folded, to cover your share of the meal",
+        "A cured ham as a taste of your home country"
+      ],
+      "answer": 1,
+      "explain": "Sweets, fruit and nuts are the classic gifts. Alcohol and pork are illegal or forbidden, and offering money for a meal insults the honour of the household.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Your contact says 'Inshallah, we'll meet at nine tomorrow.' How should you read that?",
+      "options": [
+        "A firm commitment you can plan the rest of the day around",
+        "A polite refusal — it actually means no",
+        "A genuine intention that still needs confirming on the morning",
+        "A hint that a payment is expected to secure the slot"
+      ],
+      "answer": 2,
+      "explain": "'Inshallah' hedges every future plan. It isn't evasion — it's a refusal to claim certainty about tomorrow. Reconfirm on the day and keep your schedule loose.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You're a woman landing in Kabul. What should be within reach in your hand luggage?",
+      "options": [
+        "A headscarf and a long, loose tunic to wear over trousers",
+        "A full face-covering burqa, legally required of foreign women",
+        "Shorts and t-shirts — summer temperatures hit 40 degrees",
+        "A close-fitting ankle-length dress"
+      ],
+      "answer": 0,
+      "explain": "Hair must be covered and clothing loose from the moment you step off the aircraft. A face covering is not required of foreign women, though a spare scarf is useful.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Which day should you never put a business meeting on?",
+      "options": [
+        "Saturday",
+        "Monday",
+        "Friday",
+        "Wednesday"
+      ],
+      "answer": 2,
+      "explain": "Friday is the day of congregational prayer and the weekly day off. Saturday to Wednesday is the working week here.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "How should you plan to pay for a three-week trip around Afghanistan?",
+      "options": [
+        "Contactless card — Kabul and Herat are well covered",
+        "Traveller's cheques, cashed at any branch bank",
+        "International ATM withdrawals as you go",
+        "Crisp US dollars in cash, changed at a licensed exchange"
+      ],
+      "answer": 3,
+      "explain": "The banking system is cut off from the international one. Foreign cards, ATMs and transfers simply don't work — bring the whole trip's budget in clean dollars.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You want a shot of a busy Kabul street, but there's a checkpoint at the far end. What do you do?",
+      "options": [
+        "Shoot quickly from the hip before anyone notices",
+        "Ask the officers if they'd like to be in the picture",
+        "Frame the shot to exclude the checkpoint, and ask people before photographing them",
+        "Send a drone up for a wider, safer angle"
+      ],
+      "answer": 2,
+      "explain": "Checkpoints, soldiers and government buildings are off limits and photographing them gets people detained. Portraits always need permission, and never of women.",
+      "difficulty": 3,
+      "category": "publicLife"
+    },
+    {
+      "q": "It's Ramadan, you're not fasting, and it's two in the afternoon. Where can you eat?",
+      "options": [
+        "Any restaurant — they stay open for non-Muslim visitors",
+        "Out of public sight, in your room or a private space",
+        "On a quiet park bench, as discreetly as you can manage",
+        "In the car, as long as the windows are down"
+      ],
+      "answer": 1,
+      "explain": "Eating, drinking or smoking in public during Ramadan daylight is prohibited for everyone, visitors included, and it is enforced. Keep it behind closed doors.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "السلام علیکم",
+      "roman": "As-salaam alaikum",
+      "english": "Peace be upon you (hello)",
+      "context": "The universal hello; the reply is 'wa alaikum as-salaam'"
+    },
+    {
+      "native": "تشکر",
+      "roman": "Tashakor",
+      "english": "Thank you",
+      "context": "Dari thanks; 'tashakor zyad' for something genuinely generous"
+    },
+    {
+      "native": "لطفاً",
+      "roman": "Lotfan",
+      "english": "Please",
+      "context": "Softens any request; pair it with a hand on your heart"
+    },
+    {
+      "native": "ببخشید",
+      "roman": "Bebakhshid",
+      "english": "Excuse me / Sorry",
+      "context": "To squeeze past, get attention, or apologise for anything"
+    },
+    {
+      "native": "خدا حافظ",
+      "roman": "Khoda hafez",
+      "english": "Goodbye",
+      "context": "Literally 'God protect you' — everyone's parting line"
+    },
+    {
+      "native": "مننه",
+      "roman": "Manana",
+      "english": "Thank you (Pashto)",
+      "context": "Use it in Kandahar, Jalalabad and the Pashto-speaking south"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Shoes off at every door — homes, mosques, shrines, guest rooms",
+    "Right hand for eating, giving and receiving; never the left",
+    "Women: headscarf on before you step off the aircraft",
+    "Carry crisp US dollars — cards, ATMs and transfers don't work here",
+    "Ask before every photo, and never photograph women or checkpoints",
+    "No alcohol anywhere, public or private — it's a criminal matter"
+  ],
+  "taboos": [
+    {
+      "title": "Photographing women or girls",
+      "why": "A woman's image is bound up with family honour. Taking her picture without her household's consent is a serious violation and can turn a friendly street confrontational within seconds."
+    },
+    {
+      "title": "Showing the soles of your feet",
+      "why": "The sole is the unclean part of the body, so pointing your feet at food, at the Quran or at a person reads as contempt. It matters constantly, because everyone is sitting on the floor."
+    },
+    {
+      "title": "Playing music out loud in public",
+      "why": "The current authorities have banned most public music. Cars have been stopped, sound systems smashed and instruments burned — keep it to headphones and don't put a musician at risk by asking them to play."
+    },
+    {
+      "title": "Debating the government in the open",
+      "why": "Praise or criticism voiced in a shop, a taxi or a guesthouse lobby is overheard, and the consequences fall on the Afghans in the room rather than on you."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Thumbs up",
+      "meaning": "Traditionally a crude insult across the region, roughly equivalent to a raised middle finger. Younger urban Afghans read it as 'OK' from a foreigner, but it's not worth the gamble.",
+      "warning": true
+    },
+    {
+      "gesture": "Right hand flat on the heart",
+      "meaning": "The all-purpose gesture of sincerity — it means hello, thank you, no thank you, and it's how you greet the opposite sex without touching.",
+      "warning": false
+    },
+    {
+      "gesture": "Beckoning with the palm up and a curled finger",
+      "meaning": "How you call an animal, not a person. To wave someone over, hold your palm downward and scoop your fingers toward yourself.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "The lapis lazuli in Tutankhamun's burial mask came from Badakhshan — the same Afghan valleys have been exporting it for over 6,000 years.",
+    "Buzkashi, the national sport, is played on horseback with a headless goat carcass, and traditional matches could run across several days.",
+    "Band-e-Amir's six impossibly blue lakes are held back by natural travertine dams and became Afghanistan's first national park in 2009.",
+    "Afghanistan runs on the solar Hijri calendar, which starts at the spring equinox — so official dates look about six centuries adrift of yours."
+  ],
+  "tipping": {
+    "summary": "Not expected and never demanded — round up small amounts, and pay your guide and driver properly",
+    "restaurant": "Round up, or 10% in a smart Kabul restaurant",
+    "taxi": "Agree the fare first, then round up to the note",
+    "hotel": "50–100 afghani for a porter; more for a fixer",
+    "cafeBar": "Leave the coins at a chaikhana; there are no bars"
+  },
+  "bestPhrase": "تشکر (Tashakor) — 'thank you' in Dari, said with your right hand on your heart, opens more doors here than any other word"
+}

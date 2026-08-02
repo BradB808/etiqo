@@ -1,0 +1,464 @@
+{
+  "id": "gw",
+  "tagline": "Portuguese on paper, Kriol in the street",
+  "overview": "Guinea-Bissau is small, green, waterlogged and almost entirely unbothered by tourism — a country of mangrove creeks, cashew orchards and an archipelago of 88 islands where the sea is warm and the schedules are theoretical. Portuguese is the official language but most life happens in Kriol, and Muslim, Catholic and animist practice run through the same families without anyone finding that strange. Politics has been turbulent for fifty years and the state is thin, but ordinary hospitality here is disarming: you will be greeted at length, fed from a pot that can't spare it, and expected to sit down properly while you do it.",
+  "cultureProfile": {
+    "formality": 2,
+    "punctuality": 1,
+    "directness": 3,
+    "personalSpace": 2,
+    "hierarchy": 3,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "Kuma di korpu?",
+    "roman": "Kuma di korpu?",
+    "english": "How's the body?",
+    "note": "The standard Kriol hello, answered 'Korpu sta bon' — the body is fine — over a loose handshake that may keep hold of your hand for the rest of the conversation."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Portuguese opens doors at ministries; Kriol opens everything else. Bissau-Guineans greet at length and in layers, and skipping to your question is the fastest way to mark yourself as a stranger.",
+      "rules": [
+        {
+          "title": "Learn Kriol, not textbook Portuguese",
+          "body": "Guinea-Bissau Creole is the national language in practice — spoken by most people, across every ethnic group, in markets, buses and homes — while fluent Portuguese belongs mostly to the educated and the capital. 'Kuma di korpu?' from a foreigner produces genuine delight where 'bom dia' produces politeness. Near the Senegalese and Guinean borders French is often more useful than Portuguese.",
+          "severity": "important",
+          "do": "Open in Kriol: 'Kuma di korpu?' and answer 'Korpu sta bon'",
+          "dont": "Don't assume everyone speaks fluent Portuguese — many people don't"
+        },
+        {
+          "title": "Greet the whole room, slowly",
+          "body": "The greeting is a sequence, not a word: how are you, how's the body, how's the house, how's the work, and each one gets asked and answered before anyone gets to the point. Handshakes are soft and often linger; in the Muslim east around Gabú and Bafatá, men touch their right hand to their chest after shaking. Younger people bend slightly at the knee when greeting an elder, and it costs you nothing to incline your head too.",
+          "severity": "essential",
+          "do": "Work through the full greeting with everyone present before you ask anything",
+          "dont": "Don't shake with your left hand or cut the greeting short to save time"
+        },
+        {
+          "title": "Tiu, tia, and names that mislead",
+          "body": "Older adults are 'tiu' and 'tia' — uncle and auntie — rather than first names, and using them instantly softens a request. Portuguese surnames like Gomes, Vieira or da Silva are a colonial inheritance and say nothing about ancestry, while Baldé, Djaló and Embaló are usually Fula and names starting with 'Na' are often Balanta. Don't guess someone's ethnicity or religion out loud; wait to be told.",
+          "severity": "good-to-know",
+          "do": "Call older people 'tiu' and 'tia' rather than using their first name",
+          "dont": "Don't read ancestry or religion off someone's surname out loud"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Rice is the meal and everything else is sauce: caldo de chabéu heavy with red palm oil, caldo de mancarra made from peanuts, grilled fish, mangrove oysters. Bissau eats late and eats together.",
+      "rules": [
+        {
+          "title": "Right hand, shared bowl, wash first",
+          "body": "Food often arrives as one big platter of rice with sauce poured over it, eaten with the right hand or a spoon from the section nearest you. A bowl of water comes round first and you use it. The best pieces of fish or meat are steered towards guests and elders — take what you're given rather than going hunting through the middle.",
+          "severity": "essential",
+          "do": "Wash your hands, then eat from the part of the platter in front of you",
+          "dont": "Don't dig through the middle for fish or touch the food with your left hand"
+        },
+        {
+          "title": "Lunch is late and lunch is the meal",
+          "body": "The main meal lands in the mid-afternoon, often after 14:00, and offices empty for it; dinner is later and lighter. Nothing about mealtimes here is punctual, so if you are invited to eat, come hungry and come without a hard deadline afterwards. Turning up on time and asking when the food will be ready is the visitor's classic error.",
+          "severity": "good-to-know",
+          "do": "Keep the afternoon free when you're invited to eat and arrive hungry",
+          "dont": "Don't ask what time the food will be served or eat beforehand"
+        },
+        {
+          "title": "Cana, palm wine and the splash on the ground",
+          "body": "Cashew spirit — cana de caju — and palm wine tapped straight from the tree are everywhere outside the Muslim east, and both are stronger and rougher than they look. In animist households a small splash goes on the ground for the ancestors before anyone drinks, which is a genuine religious act, not a party trick. You can decline a drink warmly, but never mock the libation or the pouring.",
+          "severity": "important",
+          "do": "Let the host pour for the ancestors first, then drink slowly — cana is strong",
+          "dont": "Don't joke about the libation or offer alcohol in a Muslim household"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "This is a poor country with almost no tourist infrastructure and an unreasonable amount of generosity. Households will spend money on you that they do not have, and the polite response is to accept and reciprocate quietly.",
+      "rules": [
+        {
+          "title": "Bring something for the house",
+          "body": "Rice, sugar, cooking oil, bread from the padaria, or kola nuts if you're visiting an elder in a Fula or Mandinka household all land well; on the Bijagós islands, soap, batteries and torches are genuinely useful. Hand things over with the right hand and give them to the head of the household rather than distributing them yourself. Small and practical beats expensive and awkward.",
+          "severity": "important",
+          "do": "Bring rice, sugar, oil or bread and give it to the head of the household",
+          "dont": "Don't hand out gifts to individual children in front of the family"
+        },
+        {
+          "title": "Accept the chair and the plate",
+          "body": "You will be given the best seat, the coldest drink and a plate of food, and the family may eat after you rather than with you. Refusing outright suggests you think the food isn't good enough, so eat something even if it's small, and praise it. Don't ask what anything cost or comment on how little there is.",
+          "severity": "essential",
+          "do": "Take the seat you're offered and eat at least a little of what's cooked",
+          "dont": "Don't refuse the plate or draw attention to what the household lacks"
+        },
+        {
+          "title": "Ceremonies come with a contribution",
+          "body": "Funerals — the choro — plus initiations, weddings and baptisms run for days with drumming, dancing and enormous catering, and everyone who attends contributes something towards the cost. If you are invited, ask your host quietly what's appropriate and hand it over discreetly rather than performing generosity. Turning up, eating and leaving empty-handed is noticed.",
+          "severity": "important",
+          "do": "Ask your host what to contribute to a choro or ceremony, and give it quietly",
+          "dont": "Don't attend a funeral or ceremony as a spectator with a camera"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Kriol is a warm, joking, proverb-heavy language and Bissau-Guineans use it to soften almost everything. Directness is fine; public humiliation is not.",
+      "rules": [
+        {
+          "title": "'Tomorrow' is a mood, not a date",
+          "body": "'Amanhã' and 'si Deus kiser' — God willing — cover everything from tomorrow to eventually to no. People avoid disappointing you with a flat refusal, so read the energy behind the answer and confirm again the day of, not the week before. This is not unreliability so much as a country where boats, power and roads make promises hard to keep.",
+          "severity": "important",
+          "do": "Reconfirm plans on the morning itself and keep alternatives open",
+          "dont": "Don't treat 'amanhã' or 'si Deus kiser' as a commitment"
+        },
+        {
+          "title": "Politics: listen, don't lead",
+          "body": "Guinea-Bissau has lived through coups, assassinations and a reputation as a cocaine transit country, and locals discuss all of it with dark, practised humour. A foreigner's opinion on any of it lands very differently, and questions about drug trafficking can make people wary of you rather than open. Let others set the subject, and never voice it near soldiers or officials.",
+          "severity": "essential",
+          "do": "Let Bissau-Guineans raise politics and trafficking themselves, then listen",
+          "dont": "Don't quiz people about the drug trade or the coups, especially in public"
+        },
+        {
+          "title": "Loud is friendly; shaming is not",
+          "body": "Conversations get animated, overlapping and loud, and none of it means anyone is angry. What does cause real damage is correcting, criticising or raising your voice at someone in front of others — take it aside, keep it calm, and leave a way out. Hurrying people visibly has the same effect: it reads as thinking your time is worth more than theirs.",
+          "severity": "important",
+          "do": "Take any complaint aside and deliver it quietly",
+          "dont": "Don't visibly hurry someone or tell them off in front of others"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Bissau is humid, informal and surprisingly stylish on a Sunday. What you wear is read as how seriously you're taking the people in front of you.",
+      "rules": [
+        {
+          "title": "Cover more as you go east",
+          "body": "Bissau city is relaxed — knees and shoulders covered is enough — but Gabú and Bafatá are Muslim-majority and markedly more conservative, where women wear a wrapper and often cover their hair in public. Carry a scarf if you might pass a mosque or visit a devout household. Men in shorts read as boys everywhere except the beach.",
+          "severity": "important",
+          "do": "Keep knees and shoulders covered, and carry a scarf for the Muslim east",
+          "dont": "Don't wear shorts or a vest into offices, mosques or the eastern regions"
+        },
+        {
+          "title": "Sunday and ceremony mean dressing up",
+          "body": "For church, mosque, a wedding or a baptism, people wear bright wax prints, a good shirt or the handwoven pano de pente strip cloth that doubles as a ceremonial gift. Turning up to a family occasion in travel clothes is read as not bothering. A tailor in Bandim market will make you a shirt in two days for very little, and wearing it is taken as a compliment.",
+          "severity": "good-to-know",
+          "do": "Have something smart made by a tailor for weddings, church or a ceremony",
+          "dont": "Don't attend a wedding, funeral or Sunday service in shorts and sandals"
+        },
+        {
+          "title": "Swimwear belongs on the islands",
+          "body": "The Bijagós and Varela have beaches where swimwear is entirely normal, but the moment you're back in a village or on a boat, cover up. Topless sunbathing is not done anywhere. On the islands, sacred sites and initiation grounds carry their own dress expectations — ask your guide before you wander towards anything that looks ceremonial.",
+          "severity": "good-to-know",
+          "do": "Wrap a pano or a sarong over swimwear as soon as you leave the sand",
+          "dont": "Don't sunbathe topless or walk through a village in a swimsuit"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "The state is thin, the grid is intermittent and the economy has one crop. Anything you get done here happens through a person, not an institution.",
+      "rules": [
+        {
+          "title": "Plan around blackouts and cash",
+          "body": "Power cuts are routine and Bissau runs on generators and inverters, so meetings, printers and payment terminals all fail regularly. Card payment barely exists and functioning ATMs are essentially a Bissau-only phenomenon — bring euros to change, since the CFA franc is pegged to the euro. Offices work from around 08:00 and thin out sharply by mid-afternoon.",
+          "severity": "important",
+          "do": "Carry CFA cash and euros, and assume printers and card machines won't work",
+          "dont": "Don't count on an ATM, a card terminal or mains power outside Bissau"
+        },
+        {
+          "title": "You need a person, not a procedure",
+          "body": "Institutions change hands often and written rules bend, so everything runs on a trusted intermediary who knows which desk your paper is actually sitting on. Meet people face to face, get documents signed and stamped, keep photocopies of everything, and don't rely on an email being read. Patience is the whole skill here.",
+          "severity": "important",
+          "do": "Work through a trusted local contact and keep stamped copies of everything",
+          "dont": "Don't assume an email, a rule or a job title guarantees anything"
+        },
+        {
+          "title": "The cashew campaign owns the spring",
+          "body": "Cashews are the overwhelming bulk of the country's exports, and from roughly April to June the whole country is buying, weighing, transporting and arguing about them. Prices, politics and everyone's attention go with it, and rural households often trade nuts directly for rice. Expect very little to happen on any other subject during the campaign.",
+          "severity": "good-to-know",
+          "do": "Schedule serious business outside the April-to-June cashew campaign",
+          "dont": "Don't expect focus on anything else while the cashew season is running"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Transport leaves when it's full, the roads outside the capital dissolve in the rains, and the islands are reached by boats with no timetable worth the name. Budget days, not hours.",
+      "rules": [
+        {
+          "title": "Toca-tocas, candongas and pirogues",
+          "body": "Bissau's battered minibuses are toca-tocas, running fixed routes for a fistful of CFA francs; long-distance candongas and bush taxis leave when every seat is sold, not at a stated time, so arrive early to be near the front of the queue. Boats to Bubaque and the Bijagós run to a schedule that weather and cargo routinely overrule. Greet the vehicle when you get in — it's a small country and you'll meet people again.",
+          "severity": "important",
+          "do": "Turn up early for a candonga and accept it leaves when it's full",
+          "dont": "Don't build a tight itinerary around boat or bus departure times"
+        },
+        {
+          "title": "Cash, CFA and no plastic",
+          "body": "Guinea-Bissau uses the West African CFA franc it shares with Senegal, Mali and its neighbours, and outside a handful of Bissau hotels nothing takes a card. Break large notes whenever you can — nobody in a village has change for a 10,000 CFA note. Mobile money is spreading, but cash in small denominations is what actually moves.",
+          "severity": "important",
+          "do": "Carry CFA in small notes and break big bills whenever you get the chance",
+          "dont": "Don't leave Bissau assuming you'll find an ATM or a card machine"
+        },
+        {
+          "title": "Cameras away near uniforms",
+          "body": "Photographing soldiers, police, the presidential palace, the port, the airport or any government building can get your phone confiscated and you questioned — a country with this many coups behind it has jumpy security forces. With people, ask first, especially in the islands and at ceremonies, and accept a no. Never photograph anyone at prayer or a shrine without explicit permission.",
+          "severity": "essential",
+          "do": "Ask before every photograph of a person, and pocket the phone near uniforms",
+          "dont": "Don't photograph soldiers, the palace, the port or the airport"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Islam, Catholicism and older animist practice coexist here more comfortably than almost anywhere, often inside the same family. The spirit world is treated as a practical fact, not a folk survival.",
+      "rules": [
+        {
+          "title": "The baloba is not a photo opportunity",
+          "body": "A baloba is a shrine — sometimes a small building, sometimes a tree, a stone or a clearing — where offerings are made to an irã, a spirit with a specific relationship to a specific place or family. Touching one, sitting on it, walking through it or photographing it without permission is a serious violation, not a slip. Ask before approaching anything that looks arranged rather than natural, and take a local guide.",
+          "severity": "essential",
+          "do": "Ask permission before you approach or photograph any shrine or sacred site",
+          "dont": "Don't touch, sit on, walk through or photograph a baloba"
+        },
+        {
+          "title": "Three faiths, one family, no contradiction",
+          "body": "A household can keep Ramadan, baptise children and still consult a traditional healer, and nobody experiences that as inconsistent. The fanado — initiation — is a major life event across several ethnic groups and is discussed carefully rather than openly. Take religious statements at face value, don't try to sort people into boxes, and never suggest that one practice cancels another.",
+          "severity": "important",
+          "do": "Accept that Muslim, Catholic and animist practice coexist in one household",
+          "dont": "Don't ask intrusive questions about initiation or imply beliefs contradict"
+        },
+        {
+          "title": "Where the law actually stands",
+          "body": "Guinea-Bissau is one of the few countries in the region with no law criminalising same-sex relations, but there is no anti-discrimination protection and society is conservative, so discretion is still the practical advice for everyone. Drug offences are treated severely, and the country's role as a cocaine transit point means anything drug-adjacent attracts serious attention. Keep well clear.",
+          "severity": "essential",
+          "do": "Know same-sex relations aren't criminalised here, but keep affection private",
+          "dont": "Don't go anywhere near drugs — trafficking here draws severe consequences"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You want to make a good first impression on a market trader in Bissau. What do you say?",
+      "options": [
+        "'Bom dia' in careful Portuguese",
+        "'Kuma di korpu?' in Kriol",
+        "'Bonjour' — French is widely understood",
+        "Nothing; point at what you want and ask the price"
+      ],
+      "answer": 1,
+      "explain": "Portuguese is official but Kriol is what the country actually speaks. A greeting in Kriol from a foreigner reliably changes the temperature of a conversation.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You're invited to eat with a family in Bafatá. When should you turn up hungry?",
+      "options": [
+        "12:30 — lunch runs on the Portuguese clock",
+        "Whenever you like; food is available all day",
+        "Mid-afternoon, often after 14:00, with nothing planned afterwards",
+        "Around 19:00 for the main evening meal"
+      ],
+      "answer": 2,
+      "explain": "The main meal lands in the mid-afternoon and offices empty for it. Arriving early and asking when food will be ready is the classic visitor mistake.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "Before anyone drinks the palm wine, your host tips a little onto the ground. What is that?",
+      "options": [
+        "Testing whether the wine has turned",
+        "Superstition about spilling the first pour",
+        "A way of cooling the drink in the heat",
+        "A libation for the ancestors — a genuine religious act"
+      ],
+      "answer": 3,
+      "explain": "In animist households the ancestors drink first. It's a religious gesture, and treating it as quaint or joking about it lands badly.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You're visiting a family on Bubaque and want to bring something. What's the best choice?",
+      "options": [
+        "Rice, sugar and cooking oil, handed to the head of the household",
+        "Sweets shared out directly among the children",
+        "Cash in an envelope for the family",
+        "Souvenirs from your own country"
+      ],
+      "answer": 0,
+      "explain": "Practical staples are the most useful gift and giving them to the head of the household keeps the family's own order intact rather than bypassing it.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Your contact promises the paperwork 'amanhã, si Deus kiser'. What should you plan for?",
+      "options": [
+        "It's done — that phrase is just politeness",
+        "A genuine maybe: reconfirm on the day and keep alternatives",
+        "A polite no; find someone else immediately",
+        "He wants a payment before it moves"
+      ],
+      "answer": 1,
+      "explain": "Flat refusals are avoided, and boats, power cuts and roads make firm promises genuinely hard to keep. Reconfirm the morning of, not the week before.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "It's Sunday and you've been invited to a christening in Bissau. What do you wear?",
+      "options": [
+        "Clean shorts and a decent T-shirt — it's 33 degrees",
+        "Whatever you travelled in; nobody's counting",
+        "Something smart: a made shirt, a wax print, proper shoes",
+        "A full pano de pente, wrapped like the elders wear it"
+      ],
+      "answer": 2,
+      "explain": "Bissau dresses up for church and ceremonies, and travel clothes read as not bothering. A tailor in Bandim will make you a shirt in two days for very little.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You're planning serious business meetings in Guinea-Bissau. Which window should you avoid?",
+      "options": [
+        "August, when the rains peak",
+        "December and January, over the holidays",
+        "The Ramadan month, whenever it falls",
+        "April to June, when the cashew campaign takes over"
+      ],
+      "answer": 3,
+      "explain": "Cashews dominate the country's exports, and during the campaign everyone from ministers to farmers is buying, weighing and arguing about nuts.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "You need to get from Bissau to Gabú by candonga. When does it leave?",
+      "options": [
+        "At the time printed on the ticket",
+        "When every seat has been sold",
+        "On the hour, all morning",
+        "Only at dawn, before the heat"
+      ],
+      "answer": 1,
+      "explain": "Bush taxis and candongas depart when they're full, not when they're due. Arrive early to sit near the front of the queue rather than near the front of the vehicle.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "Walking a village path you pass a small structure with cloth, bottles and bones arranged around it. What do you do?",
+      "options": [
+        "Photograph it quickly and keep walking",
+        "Take a closer look — it's clearly abandoned",
+        "Leave it alone entirely and ask your host about it later",
+        "Leave a small coin as a respectful offering"
+      ],
+      "answer": 2,
+      "explain": "That's a baloba, a shrine to an irã. Touching, entering or photographing one without permission is a serious violation, and even well-meant offerings aren't yours to make.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "Over beers, a Bissau-Guinean friend jokes darkly about the country's coups. What's the safe response?",
+      "options": [
+        "Match the joke and offer your own theory about the army",
+        "Ask which officers are involved in the cocaine trade",
+        "Change the subject sharply — it's dangerous ground",
+        "Laugh, listen, ask open questions, and keep your own verdicts to yourself"
+      ],
+      "answer": 3,
+      "explain": "Locals joke about their own politics with practised ease; a foreigner's opinion carries different weight and questions about trafficking make people wary fast.",
+      "difficulty": 3,
+      "category": "communication"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Bon dia",
+      "roman": "Bon dia",
+      "english": "Good morning",
+      "context": "Bissau's morning hello; switch to 'boa tardi' after lunch"
+    },
+    {
+      "native": "Kuma di korpu?",
+      "roman": "Kuma di korpu?",
+      "english": "How's the body? (how are you)",
+      "context": "The real Kriol hello; the answer is 'Korpu sta bon'"
+    },
+    {
+      "native": "Obrigadu",
+      "roman": "Obrigadu",
+      "english": "Thank you",
+      "context": "Borrowed from Portuguese and used by everyone, all day"
+    },
+    {
+      "native": "Pur favor",
+      "roman": "Pur favor",
+      "english": "Please",
+      "context": "Softens any request; Portuguese 'por favor' works just as well"
+    },
+    {
+      "native": "Diskulpa",
+      "roman": "Diskulpa",
+      "english": "Sorry / excuse me",
+      "context": "For bumps in a toca-toca, lateness and small apologies"
+    },
+    {
+      "native": "Te logu",
+      "roman": "Te logu",
+      "english": "See you later",
+      "context": "The everyday goodbye; warmer than a formal 'adeus'"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Open in Kriol — 'Kuma di korpu?' does more than fluent Portuguese",
+    "Carry CFA cash and euros; ATMs barely exist outside Bissau",
+    "Never touch, sit on or photograph a baloba shrine",
+    "Right hand for eating, giving and receiving",
+    "Pack a torch and a power bank — blackouts are routine",
+    "Boats to the Bijagós leave when they're full, not when they're due"
+  ],
+  "taboos": [
+    {
+      "title": "Interfering with a shrine",
+      "why": "A baloba and its irã belong to a family or a place, and touching, entering or photographing one is treated as a violation rather than curiosity. It can end your welcome in a village instantly."
+    },
+    {
+      "title": "Landing on a sacred island uninvited",
+      "why": "Several Bijagós islands are reserved for initiation and ancestral rites, and some may only be visited by initiated people. Turning up by boat without asking the local council is a serious offence, not an adventure."
+    },
+    {
+      "title": "Quizzing people about the drug trade",
+      "why": "Guinea-Bissau's reputation as a cocaine transit route is a source of shame and of real danger. Asking who is involved makes people assume you're a journalist, a buyer, or worse."
+    },
+    {
+      "title": "Giving or eating with the left hand",
+      "why": "The left hand is reserved for the bathroom, and this matters most in the Muslim east. Handing over money, food or a gift with it reads as an insult you meant to deliver."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Hissing — 'psiu'",
+      "meaning": "How you get a waiter's, a driver's or a friend's attention. It sounds rude to Western ears and isn't; you can use it too.",
+      "warning": false
+    },
+    {
+      "gesture": "Left hand supporting your right forearm",
+      "meaning": "Giving or receiving something with extra respect, usually to an elder. A tiny gesture that gets noticed every time.",
+      "warning": false
+    },
+    {
+      "gesture": "Pointing at a person with your index finger",
+      "meaning": "Reads as accusing or dismissing someone. Indicate people with an open hand or a lift of the chin instead.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Cashews make up the overwhelming bulk of Guinea-Bissau's exports, and in the countryside people still trade sacks of raw nuts directly for rice.",
+    "The Bijagós archipelago is one of West Africa's genuinely matrilineal societies: descent runs through women, and on some islands it is the woman who chooses the husband.",
+    "Guinea-Bissau has hippos that swim in the Atlantic — the population around Orango crosses salt water between islands, which almost no other hippos do.",
+    "Portuguese is the official language, but most Bissau-Guineans live their lives in Kriol and plenty of them speak better French than Portuguese."
+  ],
+  "tipping": {
+    "summary": "There is no tipping culture here — round up or leave the coins if you were looked after",
+    "restaurant": "Round up, or 5–10% at a proper Bissau restaurant",
+    "taxi": "Agree the fare first; no tip expected on top",
+    "hotel": "A 500–1,000 CFA note for a porter is generous",
+    "cafeBar": "Leave the change and nothing more"
+  },
+  "bestPhrase": "Kuma di korpu? (Kriol for 'how's the body?' — the hello that opens everything; answer 'Korpu sta bon')"
+}

@@ -1,0 +1,464 @@
+{
+  "id": "dj",
+  "tagline": "Business by morning, khat by afternoon, family always",
+  "overview": "Djibouti is small, ferociously hot and strategically priceless, and its culture is a layering rather than a blend: Somali and Afar traditions inside an Islamic frame and a French administrative shell, so one conversation can run through three languages. The day is built around the heat and around khat — serious business happens before about one o'clock, after which the country slows to a chew. Greet properly and at length, use your right hand for everything, keep your camera pointed away from anything in uniform, and Djiboutians will look after you with a generosity that is close to obligation.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 2,
+    "directness": 3,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "السلام عليكم",
+    "roman": "As-salaamu alaykum",
+    "english": "Peace be upon you",
+    "note": "Answered with 'Wa alaykum as-salaam' and followed by a long, soft handshake — men often touch their own chest or heart afterwards, and nobody hurries to the point."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Greetings here are long, layered and multilingual, and cutting one short is the fastest way to signal that you only came for what you want. Expect to greet every person in a room individually, and to do it again if you leave and come back.",
+      "rules": [
+        {
+          "title": "Salaam first, business much later",
+          "body": "Open with 'As-salaamu alaykum', then a round of questions — how are you, how is your health, how is the family, how was the journey — and let the other person do the same before anything transactional happens. Repeat the whole sequence with each person in the room, starting with the eldest. Launching into your request after a single hello reads as brusque even in a shop.",
+          "severity": "important",
+          "do": "Greet each person separately, oldest first, and ask after health and family",
+          "dont": "Don't state your business until the greetings have run their full course"
+        },
+        {
+          "title": "Let a woman offer her hand first",
+          "body": "Many Djiboutian women, particularly observant ones, do not shake hands with men outside their family. Wait; if no hand comes, place your right hand flat on your chest and nod, which is warm and completely correct. Between men, handshakes are long and soft rather than firm, and hands often stay loosely clasped well into the conversation — don't pull away.",
+          "severity": "essential",
+          "do": "Wait for a woman to extend her hand; if she doesn't, hand to your heart and nod",
+          "dont": "Don't offer your hand to a Djiboutian woman first, or grip a man's hand hard"
+        },
+        {
+          "title": "Pick the right language to open in",
+          "body": "French is the language of ministries, signage and schooling, Arabic is official and religious, and Somali and Afar are the languages of the street and of identity. A Somali 'Iska warran?' in an Issa neighbourhood, or an Afar greeting up in Tadjoura, lands far better than French does. English is limited to hotels, dive operators and the areas around the foreign military bases, so a little French is genuinely useful here.",
+          "severity": "good-to-know",
+          "do": "Learn 'Iska warran?' and 'Mahadsanid' and use them alongside your French",
+          "dont": "Don't assume English will get you through outside hotels and the base districts"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Meals are shared from one platter and eaten with the right hand, and the French legacy means a baguette turns up next to the goat stew. Djiboutian food borrows from Somalia, Ethiopia, Yemen and France, sometimes on the same plate.",
+      "rules": [
+        {
+          "title": "Right hand only, and eat from your own side",
+          "body": "Eat, pass dishes, hand over money and receive anything with your right hand — the left is reserved for washing and is genuinely unclean in this context. From a shared platter, take from the wedge directly in front of you rather than reaching across into someone else's section. Wash your hands at the basin that gets passed round before and after; skipping it is noticed.",
+          "severity": "essential",
+          "do": "Use your right hand for everything and take food from the part nearest you",
+          "dont": "Don't pass a plate, money or a gift with your left hand, even if you're left-handed"
+        },
+        {
+          "title": "Ramadan rules apply to you too",
+          "body": "During Ramadan, eating, drinking, smoking or chewing gum in public during daylight is prohibited for everyone, visitors included, and it is enforced rather than merely frowned upon. Most restaurants close by day and the city comes alive after sunset, when iftar starts with dates and water and the streets fill until very late. Keep water in your bag and drink it out of sight, and expect offices to run shorter, sleepier hours all month.",
+          "severity": "essential",
+          "do": "Eat and drink indoors and out of sight during daylight hours in Ramadan",
+          "dont": "Don't sip from a water bottle in the street or smoke in public during the fast"
+        },
+        {
+          "title": "Never turn down the tea",
+          "body": "Shaah — sweet tea heavy with cardamom, cinnamon and ginger — is offered constantly, in homes, shops and offices, and refusing outright reads as refusing the person. Take the glass even if you only sip it. You will be served first as a guest, pressed to eat far more than you want, and told you've eaten nothing; the correct response is to accept a little more and then say 'alhamdulillah'.",
+          "severity": "good-to-know",
+          "do": "Accept the tea, take seconds once, then say 'alhamdulillah' when you're full",
+          "dont": "Don't wave away tea or coffee — take the glass even if you barely touch it"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Hospitality here is closer to duty than to courtesy: a guest is fed, watered and installed in the coolest part of the room, and the household will go without to make that happen. There is a right way to receive that.",
+      "rules": [
+        {
+          "title": "Shoes off, sit low, feet tucked away",
+          "body": "Shoes come off at the door of a home. Seating is often mats and cushions on the floor, and the rule that matters is never to point the soles of your feet or shoes at another person, at the food, or towards Mecca. Sit cross-legged or with your legs folded under you. In more traditional households men and women are hosted in different rooms, so follow whoever is leading you rather than trailing your partner.",
+          "severity": "important",
+          "do": "Leave shoes at the door and sit with your feet folded away from people and food",
+          "dont": "Don't stretch your legs out or cross an ankle over a knee facing your host"
+        },
+        {
+          "title": "Bring something small and sweet",
+          "body": "Dates, pastries, good tea or coffee, fruit, or something distinctive from your own country all land well, handed over with the right hand. Never bring alcohol and never bring anything containing pork. Don't expect the gift to be opened in front of you — that isn't coldness, it's the norm.",
+          "severity": "important",
+          "do": "Hand over dates, sweets or something from home with your right hand",
+          "dont": "Don't bring alcohol or pork products into a Djiboutian home, ever"
+        },
+        {
+          "title": "Refuse twice, accept the third time",
+          "body": "Polite insistence is the choreography: a first 'no thank you' is expected to be overridden, and pressing food or a drink on a guest two or three times is how care is expressed. If you genuinely can't manage it, take a token amount. Be careful about admiring an object too warmly, too — a host may feel obliged to give it to you, and then you're stuck.",
+          "severity": "good-to-know",
+          "do": "Accept on the second or third offer, or take a token amount and thank them",
+          "dont": "Don't praise an ornament or a scarf lavishly unless you'd accept it as a gift"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Conversation in Djibouti is loud, animated and physically close, but heavily indirect about anything that could embarrass someone. A well-turned phrase carries real weight in a culture where Somali oral poetry is a prestige art.",
+      "rules": [
+        {
+          "title": "Nobody will tell you no outright",
+          "body": "'Inshallah', 'we will see' and 'maybe tomorrow' are frequently a polite no, and a direct refusal would be rude to give and rude to demand. Read enthusiasm and follow-through rather than words: if a plan keeps getting warm agreement and no date, it isn't happening. Ask open questions rather than yes-or-no ones and you'll get much more accurate answers.",
+          "severity": "important",
+          "do": "Judge commitment by momentum and specifics, not by the word yes",
+          "dont": "Don't force someone to give you a flat no — it costs them face and gains you nothing"
+        },
+        {
+          "title": "Three names, none of them a surname",
+          "body": "Djiboutians typically carry their own name, their father's and their grandfather's, with no family surname in the Western sense — so 'Mr Ahmed' is usually addressing someone by their father's first name. Use the first name, with a respectful title if the person is senior, and ask how they prefer to be addressed. Elders are greeted first, spoken to first, and deferred to in a way that is not merely ceremonial.",
+          "severity": "good-to-know",
+          "do": "Use the first name with a title, and greet the eldest person in the room first",
+          "dont": "Don't assume the last of three names works as a surname on forms or in address"
+        },
+        {
+          "title": "Loud is friendly; public criticism is not",
+          "body": "Debate runs at volume, people interrupt, and standing close with a hand on your arm is warmth rather than pressure. What is not acceptable is correcting, contradicting or complaining about someone in front of others — that's a loss of face that lingers. Take the problem aside, frame it gently, and let the person keep their dignity.",
+          "severity": "important",
+          "do": "Raise any complaint privately, quietly and with a face-saving way out",
+          "dont": "Don't tell someone off, or argue over a bill, in front of their colleagues"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "The heat is extreme and the dress code is still modest, which means more loose cotton rather than less fabric. Djibouti City is more relaxed than the Afar north or the interior, but the baseline is conservative everywhere.",
+      "rules": [
+        {
+          "title": "Women: shoulders, chest and knees covered",
+          "body": "A long loose dress, or trousers with a long tunic over them, works in every setting; carry a light scarf for mosques, markets and the more conservative neighbourhoods and towns. A headscarf isn't expected of non-Muslim visitors in the city but is a good idea in rural Afar areas and required to enter a mosque. Djiboutian women often wear the dirac, a sheer flowing dress worn over an underskirt with a garbasaar shawl — beautiful, but not a costume to try on for photos.",
+          "severity": "important",
+          "do": "Wear loose long clothing and keep a scarf in your bag for mosques and markets",
+          "dont": "Don't wear vest tops, short shorts or anything close-fitting away from a hotel pool"
+        },
+        {
+          "title": "Men: trousers, not shorts, in town",
+          "body": "Long light trousers and a shirt with sleeves are the norm for men anywhere outside a beach or hotel pool; shorts read as beachwear or as a soldier off duty, and vests read as underwear. Shirts stay on in the street at all times. Djiboutian and Afar men wear a wrapped sarong called a macawis or sanafil at home and in the heat — it's everyday clothing to them, not a souvenir outfit.",
+          "severity": "important",
+          "do": "Pack light long trousers and short-sleeved shirts rather than shorts and vests",
+          "dont": "Don't walk through town shirtless, in a vest, or in gym shorts"
+        },
+        {
+          "title": "Dress for 45 degrees and for being seen",
+          "body": "Between June and August temperatures regularly pass 45°C, the khamsin wind blows hot off the desert, and much of the city stops moving in the middle of the day; loose natural fabrics, a hat and sun cover are a medical matter rather than a style choice. Swimwear belongs at the hotel pool or on a beach outside the city, with a cover-up the moment you leave the water. Djiboutians present themselves carefully despite the heat, and scruffiness is read as not caring.",
+          "severity": "good-to-know",
+          "do": "Wear loose natural fabrics, cover your head in the sun and carry more water than you think",
+          "dont": "Don't walk from the beach into a shop or restaurant still in swimwear"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "The working week runs Sunday to Thursday, the productive part of the day is over by early afternoon, and everything rests on the relationship you build before the proposal. Djibouti is a port and logistics economy, so the people you need are often at the port.",
+      "rules": [
+        {
+          "title": "Sunday to Thursday, and Friday is sacred",
+          "body": "The weekend is Friday and Saturday, Friday midday prayers empty the city, and government offices typically work from around 7am to 2pm. Scheduling anything meaningful on a Friday, or expecting a reply at the weekend, marks you as someone who didn't check. Plan around Ramadan too, when hours shorten further and energy drops sharply in the afternoon.",
+          "severity": "essential",
+          "do": "Book meetings Sunday to Thursday and treat Friday as completely unavailable",
+          "dont": "Don't schedule a call on a Friday or chase a decision over the weekend"
+        },
+        {
+          "title": "Meet before one o'clock",
+          "body": "Heat and khat between them mean the real working window is the morning; afternoon meetings drift, get moved or turn into something more social. Arrive on time yourself and expect to wait, and expect the meeting to be interrupted by phone calls, tea and other visitors — that's normal, not a signal you're being sidelined. Bring documents in French; Arabic helps, English often doesn't.",
+          "severity": "important",
+          "do": "Ask for a morning slot, arrive on time and budget twice the time you think you need",
+          "dont": "Don't take interruptions or a late start as a sign the meeting is going badly"
+        },
+        {
+          "title": "The decision sits with the senior person",
+          "body": "Authority runs by age and rank, and clan and family networks matter more than an org chart suggests. Direct your greeting, your eye contact and your pitch to the most senior person in the room, and don't press a junior for a commitment they can't give. Expect several meetings before anything is agreed, and a local partner or intermediary to make the introduction — cold approaches go nowhere here.",
+          "severity": "important",
+          "do": "Get a local introduction and address the most senior person present",
+          "dont": "Don't push a junior for a yes or expect a decision in the first meeting"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Djibouti City is compact, cash-based and unforgivingly hot, and the practical rules are about taxis, water and where you point your feet at midday. The Plateau, the old European quarter, feels very different from Balbala on the edge of town.",
+      "rules": [
+        {
+          "title": "Agree the taxi fare before you get in",
+          "body": "Taxis are shared, unmetered and cheap, and they'll pick up other passengers along the way — that's normal. State your destination and settle the price before you sit down, and expect fares to roughly double after dark. Minibuses run set routes for a few dozen francs with no timetable at all, filling and leaving when the driver decides.",
+          "severity": "important",
+          "do": "Name your destination and agree the fare out loud before you open the door",
+          "dont": "Don't get in and ask the price later, and don't expect a meter to exist"
+        },
+        {
+          "title": "Cash, francs and quiet bargaining",
+          "body": "The Djiboutian franc has been pegged to the US dollar at the same rate since 1973, so dollars are widely accepted and prices are often quoted in both without anyone blinking. ATMs are few, concentrated in the Plateau, and unreliable; cards work in big hotels and almost nowhere else, so carry cash. At Marché Central bargaining is expected but done with humour and a smile — pushing hard on a small price makes you look mean, not sharp.",
+          "severity": "important",
+          "do": "Carry cash in small denominations and haggle lightly and cheerfully at markets",
+          "dont": "Don't rely on your card outside a hotel, or grind a market seller over a few francs"
+        },
+        {
+          "title": "Water, heat and the streets at night",
+          "body": "Tap water isn't for drinking; buy bottled and drink more of it than feels necessary, because dehydration and heatstroke are the most common problems visitors have here. The city empties between noon and four for a reason. Djibouti City is generally calm, but avoid walking alone at night away from the Plateau and hotel districts, and be aware that the border areas with Eritrea and Somalia carry standing travel warnings.",
+          "severity": "good-to-know",
+          "do": "Drink bottled water constantly and stay indoors through the worst of the afternoon",
+          "dont": "Don't drink from the tap or walk unfamiliar districts alone after dark"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Djibouti is around 94% Muslim and Islam is the state religion, but the daily rhythm is set by khat as much as by prayer. The most dangerous mistake a visitor can make here involves a camera.",
+      "rules": [
+        {
+          "title": "Never photograph anything in uniform",
+          "body": "Djibouti hosts more foreign military bases than any country on earth, and photographing them, the port, the airport, bridges, the presidential palace, police or soldiers is treated as a security matter. Visitors have been detained and had phones and cameras wiped or seized. Ask before photographing people generally, and accept a no immediately — many women in particular will refuse, and pressing is a real offence.",
+          "severity": "essential",
+          "do": "Put the camera away near ports, bases, airports and anyone in uniform",
+          "dont": "Don't photograph soldiers, police or infrastructure, or people who haven't agreed"
+        },
+        {
+          "title": "Khat owns the afternoon — and stays here",
+          "body": "Khat, the mildly stimulant leaf chewed across the Horn, arrives daily from Ethiopia around midday and shapes the whole country's clock: men gather in a mabraz from early afternoon and the working day effectively ends. It is entirely legal in Djibouti and a controlled drug in most countries you might fly to next, including much of Europe and the United States. If you're offered some, chewing it here is your call; carrying any out of the country is not.",
+          "severity": "essential",
+          "do": "Do your business in the morning and expect the afternoon to belong to khat",
+          "dont": "Don't put khat in your luggage — it's a controlled drug almost everywhere else"
+        },
+        {
+          "title": "Alcohol exists, but keep it indoors",
+          "body": "Djibouti is not a dry country: alcohol is sold in hotels, several Plateau restaurants and bars, and in shops serving the expat and military communities, though it's heavily taxed and expensive. Drinking in the street or being visibly drunk in public causes genuine offence and can attract police attention. Don't offer a drink to a Djiboutian unless they raise it first, and never during Ramadan.",
+          "severity": "important",
+          "do": "Drink in hotels, licensed restaurants and private homes, and keep it moderate",
+          "dont": "Don't drink in public, arrive somewhere drunk, or offer alcohol to a Muslim host"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You're introduced to a Djiboutian businesswoman in an office on the Plateau. What do you do with your hand?",
+      "options": [
+        "Offer a firm handshake straight away",
+        "Kiss her on both cheeks as you would in France",
+        "Wait — if she doesn't offer her hand, put yours flat on your heart and nod",
+        "Wave from where you're standing and sit down"
+      ],
+      "answer": 2,
+      "explain": "Many observant Djiboutian women don't shake hands with men outside the family. Letting her lead, then offering the hand-to-heart gesture, is warm and completely correct.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "A shared platter of skoudehkaris arrives and everyone starts eating with their hands. What's the rule?",
+      "options": [
+        "Right hand only, taking from the section directly in front of you",
+        "Either hand is fine as long as you've washed",
+        "Left hand for bread, right hand for meat",
+        "Wait for cutlery to be brought for the guest"
+      ],
+      "answer": 0,
+      "explain": "The left hand is reserved for washing and never touches food, money or gifts. Reaching across the platter into someone else's section is the other common slip.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "It's the middle of Ramadan, 2pm, and you're thirsty walking through Djibouti City. What do you do?",
+      "options": [
+        "Drink from your bottle — the rules only bind Muslims",
+        "Ask a shopkeeper for water; they'll understand",
+        "Drink discreetly in a doorway so nobody sees",
+        "Wait until you're indoors and out of sight — public eating and drinking is prohibited"
+      ],
+      "answer": 3,
+      "explain": "During Ramadan the ban on eating, drinking and smoking in public during daylight applies to everyone, visitors included, and it is enforced rather than merely disapproved of.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You've been invited to a family home in Djibouti City for the evening. What do you bring and how do you sit?",
+      "options": [
+        "A bottle of wine, and sit wherever there's space",
+        "Dates or pastries handed over with your right hand, and sit with your feet tucked away",
+        "Nothing — bringing a gift suggests they can't provide",
+        "Flowers, handed to the host with both hands"
+      ],
+      "answer": 1,
+      "explain": "Alcohol is never an appropriate gift in a Muslim home, and pointing the soles of your feet at people or food is a direct insult. Sweets or dates are the safe, welcome choice.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Your Djiboutian partner says the shipment will be ready 'inshallah, next week'. How do you read that?",
+      "options": [
+        "A firm commitment with a religious flourish",
+        "A polite refusal you should stop pursuing",
+        "A maybe — keep the relationship warm and confirm again closer to the date",
+        "An invitation to negotiate a discount for the delay"
+      ],
+      "answer": 2,
+      "explain": "Direct refusals cost face here, so soft language does the work. Judge a commitment by momentum and specifics rather than by the word yes.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "It's 43°C and you're walking from your hotel to Marché Central. What should a man wear?",
+      "options": [
+        "Shorts and a vest — it's far too hot for anything else",
+        "Light long trousers and a shirt with sleeves",
+        "Swim shorts and a t-shirt, since the beach is nearby",
+        "A borrowed macawis sarong to blend in"
+      ],
+      "answer": 1,
+      "explain": "Modesty outranks temperature here: shorts read as beachwear and vests as underwear. Loose long cotton is both more respectful and genuinely cooler in this climate.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You need a decision from a ministry in Djibouti. When do you turn up?",
+      "options": [
+        "Sunday to Thursday, in the morning, before the khat arrives",
+        "Monday to Friday, early afternoon",
+        "Any weekday between 3pm and 6pm",
+        "Thursday or Friday, when things are quieter"
+      ],
+      "answer": 0,
+      "explain": "The working week is Sunday to Thursday, government hours run roughly 7am to 2pm, and the afternoon belongs to khat and the heat. Friday is the holy day.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You flag a taxi outside your hotel to get across town. What's the first thing you sort out?",
+      "options": [
+        "Check the meter is switched on",
+        "Ask him not to pick up other passengers",
+        "Pay upfront so there's no argument later",
+        "Agree the fare out loud before you get in"
+      ],
+      "answer": 3,
+      "explain": "Djibouti's taxis are shared and unmetered, and fares roughly double after dark. Settling the price before you sit down avoids the only real friction of the ride.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "The container port looks spectacular in the evening light and you reach for your phone. What happens next?",
+      "options": [
+        "Nothing — ports are public infrastructure everywhere",
+        "You'd need to buy a permit from the tourist office first",
+        "Put it away — ports, airports, bases and uniforms are off limits and people get detained",
+        "It's fine as long as no ships are in dock"
+      ],
+      "answer": 2,
+      "explain": "Djibouti hosts more foreign military bases than any country on earth and treats photography of strategic sites as a security matter. Phones have been seized and visitors held.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "A friend presses a bundle of fresh khat on you as a parting gift before your flight home. What's the move?",
+      "options": [
+        "Pack it in your checked bag; it's legal where you bought it",
+        "Thank him warmly and leave it in Djibouti — it's a controlled drug in most countries",
+        "Declare it at the airport and it'll be fine",
+        "Post it to yourself instead"
+      ],
+      "answer": 1,
+      "explain": "Khat is entirely legal in Djibouti and a controlled substance across most of Europe, North America and the Gulf. Carrying it out is where a normal afternoon becomes a court date.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Iska warran?",
+      "roman": "Iska warran",
+      "english": "How are you? / What's the news?",
+      "context": "The everyday Somali greeting; answer 'Waan fiicanahay' — I'm well"
+    },
+    {
+      "native": "السلام عليكم",
+      "roman": "As-salaamu alaykum",
+      "english": "Peace be upon you",
+      "context": "Works with Somali, Afar and Arab speakers alike, anywhere"
+    },
+    {
+      "native": "Mahadsanid",
+      "roman": "Mahadsanid",
+      "english": "Thank you",
+      "context": "Somali thanks; 'merci' is understood everywhere too"
+    },
+    {
+      "native": "Fadlan",
+      "roman": "Fadlan",
+      "english": "Please",
+      "context": "Softens any request, in a shop, a taxi or an office"
+    },
+    {
+      "native": "Iga raali ahow",
+      "roman": "Iga raali ahow",
+      "english": "Excuse me / forgive me",
+      "context": "For squeezing past, interrupting, or apologising for a mistake"
+    },
+    {
+      "native": "Nabadgelyo",
+      "roman": "Nabadgelyo",
+      "english": "Goodbye (go in peace)",
+      "context": "The proper Somali farewell; 'nabad' alone works too"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Right hand for eating, giving, receiving and paying — always",
+    "Never point a camera at soldiers, bases, the port or the airport",
+    "Do your real business before one o'clock in the afternoon",
+    "Friday is the holy day; the weekend is Friday and Saturday",
+    "Wait for a woman to offer her hand before you extend yours",
+    "Khat is legal here and illegal almost everywhere else — leave it"
+  ],
+  "taboos": [
+    {
+      "title": "Treating Djibouti as part of Somalia",
+      "why": "Djibouti has been an independent republic since 1977, with its own Issa-Afar balance and a record of stability its neighbours haven't had. Lumping it in with Somalia or Ethiopia is heard as not having bothered to look at a map."
+    },
+    {
+      "title": "Taking a side on Issa and Afar politics",
+      "why": "The civil war between the government and the Afar-led FRUD ran from 1991 into the mid-1990s and the ethnic balance is still carefully managed. Asking someone's clan, or repeating a joke about the other group, ends the conversation and possibly the relationship."
+    },
+    {
+      "title": "Showing the soles of your feet or shoes",
+      "why": "Sitting with a sole pointed at another person, at food, or towards Mecca is a direct insult, and shoes are unclean and stay at the door. It's the most common unforced error visitors make on a floor-seated evening."
+    },
+    {
+      "title": "Public affection between couples",
+      "why": "Hand-holding, kissing or an arm round a partner in public is out of place for everyone. Same-sex sexual activity is not specifically criminalised in Djibouti's penal code, but there are no legal protections, public-decency provisions are applied broadly, and social attitudes are strongly conservative — discretion is the practical rule."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Two men walking hand in hand",
+      "meaning": "Ordinary friendship between men, and it says nothing about anyone's sexuality. A man and a woman doing the same in public is the thing that draws looks here.",
+      "warning": false
+    },
+    {
+      "gesture": "Beckoning with your palm up",
+      "meaning": "Calling someone with a curled index finger or a palm-up hand is how you'd summon an animal. Beckon with your palm facing down and your fingers scratching towards you instead.",
+      "warning": true
+    },
+    {
+      "gesture": "Right hand to your own heart",
+      "meaning": "After a handshake it adds warmth and sincerity; used on its own, with a small nod, it's the correct greeting when a handshake isn't appropriate. Learn this one first.",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Djibouti hosts more foreign military bases than any country on earth — American, French, Chinese, Japanese and Italian — and Japan's base here is its only permanent one abroad.",
+    "Lake Assal lies 155 metres below sea level, the lowest point in Africa, and is so salty that the crust around its shore is still cut and carried out by camel caravan.",
+    "The national mood tracks the khat delivery from Ethiopia: when the trucks and flights are late, the whole city is in a bad temper by mid-afternoon.",
+    "The Afar Depression is one of the few places where three tectonic plates are visibly pulling apart, and geologists expect a new ocean to open here — eventually."
+  ],
+  "tipping": {
+    "summary": "Not traditionally expected — round up, and tip properly only where the service was personal",
+    "restaurant": "Round up; 10% in hotel and expat restaurants",
+    "taxi": "Round up to the nearest 100 francs",
+    "hotel": "200-500 DJF a bag; a little for housekeeping",
+    "cafeBar": "Not expected — leave the small change"
+  },
+  "bestPhrase": "As-salaamu alaykum (peace be upon you) — works with Somali, Afar and Arab speakers alike; the reply is 'Wa alaykum as-salaam'"
+}

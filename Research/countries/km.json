@@ -1,0 +1,464 @@
+{
+  "id": "km",
+  "tagline": "Modesty, patience and the Grand Mariage run everything",
+  "overview": "The Comoros are three small, intensely Muslim islands where status flows from family and from the anda — the ladder of ceremonial obligations that ends in the Grand Mariage and earns a man the right to speak for his village. Life runs on Islamic time: five prayers a day, Friday midday shutdown, Ramadan reshaping the whole calendar, and everything else moving at the speed of the boat that may or may not sail. Visitors who dress modestly, greet properly and stop fighting the pace are welcomed with real warmth.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 1,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "Kwezi",
+    "roman": "Kwezi",
+    "english": "Respectful hello (to an elder)",
+    "note": "The reply is 'Mbona'. With people your own age it's 'Jeje?' — how's it going — answered 'Ndjema', usually with a light handshake between men."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Comorian greetings are graded by age: there is a respectful form for elders and a casual one for peers, and using the wrong one is noticed instantly. Arabic greetings work everywhere on all three islands.",
+      "rules": [
+        {
+          "title": "Kwezi for elders, Jeje for peers",
+          "body": "'Kwezi' is the respectful greeting you give anyone older or more senior, and the answer is 'Mbona'. With people roughly your own age it's 'Jeje?' — how's it going — answered 'Ndjema', fine. Get this right and you'll be treated as someone who took the islands seriously; get it backwards and it reads as either cheeky or cold.",
+          "severity": "important",
+          "do": "Say 'Kwezi' to anyone visibly older and 'Jeje?' to people your own age",
+          "dont": "Don't use the casual 'Jeje' with an elder or a village notable"
+        },
+        {
+          "title": "Salaam is the safe default",
+          "body": "'As-salaam alaykum' is understood and welcomed everywhere in a country that is around 98 per cent Sunni Muslim, and it's the reliable fallback when you can't judge someone's age. French will carry you through hotels, offices and Moroni; Comorian is what people actually speak at home and in the villages.",
+          "severity": "good-to-know",
+          "do": "Fall back on 'As-salaam alaykum' whenever you're unsure which form fits",
+          "dont": "Don't assume French will be understood in a village on Mohéli or Anjouan"
+        },
+        {
+          "title": "Men and women greet differently",
+          "body": "Men shake hands with men, often at length and often holding on through the first few sentences. Between a man and a woman, wait: many Comorian women won't shake hands with a man they aren't related to, and the polite move is a nod with your right hand on your heart. Cheek kisses across the sexes are simply not part of life here.",
+          "severity": "important",
+          "do": "Let a woman offer her hand first; otherwise nod with a hand on your heart",
+          "dont": "Don't offer a cheek kiss or a hug across the sexes, however friendly things feel"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Comorian food is coconut milk, cassava, green banana, fish and spice — mataba, mtsolola and grilled langouste — usually eaten with the right hand. Meals are shared, and often men and women eat in separate groups.",
+      "rules": [
+        {
+          "title": "Right hand, from the nearest section",
+          "body": "Rice, mataba (pounded cassava leaves in coconut milk) and fish get set out for everyone, and you eat with the fingers of your right hand from the portion nearest you. Wash from the jug and basin that come round before and after the meal. The left hand doesn't touch food, dishes or the person beside you.",
+          "severity": "essential",
+          "do": "Wash when the jug comes, then eat with your right hand from the nearest part",
+          "dont": "Don't use your left hand for food, or reach across to the far side of a dish"
+        },
+        {
+          "title": "You'll eat apart, and late",
+          "body": "In many households men and women eat in separate groups, and as a visitor you'll be placed with your own sex — that's hospitality, not exclusion. Dinner is late, often after the evening prayer, so nine o'clock or later, and lunch is the substantial meal. Eat something in the afternoon if your appetite doesn't stretch that far.",
+          "severity": "good-to-know",
+          "do": "Have an afternoon snack and expect dinner after the evening prayer call",
+          "dont": "Don't be offended at being seated separately from your travelling partner"
+        },
+        {
+          "title": "Alcohol is nearly invisible here",
+          "body": "The islands are overwhelmingly Muslim and alcohol isn't sold in shops or ordinary restaurants; a handful of hotels serve it to foreign guests and that's the whole of it. Drinking in public, or turning up anywhere with alcohol on your breath, causes real offence. Don't bring bottles as gifts and don't offer a drink to a Comorian.",
+          "severity": "essential",
+          "do": "Keep any drinking to a licensed hotel and well out of public view",
+          "dont": "Don't buy alcohol as a gift or offer a drink to a Comorian host"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Comorian hospitality is unhurried and expects you to stay: tea, conversation and a great deal of sitting. Households run through the female line — a married man moves into his wife's house — so the home you're visiting is usually hers.",
+      "rules": [
+        {
+          "title": "The house belongs to the wife's family",
+          "body": "Comorian society passes the family house down the female line: a bride's family builds or gives her the house and her husband moves in. So when you're welcomed into a home, greet the senior woman of the household first — she isn't a guest in it. Land, inheritance and marriage here all run through mothers and daughters.",
+          "severity": "good-to-know",
+          "do": "Greet the senior woman of the house first when you're welcomed in",
+          "dont": "Don't assume the man who invited you is the head of the household"
+        },
+        {
+          "title": "Shoes off, and sit where you're put",
+          "body": "Shoes come off at the door of a house and always at the door of a mosque. You'll be seated in the guest's place and brought tea, coffee spiced with cardamom, or a fresh coconut, and you should take it. Getting up to leave within twenty minutes reads as having somewhere better to be.",
+          "severity": "important",
+          "do": "Leave your shoes at the door, take the drink offered, and stay a good while",
+          "dont": "Don't walk into a home in shoes or leave right after the tea arrives"
+        },
+        {
+          "title": "Understand the Grand Mariage",
+          "body": "The anda is the ladder of ceremonial obligations a Comorian man climbs over years, ending in the Grand Mariage — a fortune in gold, cattle and feasting that earns him the ceremonial shawl and the right to speak in the village square. Comorians argue about its cost among themselves constantly. A visitor calling it a waste of money will not land well. If you're invited, go: it's days of music and a genuine honour.",
+          "severity": "important",
+          "do": "Accept an invitation to a Grand Mariage and take a generous cash gift",
+          "dont": "Don't tell Comorians their central institution is a waste of money"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Comorians are gentle, indirect and slow to say no, and they avoid open confrontation almost entirely. Volume and impatience get you nowhere on these islands.",
+      "rules": [
+        {
+          "title": "Nothing runs to the clock",
+          "body": "Boats leave when they're full, meetings start when people arrive, and the ferry between the islands may simply not go today. This isn't disorganisation aimed at you — it's what island logistics look like with weather, tides and small aircraft. Build slack into everything and never let frustration show; visible impatience marks you as someone who can't cope.",
+          "severity": "important",
+          "do": "Leave a spare day either side of any inter-island journey or flight",
+          "dont": "Don't make a scene when a boat, a meeting or a flight simply doesn't happen"
+        },
+        {
+          "title": "A soft yes is often a no",
+          "body": "Direct refusal is considered harsh, so an unwelcome request comes back as 'insha'Allah', 'we'll see', or a plan that quietly never happens. Read the enthusiasm rather than the words, give people an easy way to decline, and confirm every arrangement again on the day itself.",
+          "severity": "important",
+          "do": "Give people an easy out, and re-confirm every arrangement the same morning",
+          "dont": "Don't press someone for a definite yes in front of other people"
+        },
+        {
+          "title": "Village elders speak for the village",
+          "body": "Each village has its notables — men who have completed the anda and earned the standing to speak in the public square — and decisions affecting the community go through them. If you're working, filming or staying anywhere for more than a few days, being introduced to them first solves problems you'd otherwise spend weeks on.",
+          "severity": "good-to-know",
+          "do": "Ask to be introduced to the village notables before you start anything",
+          "dont": "Don't go over local elders' heads by dealing only with officials in Moroni"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Modesty is not negotiable on these islands, and Comorian dress is beautiful rather than austere — women in bright shiromani wraps, men in white for Friday prayers. One local look will surprise you.",
+      "rules": [
+        {
+          "title": "Shoulders, chest and knees covered",
+          "body": "Away from resort beaches, women should cover shoulders and knees and skip anything tight or low-cut; a light scarf for the hair is needed at mosques and appreciated in villages. Men wear long trousers rather than shorts in town. This applies in Moroni just as much as in the villages — there is no relaxed capital here.",
+          "severity": "essential",
+          "do": "Pack long, loose clothes and a scarf, and use them in town as well as villages",
+          "dont": "Don't wear shorts, vests or tight clothing outside a hotel or resort beach"
+        },
+        {
+          "title": "Swimwear stays on the resort beach",
+          "body": "Bikinis and swim shorts are fine on hotel beaches and nowhere else. On a village or public beach Comorian women swim in full clothes, and stripping off causes genuine offence. Cover up the moment you leave the sand, and never walk through a village shirtless.",
+          "severity": "essential",
+          "do": "Cover up before you leave the sand; swim in a T-shirt at a village beach",
+          "dont": "Don't walk through a town in swimwear or go topless on a public beach"
+        },
+        {
+          "title": "The pale face paste is msindzano",
+          "body": "You'll see Comorian women wearing a yellow-white paste on their faces, sometimes in swirling patterns. It's msindzano — ground sandalwood or coral-tree bark mixed with water — worn for sun protection, skin care and adornment, an everyday thing rather than a ritual. Admire it, ask about it, but never photograph a stranger's face without asking.",
+          "severity": "good-to-know",
+          "do": "Ask about msindzano — women are usually happy to explain how it's made",
+          "dont": "Don't photograph a woman's face without asking, or treat it as a costume"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "The Comoros are small, personal and slow, and business gets done face to face with people you've been properly introduced to. The week bends around Friday prayers.",
+      "rules": [
+        {
+          "title": "Friday midday is not a working time",
+          "body": "Everything closes for Friday prayers — offices, shops, ministries — from around eleven until mid-afternoon, and many businesses stay shut for the rest of the day. Public offices tend to work mornings anyway, roughly seven until two. Get anything official done early in the week and early in the day.",
+          "severity": "important",
+          "do": "Do official business Monday to Thursday morning, before two o'clock",
+          "dont": "Don't plan meetings or paperwork for Friday, or for a late afternoon"
+        },
+        {
+          "title": "Introductions beat credentials",
+          "body": "In a country of well under a million people spread across three islands, everyone is connected, and a personal introduction from someone respected opens doors that a well-written email never will. Meetings start with tea and family questions, and you should expect several visits before anything is decided.",
+          "severity": "important",
+          "do": "Get introduced by someone local and plan on several unhurried visits",
+          "dont": "Don't cold-email and expect a reply, or push for a decision on visit one"
+        },
+        {
+          "title": "Cash, and plan for no cards",
+          "body": "The Comorian franc is pegged to the euro and the islands run almost entirely on cash. ATMs are few, mostly in Moroni and Mutsamudu, and they're unreliable; card acceptance stops at a handful of hotels. Bring euros in cash for the whole trip and change them at a bank rather than on the street.",
+          "severity": "important",
+          "do": "Bring enough euros in cash for the whole trip and change them at a bank",
+          "dont": "Don't count on ATMs or cards, especially on Mohéli or outside the capitals"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Island life runs on shared taxis, prayer times and the sea. The rules that catch visitors out are about mosques, cameras and a ferry timetable that isn't really one.",
+      "rules": [
+        {
+          "title": "Non-Muslims usually can't enter mosques",
+          "body": "Comorian mosques are generally closed to non-Muslims, including the beautiful old Friday Mosque on Moroni's waterfront. Admire from outside, don't wander in for a look, and never cross in front of someone at prayer. If you are specifically invited in, take your shoes off and cover arms, legs and — for women — hair.",
+          "severity": "essential",
+          "do": "Photograph mosques from outside and step around anyone who is praying",
+          "dont": "Don't wander into a mosque uninvited, even if the door is standing open"
+        },
+        {
+          "title": "Ask before every photograph",
+          "body": "Photographing people, and women in particular, without asking causes real offence here, and the answer is often no. Keep the camera away from the airport, the port, and anything military or police. Markets, ylang-ylang distilleries and the volcano are all fine, and asking properly usually turns into a conversation and then a better photo.",
+          "severity": "important",
+          "do": "Ask first, accept a no gracefully, and avoid the port and airport entirely",
+          "dont": "Don't take candid shots of women or photograph anything official"
+        },
+        {
+          "title": "Island-hopping takes patience",
+          "body": "Grande Comore, Anjouan and Mohéli are linked by small aircraft and by boats whose schedules and safety records vary a lot; sailings get cancelled for weather without warning. Fly where you can, book ahead, and leave a buffer day before any international flight home. Note that Mayotte, the fourth island, is French territory and needs a French visa.",
+          "severity": "good-to-know",
+          "do": "Fly between islands where possible and leave a buffer day before flying home",
+          "dont": "Don't book a tight connection off the back of an inter-island boat"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Islam is the state religion and it shapes the day, the week and the year here. There's real warmth toward respectful visitors and very little tolerance for anyone treating the faith casually.",
+      "rules": [
+        {
+          "title": "Ramadan reorganises everything",
+          "body": "During Ramadan almost the entire adult population fasts from dawn to sunset, restaurants close by day, and the islands come alive after the evening call to prayer. Eating, drinking or smoking in public during daylight is deeply offensive. If you're invited to break the fast at iftar, say yes — it'll be the best meal you eat here.",
+          "severity": "essential",
+          "do": "Eat and drink privately during daylight, and accept any iftar invitation",
+          "dont": "Don't drink water or smoke in the street in front of people who are fasting"
+        },
+        {
+          "title": "Proselytising is illegal",
+          "body": "Islam is the state religion and Comorian law prohibits proselytising for any other faith; foreigners have been detained and deported for it, and conversion away from Islam carries legal risk for Comorians themselves. Practise your own religion privately, don't hand out literature, and don't debate theology with anyone.",
+          "severity": "essential",
+          "do": "Keep your own religious practice entirely private and personal",
+          "dont": "Don't distribute religious material or try to convert anyone, however gently"
+        },
+        {
+          "title": "Same-sex relations are a criminal offence",
+          "body": "Comorian law criminalises same-sex sexual activity, with imprisonment and a fine under the penal code, and social attitudes are strongly against it. There is no LGBTQ+ scene, no legal protection and no discreet-but-known space to fall back on. Public affection between any couple, including married heterosexual ones, is also not done here.",
+          "severity": "essential",
+          "do": "Travel fully informed, and keep affection of any kind entirely private",
+          "dont": "Don't assume tourist hotels or Moroni offer any legal or social shelter"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You're introduced to a man in his seventies in a Grande Comore village. What do you say?",
+      "options": [
+        "'Kwezi', and expect 'Mbona' back",
+        "'Jeje?', and expect 'Ndjema' back",
+        "'Kwaheri', with a handshake",
+        "'Marahaba', with a small bow"
+      ],
+      "answer": 0,
+      "explain": "'Kwezi' is the respectful greeting reserved for elders. 'Jeje' is the casual peer version, 'kwaheri' means goodbye and 'marahaba' means thank you.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "A basin and a jug of water arrive at the table before the food does. What are they for?",
+      "options": [
+        "Rinsing the rice, which is often very salty",
+        "Diluting the coconut sauce to your taste",
+        "Washing your hands — you'll be eating with them",
+        "Drinking, because it has already been boiled"
+      ],
+      "answer": 2,
+      "explain": "Hands get washed before and after the meal, because rice, mataba and fish are eaten with the fingers of the right hand.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You'd like to bring your Comorian host a bottle of good wine. Is that a good idea?",
+      "options": [
+        "Yes, if you hand it over privately rather than at the table",
+        "Yes — imported wine is a prized gift on the islands",
+        "Only if your host is from Moroni rather than a village",
+        "No — alcohol is close to invisible here and the gift will offend"
+      ],
+      "answer": 3,
+      "explain": "The islands are around 98 per cent Muslim, alcohol is sold only in a few hotels, and offering it to a Comorian causes genuine offence.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "What does a Comorian man gain by completing the Grand Mariage?",
+      "options": [
+        "Legal ownership of his wife's family land",
+        "The right to wear the ceremonial shawl and speak in the village square",
+        "Exemption from the annual village contribution",
+        "A seat on the island's regional council"
+      ],
+      "answer": 1,
+      "explain": "The anda is a years-long ladder of ceremonial obligation, and completing it makes a man a notable with the standing to speak for the community.",
+      "difficulty": 3,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Your boat to Mohéli is cancelled for the second day running. What's the right response?",
+      "options": [
+        "Complain firmly at the ticket office until you're rebooked",
+        "Demand a refund and threaten to involve your embassy",
+        "Accept it calmly and use the buffer day you left in the plan",
+        "Find a fisherman willing to make the crossing privately"
+      ],
+      "answer": 2,
+      "explain": "Inter-island transport moves with the weather and the crowd, not the timetable. Visible impatience only marks you out as someone who can't cope.",
+      "difficulty": 1,
+      "category": "communication"
+    },
+    {
+      "q": "You're heading from your hotel beach into the nearest town for lunch. What do you do first?",
+      "options": [
+        "Nothing — beachwear is normal in a coastal country",
+        "Cover up: shoulders, chest and knees, and long trousers for men",
+        "Put on a headscarf, which is legally required of all women",
+        "Change into swimwear with a light sarong over the top"
+      ],
+      "answer": 1,
+      "explain": "Swimwear stops at the resort beach. Modest dress is expected in Moroni just as much as in the villages — there's no relaxed capital here.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You see Comorian women with a pale paste painted on their faces. What is it?",
+      "options": [
+        "Msindzano — ground sandalwood worn for sun protection and beauty",
+        "A mourning marking worn for forty days after a death in the family",
+        "A sign that a woman is engaged and awaiting her Grand Mariage",
+        "A medicinal clay applied only during the month of Ramadan"
+      ],
+      "answer": 0,
+      "explain": "Msindzano is everyday skincare and adornment, not ritual. Ask about it happily — but never photograph a stranger's face without permission.",
+      "difficulty": 3,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "When should you try to get paperwork done at a ministry in Moroni?",
+      "options": [
+        "Friday afternoon, once the queues have cleared",
+        "Any weekday between two and five",
+        "Saturday morning, when staff do overtime",
+        "Tuesday or Wednesday morning, before two o'clock"
+      ],
+      "answer": 3,
+      "explain": "Public offices work mornings, and everything shuts for Friday prayers from around eleven — often for the whole rest of the day.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "The door of Moroni's old Friday Mosque is open and nobody stops you. Do you go in?",
+      "options": [
+        "Yes, as long as you take your shoes off at the threshold",
+        "No — Comorian mosques are generally closed to non-Muslims",
+        "Yes, but only outside the five daily prayer times",
+        "Yes, if you leave a donation at the entrance"
+      ],
+      "answer": 1,
+      "explain": "Mosques here are for worshippers. Photograph the outside, walk around anyone praying, and only go in if you've actually been invited.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "A Comorian friend asks about your religion and you're not Muslim. What's fine to do?",
+      "options": [
+        "Explain your faith and offer them a copy of your holy book",
+        "Suggest they come to a service with you next time you travel",
+        "Answer honestly and briefly, and leave it there",
+        "Say you're Muslim to avoid an awkward conversation"
+      ],
+      "answer": 2,
+      "explain": "Curiosity is normal and honesty is fine, but proselytising for any faith other than Islam is illegal here and foreigners have been deported for it.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Kwezi",
+      "roman": "Kwezi",
+      "english": "Respectful hello (to an elder)",
+      "context": "The reply is 'Mbona'; use it with anyone older or more senior"
+    },
+    {
+      "native": "Jeje?",
+      "roman": "Jeje?",
+      "english": "How's it going? (hello)",
+      "context": "The everyday greeting between peers; answer 'Ndjema' — fine"
+    },
+    {
+      "native": "Marahaba",
+      "roman": "Marahaba",
+      "english": "Thank you",
+      "context": "'Marahaba menji' when you really mean thank you very much"
+    },
+    {
+      "native": "Samahani",
+      "roman": "Samahani",
+      "english": "Excuse me / sorry",
+      "context": "To squeeze past, get attention, or apologise for something"
+    },
+    {
+      "native": "السلام عليكم",
+      "roman": "As-salaam alaykum",
+      "english": "Peace be upon you",
+      "context": "Understood on all three islands; the safe fallback greeting"
+    },
+    {
+      "native": "Kwaheri",
+      "roman": "Kwaheri",
+      "english": "Goodbye",
+      "context": "For a real parting; 'ritsoonana' is the casual see-you-later"
+    }
+  ],
+  "etiquetteChecklist": [
+    "'Kwezi' to elders, 'Jeje?' to peers — get the age register right",
+    "Cover shoulders and knees everywhere except the resort beach",
+    "Bring euros in cash — ATMs are scarce and cards barely work",
+    "Right hand only for eating, giving and receiving anything",
+    "Don't step into a mosque unless you've actually been invited in",
+    "Leave a buffer day before flying home — boats and planes slip"
+  ],
+  "taboos": [
+    {
+      "title": "Offering a Comorian a drink",
+      "why": "The islands are around 98 per cent Muslim, alcohol is sold only in a few hotels, and producing a bottle causes real offence."
+    },
+    {
+      "title": "Eating in public during Ramadan daylight",
+      "why": "Nearly every adult around you is fasting, and doing it visibly is the fastest way to sour a whole village's welcome."
+    },
+    {
+      "title": "Proselytising for any religion other than Islam",
+      "why": "It is illegal here and foreigners have been detained and deported for it; conversion also carries legal risk for Comorians themselves."
+    },
+    {
+      "title": "Wearing swimwear away from the resort beach",
+      "why": "Comorian women swim fully clothed, and walking through a village in a bikini or shirtless reads as a deliberate insult."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Right hand on the heart with a small nod",
+      "meaning": "The polite greeting between men and women who don't shake hands. Use it and you'll be read as someone who understands.",
+      "warning": false
+    },
+    {
+      "gesture": "Beckoning with your palm up and one finger",
+      "meaning": "How you call an animal. Use the whole hand, palm down, fingers scooping toward you.",
+      "warning": true
+    },
+    {
+      "gesture": "Handing over money or food with the left hand",
+      "meaning": "Read as an insult, since the left hand is for the bathroom. Use the right, or both together for something heavy.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "The Comoros are among the world's biggest producers of ylang-ylang essence — these three small islands scent a large share of the world's perfume.",
+    "The coelacanth, a fish believed extinct for 65 million years, turned up alive in Comorian waters, and the islands are still its best-known home.",
+    "Mount Karthala on Grande Comore has one of the largest active volcanic craters on earth, and it has erupted several times this century.",
+    "A Comorian man may spend a decade and a small fortune on the anda before his Grand Mariage — and only afterwards may he speak in the village square."
+  ],
+  "tipping": {
+    "summary": "Not a Comorian custom; small tips are welcome in tourist hotels and from guides and boatmen",
+    "restaurant": "Round up; 10% only in hotel restaurants",
+    "taxi": "Agree the fare first; shared taxis are fixed price",
+    "hotel": "500-1,000 KMF a bag, or per day of service",
+    "cafeBar": "Leave the small change, or nothing at all"
+  },
+  "bestPhrase": "Kwezi (Respectful hello) — say it to every elder you meet and the islands open up"
+}

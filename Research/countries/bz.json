@@ -1,0 +1,464 @@
+{
+  "id": "bz",
+  "tagline": "Go slow, greet everybody, and always ask which dollar",
+  "overview": "Belize is Central American by geography and Caribbean by temperament — the only country on the isthmus with English as its official language, and one where Kriol is the real lingua franca, Spanish is the most common mother tongue, and Maya, Garifuna, Mennonite Plautdietsch and Chinese are all spoken within an hour's drive of each other. Life runs slower than the timetable suggests, courtesy is non-negotiable, and greeting people before you ask them anything is the single habit that marks you as someone worth helping. It's a small country of around 400,000 people where reputation travels fast and nobody is in a hurry.",
+  "cultureProfile": {
+    "formality": 2,
+    "punctuality": 2,
+    "directness": 3,
+    "personalSpace": 2,
+    "hierarchy": 3,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "Gud maanin",
+    "roman": "Good mawnin",
+    "english": "Good morning",
+    "note": "Said out loud to the whole shop, bus or waiting room before anything else, usually followed by a handshake or a fist bump."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Belizean courtesy is warm and slightly old-fashioned, and it starts with acknowledging that other people exist. Skipping the greeting is the fastest way to get slow service and short answers.",
+      "rules": [
+        {
+          "title": "Greet first, every single time",
+          "body": "Good morning, good afternoon or good night comes before your question — in a shop, at a bus terminal, in a government office, and to the driver and passengers when you board a bus. On village roads you greet people you pass on foot, and they will greet you first if you don't. Belizeans notice immediately who was raised to do this and who wasn't.",
+          "severity": "essential",
+          "do": "Say good morning or good afternoon to the room before you ask anything",
+          "dont": "Don't walk up to a counter and start with what you want"
+        },
+        {
+          "title": "Miss Rose and Mr John",
+          "body": "Older people get a title with their first name — Miss Rose, Mr John — and it's used by everyone including their neighbours of forty years. Using a bare first name for someone noticeably older reads as disrespectful, and children are corrected on it constantly. If you don't know a name, 'Miss' or 'Sir' on its own is perfectly polite.",
+          "severity": "important",
+          "do": "Say Miss or Mr plus the person's first name with anyone older than you",
+          "dont": "Don't use a bare first name for an older Belizean you've just met"
+        },
+        {
+          "title": "'Weh di go aan?' and the fist bump",
+          "body": "Between people who know each other the greeting is Kriol — 'Weh di go aan?', meaning what's going on, answered with 'Aarite' or 'Evriting kriis'. Among men the handshake often becomes a fist bump, which is also what you offer if your hands are wet, sandy or covered in stew. Learning two Kriol greetings will get you further here than any amount of Spanish.",
+          "severity": "good-to-know",
+          "do": "Try 'Weh di go aan?' with people you've met before, and bump the fist",
+          "dont": "Don't leave a handshake hanging if someone offers a fist instead"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Belizean food is a genuine crossroads: rice and beans with stew chicken, Garifuna hudut, Mestizo salbutes and panades, Maya caldo, and Marie Sharp's habanero sauce on every table in the country.",
+      "rules": [
+        {
+          "title": "Rice and beans is not beans and rice",
+          "body": "They are two different dishes and Belizeans will correct you cheerfully. Rice and beans is cooked together with coconut milk and served with stew chicken, potato salad and fried plantain — the Sunday plate. Beans and rice means stewed beans ladled over plain white rice, usually with a different main. Ordering the right one confidently gets you a grin and better service.",
+          "severity": "good-to-know",
+          "do": "Order rice and beans with stew chicken and ask for the potato salad",
+          "dont": "Don't use the two names interchangeably and expect the same plate"
+        },
+        {
+          "title": "Lobster and conch have closed seasons",
+          "body": "Both are legally protected for part of the year to let them breed, and buying them out of season funds poaching on a reef the whole country depends on. A restaurant offering fresh lobster in the closed months is either lying or breaking the law. Ask when the season is — every Belizean knows — and eat snapper, grouper or hudut instead when it's closed.",
+          "severity": "essential",
+          "do": "Ask whether lobster and conch are in season before you order them",
+          "dont": "Don't order lobster out of season because a menu offers it"
+        },
+        {
+          "title": "Belikin, and give the bottle back",
+          "body": "One brewery supplies the country, so the choice is Belikin, Belikin Stout or a Lighthouse, and the label carries the Altun Ha temple. Bottles are returnable and carry a deposit, so shops and bars want the empties back and will charge you if you walk off with one. Cashew wine from Crooked Tree and One Barrel rum are the other things worth trying.",
+          "severity": "good-to-know",
+          "do": "Return your empty Belikin bottles to the shop or bar you bought them from",
+          "dont": "Don't wander off down the beach with the bottle — there's a deposit on it"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Belizeans feed guests generously on modest budgets and are quietly hurt when the food is refused. Visiting villages, meanwhile, comes with its own protocol.",
+      "rules": [
+        {
+          "title": "Take the plate, take the seat",
+          "body": "If you're in a Belizean home you'll be fed, and 'I've already eaten' is not accepted as an answer. Take a small portion, say what you liked about it specifically, and accept the cold Belikin or the seaweed shake that follows. Refusing outright reads as refusing the household rather than the food, and it's remembered.",
+          "severity": "important",
+          "do": "Accept at least a small plate and name the dish you enjoyed",
+          "dont": "Don't refuse food flatly or say you're not hungry — take a little"
+        },
+        {
+          "title": "Bring something, but keep it simple",
+          "body": "Nobody expects a gift, but a bottle of rum, a cake, fruit, or something from your own country is genuinely appreciated. Flowers aren't much of a thing here. If you're staying with a family, buying the week's groceries or filling the fuel tank is far more useful than a wrapped present and will be accepted where cash would not.",
+          "severity": "good-to-know",
+          "do": "Bring rum, a cake or something from home rather than anything formal",
+          "dont": "Don't press cash on a host family — buy groceries or fuel instead"
+        },
+        {
+          "title": "Ask before you enter a village or a yard",
+          "body": "In Maya villages in Toledo and Cayo, and in Mennonite communities like Spanish Lookout or Shipyard, you introduce yourself and ask before wandering through, photographing, or walking across someone's land. Mennonite families in particular generally do not want to be photographed, and a community is not an attraction. Hiring a local guide is both the respectful route and the one that gets you invited in.",
+          "severity": "important",
+          "do": "Introduce yourself, ask permission, and hire a guide from the village",
+          "dont": "Don't photograph Mennonite or Maya families or wander through private yards"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Belizean conversation is loud, funny, teasing and personal, and it takes place in a fluid mix of Kriol, English and Spanish, often inside a single sentence. Losing your temper is the one thing that genuinely costs you.",
+      "rules": [
+        {
+          "title": "Kriol is a language, not an accent",
+          "body": "Belizean Kriol has its own grammar and its own written orthography and is spoken by most of the country regardless of ethnicity. Learning a few phrases is welcomed warmly. Performing an exaggerated version of it back at someone, or treating it as broken English, is not — it lands as mockery, and it's a distinction Belizeans are quite alert to.",
+          "severity": "important",
+          "do": "Learn a few Kriol phrases and use them plainly",
+          "dont": "Don't put on a Kriol accent as a joke or call it bad English"
+        },
+        {
+          "title": "'Just now' is not now",
+          "body": "'Just now', 'soon come' and even 'right now' generally mean sometime later, and a boat leaving at nine leaves when it leaves. Pushing people to hurry reads as rude rather than efficient, and it doesn't work anyway. Build slack into every plan, confirm the day before, and remember that airline departures are the one thing that runs to the clock.",
+          "severity": "good-to-know",
+          "do": "Build slack into your schedule and confirm arrangements the day before",
+          "dont": "Don't press a Belizean to hurry — it costs you goodwill and gains nothing"
+        },
+        {
+          "title": "Loud is fine; angry is not",
+          "body": "Conversation runs at volume, teasing starts early and questions about your family, your church and what you earn arrive within minutes. All of that is warmth. Raising your voice in anger, though, is a serious escalation in Belize and instantly loses you the room and any help you were about to receive. Keep complaints quiet, specific and good-humoured.",
+          "severity": "important",
+          "do": "Take the teasing, answer the personal questions, and keep complaints calm",
+          "dont": "Don't shout at anyone in public — it ends the conversation permanently"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Belize is casual, but there's a clear line between beach and town, and a clear expectation that you dress properly for anything official or religious.",
+      "rules": [
+        {
+          "title": "Swimwear stays at the water",
+          "body": "Bikinis and board shorts are fine on the sand in San Pedro, Caye Caulker and Placencia, but walking into a shop, a bank or a village in them is read as disrespectful, and Belize City is considerably more conservative than the cayes. Carry a shirt and shoes in your bag. Churches expect covered shoulders and no shorts.",
+          "severity": "important",
+          "do": "Put a shirt and shoes on before you leave the beach for town",
+          "dont": "Don't walk into a Belize City shop or a village in swimwear"
+        },
+        {
+          "title": "Dress up for church and government offices",
+          "body": "Belizeans dress smartly for church, funerals, court and any government office in Belmopan, despite the heat, and turning up to one in beach clothes is treated as a statement about how seriously you take the occasion. Sunday best is a real thing here. If you're doing paperwork or attending anything formal, a collared shirt and closed shoes go a long way.",
+          "severity": "good-to-know",
+          "do": "Wear a collared shirt and closed shoes to any office or church visit",
+          "dont": "Don't turn up to a government office or a church in vest and flip-flops"
+        },
+        {
+          "title": "Dress for insects, sun and reef",
+          "body": "Sandflies on Caye Caulker and Placencia are worse than the mosquitoes and shred ankles at dawn and dusk — long trousers, and locals swear by coconut oil as much as repellent. Cover up rather than relying on sunscreen near the reef, and use reef-safe products when you do: the Belize Barrier Reef is a UNESCO site and the country protects it seriously. Closed shoes matter for cave and jungle trips.",
+          "severity": "good-to-know",
+          "do": "Pack long sleeves for dusk, reef-safe sunscreen and closed shoes",
+          "dont": "Don't rely on regular sunscreen when you're swimming over the reef"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Belize is a country of around 400,000 people where business is personal, informal and conducted mostly face to face or on WhatsApp. Patience is the core skill.",
+      "rules": [
+        {
+          "title": "Everything runs through relationships",
+          "body": "With a population smaller than most cities, introductions matter more than credentials and reputations travel in a week. Meet people in person, expect the first meeting to be mostly conversation, and don't push for a decision at the end of it. WhatsApp is the standard business channel for everything from quotes to contracts, and a message there will get answered long before an email does.",
+          "severity": "important",
+          "do": "Get a personal introduction and follow up on WhatsApp, not by email",
+          "dont": "Don't cold-email and expect a reply, or push for a decision on day one"
+        },
+        {
+          "title": "Be punctual; expect not to be met with it",
+          "body": "Turn up on time yourself — it's noticed and appreciated — but assume meetings will start late and that a scheduled call may slide by an hour. Government offices keep shorter hours than you expect and close for lunch, so arrive early in the day for anything involving paperwork. Never book two appointments back to back.",
+          "severity": "important",
+          "do": "Arrive on time, get to government offices early, and leave gaps between meetings",
+          "dont": "Don't schedule anything tight, or visit an office over the lunch closure"
+        },
+        {
+          "title": "Hurricane season shapes the calendar",
+          "body": "The season runs from June to November and it's the reason the capital is inland at Belmopan at all — Hurricane Hattie flattened Belize City in 1961. Businesses close and travel stops when a storm is tracking, insurance and construction work around it, and the tourism low season sits inside it. Build flexibility into anything scheduled between August and October.",
+          "severity": "good-to-know",
+          "do": "Keep travel plans flexible between August and October and watch the forecasts",
+          "dont": "Don't book unmovable commitments at the peak of hurricane season"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Belize is easy to move around once you accept that the bus is a repurposed school bus and the timetable is a suggestion. Two things will save you money and trouble.",
+      "rules": [
+        {
+          "title": "Always ask which dollar",
+          "body": "The Belize dollar is pegged at two to one US dollar and both circulate freely, which means a price quoted as '$100' can mean two very different things and visitors routinely pay double by accident. Ask 'Belize or US?' before you agree to anything — tour, taxi, meal, room. US dollars are accepted almost everywhere, and you'll often get change back in Belize dollars.",
+          "severity": "essential",
+          "do": "Ask 'Belize or US?' before agreeing any price, every time",
+          "dont": "Don't assume a quoted dollar price is the local one — it's often US"
+        },
+        {
+          "title": "Buses are old school buses, and you flag them",
+          "body": "Most intercity buses are retired North American school buses, they stop wherever you wave from the roadside, and you pay the conductor in cash once you're moving. Water taxis run from Belize City to Caye Caulker and San Pedro on a fixed schedule that mostly holds. On the cayes there are golf carts rather than cars, and Caye Caulker's official motto — painted on signs everywhere — is 'Go Slow'.",
+          "severity": "good-to-know",
+          "do": "Wave the bus down from the roadside and pay the conductor in cash",
+          "dont": "Don't wait at an unmarked stop expecting a bus to pull in unprompted"
+        },
+        {
+          "title": "Ask before photographing; nothing in the cave",
+          "body": "Ask before you photograph people, and expect a no from Mennonite families and in some Maya villages. Cameras and phones are banned outright inside Actun Tunichil Muknal, the Maya burial cave, after a tourist dropped one onto a thousand-year-old skull — guides enforce it and there is no exception. At Maya sites generally, don't climb where it's marked off and never pick anything up.",
+          "severity": "important",
+          "do": "Ask permission for photos and leave cameras and phones outside the ATM cave",
+          "dont": "Don't photograph Mennonite families, or take anything from a Maya site"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Belize is churchgoing, proud of an independence it had to fight diplomatically for, and more socially conservative once you leave the tourist towns than the beach bars suggest.",
+      "rules": [
+        {
+          "title": "Guatemala's claim is not a joke",
+          "body": "Guatemala has claimed Belizean territory since before independence in 1981, the dispute has been referred to the International Court of Justice, and 'Belize is Belize' is on bumper stickers for a reason. Suggesting the country is really part of Guatemala or Mexico, even as a joke, lands very badly. Calling it British Honduras — the name dropped in 1973 — has a similar effect.",
+          "severity": "essential",
+          "do": "Refer to Belize as Belize, and ask about the ICJ case if you're curious",
+          "dont": "Don't joke that Belize belongs to Guatemala, or call it British Honduras"
+        },
+        {
+          "title": "Cannabis: ten grams, in private only",
+          "body": "Belize decriminalised possession of up to ten grams on private premises, which means a small amount at your accommodation is not a criminal matter. Everything else still is: smoking in public, possession above that threshold, and any sale or supply remain offences, and trafficking penalties are severe. Nothing about this makes buying from a stranger on a beach a good idea.",
+          "severity": "essential",
+          "do": "Keep to the letter of it — small amounts, private premises, nothing bought publicly",
+          "dont": "Don't smoke in public or assume decriminalised means legal to buy and sell"
+        },
+        {
+          "title": "A church-going country with rights on paper",
+          "body": "Christianity is central to Belizean life across Catholic, Anglican, Mennonite and Pentecostal congregations, and Sunday still shapes the week. The Supreme Court struck down the colonial-era law criminalising same-sex intimacy in 2016 and the ruling was upheld on appeal in 2019, so same-sex relations are legal, but there is no marriage recognition and attitudes outside tourism are conservative. Same-sex couples are unremarkable in San Pedro, Caye Caulker and Placencia; elsewhere discretion is the sensible call.",
+          "severity": "essential",
+          "do": "Travel confidently in the tourist towns and be discreet in villages and towns",
+          "dont": "Don't assume the 2016 ruling reflects everyday attitudes across the country"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a shop in Dangriga to ask for directions. What comes first?",
+      "options": [
+        "Your question, politely phrased",
+        "Waiting to be greeted first",
+        "'Good morning' or 'good afternoon' before anything else",
+        "A nod and pointing at what you want"
+      ],
+      "answer": 2,
+      "explain": "The greeting isn't decoration in Belize, it's the entry ticket. Skipping it gets you slower service and shorter answers everywhere in the country.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "A neighbour about thirty years older than you introduces herself as Rose. What do you call her?",
+      "options": [
+        "Miss Rose",
+        "Rose",
+        "Mrs Rose",
+        "Ma'am"
+      ],
+      "answer": 0,
+      "explain": "Older Belizeans get a title with their first name, and it sticks for life. Using the bare first name reads as disrespect, especially from someone younger.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "It's April and a beachfront restaurant offers you fresh lobster. What's going on?",
+      "options": [
+        "It's the local speciality — order it",
+        "Lobster is in its closed season; fresh lobster now means poaching",
+        "It'll be farmed rather than wild",
+        "It's fine as long as you don't take the shell home"
+      ],
+      "answer": 1,
+      "explain": "Lobster and conch are legally closed for part of the year so they can breed. Buying them out of season funds poaching on the reef the whole country lives off.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "A Belizean family presses a second plate of rice and beans on you and you're completely full. What do you do?",
+      "options": [
+        "Take a little more and praise the cooking",
+        "Refuse firmly — they'll respect the honesty",
+        "Explain that you're watching what you eat",
+        "Leave the table quietly"
+      ],
+      "answer": 0,
+      "explain": "Refusing food outright reads as refusing the household. A small extra portion and a specific compliment settles it without anyone losing face.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Your guide says he'll be there 'just now'. When should you expect him?",
+      "options": [
+        "He's already on his way",
+        "Sometime later — 'just now' isn't now in Belize",
+        "He's politely cancelling",
+        "Within about five minutes"
+      ],
+      "answer": 1,
+      "explain": "'Just now', 'soon come' and 'right now' all stretch comfortably. Build slack into the day rather than trying to speed anyone up, which never works.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You're heading from the beach in San Pedro to a bank in Belize City. What do you change?",
+      "options": [
+        "Nothing — swimwear is fine anywhere in Belize",
+        "Add a hat and you're set",
+        "Put on a shirt, shorts and shoes — town is not the beach",
+        "Banks here have no dress expectations"
+      ],
+      "answer": 2,
+      "explain": "Belize City is markedly more conservative than the cayes, and beachwear in a bank, shop or office reads as disrespectful rather than relaxed.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "How do most Belizean businesses expect you to follow up after a meeting?",
+      "options": [
+        "A formal letter on headed paper",
+        "By fax to the office",
+        "Turning up again unannounced",
+        "WhatsApp — it's the default business channel"
+      ],
+      "answer": 3,
+      "explain": "WhatsApp carries quotes, bookings and negotiations across the country and gets answered far faster than email. Get the number before you leave the room.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "A tour operator quotes you '$150'. What should you say next?",
+      "options": [
+        "Nothing — that'll be Belize dollars, the local currency",
+        "Assume it's US dollars and budget for that",
+        "'Belize or US?' — the two differ by half",
+        "Offer to pay in whichever currency you're carrying"
+      ],
+      "answer": 2,
+      "explain": "The Belize dollar is pegged at two to one US dollar and both circulate. Not asking is how visitors end up paying double, and nobody will correct you.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You're booked into the Actun Tunichil Muknal cave tour. What can't you take in?",
+      "options": [
+        "Drinking water",
+        "A camera or phone — banned since one was dropped onto a skull",
+        "Closed-toe shoes",
+        "A helmet and headlamp"
+      ],
+      "answer": 1,
+      "explain": "Cameras and phones have been banned outright inside the burial cave after one damaged a thousand-year-old skull. Guides enforce it with no exceptions.",
+      "difficulty": 3,
+      "category": "publicLife"
+    },
+    {
+      "q": "Someone at a bar jokes that Belize is really part of Guatemala. How does that land?",
+      "options": [
+        "Fine — Belizeans joke about it themselves",
+        "It's a mild geographical mix-up nobody minds",
+        "Badly — the territorial claim is live and sits with the International Court of Justice",
+        "It's flattering, since the two countries are close"
+      ],
+      "answer": 2,
+      "explain": "Guatemala's claim predates independence in 1981 and the dispute went to the ICJ. It touches national identity directly, and it isn't a joke here.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Gud maanin",
+      "roman": "Good mawnin",
+      "english": "Good morning",
+      "context": "Say it to the whole room before you ask for anything at all"
+    },
+    {
+      "native": "Weh di go aan?",
+      "roman": "Weh dee go ahn",
+      "english": "What's going on? / How are you?",
+      "context": "The everyday Kriol greeting; answer with 'Aarite'"
+    },
+    {
+      "native": "Tenk yu",
+      "roman": "Tenk yu",
+      "english": "Thank you",
+      "context": "Kriol for thank you; plain English works just as well everywhere"
+    },
+    {
+      "native": "Ekskyooz mi",
+      "roman": "Excuse me",
+      "english": "Excuse me",
+      "context": "For squeezing past on a packed bus or catching someone's attention"
+    },
+    {
+      "native": "Sari",
+      "roman": "Sorry",
+      "english": "Sorry",
+      "context": "Used for both apology and sympathy, exactly as in English"
+    },
+    {
+      "native": "Si yu lata",
+      "roman": "See you later",
+      "english": "See you later / goodbye",
+      "context": "The standard sign-off; 'lata' on its own is plenty"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Ask 'Belize or US dollars?' before you agree to any price",
+    "Greet the room before you ask your question — every time",
+    "No cameras or phones inside the ATM cave; ask before photographing people",
+    "Don't order lobster or conch out of season — it's poached",
+    "Call older people Miss or Mr plus their first name",
+    "Reef-safe sunscreen, and never stand on or touch the coral"
+  ],
+  "taboos": [
+    {
+      "title": "Saying Belize belongs to Guatemala",
+      "why": "The territorial claim has shadowed Belize since before independence and is now before the International Court of Justice. It goes to the heart of national identity and is not a punchline here."
+    },
+    {
+      "title": "Calling it British Honduras",
+      "why": "The name was dropped in 1973 and independence came in 1981, and Belizeans built a national identity deliberately distinct from that colonial one. Using the old name reads as either ignorance or condescension."
+    },
+    {
+      "title": "Photographing Mennonite families",
+      "why": "Mennonite communities generally do not want to be photographed and are not a tourist attraction, however striking the horse-and-buggy looks. Pointing a camera at them without asking is intrusive and will be met coldly."
+    },
+    {
+      "title": "Taking coral, shells or Maya artefacts",
+      "why": "Removing coral and conch shells is prohibited, and taking anything from an archaeological site is a serious criminal offence. Belize protects both its reef and its Maya sites with real enforcement."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Sucking the teeth (a 'chups')",
+      "meaning": "A sharp suck of air through the teeth expressing contempt or exasperation. You'll hear it often; aimed at a person it's a clear insult.",
+      "warning": true
+    },
+    {
+      "gesture": "The fist bump",
+      "meaning": "The standard greeting between men and the default when hands are wet, sandy or busy. Meet it with your own fist rather than an outstretched hand.",
+      "warning": false
+    },
+    {
+      "gesture": "Pointing with the lips or a chin lift",
+      "meaning": "Directions are indicated with a purse of the lips or a lift of the chin. Jabbing an index finger at a person, by contrast, reads as aggressive.",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Belize's flag is the only national flag in the world with human beings on it — two woodcutters, one Black and one Mestizo, beneath a mahogany tree.",
+    "The capital sits inland at Belmopan because Hurricane Hattie flattened Belize City in 1961 and the government built a new city in the jungle rather than rebuild on the coast.",
+    "Cockscomb Basin in the Maya Mountains was the world's first jaguar preserve when it was established in 1986.",
+    "Belize is the only Central American country with English as its official language, and one of the few places on the mainland where village cricket is a Sunday tradition."
+  ],
+  "tipping": {
+    "summary": "Tip in tourist restaurants, and tip guides properly — they make or break the trip",
+    "restaurant": "10-15%; check for a 10% service charge first",
+    "taxi": "Not expected — agree the fare before you get in",
+    "hotel": "BZ$2-5 a bag, and a little for housekeeping",
+    "cafeBar": "Round up, or a dollar a round at a bar"
+  },
+  "bestPhrase": "Weh di go aan? (weh dee go ahn — 'what's going on?') — the Kriol greeting that opens almost any door in Belize"
+}

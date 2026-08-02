@@ -1,0 +1,608 @@
+{
+  "id": "ru",
+  "tagline": "Blunt outside, astonishingly warm once you're inside",
+  "overview": "Russia has a hard shell and a soft centre: strangers get a flat, unsmiling face, and people who have been let in get generosity that can be overwhelming. Formality is real — patronymics, coats surrendered at the cloakroom, toasts with an order everyone but you already knows — and so is bluntness, because nobody here softens a no. Since 2022 the practical layer matters as much as the cultural one: foreign bank cards simply don't work, and what you say about the war has legal consequences.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 3,
+    "directness": 5,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "Здравствуйте",
+    "roman": "Zdravstvuyte",
+    "english": "Hello (formal)",
+    "note": "Men shake hands firmly with every other man present, glove removed first; women are not automatically included in the round, so wait for her hand."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Russians greet formally and warm up slowly. The gap between a stranger and a friend is wider here than in most places — and so is the difference in how you are treated once you cross it.",
+      "rules": [
+        {
+          "title": "Zdravstvuyte until you're offered ty",
+          "body": "Zdravstvuyte is the formal hello and the safe default with anyone you don't know — shop staff, officials, colleagues, your host's parents. It travels with vy, the formal 'you'; privet and ty belong to friends, children and people who have explicitly offered them. Switching to ty before you're invited sounds either presumptuous or faintly patronising.",
+          "severity": "important",
+          "do": "Open with zdravstvuyte and stay on vy until the other person offers you ty",
+          "dont": "Use privet with an older person or with anyone who is serving you"
+        },
+        {
+          "title": "First name plus patronymic at work",
+          "body": "In offices, universities and any formal setting Russians use given name plus patronymic — Ivan Petrovich, Marina Sergeevna — where the middle element means 'son of' or 'daughter of' the father. Surnames on their own belong to lists and document checks. Diminutives like Sasha, Masha or Dima are affectionate and are not yours to use on day one.",
+          "severity": "important",
+          "do": "Ask for someone's otchestvo and pair it with their first name in formal settings",
+          "dont": "Call a client or a professor by a nickname like Dima or Katya"
+        },
+        {
+          "title": "Shake every man's hand, glove off",
+          "body": "Men shake hands with every other man present, on arrival and on leaving, every single time — skipping the quiet one at the end of a group of five reads as a deliberate snub. Take your glove off first, because a gloved handshake is a small insult. Women are not automatically part of the round, so let a Russian woman put her hand out rather than reaching for it.",
+          "severity": "important",
+          "do": "Work round the room and shake every man's hand on arrival and again on leaving",
+          "dont": "Shake hands with your gloves on or skip the person standing furthest away"
+        },
+        {
+          "title": "Three kisses come later, not at hello",
+          "body": "The triple cheek kiss, alternating sides, belongs to family and close friends, and between men it usually arrives with a hug and a couple of hard slaps on the back. Colleagues and new acquaintances get a handshake or a nod. Wait to be pulled in rather than launching at anybody.",
+          "severity": "good-to-know",
+          "do": "Let a Russian friend start the hug and the kisses, then follow their rhythm",
+          "dont": "Go in for a cheek kiss with someone you met an hour ago"
+        },
+        {
+          "title": "Don't smile at strangers",
+          "body": "A smile in Russia is aimed at a specific person for a specific reason, not worn as a default setting. Beaming at strangers on the metro or at a passport officer reads as odd or insincere — there is a well-worn proverb about laughing without a reason being the mark of a fool. Save it for the moment you actually connect with somebody and it will mean something.",
+          "severity": "good-to-know",
+          "do": "Greet people with a clear zdravstvuyte rather than a broad automatic smile",
+          "dont": "Assume an unsmiling cashier dislikes you — that is simply the public face"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "A Russian table is a long-form event: cold zakuski, refills you didn't ask for, and toasts with a structure everyone but you already knows.",
+      "rules": [
+        {
+          "title": "Zakuski first, and pace yourself",
+          "body": "The table starts buried under cold appetisers — herring under a coat of beetroot, pickled mushrooms, mayonnaise-heavy salads, black bread, salo — and none of that is the meal. Hot dishes arrive an hour or two later, and tea with cake follows those. Take small portions at the start or you will not survive the middle.",
+          "severity": "good-to-know",
+          "do": "Take a little of several zakuski and leave real room for the hot courses",
+          "dont": "Load your plate at the start and then wave away the main course"
+        },
+        {
+          "title": "Nobody drinks before the toast",
+          "body": "Glasses are filled and then everyone waits; sipping before the first toast is the clearest possible sign of an outsider. Someone will stand and speak for anything from ten seconds to two minutes, and only then do you drink. And na zdorovye is not a toast — it is what you say when somebody thanks you for the food.",
+          "severity": "important",
+          "do": "Hold your full glass until someone has spoken, then drink with the table",
+          "dont": "Raise your glass and announce na zdorovye — it means 'you're welcome'"
+        },
+        {
+          "title": "Vodka is neat, cold and chased",
+          "body": "Vodka comes out of the freezer in fifty-millilitre shots, goes down in one, and is followed immediately by a bite of something salty: a pickled cucumber, black bread, herring, a forkful of salad. Mixing it with juice or nursing it for an hour genuinely puzzles people, and makes the next morning worse. If you can't keep pace, say so early and cheerfully rather than quietly not drinking.",
+          "severity": "important",
+          "do": "Exhale, take the shot in one, then eat something salty straight after",
+          "dont": "Sip vodka slowly all evening or top it up with tonic"
+        },
+        {
+          "title": "Learn the order of the toasts",
+          "body": "The first toast is usually to the occasion or to meeting, the second to the hosts, the parents or the women at the table, and the third traditionally to love. In company with military ties the third toast is for those who did not come back, and it is drunk standing, in silence, without clinking — follow the room. By the fourth, guests are expected to start contributing their own.",
+          "severity": "good-to-know",
+          "do": "Have one short toast ready about your hosts — it lands better than you expect",
+          "dont": "Clink glasses or speak during a toast the table takes in silence"
+        },
+        {
+          "title": "Pour for others, never for yourself",
+          "body": "Filling your own glass while your neighbours sit empty is bad form; you look after them and someone will look after you. Pour with your palm up — turning your hand over to pour 'backhanded' is an old and pointed insult. When a bottle is finished it goes on the floor beside the table rather than back among the glasses.",
+          "severity": "important",
+          "do": "Watch the glasses either side of you and refill them before your own",
+          "dont": "Pour with your hand turned over or leave a dead bottle standing on the table"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Being invited into a Russian home is not a casual gesture — the good china comes out and the cooking started days ago. Turn up equipped.",
+      "rules": [
+        {
+          "title": "Never arrive empty-handed",
+          "body": "Cake, good chocolates, decent wine or cognac, fruit, or something for the children — anything, but not nothing. Your hosts will have cleared the table for you and cooked far too much, and walking in with your hands in your pockets registers instantly. Something from your own country is the strongest currency there is.",
+          "severity": "important",
+          "do": "Bring cake or chocolates for the table and a small thing for any children",
+          "dont": "Turn up with nothing because it was 'just a casual invitation'"
+        },
+        {
+          "title": "Odd numbers of flowers, never yellow",
+          "body": "Bouquets come in odd numbers — three, five, seven — because even-numbered bunches are what you carry to a grave. Skip yellow flowers, which carry a folk association with separation and betrayal, and skip carnations, which belong to war memorials. Roses, tulips and peonies are safe, and any Russian florist will build the bouquet correctly if you just say who it's for.",
+          "severity": "important",
+          "do": "Ask the florist for an odd number and let them wrap it properly",
+          "dont": "Hand over a neat dozen roses or a bunch of yellow flowers"
+        },
+        {
+          "title": "Shoes off, tapochki on",
+          "body": "Shoes come off just inside the front door of every Russian flat, and your host will produce a pair of communal slippers — tapochki — for you. With winter salt and slush on the streets this is hygiene as much as manners. Socks are perfectly fine; boots on the carpet are not.",
+          "severity": "important",
+          "do": "Kick your shoes off at the mat and accept the slippers you're handed",
+          "dont": "Walk into the living room in outdoor boots because it's 'only a minute'"
+        },
+        {
+          "title": "Nothing changes hands over a threshold",
+          "body": "Passing a gift, money or a handshake while one of you is on the landing and the other is inside is genuinely avoided — in folk belief the doorway is the household spirit's territory, and the habit long outlived the belief. Step fully inside first, or wait for your host to come out to you. It costs two seconds and marks you as someone who knows.",
+          "severity": "good-to-know",
+          "do": "Step over the threshold before you hand anything over or shake a hand",
+          "dont": "Reach through a doorway to pass a parcel, keys or cash"
+        },
+        {
+          "title": "A refusal needs a reason attached",
+          "body": "'No thank you' on its own is heard as politeness to be overcome, and your plate will simply be refilled while you say it. If you genuinely can't manage more, give a concrete reason — you're driving, you're on medication, you have a 6am train — and repeat it warmly. A reason ends the negotiation; a bare no just restarts it.",
+          "severity": "important",
+          "do": "Say why you're stopping: driving, medication, an early start, doctor's orders",
+          "dont": "Cover your glass and shake your head without explaining yourself"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Russians say what they mean and leave out the cushioning. Read it as information rather than attitude and conversation gets much easier.",
+      "rules": [
+        {
+          "title": "Bluntness is not rudeness",
+          "body": "You will hear 'no', 'that's wrong' and 'you look tired' without any of the padding English speakers wrap around them. There is no 'perhaps we might consider' layer, and a question gets answered rather than deflected. Take it literally and reply in kind — hedging reads as evasive here, not polite.",
+          "severity": "important",
+          "do": "Say what you actually want in plain sentences and expect a plain answer",
+          "dont": "Bury a request in apologies and hints and then wonder why it was ignored"
+        },
+        {
+          "title": "Silence is fine; filler is not",
+          "body": "A pause doesn't need rescuing — Russians will sit quietly in a car or at a table with no discomfort at all. What does register badly is empty chat: 'how are you?' asked as a passing noise gets a real and sometimes fairly bleak answer, because the question is taken seriously. Ask it only if you want to know.",
+          "severity": "good-to-know",
+          "do": "Let pauses sit, and mean it when you ask how someone is doing",
+          "dont": "Fill every gap with weather talk or a breezy 'hi, how are you?' in passing"
+        },
+        {
+          "title": "Personal questions arrive early",
+          "body": "How much do you earn, why aren't you married, what did your flat cost, do you have children and why not — these come from new acquaintances and taxi drivers with no malice whatsoever. It is interest, not intrusion. Answer roughly, deflect with a joke, or ask it straight back; visible offence is the part that would look strange.",
+          "severity": "good-to-know",
+          "do": "Answer with a rough figure or a joke and return the question",
+          "dont": "Tell someone the question is inappropriate — that reads as a snub"
+        },
+        {
+          "title": "'Drug' is a heavy word here",
+          "body": "Russians draw a hard line between znakomye, acquaintances, and druzya, friends, and the second category carries real obligations: the 3am phone call, the loan, showing up. The midnight kitchen conversation where someone tells you everything is not small talk, it is the relationship beginning. Don't call somebody your drug lightly, and don't vanish once you've been let in.",
+          "severity": "good-to-know",
+          "do": "Follow up, stay in touch, and take an invitation into a home seriously",
+          "dont": "Call a two-day acquaintance your Russian friend in front of them"
+        },
+        {
+          "title": "Let them raise the war",
+          "body": "Opinions on Ukraine cut through families and friendships, and people have learned to be careful about who hears what. If a Russian brings it up, listen; if they don't, leave it. Pressing a stranger for their view puts them at risk rather than you, and recording, filming or posting what they say could put them in front of a court.",
+          "severity": "essential",
+          "do": "Follow the other person's lead and keep any political talk private",
+          "dont": "Film, record or repost a Russian's political comments, even anonymously"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Effort is visible here. Russians dress deliberately, and the cloakroom, the church scarf and the winter hat are all things you will need to get right.",
+      "rules": [
+        {
+          "title": "Russians dress up — match them",
+          "body": "A Moscow or St Petersburg evening means real shoes, a coat that fits and, often, full make-up; trainers and a hoodie on a night out read as not having bothered. The standard is highest in the two capitals and among women, softer in student circles, and considerably more relaxed in provincial cities. Treat smart-casual as your floor, not your ceiling.",
+          "severity": "important",
+          "do": "Pack one proper outfit and shoes you'd wear to a restaurant or a theatre",
+          "dont": "Turn up at a Moscow restaurant in gym clothes and expect a warm reception"
+        },
+        {
+          "title": "The garderob is not optional",
+          "body": "Theatres, museums, concert halls and plenty of restaurants will not admit you wearing your coat: you hand it to the garderob, take a numbered token, and collect it on the way out. Carrying it over your arm gets you stopped at the door, politely and immovably. Allow five minutes for the scrum at the end of a performance.",
+          "severity": "important",
+          "do": "Hand your coat and big bag to the cloakroom and pocket the token",
+          "dont": "Try to carry your coat into the auditorium — you will be turned back"
+        },
+        {
+          "title": "Church: scarf on, hat off, stay standing",
+          "body": "Women cover their hair with a scarf and wear a skirt or dress to below the knee in an Orthodox church, and most churches keep a basket of wraps by the door for visitors. Men take their hats off. There are no pews — people stand for the entire service — so don't look for a seat, don't cut in front of someone praying, and don't turn your back on the iconostasis as you leave.",
+          "severity": "important",
+          "do": "Keep a light scarf in your bag and take a wrap from the basket if offered",
+          "dont": "Walk into a working church in shorts, a cap or a sleeveless top"
+        },
+        {
+          "title": "The banya has its own dress code",
+          "body": "In a traditional banya you go in naked or wrapped in a sheet, single sex, wearing a felt hat to protect your head from the heat and no metal jewellery, because it burns. Swimming costumes are considered slightly unhygienic in the steam room itself, though mixed spa sessions and modern complexes are far more relaxed. An invitation to somebody's banya is a genuine compliment — go.",
+          "severity": "good-to-know",
+          "do": "Buy the felt hat, leave your rings in the locker, and rinse before you steam",
+          "dont": "Wear metal jewellery or a watch into the steam room"
+        },
+        {
+          "title": "Winter kit is not a suggestion",
+          "body": "At minus twenty, a stylish coat and a bare head will earn you an unsolicited lecture from a stranger and possibly a scarf tucked in for you. Wear a real hat that covers your ears, layers you can peel off, and boots with grip for ice that lasts months. Buildings are heated to tropical levels, so plan to strip down the second you get indoors.",
+          "severity": "good-to-know",
+          "do": "Buy a proper fur or wool hat locally and boots with a serious sole",
+          "dont": "Rely on a hood and thin city shoes through a Russian January"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Russian business is hierarchical, document-heavy and slow to trust — and then surprisingly personal once it does.",
+      "rules": [
+        {
+          "title": "The decision is made at the top",
+          "body": "Russian organisations are steeply hierarchical, and the person who can say yes is usually the only one who will. Middle managers can be warm, thorough and completely unable to commit, so establish early who the decision-maker is and get them into the room. Going around a boss to work on their subordinate will be noticed and resented.",
+          "severity": "important",
+          "do": "Find out who signs, and aim every meeting at getting that person in the room",
+          "dont": "Treat a friendly manager's enthusiasm as an agreement you can bank"
+        },
+        {
+          "title": "You be on time; they might not",
+          "body": "Arrive at the stated hour — lateness from a visitor reads as not taking the meeting seriously. A senior Russian counterpart keeping you waiting twenty minutes, on the other hand, is a display of status rather than an insult, and meetings often start late and then run long. Build slack into the day and don't glance at the clock.",
+          "severity": "important",
+          "do": "Arrive on the dot and leave the following two hours of your day empty",
+          "dont": "Make a pointed remark about being kept waiting by a senior counterpart"
+        },
+        {
+          "title": "'Nyet' is where the talking starts",
+          "body": "A flat refusal early on is a negotiating position, not a conclusion; movement comes late, often right at the end, and long silences are used deliberately to see who blinks. Don't fill the gap, and never improve your own offer unprompted. Patience, a written trail and a willingness to sit through the pause get you further than enthusiasm ever will.",
+          "severity": "important",
+          "do": "Sit out the silence and let the other side speak next",
+          "dont": "Sweeten your offer because the first answer was a hard no"
+        },
+        {
+          "title": "Paper, stamps and original signatures",
+          "body": "Russian business runs on documents: contracts in Russian — usually bilingual, with the Russian text governing — wet signatures, and the company's round stamp on almost everything. Bring more paperwork than you think you need and have business cards printed with Russian on the reverse. Verbal agreements carry almost no weight at all.",
+          "severity": "important",
+          "do": "Get everything in a signed bilingual document and keep the stamped originals",
+          "dont": "Rely on an email confirmation or a handshake to hold anyone to anything"
+        },
+        {
+          "title": "Telegram, and the January blackout",
+          "body": "Telegram is the default work channel — you'll be added to a group chat before you get a follow-up email — and since voice calls over foreign messaging apps have been restricted, people fall back on ordinary phone calls. Nothing happens in the first week to ten days of January, when the country takes its New Year holidays, and the early-May holidays swallow another chunk.",
+          "severity": "good-to-know",
+          "do": "Get a Telegram handle at the first meeting and use it for follow-ups",
+          "dont": "Schedule anything important in early January or around 1–9 May"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Public Russia is efficient, crowded and lightly policed by babushki. Most of what trips visitors up is logistical rather than social.",
+      "rules": [
+        {
+          "title": "Foreign bank cards do not work",
+          "body": "Visa, Mastercard, Apple Pay and Google Pay have not functioned in Russia since March 2022, and no foreign card will work in an ATM either. Bring enough cash in euros or dollars for the whole trip and change it at a bank counter with your passport. Hotel bookings, taxi apps and food delivery all assume a Russian card, so arrange those before you travel.",
+          "severity": "essential",
+          "do": "Carry enough cash for the entire trip and change it at a bank, not the street",
+          "dont": "Assume you'll find an ATM that takes your card — you won't"
+        },
+        {
+          "title": "Carry your passport and migration card",
+          "body": "Police stop people for document checks, especially around stations and on the metro, and you are expected to produce passport, visa and the migration card you were handed at the border. A photo on your phone is not accepted. If you're staying more than a few days, your hotel or host must register you — keep that slip with the rest.",
+          "severity": "essential",
+          "do": "Keep passport, visa, migration card and registration slip together on you",
+          "dont": "Leave your documents in the hotel safe and travel with a phone photo"
+        },
+        {
+          "title": "Metro rules: stand right, walk left",
+          "body": "Stand on the right of the escalator and leave the left clear, and never stop at the top of a hundred-metre Moscow escalator with a crowd behind you. Seats go to the elderly, pregnant women and anyone carrying a small child, and a babushka will simply ask if you're slow to offer. Carriages are noticeably hushed — keep phone calls short and quiet.",
+          "severity": "important",
+          "do": "Stand right, let people off before you board, and give up your seat fast",
+          "dont": "Block the left of the escalator or take a call at full volume in a carriage"
+        },
+        {
+          "title": "Point your camera carefully",
+          "body": "Photographing military sites, soldiers, police, airports, border zones, bridges and anything that could be described as critical infrastructure can get you detained, and since 2022 people have been questioned over far less. Metro stations, churches, museums and street scenes are fine. If someone in uniform tells you to delete a photo, delete it in front of them and move on.",
+          "severity": "essential",
+          "do": "Shoot architecture and street life freely; put the phone away near uniforms",
+          "dont": "Photograph soldiers, police, checkpoints or anything guarded"
+        },
+        {
+          "title": "'Kto posledniy?' — who is last?",
+          "body": "A Russian queue often looks like a loose scrum but it is tracked verbally: you arrive, ask kto posledniy, note who that is, and go after them — which also lets you step away without losing your place. Personal space is tighter than you're used to, so the person standing very close behind you is not crowding you deliberately.",
+          "severity": "good-to-know",
+          "do": "Ask 'kto posledniy?' when you join a queue and remember the answer",
+          "dont": "Assume a shapeless cluster of people isn't a queue and walk to the front"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Some of this is folk belief people keep out of habit; some of it is criminal law with real sentences attached. Learn to tell which is which.",
+      "rules": [
+        {
+          "title": "What you say about the war is a legal matter",
+          "body": "Russian law criminalises 'discrediting' the armed forces and spreading what the state defines as false information about them, with administrative fines escalating into prison terms of several years. It applies to social media posts, remarks in public places and anything said to a journalist, and foreigners are not exempt. Say nothing online or in a bar that you would not be happy to defend in a Russian court.",
+          "severity": "essential",
+          "do": "Keep political views private and off any account visible inside Russia",
+          "dont": "Post, repost or loudly discuss opinions on the war while you're in the country"
+        },
+        {
+          "title": "LGBTQ+ status: legally hostile",
+          "body": "Russia's Supreme Court designated the 'international LGBT movement' an extremist organisation in 2023, and courts have since applied that label to named Russian organisations; 'propaganda' of non-traditional relationships to any audience of any age is banned, and legal gender change is prohibited. Same-sex activity itself is not criminalised, but the surrounding environment is genuinely dangerous — no public affection, no rainbow symbols, and real caution on dating apps, which have been used for entrapment.",
+          "severity": "essential",
+          "do": "Travel discreetly and assume anything online is visible to the authorities",
+          "dont": "Wear rainbow symbols, attend anything advertised as LGBTQ+, or post about it"
+        },
+        {
+          "title": "Drugs, and the medicines in your bag",
+          "body": "There is no tolerance threshold worth relying on: cannabis and CBD are illegal, and tiny quantities have produced multi-year sentences for foreigners, including a widely reported nine-year sentence handed to an American athlete for cannabis-oil vape cartridges. Several ordinary Western medicines are controlled here too — codeine painkillers, tramadol, pseudoephedrine decongestants and amphetamine-based ADHD drugs. Carry a doctor's letter and original packaging, or leave them at home.",
+          "severity": "essential",
+          "do": "Check every medication against the Russian controlled list before you fly",
+          "dont": "Bring CBD oil, a vape cartridge, or ADHD medication without documentation"
+        },
+        {
+          "title": "The Great Patriotic War is sacred",
+          "body": "Around 27 million Soviet citizens died in the Second World War, and there is barely a family without a name on a memorial. Victory Day on 9 May is the emotional centre of the national calendar, and jokes about it — or casual equations of the USSR with Nazi Germany — land like an insult aimed at somebody's grandfather. 'Rehabilitation of Nazism' is also a criminal offence in its own right.",
+          "severity": "essential",
+          "do": "Ask about someone's family in the war and let them tell you the story",
+          "dont": "Make jokes about Victory Day or equate the Soviet and Nazi war records"
+        },
+        {
+          "title": "Orthodoxy is protected by law as well as habit",
+          "body": "Even among non-believers, churches are treated as serious spaces: no loud conversation, no photographing worshippers, no touching the icons, no walking in front of someone praying. Offending religious feelings is a criminal offence in Russia — a blogger was convicted for playing Pokemon Go inside a Yekaterinburg church, and the Pussy Riot case began the same way. Behave in a church exactly as you would at a funeral.",
+          "severity": "essential",
+          "do": "Put your phone away, speak in whispers, and follow what other visitors do",
+          "dont": "Film inside a church, sit on the floor, or treat it as a photo backdrop"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You're introduced to a Russian colleague, Marina Sergeevna Ivanova, at her office. What do you call her?",
+      "options": ["Ms Ivanova", "Marina", "Marina Sergeevna", "Masha"],
+      "answer": 2,
+      "explain": "Formal Russian address is first name plus patronymic. Surname-only is for documents, and Masha is a diminutive you have to be invited to use.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You arrive at a Russian friend's flat in February. Your host opens the door and reaches out to shake your hand while you're still on the landing. What now?",
+      "options": ["Step inside first, then shake", "Shake from where you are — she offered", "Take your glove off but wait outside", "Hug her instead to avoid the issue"],
+      "answer": 0,
+      "explain": "Handshakes and handovers across a threshold are avoided almost universally, superstition or not. Step in, then greet.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "Everyone's glass has been filled at a Russian dinner and the table has gone quiet. What do you do?",
+      "options": ["Take a sip to break the tension", "Say na zdorovye and drink", "Wait — someone is about to make a toast", "Start eating the hot dish"],
+      "answer": 2,
+      "explain": "Nobody drinks before the first toast, and na zdorovye is not a toast — it's the reply when someone thanks you for the food.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "The table falls silent, everyone stands, and glasses are raised without clinking. What is happening?",
+      "options": ["A toast to the hosts", "A toast to love", "The bill is arriving", "A toast to those who died"],
+      "answer": 3,
+      "explain": "In company with military ties, the third toast is drunk standing and in silence for those who did not come back. Don't clink and don't speak.",
+      "difficulty": 3,
+      "category": "dining"
+    },
+    {
+      "q": "You're invited to a Russian family's home for dinner. What do you bring?",
+      "options": ["A dozen red roses", "Five tulips and a cake", "A bunch of yellow chrysanthemums", "Nothing — they insisted not to"],
+      "answer": 1,
+      "explain": "Flowers come in odd numbers; even bunches are for graves. Yellow flowers carry an association with separation, and arriving empty-handed is not really an option.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Your host is piling a third helping onto your plate and you genuinely can't eat it. What works?",
+      "options": ["Say no thank you firmly and cover the plate", "Leave the food untouched on the plate", "Say you're driving home later, with a smile", "Eat it anyway to avoid offence"],
+      "answer": 2,
+      "explain": "A bare no is heard as politeness to be overridden. A concrete reason — driving, medication, an early train — actually ends the negotiation.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "A Russian acquaintance asks how much you earn and why you don't have children. What's going on?",
+      "options": ["A deliberate power move", "A test of your honesty", "A social faux pas she'll regret", "Ordinary curiosity, not intrusion"],
+      "answer": 3,
+      "explain": "Personal questions arrive early and carry no malice. Answer roughly, joke, or ask straight back — taking offence is the part that would look strange.",
+      "difficulty": 1,
+      "category": "communication"
+    },
+    {
+      "q": "A taxi driver in Moscow starts telling you what he thinks about the war. What's the safest response?",
+      "options": ["Listen, don't record, and keep it in the car", "Film it for your travel blog", "Push him on what his friends think", "Announce your own position loudly"],
+      "answer": 0,
+      "explain": "Speaking about the war carries real legal risk — for him more than you. Let Russians raise politics, and never record or repost what they say.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You're heading into the Mariinsky Theatre in your winter coat. What happens at the door?",
+      "options": ["Nothing — you keep it on your seat", "You must leave it at the garderob", "Coats are allowed but not bags", "You pay a small fee to keep it"],
+      "answer": 1,
+      "explain": "The cloakroom is compulsory in theatres, museums and many restaurants. You'll be stopped at the door if you try to carry your coat in.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You want to look inside a working Orthodox church in Suzdal. What do you wear?",
+      "options": ["Anything — it's a tourist site", "Shorts are fine if your shoulders are covered", "A cap, out of respect", "Long skirt or trousers, and a scarf if you're a woman"],
+      "answer": 3,
+      "explain": "Women cover their hair and legs; men remove hats. Most churches keep a basket of wraps by the door if you've come unprepared.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your Russian counterpart says a flat 'no' in the first twenty minutes of a negotiation. What does it mean?",
+      "options": ["The deal is dead — leave politely", "An opening position; keep talking", "You've caused offence somehow", "He needs a bigger offer immediately"],
+      "answer": 1,
+      "explain": "An early nyet is a position, not a conclusion. Movement comes late, silences are tactical, and improving your own offer unprompted just costs you.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You want a signed contract with a Moscow supplier finalised in the first week of January. What's the problem?",
+      "options": ["The whole country is on New Year holidays", "Banks close for Orthodox Lent", "Contracts can't be signed in winter", "Russian offices work Sunday to Thursday"],
+      "answer": 0,
+      "explain": "Russia takes roughly the first eight to ten days of January off for New Year. Nothing gets signed, and the May holidays take another bite.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You land in St Petersburg with a Visa card and about 40 euros in cash. What's the situation?",
+      "options": ["Fine — contactless works everywhere", "Your card works at ATMs but not shops", "Your card won't work at all; change cash at a bank", "You'll need to open a Russian account at the airport"],
+      "answer": 2,
+      "explain": "Foreign cards and Apple Pay have not worked in Russia since March 2022. Bring cash for the entire trip and change it at a bank counter with your passport.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You reach a counter at a Russian post office where about eight people are standing in no obvious line. What do you say?",
+      "options": ["Nothing — just join the nearest edge", "'Kto posledniy?' — who's last?", "Ask someone to hold your place", "Take a numbered ticket from the wall"],
+      "answer": 1,
+      "explain": "Russian queues are tracked verbally. You ask who is last, remember that person, and go after them — which also lets you step away without losing your place.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "A friend suggests a photo in front of an interesting military monument with soldiers standing nearby. What do you do?",
+      "options": ["Photograph the monument, not the soldiers", "Get the soldiers in for scale", "Ask the soldiers to pose with you", "Film a quick video instead of a photo"],
+      "answer": 0,
+      "explain": "Monuments are fine; uniformed personnel, checkpoints and military installations are not, and people have been detained for less since 2022.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "You take daily amphetamine-based ADHD medication and are flying to Moscow for a fortnight. What's the correct move?",
+      "options": ["Pack it in your hold luggage, unlabelled", "Buy an equivalent when you arrive", "Check the Russian controlled list and carry documentation", "Declare nothing — personal quantities are exempt"],
+      "answer": 2,
+      "explain": "Several ordinary Western medicines are controlled substances in Russia, including codeine, tramadol and ADHD stimulants. Original packaging plus a doctor's letter, or leave it behind.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Здравствуйте",
+      "roman": "Zdravstvuyte",
+      "english": "Hello (formal)",
+      "context": "Your default with anyone you don't know; privet is for friends only"
+    },
+    {
+      "native": "Спасибо",
+      "roman": "Spasibo",
+      "english": "Thank you",
+      "context": "Add bolshoe for 'thanks very much' when someone goes out of their way"
+    },
+    {
+      "native": "Пожалуйста",
+      "roman": "Pozhaluysta",
+      "english": "Please / you're welcome",
+      "context": "Does double duty — softens a request and answers a spasibo"
+    },
+    {
+      "native": "Извините",
+      "roman": "Izvinite",
+      "english": "Excuse me / sorry",
+      "context": "Use it to stop a stranger, squeeze past, or apologise for small things"
+    },
+    {
+      "native": "До свидания",
+      "roman": "Do svidaniya",
+      "english": "Goodbye",
+      "context": "Formal farewell; poka is the casual version between friends"
+    },
+    {
+      "native": "Сколько стоит?",
+      "roman": "Skol'ko stoit?",
+      "english": "How much does it cost?",
+      "context": "Markets and kiosks — have cash ready, since your card won't work"
+    },
+    {
+      "native": "Я не говорю по-русски",
+      "roman": "Ya ne govoryu po-russki",
+      "english": "I don't speak Russian",
+      "context": "Says more for you than any phrasebook; people relax once it's stated"
+    },
+    {
+      "native": "На здоровье",
+      "roman": "Na zdorovye",
+      "english": "You're welcome / enjoy it",
+      "context": "The reply when thanked for food — despite the films, not a toast"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Bring cash — no foreign card or Apple Pay has worked here since 2022",
+    "Shoes off at the door; wear the tapochki your host hands you",
+    "Flowers in odd numbers only — even bunches are for graves",
+    "Carry passport, visa and migration card; police do check documents",
+    "Coat goes to the garderob before any theatre, museum or good restaurant",
+    "Wait for the toast, then finish the shot and eat something salty",
+    "Women: keep a scarf in your bag for Orthodox churches",
+    "Say nothing about the war online while you are inside the country"
+  ],
+  "taboos": [
+    {
+      "title": "Wishing a happy birthday early",
+      "why": "Congratulating anyone before the actual day is thought to jinx it, and people will genuinely refuse the wish and ask you to say it again tomorrow."
+    },
+    {
+      "title": "Whistling indoors",
+      "why": "Folk belief says you whistle your money away, and it applies inside cars too. Expect to be shushed instantly, even by people who insist they aren't superstitious."
+    },
+    {
+      "title": "Praising a baby or your own luck",
+      "why": "Saying out loud how healthy a child looks or how well things are going invites the evil eye. Russians counter it by knocking on wood and spitting three times over the left shoulder."
+    },
+    {
+      "title": "Drinking beer in the street",
+      "why": "Consuming alcohol in public places is an administrative offence with a fine, and visible drunkenness in public can get you taken to a police station."
+    },
+    {
+      "title": "Sitting at the corner of a table",
+      "why": "Unmarried guests are traditionally moved away from the corner seat, which is said to keep you single for seven years. Half-joking, but you'll still be shuffled along."
+    },
+    {
+      "title": "Calling every ex-Soviet person Russian",
+      "why": "Georgians, Armenians, Kazakhs, Ukrainians and Baltic nationals are not Russian, and the assumption carries a colonial edge that lands badly on all sides."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "The figa — thumb pushed between index and middle finger",
+      "meaning": "A rude, dismissive 'you'll get nothing from me'. Children use it as a joke; adults use it to insult.",
+      "warning": true
+    },
+    {
+      "gesture": "Flicking a finger against the side of your neck",
+      "meaning": "'Let's have a drink' or 'he's been drinking' — the single most Russian gesture there is",
+      "warning": false
+    },
+    {
+      "gesture": "Whistling at a concert or a match",
+      "meaning": "Booing. In Russia whistling is disapproval, not appreciation, so join the clapping instead.",
+      "warning": true
+    },
+    {
+      "gesture": "Counting on your fingers",
+      "meaning": "Russians start with an open palm and fold fingers in from the little finger; extending fingers from a fist looks odd and gets miscounted",
+      "warning": false
+    },
+    {
+      "gesture": "Pointing at a person with your index finger",
+      "meaning": "Reads as accusatory and slightly aggressive — gesture with an open hand or a nod instead",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Russia spans eleven time zones, and its easternmost island sits under four kilometres from Alaska's Little Diomede — across the date line, so locals call them Tomorrow and Yesterday.",
+    "Lake Baikal is over 1,600 metres deep and holds roughly a fifth of all the unfrozen fresh water on the planet.",
+    "Before any long journey, Russians sit down together in silence for a few seconds — prisyadem na dorozhku — then stand up and go.",
+    "Whistling indoors is believed to whistle your money away, and even committed sceptics will tell you to stop.",
+    "Beer was legally classified as a foodstuff rather than an alcoholic drink in Russia until a law change in 2011.",
+    "Meta is officially designated an extremist organisation here, so Russian media must attach a disclaimer every single time they mention Instagram or Facebook."
+  ],
+  "tipping": {
+    "summary": "Round up or leave about 10% in cash — foreign cards don't work, so app tipping is out",
+    "restaurant": "10% in cash if no service charge is printed on the bill",
+    "taxi": "Round the fare up; in-app tips need a Russian card",
+    "hotel": "100–200 rubles for a porter; nothing expected at reception",
+    "cafeBar": "Round up the coffee; leave coins for a bartender you liked"
+  },
+  "bestPhrase": "Здравствуйте (Zdravstvuyte) — 'hello' in its polite form, and the word that unlocks every counter, office and doorway in Russia"
+}

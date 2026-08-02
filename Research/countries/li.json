@@ -1,0 +1,464 @@
+{
+  "id": "li",
+  "tagline": "Small, orderly, and everybody already knows your name",
+  "overview": "Liechtenstein is a 25-kilometre-long Alpine principality of about 40,000 people, wedged between Switzerland and Austria, running on Swiss francs, an Alemannic dialect and an almost unnerving degree of order. It is a real monarchy with a genuinely popular Princely Family, a Catholic state church, and a financial sector that has made it one of the richest places on earth — none of which anyone discusses loudly. Everything here is small-town: you greet the people you pass, you keep Sunday quiet, and whatever you say about someone will reach them by Tuesday.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 5,
+    "directness": 3,
+    "personalSpace": 4,
+    "hierarchy": 3,
+    "expressiveness": 2
+  },
+  "greeting": {
+    "native": "Hoi",
+    "roman": "Hoi",
+    "english": "Hello",
+    "note": "One firm, brief handshake with eye contact and the glove off first — 'Hoi' for peers, 'Guata Tag' for anyone older or behind a counter."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Liechtensteiners speak an Alemannic dialect close to the Swiss side of the Rhine and write standard German. Greetings are brief, formal by default, and expected of you constantly — in a country this size, ignoring someone is a statement.",
+      "rules": [
+        {
+          "title": "Hoi, Guata Tag, and knowing which",
+          "body": "'Hoi' is the everyday hello between people who know each other or are roughly the same age. 'Guata Tag' or 'Grüss Gott' is what you use with anyone older, in a bank, or at a counter. Shake hands once, firmly, with eye contact, and take the glove off first; 'Uf Wiederluaga' or a simple 'Ade' closes things off.",
+          "severity": "important",
+          "do": "Open with Guata Tag for strangers and elders; save Hoi for peers",
+          "dont": "Don't launch straight into English without a German greeting first"
+        },
+        {
+          "title": "Greet everyone, everywhere",
+          "body": "In lifts, stairwells, small shops, waiting rooms and above all on mountain paths, you greet the people you meet. Walking past a hiker on a Liechtenstein trail without a word is the local equivalent of a shove. A nod and 'Hoi', or 'Grüezi mitenand' to a group, covers it completely.",
+          "severity": "important",
+          "do": "Say hello entering a small shop and to every hiker you pass",
+          "dont": "Don't walk into a village bakery and start ordering without greeting"
+        },
+        {
+          "title": "Herr, Frau and the surname map",
+          "body": "Use Sie and Herr or Frau plus the surname until you are invited to switch — the invitation is explicit and usually arrives with a drink. Academic titles appear on business cards and get used. Surnames like Ospelt, Frick, Büchel, Marxer and Hasler run in particular villages, so locals place each other instantly by name; you won't, so don't guess.",
+          "severity": "good-to-know",
+          "do": "Stay on Sie and surnames until someone offers you the du",
+          "dont": "Don't first-name a Liechtensteiner over 40 at a first meeting"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Food here is Alemannic Alpine — cheese, potatoes, dumplings, game in autumn — with a Swiss sense of timing. Meals start on the dot and finish early.",
+      "rules": [
+        {
+          "title": "Say En Guata, and wait for it",
+          "body": "Nobody lifts a fork until everyone is served and someone says 'En Guata'. Keep both hands visible above the table with your wrists on the edge — a hand in your lap looks furtive rather than polite. Order Käsknöpfle, cheese-drenched dumplings served with apple sauce, which is the correct pairing and not a dessert mix-up.",
+          "severity": "important",
+          "do": "Wait for 'En Guata' and keep both wrists resting on the table edge",
+          "dont": "Don't start eating before the last plate lands or hide a hand in your lap"
+        },
+        {
+          "title": "Eat early or eat nothing",
+          "body": "Lunch is 12:00 to 13:30 and is often the biggest meal of the day; dinner runs 18:00 to 20:00 and kitchens in Vaduz and Schaan stop serving around 21:00. Plenty of restaurants close on Sunday evening and all day Monday, and outside the main towns you should ring ahead rather than hope.",
+          "severity": "good-to-know",
+          "do": "Sit down for dinner by 19:00 and call ahead outside Vaduz",
+          "dont": "Don't expect a hot meal anywhere at 21:30, least of all on a Monday"
+        },
+        {
+          "title": "Toast with eye contact and a name",
+          "body": "Say 'Proscht', or the more formal 'Zum Wohl', clink with each person individually, meet their eyes and use their name. Local Vaduz beer and the Prince's own wines from the Hofkellerei are the things to order. The drink-drive limit is 0.5 grams per litre and effectively zero for new drivers, and the police do check.",
+          "severity": "essential",
+          "do": "Clink with each person separately, eyes up, and say their name",
+          "dont": "Don't drive after a glass of wine — limits are low and checks routine"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "An invitation into a Liechtenstein home is not thrown around casually. When it comes, it is precise about the time and generous about the food.",
+      "rules": [
+        {
+          "title": "Shoes off inside the door",
+          "body": "Outdoor shoes come off just inside the front door of almost every home here, and slippers are usually waiting for you. Say yes to the slippers even in summer. If your host waves the rule away, take the shoes off anyway — the offer is politeness, not permission.",
+          "severity": "important",
+          "do": "Step out of your shoes at the door and take the slippers offered",
+          "dont": "Don't walk through an Alpine home in outdoor boots after a hike"
+        },
+        {
+          "title": "Arrive on the hour, with odd flowers",
+          "body": "'Seven o'clock' means seven o'clock, with a five-minute grace window at most; turning up half an hour late without a call is genuinely rude. Bring wine, good chocolate or flowers — odd numbers only, unwrapped as you hand them over, and never chrysanthemums, which belong on graves.",
+          "severity": "important",
+          "do": "Ring the bell within five minutes of the time you were given",
+          "dont": "Don't hand over an even-numbered bouquet or any chrysanthemums"
+        },
+        {
+          "title": "One refusal is not a refusal",
+          "body": "Hosts offer food and drink repeatedly and expect a polite first no; if you actually want more, accept on the second offer, and if you genuinely don't, say so clearly and warmly. Offer to help clear the table — the offer will be declined, but not making it gets noticed. Weeknight evenings wrap up around 22:30 rather than running late.",
+          "severity": "good-to-know",
+          "do": "Accept on the second offer if you want it, and refuse clearly if not",
+          "dont": "Don't outstay the room — most weeknight evenings end by about 22:30"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Conversation is quiet, understated and careful. Two things shape it: Alemannic indirectness, and the fact that the entire country could sit inside one large football stadium.",
+      "rules": [
+        {
+          "title": "Assume everyone is connected",
+          "body": "With around 40,000 residents, your taxi driver's sister works at the restaurant you just complained about. Criticism of a named person, family or business travels fast and comes back around. Keep opinions about locals to yourself, and make complaints specific, private and calm.",
+          "severity": "important",
+          "do": "Raise problems directly, quietly and with the person concerned",
+          "dont": "Don't badmouth a named local business or person to anyone here"
+        },
+        {
+          "title": "Money is the one closed subject",
+          "body": "A large share of the economy is banking, trusts and foundations, and professional discretion has long since become a social habit. Don't ask what someone earns, what a house cost, or who a client is — and skip the tax-haven jokes, because the 2008 stolen-data affair is still remembered as a national humiliation.",
+          "severity": "important",
+          "do": "Talk about hiking, skiing, football and the weather instead",
+          "dont": "Don't ask about salaries, or joke that everyone here hides money"
+        },
+        {
+          "title": "Learn the polite no",
+          "body": "'Das ist schwierig', 'mal schauen' and a long pause all mean no. Enthusiasm is expressed at low volume, praise is understated, and interrupting is close to unforgivable. Let people finish, then leave a beat before you answer — the pause is thinking, not hesitation.",
+          "severity": "good-to-know",
+          "do": "Take 'we'll see' as a no, and let people finish their sentences",
+          "dont": "Don't push after a hedge — repeating the ask reads as pressure"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Dress here is neat, dark and quiet. This is a very wealthy country that has decided not to look like one, so anything loud reads as a misunderstanding.",
+      "rules": [
+        {
+          "title": "Understated beats expensive",
+          "body": "Clean, well-fitting, unbranded clothes and decent shoes carry you from a Vaduz bank to a village restaurant. Visible logos, oversized watches and supercar energy are considered slightly embarrassing rather than impressive. Business dress in finance and government is a proper suit; industry runs a notch more relaxed.",
+          "severity": "good-to-know",
+          "do": "Wear something plain, neat and dark for anything official",
+          "dont": "Don't dress to signal money — quiet is the local status marker"
+        },
+        {
+          "title": "The mountains are not a stroll",
+          "body": "The Fürstensteig, the country's signature trail, is a narrow, exposed cliff path with fixed cables and a real drop, and people are helped off it every summer in trainers. Bring boots with grip, layers, water and a look at the forecast, and turn back if cloud comes in. Malbun's weather changes far faster than the valley's.",
+          "severity": "essential",
+          "do": "Wear proper boots and check the forecast before any ridge walk",
+          "dont": "Don't attempt the Fürstensteig in trainers or after heavy rain"
+        },
+        {
+          "title": "Cover up in church",
+          "body": "Catholicism is the state religion, and the Cathedral of St Florin in Vaduz and the village churches are working parishes rather than monuments. Shoulders and knees covered, hats off for men, phones silent, and stay well clear of anyone praying or of a funeral party in the churchyard.",
+          "severity": "important",
+          "do": "Cover shoulders and knees and take your hat off inside a church",
+          "dont": "Don't walk into a service in shorts or photograph a funeral"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Business is Swiss in style: punctual, formal, consensual and slow to commit — then completely reliable once it has. Liechtenstein is a serious industrial and financial centre, not a novelty.",
+      "rules": [
+        {
+          "title": "On time means before time",
+          "body": "A 09:00 meeting starts at 09:00. Arrive five to ten minutes early, message the moment you know you will be late, and expect the meeting to end when the agenda says it does. Chronic lateness is read as unreliability, and reliability is the entire local brand.",
+          "severity": "essential",
+          "do": "Arrive ten minutes early and message immediately if you're delayed",
+          "dont": "Don't arrive late unannounced or let a meeting overrun its agenda"
+        },
+        {
+          "title": "Decisions are slow, then final",
+          "body": "Proposals get checked, circulated and discussed before anyone commits, and pushing for a decision in the room tends to slow it down. Bring detail, documentation and realistic numbers; overselling destroys credibility here faster than a weak offer does. Once a Liechtensteiner agrees, it holds.",
+          "severity": "important",
+          "do": "Bring documents and let them take the proposal away to consider",
+          "dont": "Don't chase a same-day yes or sell with adjectives instead of figures"
+        },
+        {
+          "title": "The country empties at 18:30",
+          "body": "More than half the workforce commutes in daily from Switzerland and Austria, so meetings cluster mid-morning and mid-afternoon while the Rhine bridges clog at rush hour. Shops shut around 18:30, close early on Saturday and stay shut all Sunday, so buy what you need on Friday.",
+          "severity": "good-to-know",
+          "do": "Book meetings mid-morning and shop before Saturday lunchtime",
+          "dont": "Don't plan on buying anything on a Sunday — the country is closed"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Public life is orderly to a degree visitors find funny for a day and useful thereafter. Two things catch people out: the Sunday silence, and the fact that the borders barely exist.",
+      "rules": [
+        {
+          "title": "Sunday is legally quiet",
+          "body": "Sundays and public holidays are Ruhezeit: no lawnmowers, no drilling, no leaf blowers, no loud music, and the same applies after 22:00 on any night and often over the midday hour. Neighbours will speak to you and municipalities enforce it. Rubbish is sorted meticulously and glass goes into colour-separated bins.",
+          "severity": "important",
+          "do": "Keep Sundays and nights after 22:00 quiet, and sort your rubbish",
+          "dont": "Don't run a drill, a mower or a noisy machine on a Sunday"
+        },
+        {
+          "title": "Buses run the country",
+          "body": "There is no airport and only a handful of trains stop at Schaan-Vaduz, so the LIEmobil buses are how everyone moves and they are punctual to the minute. They connect to Sargans and Buchs in Switzerland and to Feldkirch in Austria; the Swiss border is unmanned and you may not notice crossing it.",
+          "severity": "good-to-know",
+          "do": "Use LIEmobil buses and buy a day pass — they meet the Swiss trains",
+          "dont": "Don't plan around a Liechtenstein airport or a station in Vaduz itself"
+        },
+        {
+          "title": "Cross at the crossing, pay in francs",
+          "body": "Drivers stop dead at zebra crossings, so use them and cross promptly; jaywalking is both fined and socially odd. Cards work almost everywhere, but Swiss francs in cash still help in villages, and euros — when taken at all — get a poor rate. For a few francs the Vaduz tourist office will stamp your passport as a souvenir.",
+          "severity": "good-to-know",
+          "do": "Cross only at marked crossings and carry a few Swiss francs in cash",
+          "dont": "Don't assume euros are welcome — the currency here is the Swiss franc"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "The sensitive ground here is national: sovereignty, the Princely Family, and the money. Get those three right and everything else is easy.",
+      "rules": [
+        {
+          "title": "It is not part of Switzerland",
+          "body": "Liechtenstein is a sovereign state with its own government, parliament and three centuries of identity. It shares the franc, a customs union and border-free travel with Switzerland, and that is where the similarity stops. Confusing it with Switzerland, Austria or — the classic — Luxembourg is the fastest way to make a Liechtensteiner sigh.",
+          "severity": "important",
+          "do": "Treat it as its own country that happens to use Swiss currency",
+          "dont": "Don't call it a Swiss canton or mix it up with Luxembourg"
+        },
+        {
+          "title": "The Princely Family is genuinely popular",
+          "body": "Prince Hans-Adam II is head of state and Hereditary Prince Alois has exercised the powers of the throne since 2004, with real constitutional veto rights that outsiders enjoy arguing about. Locals are fond of them, and the argument sounds different coming from a visitor. Vaduz Castle is a private home — photograph it from the path below and leave the gate alone.",
+          "severity": "important",
+          "do": "Admire the castle from the trail below and keep royal opinions light",
+          "dont": "Don't lecture locals on the monarchy or walk up to the castle gate"
+        },
+        {
+          "title": "Faith, history and the honest facts",
+          "body": "Roman Catholicism is the state church and the national day, 15 August, doubles as the Feast of the Assumption, when the country gathers below Vaduz Castle for speeches, music and fireworks. Women only got the vote in 1984, the last in Europe, and it is discussed here rather than joked about. Same-sex marriage has been legal since 1 January 2025.",
+          "severity": "good-to-know",
+          "do": "Turn up on 15 August — the whole country is out and visitors welcome",
+          "dont": "Don't use the 1984 women's suffrage date as a punchline"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You step into a small village bakery in Triesen. What's the first thing you do?",
+      "options": [
+        "Point at what you want — staff are used to tourists",
+        "Wait quietly at the counter until someone looks up",
+        "Say 'Guata Tag' to the room before you order anything",
+        "Ask in English whether they speak English"
+      ],
+      "answer": 2,
+      "explain": "Greeting first is not optional in a country of 40,000. 'Guata Tag' on entering a small shop is the baseline; 'Hoi' is for people you already know.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "Dinner in Vaduz with new colleagues. Where do your hands go between bites?",
+      "options": [
+        "One hand in your lap, the other holding your glass",
+        "Both wrists resting on the edge of the table",
+        "Elbows on the table so you can lean into the conversation",
+        "Hands folded in your lap until the next course arrives"
+      ],
+      "answer": 1,
+      "explain": "Germanic table manners keep both hands visible with wrists on the table edge — never elbows on it, and never a hand hidden in your lap.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You're invited to a family's home at 19:00 and want to bring flowers. What works?",
+      "options": [
+        "A dozen red roses, still in the florist's cellophane",
+        "Twelve chrysanthemums, the best-value bunch in the shop",
+        "Any bouquet, as long as you arrive fashionably late with it",
+        "Five stems, unwrapped as you hand them over, arriving at 19:00"
+      ],
+      "answer": 3,
+      "explain": "Odd numbers only, unwrapped in the doorway, and on time. Chrysanthemums are grave flowers and red roses are a romantic declaration.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Your Liechtenstein contact answers a proposal with 'Mal schauen'. What have you been told?",
+      "options": [
+        "No, politely — pushing harder will only harden it",
+        "Yes in principle, pending a formality",
+        "That they didn't follow it and need it repeating",
+        "That they want a better price before agreeing"
+      ],
+      "answer": 0,
+      "explain": "'We'll see' and 'that's difficult' are the local no. Repeating the ask reads as pressure and turns a soft refusal into a permanent one.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You fancy walking the Fürstensteig on a cloudy afternoon in trainers. What's the problem?",
+      "options": [
+        "Nothing — it's a gentle valley path suitable for any footwear",
+        "It's a private royal trail requiring written permission",
+        "It's an exposed cliff path with fixed cables and a serious drop",
+        "It's closed to visitors between May and October"
+      ],
+      "answer": 2,
+      "explain": "The Fürstensteig is a narrow cabled cliff route, not a stroll, and mountain rescue collects people off it in trainers every summer.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "A 09:00 meeting in Schaan. When should you actually be in the building?",
+      "options": [
+        "09:05 — a few minutes' grace is expected everywhere",
+        "About 08:50, and messaging ahead if anything delays you",
+        "09:00 exactly, walking in as the clock changes",
+        "08:30 — very early arrival is the mark of respect here"
+      ],
+      "answer": 1,
+      "explain": "Five to ten minutes early is the local standard, and a message the instant you know you'll be late fixes almost anything. Silent lateness does not.",
+      "difficulty": 1,
+      "category": "businessWork"
+    },
+    {
+      "q": "It's a sunny Sunday and your rental has a lawn that badly needs mowing. What now?",
+      "options": [
+        "Mow it, but only between 10:00 and 12:00",
+        "Mow it quickly — Sunday rules cover music, not garden tools",
+        "Ask the neighbours first; most will happily agree",
+        "Leave it — Sunday is Ruhezeit and the noise is off-limits"
+      ],
+      "answer": 3,
+      "explain": "Sundays, public holidays and nights after 22:00 are protected quiet time. Neighbours will say something, and municipalities can fine you.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "Over dinner you describe Liechtenstein as 'basically a Swiss canton'. How does that land?",
+      "options": [
+        "Badly — it's a sovereign principality that merely shares the franc",
+        "Fine — locals describe themselves in exactly those terms",
+        "Confusingly, since Liechtenstein actually uses the euro",
+        "Well, since Liechtenstein joined the Swiss Confederation in 1923"
+      ],
+      "answer": 0,
+      "explain": "Liechtenstein has its own monarch, parliament and three centuries of statehood. It shares Switzerland's currency and customs union — not its sovereignty.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "You try to pay for lunch in Balzers with a €50 note. What happens?",
+      "options": [
+        "Nothing — the euro is the official currency here",
+        "Cards are refused countrywide, so euros are your only option",
+        "They may take it at a poor rate — the currency is the Swiss franc",
+        "Foreign notes are illegal to accept outside a bank"
+      ],
+      "answer": 2,
+      "explain": "Liechtenstein has used the Swiss franc for a century. Euros are sometimes taken as a courtesy at an unfavourable rate; cards work almost everywhere.",
+      "difficulty": 3,
+      "category": "publicLife"
+    },
+    {
+      "q": "A colleague mentions their salary is 'fine'. What's the right follow-up?",
+      "options": [
+        "Ask what the range is — it's a normal question in finance",
+        "Change the subject; money is the one closed topic here",
+        "Share yours to build trust and invite reciprocity",
+        "Ask what their house cost instead, which is less personal"
+      ],
+      "answer": 1,
+      "explain": "Discretion is a professional reflex in a banking economy that long ago became a social one. Salaries, house prices and client names are all off the table.",
+      "difficulty": 3,
+      "category": "communication"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Hoi",
+      "roman": "Hoi",
+      "english": "Hello (informal)",
+      "context": "For peers and people you know; 'Guata Tag' for everyone else"
+    },
+    {
+      "native": "Danke vielmal",
+      "roman": "Danke vielmal",
+      "english": "Thanks very much",
+      "context": "The everyday thank you at any counter, bus or doorway"
+    },
+    {
+      "native": "Bitte",
+      "roman": "Bitte",
+      "english": "Please / you're welcome",
+      "context": "Both requesting and answering a thank you — double duty"
+    },
+    {
+      "native": "Entschuldigung",
+      "roman": "Entschuldigung",
+      "english": "Excuse me / sorry",
+      "context": "To get past someone, or to apologise for a real mistake"
+    },
+    {
+      "native": "Ade",
+      "roman": "Ade",
+      "english": "Goodbye",
+      "context": "The everyday farewell; 'Uf Wiederluaga' is the formal version"
+    },
+    {
+      "native": "En Guata",
+      "roman": "En Guata",
+      "english": "Enjoy your meal",
+      "context": "Said before anyone starts eating — wait for it, then begin"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Greet first, every time — 'Guata Tag' walking into any shop or office",
+    "Shoes off at the door; slippers will already be waiting for you",
+    "Sundays are Ruhezeit — no mowing, drilling or loud music at all",
+    "Swiss francs, not euros, though cards work almost everywhere",
+    "Five to ten minutes early for everything; message if you'll be late",
+    "Flowers in odd numbers, unwrapped, and never chrysanthemums"
+  ],
+  "taboos": [
+    {
+      "title": "Calling it part of Switzerland",
+      "why": "Liechtenstein is a sovereign principality that shares a currency and a customs union with its neighbour, nothing more. Being folded into Switzerland is the single most tiresome thing visitors do."
+    },
+    {
+      "title": "Tax-haven jokes",
+      "why": "Finance employs a large share of the country, and the 2008 stolen bank-data affair is remembered as a national humiliation. The joke lands as an accusation against someone's employer."
+    },
+    {
+      "title": "Gossiping about a named local",
+      "why": "In a country of 40,000 people, criticism of a named person or business reaches them within days, usually with your name attached to it."
+    },
+    {
+      "title": "Making noise on a Sunday",
+      "why": "Ruhezeit is enforced by municipal rules and by neighbours who will knock. Drilling or mowing on a Sunday is the fastest way to become the difficult foreigner in the building."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Tapping a finger against your temple",
+      "meaning": "Calls someone an idiot. Across German-speaking Europe this is a genuine insult rather than a joke, and it is not softened by a smile.",
+      "warning": true
+    },
+    {
+      "gesture": "Counting with your thumb first",
+      "meaning": "The thumb is one and the index finger is two. Hold up a single index finger at a bar and you may well be handed two of whatever you ordered.",
+      "warning": false
+    },
+    {
+      "gesture": "A raised hand to a driver on a narrow road",
+      "meaning": "On single-track mountain roads, the driver who pulls in gets a raised hand of thanks. Failing to give it marks you out immediately as a visitor.",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Every Olympic medal Liechtenstein has ever won came in Alpine skiing at the Winter Games, and the Wenzel siblings collected most of them.",
+    "In 2007 around 170 Swiss soldiers marched a couple of kilometres into Liechtenstein by mistake during a night exercise; nobody in Liechtenstein noticed, and the apology was accepted with a shrug.",
+    "The country is a world centre for dental ceramics — a startling share of the planet's false teeth is made here, alongside Hilti's red power-tool cases.",
+    "The national anthem, 'Oben am jungen Rhein', is sung to the tune of 'God Save the King'."
+  ],
+  "tipping": {
+    "summary": "Service is included — round up, and 5-10% only for something genuinely special",
+    "restaurant": "Round up, or 5-10% for a memorable meal",
+    "taxi": "Round up to the next franc or two",
+    "hotel": "CHF 1-2 a bag; nothing expected otherwise",
+    "cafeBar": "Leave the coins, or nothing at all"
+  },
+  "bestPhrase": "Danke vielmal (Thanks very much) — the phrase that warms up every counter, bus driver and neighbour in the country"
+}

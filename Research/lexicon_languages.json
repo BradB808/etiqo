@@ -1,0 +1,870 @@
+[
+  {
+    "name": "Afrikaans",
+    "code": "afrikaans",
+    "scriptIds": [],
+    "latinKey": "afr",
+    "note": ""
+  },
+  {
+    "name": "Albanian",
+    "code": "albanian",
+    "scriptIds": [],
+    "latinKey": "sqi",
+    "note": ""
+  },
+  {
+    "name": "Amharic",
+    "code": "amharic",
+    "scriptIds": [
+      "amharic"
+    ],
+    "latinKey": null,
+    "note": ""
+  },
+  {
+    "name": "Arabic",
+    "code": "arabic",
+    "scriptIds": [
+      "arabic"
+    ],
+    "latinKey": null,
+    "note": ""
+  },
+  {
+    "name": "Armenian",
+    "code": "armenian",
+    "scriptIds": [
+      "armenian"
+    ],
+    "latinKey": null,
+    "note": ""
+  },
+  {
+    "name": "Austro-Bavarian German",
+    "code": "austro-bavarian-german",
+    "scriptIds": [],
+    "latinKey": "deu",
+    "note": ""
+  },
+  {
+    "name": "Azerbaijani",
+    "code": "azerbaijani",
+    "scriptIds": [],
+    "latinKey": "aze",
+    "note": ""
+  },
+  {
+    "name": "Belarusian",
+    "code": "belarusian",
+    "scriptIds": [
+      "cyrillic_ru"
+    ],
+    "latinKey": null,
+    "note": "Belarusian uses і instead of и, and adds ў."
+  },
+  {
+    "name": "Belizean Creole",
+    "code": "belizean-creole",
+    "scriptIds": [],
+    "latinKey": "eng",
+    "note": ""
+  },
+  {
+    "name": "Bengali",
+    "code": "bengali",
+    "scriptIds": [
+      "bengali"
+    ],
+    "latinKey": null,
+    "note": ""
+  },
+  {
+    "name": "Berber",
+    "code": "berber",
+    "scriptIds": [],
+    "latinKey": null,
+    "note": "Tamazight is written in Tifinagh (ⵜⵉⴼⵉⵏⴰⵖ), and also in Latin and Arabic letters."
+  },
+  {
+    "name": "Bislama",
+    "code": "bislama",
+    "scriptIds": [],
+    "latinKey": "eng",
+    "note": "Spelled phonetically from English roots: \"tankyu tumas\" is thank you very much."
+  },
+  {
+    "name": "Bosnian",
+    "code": "bosnian",
+    "scriptIds": [],
+    "latinKey": "hrv",
+    "note": ""
+  },
+  {
+    "name": "Bulgarian",
+    "code": "bulgarian",
+    "scriptIds": [
+      "cyrillic_ru"
+    ],
+    "latinKey": null,
+    "note": "Bulgarian drops ы and э, and ъ is a full vowel rather than a silent sign."
+  },
+  {
+    "name": "Burmese",
+    "code": "burmese",
+    "scriptIds": [
+      "burmese"
+    ],
+    "latinKey": null,
+    "note": ""
+  },
+  {
+    "name": "Catalan",
+    "code": "catalan",
+    "scriptIds": [],
+    "latinKey": "spa",
+    "note": "Catalan also uses the interpunct in l·l, as in \"paral·lel\"."
+  },
+  {
+    "name": "Chewa",
+    "code": "chewa",
+    "scriptIds": [],
+    "latinKey": "eng",
+    "note": ""
+  },
+  {
+    "name": "Chibarwe",
+    "code": "chibarwe",
+    "scriptIds": [],
+    "latinKey": "eng",
+    "note": ""
+  },
+  {
+    "name": "Chinese",
+    "code": "chinese",
+    "scriptIds": [
+      "hanzi"
+    ],
+    "latinKey": null,
+    "note": ""
+  },
+  {
+    "name": "Comorian",
+    "code": "comorian",
+    "scriptIds": [],
+    "latinKey": "eng",
+    "note": ""
+  },
+  {
+    "name": "Croatian",
+    "code": "croatian",
+    "scriptIds": [],
+    "latinKey": "hrv",
+    "note": ""
+  },
+  {
+    "name": "Czech",
+    "code": "czech",
+    "scriptIds": [],
+    "latinKey": "ces",
+    "note": ""
+  },
+  {
+    "name": "Danish",
+    "code": "danish",
+    "scriptIds": [],
+    "latinKey": "dan",
+    "note": ""
+  },
+  {
+    "name": "Dari",
+    "code": "dari",
+    "scriptIds": [
+      "arabic"
+    ],
+    "latinKey": null,
+    "note": "Dari is a variety of Persian and adds پ, چ, ژ and گ."
+  },
+  {
+    "name": "Dutch",
+    "code": "dutch",
+    "scriptIds": [],
+    "latinKey": "nld",
+    "note": ""
+  },
+  {
+    "name": "Dzongkha",
+    "code": "dzongkha",
+    "scriptIds": [],
+    "latinKey": null,
+    "note": "Dzongkha uses the Tibetan script (ཇོང་ཁ), written left to right with letters hanging from a headline."
+  },
+  {
+    "name": "English",
+    "code": "english",
+    "scriptIds": [],
+    "latinKey": "eng",
+    "note": ""
+  },
+  {
+    "name": "Estonian",
+    "code": "estonian",
+    "scriptIds": [],
+    "latinKey": "est",
+    "note": ""
+  },
+  {
+    "name": "Fijian",
+    "code": "fijian",
+    "scriptIds": [],
+    "latinKey": "eng",
+    "note": "b, d, q and c are pronounced mb, nd, ngg and th."
+  },
+  {
+    "name": "Filipino",
+    "code": "filipino",
+    "scriptIds": [],
+    "latinKey": "tgl",
+    "note": ""
+  },
+  {
+    "name": "Finnish",
+    "code": "finnish",
+    "scriptIds": [],
+    "latinKey": "fin",
+    "note": ""
+  },
+  {
+    "name": "French",
+    "code": "french",
+    "scriptIds": [],
+    "latinKey": "fra",
+    "note": ""
+  },
+  {
+    "name": "Georgian",
+    "code": "georgian",
+    "scriptIds": [
+      "georgian"
+    ],
+    "latinKey": null,
+    "note": ""
+  },
+  {
+    "name": "German",
+    "code": "german",
+    "scriptIds": [],
+    "latinKey": "deu",
+    "note": ""
+  },
+  {
+    "name": "Gilbertese",
+    "code": "gilbertese",
+    "scriptIds": [],
+    "latinKey": "eng",
+    "note": ""
+  },
+  {
+    "name": "Greek",
+    "code": "greek",
+    "scriptIds": [
+      "greek"
+    ],
+    "latinKey": null,
+    "note": ""
+  },
+  {
+    "name": "Guaraní",
+    "code": "guarani",
+    "scriptIds": [],
+    "latinKey": "spa",
+    "note": "Guaraní marks nasal vowels with a tilde: ã, ẽ, ĩ, õ, ũ, ỹ."
+  },
+  {
+    "name": "Haitian Creole",
+    "code": "haitian-creole",
+    "scriptIds": [],
+    "latinKey": "fra",
+    "note": "Spelling is fully phonetic, unlike French."
+  },
+  {
+    "name": "Hebrew",
+    "code": "hebrew",
+    "scriptIds": [
+      "hebrew"
+    ],
+    "latinKey": null,
+    "note": ""
+  },
+  {
+    "name": "Hindi",
+    "code": "hindi",
+    "scriptIds": [
+      "devanagari"
+    ],
+    "latinKey": null,
+    "note": ""
+  },
+  {
+    "name": "Hungarian",
+    "code": "hungarian",
+    "scriptIds": [],
+    "latinKey": "hun",
+    "note": ""
+  },
+  {
+    "name": "Icelandic",
+    "code": "icelandic",
+    "scriptIds": [],
+    "latinKey": "isl",
+    "note": ""
+  },
+  {
+    "name": "Indonesian",
+    "code": "indonesian",
+    "scriptIds": [],
+    "latinKey": "ind",
+    "note": ""
+  },
+  {
+    "name": "Irish",
+    "code": "irish",
+    "scriptIds": [],
+    "latinKey": "eng",
+    "note": "Irish marks long vowels with a fada: á, é, í, ó, ú."
+  },
+  {
+    "name": "Italian",
+    "code": "italian",
+    "scriptIds": [],
+    "latinKey": "ita",
+    "note": ""
+  },
+  {
+    "name": "Jamaican Patois",
+    "code": "jamaican-patois",
+    "scriptIds": [],
+    "latinKey": "eng",
+    "note": "Mostly spoken rather than written, and spelling varies."
+  },
+  {
+    "name": "Japanese",
+    "code": "japanese",
+    "scriptIds": [
+      "hiragana",
+      "katakana",
+      "kanji"
+    ],
+    "latinKey": null,
+    "note": ""
+  },
+  {
+    "name": "Kazakh",
+    "code": "kazakh",
+    "scriptIds": [
+      "cyrillic_ru"
+    ],
+    "latinKey": null,
+    "note": "Kazakh adds nine letters for its own vowels, and is moving to a Latin alphabet."
+  },
+  {
+    "name": "Khmer",
+    "code": "khmer",
+    "scriptIds": [
+      "khmer"
+    ],
+    "latinKey": null,
+    "note": ""
+  },
+  {
+    "name": "Kinyarwanda",
+    "code": "kinyarwanda",
+    "scriptIds": [],
+    "latinKey": "eng",
+    "note": ""
+  },
+  {
+    "name": "Kirundi",
+    "code": "kirundi",
+    "scriptIds": [],
+    "latinKey": "eng",
+    "note": ""
+  },
+  {
+    "name": "Korean",
+    "code": "korean",
+    "scriptIds": [
+      "hangul"
+    ],
+    "latinKey": null,
+    "note": ""
+  },
+  {
+    "name": "Kyrgyz",
+    "code": "kyrgyz",
+    "scriptIds": [
+      "cyrillic_ru"
+    ],
+    "latinKey": null,
+    "note": "Kyrgyz adds ң, ө and ү."
+  },
+  {
+    "name": "Lao",
+    "code": "lao",
+    "scriptIds": [
+      "lao"
+    ],
+    "latinKey": null,
+    "note": ""
+  },
+  {
+    "name": "Latin",
+    "code": "latin",
+    "scriptIds": [],
+    "latinKey": "eng",
+    "note": ""
+  },
+  {
+    "name": "Latvian",
+    "code": "latvian",
+    "scriptIds": [],
+    "latinKey": "lav",
+    "note": ""
+  },
+  {
+    "name": "Lingala",
+    "code": "lingala",
+    "scriptIds": [],
+    "latinKey": "eng",
+    "note": ""
+  },
+  {
+    "name": "Lithuanian",
+    "code": "lithuanian",
+    "scriptIds": [],
+    "latinKey": "lit",
+    "note": ""
+  },
+  {
+    "name": "Luxembourgish",
+    "code": "luxembourgish",
+    "scriptIds": [],
+    "latinKey": "deu",
+    "note": ""
+  },
+  {
+    "name": "Macedonian",
+    "code": "macedonian",
+    "scriptIds": [
+      "cyrillic_ru"
+    ],
+    "latinKey": null,
+    "note": "Macedonian adds ј, љ, њ, ѓ, ќ, џ and ѕ."
+  },
+  {
+    "name": "Malagasy",
+    "code": "malagasy",
+    "scriptIds": [],
+    "latinKey": "eng",
+    "note": "Written in Latin letters. The final syllable is often barely voiced."
+  },
+  {
+    "name": "Malay",
+    "code": "malay",
+    "scriptIds": [],
+    "latinKey": "msa",
+    "note": ""
+  },
+  {
+    "name": "Maldivian",
+    "code": "maldivian",
+    "scriptIds": [],
+    "latinKey": null,
+    "note": "Dhivehi uses Thaana (ދިވެހި), written right to left, with letters derived from Arabic and Indic numerals."
+  },
+  {
+    "name": "Maltese",
+    "code": "maltese",
+    "scriptIds": [],
+    "latinKey": "mlt",
+    "note": ""
+  },
+  {
+    "name": "Marshallese",
+    "code": "marshallese",
+    "scriptIds": [],
+    "latinKey": "eng",
+    "note": ""
+  },
+  {
+    "name": "Mauritian Creole",
+    "code": "mauritian-creole",
+    "scriptIds": [],
+    "latinKey": "eng",
+    "note": ""
+  },
+  {
+    "name": "Moldavian",
+    "code": "moldavian",
+    "scriptIds": [],
+    "latinKey": "ron",
+    "note": ""
+  },
+  {
+    "name": "Mongolian",
+    "code": "mongolian",
+    "scriptIds": [
+      "mongolian_cyr"
+    ],
+    "latinKey": null,
+    "note": ""
+  },
+  {
+    "name": "Montenegrin",
+    "code": "montenegrin",
+    "scriptIds": [],
+    "latinKey": "hrv",
+    "note": ""
+  },
+  {
+    "name": "Māori",
+    "code": "maori",
+    "scriptIds": [],
+    "latinKey": "eng",
+    "note": "A macron marks a long vowel: ā, ē, ī, ō, ū. It changes the word."
+  },
+  {
+    "name": "Nauru",
+    "code": "nauru",
+    "scriptIds": [],
+    "latinKey": "eng",
+    "note": ""
+  },
+  {
+    "name": "Nepali",
+    "code": "nepali",
+    "scriptIds": [
+      "devanagari"
+    ],
+    "latinKey": null,
+    "note": "Nepali uses Devanagari, the same script as Hindi."
+  },
+  {
+    "name": "Norwegian Bokmål",
+    "code": "norwegian-bokmal",
+    "scriptIds": [],
+    "latinKey": "nor",
+    "note": ""
+  },
+  {
+    "name": "Norwegian Nynorsk",
+    "code": "norwegian-nynorsk",
+    "scriptIds": [],
+    "latinKey": "nor",
+    "note": ""
+  },
+  {
+    "name": "Palauan",
+    "code": "palauan",
+    "scriptIds": [],
+    "latinKey": "eng",
+    "note": ""
+  },
+  {
+    "name": "Pashto",
+    "code": "pashto",
+    "scriptIds": [
+      "arabic"
+    ],
+    "latinKey": null,
+    "note": "Pashto adds retroflex letters such as ټ, ډ, ړ and ږ."
+  },
+  {
+    "name": "Persian (Farsi)",
+    "code": "persian-farsi",
+    "scriptIds": [
+      "arabic"
+    ],
+    "latinKey": null,
+    "note": "Persian adds four letters to the Arabic set: پ, چ, ژ and گ."
+  },
+  {
+    "name": "Polish",
+    "code": "polish",
+    "scriptIds": [],
+    "latinKey": "pol",
+    "note": ""
+  },
+  {
+    "name": "Portuguese",
+    "code": "portuguese",
+    "scriptIds": [],
+    "latinKey": "por",
+    "note": ""
+  },
+  {
+    "name": "Quechua",
+    "code": "quechua",
+    "scriptIds": [],
+    "latinKey": "spa",
+    "note": ""
+  },
+  {
+    "name": "Romanian",
+    "code": "romanian",
+    "scriptIds": [],
+    "latinKey": "ron",
+    "note": ""
+  },
+  {
+    "name": "Russian",
+    "code": "russian",
+    "scriptIds": [
+      "cyrillic_ru"
+    ],
+    "latinKey": null,
+    "note": ""
+  },
+  {
+    "name": "Samoan",
+    "code": "samoan",
+    "scriptIds": [],
+    "latinKey": "eng",
+    "note": "The ʻokina (ʻ) is a real consonant, a glottal stop."
+  },
+  {
+    "name": "Sango",
+    "code": "sango",
+    "scriptIds": [],
+    "latinKey": "eng",
+    "note": ""
+  },
+  {
+    "name": "Serbian",
+    "code": "serbian",
+    "scriptIds": [
+      "cyrillic_ru"
+    ],
+    "latinKey": null,
+    "note": "Serbian adds ј, љ, њ, ћ, ђ and џ, and drops й, щ, ы, э, ю, я. Latin is used just as widely."
+  },
+  {
+    "name": "Seychellois Creole",
+    "code": "seychellois-creole",
+    "scriptIds": [],
+    "latinKey": "eng",
+    "note": ""
+  },
+  {
+    "name": "Sinhala",
+    "code": "sinhala",
+    "scriptIds": [
+      "sinhala"
+    ],
+    "latinKey": null,
+    "note": ""
+  },
+  {
+    "name": "Slovak",
+    "code": "slovak",
+    "scriptIds": [],
+    "latinKey": "slk",
+    "note": ""
+  },
+  {
+    "name": "Slovene",
+    "code": "slovene",
+    "scriptIds": [],
+    "latinKey": "slv",
+    "note": ""
+  },
+  {
+    "name": "Somali",
+    "code": "somali",
+    "scriptIds": [],
+    "latinKey": "eng",
+    "note": "Somali uses the Latin alphabet, with c and x standing for throat sounds."
+  },
+  {
+    "name": "Sorani",
+    "code": "sorani",
+    "scriptIds": [
+      "arabic"
+    ],
+    "latinKey": null,
+    "note": "Sorani Kurdish writes its vowels out in full, unlike Arabic."
+  },
+  {
+    "name": "Sotho",
+    "code": "sotho",
+    "scriptIds": [],
+    "latinKey": "eng",
+    "note": ""
+  },
+  {
+    "name": "Spanish",
+    "code": "spanish",
+    "scriptIds": [],
+    "latinKey": "spa",
+    "note": ""
+  },
+  {
+    "name": "Swahili",
+    "code": "swahili",
+    "scriptIds": [],
+    "latinKey": "swa",
+    "note": ""
+  },
+  {
+    "name": "Swazi",
+    "code": "swazi",
+    "scriptIds": [],
+    "latinKey": "eng",
+    "note": ""
+  },
+  {
+    "name": "Swedish",
+    "code": "swedish",
+    "scriptIds": [],
+    "latinKey": "swe",
+    "note": ""
+  },
+  {
+    "name": "Swiss German",
+    "code": "swiss-german",
+    "scriptIds": [],
+    "latinKey": "deu",
+    "note": "Written German in Switzerland drops ß entirely and writes ss."
+  },
+  {
+    "name": "Tajik",
+    "code": "tajik",
+    "scriptIds": [
+      "cyrillic_ru"
+    ],
+    "latinKey": null,
+    "note": "Tajik adds ғ, ӣ, қ, ӯ, ҳ and ҷ, and drops ц, щ, ы and ь."
+  },
+  {
+    "name": "Tamil",
+    "code": "tamil",
+    "scriptIds": [
+      "tamil"
+    ],
+    "latinKey": null,
+    "note": ""
+  },
+  {
+    "name": "Tetum",
+    "code": "tetum",
+    "scriptIds": [],
+    "latinKey": "eng",
+    "note": ""
+  },
+  {
+    "name": "Thai",
+    "code": "thai",
+    "scriptIds": [
+      "thai"
+    ],
+    "latinKey": null,
+    "note": ""
+  },
+  {
+    "name": "Tigrinya",
+    "code": "tigrinya",
+    "scriptIds": [
+      "amharic"
+    ],
+    "latinKey": null,
+    "note": ""
+  },
+  {
+    "name": "Tok Pisin",
+    "code": "tok-pisin",
+    "scriptIds": [],
+    "latinKey": "eng",
+    "note": "Spelled phonetically, and much of the vocabulary is recognisably English underneath."
+  },
+  {
+    "name": "Tongan",
+    "code": "tongan",
+    "scriptIds": [],
+    "latinKey": "eng",
+    "note": "The fakauʻa (ʻ) is a glottal stop and counts as a letter."
+  },
+  {
+    "name": "Tswana",
+    "code": "tswana",
+    "scriptIds": [],
+    "latinKey": "eng",
+    "note": ""
+  },
+  {
+    "name": "Turkish",
+    "code": "turkish",
+    "scriptIds": [],
+    "latinKey": "tur",
+    "note": ""
+  },
+  {
+    "name": "Turkmen",
+    "code": "turkmen",
+    "scriptIds": [],
+    "latinKey": "tur",
+    "note": "Turkmen uses a Latin alphabet with ä, ž, ň, ö, ş, ü and ý."
+  },
+  {
+    "name": "Tuvaluan",
+    "code": "tuvaluan",
+    "scriptIds": [],
+    "latinKey": "eng",
+    "note": ""
+  },
+  {
+    "name": "Ukrainian",
+    "code": "ukrainian",
+    "scriptIds": [
+      "cyrillic_ru"
+    ],
+    "latinKey": null,
+    "note": "Ukrainian adds і, ї, є and ґ, and does not use ы, э or ъ."
+  },
+  {
+    "name": "Upper Guinea Creole",
+    "code": "upper-guinea-creole",
+    "scriptIds": [],
+    "latinKey": "eng",
+    "note": ""
+  },
+  {
+    "name": "Urdu",
+    "code": "urdu",
+    "scriptIds": [
+      "arabic"
+    ],
+    "latinKey": null,
+    "note": "Urdu is written in the flowing Nastaliq style, which slopes down to the left."
+  },
+  {
+    "name": "Uzbek",
+    "code": "uzbek",
+    "scriptIds": [],
+    "latinKey": "eng",
+    "note": "Uzbek switched from Cyrillic to a Latin alphabet, and adds oʻ and gʻ."
+  },
+  {
+    "name": "Vietnamese",
+    "code": "vietnamese",
+    "scriptIds": [],
+    "latinKey": "vie",
+    "note": ""
+  },
+  {
+    "name": "Zulu",
+    "code": "zulu",
+    "scriptIds": [],
+    "latinKey": "eng",
+    "note": "The letters c, q and x stand for three different click consonants, not English sounds."
+  }
+]

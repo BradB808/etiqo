@@ -1,0 +1,688 @@
+{
+  "id": "ca",
+  "tagline": "Sorry is punctuation, not an apology",
+  "overview": "Canada runs on low-key consideration: leave space, take your turn, don't make a scene, and apologise for things that aren't your fault. It is also two countries in a trench coat — an officially bilingual federation where Quebec has its own language laws and social rhythms, and where Indigenous nations, immigrant communities and vast regional differences make any single 'Canadian' rule suspect. Assume politeness is real rather than performative, and let people tell you who they are before you decide.",
+  "cultureProfile": {
+    "formality": 2,
+    "punctuality": 4,
+    "directness": 3,
+    "personalSpace": 4,
+    "hierarchy": 2,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "Bonjour-hi",
+    "roman": "Bonjour-hi",
+    "english": "Hello (Montreal's bilingual greeting)",
+    "note": "A firm handshake with eye contact works nationwide; in Quebec, friends exchange two cheek kisses starting on the left."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Canadians greet warmly but keep their distance — friendly words, an arm's length of space, and first names almost immediately. The one place the script changes is Quebec, where the language you open with is the whole message.",
+      "rules": [
+        {
+          "title": "Handshake first, hugs much later",
+          "body": "A firm handshake with eye contact and one or two pumps is the default for everyone — colleagues, in-laws, your friend's dad. Hugging on a first meeting is startling here, and cheek kisses outside Quebec will land as odd. First names come fast, usually within the first sentence.",
+          "severity": "important",
+          "do": "Shake hands, make eye contact, and offer your first name straight away",
+          "dont": "Don't open with a hug or a cheek kiss unless they start it"
+        },
+        {
+          "title": "In Quebec, open in French",
+          "body": "Say 'Bonjour' before anything else, then ask 'Parlez-vous anglais?' Nine times out of ten in Montreal you'll get a warm switch to English; the asking is the entire courtesy. Barrelling in with English in Quebec City, Trois-Rivières or a small town reads as entitlement, not ignorance.",
+          "severity": "essential",
+          "do": "Lead with 'Bonjour' and ask permission before switching to English",
+          "dont": "Don't assume everyone in Quebec speaks English or wants to"
+        },
+        {
+          "title": "La bise is a Quebec thing only",
+          "body": "Among friends and family in Quebec, greetings are two kisses — one per cheek, starting on your left, lips barely touching. It is social, not romantic, and it does not cross into business meetings. Try it in Calgary and you'll get a startled step backwards.",
+          "severity": "good-to-know",
+          "do": "Follow their lead: lean left first, brush both cheeks, no sound effects",
+          "dont": "Don't bring la bise to an Anglophone office or a first business meeting"
+        },
+        {
+          "title": "'How's it going' is not a question",
+          "body": "It's a greeting, and the answer is 'Good, you?' — nobody wants a health update. Real small talk runs on weather (endlessly and with genuine feeling), hockey, traffic and house prices. Weather talk is not filler here; a -35 wind chill is legitimately the day's main event.",
+          "severity": "good-to-know",
+          "do": "Answer 'Good, you?' and volley back a comment about the weather",
+          "dont": "Don't answer 'How's it going' with an honest inventory of your problems"
+        },
+        {
+          "title": "Names, nations and 'where are you from'",
+          "body": "Canada is deeply multicultural and asking someone 'what are you?' lands badly; ask where they grew up and let them answer. For Indigenous peoples, use First Nations, Inuit or Métis, or better, the specific nation (Cree, Anishinaabe, Mi'kmaq, Haida) — 'Indian' and 'Eskimo' are outdated and offensive.",
+          "severity": "essential",
+          "do": "Use a person's specific nation or community name if they've told you it",
+          "dont": "Don't say 'Eskimo' or ask a Canadian of colour 'but where are you really from'"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Canadian dining is casual, early and heavily Americanised in form, with two distinctly local twists: everything is taxed at the till and tipped on the way out. Quebec and the big cities run later and more seriously about food.",
+      "rules": [
+        {
+          "title": "Dinner is early and kitchens close",
+          "body": "Canadians eat dinner between 6 and 7:30pm, and outside Toronto, Montreal and Vancouver the kitchen may stop at 8:30 or 9. If you're used to a 9pm European dinner you'll be eating alone in an empty room. Weekend brunch is the big social meal and the queues are real — most brunch spots don't take bookings.",
+          "severity": "good-to-know",
+          "do": "Book dinner for 6:30 or 7, and turn up for brunch before 10:30 to skip the line",
+          "dont": "Don't wander out looking for a hot meal at 10pm in a small town"
+        },
+        {
+          "title": "Sales tax appears at the till",
+          "body": "The price on the menu or the shelf is never the price you pay — tax is added at payment and it varies by province: 5% in Alberta, 13% in Ontario, just under 15% in Quebec, 15% across the Maritimes. Budget roughly an extra 5-15% on everything, then a tip on top of that.",
+          "severity": "important",
+          "do": "Mentally add tax plus tip — about 30% over the menu price in Ontario or Quebec",
+          "dont": "Don't hand over exact change based on the listed price"
+        },
+        {
+          "title": "The tip screen will ambush you",
+          "body": "The card machine comes to your table and offers 18%, 20% and 25% before you've had a chance to think. Fifteen percent on the pre-tax total is perfectly acceptable and 18-20% is standard for good table service. You can tap 'other' and enter your own number without anyone blinking.",
+          "severity": "important",
+          "do": "Tip 15-20% on the pre-tax amount; use the custom button if you want",
+          "dont": "Don't skip the tip entirely — servers here are paid assuming it"
+        },
+        {
+          "title": "Separate cheques are completely normal",
+          "body": "Ask for separate bills at the start and the server will split a table of eight without a flicker of irritation. Canadians split precisely rather than performing a fight over the bill, and 'I'll get the next one' is a real promise. If you invited someone specifically, though, you pay.",
+          "severity": "good-to-know",
+          "do": "Say 'separate bills, please' when you order, not at the end",
+          "dont": "Don't insist on grabbing the whole bill to prove something"
+        },
+        {
+          "title": "Alcohol is a government business",
+          "body": "In most provinces booze comes only from state-run stores — LCBO in Ontario, SAQ in Quebec, BC Liquor — which close early and on holidays. Quebec is the outlier: corner shops (dépanneurs) sell beer and wine until 11pm. Drinking age is 19 almost everywhere but 18 in Alberta, Manitoba and Quebec, and open containers in public are illegal nationwide.",
+          "severity": "essential",
+          "do": "Buy alcohol before 9pm from the provincial liquor store, or a Quebec dépanneur",
+          "dont": "Don't drink in a park or on the street — that's a fine in every province"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Home entertaining is relaxed and participatory: you bring something, you help, and you take your shoes off. Canadian hosting culture peaks at the cottage, where the rules are unwritten but firmly held.",
+      "rules": [
+        {
+          "title": "Shoes off at the door, always",
+          "body": "This is the single most reliable Canadian home rule and it separates Canada from the US sharply. Salt, slush and grit make it non-negotiable in winter and habit makes it universal in July. Nobody will ask you — they'll just watch you not do it.",
+          "severity": "essential",
+          "do": "Step out of your shoes on the mat before you're fully through the door",
+          "dont": "Don't walk into a Canadian home in outdoor shoes, even for two minutes"
+        },
+        {
+          "title": "Bring wine, dessert or a six-pack",
+          "body": "Arriving empty-handed to dinner is noticed. A bottle of wine, a dessert, or a case of decent local beer covers you; Canadian craft beer and Ontario or BC wine are always safe. If the host says 'just bring yourself', bring something small anyway.",
+          "severity": "important",
+          "do": "Turn up with a bottle, a dessert or a six-pack of something local",
+          "dont": "Don't show up empty-handed and offer to 'get the next round'"
+        },
+        {
+          "title": "'Potluck' and 'BYOB' are literal",
+          "body": "If the invitation says potluck, you are expected to bring a real dish that feeds several people, and to ask what's already covered. BYOB means bring what you personally intend to drink — the host isn't stocking the fridge for you. Both are standard among adults of every income level and imply nothing about the host's means.",
+          "severity": "important",
+          "do": "Text the host asking what's missing, then bring enough for six",
+          "dont": "Don't arrive at a potluck with a bag of chips and a story"
+        },
+        {
+          "title": "Cottage rules, cabin rules, camp rules",
+          "body": "The summer place is called a cottage in Ontario, a cabin in the West, a camp in northern Ontario and New Brunswick, and a chalet in Quebec — and being invited is a genuine mark of friendship. Bring your own booze plus extra, do dishes without being asked, keep the noise down after 10 because sound carries across water, and never leave food out for bears.",
+          "severity": "important",
+          "do": "Bring more drinks than you'll drink and get up to do the dishes first",
+          "dont": "Don't play music across the lake after 10pm — everyone hears it"
+        },
+        {
+          "title": "The Canadian goodbye takes 40 minutes",
+          "body": "Leaving involves standing up, saying goodbye, putting on your coat, and then talking for another twenty minutes in the doorway. It's affection, not indecision — the reverse of an Irish exit. But dinner parties genuinely wind down around 10 or 11, so start the ritual before your hosts start yawning.",
+          "severity": "good-to-know",
+          "do": "Start saying goodbye half an hour before you actually intend to leave",
+          "dont": "Don't vanish without a proper goodbye to the host and everyone else"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Canadians hedge, soften and apologise their way through conversation. Directness isn't rude here so much as unnecessary — the meaning is usually one layer under the words, and Quebec plays by noticeably blunter rules.",
+      "rules": [
+        {
+          "title": "Sorry means almost anything",
+          "body": "It means excuse me, thank you, I didn't hear you, get out of my way, and occasionally sorry. If someone bumps into you, you will both apologise. Ontario passed an Apology Act in 2009 specifically so that saying sorry can't be used as an admission of legal fault — the habit was that ingrained.",
+          "severity": "good-to-know",
+          "do": "Say sorry reflexively when you brush past someone or squeeze onto a bus",
+          "dont": "Don't read every Canadian 'sorry' as an admission of wrongdoing"
+        },
+        {
+          "title": "Learn to hear the polite no",
+          "body": "'I'll think about it', 'that's interesting', 'maybe', 'we'll see', and the pure Canadianism 'yeah, no' are all refusals. Nobody will say 'that's a bad idea' in a room full of people. If enthusiasm drops a notch, treat it as a decline and offer them an exit.",
+          "severity": "important",
+          "do": "Treat lukewarm agreement as a no and give them an easy way out",
+          "dont": "Don't push for a yes after you've heard 'we'll see' twice"
+        },
+        {
+          "title": "Keep the volume down",
+          "body": "Canadian public volume is low. A conversation at American or Mediterranean pitch on a Toronto streetcar draws looks, and a phone on speaker in a cafe is genuinely rude. Complaints get made quietly to staff rather than to your face, so you may never learn you were the problem.",
+          "severity": "important",
+          "do": "Match the room's volume — on transit, that means near-silence",
+          "dont": "Don't take speakerphone calls in a cafe, a queue or on a train"
+        },
+        {
+          "title": "Québécois bluntness isn't rudeness",
+          "body": "Francophone Quebec is noticeably more direct than the rest of the country — opinions arrive unhedged, disagreement is sport, and service staff won't perform cheerfulness at you. It is not hostility; it's a different register. Answer in kind rather than getting quieter and more apologetic.",
+          "severity": "good-to-know",
+          "do": "Say what you think plainly in Quebec — it reads as respect, not aggression",
+          "dont": "Don't take flat, unsmiling service in Montreal as a personal slight"
+        },
+        {
+          "title": "Safe topics, and the landmines",
+          "body": "Weather, hockey, travel, food and — obsessively — house prices are all fair game; Torontonians and Vancouverites will tell you their mortgage rate unprompted. Salary is private, and religion and voting habits are treated as nobody's business. Canadians mock Canada constantly; visitors get much less latitude to join in.",
+          "severity": "good-to-know",
+          "do": "Ask about the housing market — you'll get twenty minutes of free material",
+          "dont": "Don't ask what someone earns, or pile on when they criticise Canada"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Canadian dressing is a weather calculation before it's a style choice, and the weather here has an enormous range. Casual is the norm nationwide; Montreal and Toronto are the exceptions that actually dress.",
+      "rules": [
+        {
+          "title": "Dress for the temperature, not the photo",
+          "body": "Prairie and northern winters run to -25C or -35C with wind chill, and looking cool while shivering marks you as a visitor immediately. Layers, a proper insulated parka, a toque (say toque, not beanie), mittens over gloves, and boots with real grip. Locals will tell you kindly that you're underdressed — they're right.",
+          "severity": "essential",
+          "do": "Buy or borrow a real parka and grippy boots before your first Canadian winter",
+          "dont": "Don't do a Canadian January in a fashion coat and city sneakers"
+        },
+        {
+          "title": "Indoors is tropical",
+          "body": "Buildings, buses and trains are heated hard, so the layers you put on outside have to come off the moment you're in. Restaurants have coat checks and it's normal to hand your coat over; offices have hooks by the door. Wear something you're happy to be seen in under the parka.",
+          "severity": "good-to-know",
+          "do": "Dress in layers so you can strip down to a shirt indoors",
+          "dont": "Don't sit through dinner sweating inside a fully zipped parka"
+        },
+        {
+          "title": "Casual is the national default",
+          "body": "Jeans and a decent sweater get you into almost any Canadian restaurant, theatre or church. Very few places have a dress code, and turning up in a suit to a casual dinner will make everyone else feel underdressed. Montreal dresses noticeably better than the rest of the country, and Vancouver dresses like it's about to go hiking.",
+          "severity": "good-to-know",
+          "do": "Aim for smart casual and you'll be right nearly everywhere",
+          "dont": "Don't assume 'nice restaurant' means jacket and tie — ask first"
+        },
+        {
+          "title": "Summer is genuinely hot",
+          "body": "Toronto and Montreal hit 30C-plus with heavy humidity in July and August, and shorts, sundresses and sandals are completely standard. Sunscreen matters more than people expect at this latitude, and if you're heading north or into the woods in June, mosquitoes and black flies will find you — long sleeves beat repellent.",
+          "severity": "good-to-know",
+          "do": "Pack shorts and sunscreen even for a trip that also needs a coat",
+          "dont": "Don't head into northern woods in June with bare arms and legs"
+        },
+        {
+          "title": "Quebec's religious symbols law",
+          "body": "Quebec's Law 21, passed in 2019, bars public-sector employees in positions of authority — teachers, police, judges, prosecutors — from wearing religious symbols such as a hijab, kippah, turban or visible cross while working. It does not restrict visitors, who can wear whatever they like anywhere in the province. It remains fiercely contested inside Quebec and outside it, so tread carefully if it comes up.",
+          "severity": "important",
+          "do": "Wear religious dress freely as a visitor anywhere in Canada, Quebec included",
+          "dont": "Don't launch into a verdict on Law 21 with Quebecers you've just met"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Canadian workplaces are flat, consensus-driven and punctual, with a strong boundary between work and life. In Quebec and in federal dealings, language is a legal matter, not a preference.",
+      "rules": [
+        {
+          "title": "On time means five minutes early",
+          "body": "A 9am meeting starts at 9. Turning up at 9:07 with an explanation costs you real credibility, and being significantly late without texting ahead is read as disrespect. Meetings follow an agenda and end on time so that the next one can start.",
+          "severity": "essential",
+          "do": "Arrive five minutes early and text immediately if you'll be even ten late",
+          "dont": "Don't drift into a Canadian meeting a quarter of an hour late"
+        },
+        {
+          "title": "Flat hierarchy, soft disagreement",
+          "body": "You'll be on first-name terms with the CEO and you will be asked your opinion in the room — silence is read as disengagement, not deference. But disagreement is delivered gently: 'I wonder if we should also consider' is how a Canadian says 'that won't work'. Decisions are built by consensus and imposing one from the top makes people quietly stop cooperating.",
+          "severity": "important",
+          "do": "Offer your view when asked, framed as a question or an addition",
+          "dont": "Don't shoot an idea down flatly in front of the person who proposed it"
+        },
+        {
+          "title": "Language obligations are legal here",
+          "body": "The federal government operates in English and French, and in Quebec the Charter of the French Language — strengthened by Bill 96 in 2022 — makes French the language of work, commerce and signage. Contracts, customer-facing materials and often internal email in Quebec need to be in French. Budget for translation rather than treating it as optional politeness.",
+          "severity": "essential",
+          "do": "Have French versions of contracts and customer materials for Quebec",
+          "dont": "Don't run a Quebec-facing business in English only and hope nobody notices"
+        },
+        {
+          "title": "Cards are optional, LinkedIn isn't",
+          "body": "Business cards get handed over with one hand and pocketed without ceremony, and plenty of Canadians no longer carry them. The real exchange is LinkedIn, usually requested at the end of the meeting. Follow up by email within a day with a short recap and clear next steps.",
+          "severity": "good-to-know",
+          "do": "Send a short follow-up email with next steps within 24 hours",
+          "dont": "Don't stage a two-handed card ritual — it reads as strangely formal"
+        },
+        {
+          "title": "Evenings and weekends are protected",
+          "body": "Office hours are roughly 9 to 5, vacation is taken in full, and emails sent at 10pm are considered a bit unhinged rather than impressive. Ontario now requires larger employers to have a written 'right to disconnect' policy. Note the calendar too: Canadian Thanksgiving is the second Monday of October, and the country empties out on long weekends and around Canada Day on 1 July.",
+          "severity": "important",
+          "do": "Schedule around long weekends and expect replies within business hours",
+          "dont": "Don't email a Canadian counterpart at 10pm expecting a same-night answer"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Public life here is orderly, quiet and low-friction, run on a shared assumption that everyone will take their turn. The distances, the weather and a few provincial laws are what actually catch visitors out.",
+      "rules": [
+        {
+          "title": "Line up, and never cut",
+          "body": "Canadians call it lining up, not queueing, and they do it religiously — for coffee, at bus stops, at ski lifts, in the snow. Cutting in front of someone is one of the few things that will get a stranger to speak sharply to you. If a queue seems ambiguous, ask 'are you in line?'",
+          "severity": "important",
+          "do": "Ask 'are you in line?' rather than guessing where the queue ends",
+          "dont": "Don't slide in beside a friend who's already near the front"
+        },
+        {
+          "title": "Transit etiquette and the thank-you",
+          "body": "Let people off before you get on, take your backpack off in a crowded car, and give up your seat for anyone older, pregnant or with a stick. Fares run on tap cards — Presto in Ontario, Compass in Vancouver, Opus in Montreal. On buses across the country, passengers call 'thank you' to the driver on the way out the front door.",
+          "severity": "good-to-know",
+          "do": "Say thanks to the bus driver as you step off — everyone does",
+          "dont": "Don't stand in the doorway with a backpack on a packed train"
+        },
+        {
+          "title": "Cannabis is legal, and the border isn't",
+          "body": "Recreational cannabis has been legal nationwide since October 2018 for adults 18 or 19 depending on the province, sold through licensed shops. Where you can smoke it varies sharply — Ontario roughly matches its tobacco rules, Quebec bans it in most public places. Carrying any amount across the Canadian border in either direction remains a federal crime, no matter how legal it is on both sides.",
+          "severity": "essential",
+          "do": "Buy only from a licensed provincial retailer and consume it where you're staying",
+          "dont": "Don't carry cannabis across the border, even to a legal US state"
+        },
+        {
+          "title": "Driving here means real distance",
+          "body": "Everything is in kilometres and the country is enormous — Toronto to Vancouver is a four-day drive, and 'just up the road' can mean two hours. Quebec legally requires winter tires from 1 December to 15 March, and parts of BC require them on mountain highways. Right turn on a red light is legal everywhere except the island of Montreal, and moose and deer on the road at dusk are a genuine hazard.",
+          "severity": "essential",
+          "do": "Confirm your rental has winter tires if you're driving in Quebec in winter",
+          "dont": "Don't turn right on red on Montreal island — it's illegal and ticketed"
+        },
+        {
+          "title": "Photography is easy, but ask people",
+          "body": "There are almost no restrictions on public photography in Canada and nobody will stop you shooting streets, landscapes or buildings. The exceptions are people: ask before photographing individuals, and at Indigenous ceremonies and powwows ask the organisers, because certain dances and prayers are never to be photographed. Border crossings and airport security areas are also off-limits.",
+          "severity": "important",
+          "do": "Ask the MC or organiser before taking any photos at a powwow",
+          "dont": "Don't photograph strangers' children in parks or at community events"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Canada is highly secular in daily life and deeply multicultural in composition, so most friction comes from history and identity rather than religion. Reconciliation with Indigenous peoples and Quebec's place in the federation are the two live wires.",
+      "rules": [
+        {
+          "title": "Residential schools are not a debate",
+          "body": "For over a century, Indigenous children were taken to church- and state-run residential schools; thousands died and the Truth and Reconciliation Commission documented the damage in 2015. Reconciliation is a live national project — you'll hear land acknowledgements before events and see orange shirts on 30 September, the National Day for Truth and Reconciliation. Listen, ask questions, and don't arrive with opinions.",
+          "severity": "essential",
+          "do": "Listen to a land acknowledgement properly and learn whose territory you're on",
+          "dont": "Don't offer a visitor's take on whether reconciliation has gone too far"
+        },
+        {
+          "title": "Quebec sovereignty is a real question",
+          "body": "Quebec has held two referendums on leaving Canada, in 1980 and 1995, and the second failed by about one percent. It is a serious political question with living participants on both sides, not a punchline. Ask what someone thinks if the topic arises; don't announce what you think should happen.",
+          "severity": "important",
+          "do": "Ask a Quebecer about their own view and listen without arguing",
+          "dont": "Don't joke that Quebec should just leave, or that it never could"
+        },
+        {
+          "title": "Canada is not America Lite",
+          "body": "Canadians are exhaustively aware of the United States and mildly weary of being treated as a variant of it. Assuming they use dollars 'like yours', don't have their own writers, or would prefer to be American lands flat. The '51st state' joke has become genuinely unfunny here.",
+          "severity": "important",
+          "do": "Ask what's different about the province you're in — you'll get a real answer",
+          "dont": "Don't call a Canadian American, or make a 51st-state joke"
+        },
+        {
+          "title": "Religion is private, and rights are settled",
+          "body": "Canada is one of the more secular countries on earth in practice, Quebec dramatically so since the 1960s Quiet Revolution, and unsolicited religious talk is unwelcome. Same-sex marriage has been legal nationwide since 2005, gender identity is protected in federal human rights law, and same-sex couples holding hands is unremarkable in cities. Rural pockets are more conservative but the law is the law everywhere.",
+          "severity": "good-to-know",
+          "do": "Keep faith conversations to people who raise the subject themselves",
+          "dont": "Don't proselytise, or assume a small town shares your religious assumptions"
+        },
+        {
+          "title": "Don't lecture on hunting or oil",
+          "body": "The seal hunt is central to Inuit food security and economy, hunting and trapping are livelihoods across the north, and Alberta's oil sands employ whole towns. Visitors who arrive with a moral position on these things burn goodwill instantly, including with people who share their politics on everything else. Ask how it actually works locally instead.",
+          "severity": "important",
+          "do": "Ask how the local industry or hunt works before forming a view out loud",
+          "dont": "Don't deliver a speech on the seal hunt or the oil sands to locals"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a Montreal cafe. What comes out of your mouth first?",
+      "options": [
+        "\"Hi, do you speak English?\"",
+        "\"Bonjour. Parlez-vous anglais?\"",
+        "A cheerful wave and your order in English",
+        "\"Bonjour\" and then your full order in fast French"
+      ],
+      "answer": 1,
+      "explain": "Opening in French and asking permission to switch is the whole courtesy — you'll usually get a warm switch to English immediately.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "A Canadian friend introduces you to a colleague from a Cree community. How do you refer to her background?",
+      "options": [
+        "As Indian, since that's the legal term",
+        "As Eskimo, since she's from the north",
+        "As Cree, or First Nations if she hasn't specified",
+        "Don't mention it and ask where she's really from"
+      ],
+      "answer": 2,
+      "explain": "Use the specific nation where you know it; First Nations, Inuit and Métis are the correct umbrella terms. 'Indian' and 'Eskimo' are outdated and offensive.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "The bill in an Ontario restaurant says $60. Roughly what should you expect to pay?",
+      "options": [
+        "$60 — tax and service are included",
+        "About $63, since a small tip is polite",
+        "About $80, tax plus tip plus a rounding up",
+        "About $78 — 13% tax, then 15-20% on the pre-tax total"
+      ],
+      "answer": 3,
+      "explain": "Tax is added at the till and the tip goes on top; in Ontario that's 13% HST plus 15-20%, calculated on the pre-tax amount.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "It's 9:30pm in a small town in Nova Scotia and you want a bottle of wine. What's your realistic option?",
+      "options": [
+        "The provincial liquor store, open until midnight",
+        "Nothing — the liquor store shut hours ago",
+        "The supermarket wine aisle",
+        "Any corner shop, like in Quebec"
+      ],
+      "answer": 1,
+      "explain": "Most provinces sell alcohol only through government stores that close early. Quebec is the exception, where depanneurs sell beer and wine until 11pm.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You're invited to dinner at a Canadian home in July. What do you do at the front door?",
+      "options": [
+        "Take your shoes off and leave them on the mat",
+        "Keep your shoes on since it's summer and dry",
+        "Wait for the host to ask you to remove them",
+        "Take them off only if you see a shoe rack"
+      ],
+      "answer": 0,
+      "explain": "Shoes off is close to universal in Canadian homes, all year round. Nobody will ask — they'll just notice if you don't.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "A friend invites you to their family cottage for the weekend. What do you bring?",
+      "options": [
+        "Nothing — you're the guest and it's their place",
+        "An expensive gift for the owners on arrival",
+        "Your own drinks plus extra, and a dish to share",
+        "Just a swimsuit; cottages are stocked for guests"
+      ],
+      "answer": 2,
+      "explain": "Cottage culture is participatory: bring more drinks than you'll drink, contribute food, and do dishes before you're asked.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You pitch an idea in a Toronto meeting and hear: \"Interesting — I'll think about it.\" What just happened?",
+      "options": [
+        "They're genuinely undecided and want a follow-up",
+        "That's a soft no; push once more and they'll agree",
+        "They've politely declined and you should offer an out",
+        "They want more data before they can commit"
+      ],
+      "answer": 2,
+      "explain": "Canadians rarely refuse flatly. 'I'll think about it' and 'we'll see' are almost always a no delivered kindly.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "A stranger bumps into you on a Vancouver sidewalk and immediately says sorry. What do you say?",
+      "options": [
+        "\"Sorry!\" straight back",
+        "\"No worries, it was your fault\"",
+        "Nothing — accepting the apology is enough",
+        "\"You should watch where you're going\""
+      ],
+      "answer": 0,
+      "explain": "The mutual sorry is the ritual. It's social lubricant, not an admission — Ontario even legislated in 2009 that an apology isn't proof of fault.",
+      "difficulty": 1,
+      "category": "communication"
+    },
+    {
+      "q": "You're heading to Winnipeg in January. What actually goes in the suitcase?",
+      "options": [
+        "A wool coat, leather shoes and a scarf",
+        "A ski jacket and one pair of sneakers",
+        "An insulated parka, toque, mittens and gripped boots",
+        "Layers only — buildings are heated anyway"
+      ],
+      "answer": 2,
+      "explain": "Prairie winters hit -30C with wind chill. Real insulation, a covered head and boots with grip aren't optional, and locals will tell you so.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You're booked at a well-reviewed restaurant in Calgary. What's the safe outfit?",
+      "options": [
+        "A suit and tie, to be certain",
+        "Dark jeans and a decent sweater or shirt",
+        "Whatever you hiked in that afternoon",
+        "Black tie unless the website says otherwise"
+      ],
+      "answer": 1,
+      "explain": "Canada is casual almost everywhere. Smart casual clears nearly any restaurant, and over-dressing makes the table uncomfortable.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You're launching a consumer product in Quebec. What's the legal must-do?",
+      "options": [
+        "Register the brand name with the federal government",
+        "Nothing extra — federal bilingualism covers you",
+        "Offer French on request to customers who ask",
+        "Produce French packaging, signage and contracts"
+      ],
+      "answer": 3,
+      "explain": "Quebec's Charter of the French Language, tightened by Bill 96 in 2022, makes French the language of commerce — this is law, not courtesy.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "Your Canadian counterpart's meeting starts at 10am. When do you arrive?",
+      "options": [
+        "9:55, coffee in hand",
+        "10:10 — a courteous buffer is normal",
+        "10:00 exactly, walking through the door",
+        "Whenever the previous meeting frees you up"
+      ],
+      "answer": 0,
+      "explain": "On time in Canada means a few minutes early. Ten past with an explanation costs you real credibility.",
+      "difficulty": 1,
+      "category": "businessWork"
+    },
+    {
+      "q": "You've bought legal cannabis in Vancouver and you're driving to Seattle, where it's also legal. What now?",
+      "options": [
+        "Declare it at the border and you'll be fine",
+        "Leave it in Canada — crossing with it is a federal crime",
+        "Take it; both jurisdictions have legalised it",
+        "Hide it in your luggage and say nothing"
+      ],
+      "answer": 1,
+      "explain": "Legal on both sides, illegal in between. Carrying cannabis across the border is a federal offence and can mean a lifetime US entry ban.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "You're driving a rental in Montreal and want to turn right at a red light. Can you?",
+      "options": [
+        "Yes, it's legal across Canada",
+        "Only after a full stop and a three-second wait",
+        "Only outside rush hour",
+        "No — right on red is banned on Montreal island"
+      ],
+      "answer": 3,
+      "explain": "Right turn on red is legal everywhere in Canada except the island of Montreal, where it's prohibited and ticketed.",
+      "difficulty": 3,
+      "category": "publicLife"
+    },
+    {
+      "q": "At a work event, someone opens with a land acknowledgement. What's the right response?",
+      "options": [
+        "Quietly listen, then look up whose territory you're on",
+        "Applaud when they finish to show support",
+        "Ask afterwards whether it's still legally necessary",
+        "Use it to open a debate on land claims over drinks"
+      ],
+      "answer": 0,
+      "explain": "Land acknowledgements are part of a live reconciliation process. Listening and learning beats performing a reaction or arguing the politics.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "An Albertan at a barbecue mentions they work in the oil sands. What's the smart move?",
+      "options": [
+        "Explain what the industry does to the climate",
+        "Change the subject to avoid any awkwardness",
+        "Ask how the work actually operates day to day",
+        "Ask whether they feel guilty about it"
+      ],
+      "answer": 2,
+      "explain": "Resource industries are livelihoods for whole towns here. Curiosity gets you a real conversation; a lecture from a visitor ends it.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Bonjour",
+      "roman": "Bon-ZHOOR",
+      "english": "Hello / Good day",
+      "context": "Your first word in any Quebec shop, cafe or elevator"
+    },
+    {
+      "native": "Merci beaucoup",
+      "roman": "Mair-SEE bo-KOO",
+      "english": "Thank you very much",
+      "context": "Works everywhere in Canada, even in English-speaking provinces"
+    },
+    {
+      "native": "S'il vous plaît",
+      "roman": "Seel voo PLEH",
+      "english": "Please",
+      "context": "Tack it onto any request in French Canada"
+    },
+    {
+      "native": "Excusez-moi",
+      "roman": "Ex-koo-zay MWAH",
+      "english": "Excuse me",
+      "context": "Getting past someone on a crowded Montreal metro car"
+    },
+    {
+      "native": "Désolé",
+      "roman": "Day-zo-LAY",
+      "english": "Sorry",
+      "context": "The French half of Canada's national reflex"
+    },
+    {
+      "native": "Au revoir",
+      "roman": "Oh ruh-VWAHR",
+      "english": "Goodbye",
+      "context": "Leaving a shop in Quebec; 'bonne journée' also works"
+    },
+    {
+      "native": "Parlez-vous anglais?",
+      "roman": "Par-lay voo on-GLAY",
+      "english": "Do you speak English?",
+      "context": "The question that unlocks Quebec — always ask, never assume"
+    },
+    {
+      "native": "A double-double, please",
+      "roman": "A double-double, please",
+      "english": "Coffee with two creams and two sugars",
+      "context": "The correct order at any Tim Hortons in the country"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Take your shoes off at the door — always, even in summer",
+    "Say washroom, not restroom or toilet",
+    "Tip 15-20% on the pre-tax total; the machine will ask at the table",
+    "Sales tax is added at the till — the shelf price is never final",
+    "Open with 'Bonjour' in Quebec, then ask about English",
+    "Cannabis is legal here but a federal crime to carry across the border",
+    "Thank the bus driver on your way out the front door",
+    "A toque and gripped boots beat any winter fashion decision"
+  ],
+  "taboos": [
+    {
+      "title": "Calling a Canadian American",
+      "why": "It's the fastest way to lose a room. Canadians are tired of being read as a variant of the US, and the 51st-state joke stopped being funny some time ago."
+    },
+    {
+      "title": "Treating residential schools as debate fodder",
+      "why": "This is living family history for Indigenous Canadians and a national reckoning still underway. A visitor's contrarian take will end the conversation and the friendship."
+    },
+    {
+      "title": "Photographing a powwow without asking",
+      "why": "Certain dances, songs and prayers are never to be recorded. Ask the MC or organisers first; shooting freely marks you as a tourist consuming a ceremony."
+    },
+    {
+      "title": "Insisting on English in Quebec",
+      "why": "Language here is tied to a century of political struggle. Refusing to even open with 'Bonjour' reads as contempt, and service gets very cold very fast."
+    },
+    {
+      "title": "Bringing pepper spray or a handgun",
+      "why": "Both are prohibited weapons in Canada. Travellers are detained at the border every year for a keychain pepper spray they forgot about — leave it at home."
+    },
+    {
+      "title": "Moralising about the seal hunt or oil",
+      "why": "These are food security and paycheques for Inuit and northern and Albertan communities. An outsider's verdict burns goodwill instantly, whatever your politics."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "The apology wave",
+      "meaning": "A raised palm through the windshield or after brushing someone — the standard wordless sorry, and it defuses almost anything",
+      "warning": false
+    },
+    {
+      "gesture": "Middle finger",
+      "meaning": "The one gesture Canadians take seriously; rare enough that using it reads as a real escalation, not banter",
+      "warning": true
+    },
+    {
+      "gesture": "Beckoning with one curled finger",
+      "meaning": "Reads as summoning a child or a waiter; use an open hand, palm up, instead",
+      "warning": true
+    },
+    {
+      "gesture": "Thumbs up",
+      "meaning": "Straightforward approval, used constantly and read at face value with no hidden edge",
+      "warning": false
+    },
+    {
+      "gesture": "The trail nod",
+      "meaning": "A brief nod or 'hey' to strangers on a hiking trail or a quiet small-town street; skipping it reads as cold",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Canada has more lake surface than the rest of the world combined — somewhere around two million lakes.",
+    "Ontario passed an Apology Act in 2009 so that saying sorry can't be used as an admission of legal fault.",
+    "Hawaiian pizza was invented in 1962 in Chatham, Ontario, by a Greek immigrant named Sam Panopoulos.",
+    "Canada's coastline runs to roughly 200,000 km — longer than any other country's by a wide margin.",
+    "There's been no $1 bill since 1989: it's the loonie, and the $2 coin that followed became the toonie.",
+    "The Haskell Free Library straddles the Quebec-Vermont border, with the international line taped across the reading room floor."
+  ],
+  "tipping": {
+    "summary": "Tipping is expected and calculated on the pre-tax total — 15% is polite, 18-20% is standard",
+    "restaurant": "15-20% pre-tax; the machine will suggest more",
+    "taxi": "10-15%, or round up to the next few dollars",
+    "hotel": "$2-5 per night housekeeping; $2 a bag for porters",
+    "cafeBar": "$1-2 a drink at the bar; tap the screen at cafes"
+  },
+  "bestPhrase": "Bonjour (Hello — say it first in Quebec and every other door opens)"
+}

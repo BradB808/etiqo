@@ -1,0 +1,464 @@
+{
+  "id": "ag",
+  "tagline": "Say good morning first — everything else comes after",
+  "overview": "Antigua and Barbuda is relaxed about time and utterly serious about manners: the greeting comes before the question, always, and skipping it is the fastest way to get slow service. It is a small, church-going, cricket-mad country of under a hundred thousand people where nearly everyone is connected to everyone, so your reputation travels faster than you do. Antigua is the busy, resort-lined island; Barbuda is quieter, communally owned and still rebuilding after Hurricane Irma — and Barbudans will tell you they are not the same place.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 2,
+    "directness": 4,
+    "personalSpace": 3,
+    "hierarchy": 3,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "Good mawnin",
+    "roman": "Good mawnin",
+    "english": "Good morning",
+    "note": "Said out loud on entering any shop, bus, office or waiting room, usually with a nod or a light handshake if you're being introduced."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "This is the single most important thing to get right in Antigua. The greeting is not a nicety layered on top of the transaction — it is the ticket that lets the transaction happen at all.",
+      "rules": [
+        {
+          "title": "Good morning before anything else",
+          "body": "Walk into a shop, a bank, a government office, a taxi or a minibus and say good morning, good afternoon or good night to the room before you ask for a single thing. Skipping it reads as treating people as furniture, and you will feel the temperature drop. Board a crowded bus and greeting the whole vehicle is entirely normal; nobody thinks you are odd for it.",
+          "severity": "essential",
+          "do": "Greet the room out loud before you ask a question or order anything",
+          "dont": "Open with 'do you have...' the second you cross the threshold"
+        },
+        {
+          "title": "It's an-TEE-ga, and Barbuda counts",
+          "body": "Locals say an-TEE-ga — the 'gwa' pronunciation instantly marks you as fresh off the plane. The country is two islands, and Barbudans have their own identity, their own history of communal land ownership and a raw memory of being evacuated wholesale after Hurricane Irma in 2017. Say 'Antigua and Barbuda' when you mean the country.",
+          "severity": "important",
+          "do": "Say an-TEE-ga, and name Barbuda separately when you mean the country",
+          "dont": "Say 'an-TEE-gwa', or treat Barbuda as a day trip off Antigua"
+        },
+        {
+          "title": "Mr, Miss, and never 'boy'",
+          "body": "Older people are addressed as Mr or Miss with the first or last name — Miss Joan, Mr Samuel — and children may call unrelated adults Auntie or Uncle. Calling an adult man 'boy' carries the full weight of slavery-era usage and lands as a deliberate insult, however breezily it is meant. Wait to be invited onto first-name terms with anyone noticeably older than you.",
+          "severity": "essential",
+          "do": "Use Mr or Miss with a name until you're told to drop it",
+          "dont": "Call a grown man 'boy', even in what you think is a friendly tone"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Antiguan food is the good stuff visitors keep missing: fungee and pepperpot, saltfish and ducana, and the Antigua Black pineapple from Cades Bay. Meals are unhurried, prayerful in homes, and cheerfully loud.",
+      "rules": [
+        {
+          "title": "Order the fungee, not the burger",
+          "body": "Fungee — cornmeal and okra cooked to a soft ball — with pepperpot is the national dish, and saltfish with ducana, a sweet potato and coconut dumpling, is the classic weekend breakfast. Ask for the local plate at a roadside spot rather than the resort menu and the conversation that follows is usually worth more than the meal. And the Antigua Black pineapple genuinely is the sweetest thing you will eat all year.",
+          "severity": "good-to-know",
+          "do": "Ask for fungee and pepperpot, and buy a black pineapple at Cades Bay",
+          "dont": "Eat a week of resort buffets and conclude the food here is bland"
+        },
+        {
+          "title": "Grace comes before the first forkful",
+          "body": "Antigua is a churchgoing country and most home meals begin with a short grace, sometimes said by the youngest person at the table. Wait, bow your head, and don't start loading your plate while it's happening. In restaurants nobody expects anything of you, but if a family says grace at the next table, keep the volume down for the thirty seconds it takes.",
+          "severity": "important",
+          "do": "Wait for grace, bow your head, and start eating when everyone else does",
+          "dont": "Start eating the moment food lands in front of you at a family table"
+        },
+        {
+          "title": "The 10% is probably already on the bill",
+          "body": "Most restaurants add a service charge of around 10% automatically, so read the bill before you tip a second time — plenty of visitors double up without noticing. Service is also unhurried by design and the kitchen will not be rushed; snapping fingers or waving to hurry a server is genuinely rude here. Ask for the bill when you want it, because it will not arrive on its own.",
+          "severity": "important",
+          "do": "Check the bill for a service charge, then add more only if you want to",
+          "dont": "Snap your fingers or wave at a server to speed things up"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Being invited into an Antiguan home is a step beyond the resort economy and worth taking seriously. Bring something, eat something, and expect to leave carrying more than you arrived with.",
+      "rules": [
+        {
+          "title": "Never come to a house empty-handed",
+          "body": "A bottle of English Harbour or Cavalier rum, a cake, a bag of fruit or something from your own country all land well, and anything for the children lands better. If the invitation came from a work contact, keep it modest — extravagance reads as trying to buy something. Hand it over at the door with a word about what it is.",
+          "severity": "important",
+          "do": "Bring rum, a cake or fruit, and something small for any children",
+          "dont": "Turn up with nothing because the invitation sounded casual"
+        },
+        {
+          "title": "Take the drink you're offered",
+          "body": "Refusing hospitality outright is the awkward move. Rum punch, ginger beer, mauby and, around Christmas, deep red sorrel will be pressed on you, and accepting even a small glass matters more than finishing it. If you genuinely can't drink alcohol, say so cheerfully and ask for the ginger beer instead — nobody minds the reason, they mind the refusal.",
+          "severity": "important",
+          "do": "Accept a glass of something, even a small one, and say what you like about it",
+          "dont": "Wave away every drink offered and expect it to pass unnoticed"
+        },
+        {
+          "title": "You'll leave with a plate of food",
+          "body": "Antiguan hosts send guests home fed and then send more food after them, wrapped in foil and pressed into your hands at the door. Take it — refusing the plate undoes the whole evening. Return the container next time you visit, ideally with something in it, and you have quietly agreed to a friendship.",
+          "severity": "good-to-know",
+          "do": "Accept the wrapped plate at the door and return the dish when you can",
+          "dont": "Insist you couldn't possibly, and hand the food back at the gate"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Antiguans are direct, funny and loud in a way that unsettles visitors who mistake volume for anger. Two things get you a long way: not mimicking the accent, and not complaining like a customer.",
+      "rules": [
+        {
+          "title": "Creole is a language, not broken English",
+          "body": "English is official and everyone speaks it, but among themselves Antiguans speak Antiguan Creole, with its own grammar and vocabulary. Imitating it in a jokey accent is heard as mockery, no matter how affectionately you mean it. Ask what a word means, use it plainly if you like it, and leave the performance alone.",
+          "severity": "important",
+          "do": "Ask what a Creole word means and use it in your own normal accent",
+          "dont": "Put on a Caribbean accent to be funny or friendly"
+        },
+        {
+          "title": "Loud is not angry",
+          "body": "A conversation on a St John's street corner can sound like a fight and be nothing of the kind — volume, overlap and vivid language are ordinary conversational tools here. Equally, Antiguans are more direct than most visitors expect and will tell you straight if something is wrong. Don't read confrontation into it, and don't get quiet and wounded when someone is blunt with you.",
+          "severity": "good-to-know",
+          "do": "Match the energy, take bluntness at face value, and laugh along",
+          "dont": "Assume a loud exchange between locals is an argument you should avoid"
+        },
+        {
+          "title": "'Soon come' means soon-ish",
+          "body": "Time is elastic for social plans, buses, tradespeople and boat departures that aren't ticketed. 'Soon come' and 'just now' cover anything from ten minutes to tomorrow, and irritation at it changes nothing except how people feel about you. Build slack into your day, carry a book, and save your firm deadlines for things that genuinely have them.",
+          "severity": "good-to-know",
+          "do": "Pad your schedule and treat 'soon come' as a friendly maybe",
+          "dont": "Lecture anyone about punctuality or check your watch pointedly"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Antiguans dress well and notice who doesn't, and there is one piece of clothing that can actually get you fined. Sunday is the sharpest-dressed day of the week.",
+      "rules": [
+        {
+          "title": "Camouflage clothing is illegal here",
+          "body": "Wearing or importing camouflage-pattern clothing is prohibited in Antigua and Barbuda, and it is not a technicality — customs officers do confiscate it at the airport and cruise terminal, including children's shorts and camo-print bags. Fines can run into thousands of EC dollars. Only the defence force wears it, and there is no tourist exemption.",
+          "severity": "essential",
+          "do": "Leave every camo-print item at home, including kids' clothes and bags",
+          "dont": "Pack camouflage shorts, caps or backpacks and hope nobody notices"
+        },
+        {
+          "title": "Swimwear stays at the beach",
+          "body": "All 365 beaches are public by law, but the moment you leave the sand you're expected to cover up — bikinis and bare chests in St John's shops, banks or restaurants read as disrespectful, and cruise passengers get a lot of quiet eye-rolling for it. Topless and nude sunbathing are not legal on public beaches; Hawksbill has long been the island's one clothing-optional stretch.",
+          "severity": "important",
+          "do": "Throw on a shirt, dress or shorts before you head into town",
+          "dont": "Walk into a St John's bank or shop in swimwear, or sunbathe topless"
+        },
+        {
+          "title": "Church is a proper dress-up occasion",
+          "body": "Sunday services fill the Anglican, Moravian, Methodist and Pentecostal churches, and people turn out in their best — hats, suits, pressed dresses. If you're invited, cover shoulders and knees, and dress up rather than down; arriving in beach clothes is worse than not going. Photography inside during a service is off limits unless you have asked first.",
+          "severity": "important",
+          "do": "Wear your smartest outfit to a service and cover shoulders and knees",
+          "dont": "Turn up to church in shorts and flip-flops, or photograph the service"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Business here is small-island business: personal, relationship-driven, and impossible to keep private. Meetings start on time even when social plans don't.",
+      "rules": [
+        {
+          "title": "Meetings are punctual; the lime is not",
+          "body": "Show up on time for a formal meeting, a government appointment or a bank — the 'island time' latitude that covers a Saturday barbecue does not extend to professional settings, and being late reads as thinking your time matters more. Expect the first fifteen minutes to be conversation about family, cricket and where you're staying. That part is not filler.",
+          "severity": "important",
+          "do": "Arrive on time and spend the first ten minutes on genuine conversation",
+          "dont": "Assume 'island time' means you can drift into a 9am meeting at 9:30"
+        },
+        {
+          "title": "Everyone knows everyone here",
+          "body": "In a country of under a hundred thousand people, the person you complain about is related to the person you need next week. Criticism of a business, a supplier or an official spreads fast and comes back to you. Keep grievances private and specific, handle them face to face, and never assume the conversation in the bar is not being overheard.",
+          "severity": "important",
+          "do": "Raise problems quietly and directly with the person concerned",
+          "dont": "Vent about a local business or official in a bar or on social media"
+        },
+        {
+          "title": "WhatsApp is the real office",
+          "body": "Email gets answered slowly; WhatsApp gets answered. Suppliers, tour operators, tradespeople, government contacts and half the restaurants take bookings and do business over it, often with voice notes rather than typing. Save the number after your first meeting and follow whichever channel your contact actually uses.",
+          "severity": "good-to-know",
+          "do": "Ask for a WhatsApp number and expect voice notes rather than typing",
+          "dont": "Send three unanswered emails and conclude nobody wants your business"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Antigua drives on the left, runs on cash more than you'd think, and largely stops on Sundays — public buses barely operate and much of St John's is shut. Plan Sunday around Shirley Heights rather than around shopping.",
+      "rules": [
+        {
+          "title": "You need a local driving permit",
+          "body": "A foreign or international licence is not enough on its own: visitors must buy a temporary Antigua and Barbuda driving permit, around US$20 and valid for three months, usually arranged by the car hire company or at a police station. Carry it with your home licence. Then remember you're on the left, the potholes are real, goats have right of way in practice, and rural roads have no lighting at all.",
+          "severity": "essential",
+          "do": "Buy the temporary permit at the rental desk and carry both licences",
+          "dont": "Drive on a foreign licence alone, or take unlit country roads at night"
+        },
+        {
+          "title": "Carry EC dollars, not just US",
+          "body": "The Eastern Caribbean dollar is pegged at EC$2.70 to the US dollar. US dollars are widely accepted, but many places give change at a rounder, worse rate, so paying in US quietly costs you on every transaction. Cards work in resorts and larger restaurants and much less reliably at beach bars, roadside cooks and minibuses, all of which want cash.",
+          "severity": "important",
+          "do": "Withdraw EC dollars and keep small notes for buses and beach bars",
+          "dont": "Pay everything in US dollars and accept whatever change you're handed"
+        },
+        {
+          "title": "Decriminalised is not the same as legal",
+          "body": "Antigua and Barbuda decriminalised possession of small amounts of cannabis in 2018, allowing personal quantities and a few plants per household, and recognising Rastafari sacramental use. Selling, importing and exporting remain criminal offences, and buying from someone on a beach still puts you on the wrong side of the law. Taking any amount out of the country is a serious matter at either end.",
+          "severity": "essential",
+          "do": "Know the limits apply to personal possession only, not to buying or carrying it home",
+          "dont": "Buy cannabis from a beach vendor or pack any of it in your luggage"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Christianity, cricket and Carnival are the three pillars, and all three carry more history than they first appear to. Antiguans are warm with visitors and quick to notice when a visitor treats the island as a backdrop.",
+      "rules": [
+        {
+          "title": "Carnival is about emancipation",
+          "body": "Antigua's Carnival, running from late July into the first Tuesday of August, commemorates the abolition of slavery in 1834 — the calypso, the J'ouvert morning and the Last Lap sit on top of that. Join in wholeheartedly, because participation is the point, but know what you're celebrating and don't reduce it to a beach party with feathers.",
+          "severity": "important",
+          "do": "Get to J'ouvert, learn what the date commemorates, and dance properly",
+          "dont": "Describe Carnival as just a big street party in front of Antiguans"
+        },
+        {
+          "title": "Sunday is church, and the island slows",
+          "body": "Anglican, Moravian, Methodist, Adventist and Pentecostal congregations fill on Sunday, most shops close, and public buses run rarely or not at all. Plan food and transport in advance. The great Sunday institution is Shirley Heights from late afternoon — steel pan first, then the band — and turning up for that is the most Antiguan thing you can do with your week.",
+          "severity": "good-to-know",
+          "do": "Sort transport and groceries on Saturday, then go to Shirley Heights",
+          "dont": "Count on shops, banks or public buses running on a Sunday"
+        },
+        {
+          "title": "Legal since 2022, socially still quiet",
+          "body": "The Eastern Caribbean Supreme Court struck down Antigua and Barbuda's colonial-era buggery and serious indecency laws in July 2022, so same-sex relations are no longer criminal. Same-sex marriage is not recognised, there is no visible scene, and church influence keeps public attitudes conservative. Same-sex couples travel here without legal risk, and most keep public affection low-key.",
+          "severity": "important",
+          "do": "Travel without legal worry and read the room on public affection",
+          "dont": "Assume the old law still applies — the courts struck it down in 2022"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You step into a small shop in St John's needing sunscreen. What comes first?",
+      "options": [
+        "Find the sunscreen, then greet the cashier at the till",
+        "Say good morning or good afternoon to the shop before anything else",
+        "Nod to the cashier and start browsing quietly",
+        "Ask straight away where the sunscreen is kept"
+      ],
+      "answer": 1,
+      "explain": "The greeting is the entry ticket, not a nicety. Asking for something before you've said good morning reads as treating people as furniture, and the service cools instantly.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "How do Antiguans actually pronounce the island's name?",
+      "options": [
+        "an-TEE-gwa",
+        "AN-ti-gwa",
+        "an-tee-GOO-a",
+        "an-TEE-ga"
+      ],
+      "answer": 3,
+      "explain": "The 'gwa' is the giveaway that you've just arrived. Locals say an-TEE-ga, and Barbuda is bar-BYOO-da.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "Your restaurant bill shows a line reading 'Service charge 10%'. What should you do?",
+      "options": [
+        "That's the tip — add more only if the service was exceptional",
+        "Ignore it and leave a further 15% in cash",
+        "Ask for it to be removed and tip the server directly",
+        "Assume it goes to the owner and tip 20% on top"
+      ],
+      "answer": 0,
+      "explain": "Most Antiguan restaurants add around 10% automatically. Plenty of visitors tip twice without noticing, so read the bill before you reach for your wallet.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "An Antiguan colleague invites you to Sunday lunch at her mother's house. What do you bring?",
+      "options": [
+        "Nothing — it's a family meal and gifts would be awkward",
+        "An expensive bottle of imported wine to make an impression",
+        "Rum, a cake or fruit, plus something small for the children",
+        "Flowers picked up at the resort gift shop on the way"
+      ],
+      "answer": 2,
+      "explain": "Arriving empty-handed is the mistake. English Harbour rum, a cake or fruit is right, and anything for the kids counts double — but keep it modest rather than showy.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Two Antiguans on a street corner are talking at high volume with a lot of overlap. What is it?",
+      "options": [
+        "An argument you should step around",
+        "Almost certainly an ordinary conversation",
+        "A negotiation over a price",
+        "A disagreement that's about to become physical"
+      ],
+      "answer": 1,
+      "explain": "Volume and overlap are normal conversational tools here, not signs of conflict. Antiguans are also more direct than most visitors expect, and bluntness isn't hostility.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You're packing for Antigua. Which item will actually get taken off you at customs?",
+      "options": [
+        "A drone in your carry-on",
+        "More than two litres of duty-free spirits",
+        "A pocket knife in checked luggage",
+        "Camouflage-print shorts"
+      ],
+      "answer": 3,
+      "explain": "Camouflage clothing is prohibited in Antigua and Barbuda for anyone outside the defence force, and officers do confiscate it — including children's clothes and camo-print bags.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You have a 9am meeting with a bank in St John's. When do you arrive?",
+      "options": [
+        "9am — professional settings run on the clock here",
+        "9:20, because island time applies to everything",
+        "8:45, and wait in the lobby to show keenness",
+        "Whenever you get there; nobody will mind"
+      ],
+      "answer": 0,
+      "explain": "The elastic timekeeping that covers a Saturday lime does not cover banks, offices or government appointments. Turn up on time, then expect ten minutes of real conversation first.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You've hired a car in Antigua with a valid licence from home. What else do you need?",
+      "options": [
+        "Nothing — a foreign licence is accepted for 30 days",
+        "An international driving permit only",
+        "A temporary local driving permit, about US$20",
+        "Proof of local insurance filed with the police"
+      ],
+      "answer": 2,
+      "explain": "Visitors must buy a temporary Antigua and Barbuda permit, usually arranged at the rental desk, and carry it alongside their home licence. Driving is on the left.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "You're paying for a beach bar round with US dollars. What's the catch?",
+      "options": [
+        "US dollars aren't legal tender in Antigua at all",
+        "Change often comes back at a rounder, worse rate than the EC$2.70 peg",
+        "You'll be charged a foreign-currency surcharge by law",
+        "Small US notes are refused across the island"
+      ],
+      "answer": 1,
+      "explain": "US dollars are widely accepted but change is frequently given at a convenient rounded rate, quietly costing you on each transaction. Carry EC dollars, especially for buses and beach bars.",
+      "difficulty": 3,
+      "category": "publicLife"
+    },
+    {
+      "q": "Antigua's Carnival runs from late July into early August. What is it marking?",
+      "options": [
+        "The abolition of slavery in 1834",
+        "Independence from Britain in 1981",
+        "The founding of St John's",
+        "The end of the sugar harvest"
+      ],
+      "answer": 0,
+      "explain": "Carnival here commemorates emancipation, which is why participation matters more than spectating. Independence is celebrated separately, on 1 November.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Good mawnin",
+      "roman": "Good mawnin",
+      "english": "Good morning",
+      "context": "Before you ask for anything — shop, bus, bank, taxi, office"
+    },
+    {
+      "native": "Tank yuh",
+      "roman": "Tank yuh",
+      "english": "Thank you",
+      "context": "Say it to the driver as you step off the minibus"
+    },
+    {
+      "native": "Excuse me, please",
+      "roman": "Excuse me, please",
+      "english": "Excuse me, please",
+      "context": "Opens a request; 'please' does more work here than at home"
+    },
+    {
+      "native": "Sorry, me apologise",
+      "roman": "Sorry, me apologise",
+      "english": "Sorry, I apologise",
+      "context": "For bumping someone or cutting into a conversation"
+    },
+    {
+      "native": "Walk good",
+      "roman": "Walk good",
+      "english": "Take care / safe travels",
+      "context": "A warm local goodbye, said as someone heads off"
+    },
+    {
+      "native": "Wha' happenin'?",
+      "roman": "Wha' happenin'?",
+      "english": "What's happening? / How's it going?",
+      "context": "Casual greeting between people who already know each other"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Say good morning before you say anything else — every single time",
+    "Leave camouflage at home; customs will take it off you at the airport",
+    "Buy the temporary driving permit before you get behind the wheel",
+    "Cover up before you leave the sand — swimwear isn't town wear here",
+    "Carry EC dollars; paying in US means change at a rounder, worse rate",
+    "It's an-TEE-ga, and Barbuda is a separate island with its own identity"
+  ],
+  "taboos": [
+    {
+      "title": "Calling a grown man 'boy'",
+      "why": "It carries the full weight of slavery-era address, and no amount of breeziness softens it. The conversation will end there, politely or otherwise."
+    },
+    {
+      "title": "Treating Barbuda as Antigua's back garden",
+      "why": "Barbudans have their own history, communally held land and a live grievance over post-Irma development. Lumping the two islands together touches all of it."
+    },
+    {
+      "title": "Loud complaints about 'island time'",
+      "why": "Announcing that things would run better at home reads as colonial nostalgia in a country that became independent in 1981. Service gets slower, not faster."
+    },
+    {
+      "title": "Assuming Nelson is the local hero",
+      "why": "Nelson's Dockyard is a UNESCO site and a genuine point of pride, but Nelson himself enforced trade laws and defended slavery. Antiguans' feelings about the man are complicated."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Sucking your teeth — the 'steups'",
+      "meaning": "A sharp sucking sound signalling contempt or dismissal; aimed at a person it's a real insult",
+      "warning": true
+    },
+    {
+      "gesture": "A quick upward lift of the chin",
+      "meaning": "Hello, or 'I see you' — the standard nod between people passing on the street",
+      "warning": false
+    },
+    {
+      "gesture": "Snapping fingers or clicking to get a server's attention",
+      "meaning": "Reads as summoning a servant; catch an eye and say excuse me instead",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Antigua claims 365 beaches, one for every day of the year, and by law every single one is public up to the high-water mark.",
+    "Nelson's Dockyard in English Harbour is the only continuously working Georgian naval dockyard left anywhere in the world.",
+    "The Antigua Black pineapple, grown around Cades Bay, is widely reckoned to be the sweetest pineapple on earth.",
+    "A country of well under 100,000 people produced Viv Richards, Andy Roberts, Curtly Ambrose and Richie Richardson — four of West Indies cricket's giants."
+  ],
+  "tipping": {
+    "summary": "Most bills already carry a 10% service charge — read it before you tip a second time",
+    "restaurant": "10-15% only if no service charge is listed",
+    "taxi": "Round up or 10%; agree the fare before you set off",
+    "hotel": "US$1-2 a bag; a few dollars a night for housekeeping",
+    "cafeBar": "A dollar a round at the bar is plenty"
+  },
+  "bestPhrase": "Good mawnin (Good morning) — the greeting that has to come before anything you want to ask for"
+}

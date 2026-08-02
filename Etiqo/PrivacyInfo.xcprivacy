@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!--
+      Etiqo collects nothing and transmits nothing. There is no network code, no
+      analytics, no third-party SDK and no account. The only stored data is a single
+      JSON file of learning progress in the app's own Application Support directory.
+    -->
+    <key>NSPrivacyTracking</key>
+    <false/>
+
+    <key>NSPrivacyTrackingDomains</key>
+    <array/>
+
+    <key>NSPrivacyCollectedDataTypes</key>
+    <array/>
+
+    <!--
+      Required-reason APIs. The app writes and reads one file via FileManager but does
+      not read or write file timestamps, does not use UserDefaults, and does not query
+      disk space or system boot time, so no declarations are required here.
+    -->
+    <key>NSPrivacyAccessedAPITypes</key>
+    <array/>
+</dict>
+</plist>

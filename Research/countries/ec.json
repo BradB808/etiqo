@@ -1,0 +1,464 @@
+{
+  "id": "ec",
+  "tagline": "Greet the room, mind the altitude, never rush a no",
+  "overview": "Ecuador packs Andes, Amazon, Pacific coast and the Galápagos into a country the size of Nevada, and the cultural distance between them is just as wide: Quito is formal, buttoned-up and 2,850 metres above the sea, while Guayaquil is loud, fast and gloriously informal. What holds across all of it is courtesy — you greet before you ask, you use 'usted' until told otherwise, and you soften everything. Indigenous Kichwa culture is not a museum exhibit here but a living political and social force, so treat it with the same everyday respect you would want yourself.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 2,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "Buenos días",
+    "roman": "Buenos días",
+    "english": "Good morning",
+    "note": "Men shake hands; women greet women and men with a single kiss on the right cheek, cheek touching rather than lips landing."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Ecuadorians greet on entering almost any enclosed space — shop, lift, waiting room, bus — and skipping it is the fastest way to be read as rude. The Sierra does this formally, the coast does it with a hug.",
+      "rules": [
+        {
+          "title": "Greet the room, not just your person",
+          "body": "Walking into a shop, a doctor's waiting room or a lift without saying 'buenos días' or just 'buenas' marks you instantly. Say it out loud to nobody in particular; people will answer. On the way out, 'hasta luego' or 'que le vaya bien' closes the loop.",
+          "severity": "important",
+          "do": "Say 'buenas' as you cross any threshold, and 'hasta luego' on the way out",
+          "dont": "Don't walk into a shop and go straight to 'do you have...'"
+        },
+        {
+          "title": "One kiss, right cheek, women only",
+          "body": "Women greet other women and men with a single kiss on the right cheek — cheeks touch, the kiss goes to the air. Two men shake hands, adding a shoulder pat or an abrazo once they are friends. On the coast this all happens faster and warmer than in Quito, where a first meeting may stay at a handshake.",
+          "severity": "important",
+          "do": "Offer your right cheek and let the other person set the level of warmth",
+          "dont": "Don't kiss both cheeks European-style or plant an actual kiss"
+        },
+        {
+          "title": "Usted, licenciado, don and doña",
+          "body": "'Usted' is the default with anyone you have just met, anyone older and anyone serving you; 'tú' comes later, if at all. Professional titles are used constantly and sincerely — ingeniero, licenciado, doctor, arquitecto — and 'don' or 'doña' plus a first name is the warm-respectful register for older neighbours and shopkeepers.",
+          "severity": "important",
+          "do": "Stay on 'usted' and use someone's professional title if you know it",
+          "dont": "Don't switch to 'tú' with an older person until they do it first"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Lunch is the day's real meal and it is astonishingly cheap: an 'almuerzo' set menu of soup, a main and juice runs a few dollars everywhere. Dinner is lighter and earlier than in Spain or Argentina.",
+      "rules": [
+        {
+          "title": "Almuerzo is the main event",
+          "body": "Between roughly 12.30 and 2.00 the country eats a fixed-price almuerzo: soup first — locro de papa, caldo de gallina — then a 'segundo' of rice, meat and beans, plus a fresh juice. Offices empty for it. Dinner, the merienda, is smaller and often finished by eight.",
+          "severity": "good-to-know",
+          "do": "Take your big meal at lunch and order the almuerzo rather than à la carte",
+          "dont": "Don't book meetings between 1 and 2.30, or expect a big late dinner"
+        },
+        {
+          "title": "Say buen provecho, mean it",
+          "body": "You say 'buen provecho' to anyone eating as you arrive at, pass, or leave a table, strangers in a market food hall included. Eating in front of others without offering them some is considered mean-spirited; the polite formula is to gesture at your plate and say '¿gustan?'. Hands stay above the table, wrists resting on the edge.",
+          "severity": "important",
+          "do": "Say 'buen provecho' at every table you pass and offer a share of your plate",
+          "dont": "Don't eat a snack in a shared taxi or office without offering it round"
+        },
+        {
+          "title": "Cuy, ceviche and the ají jar",
+          "body": "Roast cuy (guinea pig) is a Sierra celebration dish, not a novelty — declining is fine, pulling a face about it is not. Ecuadorian ceviche is soupy rather than dry, usually shrimp, and arrives with popcorn and chifles to tip straight in. Almost every table has ají, a fresh chilli and tree-tomato salsa; use it, but taste before you drown things.",
+          "severity": "good-to-know",
+          "do": "Try the ceviche with the popcorn tipped into the bowl — that's the point",
+          "dont": "Don't perform disgust at cuy in front of the family who cooked it"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "An invitation to a home is a real step up in a friendship, not a casual thing. Family is the organising unit of Ecuadorian life, and Sunday belongs to it.",
+      "rules": [
+        {
+          "title": "Bring wine, cake or roses",
+          "body": "A bottle of wine, a cake from a good pastelería, or flowers for the host all work; roses are a national export and cost very little here. If the family has children, something small for them is a stronger move than anything for the adults. Gifts are usually set aside and opened later, not unwrapped in front of you.",
+          "severity": "important",
+          "do": "Turn up with cake, wine or roses, plus something small for the kids",
+          "dont": "Don't press your host to open the gift while you watch"
+        },
+        {
+          "title": "Sunday belongs to the family",
+          "body": "Sunday means lunch at the grandparents', extended and unhurried, often somewhere out of town. Being invited means you are being folded in — you go, you stay for hours, you don't check your watch. Proposing business or a tourist itinerary for a Sunday quietly misreads the whole day.",
+          "severity": "good-to-know",
+          "do": "Accept a Sunday family lunch and clear the whole afternoon for it",
+          "dont": "Don't try to slip away after the main course to reach your next thing"
+        },
+        {
+          "title": "Refuse twice, then accept",
+          "body": "Offers of food, drink and lifts are made repeatedly and meant sincerely; a single 'no gracias' is heard as politeness rather than refusal. If you genuinely don't want something, decline warmly two or three times with a reason. If you do want it, accepting on the second offer is the natural rhythm.",
+          "severity": "good-to-know",
+          "do": "Accept the second offer, or decline warmly more than once if you mean it",
+          "dont": "Don't assume one refusal ends it — the plate will come back"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Ecuadorian Spanish, especially in the Sierra, is soft, diminutive-heavy and carefully indirect. The coast is far blunter and faster, and swallows its s's.",
+      "rules": [
+        {
+          "title": "Everything gets an -ito",
+          "body": "Diminutives are not baby talk here, they are politeness: 'un ratito', 'ahorita', 'un cafecito', 'por favorcito'. The suffix turns a demand into a friendly request. Note that 'ahorita' can mean right now, in twenty minutes, or never, and only tone and context tell you which one you just got.",
+          "severity": "good-to-know",
+          "do": "Soften requests with -ito endings; 'hágame un favorcito' works wonders",
+          "dont": "Don't take 'ahorita' as a promise that anything is happening immediately"
+        },
+        {
+          "title": "The no that never says no",
+          "body": "A flat refusal feels aggressive, so you get 'vamos a ver', 'quizás', 'está complicado' or an enthusiastic yes that never materialises. Read the hesitation, not the words. If you need a real answer, hand over an easy exit: 'if it doesn't work, no problem at all — just tell me'.",
+          "severity": "important",
+          "do": "Give people a graceful way to say no, then believe the hesitation",
+          "dont": "Don't push for a yes in front of other people — you'll get a hollow one"
+        },
+        {
+          "title": "Serrano reserve, costeño volume",
+          "body": "Quiteños are formal, quiet and slow to first-name terms; Guayaquileños are loud, tactile and joking within minutes. Neither is more Ecuadorian than the other, and the two cities tease each other about it endlessly. Enjoy the jokes, and don't add your own verdict on which is the better place.",
+          "severity": "good-to-know",
+          "do": "Dial formality up in Quito and warmth up on the coast",
+          "dont": "Don't take sides in the Quito-versus-Guayaquil rivalry as an outsider"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Quito sits on the equator at 2,850 metres, which means fierce sun and cold nights inside the same day. Ecuadorians dress neatly whatever the weather, and visitors in head-to-toe technical gear stand out.",
+      "rules": [
+        {
+          "title": "Layers, not shorts, in the Sierra",
+          "body": "Quito swings from strong midday sun to genuinely cold after dark, and locals wear long trousers and a jacket year-round. Shorts in the highlands mark you as a tourist and leave you freezing by six. On the coast and in the Amazon, shorts and light clothes are completely normal.",
+          "severity": "good-to-know",
+          "do": "Pack long trousers plus a warm layer for Quito and the highlands",
+          "dont": "Don't wear shorts and flip-flops around Quito or Cuenca"
+        },
+        {
+          "title": "Neat beats casual in the city",
+          "body": "Ecuadorians present themselves carefully — clean shoes, ironed clothes, tidy hair — and it changes how you are treated in offices, restaurants and by police. Beachwear stays at the beach, and going shirtless in a coastal town centre draws disapproval even in Montañita.",
+          "severity": "important",
+          "do": "Keep clothes clean and pressed, and smarten up for offices and restaurants",
+          "dont": "Don't walk through a town in swimwear or without a shirt"
+        },
+        {
+          "title": "Equator sun is not normal sun",
+          "body": "You are on the equator at altitude, where UV routinely hits extreme even through cloud, and the cool air lies to you about it. Hats and high-factor sunscreen are practical rather than fussy, and a wide-brimmed hat is ordinary local dress. In churches, cover your shoulders and take your hat off at the door.",
+          "severity": "good-to-know",
+          "do": "Wear a hat and strong sunscreen daily, and cover shoulders in churches",
+          "dont": "Don't judge the sun by the temperature — the cold Andean air fools you"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Business is relationship-first, hierarchical and conducted almost entirely in Spanish. Nothing important gets agreed by a stranger over email.",
+      "rules": [
+        {
+          "title": "Small talk before substance",
+          "body": "The first twenty minutes are family, football, your trip and how you're coping with the altitude. Cutting straight to the agenda reads as cold and, worse, as not trusting the person opposite. Business cards are exchanged at the start, with your professional title printed on them, because titles carry weight here.",
+          "severity": "important",
+          "do": "Spend real time on personal conversation before opening your folder",
+          "dont": "Don't open with 'so, shall we get straight into it?'"
+        },
+        {
+          "title": "You be on time; they may not",
+          "body": "'La hora ecuatoriana' is a national in-joke — social events start 30 to 60 minutes after the stated time, and a 7pm dinner invitation means eight. Business meetings run tighter, but delays are normal and no apology is expected. Arrive punctually yourself: as the visitor, lateness is the one thing that gets noticed.",
+          "severity": "good-to-know",
+          "do": "Arrive on time for business and 30-45 minutes late to a house party",
+          "dont": "Don't turn up at a social event at the stated hour — nothing is ready"
+        },
+        {
+          "title": "Decisions live at the top",
+          "body": "Organisations are hierarchical and the person across the table often cannot sign anything. Be patient, keep your senior contact warm, and resist routing around them to someone junior and faster. WhatsApp is the real business channel — expect voice notes, and expect them answered faster than email.",
+          "severity": "important",
+          "do": "Identify the decision-maker early and keep everything moving on WhatsApp",
+          "dont": "Don't chase a decision by going over someone's head to their boss"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Ecuador runs on US dollars, small change and cash. It also runs on a security situation that has tightened sharply since 2024, and street awareness matters more here than in most of the region.",
+      "rules": [
+        {
+          "title": "Dollars, and nobody has change",
+          "body": "Ecuador dollarised in 2000 and uses US notes plus its own centavo coins, alongside a vast population of US dollar coins nobody back home wanted. Anything above a $20 note is unwelcome in a taxi, market or corner shop, and $50s and $100s are often refused outright over counterfeit fears. Break big notes in supermarkets and hoard your coins.",
+          "severity": "important",
+          "do": "Carry $1, $5 and $10 notes plus coins; break big bills in supermarkets",
+          "dont": "Don't try to pay a $2 taxi fare or a market stall with a $50 note"
+        },
+        {
+          "title": "No dar papaya",
+          "body": "The local shorthand for not making yourself an easy target. Use registered taxis or an app rather than hailing on the street, keep your phone out of sight as you walk, and avoid Guayaquil, Durán and Esmeraldas at night. The realistic risks are express robbery and phone snatching from passing motorbikes, not confrontation.",
+          "severity": "essential",
+          "do": "Book taxis through an app, keep your phone pocketed, carry a decoy wallet",
+          "dont": "Don't walk city streets at night with a visible phone or camera"
+        },
+        {
+          "title": "Ask before photographing people",
+          "body": "In Otavalo, Saquisilí and Amazonian communities, being photographed without consent is a live grievance rather than an old superstition — indigenous Ecuadorians get photographed constantly and asked almost never. Ask, take no for an answer, and buying from the stallholder first changes the whole exchange. Never photograph children without a parent's yes.",
+          "severity": "important",
+          "do": "Ask permission, buy something first, and accept a refusal without arguing",
+          "dont": "Don't shoot indigenous market traders or their children from the hip"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Ecuador is deeply Catholic with a fast-growing evangelical minority, and its indigenous movements are among the most politically powerful in Latin America. Both shape what is and isn't safe to say lightly.",
+      "rules": [
+        {
+          "title": "Holy Week is the year's big moment",
+          "body": "Quito's Good Friday procession fills the old town with barefoot penitents in purple robes and tall conical hoods, the cucuruchos, and it is devotional rather than theatrical. Fanesca, a rich twelve-grain soup, is cooked only in this week, and being handed a bowl is a real welcome. Watch from the side and dress as you would for church.",
+          "severity": "important",
+          "do": "Watch the Good Friday procession from the kerb and accept the fanesca",
+          "dont": "Don't step into the procession or pose for photos with the penitents"
+        },
+        {
+          "title": "A paro can close the country",
+          "body": "Indigenous federations led by CONAIE have twice brought Ecuador to a halt with national strikes — paros — over fuel prices, blockading highways for days at a time. If one starts, roads shut without warning and flights strand; the safe move is to sit still and stay off the Panamericana. This is ordinary democratic protest, and you are a bystander to it.",
+          "severity": "essential",
+          "do": "Watch local news, keep a buffer day, and stay put if a paro is called",
+          "dont": "Don't try to drive through a blockade or film protesters up close"
+        },
+        {
+          "title": "LGBTQ+: legal, unevenly welcoming",
+          "body": "Ecuador legalised same-sex marriage in 2019 and its constitution bans discrimination on grounds of sexual orientation and gender identity, which puts it ahead of most of the region. Quito, Guayaquil and Cuenca have visible scenes; smaller Sierra and coastal towns are conservative and religious, and public affection there draws stares and occasional hostility. Read the room rather than the statute.",
+          "severity": "important",
+          "do": "Expect legal equality, and gauge each town's mood before public affection",
+          "dont": "Don't assume small-town Ecuador feels the way the constitution reads"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You step into a small shop in Quito to buy water. What comes first?",
+      "options": [
+        "Point at the fridge and say 'this one, please'",
+        "Say 'buenos días' or 'buenas' to the room, then ask",
+        "Wait quietly at the counter until you're noticed",
+        "Say 'hola' only if the shopkeeper looks up"
+      ],
+      "answer": 1,
+      "explain": "Greeting on entry is close to compulsory in Ecuador. Skipping it and going straight to your request reads as brusque, especially in the Sierra.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You wake up in Quito to news that CONAIE has called a national paro. What's the smart move?",
+      "options": [
+        "Get to the bus terminal early and beat the blockades",
+        "Drive for the coast before the highways close",
+        "Join the march to see the country's politics up close",
+        "Stay put, follow local news, and rebook your onward travel"
+      ],
+      "answer": 3,
+      "explain": "Paros close highways for days at a time with little warning. Sitting tight is safe and normal; trying to run a blockade or filming protesters is not.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "It's 1pm in Quito and you want to schedule a call with a local partner. Good idea?",
+      "options": [
+        "Yes — lunchtime is the quietest, easiest window",
+        "No — the country stops for almuerzo until about 2.30",
+        "Yes, but keep it under fifteen minutes",
+        "Only if you send a calendar invite the day before"
+      ],
+      "answer": 1,
+      "explain": "Almuerzo, the fixed-price lunch of soup and a segundo, is the day's main meal, and offices genuinely empty for it between about 12.30 and 2.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You're eating empanadas on a bench when an Ecuadorian neighbour sits down beside you. What's polite?",
+      "options": [
+        "Turn slightly away so you're not eating in their face",
+        "Say 'buen provecho' and carry on eating",
+        "Gesture at your food and say '¿gustan?', offering to share",
+        "Finish quickly and put the bag away"
+      ],
+      "answer": 2,
+      "explain": "Offering a share is the expected courtesy. The offer is usually declined, but eating in front of people without making it reads as mean-spirited.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "Your Ecuadorian host says the party starts at 7pm. When do you arrive?",
+      "options": [
+        "6.55pm, to be safely punctual",
+        "Around 7.15pm, a token few minutes late",
+        "Between 7.30 and 8, once things are actually running",
+        "Whenever, but text at 7 to explain"
+      ],
+      "answer": 2,
+      "explain": "'La hora ecuatoriana' is real for social events — 30 to 60 minutes after the stated time. Business meetings are the exception; be on time for those.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You ask a supplier whether a delivery date works and get 'vamos a ver, está complicado'. What happened?",
+      "options": [
+        "You've been told no, politely",
+        "They want you to negotiate on price",
+        "They need the request in writing",
+        "It's a yes with minor scheduling issues"
+      ],
+      "answer": 0,
+      "explain": "Flat refusals feel rude, so no arrives wrapped in hedges. Offer a graceful exit — 'just tell me if it doesn't work' — and you'll get the truth faster.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You're invited to Sunday lunch with a colleague's extended family. What's expected of you?",
+      "options": [
+        "Eat, thank them, and leave within the hour",
+        "Bring the whole meal, since you're the guest",
+        "Turn up with a gift and stay the whole afternoon",
+        "Offer money towards the cost of the food"
+      ],
+      "answer": 2,
+      "explain": "Sunday family lunch is the week's centrepiece, and an invitation means you're being included. Bring cake, wine or roses, and don't watch the clock.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "A Quito taxi quotes $3.50 and all you have is a $50 note. What happens?",
+      "options": [
+        "He takes it and gives change in dollar coins",
+        "He drives you to a shop to break it",
+        "He refuses the fare — nobody carries that much change",
+        "He rounds the fare up to $10 and keeps it"
+      ],
+      "answer": 2,
+      "explain": "Ecuador is a small-notes economy and $50s and $100s are widely refused. Break big notes in supermarkets and keep $1s and coins on you.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "At Otavalo market you'd like a photo of a weaver in traditional dress. Best approach?",
+      "options": [
+        "Shoot from the hip so she isn't self-conscious",
+        "Buy something from her, then ask if you may take a photo",
+        "Take the photo and offer her a dollar afterwards",
+        "Photograph only her hands, without asking"
+      ],
+      "answer": 1,
+      "explain": "Being photographed unasked is a genuine, constant grievance for indigenous Ecuadorians. Buying first makes you a customer rather than a spectator.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "It's a bright 20 degrees in Quito and you're heading out for the day. What goes in the bag?",
+      "options": [
+        "Shorts and a t-shirt — you're on the equator",
+        "Sunscreen only; the altitude keeps things cool",
+        "A raincoat, because it always rains in the afternoon",
+        "Long trousers, a warm layer, a hat and strong sunscreen"
+      ],
+      "answer": 3,
+      "explain": "Equatorial sun at 2,850 metres burns hard even in cool air, and Quito turns genuinely cold after dark. Locals layer and cover up all year round.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Buenos días",
+      "roman": "Buenos días",
+      "english": "Good morning / hello",
+      "context": "Say it out loud entering any shop, lift or waiting room"
+    },
+    {
+      "native": "Muchas gracias",
+      "roman": "Muchas gracias",
+      "english": "Thank you very much",
+      "context": "Add 'muy amable' — very kind of you — to warm it up"
+    },
+    {
+      "native": "Por favor",
+      "roman": "Por favor",
+      "english": "Please",
+      "context": "Attach it to every request; 'porfa' among friends"
+    },
+    {
+      "native": "Disculpe",
+      "roman": "Disculpe",
+      "english": "Excuse me / sorry",
+      "context": "To get attention, squeeze past, or apologise for a small mistake"
+    },
+    {
+      "native": "Que le vaya bien",
+      "roman": "Que le vaya bien",
+      "english": "Goodbye, go well",
+      "context": "The warm farewell as you leave a shop, taxi or house"
+    },
+    {
+      "native": "Buen provecho",
+      "roman": "Buen provecho",
+      "english": "Enjoy your meal",
+      "context": "Said to anyone eating as you pass, strangers included"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Greet out loud on entering any shop, lift or waiting room",
+    "Stay on 'usted' until an Ecuadorian switches to 'tú' first",
+    "Carry small notes and coins — $50s get refused everywhere",
+    "Eat your main meal at lunch; offices empty from 12.30 to 2",
+    "Ask before photographing people, especially at indigenous markets",
+    "Layers and sunscreen in the Sierra: fierce sun, cold nights"
+  ],
+  "taboos": [
+    {
+      "title": "Photographing indigenous people unasked",
+      "why": "Otavaleño and Amazonian communities are photographed constantly and almost never asked. Doing it anyway can turn a market stall into a confrontation, and fairly so."
+    },
+    {
+      "title": "Treating Galápagos wildlife as a photo prop",
+      "why": "The two-metre distance rule, the marked trails and the no-touching rule are law. Breaking them risks fines, removal from the tour and your guide losing their licence."
+    },
+    {
+      "title": "Loud opinions on Correa or Noboa",
+      "why": "Ecuadorian politics is bitterly polarised and often splits families down the middle. Ask questions if you're curious, but a foreigner's verdict lands badly on every side."
+    },
+    {
+      "title": "Carrying anything for a stranger",
+      "why": "Ecuador is a major cocaine transit route and Quito and Guayaquil airports police it hard. Sentences are long, and 'someone asked me to' is not a defence."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Pointing with pursed lips or a chin lift",
+      "meaning": "The normal way to indicate a direction or a person. Not lazy or rude — often more polite than pointing a finger.",
+      "warning": false
+    },
+    {
+      "gesture": "Tapping your elbow with your palm",
+      "meaning": "Calling someone 'codo' — stingy. Funny between friends, a real insult aimed at a stranger or a host.",
+      "warning": true
+    },
+    {
+      "gesture": "Showing height with a flat, palm-down hand",
+      "meaning": "That measurement is for animals. For a person, hold the hand vertically, thumb up, or you're comparing someone to livestock.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Ecuador abandoned its own currency in 2000 and adopted the US dollar — which is why it is now awash with the Sacagawea dollar coins Americans refused to use.",
+    "Chimborazo's summit is the point on Earth's surface farthest from the planet's centre: thanks to the equatorial bulge it out-reaches Everest by around two kilometres.",
+    "The famous Mitad del Mundo monument sits a couple of hundred metres off the actual equator, which GPS quietly relocated up the road.",
+    "On 31 December Ecuadorians burn 'año viejo' effigies of the outgoing year at midnight, while men dressed as widows block the roads demanding coins for the funeral."
+  ],
+  "tipping": {
+    "summary": "Restaurants add 10% service to the bill; beyond that tipping is light and taxis get nothing",
+    "restaurant": "10% service is usually printed; add a bit if superb",
+    "taxi": "No tip — insist on the meter or agree the fare first",
+    "hotel": "$1-2 per bag; $2-3 a night for housekeeping",
+    "cafeBar": "Round up or leave the coins"
+  },
+  "bestPhrase": "Que le vaya bien (Go well — the farewell Ecuadorians give you leaving a shop, a taxi or a house)"
+}

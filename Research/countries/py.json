@@ -1,0 +1,464 @@
+{
+  "id": "py",
+  "tagline": "Pass the guampa, learn a little Guaraní, slow right down",
+  "overview": "Paraguay is South America's quiet interior — bilingual in a way no other country on the continent is, unhurried by conviction rather than by accident, and far warmer once you're inside a family than the reserved first impression suggests. Almost everything social orbits the tereré circle: iced yerba mate passed hand to hand for hours, which is simultaneously a drink, a conversation and a test of whether you know how to sit still. Speak three words of Guaraní, accept the guampa when it comes round, and doors open faster than any amount of fluent Spanish will manage.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 2,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 3,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "Mba'éichapa",
+    "roman": "Mba-EY-cha-pa",
+    "english": "How are you? (Guaraní)",
+    "note": "Two cheek kisses, one on each side, between women and between a man and a woman; men shake hands or add a shoulder pat."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Paraguayans greet slowly and individually, and the country runs on two languages at once. The greeting is where you decide whether you're a tourist or a guest.",
+      "rules": [
+        {
+          "title": "Two kisses, and greet every single person",
+          "body": "Walk into a room and you greet each person in it one by one — two cheek kisses for women and between men and women, a handshake or half-hug between men. Then you do the whole circuit again on the way out, which is why leaving takes so long. Skipping people or waving generally at the room reads as cold rather than efficient.",
+          "severity": "important",
+          "do": "Work round the room person by person, arriving and leaving, including the grandmother",
+          "dont": "Wave a collective hello and sit down — you'll have snubbed everyone individually"
+        },
+        {
+          "title": "Try Mba'éichapa before you try Spanish",
+          "body": "Guaraní is co-official and spoken by the great majority of Paraguayans, including in cities and offices, and most conversation is jopara — Spanish and Guaraní braided together mid-sentence. Opening with mba'éichapa and answering iporã when it comes back at you gets a reaction that no amount of polished Spanish will. Nobody expects more than a handful of words from you.",
+          "severity": "good-to-know",
+          "do": "Say 'Mba'éichapa?' as your opener and 'Iporã' when someone asks you back",
+          "dont": "Assume Guaraní is only rural or ceremonial — bankers and senators speak it daily"
+        },
+        {
+          "title": "Vos, not tú — and Don or Doña for elders",
+          "body": "Paraguayan Spanish uses vos rather than tú, with its own verb forms — vos tenés, vos sabés — and you'll be spoken to that way almost immediately. Anyone notably older than you gets Don or Doña with their first name, and in Guaraní you'll hear karai and ña used the same way. Usted is for officials, elders you've just met, and anyone you want to keep at a respectful distance.",
+          "severity": "good-to-know",
+          "do": "Call an older neighbour Don Ramón or Doña Marta rather than using their name bare",
+          "dont": "Correct someone's vos into tú — it isn't a mistake, it's the local standard"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "The Paraguayan day is organised around heat: a big midday meal, a long flat afternoon, and iced tereré in hand from about ten in the morning onwards. The food is corn, cassava, cheese and beef, and there is always more of it than you expected.",
+      "rules": [
+        {
+          "title": "The tereré circle has rules",
+          "body": "One person — the cebador — pours the iced water, and the guampa goes round in a fixed order. When it reaches you, drink the whole thing down to the noisy end and hand it straight back; don't stir or reposition the metal bombilla, which is a genuine irritation. Saying gracias means 'I've had enough and I'm out', so only say it when you actually want to stop.",
+          "severity": "important",
+          "do": "Finish the guampa in one go and return it to the server without a word",
+          "dont": "Say gracias mid-round or fiddle with the bombilla — both end your turn badly"
+        },
+        {
+          "title": "Lunch is the meal; the siesta is real",
+          "body": "Almuerzo lands between noon and two and is the serious meal of the day — meat, mandioca, rice, and something made of corn and cheese. Between roughly noon and three, shops shutter, offices empty and Asunción goes quiet, so plan errands around it rather than through it. Dinner is late and light, often after eight, and on Sundays the asado starts in the early afternoon and simply continues.",
+          "severity": "good-to-know",
+          "do": "Eat your main meal at midday and treat the early afternoon as dead time",
+          "dont": "Turn up hungry at a restaurant at 7pm expecting a full dining room"
+        },
+        {
+          "title": "Sopa paraguaya is not soup",
+          "body": "Sopa paraguaya is a dense, savoury cornbread with cheese and onion, cut into squares and eaten with your hands alongside the meat — order it expecting a bowl and you'll get a confused look. The same family includes chipa guasu, mbejú and the ring-shaped chipa that vendors sell through bus windows. Boiled mandioca sits on the table like bread does elsewhere, and you take it with your fingers.",
+          "severity": "good-to-know",
+          "do": "Pick up the sopa paraguaya and the mandioca with your hands, like everyone else",
+          "dont": "Ask for a spoon for sopa paraguaya, or leave the mandioca untouched"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Paraguayan hospitality is generous and slow, and it centres on the fire. Being invited to a family asado is the real welcome, and it is an afternoon, not an hour.",
+      "rules": [
+        {
+          "title": "Come late, bring ice",
+          "body": "For a house asado or a birthday, arriving at the stated hour means you'll find your host still lighting the coals — an hour later is normal and expected. Bring something practical for the day rather than something decorative: a big bag of ice, cold beer, soft drinks, or a cut of meat for the grill. Flowers and elaborate gifts are for formal occasions, not for a Sunday around the fire.",
+          "severity": "good-to-know",
+          "do": "Arrive about an hour after the stated time with ice and beer in hand",
+          "dont": "Turn up dead on time with nothing, then ask when the food will be ready"
+        },
+        {
+          "title": "You will be fed, then fed again",
+          "body": "The host's job is to keep your plate full and yours is to accept graciously; a first refusal is heard as politeness rather than a decision. Take a small second helping even if you're finished, and say it was rich rather than that you're full. If you genuinely can't eat more, refuse warmly and repeatedly with a compliment attached — a flat no lands as a criticism of the cooking.",
+          "severity": "important",
+          "do": "Accept a small second serving and praise the asador's meat specifically",
+          "dont": "Refuse food once, firmly, and expect that to be the end of the matter"
+        },
+        {
+          "title": "The goodbye takes twenty minutes",
+          "body": "Announcing you're leaving is the start of a process, not the end of one: there's a last round of tereré, a fresh conversation at the door, and two kisses for everyone all over again. Leaving abruptly after your last mouthful reads as if you only came for the food. Expect to be sent home with a container of leftovers and to be asked when you're coming back.",
+          "severity": "good-to-know",
+          "do": "Announce your departure at least twenty minutes before you actually need to go",
+          "dont": "Stand up, thank the host and walk out — the sudden exit is the rude part"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Paraguayans are softer-spoken and less demonstrative than their Argentine or Brazilian neighbours, and they avoid open confrontation. Read the pauses, and don't mistake calm for indifference.",
+      "rules": [
+        {
+          "title": "Nobody says no outright",
+          "body": "A direct refusal is considered harsh, so 'no' arrives dressed as 'vamos a ver', 'quizás mañana' or a long silence. Time works the same way — mañana and ahorita are elastic, and a firm commitment usually needs a follow-up call rather than a first agreement. Read enthusiasm rather than words: real yes comes with detail, and a vague yes is a polite no.",
+          "severity": "important",
+          "do": "Confirm plans the same day, and treat a vague yes as unfinished business",
+          "dont": "Push for a hard yes or no in front of others — it embarrasses everyone present"
+        },
+        {
+          "title": "Guaraní is the language of feeling",
+          "body": "Paraguayans often switch to Guaraní for the things that carry emotion: jokes, teasing, affection, insults and anything said to a child or a grandmother. If a conversation you're following slides into Guaraní, that usually means it just got warmer or funnier, not that you're being excluded. Asking what a phrase means is welcomed — people enjoy teaching it.",
+          "severity": "good-to-know",
+          "do": "Ask 'Mba'e he'ise?' — what does that mean — when a Guaraní phrase lands",
+          "dont": "Assume the switch to Guaraní is people talking about you behind your back"
+        },
+        {
+          "title": "Quiet beats loud here",
+          "body": "Paraguayans generally speak at a lower volume and with less gesticulation than elsewhere in the Southern Cone, and public displays of anger cost you standing rather than winning the argument. Complaints work far better delivered calmly, with a smile and a first name. Personal questions about your family, your religion and your salary, on the other hand, arrive early and aren't considered intrusive.",
+          "severity": "important",
+          "do": "Lower your voice and use the person's name when something has gone wrong",
+          "dont": "Raise your voice at staff or officials — you'll be handled slowly and politely"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "It is hot for most of the year — 40°C summers are ordinary — but Paraguayans still dress carefully. Neat and light is the target; scruffy and light is not.",
+      "rules": [
+        {
+          "title": "Dress light, but dress neat",
+          "body": "Asunción's answer to the heat is clean, pressed, lightweight clothing rather than beachwear, and people notice grooming, shoes and ironing more than labels. Shorts on adult men are normal in the neighbourhood and at the river, less so in a bank, a restaurant or a government office. Vests and flip-flops in the city centre mark you out immediately as a visitor.",
+          "severity": "good-to-know",
+          "do": "Wear light trousers or a proper dress and closed shoes for anything official",
+          "dont": "Wear a vest, swimming shorts or flip-flops into a restaurant or public office"
+        },
+        {
+          "title": "The ao po'i shirt is formalwear",
+          "body": "Ao po'i is the fine embroidered white cotton shirt that Paraguayan men wear to weddings, offices and official events in place of a jacket, and it is genuinely formal rather than a souvenir. Buying and wearing one is taken as a compliment, not as fancy dress, and it will keep you far cooler than a suit. Ñandutí lace, the spiderweb needlework from Itauguá, is the equivalent gift-quality craft.",
+          "severity": "good-to-know",
+          "do": "Buy an ao po'i shirt and wear it to a wedding or a formal dinner",
+          "dont": "Sweat through a wool suit at a summer event when the local answer is right there"
+        },
+        {
+          "title": "Cover up for church",
+          "body": "Paraguay is strongly Catholic and churches expect covered shoulders and knees, hats off, and no phones out during Mass. The same applies at the basilica in Caacupé, which is a working pilgrimage site rather than a monument. Rural towns are noticeably more conservative than Asunción about clothing generally, so keep a light shirt in your bag.",
+          "severity": "important",
+          "do": "Cover shoulders and knees and take your hat off before entering any church",
+          "dont": "Walk into the Caacupé basilica in beachwear during a pilgrimage — it's a sacred site"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Paraguayan business is personal, hierarchical and early-rising. Who introduced you matters more than what your deck says.",
+      "rules": [
+        {
+          "title": "The day starts at seven and stops at noon",
+          "body": "Offices open early — seven or eight — to get work done before the heat, and many public offices close to the public around midday or shortly after. Book meetings in the morning, and don't expect much traction between noon and three. Foreigners are expected to be punctual even where local timekeeping is looser, so arrive on time and bring patience.",
+          "severity": "important",
+          "do": "Schedule anything important for 8-11am and confirm by WhatsApp the day before",
+          "dont": "Propose a 3pm meeting in January and wonder why the office feels deserted"
+        },
+        {
+          "title": "Tereré is a business meeting",
+          "body": "The guampa comes out in offices as readily as in parks, and the tereré break is where relationships — and often the actual decision — get made. Accept it when it's offered, take your turn, and use the time for family and football rather than for pushing the deal. Business here moves on trust built over several meetings, and pressing for a signature on the first visit stalls things.",
+          "severity": "important",
+          "do": "Take the guampa when it's offered and talk about anything but the contract",
+          "dont": "Decline the tereré and steer straight back to the agenda — it reads as cold"
+        },
+        {
+          "title": "Titles, contacts and WhatsApp",
+          "body": "Professional titles are used properly in address and in email — Ingeniero, Doctor, Licenciada, Arquitecto — and rank is respected, so route decisions through the senior person rather than around them. A personal introduction from someone already trusted opens doors that cold emails will not. Once you're in, almost all follow-up happens on WhatsApp, including with lawyers and ministries.",
+          "severity": "good-to-know",
+          "do": "Use Ing., Lic. or Dr. with the surname, and swap WhatsApp numbers at the first meeting",
+          "dont": "Rely on email alone — inboxes go unread for days while WhatsApp gets answered"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Asunción is a low, spread-out city built for cars and motorbikes, and daily life runs on cash, colectivos and improvisation. Everything is friendlier than it first looks.",
+      "rules": [
+        {
+          "title": "Flag the colectivo down yourself",
+          "body": "City buses don't automatically stop at a stop — you put your arm out clearly or the driver keeps going. You pay the driver or a conductor on board, usually in coins and small notes, and vendors climb on at lights to sell chipa, cold water and phone chargers. Routes are learned rather than posted, so ask anyone at the stop; people will happily walk you to the right one.",
+          "severity": "good-to-know",
+          "do": "Stick your arm straight out as the bus approaches, and have small change ready",
+          "dont": "Stand at the stop expecting the driver to notice you and pull in"
+        },
+        {
+          "title": "Carry small notes and count the zeros",
+          "body": "The guaraní runs in thousands, so a coffee might be 15,000 and a meal 60,000 — get used to reading the extra zeros before you hand over a note. Cards work in Asunción's malls and better restaurants, but markets, buses, kioskos and anywhere outside the capital are cash-only, and nobody can break a 100,000 note for a bottle of water. ATMs are common in the city and scarce in the Chaco.",
+          "severity": "important",
+          "do": "Break big notes at supermarkets and keep 5,000 and 10,000 notes for daily use",
+          "dont": "Head into the countryside relying on a card — outside cities it's cash or nothing"
+        },
+        {
+          "title": "Motorbikes own the gaps",
+          "body": "Motorbikes are the default family vehicle and they filter through every space including pavements, so look twice in both directions before stepping off a kerb, even on a one-way street. Pedestrian crossings are advisory rather than binding, and drivers rarely stop for you. Rideshare apps work well in Asunción and are the simplest way to move at night.",
+          "severity": "important",
+          "do": "Check both directions before crossing anywhere, and use a rideshare app after dark",
+          "dont": "Step onto a zebra crossing assuming traffic will stop — it won't"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Paraguay is Catholic, bilingual and quietly proud of having survived things that would have finished most countries. Its history and its language are the two subjects to handle with care and interest.",
+      "rules": [
+        {
+          "title": "Guaraní is a national language",
+          "body": "Guaraní is co-official with Spanish, taught in schools, used in the courts and spoken by most of the country — it is not a dialect, not broken Spanish, and not a rural remnant. Referring to it that way, even casually, touches a genuine national pride. Showing curiosity about it, by contrast, is one of the fastest ways to be liked here.",
+          "severity": "important",
+          "do": "Call it a language, ask people to teach you words, and try them badly in public",
+          "dont": "Describe Guaraní as a dialect or assume it's spoken only by Indigenous communities"
+        },
+        {
+          "title": "The Virgin of Caacupé outranks everything",
+          "body": "Paraguay is overwhelmingly Catholic, and the Virgin of Caacupé is the country's patron; every December, hundreds of thousands walk the road from Asunción to her basilica, some for days. If you're travelling around 8 December, expect closed roads, packed buses and a nation on the move. Religious imagery in buses, shops and taxis is sincere, not decorative.",
+          "severity": "good-to-know",
+          "do": "Plan around 8 December, and treat the pilgrimage road with the same care as a procession",
+          "dont": "Joke about the pilgrims or drive impatiently through walking crowds in December"
+        },
+        {
+          "title": "LGBTQ+ travellers: know the ground",
+          "body": "Consensual same-sex activity between adults is legal in Paraguay, but there is no legal recognition of same-sex marriage or civil unions, the constitution defines marriage as between a man and a woman, and there is no national anti-discrimination law covering sexual orientation. Asunción has a visible scene and an annual march; smaller towns and the interior are markedly more conservative. Same-sex couples generally keep public affection low-key outside the capital.",
+          "severity": "essential",
+          "do": "Expect a relaxed scene in parts of Asunción and much less openness in the interior",
+          "dont": "Assume legal protection exists — there is no anti-discrimination law to fall back on"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You arrive at a Paraguayan family's Sunday asado and there are twelve people in the yard. What do you do?",
+      "options": [
+        "Wave hello to everyone from the gate and find a seat",
+        "Shake the host's hand and let him introduce you around later",
+        "Greet each person individually — two kisses or a handshake",
+        "Wait by the food until someone comes over to you"
+      ],
+      "answer": 2,
+      "explain": "Paraguayan greetings are individual, not collective, and you repeat the whole circuit when you leave. Skipping people reads as a snub rather than as being unobtrusive.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "The tereré guampa reaches you in a circle of friends. You drink it. Now what?",
+      "options": [
+        "Hand it straight back to the person who poured it",
+        "Say gracias and pass it to the person on your left",
+        "Top it up from the thermos and pass it on",
+        "Adjust the bombilla, drink again, then return it"
+      ],
+      "answer": 0,
+      "explain": "Only the cebador pours and passes, and gracias means 'I'm done for good'. Moving the bombilla is the other reliable way to annoy everyone.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "A Paraguayan friend invites you to a birthday asado at 'about one o'clock'. When do you show up?",
+      "options": [
+        "Twelve forty-five, to help with the setup",
+        "One o'clock exactly, as invited",
+        "Around two, with a bag of ice and some beer",
+        "After four, once the food will definitely be served"
+      ],
+      "answer": 2,
+      "explain": "Turning up on the hour means catching your host lighting the coals. Ice and cold drinks are the contribution that actually gets used.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You ask a Paraguayan supplier if he can deliver by Friday. He says 'vamos a ver, quizás'. What has he told you?",
+      "options": [
+        "He needs a written purchase order before committing",
+        "It's probably a no, delivered politely",
+        "Yes, but he wants to be paid in advance",
+        "He's waiting for you to name a price"
+      ],
+      "answer": 1,
+      "explain": "Flat refusals are considered harsh here, so no arrives softened. A genuine yes comes with specifics — a time, a driver, a plan.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You're invited to a wedding in Asunción in January, when it's 38°C. What does a man wear?",
+      "options": [
+        "A dark wool suit and tie, as anywhere else",
+        "Smart shorts and a linen shirt — everyone understands the heat",
+        "An embroidered ao po'i shirt with trousers",
+        "A guayabera imported from Cuba"
+      ],
+      "answer": 2,
+      "explain": "Ao po'i is genuine Paraguayan formalwear, not a costume, and it's the local solution to a summer wedding. Buying one is taken as a compliment.",
+      "difficulty": 3,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You want a meeting with a busy Asunción executive in midsummer. What time do you propose?",
+      "options": [
+        "Nine in the morning",
+        "One in the afternoon",
+        "Half past two",
+        "Five in the evening"
+      ],
+      "answer": 0,
+      "explain": "Offices open early to beat the heat and much of the city slows to a stop between noon and three. Mornings are when decisions actually happen.",
+      "difficulty": 1,
+      "category": "businessWork"
+    },
+    {
+      "q": "You're waiting at a colectivo stop in Asunción and your bus is coming. What do you do?",
+      "options": [
+        "Stand still — the driver stops at every marked stop",
+        "Step into the road so the driver can see you",
+        "Wave your phone screen with the route number",
+        "Put your arm straight out to flag it down"
+      ],
+      "answer": 3,
+      "explain": "Buses stop for people who signal, and sail past people who don't. Have small notes ready too — you pay on board.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "A Paraguayan colleague tells you a joke in Guaraní and you don't follow. What's the best response?",
+      "options": [
+        "Ask everyone to switch back to Spanish for you",
+        "Laugh along and say nothing so you don't interrupt",
+        "Ask what it means — people enjoy teaching it",
+        "Assume it was about you and let it go"
+      ],
+      "answer": 2,
+      "explain": "Guaraní carries the humour and affection in Paraguayan conversation, and curiosity about it is welcomed. Asking the table to stop using it is what lands badly.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "The menu lists sopa paraguaya. What arrives?",
+      "options": [
+        "A chilled summer soup with cassava",
+        "A dense corn-and-cheese bread you eat with your hands",
+        "A beef broth served before the main course",
+        "A sweet milk pudding for dessert"
+      ],
+      "answer": 1,
+      "explain": "Despite the name, it's a solid savoury cornbread — Paraguay's most famous culinary joke on visitors, and a standard side with grilled meat.",
+      "difficulty": 3,
+      "category": "dining"
+    },
+    {
+      "q": "Your bill in a Paraguayan restaurant comes to 85,000 guaraníes and service isn't included. What do you leave?",
+      "options": [
+        "Nothing — tipping isn't done at all in Paraguay",
+        "Twenty percent, as you would in the United States",
+        "Around 10 percent, ideally in cash",
+        "Whatever coins happen to be in your pocket"
+      ],
+      "answer": 2,
+      "explain": "Ten percent is appreciated rather than expected, and cash in hand is more reliable than adding it to a card payment.",
+      "difficulty": 2,
+      "category": "publicLife"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Mba'éichapa",
+      "roman": "Mba-eychapa",
+      "english": "Hi, how are you? (Guaraní)",
+      "context": "Your best opener anywhere — answer 'Iporã' when it comes back at you"
+    },
+    {
+      "native": "Buen día",
+      "roman": "Buen dia",
+      "english": "Good morning",
+      "context": "Walking into a shop, office or lift before midday"
+    },
+    {
+      "native": "Aguyje",
+      "roman": "Aguyje",
+      "english": "Thank you (Guaraní)",
+      "context": "Warmer than gracias, and it always gets a smile back"
+    },
+    {
+      "native": "Por favor",
+      "roman": "Por favor",
+      "english": "Please",
+      "context": "Ordering, asking directions, or getting a bus driver's attention"
+    },
+    {
+      "native": "Disculpe",
+      "roman": "Disculpe",
+      "english": "Excuse me / I'm sorry",
+      "context": "Squeezing past someone, or apologising for a genuine mistake"
+    },
+    {
+      "native": "Jajotopáta",
+      "roman": "Jajotopata",
+      "english": "See you later (Guaraní)",
+      "context": "The friendly goodbye — use it as you finally leave the asado"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Drink the guampa dry and hand it back — gracias means you're finished",
+    "Greet and farewell every single person individually, with two kisses",
+    "Add an hour to any social invitation; arriving on the dot is odd",
+    "Learn Mba'éichapa — it beats fluent Spanish for opening doors",
+    "Carry small notes; nobody can break 100,000 ₲ for a bottle of water",
+    "Plan nothing between noon and three — the siesta genuinely closes things"
+  ],
+  "taboos": [
+    {
+      "title": "Carrying anything across the Friendship Bridge",
+      "why": "Ciudad del Este's border trade attracts serious customs and trafficking enforcement on both sides. Never carry a package, bag or 'favour' for someone you've just met — the person holding it is the person charged."
+    },
+    {
+      "title": "Making light of the Stroessner years",
+      "why": "Alfredo Stroessner ruled for 35 years until 1989, and the disappearances, exile and surveillance of that period are within living memory for people at the table. Curiosity is fine; jokes are not."
+    },
+    {
+      "title": "Drugs, including cannabis",
+      "why": "Paraguay is a major production and transit country, enforcement is real, and there is no tolerated personal-use grey zone. Pre-trial detention can run long before anything reaches a court."
+    },
+    {
+      "title": "Lecturing about land and Indigenous rights",
+      "why": "Land ownership, soy expansion and Indigenous displacement are Paraguay's most contested politics, and people have been killed over them. Ask questions and listen; arriving with conclusions closes the conversation."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Tapping your elbow with the other hand",
+      "meaning": "That person is stingy — codo, tight-fisted. Funny between friends, a real insult about a stranger or a host.",
+      "warning": true
+    },
+    {
+      "gesture": "Pulling down the skin under one eye",
+      "meaning": "Watch out, be sharp, that person isn't straight with you. A friendly warning, usually given behind someone's back.",
+      "warning": false
+    },
+    {
+      "gesture": "Beckoning with the palm facing down",
+      "meaning": "The normal 'come here'. Doing it palm-up with a crooked finger is how you'd call a dog, and it lands that way.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Paraguay's flag is one of the very few in the world with a different emblem on each side — the coat of arms on the front, the treasury seal on the back.",
+    "Sopa paraguaya isn't soup: it's a dense corn and cheese bread you eat with your fingers, and it's the national dish most likely to confuse a first-time visitor.",
+    "Guaraní is the only Indigenous language in the Americas spoken by the great majority of a country's population, Indigenous or not — including in parliament and on the news.",
+    "The Itaipú dam on the Brazilian border generates so much electricity that Paraguay covers nearly all its own demand from it and exports most of its share."
+  ],
+  "tipping": {
+    "summary": "Ten percent is appreciated rather than expected — and cash in hand beats the card machine",
+    "restaurant": "10% if you're happy; some places add propina to the bill",
+    "taxi": "Round up to the nearest thousand guaraníes",
+    "hotel": "5,000-10,000 ₲ a bag, similar per night for housekeeping",
+    "cafeBar": "Leave the coins, or nothing at all — neither is rude"
+  },
+  "bestPhrase": "Mba'éichapa? (How are you? — three Guaraní syllables that will make a Paraguayan's day)"
+}

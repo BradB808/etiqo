@@ -1,0 +1,464 @@
+{
+  "id": "sv",
+  "tagline": "Warm, formal and pupusa-powered — greet before you ask",
+  "overview": "El Salvador is the smallest country in the Americas by land area and one of the most densely packed with people, volcanoes and opinions. Salvadorans are famously courteous — 'usted' does a great deal of work here, even inside families — and the warmth is genuine, but so is the wariness left by a civil war and decades of gang violence that ended abruptly and controversially under the state of exception. Turn up polite, eat pupusas with your hands, and let people raise politics rather than starting it yourself.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 2,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "Buenas",
+    "roman": "Buenas",
+    "english": "Hello (any time of day)",
+    "note": "Men shake hands; women greet with a light kiss on the right cheek or a hand on the arm, and friends go straight to a hug."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Salvadoran courtesy is formal at the edges and very warm in the middle. You greet on arrival, you greet the room, and you use 'usted' far more than you would in Mexico or Spain.",
+      "rules": [
+        {
+          "title": "Buenas gets you in anywhere",
+          "body": "'Buenas' is the all-purpose greeting — morning, afternoon, entering a shop, passing a group on a path. Say it before you ask anything at all, and add 'con permiso' when you squeeze past someone or step into their space. Leaving without a goodbye is the rude part, not arriving without an introduction.",
+          "severity": "important",
+          "do": "Lead with 'buenas' in every shop, bus and office before you ask anything",
+          "dont": "Don't slip out of a room or a shop without saying goodbye to it"
+        },
+        {
+          "title": "Vos among friends, usted with everyone",
+          "body": "Salvadorans use 'vos' rather than 'tú' with friends and peers — 'vos sos', '¿qué hacés?' — and 'tú' sounds foreign or affected. 'Usted' is the safe default for anyone older, senior or serving you, and many Salvadoran families use it with their own children and spouses as a mark of affection as much as respect.",
+          "severity": "important",
+          "do": "Default to 'usted' and switch to 'vos' only when a Salvadoran does first",
+          "dont": "Don't use 'tú' — it reads as Mexican television rather than Salvadoran"
+        },
+        {
+          "title": "Don, doña and niña",
+          "body": "'Don' and 'doña' plus a first name are used constantly for older neighbours and shopkeepers, showing warmth and respect at once. Professional titles — licenciado, ingeniero, doctor — are standard in offices and are not affectation. 'Niña' plus a first name is the common, affectionate way to address an older woman you know.",
+          "severity": "good-to-know",
+          "do": "Use 'don' or 'doña' with a first name for older people you see often",
+          "dont": "Don't use bare first names for older people until they invite it"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "The pupusa is the national dish and a nightly ritual: griddled masa pockets filled with cheese, beans, chicharrón or loroco flowers, eaten with your hands. Lunch is the main meal; dinner is early and lighter.",
+      "rules": [
+        {
+          "title": "Pupusas are hand food, with curtido",
+          "body": "You eat pupusas with your fingers, tearing off pieces, never with a knife and fork. The curtido — pickled cabbage — and the thin tomato salsa on the table go on top, spooned onto each bite as you go. Pupuserías fire up in the late afternoon and evening, and two or three per person is a normal order.",
+          "severity": "important",
+          "do": "Eat pupusas with your hands and load each bite with curtido and salsa",
+          "dont": "Don't cut pupusas up with cutlery or leave the curtido untouched"
+        },
+        {
+          "title": "Lunch is the anchor of the day",
+          "body": "Almuerzo, somewhere between midday and 1.30, is the substantial meal: rice, beans, plantain, a protein and tortillas, and business slows down for it. Breakfast is real food too — casamiento of rice and beans, eggs, cream, fried plantain. Dinner is often simply pupusas.",
+          "severity": "good-to-know",
+          "do": "Eat properly at lunch and treat dinner as the lighter meal",
+          "dont": "Don't expect a big late restaurant scene outside San Salvador"
+        },
+        {
+          "title": "Provecho, and let the host pay",
+          "body": "Say 'buen provecho', or just 'provecho', as you arrive at or leave a table, strangers included. Whoever invited you pays, and pushing to split can embarrass a host who has planned for it — offer once, then let it go and reciprocate next time. Horchata here is made from ground morro seeds rather than rice, and is worth ordering.",
+          "severity": "good-to-know",
+          "do": "Say 'provecho', offer to pay once, then let your host settle it graciously",
+          "dont": "Don't insist on splitting the bill after someone has invited you out"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Salvadoran hospitality is generous well past the point of comfort, and homes are proudly kept. A quarter of the nation lives abroad, so guests and returning relatives carry particular weight.",
+      "rules": [
+        {
+          "title": "Bring something for the table",
+          "body": "Pan dulce from a bakery, a bottle of wine, or fruit all land well; something from your own country lands better still. If you've been hosted for a weekend, contributing a bag of groceries or standing a family meal out is the graceful repayment. Compliment the house — people work hard on their homes here.",
+          "severity": "important",
+          "do": "Arrive with pan dulce, wine or a small gift from home for the household",
+          "dont": "Don't turn up empty-handed to a first invitation, however informal"
+        },
+        {
+          "title": "Accept, then accept again",
+          "body": "You will be fed, offered coffee, offered more, and told to take a plate home. Refusing outright suggests you think the household can't afford it, which is the opposite of the message you want to send. Take a little of everything, praise it specifically, and say you're full only after the second helping.",
+          "severity": "important",
+          "do": "Accept a small portion of whatever is offered and say what you liked about it",
+          "dont": "Don't refuse food flatly or mention that you're watching what you eat"
+        },
+        {
+          "title": "The hermano lejano is family",
+          "body": "Roughly a quarter of Salvadorans live abroad, mostly in the United States, and remittances hold up whole towns — the 'hermano lejano', the faraway brother, even has a monument. Expect detailed questions about visas, life abroad and whether you happen to know someone's cousin in Houston. Answer honestly and gently; this is family, not small talk.",
+          "severity": "good-to-know",
+          "do": "Take questions about migration seriously and answer them honestly",
+          "dont": "Don't make jokes about deportation, visas or the US border"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Salvadorans are polite, indirect and very funny, with a slang entirely their own. Directness that would pass unnoticed in New York or Berlin reads as aggression here.",
+      "rules": [
+        {
+          "title": "Puchica, chivo and cheros",
+          "body": "'Puchica' is the national exclamation for surprise, dismay and delight alike; 'chivo' means cool, 'cabal' means exactly, a 'bicho' is a kid and your 'chero' is your mate. Getting two or three of these right buys enormous goodwill. Salvadorans also love a nickname based on appearance — gordo, chele, negrito — used affectionately rather than cruelly.",
+          "severity": "good-to-know",
+          "do": "Pick up 'puchica', 'chivo' and 'cabal' and use them freely",
+          "dont": "Don't take an affectionate physical nickname as an insult"
+        },
+        {
+          "title": "Softness over bluntness",
+          "body": "Criticism arrives wrapped in apology, and bad news opens with 'fíjese que...', the classic Salvadoran throat-clear. Raising your voice or arguing in public makes you the problem however right you are. Complain quietly, smile, and give the other person a way to fix it without losing face.",
+          "severity": "important",
+          "do": "Raise problems privately and quietly, leaving the other person an easy out",
+          "dont": "Don't argue loudly with staff in public, even when you're plainly right"
+        },
+        {
+          "title": "Let them raise the war",
+          "body": "The civil war of 1980 to 1992 killed around 75,000 people, and almost every older Salvadoran has a story, often from a side. Many will tell you if you ask gently; many would rather not. Ask open questions, never assign blame, and treat El Mozote and the murders of Romero and the Jesuit priests as history people lived through, not as talking points.",
+          "severity": "essential",
+          "do": "Ask about family history gently and let people stop whenever they want to",
+          "dont": "Don't offer your own verdict on the war, the FMLN or the military"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Salvadorans dress neatly and are quietly judged for it. Heat is not accepted as an excuse for looking scruffy, and there is a practical reason to keep tattoos covered.",
+      "rules": [
+        {
+          "title": "Neat, covered, pressed",
+          "body": "Clean clothes and tidy shoes get you better service and fewer questions. In San Salvador and Santa Ana adults wear long trousers or dresses in town even at 32 degrees, and shorts belong to the beach, the volcano or a weekend hike. Church calls for smart clothes and covered shoulders.",
+          "severity": "important",
+          "do": "Wear long trousers or a dress in town and smarten up for church",
+          "dont": "Don't wear beachwear, vests or flip-flops around a city centre"
+        },
+        {
+          "title": "Cover large tattoos in town",
+          "body": "Tattoos carried gang associations here for decades, and under the state of exception police still stop and question people over visible ink. Nobody genuinely thinks your forearm sleeve is MS-13, but it can cost you an hour and a search. Long sleeves in cities and small towns save the conversation; the surf coast is far more relaxed.",
+          "severity": "important",
+          "do": "Cover big or facial tattoos in cities, small towns and around checkpoints",
+          "dont": "Don't get inked here in gang-style lettering, numbers or gothic script"
+        },
+        {
+          "title": "The surf coast has its own rules",
+          "body": "El Tunco, El Zonte and Punta Roca run on boardshorts and salt, and nobody blinks at bare feet in a beach bar. Walk two streets inland into the residential part of the same town, though, and shirts go back on. The switch is quick, and locals read it instantly.",
+          "severity": "good-to-know",
+          "do": "Enjoy beach dress on the sand, and put a shirt on to walk into town",
+          "dont": "Don't wander through a coastal town's shops in just swim shorts"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Business is personal, hierarchical and increasingly quick — El Salvador markets itself hard to foreign investors and the government moves fast, while private-sector relationships still take their time.",
+      "rules": [
+        {
+          "title": "Relationship first, deal second",
+          "body": "A first meeting is about who you are, who you know and whether you're staying. Cafecito, family questions and a slow warm-up are the work, not the delay before it. Bring business cards, dress formally even in the heat, and use professional titles from the outset.",
+          "severity": "important",
+          "do": "Give a whole first meeting to the relationship before pushing on terms",
+          "dont": "Don't send a contract before you've met the person face to face"
+        },
+        {
+          "title": "Punctual for business, loose socially",
+          "body": "Office meetings in San Salvador start close to on time, and a late foreign visitor is noticed. Social invitations are a different sport: a 7pm barbecue means eight, and turning up on the dot means helping to set up. Rush-hour traffic in and out of San Salvador will wreck any plan that ignores it.",
+          "severity": "good-to-know",
+          "do": "Arrive on time for meetings and 45 minutes late to a house party",
+          "dont": "Don't cross San Salvador at 5pm and expect to make a 5.30 meeting"
+        },
+        {
+          "title": "WhatsApp is the office",
+          "body": "Scheduling, documents, negotiation and long voice notes all live on WhatsApp, including with senior people, and an unanswered email is not a snub. Hierarchies are steep: decisions come from the owner or the director, and the person you're dealing with may need permission for things that look trivial. Be patient rather than escalating.",
+          "severity": "important",
+          "do": "Move the conversation onto WhatsApp and expect voice notes back",
+          "dont": "Don't chase an email for three days assuming it was even received"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "El Salvador uses US dollars, ran the world's first national bitcoin experiment, and has transformed its public safety picture in a way visitors feel immediately. Buses and police stops are the two things worth understanding.",
+      "rules": [
+        {
+          "title": "Dollars, small notes, some bitcoin",
+          "body": "The country dollarised in 2001, and bitcoin became legal tender in 2021 before a 2025 reform made accepting it voluntary — so a few places around El Zonte still take it and most of the country simply doesn't. Cards work in San Salvador malls and hotels; elsewhere it's cash, and nobody has change for a $50.",
+          "severity": "important",
+          "do": "Carry $1s, $5s and $10s in cash and keep a card for the capital",
+          "dont": "Don't assume bitcoin is accepted just because you read about the law"
+        },
+        {
+          "title": "Chicken buses by day only",
+          "body": "Repurposed US school buses, repainted and numbered by route, are the cheapest way around and an experience in themselves — you flag them anywhere and pay the conductor on board. Ride them in daylight with your bag on your lap, and switch to Uber or a hotel driver after dark. For long distances the direct 'especial' services are worth the extra dollar.",
+          "severity": "important",
+          "do": "Use chicken buses by day with your bag on your lap; take Uber at night",
+          "dont": "Don't ride local buses after dark or leave luggage unwatched on the roof"
+        },
+        {
+          "title": "Police stops are routine now",
+          "body": "Under the state of exception in force since 2022, police and soldiers stop, search and check phones and tattoos, and you will see uniforms everywhere. For visitors this is almost always uneventful: carry your passport or a copy, stay polite, answer straightforwardly. Do not photograph officers, checkpoints or anyone being detained.",
+          "severity": "essential",
+          "do": "Carry ID, stay calm and courteous, and answer questions plainly",
+          "dont": "Don't film police, checkpoints or detentions, or argue at a stop"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "El Salvador is Catholic by history and increasingly evangelical in practice, and both matter socially. Faith, football and family are safe ground; the last fifteen years of politics are not.",
+      "rules": [
+        {
+          "title": "Monseñor Romero is sacred ground",
+          "body": "Óscar Romero, the archbishop shot at the altar in 1980 for speaking out against state killings, was canonised in 2018 and is revered across political lines. His tomb in the cathedral crypt and the chapel where he was killed are pilgrimage sites. Visit quietly, dress properly, and never be flippant about him.",
+          "severity": "essential",
+          "do": "Visit the crypt and the Hospitalito chapel dressed as you would for mass",
+          "dont": "Don't take selfies at Romero's tomb or joke about his canonisation"
+        },
+        {
+          "title": "August belongs to the fiestas",
+          "body": "The Fiestas Agostinas in the first week of August honour El Salvador del Mundo, the country's patron; San Salvador fills with processions and half the country decamps to the beach. Banks, offices and many businesses close for days. Plan around it or join in, but don't expect to get anything official done.",
+          "severity": "good-to-know",
+          "do": "Check the August fiesta dates before booking meetings or long bus trips",
+          "dont": "Don't schedule official business in the first week of August"
+        },
+        {
+          "title": "LGBTQ+: legal, socially cautious",
+          "body": "Same-sex activity is legal in El Salvador, but there is no recognition of same-sex marriage or civil unions, no legal gender recognition, and a long history of anti-LGBTQ+ violence. San Salvador has a small visible scene; elsewhere, especially in evangelical and rural communities, attitudes are conservative. Public affection between same-sex couples draws attention and occasionally hostility.",
+          "severity": "essential",
+          "do": "Be discreet outside San Salvador and take cues from local LGBTQ+ contacts",
+          "dont": "Don't count on legal protection — there is no recognition or anti-bias law"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "A plate of pupusas lands in front of you with a bowl of pickled cabbage. What now?",
+      "options": [
+        "Cut them with a knife and fork and eat the cabbage as a side",
+        "Tear pieces off with your hands and pile curtido on each bite",
+        "Dip the whole pupusa into the tomato salsa",
+        "Eat the curtido first to clear your palate"
+      ],
+      "answer": 1,
+      "explain": "Pupusas are finger food and the curtido goes on top as you go. Cutlery marks you out instantly, and leaving the curtido untouched puzzles everyone.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You're introduced to your Salvadoran colleague's 60-year-old mother. How do you address her?",
+      "options": [
+        "By her first name, using 'vos'",
+        "By her first name, using 'tú'",
+        "'Doña' plus her first name, using 'usted'",
+        "'Señorita' plus her surname, using 'vos'"
+      ],
+      "answer": 2,
+      "explain": "'Doña' plus a first name with 'usted' is the warm-respectful register for older women. 'Tú' barely exists here; 'vos' is for friends and peers.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "A soldier at a checkpoint in San Salvador waves your car over. What's the right move?",
+      "options": [
+        "Film the stop discreetly on your phone as a precaution",
+        "Ask which unit he's from and why you were picked out",
+        "Call your embassy before answering anything",
+        "Hand over your ID, answer plainly, and leave your phone alone"
+      ],
+      "answer": 3,
+      "explain": "Stops under the state of exception are routine and uneventful for visitors. Filming officers or detainees is what turns a two-minute check into a problem.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "Your Salvadoran host insists on paying for a dinner you suggested. What do you do?",
+      "options": [
+        "Offer once, then thank them and plan to reciprocate",
+        "Insist firmly on splitting it down the middle",
+        "Leave cash on the table when they go to the bathroom",
+        "Refuse to eat until they let you pay your share"
+      ],
+      "answer": 0,
+      "explain": "Whoever invites, pays, and hard-splitting embarrasses a host who has planned for it. One offer is polite; the return invitation is the real repayment.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "A Salvadoran in his sixties mentions he lost a brother in the 1980s. How do you handle it?",
+      "options": [
+        "Ask which side his brother fought on",
+        "Say you've read about El Mozote and share your view",
+        "Listen, ask gently, and let him choose how far to go",
+        "Change the subject to spare him the memory"
+      ],
+      "answer": 2,
+      "explain": "The war touched almost every family, and people share when they want to. Assigning blame, or pushing for detail, is what makes it unbearable.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "It's 32 degrees and you're walking into a bank in Santa Ana. What are you wearing?",
+      "options": [
+        "Board shorts and a vest — it's tropical",
+        "Long trousers and a shirt, tattoos covered",
+        "Swim shorts and a t-shirt, since you're on holiday",
+        "Whatever's clean, flip-flops included"
+      ],
+      "answer": 1,
+      "explain": "Salvadorans dress neatly in town whatever the heat, and covering large tattoos saves you unnecessary attention from police under the state of exception.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You're invited to a colleague's house for a 7pm barbecue. When do you knock?",
+      "options": [
+        "6.50pm, to help set up",
+        "7pm exactly, as invited",
+        "Around 8pm, once it's genuinely going",
+        "Whenever, and text on the way"
+      ],
+      "answer": 2,
+      "explain": "Social timekeeping is elastic — an hour late is normal, and turning up on the dot catches your hosts still cooking. Business meetings are the opposite.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "It's your first meeting with a San Salvador supplier. What do you take into the room?",
+      "options": [
+        "A signed contract and a tight agenda",
+        "Cards, formal dress, and time for a long personal warm-up",
+        "A price list and a deadline for a decision",
+        "An interpreter, so you never have to small-talk"
+      ],
+      "answer": 1,
+      "explain": "The relationship is the deal here. Cafecito and family questions are the substance of a first meeting; terms follow once you're a known quantity.",
+      "difficulty": 1,
+      "category": "businessWork"
+    },
+    {
+      "q": "You're staying a weekend with a Salvadoran family. What's the right gesture?",
+      "options": [
+        "Offer them cash for the room to keep things even",
+        "Bring nothing — they invited you, after all",
+        "Send a thank-you card once you're home",
+        "Arrive with pan dulce and buy the groceries or a meal out"
+      ],
+      "answer": 3,
+      "explain": "Contributing food, or standing a family meal, gracefully repays hospitality that will always outstrip what the household can comfortably spend.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You're visiting the crypt where Monseñor Romero is buried. What's appropriate?",
+      "options": [
+        "Dress as you would for mass and keep quiet",
+        "Take a selfie at the tomb for your family back home",
+        "Ask other visitors nearby who they voted for",
+        "Wear shorts — it's a tourist stop as much as a church"
+      ],
+      "answer": 0,
+      "explain": "Romero, canonised in 2018, is revered right across the political spectrum, and the crypt is an active pilgrimage site rather than a box to tick.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Buenas",
+      "roman": "Buenas",
+      "english": "Hello (any time of day)",
+      "context": "The all-purpose greeting for shops, buses and passing strangers"
+    },
+    {
+      "native": "Muchas gracias",
+      "roman": "Muchas gracias",
+      "english": "Thank you very much",
+      "context": "Add 'muy amable' to sound properly Salvadoran about it"
+    },
+    {
+      "native": "Por favor",
+      "roman": "Por favor",
+      "english": "Please",
+      "context": "Attach it to every request, however small"
+    },
+    {
+      "native": "Disculpe",
+      "roman": "Disculpe",
+      "english": "Excuse me / sorry",
+      "context": "For getting attention, squeezing past, or a small apology"
+    },
+    {
+      "native": "Que le vaya bien",
+      "roman": "Que le vaya bien",
+      "english": "Goodbye, go well",
+      "context": "The standard farewell leaving a shop, a house or a taxi"
+    },
+    {
+      "native": "¡Puchica!",
+      "roman": "Puchica",
+      "english": "Wow / oh no",
+      "context": "The national exclamation — surprise, dismay or delight alike"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Say 'buenas' before you ask anything, anywhere",
+    "Use 'usted' by default and 'vos' only once invited — never 'tú'",
+    "Eat pupusas with your hands, and pile on the curtido",
+    "Cover big tattoos in towns and cities to avoid police attention",
+    "Carry small dollar bills; nobody has change for a $50",
+    "Ride chicken buses in daylight, Uber after dark"
+  ],
+  "taboos": [
+    {
+      "title": "Throwing hand signs in photos",
+      "why": "Gang-associated signs are taken seriously by police under the state of exception, and copying them for a funny photo can turn into a genuine detention."
+    },
+    {
+      "title": "Taking loud sides on Bukele",
+      "why": "The president is adored by many Salvadorans and fiercely criticised by others, especially in the diaspora. A visitor's confident verdict alienates whoever is listening."
+    },
+    {
+      "title": "Filming police or detainees",
+      "why": "Photographing arrests, checkpoints or officers escalates a routine stop instantly, and you may lose your phone for the length of the conversation."
+    },
+    {
+      "title": "Being flippant about Romero",
+      "why": "The murdered archbishop is a canonised saint and a national symbol across political lines. Jokes about him land like jokes about someone's murdered father."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Pointing with the lips or a chin lift",
+      "meaning": "The standard way to indicate a direction or a person without raising a hand. Read it, and use it.",
+      "warning": false
+    },
+    {
+      "gesture": "Tapping the elbow with a flat hand",
+      "meaning": "Calling someone 'codo' — tight-fisted. Fine as banter between cheros, insulting aimed at a stranger or a host.",
+      "warning": true
+    },
+    {
+      "gesture": "Beckoning with a curled index finger",
+      "meaning": "How you would call an animal. Summon a person with the whole hand, palm down, fingers scraping towards you.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Gabriela Mistral called El Salvador 'el Pulgarcito de América' — the Tom Thumb of the Americas — and the nickname stuck for good.",
+    "Salvadoran horchata has nothing to do with rice: it is ground morro seeds, and tastes of toasted spice rather than sweet milk.",
+    "At Joya de Cerén, a Maya farming village buried by volcanic ash around 600 AD, archaeologists found the beans still sitting in the pots.",
+    "The pupusa is the national dish by law, complete with its own national day on the second Sunday of November."
+  ],
+  "tipping": {
+    "summary": "Restaurants usually add 10% to the bill — check before you tip on top of it",
+    "restaurant": "10% is often printed on the bill; add a little only if not",
+    "taxi": "No tip; agree the fare before you get in, or use Uber",
+    "hotel": "$1 a bag, a couple of dollars a night for housekeeping",
+    "cafeBar": "Round up or leave the coins"
+  },
+  "bestPhrase": "Buenas (Hello — the one word that opens every shop, bus and conversation in El Salvador)"
+}

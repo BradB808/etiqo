@@ -1,0 +1,464 @@
+{
+  "id": "by",
+  "tagline": "Cool in public, unstoppably warm behind a closed door",
+  "overview": "Belarus separates public life from private life more sharply than almost anywhere in Europe: strangers on the Minsk metro are silent and unsmiling, while the same people, once you are inside their flat, will feed you for six hours and refuse to let you leave. Russian is what you will actually hear even though Belarusian is co-official and carries real national feeling, and the country is authoritarian in ways that shape ordinary behaviour — politics is not conversation, and what is on your phone matters at the border. Learn the hospitality rituals, keep your opinions to yourself in public, and you will meet a country far warmer than its surface.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 4,
+    "directness": 4,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 2
+  },
+  "greeting": {
+    "native": "Добры дзень",
+    "roman": "Dobry dzien",
+    "english": "Good day",
+    "note": "Belarusian is what you'll see on signs, but in Minsk you'll mostly hear the Russian 'Zdravstvuyte'; men shake hands firmly, and never across a doorway."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Greetings here are brief, firm and unsmiling, and none of that is unfriendliness. Belarusians reserve warmth for people they actually know, and the switch flips the moment you're introduced properly.",
+      "rules": [
+        {
+          "title": "Firm handshake, and never in a doorway",
+          "body": "Men shake hands with men on meeting and on parting, gloves off, with a proper grip rather than a polite touch. Women are often greeted with a nod or a few words instead, so let a woman extend her hand first. The one hard rule: never shake hands, pass anything or say hello across a threshold — step fully inside or wait until the other person does, because doing it in the doorway is considered flatly unlucky.",
+          "severity": "important",
+          "do": "Step inside the doorway before you shake hands or hand anything over",
+          "dont": "Don't shake hands over a threshold, or keep your glove on to do it"
+        },
+        {
+          "title": "Name plus patronymic, and 'vy' until told",
+          "body": "Formal address is the first name plus the patronymic — Ivan Ivanavich, Volha Mikalajeuna — and it is used with anyone older, senior or newly met. The formal 'vy' stays until someone offers you 'ty', and jumping to first names or a diminutive uninvited reads as presumptuous rather than friendly. In offices this holds even between colleagues who have worked together for years.",
+          "severity": "important",
+          "do": "Use the formal 'vy' and the patronymic until you're invited to drop it",
+          "dont": "Don't shorten someone's name to a nickname before you're offered it"
+        },
+        {
+          "title": "Don't perform friendliness",
+          "body": "Smiling at strangers, complimenting the shop assistant and asking a cashier how her day is going all read as odd or insincere here — a smile without a reason is traditionally regarded as slightly foolish. Neutral faces in shops, on the metro and in offices are the professional default, not rudeness. Once you are introduced properly the same person becomes markedly warm, so don't judge the country by its service face.",
+          "severity": "good-to-know",
+          "do": "Keep public interactions brief, polite and businesslike",
+          "dont": "Don't read a neutral expression as hostility, or grin at strangers"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "The Belarusian table is potato-heavy, generous and slow: draniki, machanka, salo on black bread, cold pink halodnik soup in summer. Most of the etiquette is attached to the drinking rather than the food.",
+      "rules": [
+        {
+          "title": "Toasts are speeches, not clinks",
+          "body": "Nobody drinks until someone has said something. The first toast is usually to the meeting, the second to the hosts or to those who brought everyone together, and the third is traditionally drunk standing, in silence, to those who are no longer here — do not clink glasses on that one. As a guest you will be expected to produce a toast of your own at some point, so have two sentences ready.",
+          "severity": "important",
+          "do": "Wait for the toast, then look people in the eye as you drink",
+          "dont": "Don't clink or chat through the third toast — it's drunk in silence"
+        },
+        {
+          "title": "Never drink without eating",
+          "body": "Vodka is always accompanied by zakuski — salted cucumber, herring, salo, black bread, pickled mushrooms — and drinking a round without eating something is considered both rude and stupid. The first shot of vodka is usually taken in one, then chased with food, and glasses are refilled by the host rather than by yourself. If you are not drinking, say so early and give a reason; 'I'm driving' is understood instantly and 'I'd rather not' less so.",
+          "severity": "important",
+          "do": "Eat something after every round and let the host top up your glass",
+          "dont": "Don't drink vodka on an empty stomach or refill your own glass"
+        },
+        {
+          "title": "Empty bottles go on the floor",
+          "body": "A finished bottle is put down beside the table, never left standing on it, which is one of those household superstitions that everyone observes without discussion. Bread appears with every meal and is never thrown away. A meal in a home runs for hours across several courses and ends with tea and sweets, so pace yourself and don't look at your watch.",
+          "severity": "good-to-know",
+          "do": "Put finished bottles on the floor and settle in for a long meal",
+          "dont": "Don't leave an empty bottle standing on the table, or rush the last course"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Hospitality in Belarus is unhurried, ritualised and genuinely overwhelming. A host will spend a week's food budget on a guest and be offended if you notice.",
+      "rules": [
+        {
+          "title": "Shoes off, slippers on",
+          "body": "Outdoor shoes come off inside the door of every home without exception, and a pair of tapachki — house slippers — will be produced for you, often a set kept specifically for guests. Given Belarusian winters and the salt and slush on the streets, walking through a flat in boots is close to unforgivable. Take socks you're happy to be seen in.",
+          "severity": "essential",
+          "do": "Take your shoes off at the door and put on the slippers you're offered",
+          "dont": "Don't walk into a Belarusian home in outdoor shoes, even for a minute"
+        },
+        {
+          "title": "Odd number of flowers, always",
+          "body": "Flowers are given in odd numbers — three, five, seven — because even-numbered bouquets are what you take to a grave, and this rule is followed absolutely. Avoid chrysanthemums and lilies for the same reason. Flowers go to the woman of the house, and good chocolate, cake, coffee or something distinctive from your own country works for everyone else.",
+          "severity": "essential",
+          "do": "Buy an odd number of stems, and give them to the woman of the house",
+          "dont": "Don't bring an even-numbered bouquet, chrysanthemums or lilies"
+        },
+        {
+          "title": "You will be overfed — plan for it",
+          "body": "Your plate will be refilled whether or not you asked, and 'no thank you' is the opening move of a negotiation rather than the end of one. Take small portions, praise specific dishes by name, and leave a little on the plate at the very end to signal you've had enough. Expect to be sent home with jars of something and to be told off if you refuse them.",
+          "severity": "important",
+          "do": "Take small portions, praise dishes by name, and pace yourself for hours",
+          "dont": "Don't clear your plate completely if you genuinely can't manage more"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Belarusians say what they mean, quietly, and leave the ornamentation out. The one enormous exception is politics, where saying what you mean carries consequences for the person you say it to.",
+      "rules": [
+        {
+          "title": "Politics is not conversation — for their sake",
+          "body": "Belarus is an authoritarian state where criticism of the government carries real legal risk, and since the 2020 protests that risk has been enforced heavily. Don't raise Lukashenka, the protests, the opposition or the war in Ukraine; if a local raises it, listen and let them steer, never record it, and never post about it afterwards with anything identifiable. The worst outcome for you is deportation; for them it is considerably worse.",
+          "severity": "essential",
+          "do": "Let locals decide whether politics is discussed, and never repeat it online",
+          "dont": "Don't ask Belarusians their political views, or post photos of who said what"
+        },
+        {
+          "title": "Direct, with no padding",
+          "body": "A Belarusian 'no' is a no, criticism arrives without a compliment sandwich, and compliments themselves are rationed and therefore meaningful. This is not coldness and it is not rudeness — the Anglo habit of saying 'that's interesting' to mean 'that's wrong' simply doesn't translate. Say what you actually mean, plainly, and expect the same back.",
+          "severity": "good-to-know",
+          "do": "State your point plainly and take a blunt answer at face value",
+          "dont": "Don't wrap a request in three layers of politeness — it reads as evasive"
+        },
+        {
+          "title": "The private questions are a compliment",
+          "body": "Once you're inside someone's circle, expect direct questions about your salary, your marital status, why you don't have children and how much your flat cost. This is interest rather than intrusion, and deflecting warmly is fine. In public, meanwhile, keep your voice down: loud conversation on the metro or in a restaurant is genuinely conspicuous.",
+          "severity": "important",
+          "do": "Answer personal questions lightly and ask your own back",
+          "dont": "Don't hold a loud conversation on public transport or in a queue"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Belarusians dress carefully and notice when you haven't. Minsk in particular is a well-turned-out city, and there is one piece of indoor choreography that catches every visitor.",
+      "rules": [
+        {
+          "title": "Hand your coat to the garderob",
+          "body": "Theatres, museums, many restaurants and most public buildings have a garderob — a staffed cloakroom by the entrance — and leaving your coat there is expected rather than optional. Walking into a theatre or a good restaurant still wearing your outdoor coat is a visible faux pas, and in theatres you may simply not be admitted. Keep a small note for the attendant and hold on to your ticket.",
+          "severity": "important",
+          "do": "Hand in your coat at the cloakroom before you go through to your table",
+          "dont": "Don't carry your winter coat to your seat or drape it over a chair"
+        },
+        {
+          "title": "Smart is the baseline",
+          "body": "People here dress up for ordinary occasions: a restaurant, the ballet, even a walk down Independence Avenue. Women often dress considerably more formally than in western Europe, and men are expected to look neat rather than casual. Sportswear, hiking gear and flip-flops in a city restaurant will get you seated, and quietly noted.",
+          "severity": "good-to-know",
+          "do": "Pack one properly smart outfit and real shoes rather than trainers",
+          "dont": "Don't wear gym clothes or hiking gear to dinner, the theatre or an office"
+        },
+        {
+          "title": "Cover up for an Orthodox church",
+          "body": "In Orthodox churches women cover their hair with a scarf and wear a skirt or dress below the knee, and men remove hats and don't wear shorts — scarves are usually available at the door. Belarus also has a substantial Catholic minority, especially around Hrodna, where churches are less strict but still expect covered shoulders. Don't photograph during a service, and don't turn your back on the iconostasis to take a picture.",
+          "severity": "important",
+          "do": "Carry a scarf for Orthodox churches and take your hat off inside",
+          "dont": "Don't wear shorts into a church or photograph during a service"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Belarusian business is hierarchical, formal and heavily documented, with the state present in far more of the economy than you would expect. Patience and paperwork achieve more here than energy does.",
+      "rules": [
+        {
+          "title": "Punctual, formal, and by surname",
+          "body": "Arrive on time or a few minutes early; being late to a first meeting is read as a statement about how seriously you take it. Dress formally, use the patronymic or Mr plus surname, exchange cards without ceremony, and keep the small talk short before turning to the agenda. Humour, especially self-deprecating humour, does not travel well into a first Belarusian meeting.",
+          "severity": "important",
+          "do": "Be five minutes early, dress formally and open with the agenda",
+          "dont": "Don't open a first meeting with jokes or a first-name introduction"
+        },
+        {
+          "title": "Decisions come from the top",
+          "body": "The person across the table often isn't the person who decides, and pushing them for an answer they cannot give just embarrasses everyone. Find out who signs, ask for them to be in the room, and expect several rounds before anything is settled. Never correct or contradict a senior person in front of their staff — take it up privately afterwards.",
+          "severity": "important",
+          "do": "Identify the decision-maker early and get them into the meeting",
+          "dont": "Don't push a junior for a decision, or contradict their boss in public"
+        },
+        {
+          "title": "Everything runs on paper and stamps",
+          "body": "Contracts, permissions and registrations depend on signatures, official seals and notarised translations, and a verbal agreement or an emailed PDF is not the same thing as a done deal. Build weeks, not days, into your timeline, and get a local lawyer or agent rather than improvising. International sanctions also restrict banking, shipping and payments in ways that will shape any deal, so check the current position before committing.",
+          "severity": "good-to-know",
+          "do": "Budget extra weeks for paperwork and use a local agent or lawyer",
+          "dont": "Don't treat a signed email as final — it isn't until it's stamped"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Minsk is orderly, spotlessly clean and quiet in a way that surprises visitors, and the rules that keep it that way are enforced. A couple of practical realities will shape your whole trip.",
+      "rules": [
+        {
+          "title": "Bring cash — foreign cards don't work",
+          "body": "Visa and Mastercard suspended their operations in Belarus following sanctions, so a card issued outside the country will generally not work in shops, restaurants or ATMs, and neither will Apple Pay or Google Pay. Bring euros or US dollars in clean, untorn notes and change them at an official exchange counter, which is easy and everywhere. Assume you cannot rely on your phone or your bank for anything financial while you're here.",
+          "severity": "essential",
+          "do": "Carry enough euros or dollars in cash for the whole trip and exchange locally",
+          "dont": "Don't count on your foreign card, an ATM, or Apple Pay working here"
+        },
+        {
+          "title": "Cross at the crossing, and keep it down",
+          "body": "Jaywalking is fined and enforced, and Minsk's wide avenues have underpasses precisely so you don't need to. Littering carries fines too, which is part of why the city is so clean, and drinking alcohol in the street or in a park is prohibited. The metro is fast, cheap and notably quiet — validate your token or card at the gate and keep conversation low.",
+          "severity": "important",
+          "do": "Use the underpasses and marked crossings, and keep your voice low on the metro",
+          "dont": "Don't cross mid-road, drop litter, or drink alcohol in a public street"
+        },
+        {
+          "title": "Know what not to photograph",
+          "body": "Do not photograph military installations, border areas, police officers, or government and security buildings, including the KGB headquarters on Independence Avenue — plenty of them are unmarked and the consequences are not a polite word. Metro stations are also treated as sensitive infrastructure. Never photograph anything resembling a protest or a police action, and never photograph a local in a way that could identify them in a political context.",
+          "severity": "essential",
+          "do": "Ask before photographing anything official, and stick to obvious tourist sights",
+          "dont": "Don't photograph police, soldiers, government buildings or border zones"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Belarus carries two enormous collective wounds — the war and Chernobyl — and one very live present-day politics. The legal risks here are real, and they are not the ones travellers usually plan for.",
+      "rules": [
+        {
+          "title": "Drug laws are among Europe's harshest",
+          "body": "Article 328 of the criminal code treats even small quantities of any drug with extraordinary severity, and multi-year prison sentences for possession are routine, including for young people and for foreigners. There is no cannabis tolerance of any kind and no distinction that will help you. Do not carry, buy or accept anything, and be careful about prescription medications — bring the prescription and check whether the drug is controlled here.",
+          "severity": "essential",
+          "do": "Travel completely clean and carry prescriptions for any medication",
+          "dont": "Don't assume small amounts of cannabis are treated leniently — they aren't"
+        },
+        {
+          "title": "Your phone is part of the border check",
+          "body": "Devices are searched at Belarusian entry points, and the state maintains a list of media outlets, Telegram channels and symbols designated 'extremist' — subscriptions to independent news channels, protest imagery, or the white-red-white flag and Pahonia used as opposition symbols can lead to detention or a criminal charge. Clean your phone before you travel and don't carry photographs from 2020 or anything that identifies activists. This applies to residents far more harshly than to visitors, but visitors have been detained.",
+          "severity": "essential",
+          "do": "Clear political content and channel subscriptions from your phone before arrival",
+          "dont": "Don't carry protest imagery, opposition symbols or 'extremist' channel subs"
+        },
+        {
+          "title": "LGBTQ+ travellers: legal, and newly restricted",
+          "body": "Same-sex activity has been legal since 1994, but there is no marriage or partnership recognition, no anti-discrimination protection, and in April 2026 parliament adopted a law penalising 'propaganda' of same-sex relationships, gender transition and childlessness, with fines and — where minors could see the material — community service or detention. In practice this means no public affection, no visible symbols, no discussion of the subject online from within the country, and effectively no public scene. Travel is possible; visibility is not.",
+          "severity": "essential",
+          "do": "Travel discreetly and treat online posts from inside Belarus as public",
+          "dont": "Don't display symbols or show affection publicly as a same-sex couple"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You arrive at a flat in Minsk and your host opens the door with her hand already out. What do you do?",
+      "options": [
+        "Shake it right there in the doorway",
+        "Step fully inside first, then shake",
+        "Kiss her on both cheeks",
+        "Wave and walk straight past"
+      ],
+      "answer": 1,
+      "explain": "Shaking hands or passing things across a threshold is considered unlucky and is avoided universally. Step inside, then greet properly.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "At dinner, the host raises the third toast of the evening and everyone stands up in silence. What is it?",
+      "options": [
+        "A toast to the host",
+        "A signal the meal is finishing",
+        "A toast to those who are no longer here — drunk standing and in silence",
+        "A toast to the guests"
+      ],
+      "answer": 2,
+      "explain": "The third toast traditionally remembers the dead. Don't clink glasses, don't speak, and drink it standing with everyone else.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You finish the bottle of vodka at a Belarusian table. Where does the empty go?",
+      "options": [
+        "Back on the table",
+        "Handed straight to the host",
+        "Out to the bin immediately",
+        "On the floor beside the table"
+      ],
+      "answer": 3,
+      "explain": "An empty bottle never stays standing on the table — it goes on the floor. It's a superstition nobody debates and everybody follows.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You're buying flowers for your host in Minsk. How many stems?",
+      "options": [
+        "An odd number — seven or nine",
+        "A dozen",
+        "An even number, neatly wrapped",
+        "It genuinely doesn't matter"
+      ],
+      "answer": 0,
+      "explain": "Even-numbered bouquets are what you take to a grave. Buy an odd number and skip chrysanthemums and lilies entirely.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You step into a Belarusian apartment in January. What happens to your boots?",
+      "options": [
+        "Keep them on; the floors are wooden anyway",
+        "Wipe them on the mat and keep them on",
+        "Take them off only if you're staying for dinner",
+        "Off at the door — slippers will appear for you"
+      ],
+      "answer": 3,
+      "explain": "Shoes always come off inside the door, and guest slippers are a standard household item. With winter salt and slush outside, this one is not negotiable.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "In a Minsk bar, someone you've just met starts criticising the government. What's the kindest response?",
+      "options": [
+        "Agree loudly to show solidarity",
+        "Ask who they voted for and why",
+        "Listen, keep it between you, and don't record or post anything about it",
+        "Write about it online later with the details"
+      ],
+      "answer": 2,
+      "explain": "The legal risk here falls on them, not on you. Let locals set the limits of the conversation and never make it identifiable afterwards.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You walk into a Minsk restaurant in a heavy winter coat. What's expected?",
+      "options": [
+        "Keep it on until you've been shown to a table",
+        "Hang it over the back of your chair",
+        "Hand it in at the garderob by the entrance",
+        "Fold it into your bag"
+      ],
+      "answer": 2,
+      "explain": "The staffed cloakroom is standard in restaurants, theatres and public buildings, and using it is expected rather than optional.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your Belarusian counterpart says the contract still needs the director's signature and the company seal. What's going on?",
+      "options": [
+        "It's a stalling tactic to renegotiate",
+        "Ask a junior manager to sign it instead",
+        "Send a scanned PDF and treat it as done",
+        "It's genuine — the seal and the signature are how a document becomes real here"
+      ],
+      "answer": 3,
+      "explain": "Belarusian business runs on formal documents, seals and top-level signatures. Budget weeks rather than days, and get the decision-maker in the room.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You land in Minsk with a foreign Visa card and almost no cash. How bad is it?",
+      "options": [
+        "You're fine — cards work everywhere in the city",
+        "Use Apple Pay instead",
+        "Foreign Visa and Mastercard don't work here — you need cash to exchange",
+        "Any ATM will work, just with a fee"
+      ],
+      "answer": 2,
+      "explain": "Both card networks suspended operations in Belarus, so foreign-issued cards and phone wallets are dead. Bring euros or dollars in clean notes.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "What's the sensible thing to do with your phone before crossing into Belarus?",
+      "options": [
+        "Nothing — phones aren't checked at the border",
+        "Clear subscriptions to channels Belarus has designated 'extremist' and any protest imagery",
+        "Just put it in flight mode on arrival",
+        "Back it up to the cloud and take it exactly as it is"
+      ],
+      "answer": 1,
+      "explain": "Devices are searched at entry, and 'extremist' designations cover many independent news channels and opposition symbols. Travel with a clean phone.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Добры дзень",
+      "roman": "Dobry dzien",
+      "english": "Good day / hello",
+      "context": "The Belarusian greeting; in Minsk you'll hear Russian 'Zdravstvuyte'"
+    },
+    {
+      "native": "Дзякуй",
+      "roman": "Dziakuj",
+      "english": "Thank you",
+      "context": "Warmly received even from Russian speakers; 'spasibo' also works"
+    },
+    {
+      "native": "Калі ласка",
+      "roman": "Kali laska",
+      "english": "Please / you're welcome",
+      "context": "Also said when handing something over, like 'here you are'"
+    },
+    {
+      "native": "Прабачце",
+      "roman": "Prabachtse",
+      "english": "Excuse me / I'm sorry",
+      "context": "For getting past on the metro or apologising properly"
+    },
+    {
+      "native": "Да пабачэння",
+      "roman": "Da pabachennia",
+      "english": "Goodbye",
+      "context": "Formal farewell; 'da sustrechy' is the warmer see-you-soon"
+    },
+    {
+      "native": "Будзьма!",
+      "roman": "Budzma!",
+      "english": "Let us be! (a toast)",
+      "context": "A distinctly Belarusian toast; raise the glass and meet everyone's eye"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Shoes off at the door — slippers will be handed to you",
+    "Odd number of flowers; even numbers are for graves",
+    "Bring cash: foreign Visa and Mastercard don't work here",
+    "Keep politics out of the conversation, for your host's sake",
+    "Hand your coat to the cloakroom before you sit down",
+    "Never shake hands or pass anything across a doorway"
+  ],
+  "taboos": [
+    {
+      "title": "Making light of the Great Patriotic War",
+      "why": "Belarus lost roughly a quarter of its population between 1941 and 1945, and hundreds of villages were burned with their inhabitants inside — Khatyn stands for all of them. Jokes or casual comparisons land as desecration."
+    },
+    {
+      "title": "Voicing political opinions in public",
+      "why": "Criticism of the government is prosecuted, and a conversation overheard in a bar can end a local's career or freedom. For you it might mean deportation; for them it is far worse."
+    },
+    {
+      "title": "Treating Belarus as a version of Russia",
+      "why": "Belarusians have their own language, history, literature and a strong sense of being neither Russian nor Polish, whatever the current politics look like from outside. Saying 'it's basically Russia' shuts a conversation down fast."
+    },
+    {
+      "title": "Whistling indoors",
+      "why": "It is widely believed to whistle your money away, and you will be told to stop, usually by someone's grandmother. Minor, but a genuinely reliable way to identify yourself as a foreigner."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Flicking a finger against the side of the neck",
+      "meaning": "An invitation to drink, or a comment that someone has already had a few. Informal, friendly, and used constantly among men.",
+      "warning": false
+    },
+    {
+      "gesture": "The 'fig' — thumb poked between index and middle finger",
+      "meaning": "A crude refusal meaning roughly 'you'll get nothing'. Children use it playfully; from an adult to an adult it's an insult.",
+      "warning": true
+    },
+    {
+      "gesture": "Sitting down in silence before a journey",
+      "meaning": "Everyone sits for a few seconds before leaving on a trip. Join in rather than standing at the door — it's a small ritual for a safe journey.",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Belarus celebrates Christmas twice as a public holiday — 25 December with the Catholics and 7 January with the Orthodox.",
+    "Radunitsa, a national holiday for visiting family graves, is one of the few state holidays anywhere dedicated to eating and drinking at the cemetery with your ancestors.",
+    "The Soviet Union was formally dissolved in a hunting lodge at Viskuli, deep in the Belavezhskaya Pushcha forest, in December 1991.",
+    "That same forest is the last great primeval woodland of the European plain and holds the world's largest population of European bison."
+  ],
+  "tipping": {
+    "summary": "Tipping is modest and optional — around 10% in restaurants, little or nothing elsewhere",
+    "restaurant": "10% in cash; check if service is on the bill",
+    "taxi": "Round up to the next ruble",
+    "hotel": "A ruble or two per bag; not expected",
+    "cafeBar": "Round up or leave the small change"
+  },
+  "bestPhrase": "Дзякуй (dziakuj) — 'thank you' in Belarusian, which lands warmly even in Russian-speaking Minsk"
+}

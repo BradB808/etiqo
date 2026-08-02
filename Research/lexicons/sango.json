@@ -1,0 +1,313 @@
+{
+  "code": "sango",
+  "language": "Sango",
+  "pronunciationTips": [
+    "The marks are tones, not stress. No mark is a low tone, a dieresis (ë) is mid, an accent (é) is high, and the wrong tone gives the wrong word.",
+    "ng is one sound, the end of 'sing', even when it starts a word. Ngû, water, begins with it.",
+    "gb and mb are single sounds made with both lips at once. Do not slip a vowel between the letters.",
+    "Vowels are short and clean as in Spanish. e is 'eh', i is 'ee', u is 'oo'."
+  ],
+  "note": "Sango is the everyday language of the Central African Republic alongside official French. The French loanwords below are normal speech.",
+  "words": [
+    {
+      "native": "Bara ala",
+      "roman": "BA-ra A-la",
+      "english": "hello",
+      "category": "greetings"
+    },
+    {
+      "native": "Gue nzoni",
+      "roman": "gweh n-ZO-nee",
+      "english": "goodbye",
+      "category": "greetings"
+    },
+    {
+      "native": "Mbi gbu gere ti mo",
+      "roman": "mbee gboo GEH-reh tee mo",
+      "english": "please",
+      "category": "greetings"
+    },
+    {
+      "native": "Singîla",
+      "roman": "seen-GHEE-la",
+      "english": "thank you",
+      "category": "greetings"
+    },
+    {
+      "native": "Pardon",
+      "roman": "par-DON",
+      "english": "sorry, excuse me",
+      "category": "greetings"
+    },
+    {
+      "native": "Ên",
+      "roman": "en",
+      "english": "yes",
+      "category": "greetings"
+    },
+    {
+      "native": "Ape",
+      "roman": "a-PEH",
+      "english": "no",
+      "category": "greetings"
+    },
+    {
+      "native": "Ngû",
+      "roman": "ngoo",
+      "english": "water",
+      "category": "survival"
+    },
+    {
+      "native": "Kôbe",
+      "roman": "KO-beh",
+      "english": "food",
+      "category": "survival"
+    },
+    {
+      "native": "Douche",
+      "roman": "doosh",
+      "english": "toilet",
+      "category": "survival"
+    },
+    {
+      "native": "Mû maboko",
+      "roman": "moo ma-BO-ko",
+      "english": "help",
+      "category": "survival"
+    },
+    {
+      "native": "Mbi ma ape",
+      "roman": "mbee ma a-PEH",
+      "english": "I don't understand",
+      "category": "survival"
+    },
+    {
+      "native": "Mo tene anglai?",
+      "roman": "mo TEH-neh an-GLAI",
+      "english": "do you speak English",
+      "category": "survival"
+    },
+    {
+      "native": "Ake oke?",
+      "roman": "A-keh O-keh",
+      "english": "how much",
+      "category": "survival"
+    },
+    {
+      "native": "Na ndo wa?",
+      "roman": "na ndo wah",
+      "english": "where is",
+      "category": "survival"
+    },
+    {
+      "native": "Ôko",
+      "roman": "O-ko",
+      "english": "one",
+      "category": "numbers"
+    },
+    {
+      "native": "Ûse",
+      "roman": "OO-seh",
+      "english": "two",
+      "category": "numbers"
+    },
+    {
+      "native": "Otâ",
+      "roman": "o-TAH",
+      "english": "three",
+      "category": "numbers"
+    },
+    {
+      "native": "Osïö",
+      "roman": "o-SEE-uh",
+      "english": "four",
+      "category": "numbers"
+    },
+    {
+      "native": "Okü",
+      "roman": "o-KUH",
+      "english": "five",
+      "category": "numbers"
+    },
+    {
+      "native": "Omenë",
+      "roman": "o-MEH-neh",
+      "english": "six",
+      "category": "numbers"
+    },
+    {
+      "native": "Mbâsâmbâlâ",
+      "roman": "mbah-sahm-BAH-lah",
+      "english": "seven",
+      "category": "numbers"
+    },
+    {
+      "native": "Miombe",
+      "roman": "mee-OM-beh",
+      "english": "eight",
+      "category": "numbers"
+    },
+    {
+      "native": "Gümbâyä",
+      "roman": "goom-BAH-yah",
+      "english": "nine",
+      "category": "numbers"
+    },
+    {
+      "native": "Balë-ôko",
+      "roman": "BA-leh O-ko",
+      "english": "ten",
+      "category": "numbers"
+    },
+    {
+      "native": "Gatï",
+      "roman": "GA-tee",
+      "english": "left",
+      "category": "directions"
+    },
+    {
+      "native": "Kôtï",
+      "roman": "KO-tee",
+      "english": "right",
+      "category": "directions"
+    },
+    {
+      "native": "Mbilimbili",
+      "roman": "mbee-lee-MBEE-lee",
+      "english": "straight on",
+      "category": "directions"
+    },
+    {
+      "native": "Ge",
+      "roman": "geh",
+      "english": "here",
+      "category": "directions"
+    },
+    {
+      "native": "Gara",
+      "roman": "GA-ra",
+      "english": "bus station",
+      "category": "directions"
+    },
+    {
+      "native": "Aeroport",
+      "roman": "a-eh-ro-POR",
+      "english": "airport",
+      "category": "directions"
+    },
+    {
+      "native": "Addition",
+      "roman": "a-dee-SYON",
+      "english": "bill",
+      "category": "food"
+    },
+    {
+      "native": "Menu",
+      "roman": "meh-NOO",
+      "english": "menu",
+      "category": "food"
+    },
+    {
+      "native": "Nyama",
+      "roman": "NYA-ma",
+      "english": "meat",
+      "category": "food"
+    },
+    {
+      "native": "Mbi te nyama ape",
+      "roman": "mbee teh NYA-ma a-PEH",
+      "english": "I don't eat meat",
+      "category": "food"
+    },
+    {
+      "native": "Anzere",
+      "roman": "an-ZEH-reh",
+      "english": "delicious",
+      "category": "food"
+    },
+    {
+      "native": "Bière",
+      "roman": "bee-YEHR",
+      "english": "beer",
+      "category": "food"
+    },
+    {
+      "native": "Allergie",
+      "roman": "a-lehr-ZHEE",
+      "english": "allergy",
+      "category": "food"
+    },
+    {
+      "native": "Nginza",
+      "roman": "n-GHEEN-za",
+      "english": "money",
+      "category": "shopping"
+    },
+    {
+      "native": "Ngêrê",
+      "roman": "NGEH-reh",
+      "english": "price",
+      "category": "shopping"
+    },
+    {
+      "native": "Carte",
+      "roman": "kart",
+      "english": "bank card",
+      "category": "shopping"
+    },
+    {
+      "native": "Ngêrê ni akono",
+      "roman": "NGEH-reh nee a-KO-no",
+      "english": "it's expensive",
+      "category": "shopping"
+    },
+    {
+      "native": "Reçu",
+      "roman": "ruh-SOO",
+      "english": "receipt",
+      "category": "shopping"
+    },
+    {
+      "native": "Lâsô",
+      "roman": "LAH-soh",
+      "english": "today",
+      "category": "time"
+    },
+    {
+      "native": "Kêkerêke",
+      "roman": "keh-keh-REH-keh",
+      "english": "tomorrow",
+      "category": "time"
+    },
+    {
+      "native": "Fadësô",
+      "roman": "fa-duh-SOH",
+      "english": "now",
+      "category": "time"
+    },
+    {
+      "native": "Ngbonga ake oke?",
+      "roman": "ngBON-ga A-keh O-keh",
+      "english": "what time is it",
+      "category": "time"
+    },
+    {
+      "native": "Polîsi",
+      "roman": "po-LEE-see",
+      "english": "police",
+      "category": "emergency"
+    },
+    {
+      "native": "Dokotoro",
+      "roman": "do-ko-TO-ro",
+      "english": "doctor",
+      "category": "emergency"
+    },
+    {
+      "native": "Mbi hînga lêgë ape",
+      "roman": "mbee HEEN-ga LEH-guh a-PEH",
+      "english": "I'm lost",
+      "category": "emergency"
+    }
+  ]
+}

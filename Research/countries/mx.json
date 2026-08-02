@@ -1,0 +1,688 @@
+{
+  "id": "mx",
+  "tagline": "Greet the room, sip the mezcal, never rush the meal",
+  "overview": "Mexico runs on courtesy, warmth and a deep reluctance to make anyone feel bad — which means a no is almost never delivered as one, and a greeting is never optional. Family and personal relationships outrank schedules and systems, so the hour of talking after lunch matters more than the meeting that preceded it. The country is also enormously varied: Monterrey runs on the clock, Mexico City on its own gravity, and rural Oaxaca or Chiapas on rules that predate Spanish entirely.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 2,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "Buenos días",
+    "roman": "Buenos días",
+    "english": "Good morning",
+    "note": "Women greet everyone with a single kiss on the right cheek; men shake hands, and add a back-patting abrazo once they know you."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Mexican greeting is a social obligation, not a nicety — you acknowledge people individually, and you do it on the way in and again on the way out. Formality is signalled through pronouns and titles, and getting those wrong is the most common visitor slip.",
+      "rules": [
+        {
+          "title": "Greet the whole room, one by one",
+          "body": "Walking into a shop, a waiting room, a lift or a family kitchen, you say 'buenos días' to everyone present, and you say 'con permiso' or 'hasta luego' as you leave. At a small gathering you go round and greet each person individually. Sliding in silently is the single most common way visitors read as cold.",
+          "severity": "essential",
+          "do": "Say 'buenos días' on entering any small shared space, and again as you go",
+          "dont": "Don't walk into a room, a lift or a waiting area without acknowledging people"
+        },
+        {
+          "title": "One kiss, right cheek",
+          "body": "Women greet women and men with a single air-kiss on the right cheek — cheeks touch, lips do not. Men shake hands with men, and with friends add an abrazo, a hug with a couple of firm pats on the back. Mexicans also stand closer than northern Europeans; don't step back when they close the gap.",
+          "severity": "important",
+          "do": "Let the Mexican set the greeting and mirror it, cheek to the right",
+          "dont": "Don't back away when someone stands close or touches your arm mid-sentence"
+        },
+        {
+          "title": "Usted until you're told otherwise",
+          "body": "Use 'usted' with anyone older than you, anyone in authority, anyone serving you and anyone you have just met. 'Tú' is for peers, friends and younger people, and switching to it early sounds presumptuous or faintly condescending. If someone says 'me puedes tutear', you have been promoted.",
+          "severity": "important",
+          "do": "Default to usted and wait to be invited to tú",
+          "dont": "Don't use tú with an older person, a client or someone serving you"
+        },
+        {
+          "title": "Titles do a lot of work here",
+          "body": "Mexico takes qualifications seriously: Licenciado or Licenciada for anyone with a university degree, Ingeniero, Arquitecto, Doctor, Maestro, Contador, all used with the surname. 'Don' and 'Doña' plus a first name is a warm mark of respect for an older person you know. Using the title lands as competence and courtesy at once.",
+          "severity": "important",
+          "do": "Use Lic., Ing. or Arq. plus surname in business until told to relax",
+          "dont": "Don't call a senior professional by their first name in a first meeting"
+        },
+        {
+          "title": "Two surnames, and the first one counts",
+          "body": "Mexicans carry the father's surname followed by the mother's, so Ana García Rodríguez is Señora García, not Señora Rodríguez. In writing you'll see both; in speech you use the first. Filing someone under the last word on their card is a small but revealing error.",
+          "severity": "good-to-know",
+          "do": "Address people by the first of their two surnames",
+          "dont": "Don't assume the final surname is the family name"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Mexican eating runs on a different clock and a different set of assumptions: lunch is the event, the meal doesn't end when the food does, and almost everything good is eaten with your hands.",
+      "rules": [
+        {
+          "title": "Comida is at two, not at noon",
+          "body": "Breakfast is early and substantial, comida — the main meal of the day — runs roughly from two to four, and cena is light and late, eight to ten. A good restaurant that looks empty at half past twelve is not bad, it is early. Plan your day around a long lunch rather than a quick one.",
+          "severity": "important",
+          "do": "Book or turn up for lunch between 2 and 3pm and leave the afternoon open",
+          "dont": "Don't judge a restaurant by how quiet it is at noon"
+        },
+        {
+          "title": "A taco is hand food",
+          "body": "Never cut a taco with a knife and fork — tilt your head, not the taco, and lean over the plate. The lime, the salsas and the onion on the table are yours to add to taste, and asking for more salsa is a compliment rather than a criticism. Two tortillas under a taco al pastor are structural, not a mistake.",
+          "severity": "important",
+          "do": "Pick it up, tilt your head, and add lime and salsa yourself",
+          "dont": "Don't attack a taco with cutlery, and don't ask for it to be made less spicy"
+        },
+        {
+          "title": "Say 'provecho' as you pass",
+          "body": "'Provecho' — enjoy your meal — is said to anyone eating as you walk past their table on the way in or out, and to your own table as people start. Strangers will say it to you and you should say it back. It costs one word and instantly stops you looking like a tourist.",
+          "severity": "good-to-know",
+          "do": "Say 'provecho' to any table you pass and 'gracias, igualmente' when you hear it",
+          "dont": "Don't ignore a stranger who says 'provecho' to you — answer them"
+        },
+        {
+          "title": "Sobremesa is the point of the meal",
+          "body": "Sobremesa is the hour or two of conversation after the plates are cleared, and in Mexico it is not a bonus, it is the reason everyone came. The bill will not arrive until you ask for it — say '¿me trae la cuenta?' or mime signing your palm. Standing up as soon as you finish eating reads as brusque.",
+          "severity": "important",
+          "do": "Stay at the table after eating and ask for the bill when you're genuinely done",
+          "dont": "Don't wait for the bill to appear, and don't rush the table out the door"
+        },
+        {
+          "title": "Tequila and mezcal are sipped",
+          "body": "Good tequila is drunk neat and slowly, often with a sangrita chaser — not slammed with salt and lime, which is what you do with the cheap stuff. Mezcal is sipped even more slowly, with orange slices and sal de gusano. Toast with '¡salud!' and make eye contact as you do it.",
+          "severity": "good-to-know",
+          "do": "Sip good tequila neat with sangrita, and mezcal with orange and worm salt",
+          "dont": "Don't shoot an expensive mezcal or ask for a lime with it"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Being invited into a Mexican home is a real gesture, and the rules around timing, gifts and how you decline food are more specific than they first appear.",
+      "rules": [
+        {
+          "title": "Arrive late on purpose",
+          "body": "For a house party or dinner at someone's home, thirty minutes to an hour after the stated time is the correct arrival. Turning up exactly on the hour catches your host still in the shower and creates awkwardness for both of you. Business meetings and restaurant reservations are a different matter entirely.",
+          "severity": "important",
+          "do": "Aim for 30-60 minutes after the stated time at a home gathering",
+          "dont": "Don't arrive punctually at a house party, and never arrive early"
+        },
+        {
+          "title": "Bring something, and skip the marigolds",
+          "body": "Wine, a good mezcal, pan dulce, a dessert or flowers all work. Avoid cempasúchil, the orange marigold, which is specifically the flower that guides the dead home at Día de Muertos, and be a little careful with white or heavily funereal arrangements. Nobody expects extravagance, but empty hands get noticed.",
+          "severity": "important",
+          "do": "Take wine, pan dulce or a dessert, and flowers that aren't marigolds",
+          "dont": "Don't bring cempasúchil (marigolds) to a dinner — they're for the dead"
+        },
+        {
+          "title": "The invitation that isn't one",
+          "body": "'Mi casa es tu casa', 'tenemos que vernos' and 'te invito un día' are expressions of warmth rather than diary entries. A genuine invitation comes with a date, a time and usually a follow-up message. Don't be hurt when the vague one never materialises, and definitely don't turn up on the strength of it.",
+          "severity": "good-to-know",
+          "do": "Wait for a date and a time before treating an invitation as real",
+          "dont": "Don't read 'mi casa es tu casa' as a literal offer of a bed"
+        },
+        {
+          "title": "How to stop the second helping",
+          "body": "Refusing food outright, or leaving a plate untouched, genuinely wounds a Mexican host, especially an older one. Take a small portion, praise it specifically, and when you're finished say 'estoy satisfecho' or 'estoy satisfecha, muchas gracias' rather than 'no'. Saying you're on a diet is not a socially recognised excuse.",
+          "severity": "important",
+          "do": "Say 'estoy satisfecho/a, muchas gracias' and compliment the dish by name",
+          "dont": "Don't refuse a dish flat or leave most of it on the plate without explaining"
+        },
+        {
+          "title": "Shoes stay on, and so do you",
+          "body": "Mexican homes do not do the shoes-off ritual — leave yours on unless you are explicitly asked. And a family gathering is an afternoon and an evening, not a two-hour slot: cousins, music, the grandmother at the centre of it. Leaving after an hour will be read as an escape.",
+          "severity": "good-to-know",
+          "do": "Keep your shoes on and clear the whole afternoon for a family comida",
+          "dont": "Don't slip your shoes off at the door, and don't leave after one hour"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Mexican Spanish softens, hedges and circles, because bluntness is read as aggression. Most of the misunderstandings visitors have come from taking a polite yes literally.",
+      "rules": [
+        {
+          "title": "'Ahorita' is a mood, not a time",
+          "body": "The diminutive of 'ahora' can mean in five minutes, in three hours, or never — 'ahorita vengo', 'ahorita se lo traigo', 'ahorita lo hago'. It is not dishonesty, it is a softener. If something actually matters, agree a specific day and time and send a confirming message.",
+          "severity": "important",
+          "do": "Pin 'ahorita' down gently to a day and time, then confirm by WhatsApp",
+          "dont": "Don't plan anything around 'ahorita' meaning right now"
+        },
+        {
+          "title": "No is said eight other ways",
+          "body": "A direct refusal is rude, so no arrives as 'está difícil', 'déjame ver', 'sí, cómo no' with no follow-through, or enthusiasm with no date attached. Pressing someone for a blunt yes or no puts them in an impossible position and rarely gets you the truth. Read the hedge and offer them an easy exit.",
+          "severity": "important",
+          "do": "Treat 'está difícil' and 'déjame ver' as no and offer an alternative",
+          "dont": "Don't force someone to refuse you out loud, especially in front of others"
+        },
+        {
+          "title": "Answer '¿mande?', not '¿qué?'",
+          "body": "When a Mexican doesn't catch what you said, the standard response is '¿mande?' — a soft 'sorry, what?' — because a bare '¿qué?' sounds abrupt. It's used everywhere, though some younger Mexicans avoid it because of its colonial roots. Either way, don't bark '¿qué?' at people.",
+          "severity": "good-to-know",
+          "do": "Use '¿mande?' or '¿perdón?' when you don't catch something",
+          "dont": "Don't answer someone with a flat '¿qué?'"
+        },
+        {
+          "title": "Ask for things sideways",
+          "body": "Mexican Spanish softens requests almost to the point of poetry: '¿me regalas una servilleta?' — literally 'will you gift me a napkin' — is the entirely normal way to ask for something in a shop or restaurant, as is '¿me da…?'. Diminutives do the same work: 'un momentito', 'una cervecita'. Barking 'quiero' sounds cold and demanding.",
+          "severity": "good-to-know",
+          "do": "Use '¿me regalas…?' or '¿me da…?' plus 'por favor' for every request",
+          "dont": "Don't order with a bare 'quiero' or a pointed finger"
+        },
+        {
+          "title": "Albures, and profanity you shouldn't try",
+          "body": "Mexican humour is built on albures — layered double meanings, usually filthy, delivered deadpan — and if a table erupts and you missed the joke, you may well have been it. Laugh, don't get defensive. Also, leave the chinga-family of words alone: they carry far more weight in the room than they do on the internet.",
+          "severity": "good-to-know",
+          "do": "Take being teased as inclusion, and laugh along when you're the target",
+          "dont": "Don't deploy Mexican profanity you learned online — it lands much harder"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Mexicans present themselves carefully, and looking put together buys you goodwill in shops, offices and churches. Altitude and municipal by-laws both catch visitors out.",
+      "rules": [
+        {
+          "title": "Mexicans dress neatly, so should you",
+          "body": "Clean, pressed clothes and decent shoes are the norm in Mexico City, Guadalajara and Monterrey, and scruffy travel gear marks you out instantly. Being visibly well presented changes how you are treated in restaurants, banks and government offices. Save the technical hiking wear for actual hiking.",
+          "severity": "important",
+          "do": "Pack one smart outfit and shoes you'd wear to dinner in a city",
+          "dont": "Don't wear zip-off trousers and hiking sandals around a Mexican city"
+        },
+        {
+          "title": "Swimwear stays at the beach",
+          "body": "Walking through town in a bikini or shirtless is not normal Mexican behaviour, and several Riviera Maya municipalities have by-laws against beachwear away from the sand. Playa del Carmen, Tulum town and Cancún's centre are all places to put a shirt back on. Inland Mexico is more conservative again.",
+          "severity": "important",
+          "do": "Put a shirt and shorts on before leaving the sand",
+          "dont": "Don't walk through Tulum or Playa del Carmen town shirtless or in swimwear"
+        },
+        {
+          "title": "Churches: hat off, shoulders covered",
+          "body": "Mexican churches are working places of worship rather than monuments. Men take hats off, everyone covers shoulders, and shorts will get you a look in a cathedral. The Basílica de Guadalupe in particular is a pilgrimage site where people are weeping and crawling on their knees — dress and behave accordingly.",
+          "severity": "important",
+          "do": "Cover shoulders, remove hats, and keep your voice down inside a church",
+          "dont": "Don't wander through a mass in shorts photographing people praying"
+        },
+        {
+          "title": "Mexico City is cold after dark",
+          "body": "The capital sits at 2,240 metres, so sunny afternoons turn into genuinely cold evenings even in summer, and the sun burns harder than the temperature suggests. From roughly June to October it rains torrentially most afternoons. A jacket and a compact umbrella earn their space in the bag.",
+          "severity": "good-to-know",
+          "do": "Carry a jacket and an umbrella in Mexico City whatever the forecast says",
+          "dont": "Don't pack for CDMX as though it were a beach destination"
+        },
+        {
+          "title": "Buy the real textile, skip the costume",
+          "body": "Buying a huipil, rebozo or Otomí embroidery directly from the artisan — and paying properly for it — is genuinely welcomed, and Mexico has repeatedly and publicly called out foreign fashion brands for copying indigenous designs without credit. What doesn't land well is the novelty sombrero, poncho and stick-on moustache.",
+          "severity": "good-to-know",
+          "do": "Buy textiles from the maker, ask what the pattern means, and pay the asking price",
+          "dont": "Don't wear a fancy-dress sombrero and fake moustache, even as a joke"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Mexican business is relationship-driven and hierarchical, with a heavy layer of formality on top of considerable personal warmth. Trust is built over meals, not over email.",
+      "rules": [
+        {
+          "title": "Relationship first, agenda second",
+          "body": "The first fifteen or twenty minutes of a meeting is family, football, the flight and the city — and skipping it to open your deck marks you as cold and slightly untrustworthy. Expect a long lunch to matter more to the outcome than the meeting did. Introductions through a mutual contact are worth more than a good proposal.",
+          "severity": "important",
+          "do": "Let the small talk run its course before raising the first agenda item",
+          "dont": "Don't open a first meeting with your pricing slide"
+        },
+        {
+          "title": "Be on time, expect a wait",
+          "body": "You arrive on time; your counterpart may arrive fifteen or twenty minutes later, and it is not a slight. Monterrey runs noticeably tighter than Mexico City, and CDMX traffic is genuinely capable of eating an hour. Don't check your watch pointedly or mention the delay when they walk in.",
+          "severity": "important",
+          "do": "Arrive on time, allow an hour for CDMX traffic, and wait without comment",
+          "dont": "Don't remark on someone's lateness or use it as leverage"
+        },
+        {
+          "title": "The decision is made upstairs",
+          "body": "Mexican companies are hierarchical and the senior person decides, often after the meeting rather than in it. Junior staff will not contradict their boss in the room, so their silence is not agreement. Work out who actually signs, get access to them, and be patient with the layer in between.",
+          "severity": "important",
+          "do": "Identify the real decision-maker early and build the relationship there",
+          "dont": "Don't take a junior's enthusiasm as a commitment from the company"
+        },
+        {
+          "title": "WhatsApp is the business channel",
+          "body": "Proposals get discussed, approvals given and meetings rearranged on WhatsApp, frequently by voice note, frequently in the evening. You will be added to groups. Email exists for the formal record but nobody watches it closely, and not answering WhatsApp reads as ignoring the person.",
+          "severity": "good-to-know",
+          "do": "Share a WhatsApp number and reply to voice notes the same day",
+          "dont": "Don't insist on email-only communication and expect momentum"
+        },
+        {
+          "title": "Ask for a factura at the till",
+          "body": "A Mexican tax invoice, the factura, is a specific electronic document and it is the only thing your finance department can use. A printed ticket or card receipt is not a factura. You need to ask at the point of payment and provide your company's RFC tax details — chasing it a week later is often impossible.",
+          "severity": "good-to-know",
+          "do": "Ask '¿me puede dar factura?' before you pay, with the RFC details ready",
+          "dont": "Don't leave with just the ticket and assume you can claim it back"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Mexican public life is loud, dense, sociable and full of small economies that run entirely on coins in your pocket. Knowing where the tips go and where the camera shouldn't will make you a much better guest.",
+      "rules": [
+        {
+          "title": "Tipping is a wage, not a bonus",
+          "body": "Restaurants get ten to fifteen per cent in cash, but the wider ecosystem matters more: supermarket baggers (cerillos, often teenagers or pensioners) are paid only in tips, petrol attendants expect ten to twenty pesos, franeleros who watch or wash your parked car expect the same, and bathroom attendants take five. Keep a pocket of coins and twenty-peso notes.",
+          "severity": "important",
+          "do": "Carry 10 and 20-peso coins for baggers, petrol attendants and parking watchers",
+          "dont": "Don't walk away from a supermarket bagger or a Pemex attendant with nothing"
+        },
+        {
+          "title": "The pink carriages on the Metro",
+          "body": "Mexico City's Metro is fast, huge and five pesos flat. During operating hours the front carriages and some buses are reserved for women and children, marked in pink, and men who board get told off or fined. Let people off before you board, and keep your phone in your pocket in a crowded car.",
+          "severity": "important",
+          "do": "Check the pink signage before boarding and let passengers off first",
+          "dont": "Don't board a women-and-children carriage if you're a man"
+        },
+        {
+          "title": "Topes, and the left-blinker code",
+          "body": "Topes — speed bumps — are everywhere, often unpainted and capable of destroying a rental car's underside. On two-lane highways a truck driver flicking his left indicator is usually telling you it's clear to overtake, not that he's turning. Expect police and military checkpoints between states, and avoid intercity driving after dark in some regions.",
+          "severity": "important",
+          "do": "Slow right down for every tope and drive intercity routes in daylight",
+          "dont": "Don't assume a left indicator on a highway means the truck is turning"
+        },
+        {
+          "title": "Where the camera is not welcome",
+          "body": "Mexico is generous to photographers, with exceptions. Never film military or police checkpoints. Ask before photographing indigenous people, and be aware that in San Juan Chamula, Chiapas, photography inside the church is absolutely forbidden and enforced firmly by the community. At Día de Muertos, ask before photographing a family at a grave.",
+          "severity": "essential",
+          "do": "Ask permission for portraits, and put the camera away in Chamula's church",
+          "dont": "Don't film soldiers, police stops, or people praying without asking"
+        },
+        {
+          "title": "Noise is not rudeness",
+          "body": "Mexican streets have a soundtrack: the gas truck's jingle, the recorded voice buying old mattresses and fridges, the camote vendor's steam whistle, church bells, and fireworks at five in the morning for a saint's day. None of it is aimed at you and complaining will change nothing. Bring earplugs and enjoy the rest.",
+          "severity": "good-to-know",
+          "do": "Pack earplugs and treat the street noise as part of the experience",
+          "dont": "Don't bang on a neighbour's door about music or knock the fireworks"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Mexican identity is bound up with Catholicism, with the dead, and with a long history alongside a much larger neighbour. Two of those get treated carelessly by visitors all the time.",
+      "rules": [
+        {
+          "title": "The Virgin of Guadalupe is not a mascot",
+          "body": "Guadalupe is the emotional heart of Mexican Catholicism and is claimed even by people who never go to mass — millions walk to her basilica every December. Jokes about the apparition, scepticism delivered as cleverness, or using her image as ironic decoration will genuinely offend people who otherwise find nothing sacred.",
+          "severity": "essential",
+          "do": "Treat Guadalupe imagery and the basilica with straightforward respect",
+          "dont": "Don't joke about the apparition or wear her image as an ironic souvenir"
+        },
+        {
+          "title": "Día de Muertos is not Halloween",
+          "body": "The first and second of November are a family reunion with the dead: ofrendas built at home, cempasúchil petals laid out, food the deceased liked, and all-night vigils in cemeteries. Visitors are often warmly included. What is not welcome is treating a graveyard vigil as a party or photographing grieving families without asking.",
+          "severity": "important",
+          "do": "Accept an invitation to see an ofrenda, and ask before photographing a grave",
+          "dont": "Don't wander a cemetery vigil in costume treating it as a Halloween event"
+        },
+        {
+          "title": "'America' is a whole continent here",
+          "body": "Mexicans are North Americans, and in Spanish 'americano' means anyone from the Americas — so calling only US citizens 'Americans' grates. Use 'estadounidense' or just name the country. Related: the 1846-48 war, in which Mexico lost roughly half its territory, is taught in every school here and is not a joke.",
+          "severity": "important",
+          "do": "Say 'estadounidense' or name your country rather than 'American'",
+          "dont": "Don't make jokes about the border, the wall, or 1848"
+        },
+        {
+          "title": "Narco talk is not entertainment",
+          "body": "Asking Mexicans about cartels as though it were a television plot is crass, and in some regions genuinely unsafe for the person answering. Violence here is real, regional and wildly uneven — Mérida and Mexico City feel nothing like parts of Guerrero or Sinaloa. Take local advice on routes and neighbourhoods and leave it there.",
+          "severity": "essential",
+          "do": "Ask locals what's sensible where you're going, and follow the answer",
+          "dont": "Don't quiz strangers about cartels or joke about narcos"
+        },
+        {
+          "title": "Marriage equality, uneven reality",
+          "body": "Same-sex marriage has been legal in all 32 Mexican states since 2022, and Mexico City is among Latin America's most open cities, with an enormous Pride. Attitudes in small towns and rural areas are far more conservative, and hate crimes remain a serious problem. Straight couples holding hands or kissing in public is unremarkable everywhere.",
+          "severity": "important",
+          "do": "Enjoy CDMX and Puerto Vallarta, and read the room in small towns",
+          "dont": "Don't assume the legal position translates into social safety everywhere"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a small clinic waiting room in Guadalajara with six strangers in it. What do you do?",
+      "options": [
+        "Sit down quietly — greeting strangers would be odd",
+        "Nod at whoever happens to look up",
+        "Say 'buenos días' to the room, and 'con permiso' when you leave",
+        "Shake every person's hand individually"
+      ],
+      "answer": 2,
+      "explain": "Acknowledging a shared space out loud is basic Mexican courtesy. Shaking six strangers' hands in a clinic would be too much.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You're introduced to your Mexican colleague's 70-year-old mother, Rosa Martínez Cruz. How do you address her?",
+      "options": [
+        "'Tú', to be warm and friendly straight away",
+        "By her first name, Rosa, from the start",
+        "'Usted', and 'Señora Cruz'",
+        "'Usted', and 'Señora Martínez'"
+      ],
+      "answer": 3,
+      "explain": "Usted is required for an older person you've just met, and the first surname — the father's — is the one you use.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "It's 12:30pm in Mexico City and the restaurant everyone recommended is nearly empty. Why?",
+      "options": [
+        "It's closed for a siesta and just left the doors open",
+        "Comida, the main meal, runs from about 2 to 4pm",
+        "Mexicans mostly eat lunch at their desks",
+        "You're in a business district on a public holiday"
+      ],
+      "answer": 1,
+      "explain": "Mexico eats its main meal in the middle of the afternoon. Arrive at half past twelve and you'll have the place to yourself.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "A plate of tacos al pastor arrives with a knife and fork placed beside it. What do you do?",
+      "options": [
+        "Ignore the cutlery, pick it up and tilt your head",
+        "Cut each taco in half so it's easier to manage",
+        "Eat the filling with the fork and leave the tortilla",
+        "Ask for a larger tortilla to build one big taco"
+      ],
+      "answer": 0,
+      "explain": "Tacos are hand food, full stop. Tilt your head, not the taco, and add lime and salsa to your own taste.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "A friend invites you to a house party in Mexico City at 8pm. When should you turn up?",
+      "options": [
+        "7:50pm, to be safely early",
+        "8:00pm exactly",
+        "Between 8:30 and 9:00",
+        "After 11, once things are properly going"
+      ],
+      "answer": 2,
+      "explain": "Thirty to sixty minutes late is the correct arrival at a Mexican home. On the dot catches your host mid-preparation.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You're taking flowers to a Mexican host's dinner. Which do you avoid?",
+      "options": [
+        "White roses",
+        "Marigolds (cempasúchil)",
+        "Sunflowers",
+        "Lilies"
+      ],
+      "answer": 1,
+      "explain": "Cempasúchil is the flower that guides the dead home at Día de Muertos — a strange thing to hand someone before dinner.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "The plumber says he'll come 'ahorita'. What should you plan for?",
+      "options": [
+        "Within five minutes",
+        "Within the hour, guaranteed",
+        "Precisely when he said",
+        "Anywhere from soon to never — pin down a day and confirm it"
+      ],
+      "answer": 3,
+      "explain": "'Ahorita' is a softener, not a time. If it matters, agree a specific slot and send a confirming message.",
+      "difficulty": 1,
+      "category": "communication"
+    },
+    {
+      "q": "You ask a Mexican colleague to take on extra work. She says 'está difícil, déjame ver.' What is she telling you?",
+      "options": [
+        "A soft no — don't press her for a blunt refusal",
+        "She needs a deadline extension to do it",
+        "She's opening a negotiation about money",
+        "Yes, but she'd like help with it"
+      ],
+      "answer": 0,
+      "explain": "Flat refusals are considered rude, so no arrives dressed as difficulty or delay. Offer her an easy way out.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You're walking from the beach into the centre of Playa del Carmen. What do you put on?",
+      "options": [
+        "Nothing — swimwear is normal all over town",
+        "A shirt and shorts; some Riviera Maya towns have by-laws about beachwear in the centre",
+        "Long trousers and closed shoes, which are legally required",
+        "Just a hat; shirts aren't really expected"
+      ],
+      "answer": 1,
+      "explain": "Beachwear belongs on the beach in Mexico, and several Riviera Maya municipalities have rules about walking around town in it.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You're visiting the Basílica de Guadalupe on 12 December. What's the right approach?",
+      "options": [
+        "Wear whatever you like — it's essentially a tourist site",
+        "Bring a drone for the crowd shots",
+        "Cover your shoulders, take your hat off, and stay out of the pilgrims' way",
+        "Push to the front to photograph the worshippers close up"
+      ],
+      "answer": 2,
+      "explain": "December 12 draws millions of pilgrims, some approaching on their knees. It is a day of devotion, not a photo opportunity.",
+      "difficulty": 3,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your Monterrey meeting is at 10am. You arrive at 10 and your counterpart appears at 10:20. What does it mean?",
+      "options": [
+        "He's signalling that you're a low priority",
+        "Very little — it's within normal tolerance, and you were right to be on time",
+        "The meeting has effectively been cancelled",
+        "You should arrive late next time to even things out"
+      ],
+      "answer": 1,
+      "explain": "You're expected to be punctual; a modest delay from the other side is normal and shouldn't be remarked on.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You pay for a client dinner in Mexico City and need to claim it on expenses. What do you ask for?",
+      "options": [
+        "A recibo de propina",
+        "The slip from the card machine",
+        "A stamped copy of the menu",
+        "A factura, giving them your company's RFC tax details"
+      ],
+      "answer": 3,
+      "explain": "The factura is a specific electronic tax invoice and the only document that counts. Ask before you pay — chasing it later rarely works.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "It's rush hour on the CDMX Metro and, as a man, you're about to board the front carriage. What's the problem?",
+      "options": [
+        "The front carriage costs more than the rest",
+        "It only stops at alternate stations",
+        "Front carriages are reserved for women and children at those hours",
+        "It's set aside for passengers with large luggage"
+      ],
+      "answer": 2,
+      "explain": "Mexico City reserves the front carriages, marked in pink, for women and children during operating hours, and it is enforced.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "You've filled up at a Pemex station and the attendant cleaned your windscreen too. What now?",
+      "options": [
+        "Hand him 10-20 pesos on top of the fuel price",
+        "Nothing — it's included in the price of the fuel",
+        "Tip 15% of the fuel bill",
+        "Tip only if you specifically asked for the windscreen"
+      ],
+      "answer": 0,
+      "explain": "Mexican petrol stations are staffed and attendants live on tips, like supermarket baggers and the franeleros who watch parked cars.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You're in San Juan Chamula, Chiapas, and the church interior is extraordinary. Can you photograph it?",
+      "options": [
+        "Yes, as long as you don't use flash",
+        "No — photography inside is absolutely forbidden and firmly enforced",
+        "Yes, once you've paid the entrance fee",
+        "Only the exterior and the main altar"
+      ],
+      "answer": 1,
+      "explain": "Chamula enforces its own rules through the community, and cameras have been confiscated. Put the phone away entirely.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "A Mexican friend asks where you're from and you answer 'America'. Why the raised eyebrow?",
+      "options": [
+        "It sounds like you're dodging the question",
+        "In Spanish 'América' also means the USA only",
+        "You're expected to name your state instead",
+        "Mexicans are Americans too — say 'estadounidense' or name your country"
+      ],
+      "answer": 3,
+      "explain": "In Spanish, América is the whole continent. Claiming the word for one country lands as a small erasure of everyone else's.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Buenos días",
+      "roman": "Buenos días",
+      "english": "Good morning / hello",
+      "context": "Say it entering any shop, lift or waiting room; tardes after 12"
+    },
+    {
+      "native": "Muchas gracias",
+      "roman": "Muchas gracias",
+      "english": "Thank you very much",
+      "context": "The reply is 'de nada' or, very Mexican, 'con gusto'"
+    },
+    {
+      "native": "Por favor",
+      "roman": "Por favor",
+      "english": "Please",
+      "context": "Attach it to every request; bare requests sound demanding"
+    },
+    {
+      "native": "Disculpe",
+      "roman": "Disculpe",
+      "english": "Excuse me",
+      "context": "To get attention or squeeze past; 'con permiso' to leave a room"
+    },
+    {
+      "native": "Lo siento",
+      "roman": "Lo siento",
+      "english": "I'm sorry",
+      "context": "For a real apology or condolence, not for bumping into someone"
+    },
+    {
+      "native": "Hasta luego",
+      "roman": "Hasta luego",
+      "english": "Goodbye / see you later",
+      "context": "The everyday farewell, said as you leave any shop or room"
+    },
+    {
+      "native": "Provecho",
+      "roman": "Provecho",
+      "english": "Enjoy your meal",
+      "context": "To any table you pass while they're eating; answer 'gracias'"
+    },
+    {
+      "native": "¿Cuánto cuesta?",
+      "roman": "¿Cuánto cuesta?",
+      "english": "How much does it cost?",
+      "context": "For markets and street stalls where nothing carries a price tag"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Say 'buenos días' to every room you enter, and 'con permiso' as you leave",
+    "Eat lunch at 2pm — a restaurant that's empty at noon isn't a bad one",
+    "Tip 10-15%, and keep 10 and 20-peso coins for baggers and attendants",
+    "Never cut a taco with cutlery; tilt your head instead",
+    "Arrive 30-60 minutes late to a house party, and on time to a meeting",
+    "Say 'provecho' to any table you walk past while they're eating",
+    "Ask for a factura at the till if you need the expense for work",
+    "Use usted with anyone older, senior, or serving you until told otherwise"
+  ],
+  "taboos": [
+    {
+      "title": "Joking about the Virgin of Guadalupe",
+      "why": "She is the emotional centre of Mexican identity, claimed even by the non-religious, and mockery lands as a personal insult rather than a joke about faith."
+    },
+    {
+      "title": "Photographing inside San Juan Chamula's church",
+      "why": "Photography there is absolutely forbidden and enforced by the community itself; cameras and phones have been confiscated from visitors."
+    },
+    {
+      "title": "Buying drugs, however casually",
+      "why": "Possession of tiny quantities was decriminalised in principle in 2009, but police still detain foreigners, and buying puts money directly into violent supply chains."
+    },
+    {
+      "title": "Calling only US citizens 'Americans'",
+      "why": "In Spanish, América is the whole continent and Mexicans are North Americans too — say 'estadounidense' or simply name the country."
+    },
+    {
+      "title": "Wearing a novelty sombrero and fake moustache",
+      "why": "It reads as costume-shop mockery, especially in a country that has spent years objecting to its culture being borrowed without credit."
+    },
+    {
+      "title": "Filming military or police checkpoints",
+      "why": "It can escalate a routine stop into a serious problem very quickly, and in some regions it puts bystanders at risk too."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Tapping or striking your own elbow",
+      "meaning": "Calling someone 'codo' — stingy, tight-fisted. Funny among friends, insulting to a stranger.",
+      "warning": true
+    },
+    {
+      "gesture": "Beckoning with palm up and one finger",
+      "meaning": "Rude and dismissive. Beckon with palm down and all fingers scooping toward you.",
+      "warning": true
+    },
+    {
+      "gesture": "Pulling down your lower eyelid",
+      "meaning": "'Aguas' — watch out, be careful, or that person isn't to be trusted.",
+      "warning": false
+    },
+    {
+      "gesture": "Miming a signature on your palm",
+      "meaning": "The universal Mexican request for the bill; catch the waiter's eye and do it.",
+      "warning": false
+    },
+    {
+      "gesture": "Kissing the cross made by thumb and index finger",
+      "meaning": "Done after crossing oneself, often when passing a church. Common and sincere.",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Cinco de Mayo is a far bigger party in the United States than in Mexico, where it is mostly a Puebla affair — independence is celebrated on 16 September.",
+    "Mexico City is built on a drained lake bed and is still sinking, with parts of the historic centre several metres lower than they were a century ago.",
+    "Mexico recognises 68 indigenous languages with hundreds of variants, and Nahuatl alone gave English chocolate, tomato, avocado and chilli.",
+    "The Mexico City Metro gives every station its own pictogram, designed in 1969 so that riders who couldn't read could still navigate the system.",
+    "Mexico has produced more silver than anywhere else on earth for centuries and is still the world's largest producer.",
+    "No other country in the Americas has as many UNESCO World Heritage sites as Mexico."
+  ],
+  "tipping": {
+    "summary": "Tip widely and in cash — many service workers here are paid mainly or entirely in propina",
+    "restaurant": "10-15%; check the bill for 'propina incluida'",
+    "taxi": "Not expected; round up if they help with bags",
+    "hotel": "20-50 pesos a bag; 20-50 pesos a night for housekeeping",
+    "cafeBar": "Coins in the jar; 10-15% for table service"
+  },
+  "bestPhrase": "Provecho (enjoy your meal) — say it to any table you walk past"
+}

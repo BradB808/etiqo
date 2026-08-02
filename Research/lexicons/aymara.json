@@ -1,0 +1,70 @@
+{
+  "code": "aymara",
+  "language": "Aymara",
+  "pronunciationTips": [
+    "j is an English h. Jisa is 'HEE-sa' and jichha is 'HEE-cha'.",
+    "x is a scrape at the back of the throat, like Scottish 'loch'. q is made in the same place but harder and deeper.",
+    "An apostrophe after k, p, t or ch is a sharp pop of air, not a pause. Manq'a is 'MAN-ka' with a kick on the k.",
+    "Stress falls on the second to last syllable. A vowel with two dots, like ä, is simply held longer."
+  ],
+  "note": "Aymara is co-official in Bolivia and Peru, but signs and counters run on Spanish, so some entries are the Spanish words people use.",
+  "words": [
+    { "native": "Kamisaraki", "roman": "ka-mee-sa-RA-kee", "english": "hello", "category": "greetings" },
+    { "native": "Jikisiñkama", "roman": "hee-kee-seen-KA-ma", "english": "goodbye", "category": "greetings" },
+    { "native": "Mira", "roman": "mee-RA", "english": "please", "category": "greetings" },
+    { "native": "Yuspagara", "roman": "yoos-pa-GA-ra", "english": "thank you", "category": "greetings" },
+    { "native": "Pampachita", "roman": "pam-pa-CHEE-ta", "english": "sorry", "category": "greetings" },
+    { "native": "Jisa", "roman": "HEE-sa", "english": "yes", "category": "greetings" },
+    { "native": "Janiwa", "roman": "ha-NEE-wa", "english": "no", "category": "greetings" },
+
+    { "native": "Uma", "roman": "OO-ma", "english": "water", "category": "survival" },
+    { "native": "Manq'a", "roman": "MAN-ka, with a pop on the k", "english": "food", "category": "survival" },
+    { "native": "Baño", "roman": "BA-nyo", "english": "toilet", "category": "survival" },
+    { "native": "Yanapa", "roman": "ya-NA-pa", "english": "help", "category": "survival" },
+    { "native": "Janiwa entindkti", "roman": "ha-NEE-wa en-TEEND-ktee", "english": "I don't understand", "category": "survival" },
+    { "native": "Inglés aru yatitati?", "roman": "een-GLES A-roo ya-tee-TA-tee", "english": "do you speak English", "category": "survival" },
+    { "native": "Qhawqhasa?", "roman": "KHAW-kha-sa", "english": "how much", "category": "survival" },
+    { "native": "Kawkisa?", "roman": "KAW-kee-sa", "english": "where is", "category": "survival" },
+
+    { "native": "Maya", "roman": "MA-ya", "english": "one", "category": "numbers" },
+    { "native": "Paya", "roman": "PA-ya", "english": "two", "category": "numbers" },
+    { "native": "Kimsa", "roman": "KEEM-sa", "english": "three", "category": "numbers" },
+    { "native": "Pusi", "roman": "POO-see", "english": "four", "category": "numbers" },
+    { "native": "Phisqa", "roman": "PEES-ka, with a puff on the p", "english": "five", "category": "numbers" },
+    { "native": "Suxta", "roman": "SOOKH-ta", "english": "six", "category": "numbers" },
+    { "native": "Paqallqu", "roman": "pa-KAL-koo", "english": "seven", "category": "numbers" },
+    { "native": "Kimsaqallqu", "roman": "keem-sa-KAL-koo", "english": "eight", "category": "numbers" },
+    { "native": "Llätunka", "roman": "lyaa-TOON-ka", "english": "nine", "category": "numbers" },
+    { "native": "Tunka", "roman": "TOON-ka", "english": "ten", "category": "numbers" },
+
+    { "native": "Ch'iqa", "roman": "CHEE-ka, with a pop on the ch", "english": "left", "category": "directions" },
+    { "native": "Kupi", "roman": "KOO-pee", "english": "right", "category": "directions" },
+    { "native": "Chiqaki", "roman": "chee-KA-kee", "english": "straight on", "category": "directions" },
+    { "native": "Akana", "roman": "a-KA-na", "english": "here", "category": "directions" },
+    { "native": "Terminal", "roman": "ter-mee-NAL", "english": "bus station", "category": "directions" },
+    { "native": "Aeropuerto", "roman": "a-e-ro-PWER-to", "english": "airport", "category": "directions" },
+
+    { "native": "Cuenta", "roman": "KWEN-ta", "english": "bill", "category": "food" },
+    { "native": "Menú", "roman": "me-NOO", "english": "menu", "category": "food" },
+    { "native": "Vegetariano", "roman": "ve-he-ta-ree-A-no", "english": "vegetarian", "category": "food" },
+    { "native": "Jani aycha", "roman": "HA-nee AY-cha", "english": "no meat", "category": "food" },
+    { "native": "Muxsa", "roman": "MOOKH-sa", "english": "delicious", "category": "food" },
+    { "native": "Kuka mati", "roman": "KOO-ka MA-tee", "english": "coca tea", "category": "food" },
+    { "native": "Alergia", "roman": "a-ler-HEE-a", "english": "allergy", "category": "food" },
+
+    { "native": "Qullqi", "roman": "KOOL-kee", "english": "money", "category": "shopping" },
+    { "native": "Efectivo", "roman": "e-fek-TEE-vo", "english": "cash", "category": "shopping" },
+    { "native": "Tarjeta", "roman": "tar-HE-ta", "english": "card", "category": "shopping" },
+    { "native": "Wali chanini", "roman": "WA-lee cha-NEE-nee", "english": "expensive", "category": "shopping" },
+    { "native": "Recibo", "roman": "re-SEE-bo", "english": "receipt", "category": "shopping" },
+
+    { "native": "Jichhüru", "roman": "hee-CHOO-roo", "english": "today", "category": "time" },
+    { "native": "Qharüru", "roman": "kha-ROO-roo", "english": "tomorrow", "category": "time" },
+    { "native": "Jichha", "roman": "HEE-cha", "english": "now", "category": "time" },
+    { "native": "Qhawqha horasa?", "roman": "KHAW-kha O-ra-sa", "english": "what time is it", "category": "time" },
+
+    { "native": "Policía", "roman": "po-lee-SEE-a", "english": "police", "category": "emergency" },
+    { "native": "Qulliri", "roman": "kool-YEE-ree", "english": "doctor", "category": "emergency" },
+    { "native": "Chhaqhtwa", "roman": "chakh-TWA", "english": "I'm lost", "category": "emergency" }
+  ]
+}

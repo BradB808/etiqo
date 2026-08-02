@@ -1,0 +1,464 @@
+{
+  "id": "sz",
+  "tagline": "A kingdom that still runs on respect and ritual",
+  "overview": "Eswatini is a small, green, mountainous kingdom where the monarchy is not ceremonial decoration but the living centre of law, land and identity — King Mswati III is the Ngwenyama and his mother the Ndlovukati, and the annual Incwala and Umhlanga ceremonies still stop the country. Daily life is warm, unhurried and heavily coded by age: you greet before you ask, you take things with two hands, and you lower yourself in front of elders and chiefs. English runs the offices and siSwati runs everything else, and a visitor who learns 'Sawubona' and slows down will be treated remarkably well.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 2,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 5,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "Sawubona",
+    "roman": "Sawubona",
+    "english": "I see you (hello)",
+    "note": "Take the three-part southern African handshake — palm, thumb grip, palm again — softly and slowly, with your left hand touching your right forearm."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Greeting in Eswatini is an obligation before it is a courtesy, and skipping it to get to your question is the fastest way to be quietly written off. SiSwati greetings change with the number of people you're addressing, so learn both forms.",
+      "rules": [
+        {
+          "title": "Sawubona for one, Sanibonani for many",
+          "body": "'Sawubona' literally means 'I see you' and is said to one person; 'Sanibonani' greets a group. The expected reply is 'Yebo' (yes), then 'Unjani?' — how are you — answered with 'Ngiyaphila' (I'm well). Do this before you ask for directions, prices or anything else, every single time.",
+          "severity": "essential",
+          "do": "Say 'Sawubona' and ask 'Unjani?' before you ask for anything",
+          "dont": "Don't open with your question, however brief you think it is"
+        },
+        {
+          "title": "The handshake is soft and long",
+          "body": "Shake in three parts — normal palm grip, thumbs interlocked, back to palm — and keep it gentle and unhurried. With an elder or an official, rest your left hand on your own right forearm or wrist as you shake. A brisk, hard, one-pump handshake reads as brusque and slightly hostile here.",
+          "severity": "important",
+          "do": "Support your right forearm with your left hand when greeting elders",
+          "dont": "Don't squeeze hard or pull your hand away after one pump"
+        },
+        {
+          "title": "Babe and Make, and getting lower",
+          "body": "Address any older man as 'Babe' (father, roughly sir) and any older woman as 'Make' (mother, roughly ma'am) — it is the everyday respectful form, not an intimacy. Bend your knees slightly or dip your head when greeting a chief or an elder, and never stand over someone seated while you talk to them.",
+          "severity": "important",
+          "do": "Call older men Babe and older women Make, and sit or crouch to talk",
+          "dont": "Don't stand over a seated elder or address a chief by his first name"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "The everyday plate is sishwala — stiff maize porridge — with beans, greens, pumpkin or stewed meat, often with emasi, thick soured milk, poured over. Weekends are braai weekends, shared with South Africa, and the drink of the season is buganu, marula beer.",
+      "rules": [
+        {
+          "title": "Wash first, then eat with your right hand",
+          "body": "Someone will bring a basin and a jug round before the meal; hold your hands out over the bowl. Sishwala is pinched off with the right hand, rolled, and used to scoop up the relish. The left hand stays out of the food and out of any exchange of plates, money or gifts.",
+          "severity": "essential",
+          "do": "Rinse your hands over the offered basin and eat with the right hand only",
+          "dont": "Don't pass a plate, a note or a piece of food with your left hand"
+        },
+        {
+          "title": "Elders eat first, and you wait",
+          "body": "Seating and serving follow age and status: the head of the homestead and older men are served before younger people, and guests are given the best of what's there. Wait to be shown where to sit and don't lift your hand to the bowl until the eldest person has started. Finishing what you take matters — leaving food is read as a comment on the household.",
+          "severity": "important",
+          "do": "Wait to be seated, let the eldest start, and clear what you take",
+          "dont": "Don't help yourself first or leave half a plate untouched"
+        },
+        {
+          "title": "Marula season is a national event",
+          "body": "Around February and March, women brew buganu from marula fruit and the King formally opens the season with a ceremony — being offered a cup at a homestead is a real welcome. Take a sip and praise it even if it's not to your taste. Elsewhere, Sibebe and Eswatini Beer are the local lagers, and drinking in front of much older people is done discreetly.",
+          "severity": "good-to-know",
+          "do": "Accept a cup of buganu if it's offered, and compliment the brewer",
+          "dont": "Don't refuse a first offer of homemade drink outright at a homestead"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Hospitality in Eswatini is homestead-centred: you are received by a household rather than an individual, and the layout of that household has rules of its own. Generosity outruns means, so accept graciously and bring something practical.",
+      "rules": [
+        {
+          "title": "Bring something for the household",
+          "body": "A bag of mealie meal, sugar, tea, cooking oil, a crate of soft drinks or fruit for the children all land well; personal luxury items less so. Hand it over with both hands, or with the right hand while your left touches your right wrist. Don't expect it to be opened in front of you.",
+          "severity": "important",
+          "do": "Take mealie meal, sugar, tea or a crate of drinks when visiting a home",
+          "dont": "Don't hand over a gift one-handed or expect it unwrapped on the spot"
+        },
+        {
+          "title": "Two hands to receive anything",
+          "body": "Change from a shop, a plate of food, a business card, a gift — take it with both hands, or right hand supported at the wrist by the left. A one-handed grab, especially with the left, reads as arrogant. Say 'Ngiyabonga' as you take it and you'll usually get a smile back.",
+          "severity": "important",
+          "do": "Receive with both hands and say 'Ngiyabonga'",
+          "dont": "Don't snatch change or a gift with one hand while looking elsewhere"
+        },
+        {
+          "title": "The cattle byre is not yours to enter",
+          "body": "A traditional homestead is built around the sibaya, the cattle byre, which is a sacred and largely male space used for ancestral matters and formal business. Don't walk into it, don't photograph it, and don't cut through a homestead — go to the entrance, greet the head of the household, and wait to be invited in.",
+          "severity": "essential",
+          "do": "Greet at the homestead entrance and wait to be shown where to go",
+          "dont": "Don't step into or photograph the cattle byre at a homestead"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Emaswati are soft-spoken, indirect and averse to open disagreement, and the surface calm hides more than it shows. Two linguistic points matter enormously: which language you open in, and what you call the country.",
+      "rules": [
+        {
+          "title": "It is Eswatini, not Swaziland",
+          "body": "The King renamed the country the Kingdom of Eswatini in April 2018, on the fiftieth anniversary of independence. The people are emaSwati (singular liSwati), the language is siSwati, and 'Swaziland' now sounds either dated or pointed. Get this one right and you're ahead of most visitors immediately.",
+          "severity": "important",
+          "do": "Say Eswatini, emaSwati and siSwati",
+          "dont": "Don't call the country Swaziland or the people Swazilanders"
+        },
+        {
+          "title": "'We will see' means no",
+          "body": "Direct refusal is avoided, so 'maybe', 'we will try', 'I will see what I can do' and a long pause are all polite versions of no. Push twice at most, then let it go and find another route. Raising your voice or embarrassing someone in front of others ends the relationship rather than solving the problem.",
+          "severity": "important",
+          "do": "Read hesitation as a refusal and change your approach, calmly",
+          "dont": "Don't press for a yes or correct someone in front of their colleagues"
+        },
+        {
+          "title": "English opens the door, siSwati opens the room",
+          "body": "English is an official language and runs government, business, road signs and schooling, so you will be understood everywhere. But leading with 'Sawubona, unjani?' visibly changes how a conversation goes, especially outside Mbabane and Manzini. Rural elders may speak little English, so slow down and use a younger relative to interpret.",
+          "severity": "good-to-know",
+          "do": "Open in siSwati, then switch to English once you've greeted properly",
+          "dont": "Don't assume everyone in a rural homestead is comfortable in English"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Everyday dress is neat and modest, and traditional dress is not a costume — it is what people actually wear to ceremonies, church and royal occasions. The rules tighten sharply around anything connected to the monarchy.",
+      "rules": [
+        {
+          "title": "Neat, covered, and no adult shorts",
+          "body": "Men wear trousers and a collared shirt for anything official; women wear skirts or dresses at or below the knee, especially in rural areas and at churches. Shorts on an adult read as schoolwear or sportswear and will get you looked at in an office or a chief's homestead. Clean shoes count for a lot.",
+          "severity": "important",
+          "do": "Wear long trousers or a below-the-knee skirt for offices and villages",
+          "dont": "Don't wear shorts or a vest to an office, a church or a homestead"
+        },
+        {
+          "title": "Royal sites demand a wrap",
+          "body": "To enter the Ludzidzini royal village or attend a royal ceremony, women are expected to wear a skirt or a lihiya wrap rather than trousers, and men often wrap a bright emahiya cloth over their clothes. Wraps are sold at markets for very little, and wearing one at a ceremony is welcomed rather than seen as appropriation.",
+          "severity": "essential",
+          "do": "Buy a lihiya wrap and put it on before entering a royal village",
+          "dont": "Don't turn up at a royal residence or ceremony in trousers if you're a woman"
+        },
+        {
+          "title": "Red feathers and leopard skin are royal",
+          "body": "The red feathers of the ligwalagwala, the purple-crested turaco, and leopard skin are reserved for the King and the royal family, and wearing them as a souvenir or a costume is a serious offence against protocol. Buy the beadwork, the sisal baskets and the candles instead — those are yours to wear and take home.",
+          "severity": "essential",
+          "do": "Stick to beadwork and woven crafts as souvenirs and gifts",
+          "dont": "Don't wear red turaco feathers or leopard skin, even as a joke"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Business in Eswatini is personal, hierarchical and connected upward — much of the economy runs through royal-linked institutions, and introductions matter more than proposals. Formality is high; speed is not.",
+      "rules": [
+        {
+          "title": "Seniority decides everything",
+          "body": "The most senior person in the room speaks first, decides, and is greeted first, and junior staff will not contradict them. Establish who that is before the meeting and address your proposal to them, while still greeting everyone individually. Hand your business card over with the right hand or both hands, and read the one you're given before pocketing it.",
+          "severity": "important",
+          "do": "Identify and greet the most senior person first, then work down",
+          "dont": "Don't expect a junior manager to commit to anything on the spot"
+        },
+        {
+          "title": "Be on time, expect to wait",
+          "body": "You should arrive punctually; your counterpart may not, and the meeting starts when the senior person arrives. Formal gatherings often open with a prayer and a round of introductions and close with more of the same. Trying to skip to the agenda signals that you value the deal above the people, which slows everything down.",
+          "severity": "good-to-know",
+          "do": "Arrive on time and budget an hour of margin around every appointment",
+          "dont": "Don't check your watch or mention the delay when someone arrives late"
+        },
+        {
+          "title": "The ceremonial calendar closes the country",
+          "body": "Incwala, the sacred kingship ceremony, runs across December and January, and Umhlanga, the Reed Dance, takes over late August or early September — offices empty, staff travel home, and nothing gets decided. Add the King's Birthday on 19 April and Somhlolo Independence Day on 6 September. Check the dates before you book anything.",
+          "severity": "important",
+          "do": "Check the Incwala and Umhlanga dates before scheduling a business trip",
+          "dont": "Don't plan decisions or deadlines across late December or early September"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Getting around is easy and mostly relaxed, with a few local quirks around money, driving and cameras. Roadblocks are routine and entirely normal — treat them as a greeting rather than a confrontation.",
+      "rules": [
+        {
+          "title": "Rand works here, lilangeni doesn't work there",
+          "body": "The lilangeni is pegged one-to-one with the South African rand and rand notes are accepted everywhere in Eswatini, but emalangeni are not accepted in South Africa. Spend or change your emalangeni before you cross the border. Cards work in Mbabane and Manzini; carry cash for rural areas, khumbi minibuses and markets.",
+          "severity": "important",
+          "do": "Spend or change emalangeni before crossing into South Africa",
+          "dont": "Don't rely on cards outside Mbabane, Manzini and the main lodges"
+        },
+        {
+          "title": "Drive on the left, watch for livestock",
+          "body": "Traffic keeps left and the main routes are decent, but cattle and goats wander onto roads and rural driving after dark is genuinely risky. Police roadblocks are frequent: slow down, greet the officer, hand over your licence with both hands, and answer politely. Never offer money — attempting a bribe turns a routine stop into a serious problem.",
+          "severity": "essential",
+          "do": "Greet the officer at a roadblock and hand documents over with both hands",
+          "dont": "Don't drive rural roads at night or offer cash to get waved through"
+        },
+        {
+          "title": "The camera has royal limits",
+          "body": "Do not photograph the King, royal residences, the royal kraal, police or military installations. Incwala is a sacred ceremony where photography is heavily restricted or barred outright, while Umhlanga is publicly photographed — but ask a guide what's allowed on the day, and never wander into the dancers' ranks with a camera. Ask individuals before you photograph them.",
+          "severity": "essential",
+          "do": "Ask your guide what's permitted before photographing any ceremony",
+          "dont": "Don't photograph the King, royal residences, police or military sites"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Eswatini is overwhelmingly Christian and simultaneously deeply attached to ancestral practice, and most people see no contradiction. The monarchy sits above both, and it is the one subject where a casual foreign opinion causes real harm.",
+      "rules": [
+        {
+          "title": "The King is not a topic",
+          "body": "Stand when the King passes, don't point at him, don't turn your back on him, and don't joke about the monarchy. Political parties have been barred from contesting elections since 1973 and the 2021 pro-democracy protests were suppressed with significant loss of life. A foreigner's opinion costs the foreigner little and can cost a local a great deal.",
+          "severity": "essential",
+          "do": "Let emaSwati raise politics if they want to, and listen without pushing",
+          "dont": "Don't criticise the King or the monarchy in public, or joke about them"
+        },
+        {
+          "title": "Ancestors and churches share the space",
+          "body": "Around nine in ten emaSwati are Christian, with Zionist churches especially strong, and most families also honour the emadloti, the ancestors, through a sangoma or inyanga. Both are treated with complete seriousness — don't call traditional healing superstition, and don't be surprised when a Sunday service and an ancestral ritual sit in the same week.",
+          "severity": "important",
+          "do": "Treat traditional healers and church leaders with the same respect",
+          "dont": "Don't describe ancestral practice as superstition or a tourist attraction"
+        },
+        {
+          "title": "LGBTQ+ status is legally unsettled",
+          "body": "Sodomy remains a common-law offence in Eswatini, applying to men, though prosecutions are effectively unknown. There is no legal recognition or anti-discrimination protection, and the government refused to register the country's main LGBTQ+ organisation even after a 2023 Supreme Court ruling in its favour. Social attitudes are conservative and discretion is strongly advised.",
+          "severity": "essential",
+          "do": "Be discreet and travel as friends or colleagues",
+          "dont": "Don't be openly affectionate with a same-sex partner in public here"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You need directions in a Manzini market. How do you start?",
+      "options": [
+        "Point at your map and ask 'excuse me, where is...?'",
+        "'Sawubona, unjani?' first, then ask your question",
+        "Ask the youngest person, who's most likely to speak English",
+        "Wait until someone notices you're lost and offers help"
+      ],
+      "answer": 1,
+      "explain": "Greeting comes before every request in Eswatini, and 'Sawubona' — literally 'I see you' — plus 'how are you' costs ten seconds and transforms the response you get.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "A shopkeeper hands you your change. What's the correct way to take it?",
+      "options": [
+        "One hand, quickly, so you don't hold up the queue",
+        "Your left hand, keeping the right free for the bag",
+        "Both hands, or the right supported at the wrist by the left",
+        "Ask her to put it on the counter to avoid touching"
+      ],
+      "answer": 2,
+      "explain": "Receiving with two hands, or the right hand supported by the left, is the visible mark of respect across Eswatini. A one-handed grab reads as arrogance.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You arrive at a rural homestead to meet a family. Where should you not go?",
+      "options": [
+        "The kitchen hut, which is a women's working space",
+        "Anywhere behind the main house without an escort",
+        "The vegetable garden, which is spiritually protected",
+        "The sibaya — the cattle byre — which is a sacred space"
+      ],
+      "answer": 3,
+      "explain": "The cattle byre sits at the heart of a homestead and is used for ancestral and formal matters. Walking into it or photographing it uninvited causes real offence.",
+      "difficulty": 3,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You've asked a contact to get you a permit by Friday. He says 'we will see what we can do.' What does that mean?",
+      "options": [
+        "It's confirmed — that's a standard yes in siSwati English",
+        "He wants an incentive before he commits",
+        "It's a polite no, or at best a strong maybe",
+        "He needs you to put the request in writing"
+      ],
+      "answer": 2,
+      "explain": "Direct refusal is avoided here, so 'we will see', 'maybe' and long pauses do the work of no. Press twice at most, then find another route.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You're a woman invited to a ceremony at the Ludzidzini royal village. What do you wear?",
+      "options": [
+        "A skirt or a lihiya wrap rather than trousers",
+        "Smart trousers and a jacket, as for any formal event",
+        "Whatever you like — dress rules apply only to emaSwati",
+        "Red feathers, to show respect for the royal household"
+      ],
+      "answer": 0,
+      "explain": "Royal residences and ceremonies expect a skirt or a lihiya wrap on women rather than trousers, and wraps cost very little at any market. Red feathers are royalty-only.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You're planning a business trip and looking at late December. What's the problem?",
+      "options": [
+        "It's the rainy season and the roads are impassable",
+        "Government offices only take appointments in the mornings",
+        "Incwala, the sacred kingship ceremony, effectively closes the country",
+        "The border with South Africa shuts over the holiday period"
+      ],
+      "answer": 2,
+      "explain": "Incwala runs across December and January and Umhlanga takes late August or early September. Offices empty out and no decisions get made in either window.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "You're stopped at a police roadblock on the way to Hlane. What do you do?",
+      "options": [
+        "Stay in the car and hold your licence up to the window",
+        "Slip a note in with your documents to speed things along",
+        "Ask why you've been stopped before handing anything over",
+        "Greet the officer and hand over your licence with both hands"
+      ],
+      "answer": 3,
+      "explain": "Roadblocks are routine rather than adversarial. Greet, be polite, use two hands — and never offer money, which turns a two-minute stop into a serious offence.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You've got 600 emalangeni left and you're crossing into South Africa tomorrow. What should you do?",
+      "options": [
+        "Nothing — the lilangeni is legal tender across the border",
+        "Spend or change it before you leave; it won't be accepted in SA",
+        "Change it into rand at a much better rate on the other side",
+        "Keep it for your return trip — the rate moves in your favour"
+      ],
+      "answer": 1,
+      "explain": "The lilangeni is pegged one-to-one to the rand and rand is accepted throughout Eswatini, but the arrangement only works one way — emalangeni are useless in South Africa.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "At dinner in a homestead the eldest man hasn't started eating yet. What do you do?",
+      "options": [
+        "Start — as the guest you're expected to go first",
+        "Ask him whether he'd like you to begin",
+        "Wait until he has started, then eat with your right hand",
+        "Take a small amount now so the food doesn't get cold"
+      ],
+      "answer": 2,
+      "explain": "Serving and starting follow age and status. Waiting for the eldest is basic courtesy, and the right hand alone touches the food and the shared bowl.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "A local at a bar asks what you think of the King. What's the wise response?",
+      "options": [
+        "Give an honest political opinion — you're a foreigner, so it's fine",
+        "Say you're a guest here and turn the conversation elsewhere",
+        "Repeat what you read in the international press about 2021",
+        "Ask him what he thinks first, then agree with him"
+      ],
+      "answer": 1,
+      "explain": "Criticism of the monarchy carries real consequences for emaSwati even when it carries none for you. Political parties can't contest elections and the 2021 protests were suppressed.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Sawubona",
+      "roman": "Sawubona",
+      "english": "Hello (to one person)",
+      "context": "'Sanibonani' to a group; the reply to both is 'Yebo'"
+    },
+    {
+      "native": "Unjani?",
+      "roman": "Unjani?",
+      "english": "How are you?",
+      "context": "Follows every hello; answer 'Ngiyaphila' — I am well"
+    },
+    {
+      "native": "Ngiyabonga",
+      "roman": "Ngiyabonga",
+      "english": "Thank you",
+      "context": "Say it as you take anything with both hands"
+    },
+    {
+      "native": "Ngiyacela",
+      "roman": "Ngiyacela",
+      "english": "Please / I request",
+      "context": "Put it in front of any request to soften it"
+    },
+    {
+      "native": "Ncesi",
+      "roman": "Ncesi",
+      "english": "Sorry / excuse me",
+      "context": "For squeezing past, interrupting, or a genuine apology"
+    },
+    {
+      "native": "Sala kahle",
+      "roman": "Sala kahle",
+      "english": "Goodbye (stay well)",
+      "context": "Said to whoever stays; 'Hamba kahle' to whoever leaves"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Greet with 'Sawubona' and ask 'Unjani?' before any request",
+    "Take and give everything with both hands, never the left alone",
+    "Say Eswatini, not Swaziland — it was renamed in 2018",
+    "Call older men Babe and older women Make",
+    "No photos of the King, royal residences, police or Incwala",
+    "Spend your emalangeni before crossing into South Africa"
+  ],
+  "taboos": [
+    {
+      "title": "Calling the country Swaziland",
+      "why": "The King renamed it the Kingdom of Eswatini in April 2018 at the fiftieth independence anniversary. Using the old name sounds either uninformed or deliberately pointed."
+    },
+    {
+      "title": "Wearing red turaco feathers or leopard skin",
+      "why": "Both are reserved for the King and the royal family. Wearing them as a souvenir or a costume is a genuine breach of royal protocol, not a fashion choice."
+    },
+    {
+      "title": "Photographing the King or Incwala",
+      "why": "Incwala is a sacred kingship ritual with heavy photography restrictions, and images of the King are tightly controlled. Cameras get confiscated and people get detained."
+    },
+    {
+      "title": "Pointing your index finger at someone",
+      "why": "Pointing directly at a person is aggressive and dismissive here. Gesture with an open hand, or indicate with a nod of the chin, the way emaSwati do."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "The three-part handshake",
+      "meaning": "Palm grip, thumbs interlocked, back to palm — soft and unhurried. Universal across the region and the easiest way to start well.",
+      "warning": false
+    },
+    {
+      "gesture": "Bending the knees slightly when greeting",
+      "meaning": "A small dip or bow when meeting an elder, a chief or anyone senior. It costs nothing and is noticed immediately.",
+      "warning": false
+    },
+    {
+      "gesture": "Pointing with one finger",
+      "meaning": "Reads as rude and confrontational when aimed at a person. Use an open hand or a lift of the chin instead.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Eswatini renamed itself in 2018 by royal proclamation, partly because 'Swaziland' was so often confused abroad with Switzerland.",
+    "Sibebe Rock, just outside Mbabane, is the largest exposed granite dome on earth and the world's second-largest monolith after Uluru.",
+    "At Umhlanga, the Reed Dance, tens of thousands of unmarried young women cut reeds and present them to the Queen Mother at Ludzidzini each August or September.",
+    "Lion Cavern at Ngwenya is among the oldest known mines anywhere — people were digging haematite there roughly 43,000 years ago."
+  ],
+  "tipping": {
+    "summary": "Expected in restaurants and for guides, following South African norms — around 10%",
+    "restaurant": "10% if no service charge is already on the bill",
+    "taxi": "Round up; agree khumbi and taxi fares before setting off",
+    "hotel": "E10-20 a bag; a little for housekeeping at the end of a stay",
+    "cafeBar": "Round up, and E5-10 for a car guard watching your vehicle"
+  },
+  "bestPhrase": "Sawubona (I see you) — the siSwati hello, and literally an acknowledgement that you exist"
+}

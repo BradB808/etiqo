@@ -1,0 +1,464 @@
+{
+  "id": "ht",
+  "tagline": "Onè ak respè — greet first, business after",
+  "overview": "Haiti is the country that ended slavery by winning a war against it, declaring independence on 1 January 1804 as the world's first Black republic, and that history is not background here — it is the frame through which Haitians understand themselves and you. Daily life runs on Kreyòl, on proverbs, on church and on Vodou, all at once, and on a courtesy that is more formal than the Caribbean stereotype: you greet before you ask, you dress properly, you call at the door before you walk through it. It is also a country in acute crisis, with armed groups controlling much of the capital and most governments advising against all travel, so anyone going needs current advice and trusted local people, not improvisation.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 2,
+    "directness": 3,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "Bonjou",
+    "roman": "Bonjou",
+    "english": "Good day / hello",
+    "note": "Said to every person in the room with a handshake, and to friends with a cheek kiss; after roughly midday it becomes 'bonswa', and at a doorway you call 'Onè!' and wait for the household to answer 'Respè!' before stepping in."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Haitian courtesy is verbal and formal, and the greeting is the whole foundation of it. A visitor who greets properly is forgiven almost anything else; one who doesn't is simply a rude person, not a foreigner.",
+      "rules": [
+        {
+          "title": "Onè! — announce yourself at the door",
+          "body": "You don't walk into a yard or a house unannounced. You call 'Onè' — honour — at the gate or door, and the household answers 'Respè' — respect — which is your invitation to come in. It is old, it is universal, and doing it as a foreigner produces genuine pleasure; walking straight in produces the opposite.",
+          "severity": "important",
+          "do": "Call 'Onè!' at the gate and wait for 'Respè!' before you step inside",
+          "dont": "Don't walk into a yard, house or shop without announcing yourself"
+        },
+        {
+          "title": "Bonjou before noon, bonswa after",
+          "body": "Haitians switch from 'bonjou' to 'bonswa' around midday, not at dusk, and one of them is the first word out of your mouth in every shop, tap-tap, office and waiting room. You greet each individual present, not the room in general, with a handshake; friends and women exchange one or two cheek kisses. Failing to greet is the classic foreigner sin here and it is read as contempt rather than shyness.",
+          "severity": "essential",
+          "do": "Greet each person present by hand before you say anything else",
+          "dont": "Don't open with your question, and don't say 'bonjou' in the afternoon"
+        },
+        {
+          "title": "Titles, elders, and being called 'blan'",
+          "body": "Use Monsieur and Madame with people you don't know well, and professional titles — Doktè, Pastè, Enjenyè — are used freely and matter. Older adults are 'tonton' and 'matant', uncle and auntie, regardless of relation. You will be called 'blan', which means foreigner rather than white and gets applied to Haitian-Americans and visiting Africans too — it isn't an insult, so don't bristle.",
+          "severity": "good-to-know",
+          "do": "Use Monsieur, Madame and professional titles until you're told otherwise",
+          "dont": "Don't take 'blan' as an insult — it means foreigner, not white"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Haitian food is the best-kept secret in the Caribbean: griot, pikliz, rice with djon-djon mushrooms, legim, fried plantain, and a national soup that is also a political statement.",
+      "rules": [
+        {
+          "title": "Soup joumou is the first of January",
+          "body": "On Independence Day every Haitian household eats soup joumou, a rich squash soup that enslaved Haitians were forbidden to eat under French rule and that the free republic claimed on its first morning. UNESCO listed it as intangible heritage in 2021. If you are offered a bowl on 1 January, you eat it, you say it's delicious, and you understand you have been included in something.",
+          "severity": "important",
+          "do": "Accept a bowl of soup joumou on 1 January and know what it means",
+          "dont": "Don't treat New Year's soup as just another meal or turn it down"
+        },
+        {
+          "title": "Cutlery, portions and praising the cook",
+          "body": "Rice, griot and legim are eaten with a fork and spoon rather than the hand — this is not West Africa — and you wait to be served rather than helping yourself. Portions arrive enormous and finishing yours is a compliment, so ask for less at the start rather than leaving half. Pikliz, the ferocious pickled cabbage and scotch bonnet slaw, goes on everything; use less than you think.",
+          "severity": "important",
+          "do": "Wait to be served, use cutlery, and ask for a small plate if you want one",
+          "dont": "Don't help yourself first or leave half a plate uneaten"
+        },
+        {
+          "title": "Barbancourt, Prestige and the first splash",
+          "body": "Rhum Barbancourt has been distilled from fresh cane juice near Port-au-Prince since 1862 and is served neat or in a punch; Prestige is the beer, and kremas — thick, spiced and sweet — appears at Christmas and New Year. In households with Vodou practice, a first splash of rum on the ground for the lwa is normal and is a religious act. Watch, don't comment, and let your host pour.",
+          "severity": "good-to-know",
+          "do": "Try Barbancourt neat and let the host pour the first splash on the ground",
+          "dont": "Don't joke about the rum poured for the spirits or drink before your host"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Haitian hosts give beyond their means and are offended by fuss about it. The visitor's job is to accept gracefully, contribute discreetly, and never behave like a donor.",
+      "rules": [
+        {
+          "title": "Arrive with something for the house",
+          "body": "Bread and pastries from a good bakery, a bottle of Barbancourt, fruit, coffee, or something for the children all work; if you're staying, contributing rice, oil and cooking gas is welcomed and quietly enormous. Give it to the head of the household rather than handing things around yourself. Nothing needs to be expensive — arriving empty-handed is the only wrong move.",
+          "severity": "important",
+          "do": "Bring bread, rum, coffee or fruit and give it to the head of the household",
+          "dont": "Don't arrive empty-handed or distribute gifts around the family yourself"
+        },
+        {
+          "title": "Take the best chair and the biggest plate",
+          "body": "You will be given the best seat, the coldest drink and more food than anyone else, and the family may well eat after you rather than with you. Refusing all of it to be polite embarrasses everyone; accept, eat, and praise the cook by name. Never comment on what the household doesn't have, and never ask what things cost.",
+          "severity": "essential",
+          "do": "Accept the seat and the plate you're given, and thank the cook directly",
+          "dont": "Don't refuse hospitality to spare your hosts or remark on what they lack"
+        },
+        {
+          "title": "Don't turn up as a donor",
+          "body": "Haiti has spent decades being called the Republic of NGOs and people are extremely tired of visitors who arrive with solutions and a camera. Pay fair local rates promptly, ask what would actually help rather than announcing it, and give through a household, a school or a church you know rather than handing cash and sweets to children in the street. Sponsoring a specific, agreed thing beats generalised charity every time.",
+          "severity": "important",
+          "do": "Ask what's actually useful, pay people properly, and give through institutions",
+          "dont": "Don't hand out money or sweets to children or photograph your own generosity"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Haitians speak in proverbs, indirection and enormous verbal wit, and Kreyòl is the language of all of it. French is a class signal, and how you talk about Haiti says more about you than about Haiti.",
+      "rules": [
+        {
+          "title": "Kreyòl is everyone's, French is a marker",
+          "body": "Both are official, but Kreyòl is what the entire country actually speaks while comfortable French belongs mostly to the educated minority — as the proverb has it, 'pale franse pa di lespri pou sa', speaking French doesn't make you clever. Insisting on French with someone who's answering you in Kreyòl reads as putting them in their place. Learn ten words of Kreyòl and use them; the reaction is out of all proportion to the effort.",
+          "severity": "important",
+          "do": "Try Kreyòl first and let people choose which language to answer in",
+          "dont": "Don't insist on French with someone speaking Kreyòl to you"
+        },
+        {
+          "title": "Proverbs, stories, and the long way round",
+          "body": "Advice, criticism and bad news often arrive wrapped in a proverb or an anecdote — 'dèyè mòn gen mòn', beyond mountains there are mountains, is the national summary of most situations. Blunt public contradiction is aggressive here, so disagree obliquely, ask questions, and take a complaint aside rather than airing it. Conversation is loud and animated without anyone being angry.",
+          "severity": "important",
+          "do": "Disagree indirectly and take any criticism into a private conversation",
+          "dont": "Don't contradict or correct someone flatly in front of other people"
+        },
+        {
+          "title": "How you talk about Haiti",
+          "body": "Opening with poverty, gangs, the 2010 earthquake or the phrase 'poorest country in the hemisphere' is the fastest way to be filed as another visitor who knows nothing. Haitians know their own history in detail — 1804, and the 150 million francs France demanded in 1825 for recognising it, which took until 1947 to pay off — and they would rather talk about that, or about art, food and music. Ask questions, show you've read something, and let people tell you what's hard themselves.",
+          "severity": "important",
+          "do": "Lead with the history, the art and the food, and ask genuine questions",
+          "dont": "Don't open with poverty, gangs, or the earthquake as small talk"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Haitians dress immaculately in difficult conditions, and being scruffy is read as a statement about how much you respect the people you're meeting. It is not about money — it is about pressing and polishing.",
+      "rules": [
+        {
+          "title": "Pressed clothes, polished shoes, long trousers",
+          "body": "Men wear long trousers and a proper shirt in town; women wear a dress or trousers with covered shoulders, and everyone's shoes are clean. Turning up to an office, a bank, a ministry or a meeting in shorts, sandals or a T-shirt is not casual here, it is disrespectful, and you may simply not be dealt with. Nobody cares what your clothes cost; they care that they're ironed.",
+          "severity": "important",
+          "do": "Wear long trousers, a pressed shirt and clean shoes for anything official",
+          "dont": "Don't wear shorts, vests or beach sandals into town, offices or churches"
+        },
+        {
+          "title": "Sunday is a dress-up occasion",
+          "body": "Church attendance is high across Catholic and Protestant congregations, and Sunday best means exactly that — suits, dresses, hats, the good shoes, children in white. If you're invited to a service, dress at least as well as your host and cover shoulders and knees. The same standard applies to funerals, which are major, well-attended events.",
+          "severity": "important",
+          "do": "Dress up properly for church or a funeral, at least as smartly as your host",
+          "dont": "Don't attend a service or funeral in travel clothes or with bare shoulders"
+        },
+        {
+          "title": "Leave camouflage at home",
+          "body": "Camouflage-patterned clothing and bags read as police, army or armed-group kit in a country where all three are a live daily concern, and wearing it invites exactly the attention you don't want. Swimwear is for the beach at Jacmel or the Côte des Arcadins and nowhere else; cover up the moment you're off the sand. Flashy watches and jewellery are best left in your bag entirely.",
+          "severity": "essential",
+          "do": "Cover up leaving the beach and keep jewellery and watches out of sight",
+          "dont": "Don't wear camouflage clothing or carry camo-patterned bags anywhere in Haiti"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Business in Haiti is personal, hierarchical and conducted through people you've been properly introduced to. Infrastructure — power, roads, security — decides what any given day can actually contain.",
+      "rules": [
+        {
+          "title": "The introduction comes before the meeting",
+          "body": "Nothing serious happens with a stranger who arrived by email. You need someone known to both sides to introduce you, and the first meeting is largely about establishing who you are, who you know and whether you're serious. Expect a long greeting, coffee, family questions and very little agenda; the business comes at the end or in the second meeting.",
+          "severity": "important",
+          "do": "Get introduced by a mutual contact and treat the first meeting as relationship-building",
+          "dont": "Don't cold-email a Haitian organisation and expect a substantive reply"
+        },
+        {
+          "title": "Plan for the day the day falls apart",
+          "body": "Port-au-Prince traffic, power cuts, fuel shortages and road closures routinely delete a scheduled day, and none of it is anyone's fault. Confirm every meeting the same morning on WhatsApp, keep one substantive appointment per half-day, and have a fallback. Being visibly frustrated at a delay marks you as someone who has never had to improvise.",
+          "severity": "important",
+          "do": "Confirm by WhatsApp on the morning and plan one main meeting per half-day",
+          "dont": "Don't show irritation about delays caused by traffic, power or road closures"
+        },
+        {
+          "title": "Decisions live at the top, in writing",
+          "body": "Haitian organisations are hierarchical: the person across the table often cannot decide, and going around them to their boss without warning burns the relationship. Identify the decision-maker, get to them through the right person, and follow every agreement with a written summary, since documents and formality carry weight. Pay people fully and on time — late payment does more reputational damage than a hard negotiation.",
+          "severity": "important",
+          "do": "Find the decision-maker through the right channel and confirm in writing",
+          "dont": "Don't go over someone's head unannounced or delay paying anyone"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Haiti's public life happens on the street and in the market, moved around by painted trucks and motorbikes and run almost entirely on cash. Security dominates everything about how you move.",
+      "rules": [
+        {
+          "title": "Tap-taps, motos, and shouting 'Mèsi!'",
+          "body": "Tap-taps are the painted pickup-buses that run fixed routes; you climb in the back, pass your fare forward through the other passengers, and when you want to get off you bang on the side or roof and call 'Mèsi!' — thank you — which is the signal to stop. Moto-taxis are faster, cheaper and considerably more dangerous; agree the fare before you get on. Greet the vehicle when you climb in.",
+          "severity": "good-to-know",
+          "do": "Pass your fare forward and shout 'Mèsi!' when you want the tap-tap to stop",
+          "dont": "Don't get on a moto-taxi without agreeing the price first"
+        },
+        {
+          "title": "The Haitian dollar trap",
+          "body": "Prices are frequently quoted in 'Haitian dollars', a unit of account left over from an old peg — one Haitian dollar is five gourdes. Ask 'an goud oswa an dola?' when you're given a number, because assuming gourdes will have you underpaying by a factor of five and assuming dollars will have you overpaying. Cards work almost nowhere, US dollars circulate alongside gourdes, and MonCash is the mobile wallet everyone uses.",
+          "severity": "important",
+          "do": "Ask whether a price is in gourdes or Haitian dollars, and multiply by five",
+          "dont": "Don't rely on cards — carry small gourdes and some US dollars"
+        },
+        {
+          "title": "Security shapes every movement",
+          "body": "Armed groups control large parts of Port-au-Prince and surrounding roads, kidnapping for ransom has targeted Haitians and foreigners alike, and most governments advise against all travel. Anyone going needs current, specific local advice on which routes are open that week, movement by pre-arranged vehicle rather than improvisation, and no walking around with visible valuables. Never photograph armed men, checkpoints, police or the airport — this is the one that gets people hurt rather than merely fined.",
+          "severity": "essential",
+          "do": "Move with trusted local contacts on routes checked that same day",
+          "dont": "Don't photograph armed men, checkpoints or police, or walk around with valuables"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Haitians say the country is seventy percent Catholic, thirty percent Protestant and one hundred percent Vodou, and that joke is a fair description of how the layers actually sit together.",
+      "rules": [
+        {
+          "title": "Vodou is a religion, not a horror film",
+          "body": "Vodou is an organised faith with priests and priestesses — houngan and manbo — temples, liturgy, drumming and a pantheon of lwa, and it has been officially recognised as a religion in Haiti since 2003. Ceremonies are worship, not performance: attend only if you're invited and accompanied, ask before photographing anything, don't step on the cornmeal vèvè drawn on the ground, and don't hand out money mid-ceremony. The big public moments are Fèt Gede at the start of November and the July pilgrimage to the waterfall at Saut-d'Eau.",
+          "severity": "essential",
+          "do": "Attend a ceremony only if invited, accompanied, and after asking about photos",
+          "dont": "Don't say 'voodoo', make zombie jokes, or treat a ceremony as a show"
+        },
+        {
+          "title": "Sunday, and the church that isn't Vodou",
+          "body": "Catholic and Protestant congregations are enormous and Sunday morning belongs to them — expect the day to be structured around a long, musical, well-dressed service and lunch afterwards. Many Protestant Haitians reject Vodou entirely and find it offensive to be assumed into it, so don't ask a stranger about the lwa the way you'd ask about the weather. Let people tell you what they practise.",
+          "severity": "important",
+          "do": "Keep Sunday mornings free and let people volunteer what they believe",
+          "dont": "Don't assume any Haitian practises Vodou, or quiz them about it"
+        },
+        {
+          "title": "The legal picture, stated plainly",
+          "body": "Haiti has no law criminalising same-sex relations, which is unusual in the region, but there are no anti-discrimination protections either and public hostility can be aggressive, so discretion is the practical advice. Drug offences are prosecuted and Haiti's role as a transit route means anything drug-adjacent draws serious attention. Weapons, drones and camouflage kit are all things to keep well away from.",
+          "severity": "essential",
+          "do": "Know same-sex relations are legal but keep public affection private",
+          "dont": "Don't carry drugs, weapons or a drone into the country"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You arrive at a friend's gate in Jacmel. What do you do before entering?",
+      "options": [
+        "Call 'Onè!' and wait for the household to answer 'Respè!'",
+        "Knock loudly and walk into the yard",
+        "Text from outside and wait for a reply",
+        "Whistle or clap to get someone's attention"
+      ],
+      "answer": 0,
+      "explain": "'Onè' — honour — is the traditional call at a Haitian doorway, answered with 'Respè'. It's your invitation to come in, and doing it as a foreigner delights people.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "It's 1pm in Port-au-Prince and you walk into an office. What's your opening word?",
+      "options": [
+        "'Bonjou' — it's still daytime",
+        "'Alo' — the neutral option",
+        "'Bonswa' — Haitians switch at around midday",
+        "'Sak pase' — friendly and informal"
+      ],
+      "answer": 2,
+      "explain": "Haitians move from bonjou to bonswa around noon rather than at dusk, and greeting each person present comes before anything you actually came to say.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "You're served soup joumou on the morning of 1 January. What's the significance?",
+      "options": [
+        "It's a hangover cure eaten after New Year's Eve",
+        "It's the French colonists' dish, kept on as a curiosity",
+        "It's a family recipe with no wider meaning",
+        "Enslaved Haitians were forbidden it; the free republic claimed it in 1804"
+      ],
+      "answer": 3,
+      "explain": "Soup joumou is eaten every Independence Day as an act of memory, and UNESCO added it to the intangible heritage list in 2021. Turning down a bowl is unthinkable.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "A family that clearly has little insists you take the best chair and the largest plate. What's the right response?",
+      "options": [
+        "Accept, eat, and thank the cook by name",
+        "Refuse politely so they can keep the food",
+        "Accept but insist on paying for the meal",
+        "Take the food and leave most of it for the children"
+      ],
+      "answer": 0,
+      "explain": "Refusing hospitality to spare your hosts embarrasses everyone. You accept, you eat, you praise the cook, and if you want to help you bring staples next time.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Someone answers you in Kreyòl while you're speaking French. What should you do?",
+      "options": [
+        "Keep going in French — it's the formal language",
+        "Switch to English to make it neutral",
+        "Follow them into Kreyòl, even badly",
+        "Ask them to speak French so you can practise"
+      ],
+      "answer": 2,
+      "explain": "Kreyòl is what the whole country speaks; comfortable French belongs to a minority and insisting on it reads as putting someone in their place.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You've been invited to meet a Haitian organisation's director. What do you wear?",
+      "options": [
+        "Shorts and a clean polo — it's 34 degrees",
+        "Long trousers, a pressed shirt and polished shoes",
+        "Cargo trousers and hiking sandals",
+        "Something with a camouflage print, to look practical"
+      ],
+      "answer": 1,
+      "explain": "Haitians dress immaculately in hard conditions and read scruffiness as disrespect. Camouflage is worse than casual — it reads as armed-group or police kit.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You want to work with a Haitian organisation you've never met. What's the first step?",
+      "options": [
+        "Send a detailed proposal by email",
+        "Turn up at the office and ask for the director",
+        "Post about the project and wait for interest",
+        "Get someone both sides trust to introduce you"
+      ],
+      "answer": 3,
+      "explain": "Business here runs through people, not inboxes. The first meeting establishes who you are and who you know; the substance comes later.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You're in the back of a tap-tap and your stop is coming. How do you signal?",
+      "options": [
+        "Bang on the side and call 'Mèsi!'",
+        "Shout the name of the street",
+        "Tap the passenger nearest the driver",
+        "Wave at the driver's mirror"
+      ],
+      "answer": 0,
+      "explain": "'Mèsi' — thank you — is the standard signal to stop, along with a knock on the bodywork. Fares are passed forward through the other passengers.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "A market seller says a bag of mangoes is 'twenty dollars'. What does she mean?",
+      "options": [
+        "Twenty US dollars",
+        "Twenty gourdes",
+        "One hundred gourdes — Haitian dollars are five gourdes each",
+        "Twenty dollars, negotiable to about half"
+      ],
+      "answer": 2,
+      "explain": "The Haitian dollar is a unit of account worth five gourdes. Always ask 'an goud oswa an dola?' before you hand anything over.",
+      "difficulty": 3,
+      "category": "publicLife"
+    },
+    {
+      "q": "A friend invites you to a Vodou ceremony. What's the right way to be there?",
+      "options": [
+        "Film it — documenting the culture is respectful",
+        "Bring friends along; more visitors is more interest",
+        "Hand money to the drummers during the ceremony",
+        "Go with your host, ask before photographing, and avoid the vèvè on the ground"
+      ],
+      "answer": 3,
+      "explain": "This is worship, not performance. Vodou has been officially recognised as a religion in Haiti since 2003, and the cornmeal vèvè drawn on the floor are part of the ritual.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Bonjou",
+      "roman": "Bon-joo",
+      "english": "Hello / good day",
+      "context": "Before noon; switch to 'bonswa' from about midday onwards"
+    },
+    {
+      "native": "Sak pase?",
+      "roman": "Sak pa-say?",
+      "english": "What's happening?",
+      "context": "Informal hello between friends; the reply is 'N ap boule'"
+    },
+    {
+      "native": "Mèsi anpil",
+      "roman": "Meh-si an-peel",
+      "english": "Thank you very much",
+      "context": "Also what you shout to make a tap-tap stop for you"
+    },
+    {
+      "native": "Souple",
+      "roman": "Soo-play",
+      "english": "Please",
+      "context": "Tacked onto the end of a request: 'yon dlo, souple'"
+    },
+    {
+      "native": "Eskize m",
+      "roman": "Es-kee-zay m",
+      "english": "Excuse me / sorry",
+      "context": "Getting past someone, or apologising for a small mistake"
+    },
+    {
+      "native": "N a wè pita",
+      "roman": "Na weh pee-ta",
+      "english": "See you later",
+      "context": "Warmer than 'orevwa', which can sound rather final"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Greet every person in the room before you say anything else",
+    "Call 'Onè!' at a doorway and wait for 'Respè!'",
+    "Ask if a price is in gourdes or Haitian dollars — the gap is five times",
+    "Dress pressed and covered; shorts and sandals are for the beach",
+    "Never photograph armed men, checkpoints or police",
+    "Carry small gourdes and US dollars — cards work almost nowhere"
+  ],
+  "taboos": [
+    {
+      "title": "'Voodoo' and zombie jokes",
+      "why": "Vodou is a recognised religion with clergy and liturgy, and the horror-film version was largely built by outsiders to justify occupation. The joke marks you as ignorant and it stings."
+    },
+    {
+      "title": "Photographing poverty",
+      "why": "Pointing a camera at a market, a shack or a child without asking is read as taking something, and in some neighbourhoods it turns hostile fast. Ask every single time and accept a no."
+    },
+    {
+      "title": "Opening with the earthquake or the gangs",
+      "why": "Haitians live these things and do not need them narrated back. Leading with disaster tells people you've read headlines and nothing else — start with 1804, the art, or the food."
+    },
+    {
+      "title": "Stepping on a vèvè",
+      "why": "The cornmeal patterns drawn on the ground at a ceremony call a specific lwa and are part of the ritual itself. Walking through one is closer to kicking over an altar than to a clumsy step."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Hissing — 'psst'",
+      "meaning": "The normal way to get a driver's, a seller's or a friend's attention. It isn't rude here and you can use it too.",
+      "warning": false
+    },
+    {
+      "gesture": "Pointing with pursed lips or a chin lift",
+      "meaning": "How Haitians indicate a direction or a person without using a hand. Watch for it — you'll miss half the directions you're given.",
+      "warning": false
+    },
+    {
+      "gesture": "Beckoning with one curled finger",
+      "meaning": "Summons a child or an animal and insults an adult. Beckon with the whole hand, palm down, fingers scooping towards you.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Haiti is the only country in the world founded by a successful revolt of enslaved people, declaring independence on 1 January 1804.",
+    "The Citadelle Laferrière, built on a mountaintop just after independence and still stacked with its cannonballs, was raised so that no French fleet would ever take the country back.",
+    "Rhum Barbancourt has been distilled from fresh sugarcane juice near Port-au-Prince since 1862, using a double-distillation method borrowed from Cognac.",
+    "Kompa, the shuffling dance music you'll hear from every speaker in the country, was invented by a Haitian saxophonist in the mid-1950s and has ruled Haitian parties ever since."
+  ],
+  "tipping": {
+    "summary": "Around 10% where no service charge is added, and tip drivers and guides generously",
+    "restaurant": "10%, or a little more if no service charge is on the bill",
+    "taxi": "Agree the fare first; round up on a long trip",
+    "hotel": "US$1–2 a bag, and a daily note for housekeeping",
+    "cafeBar": "Leave the small gourdes; no percentage expected"
+  },
+  "bestPhrase": "Sak pase? (Kreyòl for 'what's happening?' — the everyday hello; the answer is 'N ap boule', we're getting by)"
+}

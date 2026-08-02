@@ -1,0 +1,688 @@
+{
+  "id": "fr",
+  "tagline": "Say bonjour first — everything else follows",
+  "overview": "France runs on a code of courtesy that looks like coldness until you learn it: the greeting comes before the request, the formal 'vous' comes before the friendly 'tu', and pleasure — in food, in argument, in language — is taken seriously. Get the ritual bonjour right and the same waiter who seemed dismissive becomes an ally. Underneath the formality is a culture that loves debate, long meals and being asked a good question.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 3,
+    "directness": 4,
+    "personalSpace": 3,
+    "hierarchy": 4,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "Bonjour",
+    "roman": "Bonjour",
+    "english": "Hello / Good day",
+    "note": "A brief firm handshake with strangers and at work; cheek kisses only with friends and family."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "In France the greeting isn't a warm-up, it's a gate. Get it right and the country opens; skip it and you will swear everyone here is rude.",
+      "rules": [
+        {
+          "title": "Say bonjour before anything else",
+          "body": "Walk into a boulangerie, a pharmacy or a taxi and the first word out of your mouth is 'Bonjour' — before the question, before the pointing. Skipping it doesn't read as shy, it reads as treating a person like a vending machine, and it is the single biggest reason visitors think the French are cold. After roughly 6pm it becomes 'bonsoir'.",
+          "severity": "essential",
+          "do": "Lead with 'Bonjour madame' or 'Bonjour monsieur' every time you enter a shop",
+          "dont": "Don't open with 'Do you speak English?' — greet first, then ask"
+        },
+        {
+          "title": "La bise: count the cheeks by region",
+          "body": "Friends and family greet with light cheek-to-cheek kisses — sound, not saliva. Two is standard in Paris and most of the north, three or four in parts of the south and around the Loire, and men usually shake hands with each other unless they are close. Follow the other person's lead and start towards your right.",
+          "severity": "important",
+          "do": "Let the other person set the number and the direction, and just brush cheeks",
+          "dont": "Don't plant an actual wet kiss, and don't bise a stranger at work"
+        },
+        {
+          "title": "Shake every hand in the room at work",
+          "body": "In offices, workshops and building sites the morning round of handshakes is a small daily ritual — you greet each colleague individually rather than tossing a general 'hi' at the room. Being left out is noticed. If your hands are dirty or full, offering a forearm or elbow is a normal substitute.",
+          "severity": "good-to-know",
+          "do": "Do a lap of the room and greet each person when you arrive in the morning",
+          "dont": "Don't shout a group 'salut' from the doorway and sit straight down"
+        },
+        {
+          "title": "Use vous until you're invited to tu",
+          "body": "Vous is the default for anyone you don't know, anyone older, and almost everyone senior to you at work. The switch to tu is offered, usually by the older or more senior person: 'on peut se tutoyer'. Startups and people under thirty tutoie much faster, but guessing wrong upwards is far worse than staying formal.",
+          "severity": "important",
+          "do": "Stay on vous and wait for 'on se tutoie ?' before you switch",
+          "dont": "Don't tutoyer a shopkeeper, an official, or anyone's grandmother"
+        },
+        {
+          "title": "Madame, not mademoiselle",
+          "body": "'Mademoiselle' was struck from official French paperwork in 2012 and now sounds either dated or faintly patronising to adult women. Madame is the safe, respectful default from about eighteen upwards. Unlike Germany or Italy, academic titles are almost never used socially here.",
+          "severity": "good-to-know",
+          "do": "Call any adult woman 'madame', whatever her age or ring finger",
+          "dont": "Don't use 'mademoiselle' to flatter someone into feeling younger"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Eating is the national art form and it has a grammar: fixed hours, a fixed order of courses, and a handful of table rules that French children learn before they can read.",
+      "rules": [
+        {
+          "title": "Eat when France eats",
+          "body": "Lunch runs roughly 12:00 to 14:00 and dinner starts around 19:30, with 20:30 the comfortable middle. Between services the kitchen genuinely closes — the chef is having their own lunch — so a restaurant that will feed you a full meal at 17:00 is usually a tourist trap. Book, especially for Sunday lunch, which is the sacred family meal.",
+          "severity": "important",
+          "do": "Book dinner for 20:00 and sit down to lunch by 13:00 at the latest",
+          "dont": "Don't expect a real meal at 17:00; you'll get a croque-monsieur at best"
+        },
+        {
+          "title": "Hands on the table, not in your lap",
+          "body": "Both wrists rest visibly on the edge of the table — the hand-in-the-lap habit taught in the US reads as slightly furtive here. The fork stays in the left hand and the knife in the right, with no swapping between bites, and elbows stay off. Salad leaves are folded with the fork rather than cut, if you want to be precise about it.",
+          "severity": "important",
+          "do": "Rest your wrists on the table edge and keep both hands in view",
+          "dont": "Don't hide a hand under the table or swap your fork between hands"
+        },
+        {
+          "title": "Bread lives on the table, not a plate",
+          "body": "There is no side plate: bread goes straight onto the cloth beside your setting. Tear off one bite-sized piece at a time rather than biting into the whole hunk, and save it for the food rather than eating the basket dry while you wait. Butter is for breakfast — asking for it with dinner bread marks you instantly.",
+          "severity": "good-to-know",
+          "do": "Tear off one small piece at a time and rest it on the tablecloth",
+          "dont": "Don't ask for butter with your bread or empty the basket before the food"
+        },
+        {
+          "title": "Never cut the nose off the cheese",
+          "body": "The cheese board comes before dessert, and each shape has a rule: wedges like Brie or Comté are cut lengthwise along an edge so everyone gets the same ratio of rind to creamy centre, and round goat's cheeses are quartered. Slicing off the pointed tip — 'the nose' — is the classic foreigner's crime at a French table.",
+          "severity": "good-to-know",
+          "do": "Cut a wedge parallel to an existing edge so the shape is preserved",
+          "dont": "Don't slice the tip off a wedge of Brie or Comté"
+        },
+        {
+          "title": "The bill only comes when you ask",
+          "body": "Waiters leave you alone on purpose — hovering is considered rude and the table is yours for the whole evening. Catch an eye and say 'l'addition, s'il vous plaît', or mime a signature across your palm. Service is legally included in the price, so the number on the paper is what you actually owe.",
+          "severity": "important",
+          "do": "Make eye contact and ask for 'l'addition, s'il vous plaît' when you're ready",
+          "dont": "Don't wave, click your fingers, or call out 'garçon' — that lands badly"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "An invitation to a French home is a real compliment and comes with choreography: turn up slightly late, bring the right thing, and settle in for the apéritif before anyone sees food.",
+      "rules": [
+        {
+          "title": "Arrive fifteen minutes late, on purpose",
+          "body": "The 'quart d'heure de politesse' gives your host a last quarter of an hour to hide the mess and change their shirt. Turning up exactly on time — let alone early — can catch them in the shower, and it is one of the few situations in France where punctuality is wrong. Restaurants, trains and meetings are the opposite.",
+          "severity": "important",
+          "do": "Aim to ring the doorbell 10 to 20 minutes after the time you were given",
+          "dont": "Don't arrive early to a home dinner, and don't drift in an hour late"
+        },
+        {
+          "title": "Bring flowers, but not chrysanthemums",
+          "body": "Good wine, chocolates from a real pâtisserie or a bouquet all work. Give flowers in an odd number of stems and avoid chrysanthemums, which go on graves at Toussaint, red roses, which are romantic, and carnations, which some still read as unlucky. Don't be offended if your wine gets set aside — the host chose the pairing weeks ago.",
+          "severity": "important",
+          "do": "Bring an odd number of stems, or chocolates from a proper pâtisserie",
+          "dont": "Don't bring chrysanthemums, red roses, or a dish you cooked yourself"
+        },
+        {
+          "title": "Settle in for the apéro",
+          "body": "Dinner does not begin when you arrive. First comes the apéritif — a kir, a pastis, a glass of crémant, with olives, radishes or saucisson — and it can easily run an hour. This is the social heart of the evening rather than a delay before the real thing, so pace your drinking and don't ask when you're eating.",
+          "severity": "good-to-know",
+          "do": "Nurse one drink and enjoy the hour of talk before anyone sits down",
+          "dont": "Don't ask what time dinner is served or drain your glass in ten minutes"
+        },
+        {
+          "title": "Let someone else fill your glass",
+          "body": "At a French table you pour for your neighbours rather than yourself, and you never fill a wine glass more than about a third — the empty space is where the aroma lives. Toast with 'santé' or 'tchin-tchin', meeting each person's eye, and wait for the host to lift their glass first.",
+          "severity": "good-to-know",
+          "do": "Top up your neighbour's glass first and meet each eye on 'santé'",
+          "dont": "Don't fill a wine glass to the brim or refill your own before others'"
+        },
+        {
+          "title": "Shoes stay on unless told otherwise",
+          "body": "Unlike Germany or Scandinavia, French hosts generally don't expect guests to remove their shoes, and padding around in socks can feel oddly intimate. Read the hallway: if there is a pile of shoes by the door, follow suit, and if you're unsure, simply ask at the threshold.",
+          "severity": "good-to-know",
+          "do": "Keep your shoes on unless you see a pile by the door or you're asked",
+          "dont": "Don't kick off your shoes automatically in someone's entrance hall"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "The French are trained from school to argue a position, and conversation is a form of entertainment. Expect to be contradicted, and expect it to mean you're being taken seriously.",
+      "rules": [
+        {
+          "title": "Disagreement is a compliment",
+          "body": "French schooling drills the thèse-antithèse-synthèse structure into everyone, and dinner tables run the same way. Being flatly contradicted isn't hostility, it is proof that your point was worth engaging with. Come back with a reason rather than hurt feelings, and the conversation gets better.",
+          "severity": "important",
+          "do": "Push back with 'oui, mais…' and an actual argument — that's the expected move",
+          "dont": "Don't read a sharp counter-argument as a personal attack and go quiet"
+        },
+        {
+          "title": "Ask before switching to English",
+          "body": "Most city-dwellers under forty can manage English, but they expect the courtesy of being asked. 'Excusez-moi, je ne parle pas bien français — parlez-vous anglais ?' flips the whole exchange, and three words of clumsy French buy enormous goodwill. The reputation for rudeness is mostly the reputation for skipping this step.",
+          "severity": "important",
+          "do": "Open in French, apologise for your French, then ask to switch",
+          "dont": "Don't assume English, and don't speak louder when you're not understood"
+        },
+        {
+          "title": "Keep the volume down",
+          "body": "Restaurants, trains and metro carriages run noticeably quieter than in North America or the UK, and a table that carries across the room marks you instantly. Phone calls on the TGV happen in the vestibule between carriages, and the quiet-zone carriages are policed by fellow passengers' stares rather than staff.",
+          "severity": "important",
+          "do": "Pitch your voice to your own table and take calls in the train vestibule",
+          "dont": "Don't hold a speakerphone conversation on public transport"
+        },
+        {
+          "title": "Money is the real taboo",
+          "body": "Asking what someone earns, what their flat cost or what they paid for a watch is genuinely rude across every class here — far more so than sex, religion or politics, which get discussed happily over dinner. Wealth is deliberately understated, and price-tag talk reads as vulgar rather than impressive.",
+          "severity": "important",
+          "do": "Talk about food, film, travel, history and politics as freely as you like",
+          "dont": "Don't ask about salary, rent, or the price of anything someone owns"
+        },
+        {
+          "title": "Irony beats enthusiasm",
+          "body": "Humour here runs on the 'second degré' — deadpan, ironic, frequently at your own expense. Big American-style superlatives ('this is amazing!', 'you guys are the best!') land as insincere rather than warm, and constant smiling at strangers can read as odd. Understatement is the higher compliment.",
+          "severity": "good-to-know",
+          "do": "Underplay it — 'pas mal' is genuine praise from a French speaker",
+          "dont": "Don't lavish superlatives on everything; it reads as empty flattery"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "The French look is about proportion and restraint rather than money: one good coat, decent shoes, nothing shouting. Effort is assumed, even for the bakery run.",
+      "rules": [
+        {
+          "title": "Neat beats new",
+          "body": "The aesthetic is understated — dark simple colours, clothes that fit, shoes in good condition. It is not about labels: a well-worn scarf outranks head-to-toe branding, and visible logos read as trying too hard. Paris, Lyon and Bordeaux are stricter about this than the coast or the countryside.",
+          "severity": "important",
+          "do": "Pack one smart jacket and a pair of decent shoes for evenings out",
+          "dont": "Don't wear head-to-toe branded sportswear as a going-out outfit"
+        },
+        {
+          "title": "Gym clothes belong in the gym",
+          "body": "Leggings, running shoes and hoodies are exercise kit, not daywear, and a baseball cap at the table or in a church reads as impolite. The rule softens a lot in beach towns, student districts and among the under-25s, but you will feel it in a Paris restaurant at nine in the evening.",
+          "severity": "good-to-know",
+          "do": "Change out of trainers and leggings before dinner or a decent bar",
+          "dont": "Don't wear a baseball cap at the table or inside a church"
+        },
+        {
+          "title": "Cover up for churches and abbeys",
+          "body": "Notre-Dame, Sainte-Chapelle, Mont-Saint-Michel and every working parish church expect shoulders and knees covered, hats off and voices down — mass runs alongside the tourism. A few sites lend shawls; most simply turn people away at the door. Flash photography during a service is the fastest way to be asked to leave.",
+          "severity": "important",
+          "do": "Carry a light scarf to throw over your shoulders when visiting churches",
+          "dont": "Don't walk into a cathedral in a beach cover-up or shoot flash at mass"
+        },
+        {
+          "title": "Swim briefs in pools, seriously",
+          "body": "Almost every French public pool bans loose swim shorts for men on hygiene grounds, and you will be sent to the desk to buy a tight-fitting slip. At the sea, topless sunbathing is legal and unremarkable though less common than it was, while full nudity is restricted to signed naturist beaches such as Cap d'Agde.",
+          "severity": "good-to-know",
+          "do": "Pack tight-fitting swim briefs if you plan to use a municipal pool",
+          "dont": "Don't wander into a supermarket or town square in swimwear"
+        },
+        {
+          "title": "Full-face coverings are illegal",
+          "body": "A 2010 law bans concealing the face in public spaces, with a fine of up to €150 and heavier penalties for anyone who forces someone else to cover. A separate 2004 law bans conspicuous religious symbols — headscarves, large crosses, kippot — in state schools, extended to abayas in 2023. These rules bind the public sphere rather than private life, but they are enforced.",
+          "severity": "essential",
+          "do": "Keep your face uncovered in public spaces, balaclavas included",
+          "dont": "Don't wear a niqab or burqa in public — the fine reaches €150"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "French professional life is formal at the surface, intellectual in the middle, and fiercely protective of private time at the edges. Structure your argument and respect the Feierabend equivalent: the evening.",
+      "rules": [
+        {
+          "title": "Be on time, and email if you won't be",
+          "body": "Meetings start close to the stated time and 'Paris traffic' stops being an excuse after the first apology. Ten minutes late without a message is sloppy; the tolerant quarter-hour applies to dinner parties, not to work. Southern offices run a touch looser than Paris, but nobody has ever been criticised for arriving punctually.",
+          "severity": "important",
+          "do": "Message the moment you know you'll be more than five minutes late",
+          "dont": "Don't transfer the social 'quart d'heure' grace period to a meeting"
+        },
+        {
+          "title": "Reasoning first, conclusion second",
+          "body": "French professional culture prizes structured analysis: the problem, the options, the logic, then the recommendation. Opening with a bullet-pointed ask looks shallow, and a beautifully argued case earns real respect. Expect the meeting to explore and debate; the decision itself is often taken afterwards and higher up.",
+          "severity": "important",
+          "do": "Lay out the framework and the analysis, then land the recommendation",
+          "dont": "Don't mistake the room's consensus for a decision — the boss decides"
+        },
+        {
+          "title": "The long lunch is the meeting",
+          "body": "A two-hour déjeuner d'affaires is a working tool rather than a treat. Business gets discussed, but usually after the starter, and whoever issued the invitation pays. A glass of wine is normal and so is declining it; what isn't normal is eating a sandwich at your desk and calling it lunch.",
+          "severity": "good-to-know",
+          "do": "Accept the lunch invitation and let your host raise business first",
+          "dont": "Don't eat before a client lunch or try to rush the final coffee"
+        },
+        {
+          "title": "August is a wall",
+          "body": "Much of France takes leave between mid-July and the end of August, and small businesses close for weeks with a handwritten note on the door. Add the 35-hour week and the legal 'right to disconnect' and evening or weekend emails simply wait until Monday. The year restarts at 'la rentrée' in early September.",
+          "severity": "important",
+          "do": "Schedule anything important before mid-July or after the September rentrée",
+          "dont": "Don't chase an unanswered work email at 8pm or on a Sunday"
+        },
+        {
+          "title": "Write it formally, at least at first",
+          "body": "French business email is more formal than English: 'Bonjour Madame Dupont,' at the top, 'Cordialement' at the bottom, and the ornate 'Je vous prie d'agréer…' reserved for administration and lawyers. WhatsApp is normal with colleagues you already know; cold-messaging strangers on it is not.",
+          "severity": "good-to-know",
+          "do": "Sign off 'Cordialement' and use surnames plus vous until told otherwise",
+          "dont": "Don't open a work email with 'Hey' or someone's first name alone"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Public space in France is shared and lightly regulated, and the regulations get enforced: keep your ticket, watch for strikes, and remember that the person next to you has legal rights over their own image.",
+      "rules": [
+        {
+          "title": "Keep your ticket until you're out",
+          "body": "Metro, RER, tram and train tickets must be validated and then kept — inspectors work in teams at exit gates and issue fines on the spot, and being a tourist is not a defence. In Paris the paper ticket has largely given way to the Navigo Easy card and phone passes, which you tap on entry and again on some exits.",
+          "severity": "important",
+          "do": "Validate on entry and keep the ticket or card on you until you exit",
+          "dont": "Don't bin your ticket on the platform or slip through behind someone"
+        },
+        {
+          "title": "Strikes are a scheduled event",
+          "body": "Grèves and street demonstrations are a normal part of civic life, particularly over pensions and labour law, and they are usually announced days in advance. They cancel trains, close museums and gridlock city centres. Check the operator the night before, and treat a manifestation as something to route around rather than photograph.",
+          "severity": "important",
+          "do": "Check SNCF and RATP updates the evening before you travel",
+          "dont": "Don't wander into a manifestation for photos — tear gas gets used"
+        },
+        {
+          "title": "Smoking rules got much stricter",
+          "body": "Smoking has been banned inside bars and restaurants since 2008, and since July 2025 it is also banned on beaches, in public parks and gardens, at bus shelters and outside schools. Café terraces remain the loophole where everyone gathers. Vaping is treated more loosely but follow the same signs and ask before lighting anything near a table.",
+          "severity": "important",
+          "do": "Smoke on a café terrace or a marked outdoor spot, and use the ashtray",
+          "dont": "Don't light up on a beach, in a park, or at a bus stop — it's fined"
+        },
+        {
+          "title": "Apartment noise is a legal matter",
+          "body": "'Tapage nocturne' — night-time noise disturbance — can bring the police and a fine, and French buildings have thin floors and attentive neighbours. Warn the neighbours before a party, keep it down after 22:00, and greet everyone in the stairwell and the lift; the person you said bonjour to is far less likely to complain about you.",
+          "severity": "good-to-know",
+          "do": "Say bonjour to neighbours in the lift and drop the volume after 22:00",
+          "dont": "Don't play music on a balcony at night or drag furniture at midnight"
+        },
+        {
+          "title": "People own their own image",
+          "body": "France's droit à l'image gives individuals real control over photographs of themselves, and publishing a recognisable stranger — especially a child — without consent can bring a genuine complaint. Ask before you photograph market traders or someone's shopfront, and never photograph inside police stations or military sites.",
+          "severity": "important",
+          "do": "Ask before photographing a stranger, a vendor, or anybody's child",
+          "dont": "Don't post identifiable faces from the street to social media"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "France's founding value is laïcité, a hard separation of state and religion, and its rawest subjects are the wars it hasn't finished arguing about. Both reward curiosity and punish the confident outsider's verdict.",
+      "rules": [
+        {
+          "title": "Laïcité is the civic religion",
+          "body": "Secularism here keeps religion out of the state rather than out of life: public officials and state-school pupils may not display conspicuous religious symbols, and public bodies rarely make religious accommodations. The country is culturally Catholic with Europe's largest Muslim and Jewish minorities, and active practice is low. Assume nothing about anyone's faith.",
+          "severity": "essential",
+          "do": "Treat religion as a private matter and ask before assuming someone's faith",
+          "dont": "Don't proselytise or expect religious accommodation from public bodies"
+        },
+        {
+          "title": "Vichy and Algeria are live wounds",
+          "body": "The occupation, collaboration and the Algerian war of 1954-62 are still contested, and the communities shaped by them — pieds-noirs, harkis, French North Africans — hold very different versions. Questions asked with real curiosity are welcome; arriving with a verdict about French resistance or French colonialism is not.",
+          "severity": "important",
+          "do": "Listen more than you assert when the war years or Algeria come up",
+          "dont": "Don't make surrender jokes — they read as contempt, not banter"
+        },
+        {
+          "title": "Cannabis brings an on-the-spot fine",
+          "body": "Possession of cannabis is illegal and normally handled with a €200 fixed fine issued immediately, though prosecution remains possible and harder drugs carry far heavier penalties. There is no French equivalent of a Dutch coffee shop, and police in Paris and Marseille do stop and search. Crossing back from Spain or the Netherlands with it is a customs offence.",
+          "severity": "essential",
+          "do": "Leave it alone entirely; stop-and-search is routine in big cities",
+          "dont": "Don't carry cannabis across the border from Spain or the Netherlands"
+        },
+        {
+          "title": "Wine is everywhere, drunkenness is not",
+          "body": "You can buy alcohol at eighteen, drink a beer in a park and share wine at lunch, but visible drunkenness in public is frowned on and can bring a fine for ivresse publique. Driving limits are tighter than in the UK or US: 0.5 g per litre of blood, and 0.2 g for anyone in their first three years of licence.",
+          "severity": "essential",
+          "do": "Pace yourself across a long meal — wine here is food, not a race",
+          "dont": "Don't drive after two glasses; the French limit is lower than you think"
+        },
+        {
+          "title": "LGBTQ+ rights are law, attitudes vary",
+          "body": "Same-sex marriage has been legal since 2013, discrimination is prohibited, and Paris, Lyon, Marseille and Bordeaux have large, visible queer scenes. Homophobic and transphobic assaults are still reported, and small-town France and some outer suburbs are markedly more conservative than the Marais. The usual read-the-room judgement applies.",
+          "severity": "important",
+          "do": "Expect full legal protection and a relaxed scene in the big cities",
+          "dont": "Don't assume a village bar feels the same as central Paris"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a small Paris bakery to buy a baguette. What comes out of your mouth first?",
+      "options": [
+        "'Bonjour madame' or 'bonjour monsieur'",
+        "'Excuse me, do you speak English?'",
+        "'Une baguette, please'",
+        "A friendly smile and a point at the bread"
+      ],
+      "answer": 0,
+      "explain": "Bonjour is the entry fee for every interaction in France. Skipping it is the single most common reason visitors get frosty service.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "A French colleague you've met twice says 'on peut se tutoyer'. What has just happened?",
+      "options": [
+        "She's invited you to lunch",
+        "She's asked you to switch to the informal 'tu'",
+        "She's suggested you both speak English",
+        "She's asked you to use her surname"
+      ],
+      "answer": 1,
+      "explain": "The move from vous to tu is offered, normally by the older or more senior person. Accept it, and don't slide back into vous afterwards.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "You sit down in a bistro and there's no side plate for your bread. Where does it go?",
+      "options": [
+        "Balanced on the rim of your dinner plate",
+        "Straight onto the tablecloth beside your plate",
+        "Perched on top of your wine glass",
+        "Back in the basket until the food arrives"
+      ],
+      "answer": 1,
+      "explain": "Bread belongs on the table itself. Tear off small pieces as you eat rather than biting into the whole chunk.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "Dinner is finished and you want to leave, but the bill hasn't appeared. What now?",
+      "options": [
+        "Wave and call 'garçon' across the room",
+        "Leave cash on the table and walk out",
+        "Wait — bringing it over is the waiter's job",
+        "Catch their eye and ask for 'l'addition'"
+      ],
+      "answer": 3,
+      "explain": "Staff leave you alone deliberately; the table is yours all evening. The bill arrives only when you ask for it.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You're invited to dinner at a French friend's flat at 20:00. When do you ring the bell?",
+      "options": [
+        "19:50 — arriving early shows keenness",
+        "20:00 exactly, to the minute",
+        "Around 20:15",
+        "21:00, once things are properly underway"
+      ],
+      "answer": 2,
+      "explain": "The 'quart d'heure de politesse' gives your host a final fifteen minutes. Home dinners are the one place where being early is the mistake.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You want to take flowers to your French host. Which bouquet do you leave in the shop?",
+      "options": [
+        "Chrysanthemums",
+        "Tulips",
+        "Peonies",
+        "Sunflowers"
+      ],
+      "answer": 0,
+      "explain": "Chrysanthemums are the flower placed on graves at Toussaint. Arriving with an armful reads as condolence rather than thanks.",
+      "difficulty": 3,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Over dinner, a French guest flatly contradicts your point about EU policy. What's going on?",
+      "options": [
+        "He's engaging — argue back with a reason",
+        "He's insulted and wants you to leave",
+        "He's testing how wealthy you are",
+        "He's had rather too much wine"
+      ],
+      "answer": 0,
+      "explain": "Contradiction is the French way of taking an idea seriously. Come back with an argument and the evening improves.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "Which question is most likely to make a French acquaintance uncomfortable?",
+      "options": [
+        "What do you think of the president?",
+        "Do you believe in God?",
+        "How much do you pay in rent?",
+        "Who did you vote for last time?"
+      ],
+      "answer": 2,
+      "explain": "Money is the genuine French taboo. Politics, religion and sex all get discussed far more freely than salaries or prices.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You arrive at Sainte-Chapelle straight from a hot afternoon walk in shorts and a vest. What do you need?",
+      "options": [
+        "Nothing — it's a museum now",
+        "A head covering, for women only",
+        "Shoulders and knees covered, hat off",
+        "Bare feet, with shoes left at the door"
+      ],
+      "answer": 2,
+      "explain": "Working churches and chapels expect covered shoulders and knees and no hats. A light scarf in your bag solves it.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You turn up at a French municipal swimming pool in board shorts. What happens?",
+      "options": [
+        "You're sent to buy tight-fitting swim briefs",
+        "Nothing — board shorts are perfectly normal",
+        "You're asked to shower before entering",
+        "You pay a small hygiene surcharge"
+      ],
+      "answer": 0,
+      "explain": "Loose swim shorts are banned in nearly every French public pool on hygiene grounds. Pools sell the required briefs at the desk.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "It's 8 August and you need a decision from a French supplier. What's realistic?",
+      "options": [
+        "An answer within the hour if you're firm",
+        "Calling their mobile until someone picks up",
+        "Escalating to their manager by email",
+        "An answer after the rentrée in September"
+      ],
+      "answer": 3,
+      "explain": "France largely closes from mid-July to the end of August. Plan around the rentrée rather than trying to fight it.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "How should you open a first email to Madame Dupont, a potential French client?",
+      "options": [
+        "'Hey Sophie,'",
+        "'Dear Sophie Dupont,'",
+        "'Bonjour Madame Dupont,'",
+        "'Salut !'"
+      ],
+      "answer": 2,
+      "explain": "First contact stays formal: Bonjour plus Madame or Monsieur and the surname, closing with 'Cordialement'.",
+      "difficulty": 1,
+      "category": "businessWork"
+    },
+    {
+      "q": "You've passed through the Paris Métro barrier with a paper ticket. What do you do with it?",
+      "options": [
+        "Bin it once you're on the platform",
+        "Keep it on you until you leave the station",
+        "Hand it to the driver at the front",
+        "Re-validate it each time you change line"
+      ],
+      "answer": 1,
+      "explain": "Inspectors check tickets inside the system and at exits, and issue fines on the spot. No ticket means no defence.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "It's July and you light a cigarette on a public beach near Nice. What's the problem?",
+      "options": [
+        "Nothing — beaches are the last free zone",
+        "You need a permit from the mairie",
+        "It's only prohibited after sunset",
+        "Smoking on French beaches was banned in 2025"
+      ],
+      "answer": 3,
+      "explain": "Since July 2025 smoking is banned on beaches, in parks and gardens, at bus shelters and near schools. Café terraces are the exception.",
+      "difficulty": 3,
+      "category": "publicLife"
+    },
+    {
+      "q": "A friend offers you a joint on a terrace in Marseille. What's the legal reality?",
+      "options": [
+        "Legal, much as in the Netherlands",
+        "Legal in private, fined only in public",
+        "Illegal — a €200 on-the-spot fine applies",
+        "Fully decriminalised since 2021"
+      ],
+      "answer": 2,
+      "explain": "Cannabis is illegal in France and usually met with an immediate €200 fixed fine, with prosecution still on the table.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "Why can't a pupil at a French state school wear a large cross or a headscarf to class?",
+      "options": [
+        "A 2004 law on conspicuous religious symbols in state schools",
+        "A general national ban on jewellery in schools",
+        "A rule each individual school sets for itself",
+        "A church-state treaty signed with the Vatican"
+      ],
+      "answer": 0,
+      "explain": "Laïcité binds the public sphere: the 2004 law covers state schools specifically, and was extended to abayas in 2023.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Bonjour",
+      "roman": "Bonjour",
+      "english": "Hello / Good day",
+      "context": "Say it before anything else, in every shop and to every driver"
+    },
+    {
+      "native": "Merci beaucoup",
+      "roman": "Merci beaucoup",
+      "english": "Thank you very much",
+      "context": "The all-purpose thank you; plain 'merci' is fine too"
+    },
+    {
+      "native": "S'il vous plaît",
+      "roman": "S'il vous plait",
+      "english": "Please",
+      "context": "Tack it onto every request: 'un café, s'il vous plaît'"
+    },
+    {
+      "native": "Excusez-moi",
+      "roman": "Excusez-moi",
+      "english": "Excuse me",
+      "context": "To get attention, or to squeeze past on a crowded métro"
+    },
+    {
+      "native": "Je suis désolé",
+      "roman": "Je suis desole",
+      "english": "I'm sorry",
+      "context": "For a real apology, when a quick 'pardon' isn't enough"
+    },
+    {
+      "native": "Au revoir, bonne journée",
+      "roman": "Au revoir, bonne journee",
+      "english": "Goodbye, have a good day",
+      "context": "The expected exit line from any shop, bakery or taxi"
+    },
+    {
+      "native": "Parlez-vous anglais ?",
+      "roman": "Parlez-vous anglais ?",
+      "english": "Do you speak English?",
+      "context": "Ask it in French, after bonjour, and doors open"
+    },
+    {
+      "native": "L'addition, s'il vous plaît",
+      "roman": "L'addition, s'il vous plait",
+      "english": "The bill, please",
+      "context": "The bill never arrives on its own — you have to ask"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Bonjour first, question second — in every single shop",
+    "Book dinner for 20:00; kitchens shut between 14:00 and 19:30",
+    "Bread on the tablecloth, hands on the table, no butter",
+    "Service is included: round up, don't calculate a percentage",
+    "Arrive 15 minutes late to a home dinner, on time to everything else",
+    "Carry a scarf — churches want shoulders and knees covered",
+    "Check SNCF and RATP for strikes the night before you travel",
+    "Paris is not France: Brittany, Corsica and Alsace guard their own identity"
+  ],
+  "taboos": [
+    {
+      "title": "Skipping the bonjour",
+      "why": "Launching straight into a request treats the person as a machine. It is the fastest possible route to cold service and a story about how rude the French are."
+    },
+    {
+      "title": "Asking what someone earns or pays",
+      "why": "Money is the real French taboo. Salary, rent and price questions mark you as vulgar in a way that politics, sex or religion never will."
+    },
+    {
+      "title": "Chrysanthemums as a gift",
+      "why": "They are the flower laid on graves at Toussaint. Handing over a bunch turns a thank-you into a condolence, and everyone in the room will notice."
+    },
+    {
+      "title": "Jokes about French surrender",
+      "why": "1940, the occupation and collaboration are unresolved family history rather than a punchline. The joke reads as contempt for people's grandparents."
+    },
+    {
+      "title": "Covering your face in public",
+      "why": "The 2010 law makes it an offence with a fine of up to €150, and far heavier penalties apply to anyone who forces another person to cover."
+    },
+    {
+      "title": "Talking loudly in restaurants and trains",
+      "why": "Volume is the tourist giveaway. A table that carries across the room earns silent hostility that nobody will ever mention to your face."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "The 'OK' ring (thumb to forefinger)",
+      "meaning": "Zero, worthless, nothing — not 'great'. Aimed at a chef's dish it says the meal was null.",
+      "warning": true
+    },
+    {
+      "gesture": "Thumbs up",
+      "meaning": "Fine, agreed, and also 'one' when you're ordering. Safe and used constantly.",
+      "warning": false
+    },
+    {
+      "gesture": "Counting on your fingers",
+      "meaning": "The thumb is one and thumb-plus-index is two. Hold up a lone index finger for 'one beer' and you may well get two.",
+      "warning": false
+    },
+    {
+      "gesture": "Bras d'honneur (forearm jerk)",
+      "meaning": "A crude insult, the local equivalent of the middle finger. You'll see it exchanged in traffic.",
+      "warning": true
+    },
+    {
+      "gesture": "Pulling down the lower eyelid",
+      "meaning": "'Mon œil' — my eye, meaning 'I don't believe a word of that'. Teasing rather than offensive.",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "A 1993 decree defines the baguette de tradition by law: flour, water, salt and yeast, nothing else, and it may never have been frozen.",
+    "De Gaulle's famous complaint about governing a country with 246 cheeses badly undersold it — France now produces well over a thousand.",
+    "France spans twelve time zones, more than any other country on earth, thanks to territories from Tahiti to Réunion.",
+    "Take a basket of wild mushrooms into a French pharmacy and the pharmacist will sort the edible from the lethal, free of charge.",
+    "Nobody in France says 'Bastille Day' — it is simply 'le quatorze juillet', or the fête nationale.",
+    "The Eiffel Tower's night-time light show is treated as a copyrighted artwork, so commercial photos of it lit up technically need permission."
+  ],
+  "tipping": {
+    "summary": "Service is included by law — tipping is a small round-up, never a calculated percentage",
+    "restaurant": "Leave €1-5, or about 5% after a genuinely good meal",
+    "taxi": "Round up to the nearest euro or two",
+    "hotel": "€1-2 per bag; €1-2 a night for housekeeping",
+    "cafeBar": "Leave the coins from your change; nothing at the bar"
+  },
+  "bestPhrase": "Bonjour madame / Bonjour monsieur (Hello ma'am / sir) — the four syllables that decide how the next five minutes go"
+}

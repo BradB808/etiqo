@@ -1,0 +1,464 @@
+{
+  "id": "cu",
+  "tagline": "Warmth is abundant here; almost everything else is not",
+  "overview": "Cuba is one of the most sociable places you will ever visit and one of the hardest to live in, and both facts shape every conversation: people are funny, physically warm and startlingly open, while shortages, queues and improvisation — 'la lucha', 'resolver', 'inventar' — structure the entire day. As a visitor you are conspicuously wealthy whether you feel it or not, so cash, patience and small generosities go far further than any phrasebook. Politics is discussed freely in private and carefully in public, and the consequences of a loud conversation land on your Cuban friend rather than on you.",
+  "cultureProfile": {
+    "formality": 2,
+    "punctuality": 2,
+    "directness": 4,
+    "personalSpace": 1,
+    "hierarchy": 2,
+    "expressiveness": 5
+  },
+  "greeting": {
+    "native": "¿Qué bolá?",
+    "roman": "¿Qué bolá?",
+    "english": "What's up?",
+    "note": "One kiss on the cheek between women and mixed pairs; men shake hands and often turn it into a back-slapping hug."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Cuban Spanish is fast, clipped and full of its own vocabulary. Greetings are physical, immediate and slightly louder than you expect.",
+      "rules": [
+        {
+          "title": "¿Qué bolá, asere? is the real hello",
+          "body": "'¿Qué bolá?' — sometimes '¿qué vuelta?' — is the everyday Cuban greeting, and 'asere' or 'consorte' means mate. It's street language, so use 'buenos días' with older people, officials and anyone in uniform. Try the Cuban version once with someone your own age and you will get an enormous grin.",
+          "severity": "good-to-know",
+          "do": "Use 'buenos días' with elders and officials, '¿qué bolá?' with people your age",
+          "dont": "Don't try street slang on a customs officer or a woman in her seventies"
+        },
+        {
+          "title": "Stand close and expect contact",
+          "body": "Cubans greet with one kiss on the cheek between women and between men and women, and men shake hands or hug. Conversations happen at close range with hands on your forearm, and backing away reads as coldness rather than personal space. Greet everyone in a room individually rather than waving at the group.",
+          "severity": "important",
+          "do": "Greet each person in the room and let people stand closer than you're used to",
+          "dont": "Don't step back mid-conversation — it reads as recoiling from the person"
+        },
+        {
+          "title": "Nicknames aren't yours to borrow",
+          "body": "Cubans address each other with physical nicknames — 'negro', 'negrito', 'chino', 'gordo', 'flaca' — as ordinary affection between people who know each other. They do not carry the same meaning coming from a foreign visitor. Stick to 'señor', 'señora', 'compañero' in state offices, or just the person's name.",
+          "severity": "important",
+          "do": "Use 'señor', 'señora' or a first name until you're clearly close to someone",
+          "dont": "Don't copy Cuban physical nicknames just because you heard locals use them"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Cuban food is home cooking, not restaurant cooking, and the menu is a wish list. Scarcity is the background to every meal.",
+      "rules": [
+        {
+          "title": "Ask what they actually have today",
+          "body": "Menus in Cuba describe intentions rather than stock, and 'no hay' — we don't have it — is the most-used phrase in the country. Private restaurants and cafeterías, the paladares, are almost always better than state-run places, and your casa host will steer you to the good one on their street. Open with '¿qué tiene hoy?' and order from the answer.",
+          "severity": "important",
+          "do": "Ask '¿qué tiene hoy?' and order what the kitchen actually has in",
+          "dont": "Don't work down the printed menu — half of it won't exist tonight"
+        },
+        {
+          "title": "Clear your plate, keep your complaints",
+          "body": "Food is expensive, rationed and hard-won here, and leaving half a meal or grumbling that there's no beef lands badly with people who queued for what's on the table. If you can't finish, ask to take it away — someone will use it. Praise the cooking loudly; in a casa particular, the breakfast spread is a genuine act of hospitality, not a hotel service.",
+          "severity": "important",
+          "do": "Finish what you're given or ask to take the rest with you",
+          "dont": "Don't complain about limited menus or shortages in front of Cubans"
+        },
+        {
+          "title": "The cafecito is constant",
+          "body": "Cuban coffee arrives in a thimble, pre-sweetened and strong enough to stand a spoon in, and it will be offered in homes, offices and doorways all day. Accepting is the polite move even if you only take a sip. Toast with '¡Salud!'; rum is cheap, shared and rarely refused, and the band playing in a restaurant will pass a hat or offer a CD — a couple of euros is the going rate.",
+          "severity": "good-to-know",
+          "do": "Accept the cafecito you're offered — refusing reads as refusing the household",
+          "dont": "Don't ignore the band after they've played your table; a euro or two is expected"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "The most valuable thing you can carry into Cuba isn't money — it's the ordinary items that are simply not on sale here.",
+      "rules": [
+        {
+          "title": "Bring what's impossible to buy",
+          "body": "Paracetamol and ibuprofen, antihistamines, plasters, soap, shampoo, razors, toothpaste, vitamins, reading glasses, school supplies and children's clothes are all genuinely scarce, and travellers routinely arrive with a half-empty suitcase to fill on the way in and empty on the way out. Hand things over privately at the end of your stay rather than making a public display of it.",
+          "severity": "important",
+          "do": "Pack a bag of medicines and toiletries to leave with your hosts",
+          "dont": "Don't hand out gifts theatrically in the street — give privately, to people you know"
+        },
+        {
+          "title": "Invited to eat? Bring the ingredients",
+          "body": "If a Cuban family invites you to eat at home, they are giving up a real share of a month's rations. Offering to shop with them first, or arriving with a bag of chicken, oil, coffee, rice and beer, is far more useful than a bottle of wine and is understood as respect, not charity. Ask what they need rather than guessing.",
+          "severity": "important",
+          "do": "Ask what to bring and turn up with groceries, oil and coffee",
+          "dont": "Don't arrive at a Cuban home with just a token gift and a big appetite"
+        },
+        {
+          "title": "Casa particular, not hotel",
+          "body": "Staying in a licensed casa particular puts money directly into a household, and the relationship is closer to lodging with an aunt: your host will cook breakfast, arrange a taxi, do your laundry and worry about where you've been. Agree prices for meals and rooms in advance and pay in cash. Say when you'll be back for dinner — they'll have started cooking.",
+          "severity": "good-to-know",
+          "do": "Agree the price for room and meals up front, and tell your host your plans",
+          "dont": "Don't skip a dinner you agreed to without warning — the food is already bought"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Cubans are direct, loud, funny and physically expressive. The one topic that needs real care isn't sensitive to them — it's dangerous for them.",
+      "rules": [
+        {
+          "title": "Politics: private yes, public no",
+          "body": "Cubans criticise the government freely among people they trust and will happily tell you what they think in a kitchen. That conversation in a hotel lobby, a shared taxi, or on social media with their name attached is a different thing, and the consequences fall on them, not on the foreigner who flies home. Don't record, publish or post identifiable complaints, and let Cubans set where and when the subject comes up.",
+          "severity": "essential",
+          "do": "Let Cubans choose when and where to talk politics, and never post their names",
+          "dont": "Don't push a political conversation in public, or film one and put it online"
+        },
+        {
+          "title": "Loud is not angry",
+          "body": "Cuban conversation runs at volume, with overlapping speech, big gestures and shouting across a street to someone three doors down. Interrupting is participation rather than rudeness, and a heated-sounding exchange about baseball is usually just baseball. Match some of the energy and don't read volume as aggression.",
+          "severity": "good-to-know",
+          "do": "Jump in and talk over people a little — waiting your turn means never speaking",
+          "dont": "Don't assume a loud argument is a real one; it's usually about the Industriales"
+        },
+        {
+          "title": "The friendly opener with a price tag",
+          "body": "'Amigo, where you from?' in Habana Vieja usually leads to a cigar factory that doesn't exist, a paladar that pays commission or a bar that charges double. Jineteros aren't dangerous, just persistent; a warm 'no, gracias, estoy bien' and continuing to walk ends it. Verbal piropos aimed at women are common and are almost always words only.",
+          "severity": "important",
+          "do": "Say 'no, gracias, estoy bien' with a smile and keep walking",
+          "dont": "Don't buy cigars from a street offer — they're fakes, and the 'factory' is a flat"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Cubans dress carefully with very little to work with, and turning up scruffy reads as not caring rather than as being relaxed.",
+      "rules": [
+        {
+          "title": "Pressed, clean and put together",
+          "body": "Ironed clothes, polished shoes and careful grooming matter here, and Cubans notice a visitor who has clearly stopped trying. Jeans and a decent shirt are fine almost anywhere. The guayabera — the pleated, four-pocket linen shirt — is genuine formal wear for men and is perfectly worn to a wedding, a meeting or a good restaurant.",
+          "severity": "important",
+          "do": "Keep your clothes clean and pressed; a guayabera counts as smart for men",
+          "dont": "Don't wear crumpled, stained backpacker clothes and call it travelling light"
+        },
+        {
+          "title": "Havana is a city, not a resort",
+          "body": "Swimwear belongs at Varadero, Playas del Este and the cays. Walking through Habana Vieja or Santiago shirtless or in a bikini top marks you instantly and is read as disrespectful in a country where people dress up to go out. Churches expect shoulders and knees covered, and hats off for men.",
+          "severity": "good-to-know",
+          "do": "Pull a shirt on before leaving the beach for the town",
+          "dont": "Don't wander Old Havana shirtless or in swimwear — it isn't a beach town"
+        },
+        {
+          "title": "Nightlife has a dress code",
+          "body": "Cubans dress up seriously to go out, and the Tropicana, the Casa de la Música venues and the better paladares will turn away shorts, vests and flip-flops. Pack one going-out outfit and shoes that aren't trainers. Salsa venues expect you to look like you made an effort even if you can't dance a step.",
+          "severity": "good-to-know",
+          "do": "Pack one smart outfit and closed shoes for music venues and good restaurants",
+          "dont": "Don't turn up to a club in shorts and sandals — you won't get past the door"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Cuba runs a dual economy of state enterprises and small private businesses, and both operate on patience, personal contacts and unreliable connectivity.",
+      "rules": [
+        {
+          "title": "'No es fácil' is the operating system",
+          "body": "It's not easy — the phrase Cubans use for everything from a broken lift to a whole decade — is the honest description of getting anything done. Permissions take months, supply chains break, and the person who promised something may simply not have been able to deliver. Build enormous slack into every schedule and never treat a delay as a personal slight.",
+          "severity": "important",
+          "do": "Triple your timeline and confirm arrangements the day before and the day of",
+          "dont": "Don't show visible frustration at a delay — it changes nothing and costs goodwill"
+        },
+        {
+          "title": "Relationships beat official channels",
+          "body": "'Resolver' — to sort something out through someone who knows someone — is how Cubans navigate scarcity, and it applies to business too. A formal request through an official channel can vanish for months, while an introduction from a trusted contact moves in a day. Be generous, be reliable, and treat the person who introduced you as responsible for your behaviour.",
+          "severity": "important",
+          "do": "Work through personal introductions and look after the person who made them",
+          "dont": "Don't rely on emailing an official address and waiting for a reply"
+        },
+        {
+          "title": "Internet is a scheduled event",
+          "body": "Connectivity runs through the state telecoms company ETECSA: mobile data is expensive and patchy, Wi-Fi often means a plaza hotspot and a scratch card, and the state has cut national access during periods of protest. Download offline maps, your accommodation address and any booking confirmations before you land. Don't plan to run a working day from a Cuban connection.",
+          "severity": "essential",
+          "do": "Download offline maps and every address you need before you fly",
+          "dont": "Don't assume you can look anything up on arrival — plan for no signal at all"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Two practical facts define a trip to Cuba more than anything cultural: you must bring all your money in cash, and there are things you cannot photograph.",
+      "rules": [
+        {
+          "title": "Bring every peso you'll spend, in cash",
+          "body": "Cards issued by US banks do not work in Cuba at all, other foreign cards frequently fail, and ATMs are unreliable, so travellers bring the entire trip's budget in cash — euros usually get the best rate, US dollars are widely accepted. Bring clean, untorn notes and change with your casa host or a trusted contact rather than relying on the official rate, which sits far below the street one. MLC cards are for state stores and are not worth building a plan around.",
+          "severity": "essential",
+          "do": "Carry your whole budget in clean euro or dollar notes and split it between bags",
+          "dont": "Don't count on ATMs or cards — a US-issued card will not work anywhere in Cuba"
+        },
+        {
+          "title": "Don't photograph anything in uniform",
+          "body": "Military and police installations, ports, airports and personnel are off limits, and pointing a camera at them can mean detention, a searched phone and deleted photos. Ask before photographing individuals, particularly the costumed women with cigars in Habana Vieja, who pose for a fee. Drones are effectively banned and are routinely confiscated at customs, so leave yours at home.",
+          "severity": "essential",
+          "do": "Ask '¿puedo tomar una foto?' before photographing anyone",
+          "dont": "Don't photograph soldiers, police, ports or airports, and don't bring a drone"
+        },
+        {
+          "title": "Almendrones, Viazul and the fare you agreed",
+          "body": "Shared collective taxis — the 1950s American cars locals call almendrones — run fixed routes through Havana for a handful of pesos: stand on the road, call your destination and get in if it's going that way. Viazul coaches connect the cities and should be booked ahead. For any private taxi, agree the price before the door closes, and expect to pay in cash.",
+          "severity": "important",
+          "do": "Agree the fare out loud before you get into any private taxi",
+          "dont": "Don't get in first and settle the price later — that's how the argument starts"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Cuba is officially secular, deeply syncretic in practice, and legally sensitive about its symbols and its Revolution.",
+      "rules": [
+        {
+          "title": "The Revolution isn't your argument",
+          "body": "Cuban law criminalises 'enemy propaganda' and disrespect towards national symbols, and foreigners have been questioned, detained and deported for joining protests or filming them. Don't wrap yourself in, deface or joke with the Cuban flag, don't lecture Cubans about their own system in either direction, and don't drag someone into a public argument they'll still be living in after you leave.",
+          "severity": "essential",
+          "do": "Ask questions and listen; the flag and the Revolution are not props",
+          "dont": "Don't join or film a protest, or use the Cuban flag as a costume"
+        },
+        {
+          "title": "Santería is a religion, not a spectacle",
+          "body": "Regla de Ocha and Palo are widely practised alongside Catholicism, and someone dressed head to toe in white with a covered head is an 'iyawó' in their initiation year — they should not be touched, and photographing them without asking is a real intrusion. Ceremonies and drummings are worship, not performance. The Havana street 'santeras' in bright costume, cigar in hand, are posing for tips, which is an entirely different transaction.",
+          "severity": "important",
+          "do": "Ask permission before photographing anyone dressed in ritual white",
+          "dont": "Don't touch an iyawó or wander into a ceremony as though it were a show"
+        },
+        {
+          "title": "Marriage equality since 2022, history included",
+          "body": "Cuba's Family Code, approved by referendum in 2022, legalised same-sex marriage and adoption — a striking reversal in a country that ran the UMAP labour camps for gay men in the 1960s and persecuted LGBTQ+ Cubans for decades. Havana has an open, visible scene around the Rampa and Mi Cayito beach. Small towns and older generations remain far more conservative, and machismo is alive and well.",
+          "severity": "important",
+          "do": "Be open in Havana's scene; read the room in rural towns and older company",
+          "dont": "Don't assume the 2022 vote erased the history — many Cubans lived through it"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You land in Havana with a US bank card and €50 in cash. What's the problem?",
+      "options": [
+        "Nothing — Cuban ATMs accept all international cards",
+        "US-issued cards don't work at all; you needed all your cash up front",
+        "You'll need to open an MLC account before you can spend anything",
+        "Euros aren't accepted; only US dollars can be exchanged in Cuba"
+      ],
+      "answer": 1,
+      "explain": "US-issued cards are unusable in Cuba and other foreign cards often fail. Travellers bring their whole budget as cash, with euros usually getting the best rate.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "A Cuban friend starts criticising the government while you're waiting in a hotel lobby. What do you do?",
+      "options": [
+        "Film it — this is the kind of testimony people should hear",
+        "Agree loudly so they know you're on their side",
+        "Suggest moving somewhere private and let them lead the topic",
+        "Change the subject firmly; the topic is off limits everywhere"
+      ],
+      "answer": 2,
+      "explain": "Cubans speak freely in private, but the consequences of a public conversation land on them and not on the visitor who flies home.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You sit down in a Havana paladar and the printed menu runs to three pages. What's the smart opening line?",
+      "options": [
+        "\"I'll have the lobster and the beef, please\"",
+        "\"Do you have an English menu?\"",
+        "\"What's the chef's speciality tonight?\"",
+        "\"¿Qué tiene hoy?\" — what do you actually have today?"
+      ],
+      "answer": 3,
+      "explain": "Cuban menus describe ambitions rather than stock. Asking what's actually in saves everyone the slow walk through 'no hay'.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "A Cuban family you've befriended invites you home for dinner. What do you bring?",
+      "options": [
+        "A bag of chicken, oil, coffee and beer from the shop",
+        "A bottle of good imported wine and some flowers",
+        "Nothing — offering food would imply they can't provide",
+        "Cash in an envelope, handed over at the door"
+      ],
+      "answer": 0,
+      "explain": "Feeding a guest costs a real share of a household's rations. Arriving with groceries is understood as respect, not charity.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Someone your own age greets you in Havana with \"¿Qué bolá, asere?\" What is it?",
+      "options": [
+        "A challenge — 'asere' is a mildly aggressive term",
+        "A regional greeting used only in eastern Cuba",
+        "Ordinary Cuban slang: 'what's up, mate?'",
+        "A hustler's opening line you should walk away from"
+      ],
+      "answer": 2,
+      "explain": "'¿Qué bolá?' is the everyday Cuban hello and 'asere' means mate. Use 'buenos días' with older people and anyone official.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You want a photo of the sunset over Havana harbour, with a naval vessel in the frame. What's the rule?",
+      "options": [
+        "Fine, as long as you're standing on the Malecón",
+        "Fine if you don't publish it on social media",
+        "Only with a permit from your accommodation's owner",
+        "Don't — military and port facilities are off limits"
+      ],
+      "answer": 3,
+      "explain": "Photographing military and police installations, ports and airports can mean detention and a searched phone. Drones get confiscated at customs.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "You spot a woman dressed entirely in white, head covered, walking through Old Havana. What's respectful?",
+      "options": [
+        "Photograph her — it's a striking piece of local colour",
+        "Leave her be; she's likely an iyawó in her initiation year",
+        "Ask her for a photo and offer a couple of euros",
+        "Follow at a distance to see where the ceremony is"
+      ],
+      "answer": 1,
+      "explain": "Head-to-toe white marks a Santería initiate in their first year. They aren't to be touched, and photographing them uninvited is a real intrusion.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "You've been promised a document by a Cuban office 'next week'. Three weeks later, nothing. What's going on?",
+      "options": [
+        "You've been deliberately snubbed and should complain",
+        "A bribe is being quietly expected before it will move",
+        "It's normal — 'no es fácil'; chase gently through a personal contact",
+        "The request was never actually submitted at all"
+      ],
+      "answer": 2,
+      "explain": "Delays are structural rather than personal. Patience plus a trusted introduction moves things; visible frustration moves nothing.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You've got a table booked at a good paladar and a salsa club afterwards. What do you wear?",
+      "options": [
+        "Shorts, a vest and flip-flops — it's 32°C and humid",
+        "Hiking trousers and trainers, for comfort on the walk",
+        "Beachwear with a shirt thrown over the top",
+        "A clean shirt or dress and closed shoes"
+      ],
+      "answer": 3,
+      "explain": "Cubans dress up seriously to go out, and venues turn away shorts and flip-flops. A guayabera counts as smart formal wear for men.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "A man in Habana Vieja asks where you're from, then offers cigars from a 'factory outlet'. What's happening?",
+      "options": [
+        "You're being scammed — the cigars are fakes and the flat isn't a factory",
+        "It's a legitimate state discount channel for tourists",
+        "He's a licensed guide who earns commission from the factory",
+        "It's a friendly local custom and refusing would offend him"
+      ],
+      "answer": 0,
+      "explain": "The 'where you from?' opener is the classic jinetero approach. A warm 'no, gracias, estoy bien' and continuing to walk ends it politely.",
+      "difficulty": 1,
+      "category": "communication"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Buenos días",
+      "roman": "Buenos días",
+      "english": "Good morning",
+      "context": "The safe greeting for elders, officials and anyone in uniform"
+    },
+    {
+      "native": "Gracias",
+      "roman": "Gracias",
+      "english": "Thank you",
+      "context": "'Muchas gracias' for anything that cost someone real effort"
+    },
+    {
+      "native": "Por favor",
+      "roman": "Por favor",
+      "english": "Please",
+      "context": "Attach it to every request, especially in state offices"
+    },
+    {
+      "native": "Perdón, disculpe",
+      "roman": "Perdón, disculpe",
+      "english": "Sorry, excuse me",
+      "context": "Apologising, squeezing past, or getting someone's attention"
+    },
+    {
+      "native": "Hasta luego",
+      "roman": "Hasta luego",
+      "english": "See you later",
+      "context": "The everyday goodbye; 'nos vemos' works just as well"
+    },
+    {
+      "native": "¿Qué bolá, asere?",
+      "roman": "¿Qué bolá, asere?",
+      "english": "What's up, mate?",
+      "context": "Pure Cuban; use it with people your own age and watch them grin"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Bring your entire budget in clean euro or dollar cash — cards often fail",
+    "Buy travel medical insurance before you fly; Cuba can ask for proof",
+    "Fill in the D'Viajeros arrival form online in the week before you travel",
+    "Download offline maps and your address — connectivity is unreliable",
+    "Never drink the tap water; ask your casa host for bottled or boiled",
+    "Pack medicines and toiletries to leave behind — they're genuinely scarce"
+  ],
+  "taboos": [
+    {
+      "title": "Arguing politics with Cubans in public",
+      "why": "Foreigners get deported; the Cuban standing next to them stays behind and deals with the consequences long after you've flown home."
+    },
+    {
+      "title": "Photographing police, soldiers or ports",
+      "why": "It can mean detention, a searched phone and deleted images. Drones are confiscated at customs before you even leave the airport."
+    },
+    {
+      "title": "Calling Cuba a charming time capsule",
+      "why": "The 1950s cars and peeling façades are the result of decades of scarcity, not a design choice, and hearing them praised as quaint stings."
+    },
+    {
+      "title": "Haggling hard over small amounts",
+      "why": "A euro you're arguing over can be a significant share of a day's income here. Agree prices in advance, then pay what you agreed."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Stroking an imaginary beard",
+      "meaning": "Fidel Castro — how Cubans refer to him in public without saying the name",
+      "warning": false
+    },
+    {
+      "gesture": "Tapping two fingers on your own shoulder",
+      "meaning": "Police, army or someone with rank is nearby — a discreet heads-up mid-conversation",
+      "warning": false
+    },
+    {
+      "gesture": "Pointing at a person with your index finger",
+      "meaning": "Reads as accusatory; Cubans indicate people with pursed lips, a chin lift or an open hand",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "The bee hummingbird, the smallest bird on earth at about 5cm and 2g, lives only in Cuba.",
+    "Cuba trains so many doctors that it has one of the highest physician-to-population ratios in the world and sends medical brigades abroad as a form of diplomacy.",
+    "Havana's Coppelia ice-cream parlour is a state institution built in the 1960s to out-do American ice cream, and Cubans still queue around the block for it.",
+    "Many of the 1950s American cars still on the road run on Soviet Lada engines and hand-machined parts made by mechanics with no access to spares."
+  ],
+  "tipping": {
+    "summary": "Tip in cash and tip well — a euro or two is meaningful money to the person serving you",
+    "restaurant": "10% in a paladar; check if 'servicio' is already added",
+    "taxi": "Agree the fare first; round up rather than tipping after",
+    "hotel": "€1 a bag; €1–2 a night for housekeeping, left in the room",
+    "cafeBar": "Small change, and a euro or two for the band that plays"
+  },
+  "bestPhrase": "No es fácil (it's not easy — the phrase Cubans use for everything, and the one that shows you get it)"
+}

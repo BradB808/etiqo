@@ -1,0 +1,464 @@
+{
+  "id": "rw",
+  "tagline": "Greet first, speak softly, leave the plastic bags at home",
+  "overview": "Rwanda is a country of a thousand hills that runs on order, courtesy and collective effort: the streets are famously clean, the queues are real, and on the last Saturday of every month the whole nation stops to work together. Underneath the calm sits the 1994 Genocide against the Tutsi, which still shapes language, law and public life, and which visitors are welcome to learn about but should never treat lightly. Speak quietly, greet properly, and let Rwandans set the pace of any conversation about the past.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 4,
+    "directness": 2,
+    "personalSpace": 3,
+    "hierarchy": 4,
+    "expressiveness": 2
+  },
+  "greeting": {
+    "native": "Muraho",
+    "roman": "Muraho",
+    "english": "Hello",
+    "note": "Shake with your right hand while your left hand steadies your own right forearm, then ask 'Amakuru?' before anything else."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Rwandans greet before they do anything else, and the greeting is a short conversation rather than a single word. Skipping it and going straight to your question reads as genuinely rude, even at a shop counter.",
+      "rules": [
+        {
+          "title": "Ask 'Amakuru?' before you ask for anything",
+          "body": "The sequence is fixed: 'Mwaramutse' before noon or 'Mwiriwe' after, then 'Amakuru?' — what's the news — and the answer 'Ni meza', it's good. Only then do you say what you actually want. Rwandans do this at the bank counter, the market stall and the start of every phone call, and launching straight into your request lands badly.",
+          "severity": "essential",
+          "do": "Open with Mwaramutse or Mwiriwe, then Amakuru?, and wait for Ni meza",
+          "dont": "Don't walk up to a counter and lead with your question"
+        },
+        {
+          "title": "The forearm handshake",
+          "body": "Shake with your right hand while your left hand lightly touches your own right forearm — it signals respect and is what you use with elders, officials and anyone you are meeting for the first time. Close friends swap it for a triple shoulder-to-shoulder embrace, right, left, right, often while still holding hands. Handshakes here linger, so don't pump twice and withdraw.",
+          "severity": "important",
+          "do": "Steady your right forearm with your left hand when shaking an elder's hand",
+          "dont": "Don't offer a brisk two-pump handshake and snatch your hand back"
+        },
+        {
+          "title": "Families don't share a surname",
+          "body": "Rwandan parents choose a fresh Kinyarwanda name for each child, so siblings and parents usually carry different last names — Uwase, Mugisha, Habimana and Ishimwe in one household is completely normal. Most people also have a French or English given name from baptism. Ask what someone prefers to be called rather than assuming the second name is a family name.",
+          "severity": "good-to-know",
+          "do": "Ask what someone prefers to be called and use it exactly as given",
+          "dont": "Don't assume two Rwandans with different last names aren't related"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Lunch is the meal that matters, it usually arrives as a buffet, and Rwandans eat it far more quietly than you might expect. Milk and beer are where the real hospitality happens.",
+      "rules": [
+        {
+          "title": "The melange buffet is one trip only",
+          "body": "Lunch across Rwanda is 'melange' — a fixed-price buffet of rice, beans, plantain, cassava, sweet potato, sombe made from cassava leaf, and a little meat — and you fill your plate once, as high as you can manage, then sit down. Going back for a second load is not how it works and will simply be charged again. Lunch runs roughly 12:30 to 2pm, and the good places are picked clean by two.",
+          "severity": "good-to-know",
+          "do": "Load your plate in one careful go and eat lunch before 2pm",
+          "dont": "Don't queue up for buffet seconds — one plate is the whole deal"
+        },
+        {
+          "title": "Milk is the highest compliment",
+          "body": "Cattle sit at the centre of Rwandan culture — the long-horned inyambo were royal animals — so offering milk is offering respect. Kigali's milk bars serve ikivuguto, a thick fermented milk, hot or cold and by the litre, and a host who hands you a glass at home expects you to drink it. Waving it away untouched is a bigger snub than refusing food.",
+          "severity": "important",
+          "do": "Accept at least a few sips of milk when it's offered in someone's home",
+          "dont": "Don't refuse offered milk outright — take some even if you don't finish"
+        },
+        {
+          "title": "Beer is poured for you, not by you",
+          "body": "Primus and Mutzig arrive as large shared bottles and someone else fills your glass; you return the favour rather than topping yourself up. At rural celebrations urwagwa, banana beer, is drunk from a communal pot through long reed straws — take the straw you're handed and leave it where it is. Drinking while walking down the street is frowned on and can attract police attention, so finish it where you bought it.",
+          "severity": "important",
+          "do": "Pour for the person next to you and let them fill your glass",
+          "dont": "Don't wander down the street with an open beer in your hand"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Rwandan hospitality is quiet and generous, and the guest has duties too — mostly accepting things. What you bring matters far less than how you hand it over.",
+      "rules": [
+        {
+          "title": "Bring something small, give it with both hands",
+          "body": "A bag of sugar, good tea, fruit, or a bottle for the household is right; anything showy embarrasses a host. Offer and receive gifts, money and even change with both hands, or with your right hand while your left touches your right forearm. Agaseke, the woven peace baskets with the conical lid, are what Rwandans give each other and they travel well in the other direction too.",
+          "severity": "important",
+          "do": "Pass and take everything with both hands, or right hand with left on forearm",
+          "dont": "Don't hand over money or a gift with your left hand alone"
+        },
+        {
+          "title": "Accept the Fanta",
+          "body": "You will be offered a soft drink or a beer within a minute of sitting down, and refusing everything reads as refusing the household rather than as politeness. Take it even if you only sip it. In many homes you'll slip your shoes off at the door and wait to be shown where to sit rather than picking a chair yourself.",
+          "severity": "important",
+          "do": "Say yes to the first drink offered and leave your shoes at the door",
+          "dont": "Don't insist you're fine and turn down everything your host offers"
+        },
+        {
+          "title": "Let your host walk you to the gate",
+          "body": "Leaving is a ritual: your host will get up and accompany you out of the compound, sometimes all the way to the road or the bus stop, and cutting that short by waving from the doorway feels abrupt. Say your goodbyes slowly, thank the household as a group with 'Murakoze cyane', and budget ten minutes for the departure. Do the same in return when you host.",
+          "severity": "good-to-know",
+          "do": "Let yourself be escorted out and keep chatting until you reach the gate",
+          "dont": "Don't cut the goodbye short by waving from the door and hurrying off"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Rwandans are famously composed and indirect, and much of what matters goes unsaid. Volume, restraint and patience are read here as evidence of character.",
+      "rules": [
+        {
+          "title": "'Yes' can simply mean 'I've heard you'",
+          "body": "Flat refusal is avoided, so agreement, 'we will see', 'maybe tomorrow' and a long pause can all mean no. Listen for what isn't actually promised, ask open questions rather than yes/no ones, and confirm arrangements again closer to the day. Pushing for a definite answer produces a more agreeable answer, not a truer one.",
+          "severity": "important",
+          "do": "Ask 'when would work for you?' rather than 'can you do Tuesday?'",
+          "dont": "Don't press for a firm yes — you'll get politeness, not a plan"
+        },
+        {
+          "title": "Keep your voice and your temper down",
+          "body": "Raising your voice at a waiter, an official or a driver costs you every bit of standing in the room and will not speed anything up. Rwandans prize ubupfura — dignity, restraint, not making a scene — and read a public loss of composure as a serious character flaw. Complaints get much further delivered quietly, privately and with a smile.",
+          "severity": "important",
+          "do": "Take a problem aside, drop your voice, and stay pleasant about it",
+          "dont": "Don't raise your voice or make a public scene to get faster service"
+        },
+        {
+          "title": "Don't assume which language they speak",
+          "body": "Everyone speaks Kinyarwanda; after that it depends entirely on where they grew up. Rwandans raised in Uganda or Kenya lean English and Swahili, those schooled here before the 2008 switch or raised in Congo and Burundi often lean French, and Swahili became an official language in 2017. Ask rather than assuming French is safe or English is universal, especially outside Kigali.",
+          "severity": "good-to-know",
+          "do": "Ask 'English or French?' and pick up a few Kinyarwanda greetings",
+          "dont": "Don't assume fluent English once you're outside Kigali"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Rwandans dress carefully and Kigali in particular is a sharply turned-out city. Arriving crumpled reads as not taking the occasion, or the person, seriously.",
+      "rules": [
+        {
+          "title": "Kigali dresses up, and so should you",
+          "body": "Clean, pressed clothes and closed shoes are the baseline for offices, restaurants, churches and any meeting; Rwandans iron garments you would never think to iron. Scruffy hiking gear in a city restaurant gets noticed even if nobody says anything. Save the trekking kit for Volcanoes and Nyungwe and pack one smart outfit.",
+          "severity": "important",
+          "do": "Pack one ironed, smart outfit and closed shoes for city days",
+          "dont": "Don't wear muddy trekking gear or flip-flops to a Kigali restaurant"
+        },
+        {
+          "title": "Camouflage clothing is off-limits",
+          "body": "Military-pattern clothing is reserved for the armed forces in Rwanda, as across much of the region, and civilians wearing it can expect it to be confiscated and questions asked. That includes a camo cap, a camo daypack and camo on children. It routinely catches out travellers who bought army-surplus kit for safari, so leave every piece of it at home.",
+          "severity": "essential",
+          "do": "Leave all camouflage clothing, bags and caps out of your luggage",
+          "dont": "Don't wear army-pattern gear anywhere in Rwanda, however casual"
+        },
+        {
+          "title": "Cover up for church, memorials and villages",
+          "body": "Shoulders and knees covered, hats off indoors, and muted colours at genocide memorial sites; Sunday services are dressy occasions and visitors are welcome but expected to look the part. Short shorts and crop tops are rare outside gyms and lake resorts. At Lake Kivu, swim in swimwear and put a dress or shorts and shirt on the moment you leave the sand.",
+          "severity": "important",
+          "do": "Cover shoulders and knees for churches, memorials and rural visits",
+          "dont": "Don't walk through a town in swimwear or very short shorts"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Rwanda has built a reputation as the most frictionless place in the region to do business, and that comes with expectations: be on time, be prepared, and respect the chain of command.",
+      "rules": [
+        {
+          "title": "Meetings actually start on time",
+          "body": "Government and corporate meetings in Kigali begin when they say they will, and the country has run public campaigns against lateness; arriving ten minutes early is normal and arriving twenty minutes late will be remarked on. Traffic is not accepted as an excuse. Social invitations are the opposite animal — a 7pm party gets going closer to nine.",
+          "severity": "essential",
+          "do": "Arrive five to ten minutes early for anything official or professional",
+          "dont": "Don't blame Kigali traffic for a late arrival — leave earlier"
+        },
+        {
+          "title": "Greet the room, most senior person first",
+          "body": "Work around the room shaking hands, starting with the most senior person present, and use titles — Honourable for MPs, Doctor, Director — until you're invited to drop them. Decisions travel upward, so the person answering your questions may not be the person who decides. Publicly contradicting a senior colleague closes the conversation rather than opening it.",
+          "severity": "important",
+          "do": "Shake every hand in the room, beginning with the most senior person",
+          "dont": "Don't challenge a senior colleague in front of their juniors"
+        },
+        {
+          "title": "Business runs on WhatsApp and mobile money",
+          "body": "Deals get arranged, confirmed and chased on WhatsApp rather than email, and a message at 9pm is entirely normal. Payment moves through MTN or Airtel mobile money for almost everything, cards work in Kigali hotels and larger restaurants, and government paperwork goes through the Irembo portal. Buy a local SIM on arrival — it's cheap and it's how people will reach you.",
+          "severity": "good-to-know",
+          "do": "Get a local SIM, set up mobile money, and share your WhatsApp number",
+          "dont": "Don't rely on email for anything remotely time-sensitive"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Kigali is orderly to a degree that surprises first-time visitors — clean pavements, working traffic lights, genuine queues — and the rules that produce that are taken seriously.",
+      "rules": [
+        {
+          "title": "Umuganda shuts the country down",
+          "body": "On the last Saturday of every month, from 8am to about 11am, Rwandans do compulsory community work — cleaning, building, digging — and shops stay shut, traffic is restricted and moto taxis won't carry you. Plan travel around it, or better, ask to join your neighbourhood's session: visitors who turn up with a hoe are welcomed warmly. It closes with a community meeting where local business gets settled.",
+          "severity": "essential",
+          "do": "Check the calendar and keep the last Saturday morning free",
+          "dont": "Don't book a departure or a tour for the last Saturday morning"
+        },
+        {
+          "title": "Plastic bags are illegal here",
+          "body": "Rwanda banned non-biodegradable plastic bags in 2008 and extended the ban to single-use plastics in 2019. Bags are confiscated at Kigali airport, luggage genuinely gets checked, and duty-free purchases are repacked. Bring a cloth tote. Dropping litter of any kind, down to a cigarette butt, will get you corrected by a passing stranger — the streets are this clean because everybody polices them.",
+          "severity": "essential",
+          "do": "Pack a cloth bag and hand over any plastic bags at the airport check",
+          "dont": "Don't drop litter, not even a bottle cap — someone will say something"
+        },
+        {
+          "title": "Ask before you photograph anyone",
+          "body": "People generally say yes, but being photographed unasked is resented, particularly with children and rural life. Military installations, soldiers, police, the airport, government buildings and the presidential palace are firmly off-limits and cameras have been confiscated over it. Drones require a permit from the civil aviation authority arranged well in advance, not on arrival.",
+          "severity": "essential",
+          "do": "Ask first, show them the photo after, and stop if anyone hesitates",
+          "dont": "Don't photograph soldiers, police, ministries or the airport at all"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Rwanda's recent history is present in daily life, in the law and in the words people choose, and handling it with care is the single most important thing a visitor can get right.",
+      "rules": [
+        {
+          "title": "Call it the Genocide against the Tutsi",
+          "body": "That is the term used in Rwanda and adopted by the UN in 2018, and it matters: framings like 'civil war', 'tribal conflict' or 'both sides' are actively offensive here and legally fraught. Around a million people were killed in a hundred days in 1994. From 7 April to 4 July the country observes Kwibuka, remembrance, and in the first week public music is subdued, flags fly at half mast and parties simply don't happen.",
+          "severity": "essential",
+          "do": "Say 'the 1994 Genocide against the Tutsi' and let Rwandans lead the topic",
+          "dont": "Don't call it a tribal war, a civil war, or something with two sides"
+        },
+        {
+          "title": "Never ask whether someone is Hutu or Tutsi",
+          "body": "Ethnic identification was removed from public life after 1994 and the answer you will get is 'I'm Rwandan'. Laws against 'divisionism' and 'genocide ideology' are real criminal statutes carrying real sentences, so putting a local in the position of discussing ethnicity is unfair to them, not merely awkward for you. If someone chooses to tell you their story, listen, and don't turn it into questions.",
+          "severity": "essential",
+          "do": "Let survivors share what they choose and follow their lead entirely",
+          "dont": "Don't ask anyone's ethnicity, or guess it aloud from appearance"
+        },
+        {
+          "title": "Church on Sunday, discretion everywhere",
+          "body": "Rwanda is overwhelmingly Christian — Catholic, Anglican, Adventist and fast-growing Pentecostal congregations — and Sunday morning belongs to services, so streets are quiet and offices shut until midday. Society is socially conservative: kissing and heavy affection in public are rare for anyone, though same-sex friends holding hands is ordinary and platonic. Same-sex conduct is not a crime in Rwanda, unlike most of the region, but there is no legal recognition of same-sex relationships and discretion is the norm.",
+          "severity": "important",
+          "do": "Keep affection low-key in public and expect a quiet Sunday morning",
+          "dont": "Don't assume shops or offices are open before midday on a Sunday"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You reach the counter at a Kigali bank. What comes out of your mouth first?",
+      "options": [
+        "Your account number, so you don't waste the teller's time",
+        "'Excuse me' in English, then straight into your question",
+        "'Mwaramutse', then 'Amakuru?', and only then your request",
+        "Nothing at all — you wait for the teller to speak first"
+      ],
+      "answer": 2,
+      "explain": "Greetings come before business everywhere in Rwanda, and 'Amakuru?' — what's the news — is part of the greeting, not optional small talk.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "It's the last Saturday of the month and you need a moto to the airport at 9am. What happens?",
+      "options": [
+        "Nothing unusual — motos run normally all morning",
+        "It's Umuganda: roads are restricted and motos won't run until about 11am",
+        "Motos run but charge a weekend surcharge until midday",
+        "Only registered airport taxis are permitted on Saturdays"
+      ],
+      "answer": 1,
+      "explain": "Umuganda, compulsory community work, runs from 8am to about 11am on the last Saturday of every month, and the country genuinely stops for it.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "A Rwandan colleague mentions losing family in 1994. What's the right response?",
+      "options": [
+        "Ask whether they're Hutu or Tutsi so you understand the context",
+        "Say you're sorry, listen, and let them decide how much to share",
+        "Offer what you've read about the causes of the violence",
+        "Change the subject quickly to spare them any discomfort"
+      ],
+      "answer": 1,
+      "explain": "Follow the survivor's lead. Asking about ethnicity is offensive and brushes against Rwanda's divisionism laws, while steering away entirely can read as dismissal.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "You're packing for gorilla trekking and a few days on safari. Which item stays home?",
+      "options": [
+        "Sturdy, broken-in hiking boots",
+        "Long-sleeved shirts in neutral colours",
+        "A brightly coloured lightweight rain shell",
+        "A camouflage-patterned jacket and daypack"
+      ],
+      "answer": 3,
+      "explain": "Camouflage clothing is reserved for the military in Rwanda and is confiscated from civilians. Plain khaki, olive or grey does the same job legally.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "At a Kigali lunch spot you're handed a plate and pointed at a long buffet. How do you play it?",
+      "options": [
+        "Take a modest plate now and go back for seconds as you like",
+        "Fill the plate once, as high as you can manage, and sit down",
+        "Wait at the table for a server to bring you a plated meal",
+        "Ask for the menu instead — the buffet is for regulars"
+      ],
+      "answer": 1,
+      "explain": "Melange is one fixed-price plate filled in a single trip. A second run at the buffet means a second charge, which surprises visitors.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "Your host offers you a Fanta the moment you sit down, and you're not thirsty. Now what?",
+      "options": [
+        "Politely decline and say you're perfectly fine",
+        "Ask for plain water instead to avoid the sugar",
+        "Accept it and drink at least some of it",
+        "Take it but leave it untouched on the table"
+      ],
+      "answer": 2,
+      "explain": "Refusing what's offered reads as refusing the household. Accepting and sipping is the polite move even if you never finish the bottle.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You ask a supplier whether Thursday delivery is possible and get 'yes, maybe, we will see'. What does that mean?",
+      "options": [
+        "It's confirmed for Thursday and you can plan around it",
+        "It's probably a no, softened — reconfirm and offer alternatives",
+        "They didn't understand the question and need it repeated",
+        "They want payment in advance before they'll commit"
+      ],
+      "answer": 1,
+      "explain": "Direct refusal is avoided in Rwanda, so hedged agreement usually means it won't happen. Ask open questions and confirm again nearer the day.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You have a 9am meeting at a Kigali ministry. When do you arrive?",
+      "options": [
+        "8:50, and expect proceedings to begin at 9",
+        "9:15, since official meetings never start on time",
+        "9:30 — the first half hour is just greetings",
+        "Whenever traffic allows; everyone understands Kigali traffic"
+      ],
+      "answer": 0,
+      "explain": "Kigali runs punctual professional meetings and traffic is not an accepted excuse. Social events are the exception and start comfortably late.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You want a street photo in Kigali, but there's a police checkpoint in the frame. What's the rule?",
+      "options": [
+        "It's fine as long as you don't use flash",
+        "Shoot it quickly from the hip and keep walking",
+        "Frame the police out entirely, and ask people before shooting them",
+        "Ask the officer to pose — they're used to being photographed"
+      ],
+      "answer": 2,
+      "explain": "Photographing police, soldiers, ministries and the airport is prohibited and cameras get confiscated, and Rwandans expect to be asked before being photographed.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "You're handing your host a gift and some money for the taxi. Which hand do you use?",
+      "options": [
+        "Your left, keeping your right hand free for a handshake",
+        "Both hands, or your right with your left touching your right forearm",
+        "Whichever is nearest — Rwandans genuinely don't mind",
+        "Neither: place it on the table rather than handing it over"
+      ],
+      "answer": 1,
+      "explain": "Giving and receiving with both hands, or with a supported right hand, is the standard mark of respect. The left hand alone reads as careless.",
+      "difficulty": 3,
+      "category": "giftsHospitality"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Muraho",
+      "roman": "Muraho",
+      "english": "Hello",
+      "context": "The all-purpose hello, good at any hour and with anyone"
+    },
+    {
+      "native": "Amakuru?",
+      "roman": "Amakuru?",
+      "english": "How are you? / What's the news?",
+      "context": "Part of every greeting; the answer you give back is 'Ni meza'"
+    },
+    {
+      "native": "Murakoze",
+      "roman": "Murakoze",
+      "english": "Thank you",
+      "context": "Use it constantly; 'Murakoze cyane' for a real favour"
+    },
+    {
+      "native": "Nyabuneka",
+      "roman": "Nyabuneka",
+      "english": "Please",
+      "context": "Softens any request — pair it with your order or your question"
+    },
+    {
+      "native": "Mbabarira",
+      "roman": "Mbabarira",
+      "english": "Sorry / excuse me",
+      "context": "For bumping into someone, or apologising for a real mistake"
+    },
+    {
+      "native": "Murabeho",
+      "roman": "Murabeho",
+      "english": "Goodbye",
+      "context": "As you leave — expect to be walked to the gate as you say it"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Leave plastic bags at home — they're banned and taken at Kigali airport",
+    "Greet with 'Mwaramutse' and ask 'Amakuru?' before you ask for anything",
+    "Last Saturday, 8-11am, is Umuganda: shops shut and motos stop running",
+    "Never ask whether someone is Hutu or Tutsi — the answer is 'Rwandan'",
+    "Ask before photographing anyone; never photograph soldiers or ministries",
+    "Carry small francs for motos, and wear the helmet they hand you"
+  ],
+  "taboos": [
+    {
+      "title": "Asking which ethnic group someone belongs to",
+      "why": "Ethnic labels were removed from public life after 1994 and 'divisionism' is a criminal offence, so the question puts a local at genuine legal and emotional risk, not just social discomfort."
+    },
+    {
+      "title": "Photographing soldiers, police or ministries",
+      "why": "Security sites, government buildings and the airport are off-limits to cameras and drones. Phones and memory cards have been confiscated, and arguing about it makes things worse."
+    },
+    {
+      "title": "Loud music or parties during Kwibuka week",
+      "why": "The first week of April opens the hundred days of remembrance; bars turn the volume down, flags fly at half mast, and a visitor throwing a party reads as contempt."
+    },
+    {
+      "title": "Arriving with plastic bags in your luggage",
+      "why": "The 2008 ban is enforced at the airport, where bags are found and removed. It costs you nothing but a delay, and grumbling about it in the queue will not endear you to anyone."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Handshake with your left hand on your right forearm",
+      "meaning": "The respectful greeting, used with elders, officials and first introductions",
+      "warning": false
+    },
+    {
+      "gesture": "Beckoning with your palm up and one finger curled",
+      "meaning": "Reads as summoning an animal; beckon palm-down with the whole hand instead",
+      "warning": true
+    },
+    {
+      "gesture": "Handing over money or a gift with the left hand alone",
+      "meaning": "Careless and slightly disrespectful; use both hands or a supported right hand",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Rwanda banned plastic bags in 2008 and still searches arriving luggage for them at Kigali airport.",
+    "More than 60 percent of Rwanda's parliamentary seats are held by women — the highest share of any national legislature on earth.",
+    "Rwandan siblings routinely have different surnames, because parents pick a fresh Kinyarwanda name for each child rather than passing one down.",
+    "Baby mountain gorillas get a public naming ceremony, Kwita Izina, borrowed from the ritual Rwandans hold for their own newborns."
+  ],
+  "tipping": {
+    "summary": "Not a historic tipping culture, but round up in Kigali and tip guides and trackers properly",
+    "restaurant": "5-10% where there's no service charge; round up at local spots",
+    "taxi": "Round up to the nearest 500 francs; motos expect no tip",
+    "hotel": "1,000-2,000 francs a bag; leave a note for housekeeping",
+    "cafeBar": "Leave the coins in the saucer; nothing more expected"
+  },
+  "bestPhrase": "Murakoze cyane (thank you very much)"
+}

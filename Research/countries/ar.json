@@ -1,0 +1,688 @@
+{
+  "id": "ar",
+  "tagline": "Kiss hello, eat at ten, argue like family",
+  "overview": "Argentina runs on warmth, lateness and strong opinions, shaped as much by Italian and Spanish immigration as by South America. Physical affection is the default, dinner starts when other countries are going to bed, and a passionate argument about football, politics or the correct way to grill beef is a form of intimacy rather than conflict. Buenos Aires sets the national tone, but the Andean northwest and Patagonia run at a quieter, more conservative rhythm.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 2,
+    "directness": 4,
+    "personalSpace": 2,
+    "hierarchy": 3,
+    "expressiveness": 5
+  },
+  "greeting": {
+    "native": "Hola, ¿cómo andás?",
+    "roman": "OH-la, KOH-mo an-DAHS",
+    "english": "Hi, how's it going?",
+    "note": "One kiss on the right cheek — men kiss men here too, and skipping it reads as cold."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Argentine greeting is physical, immediate and non-negotiable. The single cheek kiss crosses gender, age and rank in a way it doesn't in most of Latin America, and refusing it quietly marks you as distant.",
+      "rules": [
+        {
+          "title": "One kiss, right cheek, everyone included",
+          "body": "Lean in so your right cheeks touch and make a small kiss sound — cheeks touch, lips usually don't. It applies across genders and, unusually for the region, between men: friends, colleagues, fathers and adult sons. Offering a formal handshake to a friend of a friend reads as stiff.",
+          "severity": "important",
+          "do": "Lean in, touch right cheeks, make one small kiss sound",
+          "dont": "Don't go in for a second kiss — that's Spain, not Argentina"
+        },
+        {
+          "title": "Greet and farewell every person one by one",
+          "body": "At a dinner, an asado or a small office you greet each person present individually when you arrive, then do the entire round again when you leave. Slipping out without saying chau to everyone is the classic foreigner sin and gets noticed immediately.",
+          "severity": "important",
+          "do": "Budget five minutes for the goodbye lap at any gathering",
+          "dont": "Don't wave one 'hola' at the room from the doorway and sit down"
+        },
+        {
+          "title": "Learn 'vos' — it isn't textbook Spanish",
+          "body": "Argentines use vos instead of tú, with its own verb forms: vos sos, vos tenés, vos querés, and commands like vení, mirá, dale. Your school Spanish will be understood perfectly well, but switching to vos makes people visibly warm to you.",
+          "severity": "good-to-know",
+          "do": "Say 'vos tenés' not 'tú tienes', and '¿cómo andás?' not '¿cómo estás?'",
+          "dont": "Don't use 'tú' expecting it to sound polite — it just sounds foreign"
+        },
+        {
+          "title": "Use usted with elders and officials",
+          "body": "Default to usted with anyone notably older than you, with police, doctors and officials, and switch to vos the moment they do. Buenos Aires professional life moves to first names fast, but a doorman or an abuela will register that you started respectfully.",
+          "severity": "good-to-know",
+          "do": "Open with usted, then follow their lead the second they use vos",
+          "dont": "Don't call an older stranger by their first name unprompted"
+        },
+        {
+          "title": "'Boludo' is affection or insult",
+          "body": "Among friends, 'che, boludo' is roughly 'mate' and appears every third sentence. Said sharply, or by a stranger, it's a real insult. Wait until an Argentine uses it on you before you try it, and never aim it at anyone in uniform.",
+          "severity": "important",
+          "do": "Let a local use it on you first — that's the invitation",
+          "dont": "Don't try it out on a waiter, a taxi driver or anyone older than you"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Eating in Argentina is late, long and communal. Two things carry more etiquette than anything else on the table: the shared mate gourd and the fire at an asado.",
+      "rules": [
+        {
+          "title": "Dinner starts at nine, minimum",
+          "body": "Restaurants fill from 21:00, and a 20:00 booking marks you instantly as a tourist. Dinner at home often lands at 22:00 and at weekends 23:00 is unremarkable. Survive it with the merienda: coffee and facturas (pastries) around 18:00.",
+          "severity": "important",
+          "do": "Book dinner for 21:00 or later and have a merienda around six",
+          "dont": "Don't turn up hungry at 19:30 expecting a kitchen to be open"
+        },
+        {
+          "title": "Never say gracias for the mate",
+          "body": "The cebador fills the gourd and hands it to each person in turn. Drink the whole thing through the bombilla, then hand the gourd straight back to the cebador — not on to your neighbour. Saying 'gracias' means 'I'm done, take me out of the round', so save it for when you actually are.",
+          "severity": "important",
+          "do": "Drink it all, hand the gourd back to whoever poured, say nothing",
+          "dont": "Don't stir the bombilla, wipe the straw, or say gracias mid-round"
+        },
+        {
+          "title": "The asador owns the fire",
+          "body": "At an asado one person runs the grill and nobody else touches it, comments on it, or suggests improvements. Meat arrives in waves — chorizo and morcilla first, then achuras (offal), then the good cuts last — so pace yourself and don't fill up on the opening act.",
+          "severity": "important",
+          "do": "Bring wine or dessert and let the asador work in peace",
+          "dont": "Don't touch the grill, poke the coals, or offer advice about the fire"
+        },
+        {
+          "title": "Order it 'jugoso' and skip the ketchup",
+          "body": "Argentine beef comes closer to well done by default, so ask for jugoso (rare-ish) or a punto (medium) or you'll get bien cocido. Chimichurri is a side condiment, not a marinade to drown the steak in, and ketchup on beef is a minor national tragedy.",
+          "severity": "good-to-know",
+          "do": "Say 'jugoso, por favor' when you order and taste the meat first",
+          "dont": "Don't ask for ketchup, or for chimichurri poured over the whole plate"
+        },
+        {
+          "title": "Ask for the bill — it never just arrives",
+          "body": "Nobody will bring the cheque until you signal for it; the sobremesa, the hour of talking after the plates are cleared, is the point of the meal. A 'cubierto' line on the bill is a per-person cover charge for bread and service, not a tip.",
+          "severity": "good-to-know",
+          "do": "Catch the waiter's eye and say 'la cuenta, por favor' when you're ready",
+          "dont": "Don't treat the cubierto as a service charge and skip the tip"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Being invited into an Argentine home, especially on a Sunday, is a genuine step forward in a friendship. Arrive with something in your hands, and clear your afternoon.",
+      "rules": [
+        {
+          "title": "Bring wine, or a kilo of ice cream",
+          "body": "Turning up empty-handed to dinner or an asado is noticed. A bottle of Malbec, a kilo of helado from the local heladería (dulce de leche granizado is the safe order), or facturas for the morning all land well.",
+          "severity": "important",
+          "do": "Stop at a heladería for a kilo of ice cream — the classic guest gift",
+          "dont": "Don't bring your own cuts of meat to an asado unless you were asked to"
+        },
+        {
+          "title": "Arrive half an hour after the stated time",
+          "body": "For a social invitation, 21:00 means somewhere between 21:30 and 22:00. Arriving exactly on time catches your host in the shower and creates awkwardness rather than earning credit. Business is the opposite — turn up on time there.",
+          "severity": "important",
+          "do": "Add 30 minutes to any stated start time for a party or dinner",
+          "dont": "Don't ring the bell early and then wonder why the host looks flustered"
+        },
+        {
+          "title": "Shoes stay on and the visit runs long",
+          "body": "Argentine homes have no shoes-off custom; taking yours off unprompted is odd. Equally, plan for a long stay: announcing you're leaving starts a goodbye that takes another half hour, and cutting it short reads as cold.",
+          "severity": "good-to-know",
+          "do": "Keep your shoes on and clear the whole evening, not two hours",
+          "dont": "Don't stand up to leave straight after the last plate is cleared"
+        },
+        {
+          "title": "Offer to help, expect to be refused",
+          "body": "Offer to help in the kitchen once; when your host waves you back to the table, stay there. The useful contribution is keeping glasses full and staying in the conversation, not hovering over the sink.",
+          "severity": "good-to-know",
+          "do": "Offer once, then take the seat you're pointed at",
+          "dont": "Don't start washing up unasked in someone else's kitchen"
+        },
+        {
+          "title": "Sunday belongs to the family asado",
+          "body": "Sunday lunch with extended family is close to sacred, and an invitation to one is a real signal of closeness rather than a casual plan. Don't double-book it, and never cancel at short notice.",
+          "severity": "good-to-know",
+          "do": "Treat a Sunday asado invitation as the most important thing that week",
+          "dont": "Don't schedule anything else for Sunday afternoon and hope to slip away"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Argentines talk fast, loudly, over each other and with their hands. Volume and disagreement are signs of engagement, not hostility — the coldest thing you can be here is polite and distant.",
+      "rules": [
+        {
+          "title": "Loud disagreement is not a fight",
+          "body": "Argentines say what they think and enjoy a good argument, especially about football, politics and food. Raised voices at a dinner table usually mean everyone is having a good time. Don't apologise, retreat or try to smooth it over.",
+          "severity": "good-to-know",
+          "do": "Hold a position and defend it — that's what earns respect here",
+          "dont": "Don't read volume as anger and start apologising for the topic"
+        },
+        {
+          "title": "Talking over each other is participation",
+          "body": "Overlapping speech is how an Argentine conversation works. Waiting for a clean pause means never getting a turn. Jump in, finish someone's sentence, be interrupted in return — it's the rhythm, not rudeness.",
+          "severity": "good-to-know",
+          "do": "Jump in mid-sentence when you have something to add",
+          "dont": "Don't sit silently waiting for a gap that will never come"
+        },
+        {
+          "title": "Personal questions arrive early",
+          "body": "Your age, relationship status, whether you have children and why not, and roughly what you earn can all come up within an hour of meeting. It's curiosity and warmth, not intrusion. A joke deflects it perfectly well if you'd rather not answer.",
+          "severity": "good-to-know",
+          "do": "Answer lightly or deflect with humour — both are read as friendly",
+          "dont": "Don't tell someone the question was inappropriate; it wasn't meant that way"
+        },
+        {
+          "title": "Let them criticise their own country",
+          "body": "Argentines complain about Argentina constantly, brilliantly and at length. You are not invited to join in. Adding your own criticisms, however sympathetically meant, lands badly and ends the warmth in the room.",
+          "severity": "important",
+          "do": "Let them roast their own country while you praise the beef",
+          "dont": "Don't agree enthusiastically when an Argentine slates Argentina"
+        },
+        {
+          "title": "Touch is part of the conversation",
+          "body": "A hand on your arm, a pat on the back mid-sentence, standing close enough that you can smell their coffee — all normal. Backing away to reclaim your space is read as dislike. Hold your ground and it stops feeling strange within a day.",
+          "severity": "good-to-know",
+          "do": "Stay put when someone steps in close or touches your arm",
+          "dont": "Don't keep edging backwards to restore your usual bubble"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Buenos Aires dresses with a European eye and notices what you're wearing. Outside the capital the standard relaxes, but the northwest is more conservative than the coast, not less.",
+      "rules": [
+        {
+          "title": "Porteños dress up and they notice",
+          "body": "Buenos Aires leans dark, tailored and understated: good jeans, decent shoes, a jacket at night. Head-to-toe athleisure, hiking gear and money belts outside actual hiking mark you as a visitor instantly, which also makes you easier to spot for the wrong reasons.",
+          "severity": "important",
+          "do": "Pack one dark jacket and shoes that aren't trainers",
+          "dont": "Don't wear gym clothes, zip-off trousers or a visible money belt in the city"
+        },
+        {
+          "title": "Leave the football shirt in your bag",
+          "body": "Club colours map onto neighbourhoods and grudges. A Boca shirt in a River stronghold, or vice versa, is a genuinely bad idea rather than harmless banter. A national-team shirt is safe but announces you as a tourist.",
+          "severity": "important",
+          "do": "Wear club colours only when you're with locals going to that club's match",
+          "dont": "Don't wander unfamiliar barrios in a rival club's shirt"
+        },
+        {
+          "title": "The northwest is more conservative",
+          "body": "Salta, Jujuy, Santiago del Estero and small Andean towns are markedly more traditional and Catholic than Buenos Aires or the coast. Shorts, strappy tops and beachwear draw looks in town squares, and churches expect shoulders and knees covered.",
+          "severity": "good-to-know",
+          "do": "Carry a light shirt or scarf for churches and plazas in the north",
+          "dont": "Don't assume Buenos Aires standards apply in a small Andean town"
+        },
+        {
+          "title": "Bikinis yes, topless no, cover up to leave",
+          "body": "The Atlantic coast around Mar del Plata and Pinamar is relaxed and swimwear is brief, but topless sunbathing isn't done and nudity is confined to a couple of designated beaches. Throw something on for the walk to the café.",
+          "severity": "good-to-know",
+          "do": "Keep a cover-up in your beach bag for anywhere off the sand",
+          "dont": "Don't sunbathe topless or walk into a shop in just swimwear"
+        },
+        {
+          "title": "A milonga has a dress code",
+          "body": "Traditional tango salons are dressed-up places: smart trousers or a dress, and shoes you can actually pivot in. Turning up in shorts and trainers, or treating the floor as a photo opportunity, gets you politely frozen out.",
+          "severity": "good-to-know",
+          "do": "Dress smart, sit at the edge and watch a tanda before you try anything",
+          "dont": "Don't film dancers or walk across the middle of the dance floor"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Argentine business runs on personal trust built slowly, then decided quickly at the top. Expect long lunches, warm relationships and a hierarchy that isn't visible in the room.",
+      "rules": [
+        {
+          "title": "Coffee first, business second",
+          "body": "Expect coffee, questions about your family and a long detour through football before anyone mentions numbers. Opening with the deal reads as cold and faintly suspicious. First meetings often end with no decisions at all — that's a normal, successful meeting.",
+          "severity": "important",
+          "do": "Clear two hours for a first meeting and let them set the pace",
+          "dont": "Don't open a first meeting with your pricing slide"
+        },
+        {
+          "title": "Be on time; give them elastic",
+          "body": "Arrive punctually for business meetings, especially in Buenos Aires. Then accept that 15 to 20 minutes of slack on their side is ordinary and carries no message. Commenting on it, even lightly, is the mistake.",
+          "severity": "important",
+          "do": "Arrive on the dot and build a buffer into the rest of your day",
+          "dont": "Don't make a joke about Argentine timekeeping when they arrive late"
+        },
+        {
+          "title": "Use the professional title first",
+          "body": "Licenciado/a, Ingeniero/a, Doctor/a and Arquitecto/a appear on cards, in emails and in introductions. Use them until you're invited to first names, which usually happens within one meeting.",
+          "severity": "good-to-know",
+          "do": "Address people as Licenciado/Ingeniero/Doctora until they drop it",
+          "dont": "Don't jump straight to a first name with someone senior on first contact"
+        },
+        {
+          "title": "The decision sits higher than you think",
+          "body": "Argentine companies are more hierarchical than the friendly tone suggests. The person you're getting on brilliantly with may have no authority to sign. Ask early and politely who approves, and make sure they're in the room next time.",
+          "severity": "important",
+          "do": "Ask 'quién aprueba esto?' early and get the decision-maker to a meeting",
+          "dont": "Don't assume warm agreement in the room equals a decision"
+        },
+        {
+          "title": "January and February are a write-off",
+          "body": "Argentine business empties out for the southern summer: the coast fills, offices run on skeleton staff and little gets signed until March. Meanwhile WhatsApp, not email, is where things actually move, and a voice note is a perfectly normal reply to a formal question.",
+          "severity": "good-to-know",
+          "do": "Plan launches and signings for March onwards and get on WhatsApp",
+          "dont": "Don't chase a January deadline or expect email to be read quickly"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Argentine cities are walkable, cash-flavoured and occasionally interrupted by a protest. Two small pieces of admin — a SUBE card and a stash of small notes — solve most daily friction.",
+      "rules": [
+        {
+          "title": "Get a SUBE card on day one",
+          "body": "The SUBE card is how you pay for the subte, colectivos and trains in Buenos Aires and many other cities; drivers don't take cash for fares. Buy one at a kiosco or station and load it with cash. On a bus, tell the driver your destination so the fare is set correctly, then tap.",
+          "severity": "essential",
+          "do": "Buy and load a SUBE at any kiosco before your first bus or subte",
+          "dont": "Don't board a colectivo expecting to pay the driver in cash"
+        },
+        {
+          "title": "Carry cash and check your change",
+          "body": "Argentina's currency rules change often, so check the current situation shortly before you fly. Foreign tourists are normally exempt from the 21% VAT on hotel stays paid with a foreign card or transfer — say you're a non-resident when booking. Carry small notes; nobody has change, and counterfeits circulate, so check big notes for the watermark.",
+          "severity": "important",
+          "do": "Break big notes at supermarkets and check watermarks on change",
+          "dont": "Don't assume cards work everywhere or that a taxi can change a big note"
+        },
+        {
+          "title": "Ask '¿quién es el último?'",
+          "body": "Where a queue looks like a loose cluster — bakeries, banks, government offices — you ask who was last, remember that person, and go after them. Banks, pharmacies and public offices also have a priority line for pregnant women, elderly and disabled people, and it's enforced.",
+          "severity": "good-to-know",
+          "do": "Ask '¿quién es el último?' when you join any informal queue",
+          "dont": "Don't drift to the front of a cluster assuming there's no order"
+        },
+        {
+          "title": "Give taxis the cross-streets",
+          "body": "Porteños navigate by intersections, so 'Corrientes y Callao' is far more useful than a street number. Use radio taxis or an app rather than flagging anything, sit in the back, and watch your change closely — the old note-swap trick still exists.",
+          "severity": "important",
+          "do": "Say the two cross-streets and count your change before you get out",
+          "dont": "Don't hand over a large note without noting what it was"
+        },
+        {
+          "title": "Marches will close the street",
+          "body": "Protests, piquetes and cacerolazos regularly shut Avenida 9 de Julio and the streets around Plaza de Mayo, usually announced in advance. They are a normal part of civic life and mostly peaceful, but as a foreigner don't join in and don't push a camera into a police line.",
+          "severity": "important",
+          "do": "Check the news before crossing the centre and allow extra travel time",
+          "dont": "Don't walk into a march to film it or stand between police and protesters"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Argentina argues about everything except two subjects, where the country is broadly united and the feeling runs deep: the Malvinas, and the disappeared of the 1976-83 dictatorship.",
+      "rules": [
+        {
+          "title": "It's Malvinas, and it's still raw",
+          "body": "Sovereignty over the islands is a live national issue across the political spectrum — you'll see 'Las Malvinas son argentinas' on road signs and memorials in almost every town. Veterans of the 1982 war are honoured on 2 April. Argentines will raise it; listening beats arguing.",
+          "severity": "essential",
+          "do": "Say Malvinas, ask questions and let them talk",
+          "dont": "Don't argue the British case or treat 1982 as an anecdote"
+        },
+        {
+          "title": "The dictatorship is recent and personal",
+          "body": "Between 1976 and 1983 around 30,000 people were disappeared by the military junta. The Madres de Plaza de Mayo still circle the plaza on Thursday afternoons, and 24 March is a national day of remembrance. Almost everyone knows a family affected.",
+          "severity": "essential",
+          "do": "Visit the ESMA memorial site if you want to understand modern Argentina",
+          "dont": "Don't joke about the desaparecidos or call the era 'complicated but stable'"
+        },
+        {
+          "title": "Football is inherited, not chosen",
+          "body": "Boca, River and the local club in any town are family identities passed down like a surname. Saying you don't follow football is fine; telling someone in a club shirt that their team is rubbish is not. Maradona occupies a space closer to a saint than a sportsman.",
+          "severity": "important",
+          "do": "Ask someone which club is theirs and how they inherited it",
+          "dont": "Don't rank Argentine players against Maradona to make conversation"
+        },
+        {
+          "title": "Liberal laws, uneven in practice",
+          "body": "Argentina legalised same-sex marriage in 2010, the first country in Latin America to do so, passed a gender identity law in 2012 requiring no medical approval, and legalised abortion in 2020. Buenos Aires, Rosario and Córdoba are visibly open; small towns in the north are more conservative in daily life even though the law is identical.",
+          "severity": "good-to-know",
+          "do": "Expect openness in the big cities and read the room in small towns",
+          "dont": "Don't assume the legal protections translate into equal comfort everywhere"
+        },
+        {
+          "title": "Loose Catholicism, roadside saints",
+          "body": "Argentina is nominally Catholic and gave the world its first Latin American pope, but weekly practice is low. On highways you'll pass red-flagged shrines to Gauchito Gil and heaps of water bottles left for the Difunta Correa. These are sincere popular devotions, not roadside litter.",
+          "severity": "good-to-know",
+          "do": "Photograph roadside shrines from a respectful distance",
+          "dont": "Don't move, take from or laugh at offerings left at a shrine"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You arrive at a friend's flat in Buenos Aires where six people are already sitting around. What do you do?",
+      "options": [
+        "Wave hello to the room and take the nearest free seat",
+        "Go around and give each person a single kiss on the cheek",
+        "Shake hands with the men and kiss only the women",
+        "Wait for your host to introduce you one by one"
+      ],
+      "answer": 1,
+      "explain": "One cheek kiss for every person, including man to man, is the Argentine default — and you do the whole round again on your way out.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "An Argentine your own age asks '¿cómo andás?'. Which reply sounds most local?",
+      "options": [
+        "¿Y tú, cómo estás?",
+        "Muy bien, ¿y usted?",
+        "Todo bien, ¿vos qué contás?",
+        "Estoy bien, gracias señor"
+      ],
+      "answer": 2,
+      "explain": "Argentines use vos rather than tú, and 'todo bien' is the standard easy reply. Usted is reserved for elders, officials and strangers you're being careful with.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "Your Argentine host says dinner is at nine. When should you actually arrive?",
+      "options": [
+        "Around 21:30 — a little after is polite",
+        "At 20:45, to be safely early",
+        "At 21:00 exactly, as invited",
+        "Whenever suits you; they'll eat without you"
+      ],
+      "answer": 0,
+      "explain": "For social invitations, half an hour after the stated time is the polite window. Turning up on the dot catches your host mid-shower.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "The mate gourd is passed to you at an asado. What's the correct move?",
+      "options": [
+        "Take a sip, say gracias, and pass it to the person beside you",
+        "Stir it with the metal straw, drink half, hand it back",
+        "Drink it all, hand it back to whoever poured, say nothing",
+        "Wipe the straw, drink, and set the gourd down on the table"
+      ],
+      "answer": 2,
+      "explain": "'Gracias' means you're leaving the round, stirring the bombilla ruins the mate, and the gourd always goes back to the cebador who poured it.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You've been invited to a Sunday asado at someone's house. What do you bring?",
+      "options": [
+        "Your own cuts of meat to add to the grill",
+        "A bottle of Malbec or a kilo of ice cream from the heladería",
+        "Nothing — bringing food implies the host hasn't provided",
+        "A bouquet of flowers and a card"
+      ],
+      "answer": 1,
+      "explain": "Wine or a kilo of helado is the standard guest gift. Bringing your own meat suggests you don't trust the asador, who is already in charge of the fire.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You're at an Argentine friend's home and want to help in the kitchen. What's the right approach?",
+      "options": [
+        "Get up and start washing up without asking",
+        "Take your shoes off at the door first, then help",
+        "Offer once; if they wave you back to the table, stay there",
+        "Insist — refusing to help is considered rude here"
+      ],
+      "answer": 2,
+      "explain": "The offer matters, the labour doesn't. Argentine hosts want you at the table talking, not hovering at the sink.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Over dinner an Argentine launches into everything wrong with Argentina. What's the safe response?",
+      "options": [
+        "Agree enthusiastically and add criticisms of your own",
+        "Listen, ask questions, and keep your verdicts to yourself",
+        "Defend the country vigorously to be polite",
+        "Change the subject to something less political"
+      ],
+      "answer": 1,
+      "explain": "Complaining about Argentina is a national sport with strict membership rules. Foreigners get to listen, not to play.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "Three people at your table start talking over each other mid-story. What does that mean?",
+      "options": [
+        "The conversation is going well — overlapping is participation",
+        "An argument is brewing and you should leave",
+        "They've forgotten you're there",
+        "Someone has been rude and will apologise shortly"
+      ],
+      "answer": 0,
+      "explain": "Overlapping speech is the rhythm of Argentine conversation. Waiting politely for a clean pause means you'll never get a turn.",
+      "difficulty": 1,
+      "category": "communication"
+    },
+    {
+      "q": "You're heading to a traditional milonga in Buenos Aires. What do you wear?",
+      "options": [
+        "Shorts and trainers — it's a dance floor and it gets hot",
+        "A football shirt, to show you follow the local team",
+        "A full gaucho outfit to match the theme",
+        "Smart trousers or a dress, with shoes you can pivot in"
+      ],
+      "answer": 3,
+      "explain": "Milongas are dressed-up social spaces with their own floor codes. Turning up in beach clothes, or filming the dancers, gets you quietly frozen out.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You're spending a week in small towns in Salta and Jujuy. How should you dress compared with Buenos Aires?",
+      "options": [
+        "More modestly — the Andean northwest is more conservative",
+        "Exactly the same; dress norms are uniform nationally",
+        "More flamboyantly; the north expects bright colour",
+        "In hiking gear at all times, which is expected there"
+      ],
+      "answer": 0,
+      "explain": "The northwest is markedly more traditional and Catholic than the capital or the coast, and churches there expect shoulders and knees covered.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your first meeting with a potential Argentine partner ends with coffee, family stories and no decisions. What does that mean?",
+      "options": [
+        "They aren't interested and are being polite about it",
+        "That's a normal, successful first meeting — trust precedes terms",
+        "You should send a contract the same day to force momentum",
+        "You offended them by not presenting your numbers"
+      ],
+      "answer": 1,
+      "explain": "Argentine business is relationship-first. A first meeting that produces warmth and no decisions has done exactly what it was for.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "It's mid-January and you need a contract signed in Buenos Aires. What should you expect?",
+      "options": [
+        "Fast turnaround; summer is a quiet, productive period",
+        "No difference — the calendar has no effect on business",
+        "Delays — much of the country is on holiday until March",
+        "Higher prices, but the same speed as any other month"
+      ],
+      "answer": 2,
+      "explain": "January and February are the southern summer holidays. Offices run on skeleton staff, the coast fills up, and signatures wait for March.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "You want to take the subte and a colectivo in Buenos Aires. What do you need?",
+      "options": [
+        "Exact coins to hand to the driver",
+        "A contactless foreign credit card",
+        "A SUBE card, loaded with cash at a kiosco or station",
+        "A paper ticket bought from a newsstand"
+      ],
+      "answer": 2,
+      "explain": "SUBE is the only fare payment on buses, subte and trains in Buenos Aires and many other cities — drivers don't take cash.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You get into a Buenos Aires taxi. What's the best way to give your destination?",
+      "options": [
+        "Show the address on your phone and say nothing",
+        "Give the cross-streets, like 'Corrientes y Callao'",
+        "Give the postcode and the neighbourhood",
+        "Name the nearest tourist landmark instead"
+      ],
+      "answer": 1,
+      "explain": "Porteños navigate by intersections, and the city grid makes cross-streets far more useful than a street number. Count your change on the way out, too.",
+      "difficulty": 3,
+      "category": "publicLife"
+    },
+    {
+      "q": "The islands in the South Atlantic come up in conversation. What do you call them?",
+      "options": [
+        "The Falklands, since that's the English name",
+        "Whichever name the other person isn't using",
+        "Las Malvinas",
+        "The disputed territories"
+      ],
+      "answer": 2,
+      "explain": "Sovereignty over the Malvinas is a unifying national issue across the political spectrum. Using the Spanish name costs you nothing and signals respect.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "On a road trip, your driver points out a roadside shrine draped in red flags. What is it?",
+      "options": [
+        "A memorial to someone killed in a road accident",
+        "A marker for a political party's territory",
+        "A shrine to Gauchito Gil, a widely venerated folk saint",
+        "A boundary marker for a football club's fan territory"
+      ],
+      "answer": 2,
+      "explain": "Red-flagged shrines to Gauchito Gil, and piles of water bottles for the Difunta Correa, are sincere popular devotions found on highways across the country.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Hola, ¿cómo andás?",
+      "roman": "OH-la, KOH-mo an-DAHS",
+      "english": "Hi, how's it going?",
+      "context": "The everyday opener; 'andás' instead of 'estás' marks you as clued-in"
+    },
+    {
+      "native": "Por favor",
+      "roman": "por fa-VOR",
+      "english": "Please",
+      "context": "Attach it to any request; softens everything from a coffee to a fare"
+    },
+    {
+      "native": "Muchas gracias",
+      "roman": "MOO-chas GRA-see-as",
+      "english": "Thank you very much",
+      "context": "Everywhere except mid-mate, where gracias means 'I'm out'"
+    },
+    {
+      "native": "Perdón / Disculpá",
+      "roman": "per-DON / dis-cool-PA",
+      "english": "Sorry / Excuse me",
+      "context": "Perdón for bumping someone, disculpá to interrupt or ask something"
+    },
+    {
+      "native": "Chau",
+      "roman": "chow",
+      "english": "Bye",
+      "context": "The standard goodbye, from the Italian ciao; say it to each person"
+    },
+    {
+      "native": "Dale",
+      "roman": "DA-le",
+      "english": "OK / go on / sure",
+      "context": "Argentina's most-used word: agreement, encouragement, goodbye"
+    },
+    {
+      "native": "¿Cuánto sale?",
+      "roman": "KWAN-toh SA-le",
+      "english": "How much is it?",
+      "context": "Argentines say 'sale' rather than 'cuesta' for a price"
+    },
+    {
+      "native": "La cuenta, por favor",
+      "roman": "la KWEN-ta, por fa-VOR",
+      "english": "The bill, please",
+      "context": "Nobody brings it unprompted — the sobremesa lasts until you ask"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Kiss one cheek hello and goodbye — including men greeting men",
+    "Book dinner for 21:00 or later; anything earlier is the tourist shift",
+    "Never say 'gracias' for the mate unless you want out of the round",
+    "Carry a SUBE card and small notes — nobody has change",
+    "Say 'vos tenés', not 'tú tienes', and watch people warm up",
+    "Add 30 minutes to any social start time; tip 10% in cash",
+    "It's Malvinas, and the 1976-83 dictatorship is never a joke",
+    "Let the asador run the fire — you bring the wine or the ice cream"
+  ],
+  "taboos": [
+    {
+      "title": "Serving wine with the back of your hand",
+      "why": "Pouring backhanded, palm facing down, is read at an Argentine table as a deliberate insult to the person you're serving. Pour palm-up, and pour for others before yourself."
+    },
+    {
+      "title": "Treating tango as a tourist show",
+      "why": "A milonga is a living social dance with strict floor codes. Filming dancers without asking, walking across the floor, or taking photos mid-tanda gets you shown the door."
+    },
+    {
+      "title": "Explaining Argentina's economy to Argentines",
+      "why": "Everyone here has lived through hyperinflation, defaults and currency controls, and has heard every foreign theory twice. Sympathy lands; lectures end the conversation."
+    },
+    {
+      "title": "Greeting Argentines in Portuguese",
+      "why": "Argentina speaks Spanish, and being folded in with Brazil is a small, constant irritation. If you have no Spanish, English is far better received than a cheerful 'obrigado'."
+    },
+    {
+      "title": "Rating other countries' beef higher",
+      "why": "Beef is a matter of genuine national pride. Telling an Argentine that Uruguayan or American steak is better, even as a joke, is a decision rather than a remark."
+    },
+    {
+      "title": "Walking with your phone in your hand",
+      "why": "Phone snatching from motorbikes and bicycles is common in Buenos Aires and Rosario. Step into a shop to check the map rather than navigating along the pavement."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Flicking your fingers outward from under your chin",
+      "meaning": "'I don't care' or 'get lost' — dismissive and genuinely rude when aimed at a person",
+      "warning": true
+    },
+    {
+      "gesture": "Fingertips pinched together, hand shaken upward",
+      "meaning": "'What are you talking about?' or 'what do you want?' — inherited from Italian immigration and used constantly, not rude",
+      "warning": false
+    },
+    {
+      "gesture": "Index and little finger raised (los cuernos)",
+      "meaning": "An accusation that someone's partner is cheating on them; a real insult when pointed at a person, even though it doubles as the rock-concert sign",
+      "warning": true
+    },
+    {
+      "gesture": "Pulling down the skin under one eye",
+      "meaning": "'Watch out, keep your eyes open' — a friendly warning, often about pickpockets or a dodgy deal",
+      "warning": false
+    },
+    {
+      "gesture": "Tapping your elbow with the opposite hand",
+      "meaning": "'That person is stingy' (amarrete) — a joke among friends, an insult to anyone else",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Argentina has more psychologists per person than anywhere on earth, and one Buenos Aires neighbourhood is nicknamed Villa Freud for the density of couches in it.",
+    "Buenos Aires is regularly ranked as having more bookshops per resident than any city in the world — one of them, El Ateneo Grand Splendid, is a 1919 theatre where you can read in the old opera boxes.",
+    "Argentines drink more Fernet than anyone else on the planet; mixed with Coke, the Italian bitter is effectively Córdoba's official drink.",
+    "Tango was born in the tenements and port bars of Buenos Aires and was considered disreputable at home until Paris made it fashionable and Argentina claimed it back.",
+    "Buenos Aires is home to the largest Jewish community in Latin America, centred for over a century on the Once neighbourhood.",
+    "Dulce de leche is protected as Argentine cultural heritage, which has done nothing to settle the long-running argument with Uruguay over who invented it."
+  ],
+  "tipping": {
+    "summary": "Leave about 10% in cash; the 'cubierto' on your bill is a cover charge, not a tip",
+    "restaurant": "10% in cash left on the table, not on the card",
+    "taxi": "Round the fare up; no percentage expected",
+    "hotel": "A note per bag for porters, a little cash for housekeeping",
+    "cafeBar": "Leave your coins; more if you sat there for hours"
+  },
+  "bestPhrase": "Che, ¿todo bien? (Hey, all good? — the universal Argentine opener)"
+}

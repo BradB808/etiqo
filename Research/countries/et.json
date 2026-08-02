@@ -1,0 +1,464 @@
+{
+  "id": "et",
+  "tagline": "Its own calendar, its own clock, its own everything",
+  "overview": "Ethiopia keeps a 13-month calendar seven to eight years behind yours, starts the day at dawn so that 1 o'clock is 7am, writes in its own Ge'ez syllabary and was never colonised — and the pride in all of that shapes how people expect to be treated. Socially it runs on deference to age, layered indirect speech, an hour-long coffee ceremony and a shared plate of injera you eat with your right hand. It is also a country still absorbing a devastating northern war and sharp ethnic-political tensions, so warmth is easy to find and political conversation is not something you should go looking for.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 2,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 5,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "ሰላም",
+    "roman": "Selam",
+    "english": "Peace (hello)",
+    "note": "A light, lingering handshake, often with three bumps of the right shoulder between friends, and your left hand supporting your right forearm for anyone older."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Ethiopian greetings are long, physical and hierarchical, and they are the part of the interaction you should least try to shorten. Amharic is the working language of Addis and the federal government, but Oromo, Tigrinya, Somali and dozens more are the mother tongues around it.",
+      "rules": [
+        {
+          "title": "Soft handshake, shoulder bump",
+          "body": "Handshakes are gentle and held longer than you'd expect — a crushing grip reads as aggression. Between friends the shake comes with three light bumps of the right shoulder. For an elder or an official, support your right forearm with your left hand and bow your head slightly as you take their hand.",
+          "severity": "important",
+          "do": "Shake softly, hold on a moment longer, and dip your head for elders",
+          "dont": "Don't grip hard or withdraw your hand after a single brisk pump"
+        },
+        {
+          "title": "Nobody has a surname",
+          "body": "An Ethiopian's second name is their father's first name, so Ato Dawit Bekele is 'Ato Dawit', never 'Mr Bekele'. Use Ato for a man, Weizero for a married woman, Weizerit for an unmarried woman, and any professional title (Dr, Ingineer) in front of the first name. This trips up almost every foreign visitor and email.",
+          "severity": "important",
+          "do": "Address people by first name with Ato, Weizero, Weizerit or their title",
+          "dont": "Don't address anyone as Mr or Mrs plus their second name"
+        },
+        {
+          "title": "Greet at length, and 'ferenj' isn't an insult",
+          "body": "'Selam' works everywhere; 'Tena yistilign' is the formal version, literally 'may God grant you health'. A proper greeting asks after health, family and work before anything else. Children shouting 'ferenj' at a foreigner are describing, not abusing — a wave and a 'selam' back defuses it entirely.",
+          "severity": "good-to-know",
+          "do": "Give greetings a full minute before mentioning why you came",
+          "dont": "Don't react badly to 'ferenj' — it just means foreigner"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Injera — a wide, soft, sour teff pancake — is the plate, the cutlery and half the meal, spread with doro wat, key wat, shiro, gomen and more. Everyone eats from one platter with the right hand, and the sharing is the entire point.",
+      "rules": [
+        {
+          "title": "Right hand, your own side of the platter",
+          "body": "A jug and basin come round before the meal; hold your hands out. Tear injera with the right hand only, pinch up the stew directly in front of you and eat toward yourself. The left hand stays off the food, off the money and out of any handover — it's the bathroom hand, and using it is noticed instantly.",
+          "severity": "essential",
+          "do": "Eat from the section of the platter in front of you, right hand only",
+          "dont": "Don't reach across the injera or hand anything over with your left hand"
+        },
+        {
+          "title": "Gursha is an honour, so open up",
+          "body": "A host or friend will roll a mouthful of injera and stew and feed it directly into your mouth. This is gursha, and the size of the bite maps to the size of the affection. Take it without using your hands, don't flinch, and roll one back for them later in the meal — refusing embarrasses the person offering.",
+          "severity": "important",
+          "do": "Accept gursha with an open mouth and offer one in return",
+          "dont": "Don't intercept the bite with your fingers or laugh it off"
+        },
+        {
+          "title": "Fasting days rewrite the menu",
+          "body": "Orthodox Ethiopians fast on Wednesdays and Fridays and through the 55 days of Lent, meaning no animal products at all. On those days most restaurants serve ye'tsom beyaynetu, a superb all-vegan combination platter — excellent news for vegetarians and a surprise if you were expecting doro wat. Tej (honey wine), tella and St George beer are widely drunk, but not in Muslim areas or during Ramadan daylight.",
+          "severity": "good-to-know",
+          "do": "Order ye'tsom beyaynetu on Wednesdays, Fridays and during Lent",
+          "dont": "Don't expect meat on a fasting day, or drink openly in Muslim areas"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "The Ethiopian coffee ceremony is the centrepiece of hospitality, and it is genuinely an event rather than a drink. Being invited into a home is a real gesture, and the household will spend more on you than it can comfortably afford.",
+      "rules": [
+        {
+          "title": "Stay for all three rounds of buna",
+          "body": "Green beans are washed and roasted over coals in front of you, incense burns, popcorn or kolo gets passed round, and the coffee is poured three times: abol, tona and baraka. Baraka means blessing, and leaving before it is like walking out mid-toast. Set aside an hour and a half and don't look at your phone.",
+          "severity": "important",
+          "do": "Sit through all three pourings and wave the roasting smoke toward you",
+          "dont": "Don't leave after the first cup or ask for coffee to take away"
+        },
+        {
+          "title": "Shoes off, and let them fuss",
+          "body": "Take your shoes off at the door of a home. You'll be seated first, served the best of everything, and any offer to help clear or wash up will be firmly refused — accepting the fuss is the polite response, not resisting it. A small gift of coffee, sugar, fruit or something from your own country is welcome without being expected.",
+          "severity": "important",
+          "do": "Take your shoes off, accept the best seat, and compliment the house",
+          "dont": "Don't insist on helping in the kitchen or paying your host back"
+        },
+        {
+          "title": "A first refusal doesn't count",
+          "body": "Hosts press food and drink repeatedly and a first 'no thank you' is heard as good manners rather than an answer. Take a small portion instead of declining outright, eat some of it, and praise the cook directly. Saying you've already eaten is not accepted as a reason and will simply be ignored.",
+          "severity": "important",
+          "do": "Accept a small serving even when you're full, and praise the cook",
+          "dont": "Don't give a flat 'no thank you' to food offered in a home"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Amharic is a language of implication, and the classic device — säm-enna wärq, 'wax and gold' — is a line that carries an innocent surface meaning and a real one underneath. Confrontation is avoided, and ethnicity is the live wire.",
+      "rules": [
+        {
+          "title": "The answer is under the answer",
+          "body": "Poetry, proverb, humour and deliberate ambiguity do a lot of work in Ethiopian conversation, and a direct 'no' is rare. 'Ishi' (okay) can mean anything from agreement to 'I've heard you'. Listen for hesitation and vagueness, confirm plans again later, and never force someone to say no out loud.",
+          "severity": "important",
+          "do": "Confirm agreements a second time, closer to the day",
+          "dont": "Don't treat an enthusiastic 'ishi' as a firm commitment"
+        },
+        {
+          "title": "Never raise your voice",
+          "body": "Public anger costs you standing, and standing is what actually gets things done here. Disputes are traditionally settled through respected elders — shimagille — rather than head-on, and shouting at a hotel desk or an official simply closes the door politely. Complaints delivered calmly, after a greeting, work remarkably well.",
+          "severity": "important",
+          "do": "Greet first, then explain the problem quietly and specifically",
+          "dont": "Don't argue, point or lose your temper in front of other people"
+        },
+        {
+          "title": "Don't ask anyone's ethnicity",
+          "body": "Ethiopia's federal system is organised along ethnic lines and the 2020-22 northern war left enormous casualties and unresolved grievances. Asking whether someone is Amhara, Oromo or Tigrayan is intrusive at best and can be genuinely dangerous for them. Let people raise their own background, and don't repeat what one person tells you to the next.",
+          "severity": "essential",
+          "do": "Let Ethiopians decide whether ethnicity or the war ever comes up",
+          "dont": "Don't ask someone's ethnic group or offer opinions on the Tigray war"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Ethiopians dress carefully and Addis is a smart city, so travel-worn hiking gear stands out more than you'd think. Religious sites have firm requirements, and the country's Muslim regions have their own.",
+      "rules": [
+        {
+          "title": "Cover up and take your shoes off for church",
+          "body": "Shoes come off at the door of every Orthodox church, women usually drape a white netela shawl over the head and shoulders, and men remove hats. Men and women typically enter and stand on different sides. The inner sanctuary holding the tabot is for priests only — don't approach it, don't photograph it.",
+          "severity": "essential",
+          "do": "Carry a scarf, and leave your shoes at the church door",
+          "dont": "Don't enter a church in shorts, in shoes, or step into the sanctuary"
+        },
+        {
+          "title": "Addis is smarter and colder than you think",
+          "body": "The capital sits at about 2,350 metres, so evenings are genuinely cold and the June-September rains are heavy — pack layers and a waterproof, not just tropical kit. Office dress is a jacket and shirt; business meetings expect a suit. Shorts on adults are rare outside lodges and the lowlands.",
+          "severity": "good-to-know",
+          "do": "Pack a warm layer and one smart outfit for Addis",
+          "dont": "Don't assume 'Africa' means hot — Addis nights drop toward 10°C"
+        },
+        {
+          "title": "The rules shift by region",
+          "body": "Harar, the Afar and Somali regions and much of the east are Muslim and noticeably more conservative — long sleeves, long trousers or skirts, and a headscarf for women in mosques and old-town Harar. Addis, Bahir Dar and Hawassa are relaxed by comparison, and the Omo Valley has entirely different norms again. Ask a local guide rather than assuming.",
+          "severity": "important",
+          "do": "Dress more conservatively in Harar and the eastern lowlands",
+          "dont": "Don't wear the same clothes in Harar that worked in an Addis café"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Ethiopian business runs on relationships, seniority and formal letters, and it runs on Ethiopian time in both senses of the phrase. The clock and calendar differences are not a curiosity here — they cause real missed meetings.",
+      "rules": [
+        {
+          "title": "Ask which clock they mean",
+          "body": "Ethiopia counts hours from dawn, so 1 o'clock local is 7am and 6 o'clock is midday — a meeting at 'three' could be 9am or 3pm depending on who's speaking. Always ask 'ba-habesha sa'at wayss ba-ferenj?' — Ethiopian or European time — and confirm in writing. The calendar is separate again: 13 months and seven to eight years behind.",
+          "severity": "essential",
+          "do": "Confirm every time as Ethiopian or European, and write it down",
+          "dont": "Don't assume a time you were told is on the Western clock"
+        },
+        {
+          "title": "Relationships first, letters second",
+          "body": "Expect several meetings before anything moves, each opening with coffee or tea and unhurried conversation. Decisions sit with the most senior person in the building, and a formal signed and stamped letter still outranks an email. Bring business cards, offer and receive them with the right hand, and use titles.",
+          "severity": "important",
+          "do": "Budget several visits, bring a stamped formal letter, and use titles",
+          "dont": "Don't push a junior official for a decision or chase purely by email"
+        },
+        {
+          "title": "The calendar has its own holidays",
+          "body": "The working week is Monday to Friday with a half-day Saturday for many businesses, punctured by Ethiopian-calendar holidays: Genna on 7 January, Timkat on 19 January, Fasika (Easter), Enkutatash on 11 September and Meskel on 27 September, plus Eid al-Fitr and Eid al-Adha. Power and internet cuts are routine, so confirm by phone rather than assuming an email landed.",
+          "severity": "important",
+          "do": "Check the Ethiopian calendar before booking and confirm by phone call",
+          "dont": "Don't schedule anything critical around Timkat, Meskel or Fasika"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Addis is chaotic, friendly and improving fast; the regions vary enormously and can change security status quickly. Cash, cameras and transport are where visitors most often get it wrong.",
+      "rules": [
+        {
+          "title": "Cash, birr and mobile money",
+          "body": "Carry birr in small notes — nobody has change. Telebirr mobile money is everywhere, foreign cards work at some Addis ATMs but rarely outside the capital, and changing money anywhere other than a bank or licensed bureau is illegal. You cannot legally take birr out of the country, so spend it before the airport.",
+          "severity": "important",
+          "do": "Carry small birr notes and change money only at banks or bureaux",
+          "dont": "Don't rely on cards outside Addis or change money with a street tout"
+        },
+        {
+          "title": "Photography has hard limits and a price",
+          "body": "Never photograph military sites, police, government buildings, the airport or the Grand Ethiopian Renaissance Dam — phones get seized. Ask before photographing any person, and in the Omo Valley expect a set per-photo fee, which you should agree with your guide before you lift the camera rather than negotiating in the moment.",
+          "severity": "essential",
+          "do": "Agree photo fees in advance in the Omo, and ask permission everywhere",
+          "dont": "Don't photograph soldiers, police, the airport or the GERD dam"
+        },
+        {
+          "title": "Getting around Addis and beyond",
+          "body": "Blue-and-white minibuses run fixed routes with a weyala hanging out of the door calling destinations; the light rail crosses the city cheaply. Ride and Feres are the local ride-hailing apps and are the simplest option for a visitor. Agree any street taxi fare before you get in, and check current regional advisories — road closures and travel restrictions can appear at short notice.",
+          "severity": "important",
+          "do": "Use Ride or Feres in Addis, and fix street taxi fares before you sit down",
+          "dont": "Don't set off for a region without checking current travel advisories"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Ethiopia is one of the oldest Christian nations on earth and simultaneously home to some of Islam's earliest communities, and both are practised intensely. Historical pride is the other thing you should understand before you open your mouth.",
+      "rules": [
+        {
+          "title": "Faith sets the rhythm of the week",
+          "body": "Roughly two in five Ethiopians are Orthodox Tewahedo, a third are Muslim and a fifth Protestant. Fasting days, Ramadan, Sunday liturgy and saints' days genuinely reorganise what's open and what's on the plate. Timkat on 19 January and Meskel on 27 September are extraordinary public events — go, wear white if you can, and follow the crowd's lead.",
+          "severity": "good-to-know",
+          "do": "Plan around fasting days and go to Timkat or Meskel if your dates allow",
+          "dont": "Don't walk through a street procession or block a religious parade"
+        },
+        {
+          "title": "Ethiopia was never colonised",
+          "body": "The 1896 victory over Italy at Adwa is a foundational national memory, and the 1936-41 Italian period is understood as an occupation, not a colonisation. Lumping Ethiopia in with 'colonial Africa', or praising Italian infrastructure, lands badly. The distinction matters to Ethiopians the way independence dates matter elsewhere.",
+          "severity": "important",
+          "do": "Recognise Adwa and Ethiopia's unbroken independence if history comes up",
+          "dont": "Don't describe Ethiopia as a former colony or praise the Italian occupation"
+        },
+        {
+          "title": "Same-sex relations are criminalised",
+          "body": "Article 629 of the Criminal Code criminalises same-sex acts, with a minimum of one year's simple imprisonment and up to fifteen years under Article 630 in aggravated cases. Social hostility is strong and there is no legal protection. Note separately that men holding hands in public here is ordinary friendship and carries no romantic meaning at all.",
+          "severity": "essential",
+          "do": "Be entirely discreet and keep personal life off local networks",
+          "dont": "Don't be openly affectionate with a same-sex partner anywhere in Ethiopia"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Your contact's card says 'Ato Dawit Bekele'. How do you address him in an email?",
+      "options": [
+        "Dear Mr Bekele",
+        "Dear Ato Dawit",
+        "Dear Bekele Dawit",
+        "Dear Mr Dawit Bekele"
+      ],
+      "answer": 1,
+      "explain": "Ethiopians don't have surnames — the second name is the father's first name. You use the honorific with the person's own first name, so it's Ato Dawit.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "Mid-meal, your host rolls up a large bite of injera and holds it to your mouth. What do you do?",
+      "options": [
+        "Take it from her hand and eat it yourself",
+        "Politely decline — you're already full",
+        "Open your mouth, accept it, and roll one back for her later",
+        "Ask her to put it on the platter in front of you"
+      ],
+      "answer": 2,
+      "explain": "That's gursha, and the size of the mouthful is the size of the compliment. Taking it with your hands or refusing it embarrasses the person offering.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "It's Wednesday and the restaurant has no doro wat. Why not?",
+      "options": [
+        "Doro wat is a weekend and holiday dish only",
+        "It's a supply problem — chicken is scarce midweek",
+        "The kitchen serves meat only after evening prayers",
+        "It's an Orthodox fasting day, so the menu is entirely vegan"
+      ],
+      "answer": 3,
+      "explain": "Orthodox Ethiopians fast on Wednesdays and Fridays and through Lent, so restaurants switch to ye'tsom beyaynetu, an all-vegan combination platter. It's excellent.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "Your host has poured the second round of coffee, abol having gone round already. What now?",
+      "options": [
+        "Stay for the third round — baraka is the blessing",
+        "Thank her and leave once you've finished this cup",
+        "Ask whether the third can be poured into a cup to go",
+        "Offer to make the third round yourself as a courtesy"
+      ],
+      "answer": 0,
+      "explain": "The ceremony has three named pourings — abol, tona, baraka — and the last is the blessing on the guest. Leaving before it is like walking out mid-toast.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "A contact says he'll meet you 'at three'. What should you do?",
+      "options": [
+        "Turn up at 3pm and wait — that's the local convention",
+        "Ask whether he means Ethiopian or European time",
+        "Assume 3am, since Ethiopian days start at midnight",
+        "Add seven years, since the calendar runs behind"
+      ],
+      "answer": 1,
+      "explain": "Ethiopia counts hours from dawn, so local 3 o'clock is 9am. Asking 'ba-habesha or ba-ferenj?' and confirming in writing prevents the single most common missed meeting.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "You're visiting a rock-hewn church in Lalibela. What's required?",
+      "options": [
+        "A donation at the door in place of the entry fee",
+        "A guide, since unaccompanied visits aren't permitted",
+        "Shoes off at the door, shoulders and knees covered",
+        "Nothing special — they're working churches, not museums"
+      ],
+      "answer": 2,
+      "explain": "Shoes come off at the door of every Orthodox church, men remove hats and women often cover their hair with a netela. The inner sanctuary is for priests only.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Over dinner you ask a new acquaintance whether he's Amhara or Oromo. What have you done?",
+      "options": [
+        "Asked a normal getting-to-know-you question",
+        "Paid a compliment to Ethiopia's diversity",
+        "Nothing much, provided you ask everyone at the table",
+        "Made a serious mistake — it's intrusive and can be unsafe"
+      ],
+      "answer": 3,
+      "explain": "Ethiopia's politics are organised along ethnic lines and the 2020-22 northern war is unresolved. Let people raise their own background, and don't pass on what they tell you.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You want a shot of the Grand Ethiopian Renaissance Dam from the road. What's the right call?",
+      "options": [
+        "Don't — dams, military sites and government buildings are off limits",
+        "Take it quickly from a moving car so nobody notices",
+        "Ask a soldier to pose in the shot to make it friendly",
+        "Take it and delete it before you reach the next checkpoint"
+      ],
+      "answer": 0,
+      "explain": "The GERD, military installations, police, the airport and government buildings are all prohibited subjects. Phones get confiscated and foreigners have been detained.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "You're leaving Addis tomorrow with 4,000 birr in your wallet. What should you do?",
+      "options": [
+        "Keep it — it changes well at any international airport",
+        "Change it into dollars with a tout near the hotel",
+        "Spend or bank it before you go; exporting birr isn't allowed",
+        "Declare it at customs and carry it through as a souvenir"
+      ],
+      "answer": 2,
+      "explain": "Taking birr out of Ethiopia isn't permitted and street exchange is illegal. Spend it, or change it back at a bank with your original exchange receipt.",
+      "difficulty": 3,
+      "category": "publicLife"
+    },
+    {
+      "q": "Someone praises the roads and buildings the Italians left behind. Why does the room go quiet?",
+      "options": [
+        "Italian-era buildings are considered structurally unsafe",
+        "Ethiopians take no interest in architectural history",
+        "The Italians are credited with very little construction here",
+        "1936-41 was a brutal occupation, and Ethiopia was never colonised"
+      ],
+      "answer": 3,
+      "explain": "Ethiopia defeated Italy at Adwa in 1896 and treats the later five-year occupation as exactly that. Unbroken independence is a foundational point of national pride.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "ሰላም",
+      "roman": "Selam",
+      "english": "Peace (hello)",
+      "context": "Works with anyone, any time of day, in any part of the country"
+    },
+    {
+      "native": "ጤና ይስጥልኝ",
+      "roman": "Tena yistilign",
+      "english": "Formal hello (may God grant you health)",
+      "context": "The respectful greeting for elders, officials and first meetings"
+    },
+    {
+      "native": "አመሰግናለሁ",
+      "roman": "Ameseginalehu",
+      "english": "Thank you",
+      "context": "Long but worth learning — people light up when you use it"
+    },
+    {
+      "native": "እባክህ",
+      "roman": "Ebakih",
+      "english": "Please (to a man)",
+      "context": "Say 'ebakish' to a woman; softens any request"
+    },
+    {
+      "native": "ይቅርታ",
+      "roman": "Yiqirta",
+      "english": "Excuse me / sorry",
+      "context": "For squeezing past, interrupting, or apologising properly"
+    },
+    {
+      "native": "ደህና ሁን",
+      "roman": "Dehna hun",
+      "english": "Goodbye (to a man)",
+      "context": "'Dehna hunyi' to a woman; 'chow' is the casual version"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Ask whether a time is Ethiopian or European — 3 o'clock may be 9am",
+    "Right hand only for injera, money and handing anything over",
+    "Stay for all three rounds of the coffee ceremony",
+    "Shoes off and shoulders covered at every Orthodox church",
+    "Never ask anyone's ethnicity or raise the Tigray war",
+    "No photos of soldiers, police, the airport or the GERD dam"
+  ],
+  "taboos": [
+    {
+      "title": "Using the left hand for food or money",
+      "why": "The left is reserved for the bathroom, so eating, paying or handing over a gift with it is an immediate and very visible discourtesy that people remember."
+    },
+    {
+      "title": "Asking someone's ethnic group",
+      "why": "Federal politics runs along ethnic lines and the 2020-22 northern war is unresolved. The question is intrusive, and the answer can put the person at real risk."
+    },
+    {
+      "title": "Calling Ethiopia a former colony",
+      "why": "Ethiopia defeated Italy at Adwa in 1896 and regards 1936-41 as an occupation. Unbroken independence is central to how Ethiopians see themselves and their continent."
+    },
+    {
+      "title": "Kissing or embracing a partner in public",
+      "why": "Public affection between couples draws open disapproval in a socially conservative and religious society, and same-sex intimacy is criminalised outright."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "A sharp intake of breath",
+      "meaning": "A quick audible gasp means 'yes' or 'I'm with you'. It's agreement, not alarm — carry on talking rather than asking what's wrong.",
+      "warning": false
+    },
+    {
+      "gesture": "Head bow with right hand on the chest",
+      "meaning": "A mark of respect to elders, priests and anyone senior, often replacing a handshake. Easy to copy and immediately well received.",
+      "warning": false
+    },
+    {
+      "gesture": "Beckoning palm-up with one finger",
+      "meaning": "That's how you'd call an animal. Beckon with the whole hand held palm down, fingers scooping toward yourself.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "The Ethiopian calendar has thirteen months — twelve of thirty days plus a five-day stub called Pagumen — and runs seven to eight years behind the Gregorian one, so Ethiopia welcomed the millennium in September 2007.",
+    "Coffee's wild ancestor still grows in the forests of Kaffa in Ethiopia's southwest, and the country drinks its own crop in an hour-long ceremony rather than a takeaway cup.",
+    "The eleven churches of Lalibela were carved downward out of solid rock in the 12th and 13th centuries and are still in daily use — working parishes, not ruins.",
+    "Ethiopia writes in its own Ge'ez-derived script, a syllabary of more than 200 characters that has been in continuous use for well over 1,500 years."
+  ],
+  "tipping": {
+    "summary": "Modest tips are normal and genuinely appreciated — 10% in Addis restaurants is the benchmark",
+    "restaurant": "10% in Addis; round up in local injera places",
+    "taxi": "Round up; agree the fare before you get in",
+    "hotel": "20-50 birr a bag; a little for housekeeping",
+    "cafeBar": "Leave the small change from your macchiato"
+  },
+  "bestPhrase": "Ameseginalehu (Thank you) — a mouthful, but Ethiopians visibly light up when a foreigner gets it out"
+}

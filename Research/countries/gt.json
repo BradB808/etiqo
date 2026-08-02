@@ -1,0 +1,464 @@
+{
+  "id": "gt",
+  "tagline": "Nobody says no here — they say fíjese que",
+  "overview": "Guatemala is the heart of the Maya world: twenty-two Mayan languages are spoken alongside Spanish, and in the highlands the woman selling you tomatoes is more likely to think in K'iche' than in Castilian. Politeness here is soft and roundabout — you greet everyone in the room, you use titles for almost everybody, and a flat 'no' is very rarely said out loud. It is also a country with a hard recent past and real present-day risk: the armed conflict only ended in 1996, and Guatemala City asks more of you than the volcano-and-lake postcard suggests.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 2,
+    "directness": 1,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "Buenos días",
+    "roman": "Buenos dias",
+    "english": "Good morning",
+    "note": "A gentle handshake — a crushing grip reads as aggression here — plus one light kiss on the right cheek between women, and between a woman and a man who already know each other."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Guatemalan greetings are soft in the hand and formal in the words. Titles carry real weight, and the room gets greeted before the person you came to see.",
+      "rules": [
+        {
+          "title": "Greet the room, not just your host",
+          "body": "You say buenos días walking into a shop, a waiting room, a comedor or a lift, and buen provecho to anyone already eating as you pass their table. If you forget, someone will greet you first, which is a gentle correction rather than a kindness. In indigenous highland towns the greeting is quieter but no less obligatory — a nod and a soft word to everyone you pass on a narrow street.",
+          "severity": "important",
+          "do": "Say buenos días to everyone present when you walk into any room",
+          "dont": "Approach a counter or a table without greeting the room first"
+        },
+        {
+          "title": "Shake hands gently, kiss once",
+          "body": "The Guatemalan handshake is soft — a light press rather than a grip — and squeezing hard reads as aggression, not confidence. Women greet women, and men and women who already know each other, with one light kiss on the right cheek; men shake hands and close friends add a shoulder pat. Many indigenous greetings are gentler still, sometimes barely more than a touch of fingers and a small bow of the head.",
+          "severity": "important",
+          "do": "Offer a soft handshake and let the other person decide about a kiss",
+          "dont": "Deliver a firm business-school grip, especially in the highlands"
+        },
+        {
+          "title": "Don, Doña and Licenciado",
+          "body": "Titles do real work here: Don and Doña go in front of the first name of anyone older or respected, and anyone with a university degree is Licenciado or Licenciada — 'Licen' for short — while engineers are Ingeniero and architects Arquitecto. Use usted with everybody until you are invited into vos, the informal 'you' Guatemalans use with friends. Getting the title slightly wrong is forgiven; using none at all is noticed.",
+          "severity": "important",
+          "do": "Use usted and Don, Doña or Licenciado until you're invited to drop them",
+          "dont": "Jump to first names and vos with someone you have just met"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Guatemalan eating is built around corn, lunch and one compulsory phrase. Get those three right and the rest follows.",
+      "rules": [
+        {
+          "title": "'Buen provecho' is not optional",
+          "body": "You say buen provecho to your own table before anyone starts, to strangers already eating as you walk past them, and to the room when you leave mid-meal. It gets said dozens of times a day and its absence is far louder than its presence. Wait for your host to begin, and keep your hands above the table rather than in your lap.",
+          "severity": "important",
+          "do": "Say buen provecho to your table and to anyone eating as you pass",
+          "dont": "Walk past a table of people eating without saying anything"
+        },
+        {
+          "title": "Tortillas are the utensil",
+          "body": "Hot corn tortillas arrive wrapped in cloth in a basket and they are the cutlery: tear a piece, fold it, scoop. Take one at a time rather than stacking your plate, and close the cloth again so the rest stay warm. Guatemalan tortillas are small, thick and made from nixtamalised corn, and comparing them unfavourably to the Mexican kind is a reliable way to start an argument.",
+          "severity": "good-to-know",
+          "do": "Take one tortilla at a time and close the cloth to keep the rest warm",
+          "dont": "Pile tortillas onto your plate or leave the basket sitting open"
+        },
+        {
+          "title": "Lunch is the meal; dinner is small",
+          "body": "Almuerzo between roughly noon and two is the main event — often soup, a main, tortillas and a fizzy drink — and the menú del día in a neighbourhood comedor is the cheapest honest food in the country. Cena around seven is light, and breakfast is early, substantial and involves black beans. Both business and family bend around lunch, so don't schedule across it.",
+          "severity": "good-to-know",
+          "do": "Take lunch seriously and try the menú del día in a local comedor",
+          "dont": "Book a meeting from noon to two and wonder why nobody is keen"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Hospitality here can cost a household real money, which changes how you should accept it. Warmth is also not the same thing as an actual invitation.",
+      "rules": [
+        {
+          "title": "Bring something for the household",
+          "body": "Pan dulce from a bakery, a cake, fruit or a bottle for the house all work, plus something small for the children if there are any. Keep it modest — an expensive gift can embarrass a family rather than please them, and creates an obligation they may not be able to match. Hand it over on arrival with a word about where it came from.",
+          "severity": "good-to-know",
+          "do": "Take pan dulce, fruit or a cake, plus something small for the children",
+          "dont": "Arrive with a lavish gift that puts your hosts under obligation"
+        },
+        {
+          "title": "Eat what you're given, especially in a village",
+          "body": "In rural households a meal for a guest can represent a real share of the week's money, so refusing or leaving it is a genuine hurt rather than a dietary preference. Take a small portion, finish it, and say specifically what you liked about it. If you truly cannot eat something, say your stomach is unsettled — that is understood and accepted everywhere.",
+          "severity": "important",
+          "do": "Take a small portion, finish it, and name what you enjoyed about it",
+          "dont": "Leave food on the plate in a rural home or explain your diet at length"
+        },
+        {
+          "title": "Tell a real invitation from a courtesy",
+          "body": "'Mi casa es su casa' and 'vení a la casa cuando querás' are warmth rather than a diary entry; a real invitation arrives with a day, a time and usually a follow-up message. Once you have one, turn up twenty to thirty minutes after the stated time for anything social. Arriving exactly on the hour can catch a household still getting the house ready.",
+          "severity": "good-to-know",
+          "do": "Wait for a day and a time before treating an invitation as firm",
+          "dont": "Ring the doorbell precisely on the hour for a social invitation"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Guatemalan Spanish is built to avoid confrontation, and a lot of what sounds like agreement isn't. Language itself is also a live political question here.",
+      "rules": [
+        {
+          "title": "'Fíjese que…' is a no",
+          "body": "The most Guatemalan sentence opener in existence means roughly 'the thing is…' and it almost always introduces a refusal: fíjese que no hay, fíjese que el licenciado no está. 'Ahorita' covers everything from this second to never, and 'tal vez' and 'voy a ver' are usually soft nos as well. Listen to the shape of the answer rather than the words in it.",
+          "severity": "important",
+          "do": "Treat fíjese que, ahorita and tal vez as probable nos and plan around it",
+          "dont": "Hear 'ahorita' as 'right now' and lose an afternoon waiting"
+        },
+        {
+          "title": "Never make someone lose face",
+          "body": "Criticism gets delivered privately, gently and often through a third person; raising your voice at a waiter, a driver or an official ends any chance of help and marks you in front of the whole room. Guatemalans will frequently agree in the moment to avoid conflict and then quietly not do the thing. Ask again later, calmly and one to one, and you will get much closer to the truth.",
+          "severity": "important",
+          "do": "Take problems aside, keep your voice level, and give people a way out",
+          "dont": "Argue loudly with staff in public, however clearly you're in the right"
+        },
+        {
+          "title": "Twenty-two languages, and one word to avoid",
+          "body": "Guatemala recognises twenty-two Mayan languages plus Xinka and Garífuna, and across much of the highlands K'iche', Q'eqchi', Kaqchikel or Mam is the language of the home while Spanish is the language of school. 'Indígena' is the respectful term; 'indio' is a slur and using it ends the conversation. Asking what someone speaks at home, and learning maltyox — thank you in K'iche' — goes down extremely well.",
+          "severity": "essential",
+          "do": "Say indígena, and ask what language someone speaks at home",
+          "dont": "Use the word indio, or assume Spanish is everyone's first language"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "This is a mountain country that dresses neatly and gets cold at night. Woven clothing here also carries identity, so it needs handling with some care.",
+      "rules": [
+        {
+          "title": "Dress neatly, and pack for cold",
+          "body": "Guatemalans dress carefully and read scruffiness as disrespect, so clean and pressed beats comfortable everywhere except on a volcano. Antigua sits at 1,500 metres and Quetzaltenango at 2,300, which means genuinely cold nights year-round, and the overnight camp on Acatenango to watch Fuego erupt is below freezing. Shorts read as beachwear and look odd in any highland town.",
+          "severity": "good-to-know",
+          "do": "Pack layers and something smart; highland nights get properly cold",
+          "dont": "Wear shorts and beach clothes around Antigua or the highland towns"
+        },
+        {
+          "title": "Traje is identity, not costume",
+          "body": "A woman's huipil, corte and faja identify the specific town she is from, and the weaving can take months — which is why grinding a weaver down on price is worse than not buying at all. Buying and wearing Guatemalan textiles supports the makers and is welcomed; wearing a ceremonial huipil as a party costume is not. Many women in traje will decline to be photographed, and that is a complete answer.",
+          "severity": "important",
+          "do": "Buy directly from weavers, pay fairly, and ask which town a piece is from",
+          "dont": "Wear ceremonial traje as fancy dress or haggle a weaver down to nothing"
+        },
+        {
+          "title": "Churches, and the Semana Santa carpets",
+          "body": "Cover shoulders and knees in churches, and stay at the back and silent if a service is under way. During Semana Santa in Antigua the alfombras — carpets of dyed sawdust, flowers and pine needles laid overnight across the street — are meant to be destroyed by the procession walking over them and by absolutely nobody else. Don't step on one, and never cut through a procession.",
+          "severity": "essential",
+          "do": "Walk around every alfombra and wait for a procession to pass you",
+          "dont": "Step on a sawdust carpet or cut through a Semana Santa procession"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Guatemalan business is formal in language, hierarchical in structure and conducted largely on WhatsApp. The decision is rarely made by the people in the room.",
+      "rules": [
+        {
+          "title": "La hora chapina, and who's actually punctual",
+          "body": "Social events start thirty to sixty minutes after the stated time and nobody apologises for it; business in Guatemala City runs much closer to schedule, though a fifteen-minute delay is normal and is not a snub. Arrive on time yourself, allow generously for capital traffic, and expect the first ten minutes to be about family and the weekend. Meetings often end without a decision being announced out loud.",
+          "severity": "good-to-know",
+          "do": "Be punctual, allow for capital traffic, and open with family small talk",
+          "dont": "Read a fifteen-minute late start as a sign the deal is in trouble"
+        },
+        {
+          "title": "Family groups, and the person at the top",
+          "body": "A relatively small number of family-controlled groups run large parts of the economy, and decisions sit with the owner or the most senior figure rather than with the team across the table. Work out who signs early and get properly introduced to them. Full titles are used constantly in meetings and in email, and dropping them reads as presumptuous rather than friendly.",
+          "severity": "important",
+          "do": "Find out who actually signs, and use full titles in writing and in person",
+          "dont": "Assume the team you're meeting can approve anything by themselves"
+        },
+        {
+          "title": "WhatsApp is the office",
+          "body": "Appointments, quotes, contracts, invoices and long voice notes all move through WhatsApp, while an email can sit unanswered for a fortnight without meaning anything at all. Make sure your number works on WhatsApp before you arrive, or pick up a local SIM. Voice notes are completely normal, and replying with one is a decent sign you're settling in.",
+          "severity": "important",
+          "do": "Move the conversation to WhatsApp and accept that voice notes are normal",
+          "dont": "Chase a Guatemalan contact by email and read the silence as a no"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Guatemala rewards a bit of street sense. The chicken buses are a joy in the highlands and a bad idea in the capital, and one photography rule here is genuinely about safety.",
+      "rules": [
+        {
+          "title": "Chicken buses: wonderful, but not everywhere",
+          "body": "Camionetas — repainted American school buses with a fare collector hanging off the back — are cheap, spectacular and how most of the country actually moves, and on rural highland routes they are a genuine pleasure. In and around Guatemala City they are a target for robbery and extortion, and most embassies advise against them there. Use tourist shuttles between the main destinations and Uber in the capital.",
+          "severity": "important",
+          "do": "Ride camionetas on rural highland routes; take shuttles or Uber in the city",
+          "dont": "Take a chicken bus in or out of Guatemala City with your luggage"
+        },
+        {
+          "title": "In the capital, use Uber and mind the zones",
+          "body": "Guatemala City is organised by numbered zones that differ enormously: Zona 1's historic centre is worth a daytime visit and unwise after dark, while Zonas 4, 10 and 14 are where most visitors stay and eat. Don't flag taxis off the street, don't walk with your phone in your hand, and if you are robbed, hand things over rather than resisting. Antigua, Atitlán and the Petén are far more relaxed, but the phone rule still applies.",
+          "severity": "essential",
+          "do": "Use Uber or a hotel car in the capital and keep your phone in your pocket",
+          "dont": "Hail a taxi off the street or wander Zona 1 after dark"
+        },
+        {
+          "title": "Never photograph children",
+          "body": "Long-running rumours about foreigners taking children have triggered mob violence in Guatemala, including attacks that have killed visitors, and pointing a camera at a child in a village square is the fastest way to set one off. Ask before photographing any adult as well — plenty of people in traje will say no — and put the camera away entirely near schools and markets. This is a safety rule rather than a courtesy.",
+          "severity": "essential",
+          "do": "Ask permission before every photo of a person, and accept a no",
+          "dont": "Photograph or film children anywhere in Guatemala, even from a distance"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Guatemala's religious landscape has three layers running at once, and its recent history sits just under the surface of ordinary conversation in a lot of the highlands.",
+      "rules": [
+        {
+          "title": "The armed conflict ended in 1996",
+          "body": "Guatemala's internal conflict ran from 1960 to 1996 and killed around two hundred thousand people; the UN-backed truth commission found that acts of genocide had been committed against Maya communities, and entire villages lost families. Survivors, former soldiers and the bereaved live in the same towns today. Let people raise it if they want to — asking a highland villager what happened to their family is not a conversation opener.",
+          "severity": "essential",
+          "do": "Read up before you go and let Guatemalans decide whether to discuss it",
+          "dont": "Ask people in Ixil or Quiché towns directly about what happened to them"
+        },
+        {
+          "title": "Two churches and one older religion",
+          "body": "Guatemala is roughly half Catholic and half evangelical, with the two competing openly, while Maya spirituality continues in the same towns at fire altars and through the cofradías. Maximón, the folk saint at Santiago Atitlán and Zunil, receives cigarettes, rum and cash, has a human caretaker, and charges a small fee for photographs — pay it and ask first. Never walk into or film a costumbre ceremony without being invited.",
+          "severity": "important",
+          "do": "Ask and pay before photographing Maximón or any ceremony you come across",
+          "dont": "Wander into a Maya fire ceremony or film it because it looks striking"
+        },
+        {
+          "title": "LGBTQ+: legal, but unprotected",
+          "body": "Same-sex relations have never been criminalised in Guatemala, but there is no same-sex marriage or civil union, no legal gender recognition and no anti-discrimination law covering sexual orientation. Attitudes are conservative, particularly outside the capital, and violence against trans people is a documented problem. Guatemala City has a small scene around Zonas 4 and 10; public affection anywhere else is very unusual.",
+          "severity": "important",
+          "do": "Keep public affection discreet outside the capital's small scene",
+          "dont": "Expect legal recognition or protection for a same-sex partnership here"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You're introduced to a Guatemalan lawyer at a meeting. How do you address her?",
+      "options": [
+        "By her first name — she introduced herself with it",
+        "Licenciada, plus usted, until she says otherwise",
+        "Señora and her husband's surname",
+        "Doña plus her surname, as a mark of respect"
+      ],
+      "answer": 1,
+      "explain": "Anyone with a university degree is Licenciado or Licenciada here, and usted is the default until you're invited into vos. Using no title at all is what gets noticed.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "You walk past a family eating lunch in a comedor on your way out. What do you say?",
+      "options": [
+        "Nothing — you'd be interrupting their meal",
+        "Adiós, quietly, as you reach the door",
+        "Con permiso, as you pass their table",
+        "Buen provecho"
+      ],
+      "answer": 3,
+      "explain": "Buen provecho is said to your own table before eating and to anyone else who is eating as you pass. Its absence is much more conspicuous than saying it.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "A family in a highland village serves you a large plate you can't finish. What do you do?",
+      "options": [
+        "Take a small portion first and finish what you take",
+        "Eat half and explain that you're watching what you eat",
+        "Leave it and compliment the cooking warmly",
+        "Ask to take the rest away with you"
+      ],
+      "answer": 0,
+      "explain": "A guest's meal can be a real share of a rural household's week. Serve yourself modestly, finish it, and say specifically what you liked — a stomach upset is the accepted excuse.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You ask whether a part will arrive tomorrow. The answer starts 'Fíjese que…'. What follows?",
+      "options": [
+        "A yes with a small condition attached",
+        "A request for payment in advance",
+        "A no, or a problem, delivered gently",
+        "A counter-offer on the price"
+      ],
+      "answer": 2,
+      "explain": "'Fíjese que' means roughly 'the thing is' and almost always introduces a refusal. 'Ahorita', 'tal vez' and 'voy a ver' work the same way — plan for a no.",
+      "difficulty": 1,
+      "category": "communication"
+    },
+    {
+      "q": "It's Good Friday in Antigua and a sawdust carpet blocks the street you need. What now?",
+      "options": [
+        "Step carefully over the thinnest part",
+        "Walk around it, even if it takes ten minutes",
+        "Wait for someone local to cross first and follow them",
+        "Ask the family who made it for permission to cross"
+      ],
+      "answer": 1,
+      "explain": "Alfombras take a whole night to lay and are meant to be destroyed by the procession alone. Walking on one, or cutting through a procession, is a serious offence to the people who built it.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your Guatemala City contact hasn't replied to three emails about a contract. Best move?",
+      "options": [
+        "Send a formal letter to the registered office",
+        "Copy in their manager on the next email",
+        "Assume the deal is dead and stop chasing",
+        "Message them on WhatsApp, voice note included"
+      ],
+      "answer": 3,
+      "explain": "WhatsApp carries appointments, quotes, invoices and contracts in Guatemala, while email can sit unread for weeks without meaning anything. Voice notes are completely normal.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "A group of children in a village square are playing and it makes a lovely photo. What do you do?",
+      "options": [
+        "Take it discreetly from a distance with a long lens",
+        "Ask the children directly if they mind",
+        "Put the camera away and don't photograph children at all",
+        "Offer a few quetzales to the nearest adult"
+      ],
+      "answer": 2,
+      "explain": "Rumours about foreigners taking children have led to mob violence in Guatemala, including fatal attacks on visitors. This one is a safety rule, not an etiquette point.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You want to get from Guatemala City airport to Antigua with two big bags. What's sensible?",
+      "options": [
+        "A booked shuttle or an Uber, not a chicken bus",
+        "A camioneta from the nearest terminal — it's the local way",
+        "A taxi flagged down outside arrivals",
+        "A city bus to the terminal, then a camioneta"
+      ],
+      "answer": 0,
+      "explain": "Chicken buses are a pleasure on rural highland routes but a robbery target in and around the capital. Shuttles and Uber are the standard advice for the airport run.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You're shown into the room where Maximón sits in Santiago Atitlán. What's expected?",
+      "options": [
+        "Photograph freely — the shrine is a public attraction",
+        "Ask the caretaker, pay the small fee, then photograph",
+        "Leave your shoes at the door and take no photos ever",
+        "Bring flowers rather than cigarettes or rum"
+      ],
+      "answer": 1,
+      "explain": "Maximón has a human caretaker, receives cigarettes, rum and cash, and charges a small fee for photographs. Ask and pay first — and never film a ceremony uninvited.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "Talking to a woman from a Kaqchikel town, which is the right word?",
+      "options": [
+        "Indio, which is what she said herself",
+        "Native, translated directly into Spanish",
+        "Mayan, used as a general label for everyone",
+        "Indígena, or better, the name of her language"
+      ],
+      "answer": 3,
+      "explain": "'Indio' is a slur in Guatemala. 'Indígena' is respectful, and naming the actual language — Kaqchikel, K'iche', Mam, Q'eqchi' — is better still.",
+      "difficulty": 2,
+      "category": "communication"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Buenos días",
+      "roman": "Buenos dias",
+      "english": "Good morning",
+      "context": "Say it entering any room; buenas tardes from about midday"
+    },
+    {
+      "native": "Muchas gracias",
+      "roman": "Muchas gracias",
+      "english": "Thank you very much",
+      "context": "'Muy amable' — very kind of you — is the warmer add-on"
+    },
+    {
+      "native": "Por favor",
+      "roman": "Por favor",
+      "english": "Please",
+      "context": "Con permiso is what you say to squeeze past or leave a table"
+    },
+    {
+      "native": "Disculpe",
+      "roman": "Disculpe",
+      "english": "Excuse me / sorry",
+      "context": "For interrupting, or apologising for a small mistake"
+    },
+    {
+      "native": "Que le vaya bien",
+      "roman": "Que le vaya bien",
+      "english": "Go well (goodbye)",
+      "context": "Said to whoever is leaving; much warmer than adiós"
+    },
+    {
+      "native": "Maltyox",
+      "roman": "Maltyox",
+      "english": "Thank you (K'iche')",
+      "context": "Try it in the highlands — the reaction is worth learning it for"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Say buenos días to the room and buen provecho to anyone eating",
+    "Never photograph children; ask before photographing any adult",
+    "Use usted and Don, Doña or Licenciado until you're told otherwise",
+    "Hear fíjese que, ahorita and tal vez as gentle nos and plan for it",
+    "Uber in Guatemala City; shuttles or camionetas everywhere else",
+    "Pack layers — Antigua and Xela are cold once the sun goes down"
+  ],
+  "taboos": [
+    {
+      "title": "Photographing children",
+      "why": "Rumours about foreigners taking children have triggered mob violence in Guatemala, including attacks that killed visitors. This is a genuine physical risk, not an etiquette breach."
+    },
+    {
+      "title": "The word 'indio'",
+      "why": "It is a straightforward slur. 'Indígena' is the respectful term, and naming the specific people or language — Kaqchikel, Mam, Q'eqchi' — is better again."
+    },
+    {
+      "title": "Walking on a Semana Santa alfombra",
+      "why": "Families spend the whole night laying carpets of dyed sawdust and flowers, and only the procession is meant to destroy them. Stepping on one wrecks somebody's night of work."
+    },
+    {
+      "title": "Pressing villagers about the war",
+      "why": "The conflict ended in 1996 and killed around 200,000 people, mostly Maya. Survivors and former soldiers live in the same towns, and the question forces a private grief into public."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Pointing with the lips or chin",
+      "meaning": "How directions get given — watch the face rather than waiting for a finger to move",
+      "warning": false
+    },
+    {
+      "gesture": "Beckoning with the palm up and one finger",
+      "meaning": "Reads as summoning an animal; beckon with the palm facing down and fingers scooping",
+      "warning": true
+    },
+    {
+      "gesture": "Showing height with a flat, palm-down hand",
+      "meaning": "That measures animals; for a person, hold the hand upright with the thumb on top",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "The Rebel base on Yavin 4 in the first Star Wars film is Tikal — those are real Maya temples rising out of real Petén jungle.",
+    "Guatemala's currency and its national bird are the same thing, the resplendent quetzal, which famously refuses to live in captivity.",
+    "On 1 November, kites up to twenty metres across are flown over the cemeteries at Sumpango and Santiago Sacatepéquez to carry messages to the dead.",
+    "Every 7 December at six in the evening, Guatemalans burn an effigy of the devil outside their houses to clear the year out before Christmas."
+  ],
+  "tipping": {
+    "summary": "10% at restaurants unless 'servicio incluido' is printed on the bill; small change elsewhere",
+    "restaurant": "10%, or nothing if servicio is already included",
+    "taxi": "Round up, and agree the fare before you set off",
+    "hotel": "Q10-20 a bag; around Q20 a day for housekeeping",
+    "cafeBar": "Leave the coins; Q5 for the man watching your car"
+  },
+  "bestPhrase": "Fíjese que… (the thing is…) — how Guatemalans say no, and how you should soften yours"
+}
