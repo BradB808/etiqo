@@ -1,0 +1,464 @@
+{
+  "id": "pk",
+  "tagline": "Hospitality is relentless — surrender to the third chai",
+  "overview": "Pakistan is a country of 250 million people, five very different provinces and a hospitality culture so insistent that refusing food is treated as an opening bid rather than an answer. Urdu is the national link language but the first language of only a small minority — Punjabi, Pashto, Sindhi, Saraiki and Balochi carry daily life, and English runs officialdom and elite schooling. Warmth arrives instantly, personal questions arrive within ten minutes, and the two subjects that require real care are religion and the military, both of which carry legal weight as well as social heat.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 2,
+    "directness": 3,
+    "personalSpace": 2,
+    "hierarchy": 5,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "السلام علیکم",
+    "roman": "Assalam-o-Alaikum",
+    "english": "Peace be upon you",
+    "note": "Between men a warm handshake, often two-handed and sliding into a one-armed hug for friends; with a woman, wait for her to offer, otherwise nod with your right hand over your heart."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "One greeting works from Karachi to Gilgit and across every community, and the way people address each other tells you far more about the culture than any phrasebook line.",
+      "rules": [
+        {
+          "title": "Assalam-o-Alaikum works everywhere",
+          "body": "It is the universal greeting, used regardless of province or religion, and the reply is 'wa alaikum assalam'. English 'hello' is understood in cities but the Urdu greeting visibly changes the temperature of the exchange. Between men the handshake is warm and lasts a while, frequently with the left hand cupping the joined hands, and friends move straight into a one-armed embrace.",
+          "severity": "important",
+          "do": "Open every interaction with 'assalam-o-alaikum', even in a shop",
+          "dont": "Don't withdraw your hand quickly — the handshake is long and warm here"
+        },
+        {
+          "title": "Uncle, Aunty, Bhai, Baji — not first names",
+          "body": "Pakistanis address people by relationship rather than name: any older man is 'Uncle', an older woman 'Aunty', a peer is 'Bhai' (brother) or 'Baji' (sister), and a shopkeeper is 'Bhai sahib'. Adding 'sahib' or 'ji' to a name is the polite register — Ahmed sahib, Fatima ji. Using a senior colleague's bare first name reads as either rude or oddly intimate.",
+          "severity": "important",
+          "do": "Call older strangers Uncle or Aunty and add 'sahib' to a senior's name",
+          "dont": "Don't use a senior person's first name on its own"
+        },
+        {
+          "title": "Wait for a woman to offer her hand",
+          "body": "Many Pakistani women, especially outside big-city professional circles, do not shake hands with men who aren't family; the polite move is a nod with your right hand over your heart. Foreign women are usually offered a handshake by men in business settings but shouldn't assume it in Peshawar, Quetta or interior Sindh. When in doubt, hand on heart and a warm smile is never wrong.",
+          "severity": "essential",
+          "do": "Nod with your hand over your heart unless a woman extends hers first",
+          "dont": "Don't put your hand out first to a Pakistani woman you've just met"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Meals run late, arrive in quantity, and are shared from the middle of the table. The two things to internalise are which hand you eat with and how long a refusal takes.",
+      "rules": [
+        {
+          "title": "Right hand, and the roti does the work",
+          "body": "Eat with your right hand, tearing pieces of roti or naan and using them to scoop curry, daal and meat — the left hand is for hygiene and doesn't touch food or serving spoons. Rice dishes like biryani may come with a spoon and that's fine. Karahi, nihari and biryani are shared from the centre; take from the section nearest you rather than digging through the middle.",
+          "severity": "essential",
+          "do": "Tear roti and eat with your right hand, taking from your side of the dish",
+          "dont": "Don't pass food, eat or serve with your left hand"
+        },
+        {
+          "title": "Refusing food takes three rounds",
+          "body": "'No thank you' is heard as good manners rather than as a decision, and your plate will be refilled while you're still protesting. Take a little, praise something specific — the nihari, the way the daal was tempered — and leave a small amount at the end so it doesn't look like you're still hungry. 'Bas, shukriya' with a hand over your plate is the phrase, and you will need it more than once.",
+          "severity": "important",
+          "do": "Accept a second helping, then say 'bas, shukriya' with a hand over the plate",
+          "dont": "Don't refuse flatly the first time — it reads as rejecting the household"
+        },
+        {
+          "title": "Dinner at ten, and the guest never pays",
+          "body": "Dinner in Lahore or Karachi rarely starts before nine and wedding food comes out closer to midnight. Whoever invited you pays, without exception, and the fight over the bill is genuine theatre — offer once, lose gracefully, and reciprocate on another night. Suggesting that everyone split it is faintly insulting, and trying to pay in a home is unthinkable.",
+          "severity": "important",
+          "do": "Let your host pay and invite them out yourself another evening",
+          "dont": "Don't propose splitting the bill or slip your card to the waiter"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Hospitality here is not politeness, it's obligation and pride, and in Pashtun areas it is a formal code with a name. You will be fed more than you want by people who can afford it less than you can.",
+      "rules": [
+        {
+          "title": "Shoes off, chai on",
+          "body": "Shoes come off at the door of most homes, and tea arrives within minutes whether you asked for it or not — followed by biscuits, then fruit, then food you did not order. Accept the chai; refusing it is close to refusing the household itself. Compliment the house in general terms rather than admiring a specific object, which can result in you being given it.",
+          "severity": "important",
+          "do": "Take your shoes off at the door and accept the tea when it appears",
+          "dont": "Don't refuse chai outright, or admire one object too enthusiastically"
+        },
+        {
+          "title": "Mithai yes, alcohol and pork never",
+          "body": "A box of mithai from a known sweet shop, good dates, quality chocolate or a basket of fruit are all correct, and something small for the children lands best of all. Never bring alcohol, and check imported items for pork or non-halal gelatine. Give and receive with your right hand or both hands, and don't be surprised when the gift is set aside unopened — that's politeness, not indifference.",
+          "severity": "essential",
+          "do": "Bring mithai, fruit or chocolate, and something small for the children",
+          "dont": "Don't bring alcohol or anything with pork or non-halal gelatine in it"
+        },
+        {
+          "title": "Melmastia in the north is binding",
+          "body": "Among Pashtuns in Khyber Pakhtunkhwa, hospitality — melmastia — is part of a formal code rather than a courtesy: a guest is fed, housed and protected, and offering to pay for any of it is an insult to the host's honour. In the mountains of Gilgit-Baltistan you'll be invited in by complete strangers and it is entirely sincere. Repay it by accepting graciously and sending a photograph or a gift afterwards.",
+          "severity": "good-to-know",
+          "do": "Accept mountain hospitality graciously and send photos or a gift later",
+          "dont": "Don't try to pay a Pashtun host for the meal or the bed — it insults them"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "You'll be asked what you earn before you're asked what you do. Curiosity is the local form of friendliness, and the only genuinely closed doors are religion, the army and India.",
+      "rules": [
+        {
+          "title": "'Inshallah' is not a yes",
+          "body": "A direct no is impolite, so you'll get 'inshallah', 'we'll see', 'it's done' and 'five minutes' instead. Read the enthusiasm rather than the words: an unhesitating yes with specifics is real, a warm vague one is not. Confirm arrangements the same day, then confirm again an hour before, and treat 'five minutes' as somewhere between twenty and never.",
+          "severity": "important",
+          "do": "Reconfirm every arrangement on the day and again an hour beforehand",
+          "dont": "Don't treat a vague yes as a commitment, or push for a blunt refusal"
+        },
+        {
+          "title": "Personal questions are friendliness",
+          "body": "Within ten minutes you may be asked your salary, your religion, whether you're married, why not, and what your camera cost. It isn't intrusive here — it's how a relationship gets built, and the questions come with genuine interest. Deflect with humour rather than offence, and ask about their family in return; everyone will tell you at length and show you photographs.",
+          "severity": "good-to-know",
+          "do": "Answer roughly, joke about the rest, and ask about their family in return",
+          "dont": "Don't bristle at questions about money, marriage or religion"
+        },
+        {
+          "title": "India, Kashmir and the army",
+          "body": "Kashmir, the 1947 Partition and relations with India carry enormous emotional weight, and public criticism of the military can be legally risky as well as socially awkward. Listen and ask questions rather than offering verdicts, and never joke about any of it. Cricket is the safe national passion — a Pakistan-India match stops the entire country, and asking who the greatest fast bowler was will keep a table busy for an hour.",
+          "severity": "essential",
+          "do": "Ask questions, listen, and switch to cricket when you want common ground",
+          "dont": "Don't criticise the army or offer opinions on Kashmir or Partition"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Modesty is the shared standard, but the gap between Karachi's Clifton and a bazaar in Peshawar is enormous. The best single move is buying local clothes on day one.",
+      "rules": [
+        {
+          "title": "Shalwar kameez solves most problems",
+          "body": "Loose, covering, cool and cheap in any bazaar, it instantly reduces the attention you attract and Pakistanis are delighted when foreigners wear it. For women, a kameez to mid-thigh or below with a dupatta draped over the chest is the standard; for men, long trousers and sleeves. Shorts on men are unusual outside a gym and read as underwear in a bazaar.",
+          "severity": "important",
+          "do": "Buy a shalwar kameez in the first bazaar you find and wear it",
+          "dont": "Don't wear shorts, vests or anything tight or sheer in public"
+        },
+        {
+          "title": "Cover your head at shrines and mosques",
+          "body": "At Badshahi Mosque in Lahore, Data Darbar, or Shah Abdul Latif's shrine at Bhit Shah, shoes come off, women cover their hair, and everyone covers arms and legs. Many shrines have separate women's sections — follow them rather than negotiating. Thursday evenings at a Sufi shrine, with dhamaal drumming and qawwali, are one of the great experiences of the country.",
+          "severity": "essential",
+          "do": "Carry a scarf, take your shoes off, and go to a shrine on a Thursday evening",
+          "dont": "Don't enter a mosque or shrine with bare arms, legs or an uncovered head"
+        },
+        {
+          "title": "Read the city you're standing in",
+          "body": "Karachi's Clifton, Lahore's Gulberg and Islamabad's F-sectors are relaxed — jeans, no headscarf, mixed cafés. Peshawar, Quetta, interior Sindh and small towns are markedly more conservative, and what passes unremarked in one draws a crowd in the other. Watch what local women of roughly your age are wearing on that street, and match it.",
+          "severity": "important",
+          "do": "Copy how local women your age are dressed in the neighbourhood you're in",
+          "dont": "Don't assume Islamabad's dress standards travel to Peshawar or Quetta"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Pakistan is a relationship economy with a strict sense of rank and a loose sense of clock. Meetings begin with tea and family, and the real work happens on WhatsApp afterwards.",
+      "rules": [
+        {
+          "title": "Saturday-Sunday weekend, Friday prayers",
+          "body": "Unlike the Gulf, Pakistan's weekend is Saturday and Sunday, but Jumma prayers empty offices roughly between 12:30 and 14:30 on Friday and nothing is scheduled across that window. Ramadan shortens hours dramatically and slows every decision. Office hours are broadly 09:00 to 17:00 with a long, elastic middle and a great deal of tea.",
+          "severity": "good-to-know",
+          "do": "Schedule Monday to Thursday and keep Friday lunchtime completely clear",
+          "dont": "Don't book a Friday afternoon meeting or expect weekend replies"
+        },
+        {
+          "title": "Punctuality is one-sided",
+          "body": "You should be on time; your counterpart may not be, and an eleven o'clock meeting frequently starts at half past without an apology. Social invitations run later still — arriving at a dinner at the stated hour finds the host in the shower, and weddings begin roughly two hours after the card says. Build slack into everything and never show irritation about it.",
+          "severity": "important",
+          "do": "Arrive on time yourself and pad every schedule by an hour",
+          "dont": "Don't comment on lateness or arrive punctually to a social invitation"
+        },
+        {
+          "title": "Hierarchy decides, tea precedes",
+          "body": "The most senior person in the room makes the decision, may say the least, and should be greeted first and seated first. Meetings open with tea and enquiries about your family and may not touch business for twenty minutes — that isn't stalling, it's the groundwork. Follow-up happens on WhatsApp, which is the country's real business platform; email often goes unread.",
+          "severity": "important",
+          "do": "Greet the most senior person first and move follow-ups onto WhatsApp",
+          "dont": "Don't push straight to the agenda or expect email to get a response"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Cash, checkpoints and cameras. Pakistan is far easier to travel than its reputation suggests, but the practical rules around documents and photography are not flexible.",
+      "rules": [
+        {
+          "title": "Cash, small notes and chai pani",
+          "body": "Outside big-city retail the country runs on cash; ATMs are plentiful in cities and unreliable in the mountains, and cards are limited. Keep a thick wad of small rupee notes — parking attendants, petrol pump staff, porters and guards all expect a small tip, colloquially 'chai pani' (tea and water). In cities, Careem, inDrive and the Bykea motorbike app are cheaper and safer than flagging a rickshaw.",
+          "severity": "important",
+          "do": "Carry small rupee notes constantly and use a ride app rather than street taxis",
+          "dont": "Don't rely on cards or ATMs once you're outside a major city"
+        },
+        {
+          "title": "Permits, checkpoints and escorts",
+          "body": "Foreigners need a No Objection Certificate for certain restricted areas — parts of Gilgit-Baltistan near the borders, much of Balochistan, the former tribal districts — and you'll pass police checkpoints that record your passport details. In some provinces you may be assigned an armed police escort whether you asked for one or not. Carry a dozen passport photocopies and travel between cities in daylight.",
+          "severity": "essential",
+          "do": "Carry passport photocopies, check NOC requirements, and travel by day",
+          "dont": "Don't head into restricted districts without checking the paperwork first"
+        },
+        {
+          "title": "Not the army, not women",
+          "body": "Photographing military installations, checkpoints, airports, bridges, dams and the Wagah border machinery is prohibited and taken very seriously. Photographing women without explicit permission causes real offence, particularly in conservative areas. Ask first and show people the picture afterwards — and expect to be photographed yourself, constantly, by strangers who simply want a selfie with you.",
+          "severity": "essential",
+          "do": "Ask before photographing anyone and show them the result",
+          "dont": "Don't photograph checkpoints, bases, bridges, dams or airports"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Islam structures the day, the week and the calendar, and parts of it are codified in law with severe penalties. These are the facts a visitor genuinely needs, stated plainly.",
+      "rules": [
+        {
+          "title": "Blasphemy is the hardest line in the country",
+          "body": "Insulting the Prophet Muhammad carries the death penalty under Pakistan's blasphemy laws, and accusations — including against foreigners — have triggered mob violence before any court got involved. Never discuss the Prophet, the Quran or Islamic doctrine critically, never place a Quran on the floor or handle one carelessly, and don't repeat a joke that would be harmless at home. The status of Ahmadis is legally and politically explosive; leave it alone.",
+          "severity": "essential",
+          "do": "Treat any religious text or debate with complete seriousness and restraint",
+          "dont": "Don't joke about religion, argue doctrine, or raise the Ahmadi question"
+        },
+        {
+          "title": "Eating in public during Ramadan is an offence",
+          "body": "Under the Ehtram-e-Ramzan ordinance, eating, drinking or smoking in public during daylight hours in Ramadan is punishable by a fine or a short prison term, and most restaurants close until iftar. Hotels serve foreign guests discreetly. The compensation is enormous: iftar invitations arrive from every direction and the streets at sunset are the best food scene of the year.",
+          "severity": "essential",
+          "do": "Eat indoors and out of sight during Ramadan daylight, and accept iftar invitations",
+          "dont": "Don't eat, drink or smoke on the street or in a car during fasting hours"
+        },
+        {
+          "title": "Alcohol, affection and the law",
+          "body": "Alcohol is illegal for Muslims; non-Muslim foreigners can buy from licensed hotel permit rooms with the correct permit, and Murree Brewery has been making beer here since 1860. Drinking in public is an offence. Public affection between couples is not done — even spouses holding hands draws stares — while two men holding hands is ordinary friendship. Same-sex relations are criminalised and carry no legal protection.",
+          "severity": "essential",
+          "do": "Buy alcohol only through a licensed hotel permit room, and drink in private",
+          "dont": "Don't drink in public, and don't be visibly affectionate with a partner"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You're introduced to your host's father, a man in his seventies. What do you call him?",
+      "options": [
+        "Sir, which is safest with an elder",
+        "His first name, since he offered it",
+        "Uncle, or his name plus 'sahib'",
+        "Bhai, the friendly term for a man"
+      ],
+      "answer": 2,
+      "explain": "Pakistanis address people by relationship: Uncle and Aunty for elders, Bhai and Baji for peers, and 'sahib' or 'ji' attached to a name as the polite register.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "Your host loads a third helping of biryani onto your plate. You're genuinely full. What now?",
+      "options": [
+        "Eat it — refusing food is unforgivable here",
+        "Take a little, then say 'bas, shukriya' with your hand over the plate",
+        "Say no firmly the first time and push the plate away",
+        "Leave the plate entirely untouched so they get the message"
+      ],
+      "answer": 1,
+      "explain": "A first refusal is heard as politeness, not a decision. You take a little, praise something specific, and repeat 'bas, shukriya' more than once.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You've been fed and put up for the night by a Pashtun family in Khyber Pakhtunkhwa. How do you thank them?",
+      "options": [
+        "Leave money discreetly under the pillow",
+        "Offer to pay for the food at least",
+        "Split the cost of the meal with the household",
+        "Accept warmly, and send a gift or photographs afterwards"
+      ],
+      "answer": 3,
+      "explain": "Melmastia is a code of honour, not a service. Offering payment insults the host; the correct repayment is gracious acceptance and a gift later.",
+      "difficulty": 3,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "A new acquaintance asks your salary within ten minutes of meeting you. What's going on?",
+      "options": [
+        "It's ordinary friendly curiosity — answer roughly or joke it off",
+        "They're sizing you up for a business proposal",
+        "It's a serious breach of etiquette you should call out",
+        "They expect you to ask theirs first as an exchange"
+      ],
+      "answer": 0,
+      "explain": "Personal questions about money, marriage and religion are how relationships get built here. Vague answers and humour work fine, and you can ask back.",
+      "difficulty": 1,
+      "category": "communication"
+    },
+    {
+      "q": "You want to visit Data Darbar in Lahore on a Thursday evening. What do you take?",
+      "options": [
+        "A camera, since shrine music is the main attraction",
+        "A scarf to cover your head, and socks — shoes come off",
+        "Nothing special; shrines are less strict than mosques",
+        "A gift of food for the shrine keepers"
+      ],
+      "answer": 1,
+      "explain": "Shoes come off, heads are covered and arms and legs stay covered at shrines and mosques. Thursday night dhamaal and qawwali are worth planning around.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You need a meeting with a Lahore supplier this week. Which slot do you propose?",
+      "options": [
+        "Friday at 13:00",
+        "Sunday at 11:00",
+        "Tuesday at 11:00",
+        "Saturday at 10:00"
+      ],
+      "answer": 2,
+      "explain": "The weekend is Saturday and Sunday, and Friday lunchtime is Jumma prayers. Mid-morning, Monday to Thursday, is the reliable window.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "Your counterpart spends the first twenty minutes on tea and questions about your family. What does it mean?",
+      "options": [
+        "He's stalling because he hasn't prepared",
+        "He's being polite and expects you to steer to business",
+        "The meeting is informal and the real one comes later",
+        "This is the groundwork — trust comes before the agenda"
+      ],
+      "answer": 3,
+      "explain": "Business here is personal. The tea and family questions are the meeting's real first half, and cutting them short slows everything that follows.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You're driving from Islamabad towards Gilgit-Baltistan. What should you have with you?",
+      "options": [
+        "Passport photocopies, and a check on whether an NOC is needed",
+        "Nothing beyond your passport — internal travel is unrestricted",
+        "A translated copy of your itinerary stamped by your embassy",
+        "A local guide, which is legally required for all foreigners"
+      ],
+      "answer": 0,
+      "explain": "Checkpoints record foreigners' details constantly and some border districts require a No Objection Certificate. Carry a stack of photocopies and travel by day.",
+      "difficulty": 3,
+      "category": "publicLife"
+    },
+    {
+      "q": "It's 3pm during Ramadan in Karachi and you want a cold drink. What do you do?",
+      "options": [
+        "Drink it in the car with the windows up",
+        "Wait until you're indoors and out of public view",
+        "Drink openly — the law applies only to Muslims",
+        "Ask a passer-by whether it would cause offence"
+      ],
+      "answer": 1,
+      "explain": "The Ehtram-e-Ramzan ordinance makes eating, drinking or smoking in public during daylight punishable by a fine or short imprisonment, foreigners included.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "Two Pakistani men walk down the street holding hands. What does it signify?",
+      "options": [
+        "A public statement, since same-sex relations are legal here",
+        "A traditional greeting between men of different tribes",
+        "Ordinary close friendship, with no romantic meaning",
+        "A family relationship — brothers or cousins only"
+      ],
+      "answer": 2,
+      "explain": "Men holding hands is everyday friendship across South Asia. Couples, meanwhile, avoid any public affection, and same-sex relations are criminalised.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "السلام علیکم",
+      "roman": "Assalam-o-Alaikum",
+      "english": "Peace be upon you (hello)",
+      "context": "Works with everyone, everywhere; reply 'wa alaikum assalam'"
+    },
+    {
+      "native": "شکریہ",
+      "roman": "Shukriya",
+      "english": "Thank you",
+      "context": "Add 'bohat' for 'thank you very much'"
+    },
+    {
+      "native": "براہ کرم",
+      "roman": "Barah-e-karam",
+      "english": "Please",
+      "context": "Formal 'please'; 'meherbani' is the warmer everyday version"
+    },
+    {
+      "native": "معاف کیجیے",
+      "roman": "Maaf kijiye",
+      "english": "Excuse me / I'm sorry",
+      "context": "To squeeze past, interrupt, or apologise properly"
+    },
+    {
+      "native": "خدا حافظ",
+      "roman": "Khuda hafiz",
+      "english": "Goodbye",
+      "context": "'God protect you'; 'Allah hafiz' is also widely used"
+    },
+    {
+      "native": "کتنے کا ہے؟",
+      "roman": "Kitne ka hai?",
+      "english": "How much is it?",
+      "context": "Essential in any bazaar, where the first price is a suggestion"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Right hand for eating, giving and receiving — never the left",
+    "Shoes off at the door of a home, a mosque or a shrine",
+    "Say 'bas, shukriya' at least twice before the food actually stops",
+    "Buy a shalwar kameez on day one; it solves the dress question",
+    "Carry small rupee notes for chai pani — everyone gets a little",
+    "During Muharram, expect road closures and mobile network suspensions"
+  ],
+  "taboos": [
+    {
+      "title": "Anything that touches on blasphemy",
+      "why": "Insulting the Prophet carries the death penalty, and accusations have led to mob violence before a court is ever involved. There is no safe joke in this territory."
+    },
+    {
+      "title": "Criticising the military",
+      "why": "The army's role in national life is not open ground for foreign opinions, and public criticism can carry legal consequences as well as ending a friendly conversation."
+    },
+    {
+      "title": "Offering money to a Pashtun host",
+      "why": "Melmastia is a code of honour: feeding and housing a guest is a duty. Trying to pay for it tells your host you think they need your money."
+    },
+    {
+      "title": "Photographing women without permission",
+      "why": "It causes genuine offence and can draw an angry crowd in conservative areas. Ask, show them the picture, and accept no for an answer immediately."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Using the left hand to give, take or eat",
+      "meaning": "The left hand is reserved for hygiene. Handing over money, food or a business card with it is read as genuinely unclean rather than absent-minded.",
+      "warning": true
+    },
+    {
+      "gesture": "Men holding hands or linking arms",
+      "meaning": "Ordinary close friendship, seen everywhere, with no romantic implication whatsoever. Don't recoil if a new friend takes your hand as you walk.",
+      "warning": false
+    },
+    {
+      "gesture": "Feet pointing at a person, or touching a book",
+      "meaning": "Soles are unclean and pointing them at someone is insulting. If your foot brushes a person or a book, touch it with your hand and then your chest to apologise.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Every evening at the Wagah border, Pakistani and Indian guards perform a competitive, high-kicking flag-lowering ceremony to stadium crowds cheering on their own side.",
+    "Pakistani truck drivers spend more than the value of the vehicle covering it in painted flowers, poetry and jingling chains — and each region has its own recognisable style.",
+    "The Karakoram Highway crosses into China at the Khunjerab Pass at 4,693 metres, the highest paved border crossing in the world.",
+    "Five of the world's fourteen peaks above 8,000 metres stand in Pakistan, including K2, and most of them are within a few hundred kilometres of each other."
+  ],
+  "tipping": {
+    "summary": "10% in restaurants and small notes everywhere else — 'chai pani' is expected, not optional",
+    "restaurant": "10% in cash, even if a service charge is printed",
+    "taxi": "Round up; agree rickshaw fares before you get in",
+    "hotel": "100-200 rupees a bag; more for a long stay",
+    "cafeBar": "Round up or leave the change on the table"
+  },
+  "bestPhrase": "بس، شکریہ (Bas, shukriya) — 'enough, thank you', the only phrase that will ever slow down a Pakistani host who is still feeding you"
+}

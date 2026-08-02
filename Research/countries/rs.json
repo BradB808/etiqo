@@ -1,0 +1,464 @@
+{
+  "id": "rs",
+  "tagline": "Three kisses, one rakija, and never a draught",
+  "overview": "Serbia runs on hospitality that borders on force-feeding, opinions delivered without a filter, and coffee that takes two hours. Expect three cheek kisses, a shot of homemade rakija before noon, and frank questions about your salary within an hour of meeting. Underneath the warmth sits a country that has had a hard thirty years and is genuinely sensitive about how outsiders talk about it.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 2,
+    "directness": 4,
+    "personalSpace": 2,
+    "hierarchy": 3,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "Добар дан",
+    "roman": "Dobar dan",
+    "english": "Good day",
+    "note": "A firm handshake with steady eye contact; friends and family swap three kisses on alternating cheeks, starting with your right."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Serbian has a clear formal-informal split and Serbs notice which one you reach for. 'Dobar dan' is the safe adult default; 'Zdravo' and 'Ćao' are for people you already know.",
+      "rules": [
+        {
+          "title": "Dobar dan until you're told otherwise",
+          "body": "Use 'Dobar dan' with shopkeepers, waiters, officials and anyone older than you, and 'Dobro jutro' before about 10am. 'Zdravo' and 'Ćao' are friendly but familiar — wait until your counterpart uses them on you first. Address people as 'gospodine' or 'gospođo' plus surname until invited to first names.",
+          "severity": "important",
+          "do": "Open with 'Dobar dan' and let the other person downgrade the formality",
+          "dont": "Don't 'Ćao' a stranger, an official or someone twenty years your senior"
+        },
+        {
+          "title": "Kisses come in threes",
+          "body": "Between friends and family the greeting is three kisses on alternating cheeks, starting with your right cheek to their right — the third one catches most visitors out mid-retreat. It is for people you know, not for first introductions, and men kiss men freely. New acquaintances get a handshake with real grip and unbroken eye contact.",
+          "severity": "good-to-know",
+          "do": "Lean right first and stay for the third kiss",
+          "dont": "Don't pull away after two — you'll leave them kissing the air"
+        },
+        {
+          "title": "Never shake hands across a doorway",
+          "body": "Greeting, passing something or shaking hands over a threshold is old bad luck and plenty of people still flinch at it. Step fully inside, or wait for them to come out, then shake. The same instinct applies to handing keys or money through a half-open door.",
+          "severity": "good-to-know",
+          "do": "Cross the threshold completely before you offer your hand",
+          "dont": "Don't reach through a doorway to shake or hand something over"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Two things anchor Serbian eating: rakija, the fruit brandy that appears at any hour, and coffee, which is a social appointment rather than a drink. Lunch is late, enormous, and the meal that matters.",
+      "rules": [
+        {
+          "title": "Take the rakija, then sip it",
+          "body": "Homemade rakija — usually šljivovica, from plums — is poured within minutes of your arrival, often before 11am, and the host's own batch is a point of family pride. Waving it away reads as rejecting the household. Take the glass, wait for 'Živeli', make eye contact as you clink, and sip; nobody is counting how fast you finish.",
+          "severity": "important",
+          "do": "Accept a glass, clink with eye contact, and sip it slowly",
+          "dont": "Don't refuse outright or knock it back like a party shot"
+        },
+        {
+          "title": "Lunch is late and it's the main meal",
+          "body": "Ručak lands somewhere between 2pm and 4pm and is the serious meal of the day — soup, a meat main, salad, bread. Dinner is later and lighter, often after 9pm. If you eat a full meal at 12.30 you will be eating alone and then eating again out of politeness at four.",
+          "severity": "good-to-know",
+          "do": "Shift your big meal to mid-afternoon and keep dinner light and late",
+          "dont": "Don't book a 6pm dinner table and expect the room to be busy"
+        },
+        {
+          "title": "Coffee is a two-hour appointment",
+          "body": "'Idemo na kafu' is an invitation to sit and talk, not a caffeine run — one Turkish-style domaća kafa can legitimately occupy an afternoon in a kafana, and nobody will hurry you or bring the bill unprompted. Ask for 'račun' when you're actually ready. Whoever did the inviting generally pays, and fighting them over it is part of the ritual.",
+          "severity": "important",
+          "do": "Sit, talk, and ask for the 'račun' when you want to leave",
+          "dont": "Don't drink up in ten minutes and look for the exit — it reads as cold"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Serbian hospitality is generous to the point of insistence, and it has one uniquely Serbian occasion: the Slava, a family's patron saint day, when the door is open and no invitation is needed.",
+      "rules": [
+        {
+          "title": "Shoes off, slippers on",
+          "body": "Shoes come off just inside the door of every Serbian home and a pair of guest papuče will be produced for you, often before you've finished saying hello. Nobody will ask; they will simply watch. Wear socks you're happy to be seen in.",
+          "severity": "important",
+          "do": "Take your shoes off at the door and put on the slippers offered",
+          "dont": "Don't keep your shoes on because your host says 'it's fine'"
+        },
+        {
+          "title": "Refuse once, then accept",
+          "body": "Food and drink are offered repeatedly and a first 'no thank you' is heard as politeness rather than an answer. Take a little on the second offer; a completely empty plate signals you want more, so leave a small amount when you're genuinely finished. Complimenting a specific dish will get you a second helping of it.",
+          "severity": "important",
+          "do": "Accept a small portion on the second offer and leave a little on the plate",
+          "dont": "Don't hold out with a firm no all evening — it lands as a rebuke"
+        },
+        {
+          "title": "At a Slava, take a spoonful of žito",
+          "body": "The Slava is the family's patron saint feast and the one day of the year when guests simply turn up — an invitation is not required and dropping in is the compliment. Bring wine, coffee, sweets or an odd number of flowers, say 'Srećna slava' to the host, and accept the spoonful of žito (sweetened boiled wheat) that comes round with a glass of wine.",
+          "severity": "important",
+          "do": "Say 'Srećna slava', bring wine or sweets, and take the spoonful of žito",
+          "dont": "Don't wait for a formal invitation, and don't wave away the žito"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Serbs are direct, loud in the affectionate sense, and extremely funny about their own misfortunes. The one place the ease stops is politics, and there the stakes are real.",
+      "rules": [
+        {
+          "title": "Blunt isn't rude here",
+          "body": "Opinions arrive unpackaged: your haircut, your career choice, your football team. 'No' is said plainly and disagreement in a group is entertainment, not conflict. Match the energy rather than retreating into hedged English politeness, which reads as evasive.",
+          "severity": "good-to-know",
+          "do": "Say what you think plainly and enjoy the argument",
+          "dont": "Don't take a blunt personal comment as an insult — it usually isn't"
+        },
+        {
+          "title": "Let them raise the 1990s",
+          "body": "The wars, the sanctions, the hyperinflation and the 1999 NATO bombing are living memory, and the bombed-out General Staff buildings still stand on Kneza Miloša in Belgrade. Serbs discuss all of it, often with brutal dark humour, but on their initiative. A visitor arriving with verdicts about war crimes will end the warmth instantly.",
+          "severity": "essential",
+          "do": "Ask questions and listen if a local opens the subject",
+          "dont": "Don't deliver moral judgements about the Yugoslav wars to people who lived them"
+        },
+        {
+          "title": "Personal questions come fast",
+          "body": "Your salary, your rent, why you aren't married, why you have no children — these arrive early and are meant as interest, not intrusion. You can deflect with a joke and nobody will be offended. Asking the same back is a compliment, not a faux pas.",
+          "severity": "good-to-know",
+          "do": "Answer roughly, joke your way past it, or ask the same thing back",
+          "dont": "Don't act affronted at a question about money or marriage"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Belgrade and Novi Sad are properly style-conscious cities where people dress to be seen, and Orthodox churches have real expectations. Between the two, effort is the safe setting.",
+      "rules": [
+        {
+          "title": "Belgraders dress up to go out",
+          "body": "Evening out means smart: a shirt or a decent jacket for men, heels and make-up common for women, and the splavovi (river clubs) and Skadarlija restaurants will notice. Sportswear and hiking gear in the city marks you as a tourist immediately. Nobody will refuse you service, but you'll feel it.",
+          "severity": "good-to-know",
+          "do": "Pack one smart outfit for dinners and nights out",
+          "dont": "Don't turn up to a Belgrade club or restaurant in trainers and a fleece"
+        },
+        {
+          "title": "Cover up in churches and monasteries",
+          "body": "In Serbian Orthodox churches and especially the working monasteries — Studenica, Žiča, Fruška Gora — shoulders and knees must be covered, men remove hats, and shorts will stop you at the gate. Headscarves are not compulsory for women in Serbian churches, unlike Greece or Russia, but monasteries often keep wrap skirts by the door for visitors.",
+          "severity": "important",
+          "do": "Carry a scarf or light layer to cover shoulders and knees",
+          "dont": "Don't arrive at a monastery in shorts and expect to get in"
+        },
+        {
+          "title": "Shirtless is for the river, not the street",
+          "body": "Ada Ciganlija, Belgrade's river beach, is where swimwear belongs, and in summer half the city is there. Walking bare-chested or in a bikini top through the streets, on public transport or into a bakery is not done and reads as disrespectful rather than relaxed.",
+          "severity": "good-to-know",
+          "do": "Throw a shirt on before you leave the sand at Ada",
+          "dont": "Don't wander Belgrade's centre in swimwear or shirtless"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Business here is personal before it is procedural. Deals get done between people who like each other, and the person who decides is usually the one at the head of the table.",
+      "rules": [
+        {
+          "title": "Coffee before contracts",
+          "body": "The first twenty minutes of a meeting is coffee, family, football and where you're from — pushing straight to the agenda marks you as cold and probably untrustworthy. Rakija may also appear, even at 10am, and refusing the first meeting's drink is a poor start. The business talk is genuinely faster once the personal part is done.",
+          "severity": "important",
+          "do": "Give the small talk twenty unhurried minutes before the agenda",
+          "dont": "Don't open a first meeting with slides and a timeline"
+        },
+        {
+          "title": "You be punctual; expect flexibility",
+          "body": "Business meetings start roughly on time and being late as the visitor looks careless, so aim to arrive on the hour. Social invitations are far looser — turning up 15 to 30 minutes after the stated time for a dinner at someone's home is normal and arriving dead on time can catch a host mid-preparation.",
+          "severity": "good-to-know",
+          "do": "Be on time for business, fifteen minutes late for a home dinner",
+          "dont": "Don't visibly fume when a social start time drifts"
+        },
+        {
+          "title": "Decisions come from the top",
+          "body": "Serbian companies are hierarchical and the direktor decides; middle managers will be pleasant, engaged and unable to sign anything. Identify who actually holds the authority and get them in the room early. Going around someone to their boss, however, will cost you that person permanently.",
+          "severity": "important",
+          "do": "Get the decision-maker into the meeting from the start",
+          "dont": "Don't escalate over a counterpart's head to speed things up"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Belgrade is a late-night city with cheap transport, expensive lessons at the airport taxi rank, and a national conviction that moving air will make you ill.",
+      "rules": [
+        {
+          "title": "Sort the airport taxi before you walk out",
+          "body": "Belgrade's Nikola Tesla airport has a long history of drivers overcharging arrivals many times the fair rate. Use the official taxi desk in the arrivals hall, which issues a fixed-price voucher for the zone you're going to, or order through a ride app. Ignore anyone who approaches you inside the terminal offering a ride.",
+          "severity": "important",
+          "do": "Get a fixed-price voucher at the arrivals taxi desk, or use an app",
+          "dont": "Don't accept a lift from a driver who approaches you in the terminal"
+        },
+        {
+          "title": "Close the window — promaja",
+          "body": "Promaja, the cross-draught, is blamed for everything from stiff necks to serious illness, and someone will close a bus or office window in 33-degree heat to prevent it. Arguing the physics is a losing game played daily by every foreigner in the country. Let it go, sit somewhere else, or enjoy the debate.",
+          "severity": "good-to-know",
+          "do": "Ask before opening a window with two others already open",
+          "dont": "Don't lecture a Serb about how draughts can't make you ill"
+        },
+        {
+          "title": "Cash in dinars, not euros",
+          "body": "Prices are in dinars and euros are not accepted for daily spending, though menjačnica exchange offices are on every second corner and give better rates than banks or the airport. Cards work in city restaurants and supermarkets, but markets, kafanas, bakeries and buses are cash. Withdraw at a bank ATM and decline the machine's own conversion.",
+          "severity": "important",
+          "do": "Change money at a menjačnica and carry small dinar notes",
+          "dont": "Don't assume a kafana or green market will take your card"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Serbian Orthodoxy shapes the calendar even for the non-religious, and the map of the last thirty years shapes the conversation. Both reward a visitor who knows the basic moves.",
+      "rules": [
+        {
+          "title": "Candles: living above, dead below",
+          "body": "Orthodox churches have two candle stands or two shelves — the upper one is for the living, the lower for the dead, and mixing them up is a visible mistake. Light your candle, place it on the right level, and step back. Women are not required to cover their heads in Serbian churches, and there are usually no pews, so people stand.",
+          "severity": "important",
+          "do": "Put candles for the living on the upper shelf, the dead on the lower",
+          "dont": "Don't wander through a church talking or shooting photos during a service"
+        },
+        {
+          "title": "Skip the three-finger salute",
+          "body": "Thumb, index and middle finger raised is a Serbian national and Orthodox sign, seen at football matches, political rallies and celebrations. In a foreigner's holiday photo it reads as a political statement rather than local colour, and in Croatia, Bosnia or Kosovo it can provoke a serious reaction. Leave it to Serbs.",
+          "severity": "important",
+          "do": "Enjoy the sign when locals use it and keep your own hands down",
+          "dont": "Don't throw the three fingers in photos, especially over the border"
+        },
+        {
+          "title": "Kosovo: know the border rule",
+          "body": "Serbia does not recognise Kosovo's independence and treats Kosovo's crossings as internal, not international. If you enter Kosovo from Albania, North Macedonia or Montenegro and then try to cross directly into Serbia, you can be refused entry for having entered the country 'illegally'; the standard fix is to exit Kosovo the way you came, or enter Serbia first. In conversation, 'Kosovo' rather than confident geopolitical labels is the safe register.",
+          "severity": "essential",
+          "do": "Enter Serbia before Kosovo, or leave Kosovo the way you came in",
+          "dont": "Don't drive straight from Kosovo into Serbia on a third-country stamp"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Your Serbian friend's mother greets you at the door of the family flat. How many kisses?",
+      "options": [
+        "One, on the right cheek",
+        "Two, starting on the left",
+        "Three, on alternating cheeks",
+        "None — a handshake is the norm"
+      ],
+      "answer": 2,
+      "explain": "Serbs kiss three times, alternating cheeks and starting on your right. Two is Croatian; stopping at two here leaves your host mid-air.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "A host pours you a shot of homemade rakija at ten in the morning. What do you do?",
+      "options": [
+        "Explain you don't drink before noon and hand it back",
+        "Take it, say 'Živeli' with eye contact, and sip",
+        "Down it in one and hold the glass out for another",
+        "Accept it and quietly leave it untouched on the table"
+      ],
+      "answer": 1,
+      "explain": "The rakija is usually the family's own batch and offering it is the welcome. Accepting the glass and sipping matters far more than finishing it.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You've been invited to a family's Slava. What do you bring, and what do you eat first?",
+      "options": [
+        "Nothing — guests at a Slava never bring anything",
+        "Chrysanthemums and a crate of beer",
+        "Wine or sweets, and a spoonful of the žito",
+        "An even number of roses and a birthday cake"
+      ],
+      "answer": 2,
+      "explain": "A Slava is the family's patron saint day. Bring wine, coffee or sweets, say 'Srećna slava', and take the spoonful of sweetened boiled wheat that comes round.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Over dinner in Belgrade, a colleague brings up Kosovo. What's the best response?",
+      "options": [
+        "Explain which countries recognise it and why",
+        "Say 'Kosovo je Srbija' to show you're on side",
+        "Ask what it means to them and listen without taking a side",
+        "Change the subject to the 1999 NATO bombing"
+      ],
+      "answer": 2,
+      "explain": "Kosovo is the most charged subject in Serbian public life. Curiosity is welcome; a visitor's verdict, in either direction, is not.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "It's August and you're visiting Studenica monastery. What do you wear?",
+      "options": [
+        "Shorts are fine as long as your shoulders are covered",
+        "Women must wear a black headscarf to enter",
+        "Anything — Serbian monasteries have no dress code",
+        "Knees and shoulders covered, and men remove their hats"
+      ],
+      "answer": 3,
+      "explain": "Covered knees and shoulders are the rule and shorts will stop you at the gate. Headscarves aren't required in Serbian churches, unlike in Greece or Russia.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your first meeting in Novi Sad opens with coffee and twenty minutes about your family. Why?",
+      "options": [
+        "They're stalling because the deal is already dead",
+        "Trust is built before business — join in properly",
+        "It's a test of how quickly you can steer back on topic",
+        "The coffee is billed to you, so you should decline it"
+      ],
+      "answer": 1,
+      "explain": "Serbian business is personal first. The agenda moves much faster once people have decided they like you.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "It's 33°C on a Belgrade bus and a passenger firmly shuts the only open window. What's going on?",
+      "options": [
+        "The air conditioning is about to come on",
+        "They're preventing promaja, the dreaded cross-draught",
+        "There's a rule against open windows in traffic",
+        "They've decided you look cold and are being kind"
+      ],
+      "answer": 1,
+      "explain": "Promaja is blamed for illness from stiff necks upwards, and preventing it beats ventilation every time. Don't argue the physics — you won't win.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You want to light a candle in an Orthodox church in Niš. Where does it go?",
+      "options": [
+        "Upper shelf for the living, lower shelf for the dead",
+        "Lower shelf for the living, upper for the dead",
+        "Anywhere — the two levels are purely decorative",
+        "Only a priest may place candles on the stand"
+      ],
+      "answer": 0,
+      "explain": "Two levels, two purposes: the living above, the departed below. Putting one in the wrong place is noticed immediately.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "You land at Belgrade airport at midnight. How should you get into the city?",
+      "options": [
+        "Accept the first driver who offers you a ride inside the terminal",
+        "Take a fixed-price voucher from the arrivals taxi desk or use an app",
+        "Walk out to the ramp and flag down a passing taxi",
+        "Head to the car park and negotiate a fare in euros"
+      ],
+      "answer": 1,
+      "explain": "Overcharging arrivals is a long-running Belgrade sport. The official desk issues a zone-priced voucher, and ride apps are equally safe.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "You finished your coffee twenty minutes ago and no bill has appeared. What's happening?",
+      "options": [
+        "The waiter has forgotten your table entirely",
+        "You're expected to pay at the counter on your way out",
+        "Nobody rushes a guest — ask for the 'račun' when ready",
+        "Coffee is free if you order food later in the day"
+      ],
+      "answer": 2,
+      "explain": "Bringing the bill unasked would be hurrying you out. In Serbia a coffee can legitimately last two hours, so you signal when you're done.",
+      "difficulty": 2,
+      "category": "dining"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Добар дан",
+      "roman": "Dobar dan",
+      "english": "Good day / hello",
+      "context": "The all-purpose polite greeting from about 10am until evening"
+    },
+    {
+      "native": "Хвала",
+      "roman": "Hvala",
+      "english": "Thank you",
+      "context": "Add 'lepo' — 'hvala lepo' — to make it noticeably warmer"
+    },
+    {
+      "native": "Молим",
+      "roman": "Molim",
+      "english": "Please / you're welcome",
+      "context": "Also what you say when you didn't catch what someone said"
+    },
+    {
+      "native": "Извините",
+      "roman": "Izvinite",
+      "english": "Excuse me / sorry",
+      "context": "Getting past someone on a tram, or apologising for a small mistake"
+    },
+    {
+      "native": "Довиђења",
+      "roman": "Doviđenja",
+      "english": "Goodbye",
+      "context": "Formal farewell; friends say 'Ćao' as you leave a bar"
+    },
+    {
+      "native": "Живели",
+      "roman": "Živeli",
+      "english": "Cheers (may you live long)",
+      "context": "Said at every toast — clink and hold eye contact as you drink"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Carry dinars in cash — kafanas, markets and buses often won't take cards",
+    "Shoes off at the door, and put the guest slippers on",
+    "Three cheek kisses with friends, starting on your right",
+    "Never shake hands or pass anything across a doorway",
+    "Flowers in odd numbers — even numbers are for graves",
+    "Say 'Živeli', hold eye contact, then drink"
+  ],
+  "taboos": [
+    {
+      "title": "Calling Kosovo a country in passing",
+      "why": "Serbia does not recognise its independence and the subject cuts across the whole political spectrum. It turns a friendly table cold in seconds, and can also cause you real problems at the border."
+    },
+    {
+      "title": "Lecturing Serbs about the 1990s",
+      "why": "Everyone over thirty-five lived the wars, the sanctions and the 1999 bombing. Serbs debate all of it fiercely among themselves, but a visitor arriving with conclusions is heard as an accusation."
+    },
+    {
+      "title": "Flashing the three-finger salute",
+      "why": "It is a Serbian national and Orthodox sign, not a peace-sign variant. In a tourist photo it reads as a political statement, and across the border it can provoke a genuine confrontation."
+    },
+    {
+      "title": "Sitting on cold stone or concrete",
+      "why": "It is widely believed to cause illness and, for women, infertility. You will be moved off that step by a stranger's grandmother, and she will not be asking."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Three fingers raised (thumb, index, middle)",
+      "meaning": "A Serbian national and Orthodox symbol, heavily politically loaded — fine for Serbs, a statement from a foreigner",
+      "warning": true
+    },
+    {
+      "gesture": "Twisting a finger at your temple",
+      "meaning": "You're insane — common between drivers and genuinely insulting face to face",
+      "warning": true
+    },
+    {
+      "gesture": "Nodding for yes, shaking for no",
+      "meaning": "Standard here, unlike neighbouring Bulgaria where the two are reversed — trust the nod",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "'Vampire' is one of the very few Serbian words to have entered English wholesale, by way of an eighteenth-century Habsburg investigation into a Serbian villager named Petar Blagojević.",
+    "Nikola Tesla's ashes sit in a gold-plated sphere in his museum in Belgrade, a short drive from the airport that carries his name.",
+    "Serbia is one of the world's biggest raspberry exporters — a huge share of the frozen raspberries in European supermarkets started life in the hills around Arilje.",
+    "Roughly seventeen Roman emperors were born on the territory of modern Serbia, including Constantine the Great, whose birthplace Niš still throws him a party."
+  ],
+  "tipping": {
+    "summary": "Tipping is rounding up rather than a strict percentage, and cash reaches the server best",
+    "restaurant": "Round up, or about 10% for a full sit-down meal",
+    "taxi": "Round up to the next hundred dinars",
+    "hotel": "100–200 RSD for a porter; housekeeping optional",
+    "cafeBar": "Leave the coins or round the bill up to the next 100"
+  },
+  "bestPhrase": "Živeli! (Cheers — literally 'may you live long', said with eye contact)"
+}

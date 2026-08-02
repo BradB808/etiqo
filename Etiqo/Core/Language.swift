@@ -51,6 +51,9 @@ struct LanguageRef: Codable, Hashable, Identifiable {
 
     var id: String { code }
     var usesLatin: Bool { scriptIds.isEmpty && latinKey != nil }
+    /// No script and no Latin fallback means the language has no written form at all, which in
+    /// this dataset means a signed language. It needs different copy, not an empty word list.
+    var isUnwritten: Bool { scriptIds.isEmpty && latinKey == nil }
 }
 
 // MARK: - Vocabulary

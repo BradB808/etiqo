@@ -1,0 +1,464 @@
+{
+  "id": "pg",
+  "tagline": "Eight hundred languages, one rule: ask the landowner",
+  "overview": "Papua New Guinea is less one culture than a thousand: over 800 languages, land held almost entirely under customary clan title, and an identity built on 'ples' — your village — and 'wantok', the people who share your language and therefore your obligations. Status is usually earned rather than inherited: a big man leads because he gives away pigs and settles disputes, not because his father did. It is also a demanding place to travel — expensive, logistically awkward, with real security considerations in the towns — and the reward is a country almost nobody has seen.",
+  "cultureProfile": {
+    "formality": 2,
+    "punctuality": 1,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "Gude",
+    "roman": "Gude",
+    "english": "Hello",
+    "note": "A soft, lingering handshake goes with it, often held while you keep talking; switch to 'apinun' after midday."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "With over 800 languages, PNG's shared tongue is Tok Pisin, and a few words of it change every interaction you have. Greetings are unhurried and physical.",
+      "rules": [
+        {
+          "title": "Learn four words of Tok Pisin",
+          "body": "Moning, apinun for good afternoon, tenkyu and lukim yu will carry you across the whole country, and Papua New Guineans light up when a visitor uses them. Handshakes are soft, lingering and often held while you keep talking, so let the other person decide when it ends. Men holding hands with men while walking is friendship and nothing more.",
+          "severity": "important",
+          "do": "Open with 'apinun' and shake hands gently, letting them set the length",
+          "dont": "Don't pull your hand back quickly or crush the handshake"
+        },
+        {
+          "title": "Ask 'yu bilong wanem ples?'",
+          "body": "The first question anyone asks you, and the first you should ask back, is where you are from — village, province, language group. Identity in PNG is ples and wantok first and national second, so answering with only your country slightly misses the point of the question. Name your town and say something about it.",
+          "severity": "good-to-know",
+          "do": "Ask people which province and language group they belong to",
+          "dont": "Don't assume 'Papua New Guinean' is how someone identifies first"
+        },
+        {
+          "title": "Greet the leaders before you wander",
+          "body": "Arriving in a village, you greet the councillor, the pastor or the elders before you explore, photograph anything or hand anything out — someone will usually steer you there, so let them. Ask before entering a haus tambaran, crossing a garden or approaching a grave, because some spirit houses are closed to women or to outsiders entirely. A no is final and is not the opening of a negotiation.",
+          "severity": "essential",
+          "do": "Greet the village leader first, then ask before entering anywhere",
+          "dont": "Don't wander into gardens, spirit houses or graveyards uninvited"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Food in PNG is shared, earthy and slow-cooked: kaukau in the Highlands, sago in the Sepik, and a mumu earth oven whenever there is something worth marking.",
+      "rules": [
+        {
+          "title": "The mumu is the main event",
+          "body": "A mumu is pork, chicken, kaukau and greens layered over fire-heated stones in a pit and steamed under banana leaves for hours, and it marks weddings, compensation payments and visitors. When it is opened, the best portions go to guests and senior men, and refusing food you have been honoured with is a genuine slight. Take a piece even if you eat it slowly.",
+          "severity": "important",
+          "do": "Accept the portion you're handed at a mumu and eat some of it",
+          "dont": "Don't turn down the meat offered to you as the guest of honour"
+        },
+        {
+          "title": "Right hand, and wash it first",
+          "body": "Most village meals are eaten with hands from shared dishes, so use your right and take from the side nearest you. Someone will bring water for washing before and after; use it even if your hands look perfectly clean. Wait for the eldest person or the pastor to say grace, because Christian prayer before eating is close to universal here.",
+          "severity": "important",
+          "do": "Wait for grace, then eat with your right hand from your own side",
+          "dont": "Don't reach into a shared dish before the blessing is finished"
+        },
+        {
+          "title": "Alcohol is a live issue here",
+          "body": "Beer, mostly SP lager, is legal and popular, but alcohol is closely tied to violence in PNG and several provinces run bans, dry days and Sunday restrictions; drinking in public places is illegal across much of the country. Homebrew, called steam, is illegal and genuinely dangerous. Drinking at night with people you have just met, outside a hotel, is the most reliable way to get into trouble here.",
+          "severity": "essential",
+          "do": "Drink inside your hotel or a private home, and stop early",
+          "dont": "Don't drink in public or buy homebrew steam — both are illegal"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "PNG runs on reciprocity: the wantok system obliges you to help your kin, and every gift creates an expectation running in both directions.",
+      "rules": [
+        {
+          "title": "Understand wantok before you give",
+          "body": "A wantok is someone who speaks your language, and the system obliges people to share resources with their wantoks — which is why one person with a job may be supporting twenty relatives. Money or gifts you hand to an individual will be redistributed and can create obligations and resentment you never intended. Give through the village leadership or your guide instead.",
+          "severity": "important",
+          "do": "Route gifts and payments through the village leader or your guide",
+          "dont": "Don't hand cash or gifts to individuals in a village at random"
+        },
+        {
+          "title": "Bring useful things, not trinkets",
+          "body": "Rice, tinned fish, salt, sugar, tea, soap, fishing line, school exercise books and pens are genuinely welcome in villages; imported novelty gifts are not. If you are staying with a family, contributing food to the household is expected rather than optional. Handing sweets to children is the classic visitor mistake — there are no dentists out there.",
+          "severity": "important",
+          "do": "Bring rice, tinned fish and exercise books as your contribution",
+          "dont": "Don't hand out sweets to children or one-off trinkets"
+        },
+        {
+          "title": "Take the bilum, and use it",
+          "body": "The bilum, a hand-looped string bag, is PNG's signature object: women make them, everyone carries them, and babies sleep in them slung from a beam. Being given one is a warm gesture and visibly using it afterwards is the right response. Buying direct from the maker at a market pays her properly and costs less than the hotel gift shop.",
+          "severity": "good-to-know",
+          "do": "Buy a bilum straight from the woman who made it at the market",
+          "dont": "Don't haggle hard over a bilum — they take weeks to make"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Melanesian conversation is indirect, patient and allergic to public embarrassment. 'Bel' — the belly — is where feeling lives, and 'bel hevi' means someone is carrying something heavy.",
+      "rules": [
+        {
+          "title": "Shaming someone in public is the offence",
+          "body": "Correcting, contradicting or telling off a Papua New Guinean in front of others causes lasting damage and can escalate far beyond whatever you intended. Disagreements are handled quietly, one to one, and often through a respected go-between. If something has gone wrong, ask to talk it through privately rather than settling it in the room.",
+          "severity": "essential",
+          "do": "Take any complaint aside and raise it privately and calmly",
+          "dont": "Don't dress anyone down in front of their family or colleagues"
+        },
+        {
+          "title": "Nobody will tell you no",
+          "body": "A direct refusal is rude, so yes frequently means 'I have heard you'. Watch for a hesitation, a soft maski — never mind — or a change of subject, because that is the actual answer. Ask open questions and give people a face-saving way out instead of pressing for a commitment they will agree to and not deliver.",
+          "severity": "important",
+          "do": "Ask 'what would make this hard?' instead of pushing for a yes",
+          "dont": "Don't force a yes or no answer — you'll get the polite one"
+        },
+        {
+          "title": "Silence and slow answers are normal",
+          "body": "Papua New Guineans often pause for a long time before replying, and filling that gap for them reads as impatience. In group discussion consensus is built slowly and the most senior voice usually speaks last. Let the silence sit — it is thinking, not confusion or disagreement.",
+          "severity": "good-to-know",
+          "do": "Count to five after asking a question before you say anything else",
+          "dont": "Don't rush a pause or answer your own question to move things on"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "PNG is Christian and modest in everyday dress, and the standards are stricter for women than most visitors expect, especially away from the resorts.",
+      "rules": [
+        {
+          "title": "Cover your thighs, especially women",
+          "body": "Women should wear a laplap or a skirt below the knee, because shorts and leggings on women attract a great deal of unwanted attention outside resorts. The meri blaus, a loose printed blouse, is the everyday standard and buying one is both practical and appreciated. Men can wear knee-length shorts in most places, though long trousers are safer in towns and offices.",
+          "severity": "essential",
+          "do": "Wear a laplap or a below-knee skirt; a meri blaus is even better",
+          "dont": "Don't wear shorts, leggings or a strappy top as a woman in town"
+        },
+        {
+          "title": "Sing-sing dress is regalia, not costume",
+          "body": "At the Goroka and Mount Hagen shows, performers arrive in clan regalia — bird of paradise plumes, kina shells, ochre and clay — carrying specific meanings and hereditary rights. Ask before photographing, expect to pay a small fee, and never touch a headdress or reach for a feather. Taking bird of paradise plumes out of the country is illegal under wildlife law.",
+          "severity": "essential",
+          "do": "Ask, pay the small fee, and photograph performers with permission",
+          "dont": "Don't touch a headdress or try to take bird of paradise feathers home"
+        },
+        {
+          "title": "Dress down, not up, in town",
+          "body": "Visible jewellery, an expensive watch and a camera round your neck make you a target in Port Moresby, Lae and Mount Hagen, where opportunistic crime is a well-documented problem. Keep your phone in your pocket, carry a small amount of cash separately from the rest, and do not walk after dark. Business dress is a shirt and trousers; suits are rare and mostly reserved for government meetings.",
+          "severity": "essential",
+          "do": "Leave jewellery and watches at the hotel and keep your phone away",
+          "dont": "Don't walk around a PNG town after dark, especially on your own"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Business in PNG runs through relationships, landowners and patience. The formal contract is often the least important document in the room.",
+      "rules": [
+        {
+          "title": "Landowners are the real counterparty",
+          "body": "Roughly 97% of PNG land is held under customary title by clans, so any project, lodge, dive site or walking track crosses land that somebody's family owns. Deals need the landowner group's consent, and disputes over who is entitled to speak for a clan are the single most common reason things stall for years. Expect several meetings and a respected local intermediary.",
+          "severity": "essential",
+          "do": "Identify the customary landowner group before you do anything else",
+          "dont": "Don't rely on a government permit alone — landowners come first"
+        },
+        {
+          "title": "PNG time bends everything",
+          "body": "Meetings start late, flights are cancelled with little warning, and a death or a compensation ceremony in someone's clan takes precedence over any deadline you have set. Build spare days into every itinerary, particularly around Highlands flights where weather closes airstrips. Complaining about it changes nothing and costs you goodwill you will need.",
+          "severity": "important",
+          "do": "Add spare days for cancelled flights and clan obligations",
+          "dont": "Don't book a tight domestic connection in the Highlands"
+        },
+        {
+          "title": "Wantok obligations shape the workplace",
+          "body": "An employee's wantok duties — school fees, funerals, bride price, hosting relatives — are binding obligations rather than excuses, and they influence hiring, cash flow and attendance. Employers who accommodate them keep their staff, and those who treat them as unprofessional do not. Ask what is going on before you judge someone as unreliable.",
+          "severity": "important",
+          "do": "Ask what family obligation is behind an absence before you judge it",
+          "dont": "Don't treat wantok duties as an excuse — they're binding here"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Getting around is the hardest part of a PNG trip: there is no road between Port Moresby and Lae, and most of the country moves by air, boat and foot.",
+      "rules": [
+        {
+          "title": "Fly, because there are no roads",
+          "body": "Port Moresby has no road link to Lae, Madang or the Highlands, so Air Niugini and PNG Air do the work of a national motorway network and flights are cancelled for weather and aircraft availability. Book the earliest flight of the day and never plan a same-day connection onto an international departure. PMVs, the shared public motor vehicles, are how everyone else travels — cheap, crowded, and best taken with a local.",
+          "severity": "important",
+          "do": "Take the first flight of the day and leave a spare day for delays",
+          "dont": "Don't plan a same-day connection onto an international flight"
+        },
+        {
+          "title": "If you hit someone, drive to the police",
+          "body": "PNG has a compensation, or payback, culture in which an accident creates an immediate obligation on the driver and their family, and crowds can gather fast and dangerously at the scene. Standard advice from local and foreign authorities alike is to keep driving to the nearest police station rather than stopping. Self-driving here is not something to do casually — hire a driver who knows the road.",
+          "severity": "essential",
+          "do": "Hire a local driver rather than driving yourself outside a resort",
+          "dont": "Don't stop at the scene of an accident — go straight to the police"
+        },
+        {
+          "title": "Buai is a habit with a city ban",
+          "body": "Betel nut, chewed with a mustard stick and lime powder, stains teeth red and produces the crimson spit you will see on pavements everywhere. Port Moresby's National Capital District banned chewing and selling it in public places in 2013 and issues fines, though enforcement fluctuates. Being offered buai in a village is a real gesture of welcome — take it or decline warmly, and never spit indoors or near food.",
+          "severity": "important",
+          "do": "Accept or politely decline buai; if you chew, spit outside and away",
+          "dont": "Don't chew or buy betel nut in public places in Port Moresby"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "PNG is overwhelmingly Christian and simultaneously alive with ancestral belief, and a couple of subjects here are dangerous rather than merely awkward.",
+      "rules": [
+        {
+          "title": "Sunday belongs to church",
+          "body": "Around 95% of Papua New Guineans are Christian, and in villages Sunday means services, no trading, no work and often no swimming or noise. Church is the centre of social life, and an invitation to a service is a compliment worth accepting — they run for hours and the singing is extraordinary. Plan travel and village activities around it rather than through it.",
+          "severity": "important",
+          "do": "Accept an invitation to Sunday service and dress smartly for it",
+          "dont": "Don't arrange village activities or noisy trips on a Sunday morning"
+        },
+        {
+          "title": "Never joke about sorcery",
+          "body": "Belief in sanguma, sorcery, is widespread, and accusations lead to real and documented violence against people — overwhelmingly women — including torture and killing. This is not folklore to be treated as colourful local detail. Don't joke about it, don't ask people whether they practise it, and never photograph or discuss anyone who has been accused.",
+          "severity": "essential",
+          "do": "Change the subject if sorcery accusations come up in conversation",
+          "dont": "Don't treat sanguma as a quaint local belief or a photo opportunity"
+        },
+        {
+          "title": "Conservative law, quietly enforced",
+          "body": "Cannabis and other drugs are illegal with heavy penalties, and sex between men remains a criminal offence under PNG's Criminal Code carrying sentences of up to 14 years — prosecutions are rare, but the law stands, society is deeply conservative and LGBTQ+ visitors travel discreetly. Public affection between any couple is kept to almost nothing. PNG also has among the world's highest reported rates of violence against women, and women travelling alone should arrange transport and accommodation in advance rather than improvising.",
+          "severity": "essential",
+          "do": "Arrange transport and lodging in advance; improvise as little as possible",
+          "dont": "Don't carry drugs, and don't count on discretion being extended to you"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You arrive at a village in the Sepik with a guide. What happens first?",
+      "options": [
+        "You set up the camera while the children gather round",
+        "You hand out pens and sweets to break the ice",
+        "You're taken to greet the councillor, pastor or elders",
+        "You pay an entry fee at the edge of the village"
+      ],
+      "answer": 2,
+      "explain": "You greet the leadership before you explore, photograph or give anything. They are the people whose permission you actually need.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "A mumu is opened and the best cut of pork is handed to you. What do you do?",
+      "options": [
+        "Accept it and eat some, even if slowly",
+        "Pass it to the eldest man present as a courtesy",
+        "Decline politely and take the vegetables instead",
+        "Share it out among the children standing nearby"
+      ],
+      "answer": 0,
+      "explain": "The guest of honour gets the best portion at a mumu. Refusing food you've been honoured with is a genuine slight.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You want to thank a village for hosting you. What do you give, and how?",
+      "options": [
+        "Cash to the family you stayed with, quietly and directly",
+        "Rice, tinned fish and exercise books, through the leadership",
+        "Sweets and small toys handed out to the children",
+        "Souvenirs from home to whoever helped you the most"
+      ],
+      "answer": 1,
+      "explain": "The wantok system means anything given to an individual gets redistributed and can cause resentment. Route contributions through the village leadership.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "A staff member has made a serious mistake in front of colleagues. What do you do?",
+      "options": [
+        "Correct it immediately so nobody repeats the error",
+        "Make light of it publicly so that no one loses face",
+        "Ask the group how they'd have handled it differently",
+        "Say nothing now and raise it privately afterwards"
+      ],
+      "answer": 3,
+      "explain": "Public shaming causes lasting damage in Melanesian culture and can escalate badly. Disagreements are handled one to one, often through a go-between.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You're a woman travelling in the PNG Highlands. What's the safe daily outfit?",
+      "options": [
+        "Hiking shorts and a technical T-shirt for the heat",
+        "A laplap or skirt below the knee with a loose blouse",
+        "Leggings and a long shirt, which covers enough",
+        "Whatever you'd wear at home; nobody comments"
+      ],
+      "answer": 1,
+      "explain": "Below-the-knee dress is the standard for women in PNG, and the loose meri blaus is the everyday local garment. Shorts and leggings draw unwanted attention.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You hold a government permit for a project on a river in Madang. What's still missing?",
+      "options": [
+        "An environmental impact assessment from the province",
+        "A local partner holding at least half of the equity",
+        "Consent from the clan that customarily owns the land",
+        "A work visa endorsed for that specific province"
+      ],
+      "answer": 2,
+      "explain": "About 97% of PNG land is held under customary title. Landowner consent, and agreement on who speaks for the clan, matters more than any permit.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "You're driving on a Highlands road and someone steps out and is hit. What's the standard advice?",
+      "options": [
+        "Keep going to the nearest police station and report it",
+        "Stop immediately and offer first aid at the scene",
+        "Stop and wait for the crowd to appoint someone to talk to",
+        "Call your embassy from the roadside before doing anything"
+      ],
+      "answer": 0,
+      "explain": "PNG's payback and compensation culture means crowds can gather fast and dangerously after an accident. Local and foreign authorities both advise driving on to the police.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "How do you get from Port Moresby to Mount Hagen?",
+      "options": [
+        "The Highlands Highway, roughly eight hours by road",
+        "An overnight coastal ferry, then a bus inland",
+        "A hire car, allowing two days for the drive",
+        "You fly — there's no road from the capital"
+      ],
+      "answer": 3,
+      "explain": "Port Moresby has no road connection to Lae, Madang or the Highlands. Domestic flights do the work of a motorway network, and they get cancelled.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "Someone starts telling you about sanguma, or sorcery, in his home village. What do you do?",
+      "options": [
+        "Ask lots of questions — it's fascinating local belief",
+        "Listen without joking, and don't push it or record it",
+        "Tell him you don't believe in it and try to change his mind",
+        "Ask him to introduce you to someone who practises it"
+      ],
+      "answer": 1,
+      "explain": "Sorcery accusations lead to documented torture and killings, mostly of women. It isn't folklore and it isn't a story to collect.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "It's Sunday morning in a coastal village. What can you realistically plan?",
+      "options": [
+        "A boat trip out to the reef with the local fishermen",
+        "A market run, since Sunday is the big trading day",
+        "Church, then not much until the afternoon",
+        "A long hike, since the village will be resting anyway"
+      ],
+      "answer": 2,
+      "explain": "Around 95% of Papua New Guineans are Christian, and Sunday means services, no trading and often no noise. An invitation to a service is a compliment.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Gude",
+      "roman": "Gude",
+      "english": "Hello",
+      "context": "All-purpose Tok Pisin hello; 'apinun' after midday"
+    },
+    {
+      "native": "Tenkyu tru",
+      "roman": "Tenkyu tru",
+      "english": "Thank you very much",
+      "context": "Tru means true; it turns any thanks into a warm one"
+    },
+    {
+      "native": "Plis",
+      "roman": "Plis",
+      "english": "Please",
+      "context": "Use 'skius' when you need excuse me or to squeeze past"
+    },
+    {
+      "native": "Sori",
+      "roman": "Sori",
+      "english": "Sorry",
+      "context": "Also said as sympathy when someone has bad news"
+    },
+    {
+      "native": "Lukim yu",
+      "roman": "Lukim yu",
+      "english": "See you / goodbye",
+      "context": "The everyday farewell; 'lukim yu bihain' is see you later"
+    },
+    {
+      "native": "Yu orait?",
+      "roman": "Yu orait?",
+      "english": "Are you all right? / How are you?",
+      "context": "The standard opener; reply 'mi orait' and ask it back"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Greet the village leader before you photograph anything at all",
+    "Ask before every photo — and expect a small fee at a sing-sing",
+    "Give through the village leadership, never to individuals",
+    "Don't walk after dark in Port Moresby, Lae or Mount Hagen",
+    "Women: wear a laplap or skirt below the knee, not shorts",
+    "Book the first flight of the day and keep a spare day spare"
+  ],
+  "taboos": [
+    {
+      "title": "Joking about sanguma or sorcery",
+      "why": "Accusations lead to documented torture and killings, overwhelmingly of women. Treating it as colourful folklore is both wrong and unsafe for the people around you."
+    },
+    {
+      "title": "Photographing people without asking or paying",
+      "why": "At sing-sings, regalia and dances are family property with real value attached. Expect to pay a small fee, and expect to be refused sometimes."
+    },
+    {
+      "title": "Handing money or gifts to individuals",
+      "why": "The wantok system means anything you give creates obligations and arguments about who received what. Give through the leadership instead."
+    },
+    {
+      "title": "Entering a haus tambaran uninvited",
+      "why": "Many spirit houses are restricted to initiated men and closed to women or outsiders entirely. Walking in is a serious breach, not a misunderstanding."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Quick raise of both eyebrows",
+      "meaning": "Yes, or 'I agree' — frequently the whole answer, so watch for it",
+      "warning": false
+    },
+    {
+      "gesture": "Jabbing an index finger at a person",
+      "meaning": "Confrontational; Papua New Guineans point with the chin, the lips or a whole open hand",
+      "warning": true
+    },
+    {
+      "gesture": "Men holding hands or linking arms while walking",
+      "meaning": "Ordinary friendship with no romantic reading at all — don't pull away if someone takes your hand",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Papua New Guinea has more languages than any country on earth — over 800, roughly one in eight of all the languages still spoken.",
+    "The Highlands' first sustained contact with outsiders came in the 1930s, when prospectors walked into valleys holding around a million people nobody outside knew were there.",
+    "The currency is named after shell money: a kina was a crescent of pearl shell and a toea an armshell used in coastal trade.",
+    "No road connects Port Moresby to any other major city — the capital is reached only by air or by sea."
+  ],
+  "tipping": {
+    "summary": "Not a PNG custom — it's for guides, porters and dive crews, and nowhere else",
+    "restaurant": "Not expected; hotels may add a service charge",
+    "taxi": "No tip; agree the fare before you get in",
+    "hotel": "Not expected; a few kina for a porter is plenty",
+    "cafeBar": "Nothing expected — there are no tip jars here"
+  },
+  "bestPhrase": "Tenkyu tru (thank you very much — Tok Pisin opens doors that English never will)"
+}

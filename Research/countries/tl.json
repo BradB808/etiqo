@@ -1,0 +1,464 @@
+{
+  "id": "tl",
+  "tagline": "Ask first, everywhere: much of this island is sacred",
+  "overview": "Timor-Leste is Asia's youngest country, overwhelmingly Catholic, deeply attached to its ancestors, and still living close to a brutal occupation that ended in 1999. Two systems run side by side: the state, with its Portuguese paperwork and US dollars, and adat, the customary order of sacred houses, woven tais cloth and elders whose word settles things. Visitors are met with real warmth, and the fastest way to earn it is to ask permission before you enter, photograph or touch anything.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 2,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "Bondia",
+    "roman": "Bondia",
+    "english": "Good morning / hello",
+    "note": "A soft handshake with your right hand, then that hand touched briefly to your own chest; switch to botarde after midday and bonoite after dark."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Tetum borrows its greetings wholesale from Portuguese, so they are easy to learn and enormously appreciated. The follow-up question, diak ka lae, is the one that turns a greeting into a conversation.",
+      "rules": [
+        {
+          "title": "Bondia, botarde, bonoite",
+          "body": "Greet by time of day: bondia until midday, botarde through the afternoon, bonoite after dark. Then add diak ka lae, are you well, and answer diak, good, when it comes back at you. The handshake is soft and often followed by touching your own hand to your chest, and you greet each person present rather than the room in general.",
+          "severity": "important",
+          "do": "Match the greeting to the time of day and add diak ka lae",
+          "dont": "Use bondia at four in the afternoon or greet a group with one hello"
+        },
+        {
+          "title": "Obrigadu or obrigada is about you",
+          "body": "Tetum keeps the Portuguese rule: a man says obrigadu, a woman says obrigada, and it follows the speaker's own gender rather than the person being thanked. Getting it wrong is charming rather than offensive, but getting it right is the fastest way to show you have actually learned something. Barak, meaning very much, can be added on the end.",
+          "severity": "good-to-know",
+          "do": "Use obrigadu if you're a man and obrigada if you're a woman, always",
+          "dont": "Switch the ending to match the person you're thanking"
+        },
+        {
+          "title": "In a village, find the chefe de suco",
+          "body": "Rural Timor-Leste is organised around the suco, the village, and its chefe, who is the person you introduce yourself to before you wander, swim, photograph or camp. Local elders, katuas and ferik, carry real authority alongside him. Arriving with a local introduction changes everything; arriving and helping yourself to a beach or a path does not go down well.",
+          "severity": "important",
+          "do": "Ask for the chefe de suco on arrival and explain what you'd like to do",
+          "dont": "Set up a tent, drone or swim spot in a village without asking anyone"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Food is rice or maize based, generous, and eaten together, with fish along the coast and pork or goat at celebrations. Grace before the meal is close to universal.",
+      "rules": [
+        {
+          "title": "Wait for grace, and for the eldest",
+          "body": "In a country that is roughly ninety-seven percent Catholic, most households say a short grace before eating, so hold off until it's finished even if you're not religious. The eldest person starts, and the guest is given the best portion whether or not they want it. Finishing what you're served is the compliment that counts.",
+          "severity": "important",
+          "do": "Wait through grace and let the eldest person begin before you eat",
+          "dont": "Start on your plate the moment it lands in front of you"
+        },
+        {
+          "title": "Spoon in the right hand, fork pushes",
+          "body": "The everyday setup is a spoon and fork: the spoon in your right hand goes to your mouth, the fork in your left loads it, and knives rarely appear. In villages people often eat with the right hand instead, taking rice with the fingers. Either way the left hand stays out of shared dishes and off anything you're passing to someone.",
+          "severity": "important",
+          "do": "Eat from the spoon and use the fork as a loader",
+          "dont": "Reach into a shared bowl or pass a plate with your left hand"
+        },
+        {
+          "title": "Betel and palm wine are offers, not tests",
+          "body": "Bua malus, areca nut wrapped in betel leaf with lime, is offered as a welcome and chewed by older people especially, which explains the red stains on pavements. At celebrations, tua sabu, distilled palm spirit, is poured generously and a first splash often goes on the ground for the ancestors. Declining either with a smile and a thank you is completely accepted.",
+          "severity": "good-to-know",
+          "do": "Accept the offer of betel or palm wine graciously, or decline with a smile",
+          "dont": "Recoil at betel chewing or match a Timorese host shot for shot on tua sabu"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Timorese households will feed a visitor from very little and be offended by any suggestion that this is a burden. Formal welcomes involve cloth, and the cloth is not a souvenir.",
+      "rules": [
+        {
+          "title": "The tais goes over your shoulders and stays",
+          "body": "Tais, the handwoven cloth, is the country's most important object: patterns identify a region and a family, and draping one over a guest's shoulders is a formal act of welcome. Accept it with both hands, keep it on for the occasion, and treat it afterwards as an heirloom rather than a scarf. Giving tais back and forth is how Timorese families mark marriages and deaths.",
+          "severity": "important",
+          "do": "Take a tais with both hands and wear it for the rest of the ceremony",
+          "dont": "Fold a presented tais away immediately or use it as a beach towel"
+        },
+        {
+          "title": "Bring something the household can share",
+          "body": "Coffee, sugar, rice, biscuits, a crate of soft drinks or a bag of fruit are all right, and something small for the children always works. Imported treats from your own country go down well as a token. Hand things over with your right hand or with both, and don't expect it to be unwrapped in front of you.",
+          "severity": "good-to-know",
+          "do": "Turn up with coffee, sugar or fruit and something for the children",
+          "dont": "Hand money to a host to cover a meal you've been invited to"
+        },
+        {
+          "title": "Shoes off, and take the seat you're given",
+          "body": "Shoes come off at the door of most homes and always in a sacred house. You'll be given the best chair and served first, and the family may eat afterwards rather than with you. Refusing outright embarrasses people who have gone without to host you, so accept at least a drink and a small plate, then praise the cook specifically.",
+          "severity": "important",
+          "do": "Leave your shoes at the door and accept at least a drink and a taste",
+          "dont": "Turn down everything offered because you feel you're imposing"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Conversation is quiet, unhurried and conflict-averse, and it happens in whichever of four languages both people share. Raising your voice ends a negotiation rather than winning it.",
+      "rules": [
+        {
+          "title": "Four languages, and Tetum is the glue",
+          "body": "Tetum is the everyday language everyone shares. Portuguese is co-official but is mostly used by officials, lawyers and the older generation who studied under it. Bahasa Indonesia is understood by most people aged roughly 30 to 55, and English is growing among the young and in Dili. Open in Tetum, then find out what else works rather than assuming.",
+          "severity": "important",
+          "do": "Learn ten words of Tetum and use them before switching languages",
+          "dont": "Assume Portuguese is widely spoken, or open in Indonesian by default"
+        },
+        {
+          "title": "The occupation is recent and personal",
+          "body": "The Indonesian occupation ran from 1975 to 1999 and killed an estimated 100,000 people or more, and almost everyone over about 35 lost family. Many Timorese will tell you their story readily if you're respectful, but the choice has to be theirs. Never describe the occupation as a period of development, and never suggest independence wasn't worth it.",
+          "severity": "essential",
+          "do": "Listen if someone shares their story, and visit the Chega! and resistance museums",
+          "dont": "Praise the Indonesian period or argue that independence was a mistake"
+        },
+        {
+          "title": "Calm carries; shouting doesn't",
+          "body": "Voices stay low, criticism is delivered privately if at all, and 'maybe' or a long pause is usually a no. Losing your temper makes you the problem in the room, regardless of who was right. If something goes wrong, smile, restate it simply, and come back later. Malae, the word you'll hear for foreigner, carries no insult at all.",
+          "severity": "important",
+          "do": "Lower your voice and restate the problem calmly when things go wrong",
+          "dont": "Take offence at being called malae, or raise your voice to get action"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Dili is relaxed, the districts are not, and church is the one place where everyone dresses up. Modest and neat covers you everywhere.",
+      "rules": [
+        {
+          "title": "Sunday best is a real thing",
+          "body": "Mass fills churches across the country and people wear their best clothes to it: shoulders covered, knees covered, proper shoes rather than flip-flops. Visitors are genuinely welcome if they dress accordingly, arrive before it starts and don't wander around during the service. The same standard applies to feast days, which shut whole towns down.",
+          "severity": "important",
+          "do": "Dress up properly for Mass and stay put once the service starts",
+          "dont": "Wander around a church photographing people during the service"
+        },
+        {
+          "title": "Dili is casual; the districts aren't",
+          "body": "Shorts and t-shirts are fine in Dili cafes and along the seafront, but for village visits, ceremonies and anywhere in the mountains, wear long trousers or a long skirt with shoulders covered. Swimwear stays on the beach, and topless sunbathing is not done anywhere. Women visiting a village often wrap a tais or sarong over trousers.",
+          "severity": "important",
+          "do": "Change into long trousers and a covered top before a village visit",
+          "dont": "Walk through a district town in swimwear or a vest and short shorts"
+        },
+        {
+          "title": "Neat beats casual at any office",
+          "body": "Government ministries, banks and NGO meetings expect a collared shirt and closed shoes despite the heat and humidity, and flip-flops and singlets will get you politely turned away at the door. Timorese take grooming seriously, and a pressed shirt buys you a surprising amount of goodwill from officials.",
+          "severity": "good-to-know",
+          "do": "Keep one collared shirt and closed shoes for ministries and banks",
+          "dont": "Turn up at a government office in flip-flops and beach clothes"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "This is a very small country where personal networks decide almost everything, and where the schedule and the road conditions are in constant negotiation.",
+      "rules": [
+        {
+          "title": "Timor time is real, but you be punctual",
+          "body": "Ceremonies and social events routinely start an hour or two after the stated time, and nobody apologises for it. Government and NGO meetings do begin roughly on time, and as the visitor you should always be early. Build enormous slack into the rest of your plan: mountain roads and wet season landslides destroy timetables regularly between December and April.",
+          "severity": "important",
+          "do": "Arrive on time for meetings and leave hours of slack for road travel",
+          "dont": "Stack three district meetings into one day and expect all three to happen"
+        },
+        {
+          "title": "Who introduces you matters most",
+          "body": "Timor-Leste has well under two million people and the political and professional class knows one another, often from the resistance years. A personal introduction opens doors that a credential never will. Expect coffee, long preambles about family and where you're from, and a second and third meeting before anything is decided.",
+          "severity": "important",
+          "do": "Get introduced by someone local before you approach anyone formally",
+          "dont": "Cold-email a ministry and expect the meeting to go anywhere"
+        },
+        {
+          "title": "US dollars, Portuguese paperwork",
+          "body": "The country uses the US dollar with its own centavo coins, and cards are barely accepted outside Dili hotels, so budget in cash. Official documents, contracts and legislation are frequently in Portuguese even when the meeting is conducted in Tetum, so get anything important translated. Decisions travel to the top of the hierarchy and juniors will not commit.",
+          "severity": "good-to-know",
+          "do": "Carry cash, and have Portuguese documents translated before you sign",
+          "dont": "Assume a Tetum conversation means the contract will be in Tetum"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Getting around is slower and rougher than the map suggests, the money is American, and the wildlife includes something that genuinely kills people every year.",
+      "rules": [
+        {
+          "title": "Dollars, centavos and small notes",
+          "body": "Timor-Leste uses US banknotes alongside its own centavo coins, which are worth the same as US cents but can't be used outside the country. Bring clean small notes: fifties and hundreds are hard to break and often refused. ATMs are concentrated in Dili and regularly run out of cash, so draw what you need before heading into the districts.",
+          "severity": "important",
+          "do": "Carry a thick stack of one, five and ten dollar notes into the districts",
+          "dont": "Head out of Dili assuming you'll find a working ATM or accept a card"
+        },
+        {
+          "title": "Short distances, long journeys",
+          "body": "Mountain roads mean 100 kilometres can take five hours, and wet season landslides close routes for days. In Dili, microlets, the painted minibuses, run fixed numbered routes for small change and you tap the roof to get off; in the districts you ride shared angguna trucks. Night driving is genuinely dangerous because of livestock, potholes and unlit vehicles.",
+          "severity": "important",
+          "do": "Double every journey estimate and finish long drives before dark",
+          "dont": "Drive district roads at night or trust a map's estimated time"
+        },
+        {
+          "title": "Crocodiles are not a joke",
+          "body": "Saltwater crocodiles live along the coasts, river mouths and rice paddies, particularly on the south and east coasts, and fatal attacks happen every year. Always ask local people before entering any water, including rivers and estuaries that look harmless, and take the answer seriously. Many Timorese also regard the crocodile as an ancestor, so the subject is not treated lightly.",
+          "severity": "essential",
+          "do": "Ask locals before swimming anywhere and believe them if they say no",
+          "dont": "Swim in a river mouth or lagoon because it looks calm and empty"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Catholicism and ancestor belief run in parallel here rather than in competition, and most families practise both without seeing a contradiction. The sacred, lulik, is a physical thing you can walk into by accident.",
+      "rules": [
+        {
+          "title": "Lulik: the sacred you can trespass on",
+          "body": "Uma lulik, the thatched ancestral houses on stilts, hold a clan's sacred objects and are not tourist attractions. Never enter, touch, lean on or photograph one without explicit permission from the family, and never climb it for a better shot. Some are closed to outsiders entirely and some to women. The same applies to sacred stones, springs and trees, which often look like nothing at all.",
+          "severity": "essential",
+          "do": "Ask permission before approaching or photographing any sacred house",
+          "dont": "Enter, touch or photograph an uma lulik because nobody is watching"
+        },
+        {
+          "title": "Tara bandu markers mean stop",
+          "body": "Tara bandu is a customary prohibition ceremony that bans fishing, cutting, grazing or entry in a defined area for a period, marked by a hanging bundle, a carved post or a woven sign. It is real, functioning law enforced by the community, and it is often what protects a reef or a forest. If you see one, don't take anything from the area and ask what it covers.",
+          "severity": "essential",
+          "do": "Treat a hanging tara bandu marker as a closed sign and ask what it covers",
+          "dont": "Fish, collect shells or cut wood in an area under tara bandu"
+        },
+        {
+          "title": "Catholic to the core, with a caveat",
+          "body": "Around ninety-seven percent of the country is Catholic and the Church holds enormous moral authority, partly because it sheltered people during the occupation. Feast days empty towns, priests are greeted with real deference, and you'll see people take a priest's hand and touch it to their forehead. Same-sex relations are legal here, unusually for the region, and Dili has held pride marches since 2017, but society remains conservative and public affection of any kind is rare.",
+          "severity": "important",
+          "do": "Dress up for feast days and treat clergy with obvious respect",
+          "dont": "Assume legal equality means public affection will go unnoticed"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You're a woman and a Timorese man has just given you directions. How do you thank him?",
+      "options": [
+        "Obrigadu, matching the gender of the person you're thanking",
+        "Obrigada, because the word follows your own gender",
+        "Obrigado, the standard Portuguese spelling",
+        "Either works; Tetum dropped the gendered ending"
+      ],
+      "answer": 1,
+      "explain": "Tetum keeps the Portuguese rule that the word agrees with the speaker. Men say obrigadu, women say obrigada, no matter who they are thanking.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "You arrive at a remote coastal village and want to camp on the beach for two nights. What's the first move?",
+      "options": [
+        "Pitch the tent well away from the houses so nobody is disturbed",
+        "Pay the first person you meet for permission",
+        "Ask for the chefe de suco, introduce yourself and explain your plan",
+        "Camp and apologise later if anyone objects"
+      ],
+      "answer": 2,
+      "explain": "The village chief is the person who grants access, and the beach may be under customary rules you can't see. An introduction turns a trespass into a welcome.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "Dinner is served in a family home in Baucau and your plate is filled first. What do you do?",
+      "options": [
+        "Start eating so the family knows you're not being precious",
+        "Offer your plate to the eldest person at the table",
+        "Split your portion so everyone gets some",
+        "Wait through the grace, then wait for the eldest to begin"
+      ],
+      "answer": 3,
+      "explain": "Nearly every household says a short grace and the eldest person starts the meal. Guests are given the best portion and finishing it is the real compliment.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "At a village ceremony, an elder drapes a woven tais over your shoulders. What now?",
+      "options": [
+        "Accept with both hands and wear it for the rest of the ceremony",
+        "Thank him, fold it neatly and put it in your bag",
+        "Try to pay for it, since it clearly took weeks to weave",
+        "Drape it back over his shoulders to return the honour"
+      ],
+      "answer": 0,
+      "explain": "Draping a tais is a formal welcome and the cloth carries family and regional identity. Wear it for the occasion and treat it afterwards as an heirloom.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You meet a Timorese man in his forties in a Dili cafe. Which language do you try first?",
+      "options": [
+        "Portuguese, since it's an official language",
+        "Bahasa Indonesia, which his generation studied in",
+        "English, since Dili is used to foreigners",
+        "Tetum, then find out what else you both share"
+      ],
+      "answer": 3,
+      "explain": "Tetum is the language everyone actually shares. Portuguese is mostly used by officials and older elites, and Indonesian works with that generation but is a loaded default.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "It's Sunday morning and you'd like to attend Mass at Dili's cathedral. What do you wear?",
+      "options": [
+        "Beach clothes; it's hot and the church is open to all",
+        "Shorts and a t-shirt, with a scarf over your shoulders",
+        "Covered shoulders and knees, with proper shoes rather than flip-flops",
+        "It doesn't matter, as long as you sit at the back"
+      ],
+      "answer": 2,
+      "explain": "Timorese wear their best clothes to Mass and visitors are genuinely welcome if they match that standard. Flip-flops and beachwear read as disrespect.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You've scheduled meetings in three district towns 120 kilometres apart on the same day in February. What's the likely outcome?",
+      "options": [
+        "Fine; 120 kilometres is a comfortable morning's drive",
+        "Optimistic: mountain roads and wet season landslides make that a two-day plan",
+        "Fine, provided you start before dawn",
+        "It depends entirely on whether the meetings run to time"
+      ],
+      "answer": 1,
+      "explain": "Roads are mountainous and short distances take hours, and December to April landslides close routes for days. Build slack in and finish driving before dark.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "A river mouth near your guesthouse on the south coast looks calm and clear. What do you do?",
+      "options": [
+        "Swim; crocodiles only live in the mangroves further east",
+        "Swim near the shore where the water is shallow",
+        "Go in only at midday when crocodiles are least active",
+        "Ask local people first and don't go in if they say no"
+      ],
+      "answer": 3,
+      "explain": "Saltwater crocodiles use coasts, river mouths and paddies, and fatal attacks happen every year. Local knowledge is the only reliable guide and it's worth taking literally.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "Walking a coastal path you find a woven bundle hanging from a post near a reef. What is it?",
+      "options": [
+        "A tara bandu marker banning fishing or collecting in that area",
+        "A fishing float that has washed up and been hung out to dry",
+        "A marker showing where a boat can be safely launched",
+        "A shrine offering left by a family for a relative lost at sea"
+      ],
+      "answer": 0,
+      "explain": "Tara bandu is a customary prohibition ceremony that closes an area to fishing, cutting or entry. It's enforced by the community and often protects a reef or a forest.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "You spot a thatched house on stilts with carved posts, and nobody is around. What's the right call?",
+      "options": [
+        "Photograph it from where you are, since it's clearly abandoned",
+        "Step inside for a quick look and leave everything as you found it",
+        "Leave it alone: an uma lulik needs explicit family permission to approach",
+        "Take photos but don't touch anything inside"
+      ],
+      "answer": 2,
+      "explain": "Uma lulik are sacred ancestral houses holding a clan's most important objects. Some are closed to outsiders entirely, and entering or photographing one uninvited is a serious offence.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Bondia",
+      "roman": "Bondia",
+      "english": "Good morning / hello",
+      "context": "Botarde after midday, bonoite after dark"
+    },
+    {
+      "native": "Obrigadu / Obrigada",
+      "roman": "Obrigadu / Obrigada",
+      "english": "Thank you",
+      "context": "Men say obrigadu, women obrigada, following your own gender"
+    },
+    {
+      "native": "Favór ida",
+      "roman": "Favor ida",
+      "english": "Please",
+      "context": "Softens any request, from a menu to directions"
+    },
+    {
+      "native": "Deskulpa",
+      "roman": "Deskulpa",
+      "english": "Sorry / excuse me",
+      "context": "Apologising, and squeezing past someone in a market"
+    },
+    {
+      "native": "Adeus",
+      "roman": "Adeus",
+      "english": "Goodbye",
+      "context": "Ate logu, see you later, is the casual version"
+    },
+    {
+      "native": "Diak ka lae?",
+      "roman": "Diak ka lae?",
+      "english": "Are you well?",
+      "context": "The follow-up to any greeting; answer diak, meaning good"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Ask before entering or photographing any uma lulik or sacred site",
+    "Ask locals about crocodiles before going near any water, ever",
+    "Bring small US dollar notes; ATMs run dry outside Dili",
+    "Greet the chefe de suco before doing anything in a village",
+    "Men say obrigadu, women say obrigada, whoever you're thanking",
+    "Never call the Indonesian occupation a period of development"
+  ],
+  "taboos": [
+    {
+      "title": "Entering an uma lulik uninvited",
+      "why": "Sacred houses hold a clan's ancestral objects, some are barred to outsiders and some to women, and walking in or photographing one is treated as a serious violation."
+    },
+    {
+      "title": "Ignoring a tara bandu marker",
+      "why": "Customary prohibitions are enforced by the community, not the police, and breaking one means a fine settled with the village and a badly damaged welcome."
+    },
+    {
+      "title": "Praising the Indonesian occupation",
+      "why": "The occupation killed an estimated 100,000 people or more and nearly every family lost someone. Framing it as a period of development is deeply offensive."
+    },
+    {
+      "title": "Taking anything from a sacred site",
+      "why": "Stones, carvings, shells or plants removed from a place described as lulik are read as theft from the ancestors, and the community will treat it that way."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Right hand touched to your own chest",
+      "meaning": "Follows a handshake and signals sincerity. It's also the graceful way to greet someone when a handshake isn't practical.",
+      "warning": false
+    },
+    {
+      "gesture": "Beckoning palm up with one finger",
+      "meaning": "How you call an animal. Beckon with your palm facing down and your whole hand scooping towards you instead.",
+      "warning": true
+    },
+    {
+      "gesture": "Handing something over with the left hand",
+      "meaning": "The left hand is the toilet hand. Give and receive with your right, or with both hands for anything important like a gift or a document.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Timor means east in Malay, so the country's name translates roughly as East East, and Timor-Leste is the official form in every language.",
+    "Timor-Leste became ASEAN's eleventh member in October 2025, the bloc's first expansion since 1999.",
+    "When Pope Francis visited in September 2024, around 600,000 people attended his Mass in Dili, close to half the entire population.",
+    "The Hibrido de Timor, a coffee plant that appeared naturally on the island, was bred into varieties now grown worldwide for their resistance to coffee leaf rust."
+  ],
+  "tipping": {
+    "summary": "Not traditional, but always noticed; rounding up is plenty",
+    "restaurant": "Round up, or 10% at a smart Dili restaurant",
+    "taxi": "Agree the fare first and round up to the dollar",
+    "hotel": "A dollar a bag; more for a driver or dive guide",
+    "cafeBar": "Leave the coins; nothing is expected"
+  },
+  "bestPhrase": "Diak ka lae? (Are you well?), the Tetum greeting everyone uses, answered simply with diak"
+}

@@ -1,0 +1,464 @@
+{
+  "id": "sb",
+  "tagline": "Kastom owns the land, wantok owns everything else",
+  "overview": "Solomon Islands is nearly a thousand islands and more than seventy languages held together by two things: wantok, the web of kin obligation that decides who helps whom, and kastom, the customary law that governs land, reef and behaviour. Almost every beach, waterfall and dive site you want to see belongs to a family rather than the state, so the first move anywhere is to find the person in charge and ask. Sunday belongs to church, nothing you have planned will beat it, and the pace of everything else is set by boats and weather.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 2,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "Halo",
+    "roman": "Halo",
+    "english": "Hello",
+    "note": "A soft, unhurried handshake that may be held through the whole conversation, often answered with a quick eyebrow raise instead of a nod."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "English is official but Solomon Islands Pijin is the language that actually connects the country. Greetings are slow, and the order you greet people in matters more than the words.",
+      "rules": [
+        {
+          "title": "Learn five words of Pijin",
+          "body": "Pijin is what people speak across the seventy-plus language groups, and five words of it changes every interaction: 'halo', 'gud moning', 'tagio tumas' (thank you very much), 'sori' and 'lukim iu' (see you). Slow, plain English also works well, but leading with Pijin is the courtesy. Fast idiomatic English with slang in it does not travel far outside Honiara.",
+          "severity": "important",
+          "do": "Open with 'Halo' and close with 'Tagio tumas' and 'Lukim iu'",
+          "dont": "Don't assume fast, idiomatic English is understood outside Honiara"
+        },
+        {
+          "title": "Greet the oldest person first",
+          "body": "Arriving in a village means greeting the chief or the eldest person present before anybody else, and waiting to be introduced rather than working the room yourself. Handshakes are soft and can last the length of an entire conversation, so don't squeeze and don't pull your hand away. Children will hang back and stare; a smile and an eyebrow raise is the whole reply required.",
+          "severity": "important",
+          "do": "Find the chief or eldest person and greet them before anyone else",
+          "dont": "Don't deliver a firm, brisk handshake and let go straight away"
+        },
+        {
+          "title": "The eyebrow flash means yes",
+          "body": "A quick raise of both eyebrows is a complete 'yes' across Melanesia and you will get it in place of a nod all day long. People also point with pursed lips or a lift of the chin rather than a finger, so watch the face when you ask for directions. Repeating a question that has already been answered with a look makes you seem inattentive.",
+          "severity": "good-to-know",
+          "do": "Watch for the eyebrow flash and use it back — it counts as a yes",
+          "dont": "Don't keep repeating a question that's already been answered with a look"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Food is shared, cooked in a stone oven for anything that matters, and eaten with the right hand. Kaikai means food, and there will be more of it than you can reasonably manage.",
+      "rules": [
+        {
+          "title": "Right hand, and wait to be served",
+          "body": "Eating is usually done by hand from a shared platter or a banana leaf, and the right hand does the work — the left is reserved for washing. Guests are served first and given the best of what there is, so accept it, eat a decent amount, and never take the last of a dish before the family have eaten. A bowl of water comes round for rinsing before and after.",
+          "severity": "important",
+          "do": "Eat with your right hand and wait to be served before you start",
+          "dont": "Don't reach into a shared dish with your left hand"
+        },
+        {
+          "title": "A motu feast is a real occasion",
+          "body": "For weddings, funerals, church openings and any visit that matters, food is cooked in a motu — hot stones layered with taro, cassava, sweet potato, fish and pig, wrapped in leaves and buried for hours. Being invited to one is a genuine honour, so turn up, eat properly, and stay through the speeches and the sharing-out at the end. The expected contribution is bulk food: rice, tinned tuna, sugar, a carton of soft drinks.",
+          "severity": "good-to-know",
+          "do": "Take rice, tinned fish or sugar as your contribution to a village feast",
+          "dont": "Don't slip away before the speeches and the sharing-out are finished"
+        },
+        {
+          "title": "Betel nut is everywhere; spit carefully",
+          "body": "Buai — betel nut chewed with lime powder and a mustard stick — is chewed constantly, turns the mouth bright red and leaves the crimson stains you'll see on pavements everywhere. Being offered one is friendly, and declining with a smile is completely fine; if you do try it, go gently, because the head-rush is real. Never chew it inside a church, an office or a government building, and never spit indoors.",
+          "severity": "good-to-know",
+          "do": "Accept or decline buai with a smile, and spit only outside on the ground",
+          "dont": "Don't chew betel nut inside a church, an office or a government building"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Hospitality here carries obligations on both sides. You will be fed and housed generously, and what you owe back is respect for the household's rules and a contribution in kind.",
+      "rules": [
+        {
+          "title": "Ask permission before you go anywhere",
+          "body": "The overwhelming majority of land in Solomon Islands is customary land held by families and clans, and that includes beaches, reefs, waterfalls, caves and dive sites. Walking onto them uninvited is trespass in the owners' eyes, however empty the sand looks. Find the landowner or ask at the nearest village, expect a modest kastom fee, and pay it without haggling.",
+          "severity": "essential",
+          "do": "Ask at the nearest village and pay the kastom fee before using a beach or reef",
+          "dont": "Don't assume an empty beach or waterfall is public land — it isn't"
+        },
+        {
+          "title": "Bring something useful, not something fancy",
+          "body": "Staying in a village means arriving with a contribution: rice, sugar, tea, tinned tuna, soap, fuel for the boat, or exercise books and pens for the school. Cash handed quietly to the head of the household also works and is far less awkward than it feels. Sweets and toys handed straight to children undercut the parents, so give to the household and let them distribute.",
+          "severity": "important",
+          "do": "Hand rice, sugar, tea or boat fuel to the head of the household",
+          "dont": "Don't hand sweets or gifts directly to children in front of their parents"
+        },
+        {
+          "title": "Understand wantok before you promise anything",
+          "body": "Wantok — literally 'one talk', someone who shares your language — is the kinship network that decides who houses, feeds and funds whom, and an obligation to a wantok outranks almost everything, including a work schedule. If you become someone's friend you may be treated as a wantok, which is an honour that comes with expectations of help. Say only what you will genuinely do; a promise made casually is remembered for years.",
+          "severity": "important",
+          "do": "Promise only what you'll actually deliver, then follow through on it",
+          "dont": "Don't make a vague offer of help you have no intention of honouring"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Solomon Islanders are indirect, soft-spoken and deeply conflict-averse in public. Anger shown openly costs you far more than whatever you were angry about.",
+      "rules": [
+        {
+          "title": "Never raise your voice",
+          "body": "Public anger is shaming and shocking here, and shouting at a hotel clerk or a boat driver ends the conversation and your standing along with it. Disagreement is signalled with silence, a change of subject or a hedged 'maybe'. If something has genuinely gone wrong, say so calmly and privately, and leave the other person a way to fix it without losing face.",
+          "severity": "essential",
+          "do": "Keep your voice level and raise problems quietly, one to one",
+          "dont": "Don't shout or show visible anger in public, however justified you feel"
+        },
+        {
+          "title": "'Maybe' and a long pause both mean no",
+          "body": "People rarely refuse outright, because saying no to a guest is impolite, so you get 'maybe', 'we will see', or a silence that stretches. Silence is a normal part of conversation here — leave it alone rather than rushing to fill it. Ask open questions such as 'what would we need for that to happen?' instead of yes-or-no ones, and reconfirm every arrangement.",
+          "severity": "important",
+          "do": "Ask open questions and reconfirm arrangements the day before",
+          "dont": "Don't treat 'maybe' or a long silence as agreement"
+        },
+        {
+          "title": "Offence has a price, and it gets paid",
+          "body": "Kastom settles harm through compensation — if you damage something, insult someone or injure a person, a payment in cash, shell money or a pig is expected and properly closes the matter. Refusing to engage turns a small problem into a village-level one. If you are told you have caused offence, apologise immediately, ask what would put it right, and let your host or guide act as intermediary.",
+          "severity": "essential",
+          "do": "Apologise fast, ask what puts it right, and let your host mediate",
+          "dont": "Don't argue that a kastom compensation claim isn't legally binding"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "The rule that surprises visitors is that thighs, not shoulders, are the sensitive part. Cover yourself from waist to knee and you are fine almost anywhere in the country.",
+      "rules": [
+        {
+          "title": "Thighs are the taboo, not shoulders",
+          "body": "Women should keep their knees covered in villages and towns, and a lavalava or sarong wrapped over shorts is the everyday solution, available for a few dollars at any market. Bare shoulders and public breastfeeding raise no eyebrows at all, but short shorts and short skirts read as genuinely improper. Men wear shorts to the knee; anything shorter looks like underwear.",
+          "severity": "essential",
+          "do": "Buy a lavalava at the market and wrap it over shorts in villages",
+          "dont": "Don't walk through a village in short shorts or a short skirt"
+        },
+        {
+          "title": "Swim in a T-shirt and shorts",
+          "body": "Bikinis and swim briefs belong to resort pools and liveaboards, not village beaches, and even at the resorts local women swim fully dressed. A rash vest and knee-length board shorts keep you covered, sun-safe and out of trouble on the reef. Topless or nude swimming anywhere in the country is a serious offence to the community that owns that beach.",
+          "severity": "important",
+          "do": "Swim in a rash vest and knee-length shorts anywhere near a village",
+          "dont": "Don't sunbathe or swim in a bikini on a village beach"
+        },
+        {
+          "title": "Dress up for church, and you will go",
+          "body": "Sunday service is the social centre of the week and visitors are almost always invited. People wear their best — pressed shirts, good dresses, hats in some denominations — and turning up in beachwear is unthinkable. Take a small note for the collection, and expect to be introduced to the congregation at some point during the service.",
+          "severity": "important",
+          "do": "Wear a collared shirt or a dress to church and bring a note for the collection",
+          "dont": "Don't turn up to a Solomon Islands church service in shorts and flip-flops"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Business runs on relationships, chiefs and boats, none of which respect a calendar. Build slack into everything and build trust before anything.",
+      "rules": [
+        {
+          "title": "Time is elastic; the boat is not",
+          "body": "Meetings start when the people arrive, and 'Solomon time' is a phrase locals use about themselves without embarrassment, so don't stack four appointments into a day. What is not elastic is transport: inter-island ships and the small flights to Gizo, Munda and Auki go when the weather allows, and missing one can cost you three days. Reconfirm every flight and boat the day before.",
+          "severity": "important",
+          "do": "Plan two meetings a day and reconfirm every flight and boat the day before",
+          "dont": "Don't build an itinerary that collapses if one inter-island flight slips"
+        },
+        {
+          "title": "Land questions go through the chief",
+          "body": "Any project touching land, reef or timber needs the agreement of the customary landowners, and that is negotiated with chiefs and family heads rather than signed off in Honiara. Disputes over who actually owns a piece of ground are the country's most common source of conflict, so never take one person's word that they can grant access. Ask who else must agree, and get the agreement witnessed.",
+          "severity": "essential",
+          "do": "Ask who else must agree before you accept anyone's authority over land",
+          "dont": "Don't sign a land or reef access deal with a single self-appointed owner"
+        },
+        {
+          "title": "Introduce yourself on paper first",
+          "body": "Government and church figures are addressed by title — Permanent Secretary, Reverend, Chief — and public offices expect a formal letter of introduction rather than a cold email. Decisions are made collectively and slowly, so pushing for a same-week answer signals disrespect for everyone who still has to be consulted. Email is unreliable outside Honiara; phone, SMS and Facebook Messenger do most of the real work.",
+          "severity": "good-to-know",
+          "do": "Send a letter of introduction, then follow up by phone or Messenger",
+          "dont": "Don't push for a decision before the group has had time to consult"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Honiara is a small, hot, walkable capital with a superb market and a minibus system that works better than it looks. Outside it, everything moves by boat.",
+      "rules": [
+        {
+          "title": "Carry cash — the country runs on it",
+          "body": "ATMs exist in Honiara, Gizo, Auki and Munda and essentially nowhere else you can rely on, and cards are taken by a handful of hotels with a surcharge. Draw everything you need for the whole trip before you leave the capital, in small notes, because change is genuinely scarce in villages. Mobile phone top-up credit is a currency of its own and makes a very welcome small gift.",
+          "severity": "essential",
+          "do": "Draw all your cash in Honiara in small notes before heading to the provinces",
+          "dont": "Don't leave the capital expecting to find an ATM or a card machine"
+        },
+        {
+          "title": "Minibuses: flag it, pay flat, call your stop",
+          "body": "Honiara's minibuses run set routes along the main road, charge one flat fare regardless of distance, and are flagged down with a hand held out. You pay the conductor and call out or knock when you want off. They are cheap, crowded and fine by day; after dark take a marked taxi and agree the fare before you get in, and don't walk around Honiara alone at night.",
+          "severity": "important",
+          "do": "Flag a minibus with your hand, pay the flat fare, and call out for your stop",
+          "dont": "Don't walk back to your accommodation alone after dark in Honiara"
+        },
+        {
+          "title": "Ask before every photograph",
+          "body": "Ask before photographing anyone, and expect a straight no at some places — certain sites are tambu, sacred or forbidden, and photographing them is a serious breach rather than a technicality. Skull shrines, custom sites and burial grounds normally require the owner's permission and a fee. Photographing government buildings, police and the airport also invites trouble you don't need.",
+          "severity": "important",
+          "do": "Ask the owner before photographing people, shrines or custom sites",
+          "dont": "Don't photograph a skull shrine or tambu site without explicit permission"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Christianity is near-universal and observed seriously, running alongside kastom beliefs that are just as real to people. Both set hard limits on where you can go and when.",
+      "rules": [
+        {
+          "title": "Sunday belongs to church, full stop",
+          "body": "The overwhelming majority of Solomon Islanders are Christian and the sabbath is genuinely kept — shops shut, transport thins, and in many villages swimming, fishing, loud music and hard work are all off-limits for the day. Seventh-day Adventist communities, which are numerous, keep Saturday the same way and avoid pork and shellfish. Ask which day your village observes and plan around it rather than through it.",
+          "severity": "essential",
+          "do": "Ask which day your village observes and keep it quietly alongside them",
+          "dont": "Don't swim, fish or play music in a village on its day of worship"
+        },
+        {
+          "title": "Tambu places are genuinely off-limits",
+          "body": "Tambu means forbidden or sacred, and it attaches to specific stones, groves, caves, reefs, skull shrines and, in parts of Malaita, areas restricted by gender. The prohibition is not symbolic: entering one causes real distress and triggers a compensation claim against you and your host. If someone tells you not to go somewhere or not to touch something, stop asking why and simply don't.",
+          "severity": "essential",
+          "do": "Take a 'you can't go there' at face value and turn around",
+          "dont": "Don't step over people's legs or food, or enter a place you've been warned about"
+        },
+        {
+          "title": "Same-sex acts are illegal",
+          "body": "The Penal Code criminalises sex between people of the same sex with penalties of up to fourteen years, and while prosecutions are rare, the law stands and social attitudes are conservative and shaped by the churches. There is no visible LGBTQ+ scene anywhere in the country. Public affection between any couple, gay or straight, is unusual, so discretion is the practical position for every traveller.",
+          "severity": "essential",
+          "do": "Keep relationships private; public affection is rare for any couple here",
+          "dont": "Don't assume a resort's tolerance extends to villages or to officialdom"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You've found an empty white-sand beach on a Western Province island. What do you do first?",
+      "options": [
+        "Swim — it's clearly unowned and nobody's around",
+        "Ask at the nearest village who owns it and what the fee is",
+        "Check the government tourism map for designated public beaches",
+        "Leave a note on the beach with your contact details"
+      ],
+      "answer": 1,
+      "explain": "Almost all land, beach and reef in Solomon Islands is customary land owned by a family or clan. Using it without asking is trespass, and a small kastom fee settles it properly.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "It's Sunday morning in a Malaita village and it's thirty degrees. What's off the table?",
+      "options": [
+        "Sitting in the shade with a book",
+        "Going to the church service with your hosts",
+        "Swimming off the beach in front of the village",
+        "Eating lunch with the family"
+      ],
+      "answer": 2,
+      "explain": "Sunday is observed seriously in most villages, and swimming, fishing, loud music and hard work are all set aside for the day. Adventist villages keep Saturday the same way.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "Your boat driver says 'maybe we go tomorrow' about the crossing you booked. What's happening?",
+      "options": [
+        "It's confirmed; 'maybe' is just a verbal habit",
+        "He wants more money and is opening a negotiation",
+        "It's probably a no — ask what's needed and arrange a backup",
+        "He's waiting for you to insist before he commits"
+      ],
+      "answer": 2,
+      "explain": "Refusing a guest outright is impolite, so 'maybe' and 'we will see' usually mean no. Ask an open question about what would make it happen and keep a plan B.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You're walking through a village on a hot day. Which outfit works?",
+      "options": [
+        "Bikini top and shorts — it's the tropics",
+        "T-shirt and short running shorts",
+        "Anything, as long as your shoulders are covered",
+        "A vest top with a lavalava wrapped to the ankle"
+      ],
+      "answer": 3,
+      "explain": "Thighs are the sensitive part here, not shoulders. A lavalava over anything solves it instantly, and bare shoulders are entirely unremarkable.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You're invited to a motu feast in a village. What do you bring?",
+      "options": [
+        "A bottle of wine for the host",
+        "Nothing — being invited is the honour",
+        "Rice, tinned fish or sugar for the shared pot",
+        "Sweets to hand round to the children"
+      ],
+      "answer": 2,
+      "explain": "Contributions to a feast are bulk staples that feed everyone. Handing sweets straight to children bypasses the parents, which is its own small mistake.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You ask a shopkeeper if she has cold drinks and she raises both eyebrows. What did she say?",
+      "options": [
+        "Yes",
+        "No",
+        "She didn't understand the question",
+        "She's asking you to repeat it"
+      ],
+      "answer": 0,
+      "explain": "The eyebrow flash is a full yes across Melanesia and replaces the nod. Asking again after one makes you look like you weren't paying attention.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You're flying to Gizo for four days of diving. What must you sort out in Honiara first?",
+      "options": [
+        "A domestic travel permit from immigration",
+        "All the cash you'll need, in small notes",
+        "A hire car, since taxis don't operate there",
+        "Nothing — Gizo has full banking and card facilities"
+      ],
+      "answer": 1,
+      "explain": "ATMs and card machines are scarce outside the capital and change is hard to find in villages, so you draw everything before you leave Honiara.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "You accidentally break a carved post at a custom site. What's the right move?",
+      "options": [
+        "Offer to buy materials and repair it yourself",
+        "Apologise, ask what would put it right, and let your host mediate",
+        "Report it to the police in Honiara straight away",
+        "Say nothing — it was an accident and nobody saw"
+      ],
+      "answer": 1,
+      "explain": "Kastom settles harm through compensation, and engaging quickly closes the matter. Ignoring it turns a small accident into a dispute involving your host.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "A man offers to sign over reef access for your dive operation. What's the risk?",
+      "options": [
+        "Reef access is centrally controlled, so his signature is void",
+        "Foreigners cannot hold reef rights under any circumstances",
+        "Other families may also claim it; ask who else must agree",
+        "None, provided a lawyer witnesses the signature"
+      ],
+      "answer": 2,
+      "explain": "Contested customary ownership is the country's biggest source of conflict. One person's word is never enough — find out who else has a claim before you commit.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "Your host's children crowd round and you've got a bag of sweets. What do you do?",
+      "options": [
+        "Hand them out — it's a small kindness",
+        "Save them and give one to each child privately",
+        "Trade them for shells the children have collected",
+        "Give the bag to the head of the household to share out"
+      ],
+      "answer": 3,
+      "explain": "Giving directly to children undercuts the parents' authority. Handing goods to the household head and letting them distribute keeps everyone's standing intact.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Halo",
+      "roman": "Halo",
+      "english": "Hello",
+      "context": "Works all day, with anyone, in every province"
+    },
+    {
+      "native": "Tagio tumas",
+      "roman": "Tagio tumas",
+      "english": "Thank you very much",
+      "context": "The phrase that earns the biggest smiles in the country"
+    },
+    {
+      "native": "Plis",
+      "roman": "Plis",
+      "english": "Please",
+      "context": "Softens any request; pair it with an unhurried tone"
+    },
+    {
+      "native": "Sori tumas",
+      "roman": "Sori tumas",
+      "english": "I'm very sorry",
+      "context": "A real apology, or sympathy when you hear bad news"
+    },
+    {
+      "native": "Lukim iu",
+      "roman": "Lukim iu",
+      "english": "See you / goodbye",
+      "context": "The standard goodbye; 'Lukim iu tumoro' for tomorrow"
+    },
+    {
+      "native": "Hao mas?",
+      "roman": "Hao mas?",
+      "english": "How much?",
+      "context": "At Honiara market, before you agree to anything"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Ask the nearest village before using any beach, reef or waterfall",
+    "Draw all your cash in Honiara — the provinces have almost no ATMs",
+    "Cover waist to knee; shoulders are fine, thighs are not",
+    "Keep the village's day of worship, Sunday or Saturday",
+    "Never touch or move wartime metal you find on the ground",
+    "Pack a lavalava: it's a towel, a skirt, a sunshade and a door"
+  ],
+  "taboos": [
+    {
+      "title": "Picking up wartime metal",
+      "why": "Guadalcanal and the Western Province are still littered with live ordnance from 1942 and 1943, and unexploded bombs injure people most years. Report anything you find and never touch it."
+    },
+    {
+      "title": "Raising your voice in public",
+      "why": "Open anger is deeply shaming here and destroys your standing instantly. Whatever the dispute was about, you have now become the problem in everyone's eyes."
+    },
+    {
+      "title": "Casual talk about the Tensions",
+      "why": "The 1998 to 2003 conflict between Guale and Malaitan communities killed and displaced thousands, and the 2021 Honiara riots reopened it. Let Solomon Islanders raise it if they want to."
+    },
+    {
+      "title": "Entering a tambu site uninvited",
+      "why": "Sacred stones, groves and skull shrines are protected by kastom, and trespassing on one triggers a genuine compensation claim against you and against your host."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Raised eyebrows",
+      "meaning": "A complete 'yes'. Used instead of a nod and very easy for visitors to miss",
+      "warning": false
+    },
+    {
+      "gesture": "Pointing at a person with your index finger",
+      "meaning": "Rude and confrontational; locals point with pursed lips or a lift of the chin",
+      "warning": true
+    },
+    {
+      "gesture": "Beckoning with your palm up and a curled finger",
+      "meaning": "Reads as calling a dog; beckon with the whole hand, palm down, fingers scooping",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Blond hair is common among Solomon Islanders and has nothing to do with European ancestry — it comes from a gene variant found essentially nowhere else on earth.",
+    "Shell money made by hand in Malaita's Langalanga Lagoon is still what a bride price is properly paid in; banknotes alone won't do the job.",
+    "In 1943 a shipwrecked John F. Kennedy scratched a message onto a coconut husk, and two Solomon Islanders, Biuku Gasa and Eroni Kumana, paddled it through Japanese-held water to fetch help.",
+    "Fewer than a million people here speak more than seventy distinct languages, which is precisely why everyone also speaks Pijin."
+  ],
+  "tipping": {
+    "summary": "Tipping isn't part of the culture here — a genuine 'tagio tumas' does more than cash",
+    "restaurant": "Not expected; resorts may add a service charge",
+    "taxi": "Agree the fare first; no tip on top",
+    "hotel": "Nothing routine; some resorts have a shared staff box",
+    "cafeBar": "Not expected anywhere in the country"
+  },
+  "bestPhrase": "Tagio tumas (thank you very much)"
+}

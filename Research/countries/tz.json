@@ -1,0 +1,464 @@
+{
+  "id": "tz",
+  "tagline": "Greet first, always: everything else can wait",
+  "overview": "Tanzania runs on greetings. Nothing, from buying a bottle of water to negotiating a contract, begins before both people have asked after each other's health, work and family, and skipping that is the single fastest way to look rude here. Underneath sits a deep respect for age, a strict rule about which hand you use, and a coastal Muslim culture in Zanzibar that is noticeably more conservative than the mainland safari circuit visitors imagine.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 2,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "Habari?",
+    "roman": "Habari?",
+    "english": "How are you? (literally: news?)",
+    "note": "A soft, unhurried handshake with your right hand, often held for the whole exchange, with your left hand touching your own right forearm as a mark of respect."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Swahili greetings are layered, long and non-negotiable, and there is a specific one reserved for anyone older than you. Learn that one and doors open all over the country.",
+      "rules": [
+        {
+          "title": "Shikamoo for anyone older than you",
+          "body": "Shikamoo is the respectful greeting for an elder, a teacher, a boss, an in-law or anyone visibly senior, and the reply is Marahaba. It literally means something like 'I hold your feet', and Tanzanians will not expect a foreigner to know it, which is exactly why using it lands so well. Say it before anything else, and use it every time you meet, not just the first.",
+          "severity": "important",
+          "do": "Say Shikamoo to anyone older than you and listen for Marahaba back",
+          "dont": "Use the casual Mambo or Vipi with an elder or an official"
+        },
+        {
+          "title": "The greeting is a conversation",
+          "body": "Habari? (news?) opens it, and then come the variations: habari za asubuhi (news of the morning), habari za kazi (of the work), habari za nyumbani (of home). The answer is always nzuri, good, whatever the truth. Two or three rounds is normal, and you greet the shopkeeper properly before you ask for anything at all.",
+          "severity": "important",
+          "do": "Run two or three rounds of habari before you get to your question",
+          "dont": "Walk up to a stall and start with what you want to buy"
+        },
+        {
+          "title": "Soft handshakes that linger",
+          "body": "The grip is light and the handshake often continues for the whole greeting, sometimes turning into held hands as you walk and talk. Use your right hand, with your left touching your own right forearm or elbow to show respect to someone senior. If your hand is wet or dirty, offer your wrist or forearm instead, which is completely normal.",
+          "severity": "good-to-know",
+          "do": "Keep the grip soft and let the handshake last as long as they want",
+          "dont": "Deliver a brisk, firm, businesslike shake and pull straight back"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "The staple is ugali, a stiff maize porridge eaten with the right hand alongside stew, beans or grilled fish. Lunch is the serious meal of the day and hospitality is offered to anyone within sight of the plate.",
+      "rules": [
+        {
+          "title": "Right hand only, and wash it first",
+          "body": "A jug of water and a basin will be brought round before the meal, and you wash over the basin rather than in it. Then you eat with your right hand: pinch off a lump of ugali, roll it in your palm, press a dent into it and use that to scoop the stew. The left hand is the toilet hand and never touches shared food.",
+          "severity": "essential",
+          "do": "Wash from the jug, then eat and pass everything with your right hand",
+          "dont": "Reach into a shared dish with your left hand, even to steady it"
+        },
+        {
+          "title": "Wait for the elder to start",
+          "body": "The oldest person at the table eats first and everyone else follows, and in a home the best pieces are pressed on the guest. Anyone eating in your presence, including a stranger on a bus, will say karibu chakula, welcome to the food. You can decline with a smile and asante, nimeshiba (thank you, I'm full), but never ignore the offer.",
+          "severity": "important",
+          "do": "Let the eldest begin, and answer every karibu with a warm asante",
+          "dont": "Start eating first or wave away an offer of food without a word"
+        },
+        {
+          "title": "Lunch is the meal, and Ramadan changes the coast",
+          "body": "The main meal is early afternoon, with chai and mandazi or chapati mid-morning and a lighter dinner late. In Zanzibar and the coastal towns, Ramadan is observed seriously: most kitchens close in daylight, and eating, drinking or smoking in the street then causes real offence. Hotel restaurants stay open for guests but keep it indoors.",
+          "severity": "important",
+          "do": "Eat your big meal at lunchtime and keep daylight food indoors in Ramadan",
+          "dont": "Walk through Stone Town with a coffee and a snack during Ramadan"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Karibu, welcome, is said so often it can sound like a verbal tic, but it is meant. Tanzanian hospitality is generous, practical and quietly proud, and it does not want your pity.",
+      "rules": [
+        {
+          "title": "Bring something useful, not something fancy",
+          "body": "Sugar, tea, rice, bread, soda, cooking oil or a bag of fruit are all excellent gifts for a household, and sweets or school pens for the children go down well. Something small from your own country is appreciated as a token. Hand it over with your right hand, or with both hands, and don't expect it to be opened in front of you.",
+          "severity": "important",
+          "do": "Bring sugar, tea, fruit or soda, and something small for the children",
+          "dont": "Turn up with an expensive item that embarrasses your hosts"
+        },
+        {
+          "title": "Shoes off, and greet everyone individually",
+          "body": "Shoes come off at the door of coastal and Muslim homes and most homes generally; follow whatever the pile at the door tells you. Inside, work around the room greeting every single person, starting with the eldest and using Shikamoo. Sitting down before you've greeted the room is the classic visitor mistake.",
+          "severity": "important",
+          "do": "Leave your shoes at the door and greet each person before you sit",
+          "dont": "Say one hello to the room in general and take a seat"
+        },
+        {
+          "title": "A kanga carries a message",
+          "body": "Kangas, the printed cotton cloths women wear as wraps, always have a Swahili proverb printed along the hem, and choosing one is choosing what it says. They make a lovely gift, but ask what the proverb means first because some of them are pointed digs. Women visiting a village or a home often tie one over trousers as an instant layer of modesty.",
+          "severity": "good-to-know",
+          "do": "Buy a kanga and ask the seller to translate the proverb on the hem",
+          "dont": "Give a kanga as a gift without checking what it actually says"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Swahili conversation is warm, layered with proverbs and allergic to confrontation. Two words do an enormous amount of work: karibu and pole.",
+      "rules": [
+        {
+          "title": "Pole is the word you'll use most",
+          "body": "Pole means sorry in the sense of sympathy, not apology, and it covers everything from a stumble to a bereavement. Pole sana is the stronger version, and pole na kazi, sorry for the work, is said to anyone you find working, from a road crew to a receptionist. It costs nothing and it changes how people respond to you all day.",
+          "severity": "good-to-know",
+          "do": "Say pole na kazi to anyone you see working and watch their face change",
+          "dont": "Use pole as an apology for your own mistake; that's samahani"
+        },
+        {
+          "title": "Nobody will tell you no",
+          "body": "A flat refusal is rude, so you'll get 'maybe', 'we will try', 'later', or a yes that never materialises. Bad news is delivered slowly and indirectly. Confirm arrangements twice, read the enthusiasm rather than the word, and if something has gone wrong, stay quiet and calm: raising your voice in Tanzania loses you the room instantly and permanently.",
+          "severity": "important",
+          "do": "Confirm plans twice, and ask open questions rather than yes-or-no ones",
+          "dont": "Raise your voice to speed something up; it stops everything dead"
+        },
+        {
+          "title": "Politics is genuinely risky right now",
+          "body": "One party has governed since independence, and the October 2025 election was followed by mass protests, a lethal security crackdown and nationwide internet shutdowns. The Cybercrimes Act has been used against people posting criticism online. Don't debate the government, don't film protests or security forces, and don't post political commentary from a Tanzanian connection.",
+          "severity": "essential",
+          "do": "Keep political opinions offline and steer clear of any demonstration",
+          "dont": "Film a protest or police response, even from a distance or a window"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "The safari brochure look does not travel well into towns, and Zanzibar operates a dress code that is actually enforced. Tanzanians dress carefully and read scruffiness as a lack of self-respect.",
+      "rules": [
+        {
+          "title": "Zanzibar covers shoulders to knees",
+          "body": "Across Zanzibar, including Stone Town and the villages, visitors are expected to cover from shoulders to knees in public, and fines can be applied to tourists, guides and tour operators. Swimwear is for the beach and hotel grounds only, and men walking shirtless through a village or a shop causes real offence. On the beach itself, normal swimwear is fine.",
+          "severity": "essential",
+          "do": "Throw a kanga, sarong or shirt on before leaving the sand or your hotel",
+          "dont": "Walk into Stone Town in a bikini top, short shorts or no shirt at all"
+        },
+        {
+          "title": "The mainland is relaxed, not that relaxed",
+          "body": "In Dar es Salaam, Arusha and Dodoma, wear long trousers or a skirt to the knee for towns, offices, churches and government buildings; shorts belong in safari camps and on the beach. For a mosque, women cover hair, shoulders and knees, everyone removes shoes, and you should ask before entering because many are not open to non-Muslims.",
+          "severity": "important",
+          "do": "Pack long trousers or a knee-length skirt and a scarf for towns",
+          "dont": "Wear safari shorts and a vest into a city office or a church service"
+        },
+        {
+          "title": "Neat and pressed beats rugged",
+          "body": "Tanzanians iron everything, partly for appearance and partly because ironing kills putsi fly larvae in clothes dried outside, and turning up crumpled reads as careless. A clean collared shirt and closed shoes will get you better service everywhere from a bank to a bus office. Grooming is taken seriously across income levels.",
+          "severity": "good-to-know",
+          "do": "Keep one ironed, smart outfit and closed shoes for towns and offices",
+          "dont": "Wear the same dusty safari gear into a bank, office or church"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Business here is relationship-first, age-respecting and paced more slowly than most visitors expect. Turning up efficient and time-poor reads as untrustworthy rather than impressive.",
+      "rules": [
+        {
+          "title": "Ten minutes of greetings, then business",
+          "body": "Every meeting opens with health, family, your journey and your impressions of Tanzania, over tea or a soda, and cutting that short to save time damages you far more than it saves. Let the small talk run its course and let your counterpart move to the agenda. Expect several meetings before anything concrete is agreed.",
+          "severity": "important",
+          "do": "Budget ten minutes of genuine small talk at the start of every meeting",
+          "dont": "Open your laptop and jump to the agenda in the first two minutes"
+        },
+        {
+          "title": "Titles and age carry the weight",
+          "body": "Use Mzee for an older man, Mama or Bibi for an older woman, Mheshimiwa for an official or MP, and Bwana or Bibi with a surname otherwise; professional titles like Daktari and Mwalimu are used constantly. Decisions travel to the top, juniors will not contradict a superior in the room, and the oldest person present is greeted and addressed first.",
+          "severity": "important",
+          "do": "Address the most senior person first and use titles rather than first names",
+          "dont": "Assume the person who speaks best English is the decision-maker"
+        },
+        {
+          "title": "Swahili time starts at sunrise",
+          "body": "Swahili clock time counts from dawn, so saa moja, hour one, is seven in the morning, and saa tisa, hour nine, is three in the afternoon. Confuse the two systems and you'll be six hours out. Separately, social and business appointments slip by an hour without apology, while flights, safari departures and ferries do not, so build slack into everything else.",
+          "severity": "important",
+          "do": "Confirm whether a time is Swahili or international before you agree it",
+          "dont": "Assume saa tatu means three o'clock; in Swahili it's nine in the morning"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Everyday Tanzania is mobile money, packed daladalas and a great deal of patience. Two rules catch visitors out badly: what you can bring into the country and what you can point a camera at.",
+      "rules": [
+        {
+          "title": "Plastic bags are illegal, mobile money is king",
+          "body": "Plastic carrier bags have been banned since 2019, including ones in your luggage, and they are confiscated at the airport; resealable toiletry bags are tolerated if you take them out again. Everything else runs on mobile money, M-Pesa, Tigo Pesa and Airtel Money, and on cash. Carry small shilling notes because change is scarce and cards work only in hotels and smart restaurants.",
+          "severity": "important",
+          "do": "Empty plastic bags out of your luggage and carry small shilling notes",
+          "dont": "Pack plastic carrier bags or rely on your card outside a city hotel"
+        },
+        {
+          "title": "Photograph the wrong thing and you're detained",
+          "body": "Government buildings, State House, military and police, airports, ports and bridges are all off-limits, and people have had phones seized for far less. With people, always ask first, and expect Maasai in tourist areas to name a price, which is fair. Drones need a permit that is difficult and expensive to obtain and are otherwise confiscated.",
+          "severity": "essential",
+          "do": "Ask before photographing anyone and agree a fee if one is asked for",
+          "dont": "Photograph police, ports, airports or government buildings, ever"
+        },
+        {
+          "title": "Daladalas, bajajis and the kitu kidogo",
+          "body": "Daladala minibuses run fixed routes for small change and boda boda motorbike taxis are quick and genuinely dangerous, so use a bajaji or a ride app in cities. Traffic police stop cars frequently and may mention chai or kitu kidogo, a little something. Stay friendly, produce your documents, and ask for an official written ticket rather than paying cash on the roadside.",
+          "severity": "good-to-know",
+          "do": "Use a bajaji or ride app in town and keep small notes for daladalas",
+          "dont": "Hand cash to a traffic officer instead of asking for a written ticket"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Tanzania is roughly half Christian and a third Muslim on the mainland, with Zanzibar overwhelmingly Muslim, and both faiths are visible and public. National unity across more than a hundred ethnic groups is a genuine source of pride and is handled with care.",
+      "rules": [
+        {
+          "title": "Sunday and Friday both empty the streets",
+          "body": "Church on Sunday morning and Friday midday prayers both shut things down, and Christmas, Easter, Eid al-Fitr and Eid al-Hajj are all public holidays observed nationwide. Visitors are usually welcome at a service if dressed properly. For mosques, ask before entering, remove shoes and hats, and cover hair, arms and legs.",
+          "severity": "important",
+          "do": "Ask permission before entering a mosque and dress fully covered",
+          "dont": "Schedule anything for Sunday morning or Friday midday"
+        },
+        {
+          "title": "Same-sex relations are a criminal offence",
+          "body": "Tanzanian law criminalises same-sex sexual activity with sentences of thirty years to life, Zanzibar has its own additional laws, and police have used dating apps and informants to make arrests. There is no legal protection and no public scene. Keep private life entirely private, avoid dating apps in the country, and note that public affection between any couple is frowned on.",
+          "severity": "essential",
+          "do": "Keep relationships private and delete dating apps before you arrive",
+          "dont": "Show affection with a same-sex partner anywhere in public"
+        },
+        {
+          "title": "Nyerere and national unity are near-sacred",
+          "body": "Julius Nyerere, universally called Mwalimu, the teacher, is revered as the father of the nation, and the deliberate promotion of Swahili as a language belonging to everyone and no single group is a real achievement Tanzanians are proud of. Don't make jokes about ethnic difference, and don't tell a Zanzibari that Zanzibar is just another part of Tanzania.",
+          "severity": "important",
+          "do": "Ask people about Nyerere and Swahili; you'll get a proud answer",
+          "dont": "Joke about tribes, or dismiss Zanzibar's separate identity and government"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You're introduced to your guide's 70-year-old father in a village near Arusha. What do you say?",
+      "options": [
+        "Mambo, the friendly all-purpose hello",
+        "Shikamoo, and wait for Marahaba back",
+        "Hakuna matata, to show you know some Swahili",
+        "Karibu, to thank him for having you"
+      ],
+      "answer": 1,
+      "explain": "Shikamoo is the greeting reserved for elders and the reply is Marahaba. Mambo is casual youth slang and using it with an elder lands badly.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "A bowl of ugali and stew arrives and a jug of water is brought round first. What happens next?",
+      "options": [
+        "Rinse your hands over the basin, then eat with your right hand",
+        "Drink the water first, then use the cutlery provided",
+        "Wash both hands in the basin and dry them on the cloth",
+        "Wait for a spoon; ugali is too hot to handle"
+      ],
+      "answer": 0,
+      "explain": "The jug pours over the basin rather than into it, and ugali is pinched and rolled with the right hand to scoop the stew. The left hand stays out of shared food.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You're walking through Stone Town at midday during Ramadan and you're hungry. What do you do?",
+      "options": [
+        "Buy a snack from a street stall; they're still trading",
+        "Eat discreetly while walking so nobody notices",
+        "Eat in your hotel restaurant or wait until sunset",
+        "Ask a local whether it's acceptable and follow their answer"
+      ],
+      "answer": 2,
+      "explain": "Zanzibar observes Ramadan seriously and most kitchens close in daylight. Hotel restaurants serve guests indoors, which is where daytime eating belongs.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You're invited to a family home in Bagamoyo. What's the best thing to take?",
+      "options": [
+        "A bottle of imported wine",
+        "Cash in an envelope to cover the cost of the meal",
+        "Nothing; the invitation is the gift",
+        "Sugar, tea and a bag of fruit, plus sweets for the children"
+      ],
+      "answer": 3,
+      "explain": "Practical household staples are the standard gift and are genuinely welcome. Cash embarrasses hosts and alcohol is wrong in a Muslim household.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Your driver has been waiting three hours in the heat for a delayed flight. What do you say when you finally arrive?",
+      "options": [
+        "Samahani, apologising for the delay",
+        "Pole na kazi, sympathy for the work he's been doing",
+        "Hakuna matata, to keep things light",
+        "Asante sana and nothing else"
+      ],
+      "answer": 1,
+      "explain": "Pole is sympathy rather than apology, and pole na kazi is said to anyone you find working. It's the small phrase that changes how people treat you all day.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You're heading from your Zanzibar beach hotel into a village to buy fruit. What do you wear?",
+      "options": [
+        "Swimwear with a light sarong over the top",
+        "Shorts and a vest; it's the tropics",
+        "Trousers or a skirt to the knee with shoulders covered",
+        "Anything, as long as you're not in a mosque"
+      ],
+      "answer": 2,
+      "explain": "Zanzibar expects shoulders to knees covered in all public places, and fines can be issued to tourists and their guides. Swimwear stays on the beach and hotel grounds.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "A contact in Dar es Salaam suggests meeting at saa tatu. When should you turn up?",
+      "options": [
+        "Three in the afternoon",
+        "Three in the morning",
+        "Nine at night",
+        "Nine in the morning, if he means Swahili time"
+      ],
+      "answer": 3,
+      "explain": "Swahili clock time counts from sunrise, so saa tatu, hour three, is nine in the morning. Always check which system someone is using before you agree a time.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "You're packing for Tanzania. Which item will actually be confiscated at the airport?",
+      "options": [
+        "Plastic carrier bags in your luggage",
+        "A drone with a valid EU registration",
+        "More than 200 US dollars in cash",
+        "Prescription malaria tablets without a letter"
+      ],
+      "answer": 0,
+      "explain": "Plastic carrier bags have been banned since 2019 and are taken at the border. Drones also need a hard-to-get permit, but bags are the one that catches almost everyone.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "A Maasai man in traditional dress is standing by the roadside near Ngorongoro and you'd like a photo. What's the right approach?",
+      "options": [
+        "Take it from the vehicle; it's a public place",
+        "Ask first and agree a fee if he names one",
+        "Take it, then offer money afterwards if he objects",
+        "Buy something from his stall, which covers the photo"
+      ],
+      "answer": 1,
+      "explain": "Always ask before photographing anyone, and expect a fee in tourist areas, which is a fair transaction rather than a scam. Shooting first causes genuine confrontation.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "At dinner in Dar es Salaam, a Tanzanian friend brings up Julius Nyerere. What's the safe read?",
+      "options": [
+        "He's a divisive figure and best debated carefully",
+        "He's largely forgotten by younger Tanzanians",
+        "He's revered as Mwalimu, father of the nation, and it's a proud subject",
+        "He's mainly associated with the economic failures of Ujamaa"
+      ],
+      "answer": 2,
+      "explain": "Nyerere is genuinely revered, and his promotion of Swahili as a unifying language across a hundred-plus ethnic groups is a real source of national pride.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Habari?",
+      "roman": "Habari?",
+      "english": "Hello / how are you?",
+      "context": "The universal opener; answer nzuri, good, whatever the truth"
+    },
+    {
+      "native": "Shikamoo",
+      "roman": "Shikamoo",
+      "english": "Respectful greeting to an elder",
+      "context": "For anyone older or senior; the reply you want is Marahaba"
+    },
+    {
+      "native": "Asante sana",
+      "roman": "Asante sana",
+      "english": "Thank you very much",
+      "context": "Asante alone is fine; sana makes it warm"
+    },
+    {
+      "native": "Tafadhali",
+      "roman": "Tafadhali",
+      "english": "Please",
+      "context": "Softens a request; less used than in English, but appreciated"
+    },
+    {
+      "native": "Samahani",
+      "roman": "Samahani",
+      "english": "Excuse me / I'm sorry",
+      "context": "For your own mistakes and for getting past someone"
+    },
+    {
+      "native": "Kwaheri",
+      "roman": "Kwaheri",
+      "english": "Goodbye",
+      "context": "Kwaheri ya kuonana is the warmer see-you-again version"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Shikamoo to anyone older; the reply you want is Marahaba",
+    "Right hand only for eating, greeting and handing over money",
+    "Cover shoulders and knees anywhere in Zanzibar outside the beach",
+    "Leave plastic bags at home; they're illegal and taken at the airport",
+    "Budget cash for safari and Kilimanjaro tips: crews depend on them",
+    "Greet properly before you ask for anything, every single time"
+  ],
+  "taboos": [
+    {
+      "title": "Using your left hand",
+      "why": "The left hand is reserved for the toilet, so eating, greeting, giving or receiving with it is genuinely offensive rather than just untidy."
+    },
+    {
+      "title": "Photographing police or state buildings",
+      "why": "Government offices, State House, military, police, airports, ports and bridges are all off-limits, and a raised phone can mean a seized device or a police station."
+    },
+    {
+      "title": "Same-sex affection in public",
+      "why": "Tanzanian law carries sentences of thirty years to life for same-sex activity and police have used apps to make arrests. Discretion here is safety, not courtesy."
+    },
+    {
+      "title": "Getting out of the vehicle on safari",
+      "why": "Stepping out of a vehicle in a national park, or standing through the roof at the wrong moment, gets you fined by rangers and occasionally gets people killed."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Beckoning palm up with one finger",
+      "meaning": "How you call an animal. Beckon with your palm facing down and all four fingers scooping towards you instead.",
+      "warning": true
+    },
+    {
+      "gesture": "Giving or receiving with the left hand",
+      "meaning": "An insult, because the left is the toilet hand. Use your right, and touch your left hand to your own right forearm for extra respect.",
+      "warning": true
+    },
+    {
+      "gesture": "Two men or two women holding hands",
+      "meaning": "Ordinary friendship with no romantic reading at all. If a Tanzanian friend takes your hand while walking and talking, that is a compliment.",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Swahili clocks start counting at sunrise, so saa moja, hour one, is seven in the morning and a three o'clock meeting is saa tisa.",
+    "Tanzania has over 120 ethnic groups and no dominant one, and Swahili was deliberately promoted after independence precisely because it belonged to everybody and nobody.",
+    "The heavy brass spikes on Zanzibar's carved Stone Town doors were copied from Indian designs meant to stop war elephants, an animal Zanzibar has never had.",
+    "The Anglo-Zanzibar War of 1896 is the shortest war on record, over in around 38 minutes."
+  ],
+  "tipping": {
+    "summary": "Expected across tourism, rare outside it; carry small shilling notes",
+    "restaurant": "5–10% in cash if there's no service charge",
+    "taxi": "Agree the fare first, then round up",
+    "hotel": "A dollar or two a bag; more at safari lodges",
+    "cafeBar": "Round up or leave the coins in the dish"
+  },
+  "bestPhrase": "Shikamoo (I hold your feet), the greeting for anyone older than you, answered with Marahaba"
+}

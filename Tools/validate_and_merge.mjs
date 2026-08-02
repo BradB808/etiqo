@@ -1,4 +1,4 @@
-// Validates every researched country file against the Cultra content contract and merges
+// Validates every researched country file against the Etiqo content contract and merges
 // them (plus manifest metadata and flag-derived theme colors) into the app's bundled data.
 // Usage: node Tools/validate_and_merge.mjs [--report-only]
 import fs from 'fs';
@@ -203,7 +203,7 @@ const broken = results.filter(r => r.errors.length);
 const warned = results.filter(r => !r.errors.length && r.warnings.length);
 const missing = results.filter(r => r.errors.includes('FILE MISSING'));
 
-console.log(`\n=== CULTRA CONTENT VALIDATION ===`);
+console.log(`\n=== ETIQO CONTENT VALIDATION ===`);
 console.log(`present : ${results.length - missing.length}/${manifest.length}`);
 console.log(`clean   : ${results.length - broken.length - warned.length}`);
 console.log(`warnings: ${warned.length}`);

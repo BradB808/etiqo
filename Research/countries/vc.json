@@ -1,0 +1,464 @@
+{
+  "id": "vc",
+  "tagline": "Small islands, long memory, Nine Mornings at dawn",
+  "overview": "Saint Vincent and the Grenadines is really two countries stitched together: a green, volcanic, deeply churchgoing mainland where everyone knows everyone, and a chain of small islands and cays that runs on sailing, yachts and quiet money. Vincentians are proud of being the last stronghold of Caribbean resistance — the Garifuna chief Joseph Chatoyer is the national hero — and of La Soufrière, which erupted again in 2021 and reshaped the north of the island. It is a more conservative, more formal place than its party-island neighbours, and the manners run accordingly.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 2,
+    "directness": 3,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "Good mawnin'",
+    "roman": "Good mawnin'",
+    "english": "Good morning",
+    "note": "Said aloud to the whole van, shop or office before anything else; the standard answer to 'how you keeping?' is 'Not too bad, thank God'."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Vincentians are noticeably more formal than their neighbours, and the greeting is where that shows. Getting it wrong marks you before you've said anything else.",
+      "rules": [
+        {
+          "title": "Greet the whole van, then sit down",
+          "body": "Climbing into a minibus, walking into a shop, a bank or a government office in Kingstown, you say 'Good morning' or 'Good afternoon' to everybody present and wait for the answer before you ask for anything. After dark, 'Good night' is the hello, not the goodbye. Say something on the way out too — leaving in silence is as noticeable as arriving in it.",
+          "severity": "essential",
+          "do": "Greet everyone in the vehicle or room as you enter, and again as you go",
+          "dont": "Don't slide into a seat or up to a counter without a word to anyone"
+        },
+        {
+          "title": "Titles are used, and used seriously",
+          "body": "Mr, Mrs and Miss plus surname is the default with anyone older or in any official role, and church titles function as everyday address — Deacon, Sister, Brother, Pastor are what people are actually called. Older neighbours become Auntie and Uncle regardless of blood. First names are offered, never assumed, and this island holds the line on it harder than most of the region.",
+          "severity": "important",
+          "do": "Use Mr, Mrs, Miss or a church title until you're invited to drop it",
+          "dont": "Don't first-name an older Vincentian, and don't skip a church title"
+        },
+        {
+          "title": "Ask which island, and learn 'Hairouna'",
+          "body": "The country is thirty-two islands and cays, and someone from Bequia, Union Island or Canouan is not a mainlander and won't be spoken of as one. Locals shorten the name to SVG and call themselves Vincy. Hairouna, the Kalinago name for the mainland, meaning land of the blessed, appears on everything from the beer to the national song — knowing it earns you real credit.",
+          "severity": "important",
+          "do": "Ask which island someone is from, and say Hairouna at least once",
+          "dont": "Don't treat Bequia or Union Island as suburbs of the mainland"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "The staples are breadfruit and fish, the rum is startlingly strong, and there's a small piece of table etiquette here that visitors almost always miss.",
+      "rules": [
+        {
+          "title": "Roast breadfruit and fried jackfish",
+          "body": "The national dish is roast breadfruit with fried jackfish, and breadfruit is not incidental here — Captain Bligh finally landed his trees on Saint Vincent in 1793 and a descendant still grows in the Kingstown Botanic Gardens. Ask for it roasted over coals rather than fried. Sunday brings a big stew or a 'cook-up', and grace is said before anyone touches a plate.",
+          "severity": "good-to-know",
+          "do": "Order roast breadfruit and jackfish, and wait for grace before eating",
+          "dont": "Don't start on your plate before the household has been called"
+        },
+        {
+          "title": "Sunset rum is 84.5 percent",
+          "body": "Sunset Very Strong is bottled on the island at 84.5 percent alcohol, comes with a warning on the label and is so strong that aviation rules ban it from your luggage entirely. Locals offer it to visitors half as hospitality and half as a joke, so sip it, cut it, or decline with a laugh. Hairoun is the beer, named for the island, and rum shops are the village living rooms where you buy the round rather than just your own.",
+          "severity": "important",
+          "do": "Take Sunset in a small measure with plenty of mixer, or pass on it",
+          "dont": "Don't shot Sunset rum to prove a point — it's nearly twice normal strength"
+        },
+        {
+          "title": "If you're eating, you offer",
+          "body": "Eating in front of someone without saying 'you want some?' reads as mean-spirited, even when both of you know the answer is no. The offer is the point, and the polite refusal is 'no, thanks, I good'. The same logic runs the other way: someone who offers you food is not making conversation, and waving them off without acknowledging the gesture lands badly.",
+          "severity": "important",
+          "do": "Offer a share to anyone who joins you while you're eating",
+          "dont": "Don't eat in front of somebody without offering, however small the snack"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Hospitality here is practical and generous — things from the ground, plates that keep appearing, and a Christmas custom that starts before dawn.",
+      "rules": [
+        {
+          "title": "Bring something from the ground",
+          "body": "Mangoes, breadfruit, ground provisions, a bottle of rum or a cake are all correct; expensive shop-bought gifts embarrass a host and create an obligation they'll feel bound to repay. Produce is constantly moving between households here and the right response to a bag appearing in your hands is thanks, not an argument about it. Send something back the following week.",
+          "severity": "important",
+          "do": "Turn up with fruit, provisions, a cake or rum, and accept what's given",
+          "dont": "Don't refuse a bag of produce or insist on paying for it"
+        },
+        {
+          "title": "Take the plate, and praise the cook",
+          "body": "You'll be fed regardless of what you said about being hungry, and turning food down outright is heard as a verdict on the cook. Take a small portion, eat some of it, and name the dish you liked when you say thank you. If you genuinely can't manage it, ask to take it away — a plate wrapped in foil is a normal, welcome outcome rather than a snub.",
+          "severity": "important",
+          "do": "Accept a small plate and compliment the specific dish and the cook",
+          "dont": "Don't decline food outright, however carefully you word it"
+        },
+        {
+          "title": "Say yes to Nine Mornings",
+          "body": "For the nine mornings before Christmas, from 16 to 24 December, Vincentians are up at three or four in the morning — sea baths, street dances, bicycle rides, concerts in Kingstown — and then go to work. It exists nowhere else. An invitation to join a household for it is a genuine one, so set an alarm you'd normally consider unreasonable and go.",
+          "severity": "good-to-know",
+          "do": "Accept a Nine Mornings invitation and turn up at 4am with the family",
+          "dont": "Don't sleep through Nine Mornings if you're here in December"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Faith runs through ordinary speech, complaints are made quietly, and the local sense of time needs translating before you plan anything around it.",
+      "rules": [
+        {
+          "title": "'Thank God' is part of the sentence",
+          "body": "Ask a Vincentian how they're doing and the answer is likely to end with 'thank God' or 'by God's grace', and that's ordinary speech rather than a religious statement being made at you. Religion is a normal topic of conversation and nobody will find it odd if you ask about someone's church. Treating any of it as quaint, or arguing back, closes the conversation fast.",
+          "severity": "important",
+          "do": "Let the God-talk pass naturally and ask about someone's church if curious",
+          "dont": "Don't treat religious phrasing as a joke or an invitation to debate"
+        },
+        {
+          "title": "Complain quietly, laugh loudly",
+          "body": "Banter, teasing and a room full of overlapping talk are all normal, but a public confrontation is not — raising your voice at a member of staff will end the transaction rather than fix it. Take a complaint aside, to the person who can actually solve it, and stay pleasant. The long sucked-teeth 'steups' is how disapproval gets expressed, and it is not aimed at strangers lightly.",
+          "severity": "important",
+          "do": "Take a problem quietly to the person who can fix it, and stay warm",
+          "dont": "Don't raise your voice in public to get faster or better service"
+        },
+        {
+          "title": "'Just now' is not now",
+          "body": "'Just now', 'soon come' and 'presently' can mean five minutes, an hour or tomorrow, and none of them are lies — they're a way of saying it's in hand without committing. Directions work the same way, given by landmarks, churches and people's names rather than street signs. Confirm anything that actually matters with a specific time and a WhatsApp message.",
+          "severity": "good-to-know",
+          "do": "Pin down a real time in writing for anything that genuinely matters",
+          "dont": "Don't build your day around 'just now' meaning within the hour"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "This is the most conservative of the Windward Islands and it shows in what people wear, including on the yachting side of the country. One clothing rule is a criminal matter.",
+      "rules": [
+        {
+          "title": "Camouflage clothing is illegal",
+          "body": "Camo is restricted to the security services, and civilians wearing it can have it seized and face a fine — including camo caps, daypacks and children's clothing. This is enforced here rather than theoretical, and it catches out yacht crews and backpackers every season. Go through your bag before you fly, not at immigration.",
+          "severity": "essential",
+          "do": "Remove every camouflage item, bags and kids' clothes included, before flying",
+          "dont": "Don't wear army-pattern clothing anywhere in the country, boat included"
+        },
+        {
+          "title": "Cover up off the sand, Grenadines too",
+          "body": "Swimwear in Kingstown, a shop, a bank or a restaurant reads as disrespect, and nudity and topless sunbathing are not permitted anywhere in the country — the Grenadines and the anchorages included, however private a bay looks from the deck. Charter crews get spoken to about this regularly. Keep a cover-up in the dinghy bag and put it on before you step ashore.",
+          "severity": "essential",
+          "do": "Cover up before you come ashore anywhere, in the Grenadines as well",
+          "dont": "Don't sunbathe topless or nude, even off a yacht in a quiet bay"
+        },
+        {
+          "title": "Sunday best is not a metaphor",
+          "body": "Anglican, Methodist, Catholic, Adventist and Pentecostal congregations fill on Sunday and people dress properly for it — hats, suits, pressed dresses. Shoulders and knees covered, hats off indoors for men, and visitors who look the part are genuinely welcomed and often greeted from the front. Banks and government offices may also turn away anyone in a vest or beach sandals.",
+          "severity": "important",
+          "do": "Dress up for church, and keep one smart outfit for offices and banks",
+          "dont": "Don't walk into a church, bank or ministry in shorts and flip-flops"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "With a population around a hundred thousand, business here is entirely personal and the working week is shorter than you'd guess. Reputation travels faster than email.",
+      "rules": [
+        {
+          "title": "Be on time; expect to wait a while",
+          "body": "A late visitor is read as arrogant, so turn up punctually, but accept that things start fifteen to thirty minutes behind and nobody thinks that's rude. Government offices run roughly 8am to 4pm, banks close earlier, and Friday afternoons wind down by three. Leave real gaps between appointments rather than stacking them across Kingstown.",
+          "severity": "important",
+          "do": "Arrive on time, bring something to read, and keep the schedule loose",
+          "dont": "Don't book anything that must happen on a Friday afternoon"
+        },
+        {
+          "title": "Your reputation arrives before you do",
+          "body": "In a country this size, the person you were short with at the port authority is related to the person deciding your application. Get introduced by someone known rather than cold-calling, use titles until told otherwise, and never criticise a named local business or official in a public room. Word travels within hours and it does not travel back.",
+          "severity": "essential",
+          "do": "Get a mutual contact to introduce you, and keep every exchange gracious",
+          "dont": "Don't complain about a named official or company where anyone can hear"
+        },
+        {
+          "title": "Plan around Vincy Mas and Nine Mornings",
+          "body": "Carnival here runs late June into early July and the country effectively closes for the last few days of it, and December is broken up by Nine Mornings and Christmas. National Heroes Day on 14 March and Independence Day on 27 October are public holidays too. Follow-ups happen on WhatsApp, where a voice note is a perfectly normal professional reply.",
+          "severity": "good-to-know",
+          "do": "Swap WhatsApp numbers and avoid early July for anything official",
+          "dont": "Don't expect permits or signatures during Vincy Mas or Christmas week"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Transport is minibuses on the mainland and ferries between the islands, and both run on their own logic. Everything else runs on small courtesies between strangers.",
+      "rules": [
+        {
+          "title": "Vans leave when they're full, and they're loud",
+          "body": "Minibuses — everyone calls them vans — run from the Little Tokyo and Fish Market terminals in Kingstown out along the Windward and Leeward coasts, leaving when the seats fill rather than on a timetable, with the soca turned well up. A conductor takes your fare, usually as you get off; knock the roof or call 'bus stop' when you want out. Service thins badly after dark and barely exists on Sundays.",
+          "severity": "important",
+          "do": "Carry small EC notes, greet the van, and call 'bus stop' before your turning",
+          "dont": "Don't rely on a van home after dark or anywhere on a Sunday"
+        },
+        {
+          "title": "The ferry timetable is the timetable",
+          "body": "Getting to Bequia, Canouan, Mayreau or Union Island means the ferries out of Kingstown, and their schedule dictates your day rather than the other way round — the last boat back is genuinely the last boat back, and Sunday sailings are sparse. On the mainland, traffic keeps left, visitors need a temporary local driving permit, and the coast roads are steep, narrow and slow.",
+          "severity": "important",
+          "do": "Check the last ferry back before you commit to a day in the Grenadines",
+          "dont": "Don't assume you can hop between islands whenever it suits you"
+        },
+        {
+          "title": "Ask before you photograph",
+          "body": "Vendors in the Kingstown market, fishermen at the beach and anyone at work expect to be asked, and a small tip for a posed portrait is fair rather than a hustle. Ask before photographing children at all. Don't point a camera into the port, at police, or at the whaling boats and their catch at Bequia, where a lens is read as a lecture rather than a photograph.",
+          "severity": "important",
+          "do": "Ask first, agree a couple of EC dollars for a posed shot, and thank them",
+          "dont": "Don't photograph police, the port, or the whale catch at Bequia"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Three things sit close to the surface here: the Garifuna resistance, the volcano, and a set of laws worth understanding plainly before you arrive.",
+      "rules": [
+        {
+          "title": "Chatoyer and the Garifuna are living history",
+          "body": "Joseph Chatoyer, the Garifuna chief killed fighting the British in 1795, is the national hero, and 14 March is National Heroes Day. After the Second Carib War the British deported thousands of Garifuna to Roatán, and their descendants in Honduras, Belize and Guatemala come back on pilgrimage. Vincentians are proud of having resisted longest in the region — treat this as national history, not folklore.",
+          "severity": "important",
+          "do": "Learn who Chatoyer was and visit the Garifuna sites in the north",
+          "dont": "Don't describe the Garifuna story as a legend or a tourist attraction"
+        },
+        {
+          "title": "La Soufrière is not a joke",
+          "body": "The volcano erupted explosively in April 2021, blanketing the north in ash and forcing tens of thousands from their homes; the 1902 eruption killed around sixteen hundred people. Farms, houses and whole communities in the red zone were lost within living memory of everyone you'll meet. Ask about it if you're curious and listen carefully, but keep the disaster-tourism jokes to yourself.",
+          "severity": "important",
+          "do": "Ask respectfully about 2021 and listen to what people actually lost",
+          "dont": "Don't joke about eruptions or treat the ash zone as a photo backdrop"
+        },
+        {
+          "title": "Where the law actually stands",
+          "body": "Saint Vincent licensed a medical cannabis industry in 2018 and made room for traditional cultivators, but recreational possession remains a criminal offence and buying on the street is a real risk. Sexual activity between men remains criminalised under the Criminal Code, and a constitutional challenge to those sections was dismissed by the High Court in February 2024. The law is not generally enforced against visitors, but this is a socially conservative country and public affection between same-sex partners will draw attention.",
+          "severity": "essential",
+          "do": "Keep public affection low-key, whoever you're travelling with",
+          "dont": "Don't buy cannabis on the street on the strength of the medical industry"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You climb into a van heading up the Leeward coast from Kingstown. What do you do first?",
+      "options": [
+        "Hand your fare to the conductor straight away",
+        "Pick a seat quietly so you don't disturb anyone",
+        "Say 'Good afternoon' to the whole van, then sit",
+        "Ask the driver to confirm he passes your stop"
+      ],
+      "answer": 2,
+      "explain": "You greet the whole vehicle, not just the driver, and the fare usually goes to the conductor as you get off rather than as you board.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "Someone hands you a small glass of Sunset Very Strong. What's the smart response?",
+      "options": [
+        "Down it in one to show willing — that's the point of the offer",
+        "Take a small measure with plenty of mixer, or decline with a laugh",
+        "Ask for a double, since local rums are usually weak",
+        "Pour it into your beer to soften it before drinking"
+      ],
+      "answer": 1,
+      "explain": "Sunset is bottled at 84.5 percent, carries a warning label and is banned from aircraft luggage entirely. It's offered half as hospitality and half as a test.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "Which item will actually get you fined here?",
+      "options": [
+        "A drone flown over a beach without a permit",
+        "More than one bottle of duty-free spirits",
+        "A camouflage cap and matching daypack",
+        "A snorkel and spear-gun in checked luggage"
+      ],
+      "answer": 2,
+      "explain": "Camouflage clothing is reserved for the security services, and civilians — visitors included — can have it seized and be fined. Yacht crews get caught by this every season.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "It's 16 December and your host invites you out at 4am. What are you being invited to?",
+      "options": [
+        "A pre-dawn fishing trip, the tradition before Christmas",
+        "An early Christmas mass held on the beach at sunrise",
+        "The first of the Nine Mornings — dances, sea baths and concerts",
+        "The Kingstown market's Christmas produce opening"
+      ],
+      "answer": 2,
+      "explain": "Nine Mornings runs from 16 to 24 December with street dances, sea baths, bicycle rides and concerts before dawn. It exists nowhere else in the world.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You ask how someone's doing and they say 'not too bad, thank God'. What's the right read?",
+      "options": [
+        "Ordinary Vincentian speech — faith runs through everyday phrasing",
+        "A hint that something has gone wrong that they'd rather not discuss",
+        "A formal reply you should mirror exactly word for word",
+        "An opening to discuss your own religious views in return"
+      ],
+      "answer": 0,
+      "explain": "Religious phrasing is woven into ordinary conversation here. Let it pass naturally rather than treating it as a statement being made at you.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "A guesthouse says your room will be ready 'just now'. What should you plan for?",
+      "options": [
+        "It's ready this minute and you should go straight up",
+        "Anywhere from a few minutes to a couple of hours",
+        "It won't be ready today and you should look elsewhere",
+        "They need you to pay first before it's released"
+      ],
+      "answer": 1,
+      "explain": "'Just now' and 'soon come' mean it's in hand without committing to a time. For anything that matters, confirm a specific hour in writing.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You've anchored in a quiet Grenadines bay with nobody in sight. Can you sunbathe topless?",
+      "options": [
+        "Yes, once you're off the mainland the rules relax",
+        "Yes, provided you're on the boat rather than on the sand",
+        "Only on the private-island anchorages like Mustique",
+        "No — nudity and toplessness aren't permitted anywhere here"
+      ],
+      "answer": 3,
+      "explain": "The rule applies across the whole country, Grenadines and anchorages included, and charter crews get spoken to about it regularly.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You're arranging a week of official meetings. Which period do you avoid?",
+      "options": [
+        "Late June into early July, when Vincy Mas takes over",
+        "Mid-February, in the middle of the dry season",
+        "Early September, at the start of the school year",
+        "The last week of May, before the rains arrive"
+      ],
+      "answer": 0,
+      "explain": "Carnival, Vincy Mas, runs late June into early July and the country effectively stops for the closing days. December's Nine Mornings and Christmas do the same.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "You want to spend a day on Bequia and get back to the mainland the same night. What governs your plan?",
+      "options": [
+        "The van timetable out of the Little Tokyo terminal",
+        "The last ferry back to Kingstown, which is genuinely the last",
+        "The hire-car return time at Argyle airport",
+        "Whether the water taxis are running that afternoon"
+      ],
+      "answer": 1,
+      "explain": "Ferry schedules dictate the day in the Grenadines, Sunday sailings are sparse, and missing the final boat means finding a bed on the island.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "Who was Joseph Chatoyer, and why is 14 March a public holiday?",
+      "options": [
+        "The first prime minister after independence in 1979",
+        "The botanist who planted the Kingstown Botanic Gardens",
+        "The Garifuna chief killed resisting the British in 1795",
+        "The bishop who founded the island's first mission schools"
+      ],
+      "answer": 2,
+      "explain": "Chatoyer is the national hero, and National Heroes Day marks his death. Garifuna resistance and the deportations that followed are central to Vincentian identity.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Good mawnin'",
+      "roman": "Good mawnin'",
+      "english": "Good morning / hello",
+      "context": "Said to the whole room; after dark 'Good night' is still hello"
+    },
+    {
+      "native": "T'ank yuh",
+      "roman": "T'ank yuh",
+      "english": "Thank you",
+      "context": "Everyday thanks; add 'plenty' when someone's really helped"
+    },
+    {
+      "native": "Excuse me, please",
+      "roman": "Excuse me, please",
+      "english": "Excuse me / please",
+      "context": "Getting past someone in a packed van or the Kingstown market"
+    },
+    {
+      "native": "Beg pardon",
+      "roman": "Beg pardon",
+      "english": "Sorry / pardon me",
+      "context": "For a bump, a misheard sentence or a small mistake"
+    },
+    {
+      "native": "Walk good",
+      "roman": "Walk good",
+      "english": "Goodbye / take care",
+      "context": "The warm farewell as someone leaves; answer it back the same way"
+    },
+    {
+      "native": "Ah comin' jus' now",
+      "roman": "Ah comin' jus' now",
+      "english": "I'll be back shortly",
+      "context": "'Just now' can mean five minutes or two hours — plan accordingly"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Greet the whole van before you sit down — silence reads as rudeness",
+    "Leave camouflage clothing at home; it's illegal for civilians here",
+    "Cover up over swimwear off the sand, Grenadines anchorages included",
+    "Carry small EC notes — vans and rum shops don't take cards",
+    "Build the day around the last ferry back, not the other way round",
+    "Sundays are for church: shops shut and the island goes quiet"
+  ],
+  "taboos": [
+    {
+      "title": "Wearing camouflage clothing",
+      "why": "Camo is restricted to the security services and civilians can have it confiscated and be fined. Yacht crews and backpackers get caught by this constantly."
+    },
+    {
+      "title": "Lecturing Bequia about whaling",
+      "why": "Bequia holds a small aboriginal subsistence quota and hunts from open boats. Locals are weary of visitors arriving with a verdict already formed."
+    },
+    {
+      "title": "Joking about La Soufrière",
+      "why": "The 2021 eruption destroyed homes and farms across the north and displaced thousands. Everyone you meet knows someone who lost something."
+    },
+    {
+      "title": "Loud music on a Sunday morning",
+      "why": "Sunday belongs to church across the mainland and the Grenadines. Noise carrying into a service will bring a neighbour, then possibly a police officer."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "A raised open palm or a short horn toot when passing",
+      "meaning": "Standard courtesy between drivers and pedestrians on narrow roads",
+      "warning": false
+    },
+    {
+      "gesture": "Sucking the teeth, the drawn-out 'steups'",
+      "meaning": "Disapproval or disgust; aimed at a person it's a deliberate insult",
+      "warning": true
+    },
+    {
+      "gesture": "Pointing at someone with your index finger",
+      "meaning": "Rude and confrontational; use an open hand or gesture with your chin",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Captain Bligh finally landed his breadfruit here in 1793, and a descendant of the original tree still grows in Kingstown's Botanic Gardens, the oldest in the Western Hemisphere.",
+    "For the nine mornings before Christmas, Vincentians get up at three or four in the morning for street dances, sea baths and concerts — then go to work as normal.",
+    "Sunset Very Strong rum is bottled at 84.5 percent alcohol, which puts it above the limit airlines will carry in any luggage at all.",
+    "The first Pirates of the Caribbean film built its Port Royal set at Wallilabou Bay on the leeward coast, and the timbers are still standing there."
+  ],
+  "tipping": {
+    "summary": "A service charge is common on restaurant bills; 10% where it isn't, and cash for boat crews",
+    "restaurant": "10% if no service charge appears on the bill",
+    "taxi": "Round up, and agree the fare and currency before you go",
+    "hotel": "US$1-2 a bag; a few EC dollars a day for housekeeping",
+    "cafeBar": "Round up at a rum shop; a dollar a round at a beach bar"
+  },
+  "bestPhrase": "Good mawnin' (the greeting you owe every van, shop and office you enter)"
+}

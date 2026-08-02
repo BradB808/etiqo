@@ -1,16 +1,16 @@
-# Cultra Country Content Schema — CONTRACT (follow exactly)
+# Etiqo Country Content Schema — CONTRACT (follow exactly)
 
-You are writing content for **Cultra**, an iOS app that teaches travellers the cultural rules and
+You are writing content for **Etiqo**, an iOS app that teaches travellers the cultural rules and
 norms of a country. Content must be **practical, specific, and immediately actionable** — the kind of
 thing that stops a visitor from embarrassing themselves or causing offence.
 
 ## Where to write
 
-One file per country: `/Users/bradb/Coding/Cultra/Research/countries/<id>.json` where `<id>` is the
+One file per country: `/Users/bradb/Coding/Etiqo/Research/countries/<id>.json` where `<id>` is the
 lowercase ISO alpha-2 code (e.g. `jp.json`, `br.json`).
 
 Country metadata (official name, capital, languages, currency) is in
-`/Users/bradb/Coding/Cultra/Research/manifest.json` — read it, don't guess. Do NOT repeat those
+`/Users/bradb/Coding/Etiqo/Research/manifest.json` — read it, don't guess. Do NOT repeat those
 fields in your output; they get merged in automatically. Your job is the *cultural* content only.
 
 ## Writing rules (these matter more than the schema)

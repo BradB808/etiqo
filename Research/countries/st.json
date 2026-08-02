@@ -1,0 +1,464 @@
+{
+  "id": "st",
+  "tagline": "Leve-leve — the islands run at their own speed",
+  "overview": "São Tomé and Príncipe is two volcanic islands sitting on the equator in the Gulf of Guinea, with a Creole culture built entirely since the 1470s out of Portuguese settlement and the enslaved and contracted Africans who worked the sugar, coffee and cocoa estates. The result is Portuguese-speaking, largely Catholic, and layered with distinct communities — Forros, Angolares, Tongas, Cape Verdean descendants — plus creoles you'll hear in the market but not in the office. The governing philosophy is leve-leve, literally 'light-light': slow down, greet properly, and let the day arrive when it arrives.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 1,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 3,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "Bom dia",
+    "roman": "Bom dia",
+    "english": "Good morning / Hello",
+    "note": "A handshake for everyone present, one at a time, followed by 'tudo bem?' and an unhurried exchange about health and family."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Portuguese is the official language and the one you'll be answered in, but the everyday languages of home and market are the creoles — Forro on São Tomé, Angolar in the fishing south, Lung'Ie on Príncipe. Whatever the language, the greeting is never skipped.",
+      "rules": [
+        {
+          "title": "Greet every person, one at a time",
+          "body": "Walk into an office, a shop, a waiting room or a family compound and you greet and shake hands with each person individually, working round the room, before you say a word about why you're there. A single 'bom dia' thrown at the group is the mark of someone in a hurry, which is not a compliment here. Children get a handshake too, and love it.",
+          "severity": "essential",
+          "do": "Shake hands with everyone in the room before stating your business",
+          "dont": "Don't greet the room collectively and launch straight into your question"
+        },
+        {
+          "title": "Get the time of day right",
+          "body": "'Bom dia' until midday, 'boa tarde' through the afternoon, 'boa noite' from dusk — and the switch is taken seriously enough that people will correct you cheerfully. 'Tudo bem?' follows automatically, and the answer is always 'tudo bem' even when it isn't. 'Leve-leve' works as a greeting, a farewell and an entire worldview.",
+          "severity": "important",
+          "do": "Switch to 'boa tarde' the moment midday passes",
+          "dont": "Don't use 'bom dia' at four in the afternoon and expect it to pass"
+        },
+        {
+          "title": "Health and family before business",
+          "body": "The opening exchange runs through your health, their health, the family, the weather and the state of the road before anyone raises the actual subject. Cutting it short to get to the point makes you look cold and, counterintuitively, slows everything down. Two minutes of 'como está a família?' buys more cooperation than any amount of efficiency.",
+          "severity": "important",
+          "do": "Ask after someone's family and health before asking for anything",
+          "dont": "Don't open a conversation with a request, a question or a complaint"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Island food is fish, breadfruit, banana, taro leaves and palm oil, and the great set-piece is calulu — a slow stew of smoked fish, leaves and okra that takes most of a morning. Almost everything else is imported and expensive, which shapes the manners around it.",
+      "rules": [
+        {
+          "title": "Lunch is the meal that matters",
+          "body": "The main meal lands somewhere between midday and two, and it is the one people organise around; dinner is lighter and later, around seven or eight. If you're invited for lunch, arrive hungry and expect it to take the afternoon. Cutlery is used, hands are washed first, and a 'bom apetite' goes round the table before anyone starts.",
+          "severity": "good-to-know",
+          "do": "Treat lunch as the main event and clear the afternoon after it",
+          "dont": "Don't schedule anything for the two hours after a lunch invitation"
+        },
+        {
+          "title": "Take a little and finish it",
+          "body": "Nearly all rice, oil and tinned goods arrive by ship and cost real money, so leaving food on the plate is more pointed here than at home. Serve yourself modestly and go back for more — that reads as appreciation, whereas a heaped plate half-abandoned reads as waste. Refusing the plate outright is close to refusing the household.",
+          "severity": "important",
+          "do": "Take a small portion, eat it, and accept a second helping",
+          "dont": "Don't heap your plate and leave half of it, or wave the food away"
+        },
+        {
+          "title": "Say yes to the palm wine",
+          "body": "Vinho de palma is tapped from the crown of the palm at dawn, drunk warm and cloudy by mid-morning, and shared from one bottle round a group. It is not a tourist gimmick and turning down a glass reads as standoffish; take a sip even if you don't finish. The distilled version, cacharamba, is a different proposition entirely and deserves respect.",
+          "severity": "good-to-know",
+          "do": "Accept a glass of palm wine and take at least a sip",
+          "dont": "Don't refuse the shared bottle outright or ask for it chilled"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Hospitality here outruns household budgets, routinely. Visitors are fed whether or not there is much to feed them with, which puts a real obligation on how you arrive and how you accept.",
+      "rules": [
+        {
+          "title": "Arrive with something edible",
+          "body": "A bottle of wine, a crate of beer, biscuits, or fruit from the market all work, and anything from your own country is treated as an event. If you're visiting a household with children, bring something for the family rather than individual presents. Hand it to the eldest person present, with both hands or with your right hand supported at the wrist.",
+          "severity": "important",
+          "do": "Bring wine, beer or biscuits and give it to the eldest person there",
+          "dont": "Don't turn up empty-handed to a home you've been invited into"
+        },
+        {
+          "title": "Accept the plate you didn't ask for",
+          "body": "You will be fed on arrival regardless of the hour or whether you've eaten. Declining outright is heard as rejecting the household rather than the food, so take a small amount, eat some of it visibly and thank whoever cooked it by name. 'Já comi' — I've eaten — softens it if you genuinely cannot.",
+          "severity": "important",
+          "do": "Take a little of whatever appears and thank the cook directly",
+          "dont": "Don't say you're not hungry and leave the plate untouched"
+        },
+        {
+          "title": "Don't hand out sweets or coins",
+          "body": "Children in the roças and villages will ask, cheerfully and persistently, for sweets, pens and money. Teachers and clinic staff across the islands will tell you the same thing: individual handouts pull children out of school and towards passing cars. A friendly 'não tenho, desculpa' costs nothing, and donations to the local school or health post go much further.",
+          "severity": "important",
+          "do": "Give to a school, clinic or community project instead of to children",
+          "dont": "Don't hand sweets, pens or coins to children in the street"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Conversation is warm, funny and highly indirect, and disappointing you in the moment is considered worse than disappointing you tomorrow. Read the second half of every yes.",
+      "rules": [
+        {
+          "title": "Amanhã is a direction, not a deadline",
+          "body": "'Amanhã' — tomorrow — and 'já vou' — I'm coming — are gentle placeholders rather than commitments, because a flat refusal would be rude. If something has to happen at a fixed hour, agree it, then confirm the evening before and again on the morning, and build slack into every plan. Nobody is being dishonest; they are being polite.",
+          "severity": "important",
+          "do": "Confirm arrangements the night before and again on the day",
+          "dont": "Don't treat a first 'sim' or 'amanhã' as a locked-in commitment"
+        },
+        {
+          "title": "Portuguese opens doors, creole opens hearts",
+          "body": "Portuguese is understood everywhere and is the language of school, government and business; English and French get you a shrug outside the hotels and dive centres. A few words of Forro — and above all 'leve-leve' — produce delight out of all proportion to the effort. On Príncipe the local creole is Lung'Ie, and it is a point of island pride that it isn't the same thing.",
+          "severity": "good-to-know",
+          "do": "Learn a handful of Portuguese phrases and use 'leve-leve' liberally",
+          "dont": "Don't assume creole on Príncipe is the same as Forro on São Tomé"
+        },
+        {
+          "title": "Don't complain about the power",
+          "body": "Electricity and water cuts happen routinely, roads wash out in the rains, and the ferry or the flight to Príncipe may simply not go today. Locals meet all of it with a shrug and 'leve-leve', and a visitor loudly narrating the inconvenience marks themselves instantly. Carry a torch and a power bank, and adopt the shrug.",
+          "severity": "important",
+          "do": "Carry a torch and a power bank, and take outages in your stride",
+          "dont": "Don't lecture staff about the electricity, the roads or the schedule"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "It is hot, humid and equatorial, and people still turn out immaculate. Presentation is a form of self-respect here, and visitors who look like they've just fallen out of a hammock are noticed.",
+      "rules": [
+        {
+          "title": "Neat beats cool",
+          "body": "Clothes are clean, pressed and covered-up by the standards of most beach destinations — shirts on men in town, dresses or trousers on women, closed shoes for anything official. Doing your laundry and ironing your shirt is a bigger deal here than owning expensive clothes. Shorts are fine for the beach and the forest, less so in an office or a bank.",
+          "severity": "important",
+          "do": "Wear a clean shirt and closed shoes for offices, banks and restaurants",
+          "dont": "Don't wear a vest, boardshorts and flip-flops around town"
+        },
+        {
+          "title": "Swimwear stays on the sand",
+          "body": "Beaches are relaxed but not European — topless sunbathing is not done, nudity is out of the question, and local women often swim in shorts and a t-shirt. Walking into a village shop or a beach bar in a bikini reads as scruffy rather than scandalous, but it reads. Throw on a dress, a shirt or a sarong for the twenty metres between towel and bar.",
+          "severity": "important",
+          "do": "Cover up between the beach and anywhere with a roof",
+          "dont": "Don't sunbathe topless, even on an empty beach"
+        },
+        {
+          "title": "Sunday best is genuinely best",
+          "body": "Church is the week's social centrepiece and congregations dress spectacularly — suits, hats, pressed dresses, polished shoes, on people who may not own much else. If you're invited to mass or a festival, dress up properly, and remember that shoulders and knees are covered inside the church regardless of the heat.",
+          "severity": "important",
+          "do": "Dress up properly if you attend mass or a saint's day festival",
+          "dont": "Don't turn up to a church in shorts, sandals or a sleeveless top"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "This is a very small economy where the same few dozen people run most things, and personal trust does the work that contracts and process do elsewhere. Patience is not a virtue here, it is a tool.",
+      "rules": [
+        {
+          "title": "The meeting starts with people",
+          "body": "Expect long greetings, coffee, family news and a conversation about the weather before anyone opens a folder, and expect the meeting itself to begin comfortably after the stated time. Turning up on the dot yourself is still correct — the flexibility runs in one direction. Bring cards, use titles, and address anyone with a degree as 'senhor doutor' or 'senhora doutora'.",
+          "severity": "important",
+          "do": "Arrive on time, then let the greetings and coffee take their course",
+          "dont": "Don't visibly check your watch or push to get to the agenda"
+        },
+        {
+          "title": "Bring cash, copies and patience for paperwork",
+          "body": "Permits, registrations and official letters run on physical documents, stamps, signatures and repeat visits, and there is rarely a way to do it online. Carry photocopies of everything, small notes for official fees, and assume any process will take three visits rather than one. Losing your temper in an office resets your progress to zero.",
+          "severity": "important",
+          "do": "Carry photocopies, small notes, and budget several visits per errand",
+          "dont": "Don't raise your voice with an official, however long it has taken"
+        },
+        {
+          "title": "The working day is front-loaded",
+          "body": "Offices generally open early — from around seven or eight — and start emptying by mid-afternoon, with Friday shorter still and the hottest part of the day devoted to lunch. Ask for a morning appointment, confirm it the day before, and don't expect anyone to be at a desk at four on a Friday.",
+          "severity": "good-to-know",
+          "do": "Book appointments in the morning and confirm them the day before",
+          "dont": "Don't schedule anything important for a late Friday afternoon"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "The islands are small, the roads are few and everything runs on cash and shared rides. The rhythms are simple once you know them; the systems are not the ones you're used to.",
+      "rules": [
+        {
+          "title": "Agree the taxi fare before you get in",
+          "body": "Yellow taxis have no meters, so you name the destination and settle the price through the window before opening the door. Ask a local what a route should cost first, because the opening figure for a visitor is not the local figure. Cheaper still is the shared route taxi, where the driver picks up others along the way and you simply budget more time.",
+          "severity": "important",
+          "do": "Settle the fare through the window before you get into the taxi",
+          "dont": "Don't get in first and negotiate at the destination"
+        },
+        {
+          "title": "Cash, in dobras, in small notes",
+          "body": "The dobra is pegged to the euro and euros are widely accepted, but cards are close to useless outside a handful of hotels and there are very few ATMs, none of them on Príncipe's outer roads. Draw money in São Tomé town before heading south or flying over, break your large notes at the supermarket, and always carry small change.",
+          "severity": "essential",
+          "do": "Draw cash in São Tomé town and keep a stock of small notes",
+          "dont": "Don't count on cards, ATMs or getting change for a large note"
+        },
+        {
+          "title": "Ask before you photograph anyone",
+          "body": "People are generally happy to be photographed if you ask, and distinctly unhappy if you don't — especially in the roças, where families live in the old estate buildings and are tired of being shot as picturesque ruins. Avoid the airport, the port, police, soldiers and government buildings entirely; the objection there is official rather than social.",
+          "severity": "important",
+          "do": "Ask first, show people the photo, and keep the camera away from officials",
+          "dont": "Don't photograph roça houses, police, the port or the airport"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Catholicism sets the calendar and the festivals, and older beliefs about spirits, healing and the ancestors run alongside it without much friction. The islands' history, on the other hand, is not casual conversation.",
+      "rules": [
+        {
+          "title": "3 February is a day of mourning",
+          "body": "Batepá, in February 1953, saw hundreds of Forros killed by the colonial administration and its militias, and the date is a national holiday of commemoration rather than celebration. Slavery, forced contract labour on the roças and the colonial period generally are live, painful subjects with living descendants. Ask, listen, and let people take the conversation where they want it.",
+          "severity": "essential",
+          "do": "Let Santomeans lead any conversation about the roças and slavery",
+          "dont": "Don't treat 3 February as a festival or make light of colonial history"
+        },
+        {
+          "title": "Catholic on Sunday, and more besides",
+          "body": "Mass, saints' days and the great Príncipe festival of Auto de Floripes in mid-August anchor the year, and on São Tomé the extraordinary masked Tchiloli play — a Charlemagne drama performed in Portuguese since the sixteenth century — is still staged by community troupes. Belief in spirits, ancestors and traditional healers coexists quietly with all of it. Take both seriously; mock neither.",
+          "severity": "important",
+          "do": "Go to a Tchiloli performance or a saint's day festival if you can",
+          "dont": "Don't treat healers, spirit beliefs or church ritual as picturesque nonsense"
+        },
+        {
+          "title": "The law, stated plainly",
+          "body": "Same-sex sexual activity was decriminalised in the 2012 penal code and carries no criminal penalty, though there is no legal recognition of same-sex relationships and society remains conservative — discretion in public is the norm for couples of every kind. Drug offences, by contrast, are dealt with severely, and cannabis is illegal despite being visibly grown.",
+          "severity": "essential",
+          "do": "Keep public affection low-key, as local couples of all kinds do",
+          "dont": "Don't assume relaxed island life extends to relaxed drug policing"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a small government office in São Tomé with four people working in it. What first?",
+      "options": [
+        "State your business to whoever looks most senior",
+        "Greet and shake hands with each person individually",
+        "Wait quietly by the door until someone notices you",
+        "Say one 'bom dia' to the room and sit down"
+      ],
+      "answer": 1,
+      "explain": "Individual greetings are the baseline courtesy, and skipping someone is the thing that gets noticed. Two minutes of handshakes will save you an hour of obstruction.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "A driver promises to collect you 'amanhã de manhã'. He doesn't appear. What went wrong?",
+      "options": [
+        "You offended him at some point in the conversation",
+        "You should have paid the whole fare up front",
+        "'Morning' here means before sunrise and you missed him",
+        "'Yes' avoided disappointing you — you needed to reconfirm"
+      ],
+      "answer": 3,
+      "explain": "A flat refusal is considered rude, so agreement is offered generously. Confirm the evening before and again on the morning, and build slack into any plan.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "A family serves you a plate of calulu and you're genuinely not hungry. What do you do?",
+      "options": [
+        "Take a small portion, eat some of it, and thank the cook",
+        "Explain politely that you've already eaten and decline",
+        "Accept the plate but leave it untouched on the table",
+        "Ask whether you can take it away with you instead"
+      ],
+      "answer": 0,
+      "explain": "Refusing food reads as refusing the household, and in a place where most ingredients are imported, an untouched plate is worse than a small one.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "Children in a roça village crowd round asking for sweets and coins. What's the right response?",
+      "options": [
+        "Hand out coins so that nobody is left out",
+        "Give sweets — it's harmless and they're delighted",
+        "A friendly refusal, and give to the school or clinic instead",
+        "Walk on without acknowledging them at all"
+      ],
+      "answer": 2,
+      "explain": "Teachers and health staff across the islands ask visitors not to hand out to individuals, because it pulls children towards passing cars and away from school.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You flag a yellow taxi in São Tomé town. What's the first move?",
+      "options": [
+        "Check that the meter has been switched on",
+        "Agree the price through the window before getting in",
+        "Pay in euros to secure a better exchange rate",
+        "Ask to see the official municipal tariff card"
+      ],
+      "answer": 1,
+      "explain": "There are no meters. Settle the fare before the door opens, and ask a local what the route should cost so you have a number to work from.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You wander into town for lunch straight off the beach in swim shorts. What's the issue?",
+      "options": [
+        "Nothing — the entire country is effectively a beach",
+        "Only churches here expect shoulders to be covered",
+        "You risk a fine from the municipal police",
+        "It reads as scruffy — people here dress with real care"
+      ],
+      "answer": 3,
+      "explain": "Presentation matters a lot, and locals turn out immaculate in serious heat. Nobody will say anything, but you'll be served differently.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "It's 3 February and offices are shut and flags are flying. What's being marked?",
+      "options": [
+        "The Batepá massacre of 1953 — a solemn commemoration",
+        "Independence from Portugal",
+        "The feast day of São Tomé, the country's patron",
+        "The opening of the cocoa harvest"
+      ],
+      "answer": 0,
+      "explain": "Batepá is a day of mourning for hundreds of Forros killed by the colonial administration, not a festival. Independence day is 12 July.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "You have a nine o'clock meeting at a ministry. What should you plan for?",
+      "options": [
+        "A tight agenda and a hard finish before ten",
+        "Everyone seated and waiting for you at 08:55",
+        "Long greetings, coffee, and a start well after nine",
+        "The building to be closed until after midday"
+      ],
+      "answer": 2,
+      "explain": "You should still arrive on time — the flexibility runs one way — but the first stretch is relationship-building, and visibly checking your watch costs you goodwill.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "How should you plan to pay for things once you leave your hotel?",
+      "options": [
+        "Contactless card — it's accepted almost everywhere",
+        "Cash in dobras, with euros widely accepted and few ATMs",
+        "US dollars, which are the preferred hard currency",
+        "A mobile money app, as in much of the region"
+      ],
+      "answer": 1,
+      "explain": "The dobra is pegged to the euro and euros circulate easily, but cards and ATMs barely exist outside the capital. Draw cash before you head south or fly to Príncipe.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "At eleven in the morning someone hands you a glass of warm, cloudy palm wine. What now?",
+      "options": [
+        "Decline — drinking before noon is frowned upon here",
+        "Ask whether there's a chilled bottle instead",
+        "Take a sip and thank them — it was tapped at dawn",
+        "Buy the whole bottle from them to be generous"
+      ],
+      "answer": 2,
+      "explain": "Vinho de palma is tapped at first light and shared from one bottle within hours. Turning it down flat reads as standoffish; a sip is all that's required.",
+      "difficulty": 2,
+      "category": "dining"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Bom dia",
+      "roman": "Bom dia",
+      "english": "Good morning / Hello",
+      "context": "Until midday; then 'boa tarde', and 'boa noite' after dusk"
+    },
+    {
+      "native": "Obrigado / Obrigada",
+      "roman": "Obrigado / Obrigada",
+      "english": "Thank you (said by a man / by a woman)",
+      "context": "The ending changes with your own gender, not the listener's"
+    },
+    {
+      "native": "Por favor",
+      "roman": "Por favor",
+      "english": "Please",
+      "context": "Attach to every request, especially at official counters"
+    },
+    {
+      "native": "Desculpe",
+      "roman": "Desculpe",
+      "english": "Sorry / excuse me",
+      "context": "Squeezing past, interrupting, or apologising for anything"
+    },
+    {
+      "native": "Até logo",
+      "roman": "Ate logo",
+      "english": "See you later / goodbye",
+      "context": "The normal warm farewell; 'adeus' sounds more final"
+    },
+    {
+      "native": "Leve-leve",
+      "roman": "Leve-leve",
+      "english": "Take it easy / no rush",
+      "context": "Greeting, farewell, apology and national philosophy in one"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Say leve-leve and mean it — nothing here runs to your schedule",
+    "Bring cash and euros; cards work in almost nowhere",
+    "Greet and shake hands with everyone in the room, one by one",
+    "Ask before photographing people, roças or official buildings",
+    "Power and water cuts are normal — carry a torch, not a complaint",
+    "Try calulu, and buy the chocolate before you fly home"
+  ],
+  "taboos": [
+    {
+      "title": "Shooting a roça like an abandoned ruin",
+      "why": "Families still live in the old plantation quarters, and being photographed as picturesque decay in front of their own front door is humiliating. Ask, talk, then take the picture."
+    },
+    {
+      "title": "Making light of Batepá or the roça system",
+      "why": "The 1953 massacre and forced contract labour are within living family memory. Jokes or breezy historical takes land as contempt for people's grandparents."
+    },
+    {
+      "title": "Helping yourself to fruit from a tree",
+      "why": "Everything grows everywhere, but every breadfruit, banana and safu tree belongs to someone. Picking without asking is straightforward theft, however abundant it looks."
+    },
+    {
+      "title": "Losing your temper in public",
+      "why": "Raised voices destroy your standing instantly and guarantee that whatever you needed will now take longer. Calm persistence is the only method that works here."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "A hiss or 'psiu' to get attention",
+      "meaning": "The normal way to call a waiter, a taxi or a friend across the street — not rude, and not aimed at you disrespectfully",
+      "warning": false
+    },
+    {
+      "gesture": "Beckoning with your palm up and a crooked finger",
+      "meaning": "Reads as summoning an animal — beckon instead with the palm down and the fingers scratching towards you",
+      "warning": true
+    },
+    {
+      "gesture": "Giving or receiving with the right hand supported at the wrist",
+      "meaning": "A mark of respect towards an elder, and worth copying when handing over money or a gift",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "The equator runs through Ilhéu das Rolas off the southern tip of São Tomé, where a stone monument lets you stand with one foot in each hemisphere.",
+    "In 1919 Arthur Eddington photographed a total solar eclipse from Roça Sundy on Príncipe, and the bent starlight in those plates confirmed Einstein's general theory of relativity.",
+    "In the early 1900s these two small islands were briefly the largest cocoa producer on earth, and the plantations' descendants still make some of the world's most sought-after chocolate.",
+    "Pico Cão Grande is a 663-metre volcanic plug that rises out of the rainforest like a stone needle, and it is visible from most of the south of São Tomé."
+  ],
+  "tipping": {
+    "summary": "Not traditional, but small tips go a long way where wages are low — round up in cash",
+    "restaurant": "5-10% at tourist restaurants; nothing at a local eatery",
+    "taxi": "None — the fare you agreed is the fare",
+    "hotel": "The equivalent of €1-2 a bag; more for a full-day guide",
+    "cafeBar": "Leave the loose change on the table"
+  },
+  "bestPhrase": "Leve-leve (Take it easy — a greeting, a farewell, and the answer to almost every problem)"
+}

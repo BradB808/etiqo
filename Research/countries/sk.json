@@ -1,0 +1,464 @@
+{
+  "id": "sk",
+  "tagline": "Say dobrý deň at the door, shoes off inside",
+  "overview": "Slovakia is polite, quiet and quietly proud — a country that spent most of its history inside somebody else's and has only run itself since 1993. The surface is formal: greet the room when you walk in, use 'vy' with strangers, take your shoes off in a home, be on time. Underneath is a mountain-and-village culture of homemade slivovica, weekend cottages and sheep's cheese that opens up fast once you're inside it.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 4,
+    "directness": 3,
+    "personalSpace": 4,
+    "hierarchy": 3,
+    "expressiveness": 2
+  },
+  "greeting": {
+    "native": "Dobrý deň",
+    "roman": "Dobrý deň",
+    "english": "Good day",
+    "note": "A firm handshake with eye contact, women's hands offered first; older gentlemen may still greet a woman with the courtly 'ruky bozkávam'."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Slovak splits sharply between the formal 'vy' and the familiar 'ty', and getting that wrong is more noticeable than any accent. Greeting rooms you enter is not optional politeness here — it's the baseline.",
+      "rules": [
+        {
+          "title": "Greet the room when you walk in",
+          "body": "You say 'Dobrý deň' entering a small shop, a bakery, a doctor's waiting room, a compartment on a train, even a lift with one other person in it — and 'Dovidenia' on the way out. Silence isn't neutral, it's rude. Hikers greet everyone they pass on a mountain trail too, which surprises visitors on the busy Tatra paths.",
+          "severity": "important",
+          "do": "Say 'Dobrý deň' entering any small space and 'Dovidenia' leaving",
+          "dont": "Don't walk into a shop or waiting room in silence"
+        },
+        {
+          "title": "Vy until you're invited to ty",
+          "body": "Strangers, older people, officials and anyone at work get 'vy' plus 'pán' or 'pani' and their surname. The switch to 'ty' is offered, usually by the older or more senior person, and often over a drink — you don't take it unilaterally. 'Ahoj' means both hi and bye but only among friends and young people.",
+          "severity": "important",
+          "do": "Stay on 'vy' and surnames until the other person proposes 'ty'",
+          "dont": "Don't 'ahoj' a shopkeeper, a colleague's boss or anyone older"
+        },
+        {
+          "title": "Titles are part of the name",
+          "body": "Academic titles — Ing., Mgr., MUDr., JUDr., PhDr. — appear on doorbells, email signatures and business cards, and people are addressed as 'pán inžinier' or 'pani doktorka' in formal settings. Use whatever title you see on their card or in their signature when you write. Dropping it isn't an insult, but using it marks you as someone who pays attention.",
+          "severity": "good-to-know",
+          "do": "Copy the titles from their email signature into how you address them",
+          "dont": "Don't strip a title off a name in a formal letter or email"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Lunch is the main event, soup starts it, and 'Dobrú chuť' is said before anyone lifts a fork. Drinking is social and ritualised, with an eye-contact rule nobody bends.",
+      "rules": [
+        {
+          "title": "Soup first, and lunch is the big meal",
+          "body": "Lunch runs roughly 11.30 to 1pm and always opens with polievka — often garlic soup or a broth — before the main. The 'denné menu' at midday is a cheap two- or three-course set and is how the country eats on a workday. Dinner is lighter and earlier than in Southern Europe, and kitchens in small towns can stop by nine.",
+          "severity": "good-to-know",
+          "do": "Eat your main meal at midday and order the denné menu",
+          "dont": "Don't turn up hungry at 9.30pm in a small town and expect a kitchen"
+        },
+        {
+          "title": "Eye contact on 'Na zdravie'",
+          "body": "You clink with every person at the table individually, look each one in the eye as you do it, and don't cross arms with someone else's glass. With beer and shots it's common to tap the glass on the table once before the first sip. Never toast with water — it's read as wishing bad luck on the table.",
+          "severity": "important",
+          "do": "Clink with everyone individually and hold eye contact each time",
+          "dont": "Don't toast with a glass of water or cross arms mid-clink"
+        },
+        {
+          "title": "Order bryndzové halušky once",
+          "body": "The national dish is potato dumplings smothered in salty sheep's cheese and topped with bacon — heavy, wonderful, and the thing every Slovak wants you to try. Wash it down with žinčica (sheep's whey) if you're feeling brave or Kofola, the herbal cola that Slovaks genuinely prefer to the American one. Ordering it, and liking it, buys you a lot of goodwill.",
+          "severity": "good-to-know",
+          "do": "Order bryndzové halušky and a Kofola at least once",
+          "dont": "Don't assume the sheep's cheese is a mild alternative — it's salty and strong"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Homes are private and being invited into one is a genuine step forward. Two rules run the doorway: shoes come off, and you don't arrive with empty hands.",
+      "rules": [
+        {
+          "title": "Shoes off, no exceptions",
+          "body": "Shoes come off inside the front door of every Slovak home, and a pair of guest slippers will be waiting. Your host will say 'it's fine, keep them on' out of politeness — they don't mean it. Wear socks you'd be happy to be seen in, especially in winter when everyone's boots are wet.",
+          "severity": "important",
+          "do": "Take your shoes off at the door and use the slippers offered",
+          "dont": "Don't take your host at their word when they say shoes are fine"
+        },
+        {
+          "title": "Never arrive empty-handed",
+          "body": "Wine, good coffee, chocolate or a cake for the table all work. If you bring flowers, buy an odd number — even numbers are strictly for graves — and never chrysanthemums, which are the flower of All Souls' Day in November. Unwrap the bouquet before handing it over.",
+          "severity": "important",
+          "do": "Bring wine, cake or an odd number of flowers, unwrapped",
+          "dont": "Don't give an even number of flowers or chrysanthemums to anyone living"
+        },
+        {
+          "title": "The homemade shot is the welcome",
+          "body": "A small glass of home-distilled slivovica or borovička appears within minutes of you sitting down, whatever the hour, and it usually comes with the story of whose plums went into it. Taking at least a sip and asking about the batch is the whole point; a flat refusal reads as rejecting the household. Say 'ja šoférujem' — I'm driving — if you genuinely can't, and it will be accepted immediately.",
+          "severity": "good-to-know",
+          "do": "Take a sip, ask about the batch, and compliment it",
+          "dont": "Don't wave the shot away without a reason — 'I'm driving' is a good one"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Slovaks are reserved with strangers and warm once past that, and the gap between the two catches visitors out. There is one small cluster of national irritations worth memorising.",
+      "rules": [
+        {
+          "title": "Reserved isn't unfriendly",
+          "body": "Shop assistants and officials generally don't smile at strangers, small talk with people you don't know is minimal, and 'how are you' is treated as a real question rather than a greeting. None of this is coldness, it's just where the warmth starts. Once you're a known quantity, hospitality flips on completely.",
+          "severity": "important",
+          "do": "Take the flat first exchange at face value and stay pleasant",
+          "dont": "Don't ask a stranger 'how are you' expecting a breezy 'fine, you?'"
+        },
+        {
+          "title": "Not Slovenia, not Czechoslovakia",
+          "body": "Mixing Slovakia up with Slovenia is the oldest and most tiring joke here, calling the country Czechoslovakia erases thirty-plus years of independence, and calling Bratislava a suburb of Prague or Vienna lands badly. Slovaks say Central Europe, not Eastern Europe. Getting these right in your first conversation earns you disproportionate credit.",
+          "severity": "important",
+          "do": "Say Slovakia, Central Europe, and know Bratislava is a capital",
+          "dont": "Don't joke about Slovenia, Czechoslovakia or 'the Eastern bloc'"
+        },
+        {
+          "title": "Keep the volume down",
+          "body": "Trams, trains, restaurants and waiting rooms are noticeably quieter than in Southern Europe or North America, and a loud conversation in English is heard across the whole carriage. Phone calls in public are kept short and low. Clicking fingers or waving at a waiter is genuinely rude — catch their eye instead.",
+          "severity": "good-to-know",
+          "do": "Match the room's volume and catch a waiter's eye rather than calling out",
+          "dont": "Don't take loud phone calls on a train or snap fingers at staff"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Slovaks dress properly for the weather and the occasion, and turning up underdressed reads as not bothering. The mountains and the wellness centres each have their own rules.",
+      "rules": [
+        {
+          "title": "Neat, seasonal, and never sloppy",
+          "body": "People dress for the actual season — proper coats and boots from November, and nobody wears shorts in a city until it's genuinely hot. Theatre, opera and a decent restaurant call for smart-casual at minimum; Bratislava's Slovak National Theatre is a dressing-up occasion. Gym clothes are for the gym.",
+          "severity": "good-to-know",
+          "do": "Pack one smart outfit and real winter boots from November on",
+          "dont": "Don't wear sportswear to a restaurant, theatre or office"
+        },
+        {
+          "title": "Churches: shoulders, knees, hats off",
+          "body": "Slovakia is majority Roman Catholic and the churches are working buildings, far busier in the north and east than in Bratislava. Cover shoulders and knees, men remove hats, and don't wander around or photograph during a service. Pilgrimage sites like Levoča take this more seriously again.",
+          "severity": "important",
+          "do": "Cover shoulders and knees, and sit quietly if a service is running",
+          "dont": "Don't tour a church with a camera while Mass is being said"
+        },
+        {
+          "title": "Read the sauna rules at the spa",
+          "body": "Slovakia's thermal spas and aquaparks are a national pastime, and in many wellness centres the sauna area is textile-free while the pools are not — the signage will tell you which. Bring flip-flops and a towel to sit on, both usually required. Some pools ask for a swim cap, so check before you queue.",
+          "severity": "good-to-know",
+          "do": "Bring flip-flops and a towel, and read the sauna signage before entering",
+          "dont": "Don't assume swimwear is worn in the sauna, or that it isn't in the pool"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Punctual, formal and hierarchical, with an early start and an early finish. The weekend cottage is a genuine planning constraint from Friday lunchtime.",
+      "rules": [
+        {
+          "title": "On time means on time",
+          "body": "Nine o'clock means nine o'clock, and arriving at ten past without a message is read as disorganised rather than relaxed. If you're running late, text ahead with a real arrival time. The same applies socially: dinner at seven at someone's home means seven, not half past.",
+          "severity": "important",
+          "do": "Arrive a couple of minutes early and text if you'll be late",
+          "dont": "Don't drift in ten minutes late and treat it as normal"
+        },
+        {
+          "title": "Formal meetings, hierarchical decisions",
+          "body": "Shake hands with everyone on arrival and again on leaving, exchange cards with titles intact, and follow the agenda in order. Decisions rest with the senior person present, and juniors may say very little in the room while being highly influential outside it. Written follow-up is expected — Slovak emails open with 'Vážený pán' or 'Vážená pani' and a surname.",
+          "severity": "important",
+          "do": "Shake every hand on arrival and departure, and follow up in writing",
+          "dont": "Don't expect junior colleagues to contradict their boss in the meeting"
+        },
+        {
+          "title": "Early start, and Friday ends early",
+          "body": "Offices fill from 7.30 or 8am, lunch is taken around 11.30, and the building is largely empty by half past four. Friday afternoons thin out further as people leave for the chata — the family weekend cottage that a huge number of Slovaks disappear to. Schedule anything important for a Tuesday to Thursday morning.",
+          "severity": "good-to-know",
+          "do": "Book meetings mid-week and before lunch",
+          "dont": "Don't propose a 5pm Friday call and expect enthusiasm"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Transport is cheap and rule-bound, driving is strictly policed, and the High Tatras have laws of their own that catch out unprepared hikers every summer.",
+      "rules": [
+        {
+          "title": "Validate the ticket, expect the inspector",
+          "body": "Bratislava's trams, trolleybuses and buses run on time-based tickets bought from machines, kiosks or an app, and you must validate on boarding — the stamp is the ticket. Plain-clothes revizori board regularly and issue on-the-spot fines that they will not waive for tourists. Give up your seat to elderly and pregnant passengers; the whole carriage notices if you don't.",
+          "severity": "important",
+          "do": "Validate your ticket the moment you board and keep it to the end",
+          "dont": "Don't ride a stop or two unvalidated — inspectors work exactly those routes"
+        },
+        {
+          "title": "Zero alcohol behind the wheel",
+          "body": "Slovakia has a 0.00% blood alcohol limit with no allowance whatsoever — one beer at lunch is a criminal matter, and roadside testing is routine. Dipped headlights are required day and night, year-round, and motorways need an electronic vignette bought online before you drive on them. Fines for missing either are real and immediate.",
+          "severity": "essential",
+          "do": "Buy the e-vignette before the motorway and drive with lights on always",
+          "dont": "Don't drive after any alcohol at all — the limit is absolute zero"
+        },
+        {
+          "title": "Tatras: trails close, rescue is billed",
+          "body": "High-altitude trails in the Tatras are closed by law from 1 November to 15 June, marked routes must be followed, and above a certain point in summer you may need a mountain guide. Mountain rescue costs are charged to the person rescued, so travel insurance that covers it is not optional. Brown bears live here — make noise on quiet paths and never leave food out.",
+          "severity": "important",
+          "do": "Check trail closures, insure for mountain rescue, and stay on marked routes",
+          "dont": "Don't head above the treeline between November and mid-June"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Catholicism still shapes the calendar, more strongly in the villages than in Bratislava, and a handful of social superstitions are observed by people who'll tell you they don't believe in them.",
+      "rules": [
+        {
+          "title": "Catholic, unevenly",
+          "body": "Slovakia is majority Roman Catholic and observance is much stronger in the north and east than in secular Bratislava, with genuine pilgrimages and full churches on Sunday morning. Debates about abortion and LGBTQ+ rights are live and polarised along roughly the same line. As a visitor, ask and listen rather than arriving with the verdict.",
+          "severity": "important",
+          "do": "Expect village Sundays to revolve around Mass, and plan around it",
+          "dont": "Don't lecture people about the church's role — the debate is theirs"
+        },
+        {
+          "title": "Same-sex couples: legal, unrecognised",
+          "body": "Same-sex activity has been legal since 1962, but the constitution was amended in 2014 to define marriage as a union of a man and a woman and there is no registered partnership. A fatal shooting outside a Bratislava LGBTQ+ bar in 2022 shook the community badly. Bratislava and Košice have visible scenes; outside the cities, couples are generally discreet.",
+          "severity": "essential",
+          "do": "Expect an easier time in Bratislava and Košice than in small towns",
+          "dont": "Don't assume EU membership means partnership rights are recognised here"
+        },
+        {
+          "title": "Minorities: listen, don't join in",
+          "body": "Slovakia has a large Roma minority and a Hungarian-speaking population across the south, and you will hear blunt opinions about both, sometimes from otherwise lovely people. You are not obliged to agree, and you are also not going to win that argument as a visitor. Change the subject rather than repeating what you heard as though it were fact.",
+          "severity": "important",
+          "do": "Move the conversation on rather than agreeing or arguing",
+          "dont": "Don't repeat stereotypes you hear about Roma as local insight"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a small bakery in Banská Bystrica. What's the first thing you do?",
+      "options": [
+        "Point at what you want and hold up fingers",
+        "Say 'Dobrý deň' to the room before ordering",
+        "Say 'Ahoj' to sound friendly and local",
+        "Wait quietly to be acknowledged first"
+      ],
+      "answer": 1,
+      "explain": "You greet every small space you enter — shop, waiting room, lift, train compartment — and say 'Dovidenia' leaving. Silence reads as rudeness, not shyness.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You're bringing flowers to a Slovak host. What do you buy?",
+      "options": [
+        "A dozen roses, still in their wrapping",
+        "Chrysanthemums, which are widely loved here",
+        "Any even number, as long as it's not white",
+        "Seven tulips, unwrapped before you hand them over"
+      ],
+      "answer": 3,
+      "explain": "Flowers for the living come in odd numbers; even numbers are for graves. Chrysanthemums are the All Souls' Day flower, so they belong in a cemetery.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "A round of shots is poured and everyone raises a glass. What's the one thing you must not skip?",
+      "options": [
+        "Standing up before you drink",
+        "Eye contact with each person as you clink",
+        "Draining the glass in one",
+        "Waiting for the host to drink first"
+      ],
+      "answer": 1,
+      "explain": "You clink with everyone individually and look each of them in the eye. Crossing arms mid-clink or toasting with water are the two things that get you a comment.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "It's 15 May and you fancy hiking a High Tatras ridge. What's the problem?",
+      "options": [
+        "Nothing — the trails are open all year round",
+        "You'd need to hire a local guide for any trail",
+        "High-altitude trails are legally closed until 15 June",
+        "Trails open at dawn but close at midday in spring"
+      ],
+      "answer": 2,
+      "explain": "Tatra high trails close by law from 1 November to 15 June. Mountain rescue also bills the person rescued, so insurance covering it is essential.",
+      "difficulty": 3,
+      "category": "publicLife"
+    },
+    {
+      "q": "You've had one beer with lunch and want to drive on to Trenčín. What's the legal position?",
+      "options": [
+        "Fine — the limit is 0.05% like most of the EU",
+        "Fine if you wait an hour after the beer",
+        "Legal for a passenger to hold, not the driver",
+        "Illegal — Slovakia's limit is 0.00% with no allowance"
+      ],
+      "answer": 3,
+      "explain": "Slovakia has an absolute zero blood alcohol limit for drivers and tests roadside routinely. Headlights are also required day and night, all year.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "Your Slovak counterpart signs emails 'Ing. Peter Novák'. How should you address him?",
+      "options": [
+        "'Hi Peter' — it's friendlier and speeds things up",
+        "'Vážený pán Novák', keeping the title he uses",
+        "'Dear Mr Ing. Novák'",
+        "'Ahoj Peter', since you've now met in person"
+      ],
+      "answer": 1,
+      "explain": "Academic titles are part of a name here and formal emails open with 'Vážený pán' plus surname. Wait for the switch to first names to be offered.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You're at a Slovak wellness centre and head from the pool into the sauna. What's the usual set-up?",
+      "options": [
+        "The sauna area is often textile-free while the pools are not",
+        "Swimwear is worn throughout, saunas included",
+        "Saunas are men-only unless a sign says otherwise",
+        "A swim cap is required in the sauna as well as the pool"
+      ],
+      "answer": 0,
+      "explain": "Many wellness centres run textile-free saunas alongside swimwear-only pools, and the signage tells you which. Bring flip-flops and a towel to sit on — both are usually required.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You're invited into a Slovak family's flat and your host says 'keep your shoes on, it's fine'. Do you?",
+      "options": [
+        "Yes — the host has explicitly said so",
+        "Only if you're staying less than an hour",
+        "No — take them off and use the slippers offered",
+        "Ask whether the floor is wood or carpet"
+      ],
+      "answer": 2,
+      "explain": "The offer is politeness, not permission. Shoes come off inside the door in every Slovak home and guest slippers are waiting for exactly this moment.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "At a concert in Košice the audience whistles loudly at the end. What are they saying?",
+      "options": [
+        "They loved it — whistling is high praise here",
+        "They're disappointed; whistling reads as booing",
+        "They want an encore specifically",
+        "It's a signal for the lights to come up"
+      ],
+      "answer": 1,
+      "explain": "In Central Europe whistling at a performance is disapproval, not applause. Enthusiasm is shown by clapping — and by the crowd falling into rhythmic unison.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "Over beers, someone jokes about Roma in a way you find ugly. What's the best move?",
+      "options": [
+        "Agree so as not to sound preachy",
+        "Deliver a short lecture on discrimination",
+        "Repeat it later as local colour",
+        "Decline to join in and steer the conversation elsewhere"
+      ],
+      "answer": 3,
+      "explain": "You won't win that argument as a visitor and you don't have to endorse it either. Not engaging and moving on keeps the evening and your integrity intact.",
+      "difficulty": 3,
+      "category": "communication"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Dobrý deň",
+      "roman": "Dobrý deň",
+      "english": "Good day / hello",
+      "context": "Say it entering any shop, waiting room, lift or train compartment"
+    },
+    {
+      "native": "Ďakujem",
+      "roman": "Ďakujem",
+      "english": "Thank you",
+      "context": "'Ďakujem pekne' — thank you kindly — is warmer still"
+    },
+    {
+      "native": "Prosím",
+      "roman": "Prosím",
+      "english": "Please / you're welcome",
+      "context": "Also 'pardon?' when you didn't catch what was said"
+    },
+    {
+      "native": "Prepáčte",
+      "roman": "Prepáčte",
+      "english": "Excuse me / sorry",
+      "context": "Squeezing past on a tram, or apologising for a small mistake"
+    },
+    {
+      "native": "Dovidenia",
+      "roman": "Dovidenia",
+      "english": "Goodbye",
+      "context": "Say it on the way out of every shop; 'ahoj' only with friends"
+    },
+    {
+      "native": "Na zdravie",
+      "roman": "Na zdravie",
+      "english": "Cheers / bless you",
+      "context": "Every toast, with eye contact — and when someone sneezes"
+    }
+  ],
+  "etiquetteChecklist": [
+    "'Dobrý deň' entering, 'Dovidenia' leaving — every shop, every time",
+    "Shoes off inside the door, even when your host says not to bother",
+    "Flowers in odd numbers, never chrysanthemums",
+    "Eye contact with every person you clink glasses with",
+    "Validate your tram ticket on boarding — inspectors are plain-clothes",
+    "Zero alcohol if you're driving, and headlights on day and night"
+  ],
+  "taboos": [
+    {
+      "title": "Wishing someone happy birthday early",
+      "why": "Congratulating anyone before the actual day is considered to invite bad luck, and people will visibly wince. Wait until the date, or the name day, and then say it properly."
+    },
+    {
+      "title": "Shaking hands across a threshold",
+      "why": "An old superstition still observed by plenty of people who'll tell you they aren't superstitious. Step fully inside or wait for them to come out before you offer your hand."
+    },
+    {
+      "title": "Drinking in the street in Bratislava",
+      "why": "Public alcohol consumption is banned in the city's public spaces outside licensed terraces, and police do issue fines. The stag-party reputation means visitors get very little patience."
+    },
+    {
+      "title": "Playing with wartime nationalist symbols",
+      "why": "The 1939–45 Slovak State under Jozef Tiso and its symbols remain genuinely contested and are tied to the deportation of Slovak Jews. Treating any of it as an edgy joke will end the conversation."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Counting from the thumb",
+      "meaning": "Thumb is one, thumb plus index is two — hold up two fingers alone at a bar and you may get three beers",
+      "warning": false
+    },
+    {
+      "gesture": "Tapping or twisting a finger at your temple",
+      "meaning": "Calling someone an idiot — common between drivers and a real insult face to face",
+      "warning": true
+    },
+    {
+      "gesture": "Whistling at a performance",
+      "meaning": "Disapproval, not praise — clap instead, and join in if the audience starts clapping in unison",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Bratislava is the only national capital that borders two other countries — you can cycle to Austria in twenty minutes and to Hungary in an afternoon.",
+    "Slovakia builds more cars per head than any other country on earth: over a million a year for five and a half million people.",
+    "On Easter Monday men douse women with water and tap them with a decorated willow whip, and are rewarded with a painted egg, a ribbon or a shot of slivovica.",
+    "The country has more castles and chateaux per person than anywhere else, including Spiš, one of the largest castle complexes in Central Europe."
+  ],
+  "tipping": {
+    "summary": "Round up or add about 10%, and say the total you're paying as you hand the money over",
+    "restaurant": "10% for a proper meal; say the rounded total to the server",
+    "taxi": "Round up to the nearest euro or two",
+    "hotel": "€1–2 per bag for a porter; a euro or two for cleaning",
+    "cafeBar": "Round up to the next euro and leave it with them"
+  },
+  "bestPhrase": "Dobrý deň (Good day — say it every single time you walk through a door)"
+}

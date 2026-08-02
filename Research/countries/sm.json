@@ -1,0 +1,464 @@
+{
+  "id": "sm",
+  "tagline": "The world's oldest republic — and it is not Italy",
+  "overview": "San Marino is a sovereign republic of about 34,000 people wrapped around Monte Titano, entirely surrounded by Italy, with its own head of state changing twice a year and a founding story that dates to AD 301. Daily life is Romagnol — the same food, dialect roots, coffee habits and volume as the Rimini coast half an hour downhill — but the politics, the pride and the paperwork are emphatically its own. Treat it as its own country rather than a scenic Italian day trip and everything else falls into place.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 3,
+    "directness": 3,
+    "personalSpace": 2,
+    "hierarchy": 2,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "Buongiorno",
+    "roman": "Buongiorno",
+    "english": "Good day / Hello",
+    "note": "A firm handshake with eye contact on a first meeting; two light cheek kisses, left cheek first, once you're in the social circle."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Italian is the only official language, and the older generation still speaks a Romagnol dialect at home. The words are Italian; the identity underneath them is not.",
+      "rules": [
+        {
+          "title": "Greet the room, not just the counter",
+          "body": "Walking into a bar, a bakery or a small shop without a 'buongiorno' — 'buonasera' from about four in the afternoon — is the one thing that reliably reads as rude. Say it to the room, not just to whoever serves you, and drop an 'arrivederci' on the way out even if you bought nothing. In a country this small the shopkeeper is somebody's aunt.",
+          "severity": "important",
+          "do": "Say 'buongiorno' entering any shop or bar and 'arrivederci' leaving",
+          "dont": "Don't walk in silently and start browsing or pointing at things"
+        },
+        {
+          "title": "Two kisses, and only once you're in",
+          "body": "First introductions are a handshake with direct eye contact, including between men and women. Cheek kisses — two, left cheek meeting theirs first, more air than contact — arrive once you've been absorbed into a friendship group, which in San Marino can be startlingly fast. Men kiss men only within family and close friendships; otherwise it's a handshake and a hand on the shoulder.",
+          "severity": "good-to-know",
+          "do": "Shake hands first, and follow their lead if they lean in for kisses",
+          "dont": "Don't initiate cheek kisses at a first business meeting"
+        },
+        {
+          "title": "Never call a Sammarinese Italian",
+          "body": "This is the single most important social rule in the country. San Marino has been independent since long before Italy existed, has its own citizenship, army, football team and head of state, and the assumption that it is a picturesque Italian province lands badly every time. Ask instead which of the nine castelli — Serravalle, Borgo Maggiore, Domagnano and the rest — someone is from.",
+          "severity": "essential",
+          "do": "Say 'here in San Marino' and ask which castello someone comes from",
+          "dont": "Don't describe the country as a region, a town or a part of Italy"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "The food is Romagnol: piadina flatbread, hand-rolled pasta, Sangiovese, and the layered wafer-and-chocolate torta tre monti named for the three towers. Meal times are fixed and coffee has rules.",
+      "rules": [
+        {
+          "title": "Lunch at one, dinner at half past eight",
+          "body": "Kitchens serve roughly 12:30 to 14:00 and again from about 19:30, and outside those windows you're limited to a bar sandwich or a piadina counter. Turning up at six expecting dinner marks you as a tourist off the coach; if you're hungry early, aperitivo from around 18:30 with a spritz and something salty is the local answer.",
+          "severity": "important",
+          "do": "Book dinner from 19:30 onwards, and treat aperitivo as the early option",
+          "dont": "Don't expect a restaurant kitchen to serve you at 17:00 or 15:30"
+        },
+        {
+          "title": "Cappuccino before eleven, espresso after",
+          "body": "Milky coffee belongs to breakfast; ordering a cappuccino after a meal is the classic giveaway, and while nobody will refuse you, they will clock it. After lunch or dinner it's a caffè — an espresso — often drunk standing at the bar in under a minute, which is also cheaper than sitting at a table.",
+          "severity": "good-to-know",
+          "do": "Order an espresso after meals and drink it standing at the bar",
+          "dont": "Don't order a cappuccino to finish a lunch or dinner"
+        },
+        {
+          "title": "The coperto is not a tip",
+          "body": "Most bills carry a 'coperto' — a small per-person cover charge for bread and the table — and sometimes a 'servizio'. Neither is a gratuity going to your waiter, but neither obliges you to add a percentage either; rounding up is the local habit. Splitting a bill item by item is considered faintly grim; groups either divide it evenly or one person quietly pays.",
+          "severity": "good-to-know",
+          "do": "Round up the bill and split it evenly if you're in a group",
+          "dont": "Don't itemise who had what, and don't treat the coperto as a service charge"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Being invited into a Sammarinese home is a genuine mark of acceptance in a country where social life mostly happens in bars and piazzas. Arrive with something and expect to be overfed.",
+      "rules": [
+        {
+          "title": "Say permesso at the threshold",
+          "body": "Pausing on the doorstep and saying 'permesso' — may I — before you step inside is the standard courtesy, and your host will wave you in. Shoes generally stay on unless you see a rack by the door or slippers offered. Compliment the house once, sincerely, and let your host seat you rather than choosing a chair.",
+          "severity": "good-to-know",
+          "do": "Say 'permesso' at the door and wait to be shown where to sit",
+          "dont": "Don't kick your shoes off unprompted or wander into other rooms"
+        },
+        {
+          "title": "Pastries, wine or flowers — but count them",
+          "body": "A tray of pastries from a pasticceria is the classic Sunday gift, or a decent bottle of Sangiovese or Moscato. Flowers work too, with two local rules: give an odd number, and never chrysanthemums, which are strictly for cemeteries and funerals here. Something from your own country is always well received and gets you a long conversation.",
+          "severity": "important",
+          "do": "Bring pastries, a good bottle, or an odd number of flowers",
+          "dont": "Don't bring chrysanthemums, or an even-numbered bunch of anything"
+        },
+        {
+          "title": "Refuse twice, accept the third time",
+          "body": "Offers of food, coffee, more wine and a lift home are repeated as a matter of good manners, and a first 'no thank you' is heard as politeness rather than a decision. If you genuinely don't want more, decline warmly and repeatedly with a hand on your chest. If you do want it, one round of token hesitation is the expected choreography.",
+          "severity": "good-to-know",
+          "do": "Decline warmly more than once if you really mean it",
+          "dont": "Don't assume the first offer was the only one you were going to get"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Romagnol conversation is loud, physical, funny and fast — and in a country of 34,000 people, absolutely everything you say gets around. Both facts matter.",
+      "rules": [
+        {
+          "title": "Lei for strangers, tu when invited",
+          "body": "Use the formal 'lei' with anyone you've just met, anyone older, and in every shop, office and restaurant. The shift to the informal 'tu' is offered, usually with 'diamoci del tu', and you follow rather than lead. Professional titles matter more than in English — 'dottore' or 'dottoressa' is used for anyone with a degree, not only doctors.",
+          "severity": "important",
+          "do": "Start with 'lei' and switch to 'tu' only when they suggest it",
+          "dont": "Don't use 'tu' with an older person or an official on first meeting"
+        },
+        {
+          "title": "Volume and hands are not anger",
+          "body": "Two people shouting across a bar with both hands in the air are almost certainly discussing lunch. Interruption is participation, not rudeness, and waiting politely for a gap in the conversation will keep you silent all evening. Match the energy, jump in, and don't read raised voices as an argument you should defuse.",
+          "severity": "good-to-know",
+          "do": "Jump into the conversation rather than waiting for a polite pause",
+          "dont": "Don't apologise for interrupting or step in to calm a loud exchange"
+        },
+        {
+          "title": "In a country of 34,000, never name names",
+          "body": "Everyone is a cousin, a neighbour or a former classmate of everyone else, which makes casual criticism a genuine hazard — complain about a named restaurant, a builder or a politician and you will be talking to their relative within the week. Sammarinese are candid among themselves and discreet with outsiders; copy the second half.",
+          "severity": "important",
+          "do": "Keep complaints general and let locals raise names first",
+          "dont": "Don't criticise a named person, business or politician to someone new"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "La bella figura crosses the border intact: people here dress deliberately, even to buy bread. The one local twist is that your outfit also has to survive a very steep mountain.",
+      "rules": [
+        {
+          "title": "Put together beats comfortable",
+          "body": "Sportswear outside sport, flip-flops away from a pool and beach clothes in a restaurant all read as sloppiness rather than relaxation. Smart casual — decent shoes, a shirt or a good knit, a jacket in the evening — covers almost everything, and evenings on Monte Titano are cooler and windier than the coast below.",
+          "severity": "important",
+          "do": "Dress a notch smarter than you would at home, and bring a jacket",
+          "dont": "Don't wear gym clothes, flip-flops or beachwear to dinner"
+        },
+        {
+          "title": "Shoulders and knees inside the churches",
+          "body": "The Basilica del Santo and the church of San Francesco are working Catholic churches, not exhibits. Cover shoulders and knees, take hats off inside, keep your voice down and don't wander about during a service. A light scarf in your bag solves this in August, when the temptation to arrive in a vest top is strongest.",
+          "severity": "important",
+          "do": "Carry a scarf to cover shoulders before entering any church",
+          "dont": "Don't walk around a church in shorts and a vest, or during mass"
+        },
+        {
+          "title": "Wear shoes that handle Monte Titano",
+          "body": "The historic centre is a near-vertical stack of cobbles, stone stairs and polished flagstones, and the path along the three towers is genuinely steep with unfenced drops. Heels and smooth-soled shoes are a hospital visit waiting to happen, and the weather on the summit can be twenty degrees and windy while Rimini bakes.",
+          "severity": "good-to-know",
+          "do": "Wear grippy flat shoes and pack a layer for the summit",
+          "dont": "Don't tackle the towers path in heels, sandals or smooth soles"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "The economy runs on banking, ceramics, precision manufacturing in Serravalle and tourism on the mountain, with thousands of Italians commuting across the invisible border every day. It is a small pond, and reputation is the currency.",
+      "rules": [
+        {
+          "title": "Be on time, then relax into it",
+          "body": "Arrive punctually for a business meeting — this is northern Italy's working culture, not a Mediterranean cliché — and then expect the first ten minutes to be coffee, family and football rather than the agenda. Rushing straight to business reads as cold. Bring cards; they are exchanged casually, without ceremony.",
+          "severity": "important",
+          "do": "Turn up on time and give the opening small talk its ten minutes",
+          "dont": "Don't open with your proposal before the coffee has arrived"
+        },
+        {
+          "title": "Introductions beat cold emails",
+          "body": "In a market of 34,000 people, a warm introduction from someone known is worth more than any amount of outreach, and an unsolicited email will simply sit there. WhatsApp is entirely normal for business here, including voice notes, and a reply that comes at nine in the evening is not a boundary violation.",
+          "severity": "important",
+          "do": "Get introduced by a mutual contact and follow up on WhatsApp",
+          "dont": "Don't rely on cold email, and don't be startled by late-evening replies"
+        },
+        {
+          "title": "Mind the afternoon pause and August",
+          "body": "Outside the tourist-facing historic centre, plenty of shops and offices close for a couple of hours from around one, banks shut early, and mid-August thins the country out for Ferragosto. Public offices keep short mornings. Plan errands and meetings before lunch, and confirm anything scheduled in the second half of August.",
+          "severity": "good-to-know",
+          "do": "Do business in the morning and confirm anything in mid-August",
+          "dont": "Don't count on shops or offices outside the centre being open at 14:00"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Two practical facts shape a visit: the historic centre is on top of a mountain with restricted traffic, and the border with Italy is a road sign rather than a checkpoint.",
+      "rules": [
+        {
+          "title": "Park below and take the cable car up",
+          "body": "The walled historic centre restricts vehicle access and its lanes are barely wider than a car mirror, so leave the car in one of the numbered public car parks and walk up, or park at Borgo Maggiore and take the funivia — a two-minute cable car with a view worth the fare on its own. Driving up hoping to find a space by your hotel is a slow, expensive mistake.",
+          "severity": "important",
+          "do": "Use the numbered car parks or the Borgo Maggiore cable car",
+          "dont": "Don't drive into the walled centre looking for street parking"
+        },
+        {
+          "title": "The border is a sign, the stamp is a souvenir",
+          "body": "There is no passport control coming in from Rimini — you'll notice a sign, a flag and a change in the road markings. If you want the stamp, you buy it at the state tourist office in the historic centre for a few euros; it is a keepsake with no legal status. San Marino uses the euro and mints its own coins, but it is not in the EU, so there are duty limits on what you can carry back across.",
+          "severity": "good-to-know",
+          "do": "Get the souvenir stamp at the state tourist office in the centre",
+          "dont": "Don't look for a border post, or blow past duty limits on the way out"
+        },
+        {
+          "title": "Evenings are for the passeggiata",
+          "body": "Between about six and eight the country strolls — up the Contrada, around Borgo Maggiore's piazza, in and out of bars for an aperitivo. Join it: it's how you actually see the place once the day-trip coaches have gone. After eleven, residential streets inside the walls go quiet, and people genuinely live behind those shopfronts.",
+          "severity": "good-to-know",
+          "do": "Stay past six and walk the centre once the coaches have left",
+          "dont": "Don't make noise in the walled streets late at night — people live there"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Catholicism, a very old constitution and a fierce sense of sovereignty are the three pillars. Two of them can be discussed cheerfully; the third has a sore spot.",
+      "rules": [
+        {
+          "title": "The civic calendar is a real thing",
+          "body": "3 September, the feast of Saint Marinus and the country's founding day, is the national holiday: a medieval procession, flag-throwing and the historic crossbow tournament, the Palio delle Balestre. 1 April and 1 October bring the investiture of the two new Captains Regent, the six-month heads of state, with a public ceremony worth planning around. Ferragosto on 15 August shuts much of the country.",
+          "severity": "good-to-know",
+          "do": "Time a visit for 3 September or a Captains Regent investiture",
+          "dont": "Don't expect normal business on 3 September or around 15 August"
+        },
+        {
+          "title": "Where the law actually stands",
+          "body": "Same-sex civil unions have been legal since 2018, conferring most of the rights of marriage though not the name; abortion was legalised after a referendum in 2021, ending one of Europe's last near-total bans. Practically, this is a relaxed, safe and unbothered place for LGBTQ+ visitors, with the usual small-town caveat that everyone will know who you had dinner with.",
+          "severity": "good-to-know",
+          "do": "Travel with the same ease you would anywhere in northern Italy",
+          "dont": "Don't assume a tiny Catholic republic means a hostile legal climate"
+        },
+        {
+          "title": "Don't do the tax haven joke",
+          "body": "San Marino spent years on international grey lists over banking secrecy, restructured its financial sector to get off them, and is thoroughly tired of the smuggling-and-tax-dodge routine from visitors. The related irritation is being treated as a novelty theme park rather than a country where people are born, work, vote and are buried.",
+          "severity": "important",
+          "do": "Ask about the Captains Regent, the Arengo, or the crossbow tournament",
+          "dont": "Don't joke about tax havens, smuggling or 'the world's smallest tax dodge'"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You tell a shopkeeper what a lovely corner of Italy this is. Why does the temperature drop?",
+      "options": [
+        "San Marino is culturally Austrian rather than Italian",
+        "You should have said it in the Romagnol dialect",
+        "San Marino is a sovereign republic, and the distinction matters enormously",
+        "Nothing is wrong — Sammarinese consider themselves Italian"
+      ],
+      "answer": 2,
+      "explain": "San Marino has been independent since long before Italy existed, with its own citizenship, head of state and army. Calling it part of Italy is the fastest way to sour a conversation.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "It's three in the afternoon and you order a cappuccino to finish lunch. What does that signal?",
+      "options": [
+        "That you take your coffee seriously",
+        "That you're a visitor — milky coffee belongs to breakfast",
+        "That you're avoiding alcohol, which is read as a health matter",
+        "Nothing at all — cappuccino is drunk all day here"
+      ],
+      "answer": 1,
+      "explain": "Cappuccino is a morning drink. After a meal it's a caffè, ideally drunk standing at the bar, which is also cheaper than table service.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You're invited to Sunday lunch at a Sammarinese home. What do you take?",
+      "options": [
+        "A tray of pastries from a pasticceria, or a good bottle of Sangiovese",
+        "A generous bunch of chrysanthemums from the market",
+        "Nothing — arriving empty-handed is the local expectation",
+        "A separate present for each child and nothing for the hosts"
+      ],
+      "answer": 0,
+      "explain": "Pastries or wine are the standard Sunday offering. Chrysanthemums are funeral flowers here, and any bunch should be an odd number of stems.",
+      "difficulty": 3,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Two locals in a bar are talking at volume with both hands moving. What's happening?",
+      "options": [
+        "An argument that is about to turn into a fight",
+        "A private negotiation you should move away from",
+        "A dialect exchange you're deliberately excluded from",
+        "An ordinary conversation — volume and hands aren't anger here"
+      ],
+      "answer": 3,
+      "explain": "Romagnol conversation is loud and physical, and interrupting is participation rather than rudeness. Waiting politely for a gap will keep you quiet all evening.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You want to visit the Basilica del Santo on a hot August afternoon. What do you wear?",
+      "options": [
+        "Anything you like — it functions as a tourist site now",
+        "Shoulders and knees covered, and hats off once inside",
+        "Full formal dress, with a jacket required for men",
+        "A scarf over the shoulders is enough; shorts are fine"
+      ],
+      "answer": 1,
+      "explain": "These are working Catholic churches. Covering shoulders and knees, removing hats and keeping quiet during services is expected of everyone, visitors included.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You need a hardware shop in Serravalle at two o'clock on a Tuesday. What should you expect?",
+      "options": [
+        "Everything open — there is no afternoon break in San Marino",
+        "Only the banks closed, with retail trading normally",
+        "Many shops outside the tourist centre shut until mid-afternoon",
+        "Shops closed all day, as Tuesday is the weekly rest day"
+      ],
+      "answer": 2,
+      "explain": "Away from the tourist-facing historic centre, a couple of hours' pause from around one is normal, and banks close early. Do errands in the morning.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You've driven up Monte Titano and the lanes are narrowing alarmingly. What's the plan?",
+      "options": [
+        "Park in one of the numbered car parks and walk or take the cable car",
+        "Carry on to your hotel door — access inside the walls is unrestricted",
+        "Leave the car in Rimini and take a bus for the whole trip",
+        "Park on the street inside the walls, where it's free for visitors"
+      ],
+      "answer": 0,
+      "explain": "The walled centre restricts vehicles and its lanes barely fit a car. The numbered car parks, or the funivia up from Borgo Maggiore, are how everyone actually arrives.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "Over dinner you make a joke about tax havens and duty-free perfume. How does it land?",
+      "options": [
+        "Well — it's a recognised point of national pride",
+        "Neutrally — nobody here thinks about it either way",
+        "Badly, because discussing taxation in public is legally restricted",
+        "Badly — it's a stereotype the country spent years shaking off"
+      ],
+      "answer": 3,
+      "explain": "San Marino restructured its banking sector to get off international grey lists and is weary of the joke. Ask about the Captains Regent or the crossbow tournament instead.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "You want a San Marino stamp in your passport. Where do you get one?",
+      "options": [
+        "At the border post on the road up from Rimini",
+        "At the police headquarters in Serravalle",
+        "At the state tourist office in the historic centre, for a small fee",
+        "Nowhere — San Marino does not issue stamps to visitors"
+      ],
+      "answer": 2,
+      "explain": "There is no border control with Italy at all. The stamp is a paid souvenir from the tourist office and carries no legal weight whatsoever.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "Your restaurant bill has a line reading 'coperto'. What is it?",
+      "options": [
+        "A gratuity already added, so you should leave nothing more",
+        "A per-person cover charge for bread and the table setting",
+        "A surcharge that applies only to non-resident diners",
+        "A fee for sitting at a table outside rather than at the bar"
+      ],
+      "answer": 1,
+      "explain": "The coperto covers bread and the place setting and isn't a tip. Rounding up is the normal gesture — percentage tipping is not part of the culture.",
+      "difficulty": 2,
+      "category": "dining"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Buongiorno",
+      "roman": "Buongiorno",
+      "english": "Good day / Hello",
+      "context": "Say it entering every bar and shop; 'buonasera' from late afternoon"
+    },
+    {
+      "native": "Grazie mille",
+      "roman": "Grazie mille",
+      "english": "Thank you very much",
+      "context": "Warmer than a bare 'grazie' and always well received"
+    },
+    {
+      "native": "Per favore",
+      "roman": "Per favore",
+      "english": "Please",
+      "context": "Attach it to any order or request, however small"
+    },
+    {
+      "native": "Mi scusi",
+      "roman": "Mi scusi",
+      "english": "Excuse me (formal)",
+      "context": "Getting attention or squeezing past on a narrow Titano lane"
+    },
+    {
+      "native": "Mi dispiace",
+      "roman": "Mi dispiace",
+      "english": "I'm sorry",
+      "context": "For a genuine apology, as opposed to 'excuse me'"
+    },
+    {
+      "native": "Arrivederci",
+      "roman": "Arrivederci",
+      "english": "Goodbye",
+      "context": "Say it leaving a shop even if you bought nothing"
+    }
+  ],
+  "etiquetteChecklist": [
+    "It's the Republic of San Marino, not a region of Italy",
+    "Park below and take the funivia up to the historic centre",
+    "Cappuccino before eleven, espresso after every meal",
+    "Wear proper shoes — Monte Titano is cobbles and stone steps",
+    "Get your souvenir passport stamp at the state tourist office",
+    "Cover shoulders and knees for the Basilica del Santo"
+  ],
+  "taboos": [
+    {
+      "title": "Calling San Marino part of Italy",
+      "why": "Independence is the country's entire founding identity. The correction will be polite the first time, and considerably cooler the second."
+    },
+    {
+      "title": "Tax haven and smuggling jokes",
+      "why": "San Marino spent years and real political effort getting off international financial grey lists, and the joke reduces a functioning country to a punchline."
+    },
+    {
+      "title": "Asking how to buy a Sammarinese passport",
+      "why": "Citizenship here is famously difficult, takes decades of residency, and cannot be bought at any price. The question implies the country is for sale."
+    },
+    {
+      "title": "Treating the walled centre as a theme park",
+      "why": "People live, work and go to school inside those walls. Late-night noise in the lanes, or wandering into private courtyards for a photo, lands as trespass rather than enthusiasm."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Fingers brushed forward under the chin",
+      "meaning": "'I don't care' or 'get lost' — dismissive and rude if aimed at someone",
+      "warning": true
+    },
+    {
+      "gesture": "Fingertips pinched together, hand shaken upwards",
+      "meaning": "'What on earth do you mean?' — the all-purpose Italian question gesture, entirely friendly",
+      "warning": false
+    },
+    {
+      "gesture": "The 'corna' — index and little finger extended",
+      "meaning": "Wards off bad luck when pointed down, but insults a man about his partner when aimed at him",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Abraham Lincoln was made an honorary citizen of San Marino in 1861 and wrote back to the Captains Regent, observing that although their state was small, it was one of the most honoured in history.",
+    "San Marino has two heads of state at once — the Captains Regent, elected for six-month terms and installed every 1 April and 1 October, a system running since 1243.",
+    "Napoleon offered San Marino more territory in 1797 and the republic politely declined, which is a large part of why it is still only 61 square kilometres.",
+    "In 1993 Davide Gualtieri scored against England after 8.3 seconds — the fastest goal in World Cup qualifying history — and San Marino still lost the match 7-1."
+  ],
+  "tipping": {
+    "summary": "No percentage tipping — round up, and check whether coperto or servizio is already on the bill",
+    "restaurant": "Round up, or a few euro left for genuinely good service",
+    "taxi": "Round up to the next euro",
+    "hotel": "€1-2 a bag; nothing routine for housekeeping",
+    "cafeBar": "Leave the small coins on the counter, or nothing at all"
+  },
+  "bestPhrase": "Buongiorno (Good day — say it walking into every bar and shop on Monte Titano and doors open)"
+}

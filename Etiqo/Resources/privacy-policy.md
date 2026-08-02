@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Last updated: [EFFECTIVE DATE]
+Last updated: 1 August 2026
 
 ## The short version
 
@@ -10,9 +10,9 @@ That is the whole policy in one paragraph. The rest of this page explains it pro
 
 ## Who we are
 
-Etiqo is made by [LEGAL ENTITY NAME], [ADDRESS / COUNTRY OF REGISTRATION].
+Etiqo is made by Brad Brunton, an individual developer based in Trail, British Columbia, Canada.
 
-If you have a question about privacy, write to [PRIVACY CONTACT EMAIL]. A real person reads it.
+If you have a question about privacy, write to sakaclothing.customerservice@gmail.com. A real person reads it.
 
 ## What Etiqo stores on your iPhone
 
@@ -70,7 +70,11 @@ One honest detail worth knowing. If you have iPhone backups turned on, iOS may i
 
 ## Children
 
-Etiqo is written for adult and teenage travellers, not for young children, and it is not directed to children. Because the app collects no personal information at all, there is nothing for us to collect from a child either.
+Etiqo is written for adult and teenage travellers. It is rated 13+, it is not listed in the App Store Kids Category, and it is not directed to children under 13.
+
+Etiqo collects no personal information from anyone, of any age. There is no account, no email address, no identifier and no transmission of anything off the device. That means there is nothing to collect from a child, nothing to disclose, and no circumstance in which we would need verifiable parental consent under the Children's Online Privacy Protection Act or its equivalents elsewhere.
+
+If you are a parent or guardian and you have a question about this, write to sakaclothing.customerservice@gmail.com.
 
 ## Your privacy rights
 
@@ -85,7 +89,7 @@ Those rights apply to data a company actually holds. We hold none. So:
 
 What you can do is control the copy on your own device, using the delete option above. That gives you the practical outcome those laws are aiming at, immediately and without asking anyone's permission.
 
-If you believe we have got something wrong here, contact us at [PRIVACY CONTACT EMAIL]. If you are in the EU or UK you also have the right to complain to your national data protection authority.
+If you believe we have got something wrong here, contact us at sakaclothing.customerservice@gmail.com. If you are in the EU or UK you also have the right to complain to your national data protection authority.
 
 ## Content in the app
 
@@ -97,6 +101,6 @@ If Etiqo ever changes what it stores or starts doing something new, we will upda
 
 ## Contact
 
-[LEGAL ENTITY NAME]
-[ADDRESS]
-[PRIVACY CONTACT EMAIL]
+Brad Brunton
+Trail, British Columbia, Canada
+sakaclothing.customerservice@gmail.com

@@ -1,8 +1,8 @@
 # Terms of Use
 
-Last updated: [EFFECTIVE DATE]
+Last updated: 1 August 2026
 
-These terms are the deal between you and [LEGAL ENTITY NAME] for using Cultra. By using the app you are agreeing to them. We have tried to write them in plain English, because terms you cannot read are not really terms at all.
+These terms are the deal between you and Brad Brunton for using Cultra. By using the app you are agreeing to them. We have tried to write them in plain English, because terms you cannot read are not really terms at all.
 
 ## The short version
 
@@ -82,7 +82,7 @@ Because you got Cultra from the App Store, a few things need saying about Apple:
 
 ## Law and disputes
 
-These terms are governed by the laws of [GOVERNING LAW JURISDICTION], without regard to conflict of laws rules, and the courts of [COURTS] will handle any dispute. If you are a consumer, this does not remove your right to the protections of the mandatory law of the country you live in, or your right to bring proceedings there.
+These terms are governed by the laws of the Province of British Columbia and the federal laws of Canada applicable in it, without regard to conflict of laws rules, and the courts of British Columbia will handle any dispute. If you are a consumer, this does not remove your right to the protections of the mandatory law of the country you live in, or your right to bring proceedings there.
 
 ## Changes
 
@@ -90,6 +90,6 @@ If we change these terms, we will update the date at the top and ship the new ve
 
 ## Contact
 
-[LEGAL ENTITY NAME]
-[ADDRESS]
-[SUPPORT CONTACT EMAIL]
+Brad Brunton
+Trail, British Columbia, Canada
+sakaclothing.customerservice@gmail.com

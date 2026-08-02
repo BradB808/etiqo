@@ -1,0 +1,464 @@
+{
+  "id": "tg",
+  "tagline": "Greet first, always: the transaction can wait",
+  "overview": "Togo is a 550km ribbon of a country that is barely 100km wide, and it changes completely as you travel it: Ewe and Mina-speaking, largely Christian and Vodun-practising in the humid south around Lomé, Kabiyè-speaking and heavily Muslim in the dry north. What holds it together is a greeting culture where skipping the hello is the real offence, not the request that follows it. French is the working language of every office, market stall and police checkpoint, and a few words of Ewe on top will get you treated like a guest rather than a customer.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 2,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 5,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "Bonjour, ça va ?",
+    "roman": "Bonjour, sa va",
+    "english": "Hello, how are you?",
+    "note": "A soft, unhurried handshake with the right hand, held while you ask after their health, their night and their family."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "In Togo the greeting is not a formality you get through, it is the price of admission to whatever you want next. Rushing it marks you as arrogant far more clearly than any language mistake.",
+      "rules": [
+        {
+          "title": "Greet before you ask for anything",
+          "body": "Whether you are buying tomatoes, entering an office or flagging a bus, you open with Bonjour monsieur or Bonjour madame, then spend twenty seconds on how they slept and how the family is. Only then do you say what you want. Skipping this gets you slower service, higher prices and a distinct chill, and nobody will tell you why.",
+          "severity": "important",
+          "do": "Open every interaction with Bonjour and a question about how they slept",
+          "dont": "Walk up to a stall or a desk and lead with your question"
+        },
+        {
+          "title": "The right hand does all the work",
+          "body": "Handshakes, banknotes, change, food, gifts and pointing all belong to the right hand; the left is reserved for bathroom hygiene and using it socially reads as a deliberate insult. If your right hand is genuinely full or wet, offer your wrist or forearm instead and say pardon, which Togolese do all day long. With an elder, steady your right forearm with your left hand as you shake.",
+          "severity": "essential",
+          "do": "Pass money, food and gifts with your right hand, every single time",
+          "dont": "Hand over cash or take change with your left hand"
+        },
+        {
+          "title": "Monsieur, Madame, and the day you were born",
+          "body": "Stay with Monsieur or Madame plus the surname, and vous rather than tu, until someone releases you from it; officials and bosses are often addressed as Patron or Chef. Ewe and Mina speakers traditionally also carry a name recording the day they were born, so Kodzo is a Monday boy, Yao a Thursday one, Kofi a Friday one and Ama a Saturday girl. Ask which name someone actually uses.",
+          "severity": "important",
+          "do": "Use Monsieur or Madame plus the surname and vous with anyone senior",
+          "dont": "Switch to first names and tu because the mood feels friendly"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Togolese food is built around a starchy staple and a sauce eaten with the right hand from a shared bowl. Lunch between noon and two is the serious meal; dinner is late, light and often bought from a street brazier.",
+      "rules": [
+        {
+          "title": "Rinse, pinch, dent, scoop",
+          "body": "A bowl of water comes round before the food: rinse your right hand in it. Then pinch a small ball of pâte, fufu or akoumé, press a dent into it with your thumb, use that to scoop the sauce, and swallow it without much chewing. Eat only from the part of the shared bowl directly in front of you rather than roaming across it, and never let your left hand touch the food.",
+          "severity": "important",
+          "do": "Wash your right hand in the bowl offered and eat from your own side",
+          "dont": "Reach across a communal bowl to pick out the piece you fancy"
+        },
+        {
+          "title": "The best pieces are aimed at you",
+          "body": "Guests are served first and the meat, the fish head and the largest portion will be pushed towards you; taking them is the polite response, not a greedy one. If you genuinely cannot eat more, leave a little and praise the cook rather than refusing the plate outright, because a flat no lands as a judgement on the household. Compliment the sauce specifically and you will be fed again tomorrow.",
+          "severity": "important",
+          "do": "Accept the piece your host singles out for you and eat some of it",
+          "dont": "Wave the plate away untouched because you are not hungry"
+        },
+        {
+          "title": "First drops go to the ancestors",
+          "body": "Sodabi, the fiery palm spirit of the south, and tchoukoutou, the millet beer drunk from calabashes in the north, both start with a splash tipped onto the ground for the ancestors before anyone drinks. Let your host pour and pass; the calabash goes round the group rather than staying with one person. Local beer in Lomé means Awooyo or Pils, and it arrives cold and enormous.",
+          "severity": "good-to-know",
+          "do": "Let your host pour the libation first, then drink when the calabash reaches you",
+          "dont": "Knock back the first shot of sodabi before the ground has had its share"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Togolese hospitality is generous in a country where most people have very little, so the guest's job is to accept gracefully and arrive prepared. Rural visits come with an extra layer of protocol that city visits do not.",
+      "rules": [
+        {
+          "title": "See the chief before you see the village",
+          "body": "Outside the cities, you present yourself to the village chief or his spokesman before you photograph, wander, research or work. Bring kola nuts, a bottle of gin or sodabi, or a modest cash gift, offered with the right hand, and explain who you are and why you came. Walking straight past this step is the single most common offence visitors commit in rural Togo, and it can shut a whole village to you.",
+          "severity": "essential",
+          "do": "Ask for the chief on arrival and present a small gift with your right hand",
+          "dont": "Start photographing a village before anyone in authority knows you exist"
+        },
+        {
+          "title": "Bring something useful, not something clever",
+          "body": "A bag of rice, sugar, powdered milk, cooking oil, a crate of soft drinks or biscuits and sweets for the children all land better than anything decorative. Say clearly that it is for the household. Skip alcohol entirely for a Muslim family in the north, and if you have brought photographs or gifts from home, hand them over at the end of the visit rather than the start.",
+          "severity": "important",
+          "do": "Turn up with rice, oil or drinks for the household and sweets for the kids",
+          "dont": "Bring a bottle of whisky to a Muslim household in the north"
+        },
+        {
+          "title": "Take the water and take the chair",
+          "body": "A glass or sachet of water arrives within seconds of you sitting down, and the best chair in the compound will be cleared for you. Both are the household's way of saying you are welcome, so take at least a sip and take the seat. Unlike much of Asia, shoes usually stay on in a Togolese home, but they come off before you step onto a sleeping mat and always at a mosque.",
+          "severity": "good-to-know",
+          "do": "Sip the water you are handed and sit where your host points you",
+          "dont": "Refuse the offered water and the good chair to seem undemanding"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Togolese conversation is warm, unhurried and full of indirection, and a no almost never arrives shaped like a no. Volume and impatience cost you standing; patience buys you help.",
+      "rules": [
+        {
+          "title": "The hiss is how people call you",
+          "body": "A short, sharp tsss or psss is the standard way to get a waiter's attention, hail a motorbike taxi or stop a passing friend, and it carries none of the rudeness it would at home. Use it yourself instead of clicking your fingers or shouting, and do not bristle when it is aimed at you across a market. Waving a whole hand also works; a single beckoning finger does not.",
+          "severity": "good-to-know",
+          "do": "Hiss softly to flag a zem driver or catch a waiter's eye",
+          "dont": "Snap your fingers or shout across a room to get service"
+        },
+        {
+          "title": "On va voir usually means no",
+          "body": "Refusing a foreigner outright feels rude, so a no comes dressed as on va voir, c'est possible, demain, or a smile and silence. Enthusiasm is the real signal: a genuine yes comes with detail, times and names attached. Ask open questions, ask again on a different day, and never force someone into a flat refusal in front of others.",
+          "severity": "important",
+          "do": "Ask when and how rather than whether, and judge by the level of detail",
+          "dont": "Treat on va voir as a commitment and build your plans on it"
+        },
+        {
+          "title": "Politics is their risk, not yours",
+          "body": "The Gnassingbé family has governed Togo since 1967, and the constitutional overhaul of 2024 and 2025 that moved real power to a parliamentary role is genuinely contested. Togolese discuss it freely among themselves, but a foreigner pushing the subject with a stranger, a driver or a hotel employee exposes them, not you. Football, food, family, music and the price of everything are all warmly received.",
+          "severity": "important",
+          "do": "Let Togolese raise politics themselves, and follow rather than lead",
+          "dont": "Interrogate a taxi driver about the president to see what he really thinks"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Togolese dress with real care, and turning up scruffy reads as a lack of respect for whoever you are meeting rather than as relaxed travel style. The south and the Muslim north have noticeably different expectations.",
+      "rules": [
+        {
+          "title": "Get something made in wax print",
+          "body": "Pagne, the printed wax cloth sold by the bolt in Lomé's Grand Marché, is the national dress code: bought by the six yards and turned into a tailored complet or shirt in a day or two for very little. Wearing it is read as a compliment, not costume, as long as you have it properly made rather than draped. For men, shorts in town read as beachwear or schoolboy uniform.",
+          "severity": "good-to-know",
+          "do": "Buy cloth at the Grand Marché and have a tailor cut you a shirt or dress",
+          "dont": "Wear shorts and a vest to anything that is not the beach"
+        },
+        {
+          "title": "Cover up for church, mosque and officialdom",
+          "body": "Sunday church in Togo is the smartest event of the week and people dress for it accordingly. Northern Togo is largely Muslim, so long sleeves, long trousers or skirts, and a headscarf for women at a mosque, with shoes left at the door. Ministries, police stations and banks will refuse to deal with anyone in a vest, shorts or flip-flops.",
+          "severity": "important",
+          "do": "Pack long trousers or a long skirt and a scarf for the north and for offices",
+          "dont": "Turn up at a mosque or a ministry in shorts and sandals"
+        },
+        {
+          "title": "Lomé's beach is for walking, not swimming",
+          "body": "The coast east and west of Lomé looks inviting and has a genuinely dangerous undertow and rip currents; drownings happen every year and there are no lifeguards on most of it. Treat the beach as a place to walk, eat grilled fish and watch football at sunset. Swimwear belongs at hotel pools and the guarded stretches, not on the beach road or in a restaurant.",
+          "severity": "essential",
+          "do": "Swim only at guarded hotel beaches and pools, never off open coastline",
+          "dont": "Wander into a shop or bar in swimwear or with your shirt off"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Togolese business is conducted in French, runs on hierarchy and personal relationships, and moves at the pace of the person most senior in the room. Lomé's port and its banking sector make it more internationally wired than its size suggests.",
+      "rules": [
+        {
+          "title": "Do the whole handshake circuit first",
+          "body": "Every meeting starts with a lap of the room, shaking each person's hand individually with your right hand and asking after their health, starting with the most senior. Business cards with a French side are expected and handed over with the right hand. Address everyone as Monsieur or Madame plus their surname, and let the senior person open the agenda.",
+          "severity": "important",
+          "do": "Shake every hand in the room individually before anyone sits down",
+          "dont": "Wave a general hello to the table and go straight into your pitch"
+        },
+        {
+          "title": "Be on time and expect to wait",
+          "body": "You should arrive punctually, and you should also assume the meeting will start late and that an official may keep you sitting for an hour without apology. Bring something to read and never show irritation, because visible impatience costs you far more than the lost hour. Ministries and banks run roughly 07:30 to 12:00 and 14:30 to 17:30, and empty completely over lunch.",
+          "severity": "important",
+          "do": "Arrive on time, bring a book, and stay relaxed when the delay comes",
+          "dont": "Complain about the wait or ask repeatedly how much longer it will be"
+        },
+        {
+          "title": "WhatsApp and mobile money run everything",
+          "body": "Contracts, quotes, invoices and site photos all arrive by WhatsApp, and you will be added to groups and expected to answer in the evening. Payments move through mobile money wallets, T-Money on Togocom and Flooz on Moov, far more than through cards or bank transfers. Buy a local SIM with your passport on arrival and register for mobile money on day one.",
+          "severity": "good-to-know",
+          "do": "Get a Togocom or Moov SIM at the airport and swap WhatsApp numbers early",
+          "dont": "Insist on email threads and wonder why nothing is moving"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Lomé runs on motorbikes and cash, and a lot of what visitors get wrong here is transport pricing and cameras. The rules that matter are simple and enforced by people with guns.",
+      "rules": [
+        {
+          "title": "Fix the zémidjan fare before you sit down",
+          "body": "Zémidjans, the yellow-shirted motorbike taxis universally shortened to zem, are how Lomé actually moves, and there is no meter. Name your destination, agree the price on the pavement, and only then get on; a short hop across town is a few hundred CFA francs. Almost no driver carries a passenger helmet, so buy your own if you plan to use them daily, and keep your bag on the side away from traffic.",
+          "severity": "important",
+          "do": "Agree the fare and the destination before you swing a leg over the bike",
+          "dont": "Get on first and settle the price when you arrive"
+        },
+        {
+          "title": "Cameras down near anything official",
+          "body": "Photographing the presidential palace, soldiers, police, the airport, the port, bridges and government buildings is prohibited, and doing it gets your phone taken and can get you detained for hours. People are a separate question: always ask first, expect a small fee at markets and in villages, and accept a refusal without arguing. At Akodessawa fetish market, a photo charge is standard and up front.",
+          "severity": "essential",
+          "do": "Ask permission before photographing anyone, and pay the market photo fee",
+          "dont": "Photograph soldiers, the palace, the port or the airport, even from a car"
+        },
+        {
+          "title": "Cash, small notes, and your ID on you",
+          "body": "Togo runs on CFA franc cash: cards work in the big Lomé hotels and almost nowhere else, and ATMs empty out at weekends and around public holidays. Break large notes whenever you can, because a stallholder will not have change for 10,000 CFA. Carry a passport copy for police checkpoints, and if an officer suggests a cadeau, stay friendly, stay slow, produce nothing, and it usually evaporates.",
+          "severity": "important",
+          "do": "Keep a fold of 500 and 1,000 CFA notes and a passport photocopy on you",
+          "dont": "Rely on cards outside the big hotels or on ATMs on a Sunday"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Togo is roughly half Christian, a fifth Muslim and a third traditional believer, and most people move between those without difficulty. Two things carry real legal weight for a visitor: the criminal code on same-sex relationships, and the security zone in the far north.",
+      "rules": [
+        {
+          "title": "Vodun is a religion, not a horror film",
+          "body": "Togo and neighbouring Benin are the homeland of Vodun, and it is practised openly alongside Christianity and Islam by a large share of the population. Shrines, sacred groves, fetish markets and initiation convents are places of worship with priests and congregations. Do not call it black magic or juju, do not pick up or rearrange objects at a shrine, and ask before you photograph anything.",
+          "severity": "important",
+          "do": "Treat a shrine the way you would a church, and ask a priest before entering",
+          "dont": "Handle ritual objects or joke about voodoo dolls at a fetish market"
+        },
+        {
+          "title": "Same-sex relationships are a criminal offence",
+          "body": "Togo's penal code criminalises same-sex sexual activity, with a penalty of one to three years in prison and a fine of 100,000 to 500,000 CFA francs, and there are no anti-discrimination protections. Prosecutions of foreigners are rare, but blackmail, extortion via dating apps and police harassment are documented. LGBTQ+ visitors travel safely here by being discreet in public and careful online.",
+          "severity": "essential",
+          "do": "Keep same-sex relationships private and be cautious with dating apps",
+          "dont": "Assume tolerance in a bar or hotel because nobody has said anything"
+        },
+        {
+          "title": "The far north needs written permission",
+          "body": "The Savanes region on the Burkina Faso border has been under a state of emergency since 2022 after attacks by armed groups crossing from the Sahel, and foreigners need written authorisation from the Ministry of the Armed Forces to travel there. Most Western governments advise against all travel within 30km of the Burkina border. Check the current position before booking anything north of Kara.",
+          "severity": "essential",
+          "do": "Check current advice and get written authorisation before entering Savanes",
+          "dont": "Drive north towards the Burkina border on the assumption it will be fine"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk up to a cloth stall in Lomé's Grand Marché. What comes first?",
+      "options": [
+        "Ask the price straight away so she knows you are a serious buyer",
+        "Smile, wave, and point at the bolt of fabric you want",
+        "Bonjour madame, then how she slept and how the family is, then business",
+        "Hand over a note and let her name her own price"
+      ],
+      "answer": 2,
+      "explain": "The greeting is the entry fee to the transaction in Togo. Twenty seconds of Bonjour and health questions buys you a warmer price and a better mood than any haggling technique.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "An elderly man offers his hand and your right hand is holding a bag of mangoes. What do you do?",
+      "options": [
+        "Shake with your left hand, it makes no practical difference",
+        "Shift the bag to your left, then shake with your right, left hand steadying your forearm",
+        "Nod, apologise and skip the handshake",
+        "Shake with your right while still gripping the bag"
+      ],
+      "answer": 1,
+      "explain": "The left hand is for bathroom hygiene, so using it socially reads as an insult. Supporting your right forearm with your left is the extra mark of respect for an elder.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "A shared bowl of pâte and sauce arrives, along with a bowl of water. What is the water for?",
+      "options": [
+        "Drinking with the meal, since the sauce is fiery",
+        "Thinning the sauce to your taste",
+        "Rinsing the bowl before the food is served into it",
+        "Rinsing your right hand, which is what you will eat with"
+      ],
+      "answer": 3,
+      "explain": "Pâte and fufu are eaten with the right hand: rinse it, pinch a ball, dent it with your thumb and use that to scoop sauce from the section of the bowl in front of you.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You are heading to a village near Kpalimé to photograph the waterfalls. Where do you go first?",
+      "options": [
+        "The chief's compound, with kola nuts or a bottle, to introduce yourself",
+        "The waterfall, and pay whoever is collecting money at the path",
+        "The nearest church, since permission there covers the village",
+        "Straight there, having bought a permit in Lomé"
+      ],
+      "answer": 0,
+      "explain": "Presenting yourself to the chief before you do anything is the core of rural Togolese protocol. Skipping it can close a whole village to you, and no one will explain why.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You ask a Togolese contact whether the paperwork will be ready by Friday. He says on va voir. What has he told you?",
+      "options": [
+        "Yes, and he is being modest about how easy it is",
+        "He did not catch the deadline and needs it repeated",
+        "Probably no, delivered politely so nobody is embarrassed",
+        "He wants a larger fee before he starts"
+      ],
+      "answer": 2,
+      "explain": "A flat refusal feels rude, so no arrives as on va voir, demain, or silence. A genuine yes comes loaded with times, names and specifics.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "It is 33 degrees and you have an appointment at a ministry in Lomé. What do you wear?",
+      "options": [
+        "Clean shorts and a T-shirt, since everyone understands the heat",
+        "Long trousers and a proper shirt, ideally one cut from wax print",
+        "A vest and sandals, because the offices are air conditioned",
+        "Beach clothes with a light shirt thrown over the top"
+      ],
+      "answer": 1,
+      "explain": "Togolese dress carefully and ministries turn away people in shorts and flip-flops. A tailored wax-print shirt is read as a compliment rather than as costume.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your Togolese business partner says he will send the signed contract over. How will it arrive?",
+      "options": [
+        "An email with a scanned PDF attached",
+        "By post to your hotel in Lomé",
+        "Hand delivered by a courier from the ministry",
+        "On WhatsApp, with a reply expected the same evening"
+      ],
+      "answer": 3,
+      "explain": "WhatsApp carries most Togolese business: quotes, invoices, site photos and approvals. Payments run through mobile money wallets rather than cards or transfers.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You spot a handsome official-looking building with soldiers at the gate. What do you do about the photo?",
+      "options": [
+        "Put the camera away; military and government sites are off limits",
+        "Take one quickly from waist height so nobody notices",
+        "Ask the soldier and offer 1,000 CFA for permission",
+        "Shoot it from a moving zem as you pass"
+      ],
+      "answer": 0,
+      "explain": "Photographing the palace, the port, the airport, bridges, police and soldiers is prohibited in Togo, and being caught means a confiscated phone and possibly hours of questioning.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "A zémidjan driver pulls up outside your hotel in Lomé. What is your first move?",
+      "options": [
+        "Get on; zem fares are set by distance across the city",
+        "Ask for the passenger helmet the law says he carries",
+        "Name your destination and agree the price before you sit down",
+        "Hand him 5,000 CFA and sort out the change at the other end"
+      ],
+      "answer": 2,
+      "explain": "There is no meter and no fixed tariff, so the fare is settled on the pavement. Drivers almost never carry a spare helmet, so buy your own if you plan to ride often.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "At Akodessawa fetish market in Lomé, a stallholder is laying out dried animal parts. What is the right approach?",
+      "options": [
+        "Photograph away; it is a public market in a tourist guidebook",
+        "Ask permission, pay the stated photo fee, and treat it as a working religious supplier",
+        "Bargain hard for a souvenir to take home as a talking point",
+        "Laugh it off as staged tourist theatre and move on"
+      ],
+      "answer": 1,
+      "explain": "Akodessawa supplies Vodun practitioners across West Africa and is a place of worship as much as a market. A photo fee is standard, stated up front, and paying it is part of the courtesy.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Bonjour",
+      "roman": "Bon-zhoor",
+      "english": "Hello / good morning",
+      "context": "The universal opener; say it before every single request"
+    },
+    {
+      "native": "Ŋdi",
+      "roman": "N-di",
+      "english": "Good morning (Ewe and Mina)",
+      "context": "Delights people in Lomé; switch to Ŋdɔ after midday"
+    },
+    {
+      "native": "Merci beaucoup",
+      "roman": "Mer-see boh-koo",
+      "english": "Thank you very much",
+      "context": "Akpé is the Ewe version and worth using in the south"
+    },
+    {
+      "native": "S'il vous plaît",
+      "roman": "Seel voo pleh",
+      "english": "Please",
+      "context": "Also how you politely flag a waiter or a zem driver"
+    },
+    {
+      "native": "Pardon",
+      "roman": "Par-don",
+      "english": "Sorry / excuse me",
+      "context": "Covers bumping someone, squeezing past and asking a favour"
+    },
+    {
+      "native": "Au revoir",
+      "roman": "Oh ruh-vwar",
+      "english": "Goodbye",
+      "context": "You will also hear on est ensemble as a warm sign-off"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Greet with Bonjour and a health question before asking for anything",
+    "Right hand only for handshakes, money, food and gifts",
+    "Agree the zémidjan fare before you get on the bike",
+    "Carry small CFA notes; cards work almost nowhere outside big hotels",
+    "No photos of the palace, soldiers, the port or the airport",
+    "In a village, present yourself to the chief before doing anything else"
+  ],
+  "taboos": [
+    {
+      "title": "Handing anything over with the left hand",
+      "why": "The left hand is reserved for bathroom hygiene, so passing money, food or a gift with it reads as a calculated insult rather than an oversight."
+    },
+    {
+      "title": "Photographing soldiers or state buildings",
+      "why": "The palace, the port, the airport, bridges and anyone in uniform are all off limits. Getting caught means a confiscated phone and, at worst, several hours in a police station."
+    },
+    {
+      "title": "Pressing a stranger on the president",
+      "why": "The Gnassingbé family has held power since 1967 and the subject is genuinely risky for Togolese. Your curiosity puts the driver or waiter answering you in a difficult position."
+    },
+    {
+      "title": "Open same-sex affection",
+      "why": "Same-sex sexual activity carries one to three years in prison under the penal code. Discretion protects both you and any Togolese person you are with, who has far more to lose."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "The finger-snap handshake",
+      "meaning": "A southern Togolese handshake that ends by sliding your middle finger against theirs and snapping. Let your counterpart lead it; a fumbled attempt is charming, an unrequested one is odd.",
+      "warning": false
+    },
+    {
+      "gesture": "A sharp hiss, tsss",
+      "meaning": "The standard way to call a waiter, hail a zem or catch a friend's eye. Completely neutral here, and better than clicking your fingers.",
+      "warning": false
+    },
+    {
+      "gesture": "Beckoning palm up with one finger",
+      "meaning": "How you call an animal or a small child. The adult version is palm down with the whole hand scooping towards you.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Togo is 550km long and barely 100km wide, and Lomé is the only African capital that sits right on an international border: you can walk from the city centre into Ghana.",
+    "The Nana Benz, the women who ran the wax-cloth trade out of Lomé's Grand Marché, were nicknamed for the Mercedes-Benz cars their profits bought.",
+    "Akodessawa in Lomé is the largest fetish market in the world, supplying the raw materials of Vodun practice to buyers across West Africa.",
+    "In Ewe tradition your first name records the day you were born, so a room full of Kofis is a room full of Friday babies."
+  ],
+  "tipping": {
+    "summary": "Never obligatory, genuinely appreciated: round up and keep small notes on you",
+    "restaurant": "5 to 10 percent in Lomé restaurants; coins at a maquis",
+    "taxi": "Agree the fare first; no tip expected on top of it",
+    "hotel": "500 CFA a bag, 1,000 CFA a night for housekeeping",
+    "cafeBar": "Leave the small change from your round behind"
+  },
+  "bestPhrase": "Ŋdi (n-dee) is good morning in Ewe and Mina, and it changes how a stranger treats you"
+}

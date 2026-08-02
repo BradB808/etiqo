@@ -1,0 +1,464 @@
+{
+  "id": "va",
+  "tagline": "The smallest country on earth, run on silence and sleeves",
+  "overview": "Vatican City is a sovereign state of about 0.49 square kilometres with a few hundred citizens, and it is simultaneously the headquarters of a religion with more than a billion members. That means every rule you meet is a church rule wearing a state uniform: the dress code, the enforced silence, the security queues and the photography ban all exist because this is a place of worship that happens to hold one of the greatest art collections in Europe. Behave as a guest in somebody else's cathedral and you will not put a foot wrong.",
+  "cultureProfile": {
+    "formality": 5,
+    "punctuality": 4,
+    "directness": 3,
+    "personalSpace": 3,
+    "hierarchy": 5,
+    "expressiveness": 2
+  },
+  "greeting": {
+    "native": "Buongiorno",
+    "roman": "Buongiorno",
+    "english": "Good day",
+    "note": "A handshake and eye contact for lay staff; for a priest or bishop a slight bow of the head is plenty, and kissing a ring is optional and rather old-fashioned."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Latin is the official language of the Holy See but Italian runs the place day to day, and this is one of the most multilingual square kilometres on the planet. Politeness here is Italian politeness with clerical titles laid on top.",
+      "rules": [
+        {
+          "title": "Buongiorno before anything else",
+          "body": "Italians open every interaction with a greeting and the Vatican is no exception: buongiorno before the late afternoon, buonasera after it, to the guard on the gate, the person at the ticket desk and the sacristan. Launching straight into a question in English is the most common visitor mistake here and gets you noticeably slower service. Buonanotte is only for leaving at night.",
+          "severity": "important",
+          "do": "Open with buongiorno or buonasera before you ask anything at all",
+          "dont": "Walk up to staff and start with 'Do you speak English?'"
+        },
+        {
+          "title": "Clerical titles are easy to get right",
+          "body": "A priest is Padre, or Father plus his first name; a monsignor is Monsignore; a bishop is Your Excellency; a cardinal is Your Eminence, or Cardinal plus surname. A nun is Sister, or Suora. Nobody will be wounded if you get it wrong, but using a title at all marks you as someone who understands where they are standing. The Pope is Your Holiness or Holy Father.",
+          "severity": "good-to-know",
+          "do": "Use Father, Sister, Monsignore or Your Eminence when you know the rank",
+          "dont": "Address a cardinal as 'sir' or call a nun by her first name alone"
+        },
+        {
+          "title": "Swiss Guards are soldiers on duty",
+          "body": "The men in the striped Renaissance uniform are a working military corps responsible for protecting the Pope, and they carry rather more than the halberd. Do not touch them, drape an arm over one for a photograph, or step past them through a restricted gate. A picture from a respectful distance is fine, and they will answer a polite question, usually in several languages.",
+          "severity": "important",
+          "do": "Photograph the Guard from a step back and ask directions politely",
+          "dont": "Put an arm round a Swiss Guard or grab the halberd for a picture"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "There is almost nowhere to eat inside the walls, which catches out visitors planning a six-hour museum day. The food culture that matters here is Roman, and the one genuinely Vatican dining rule concerns communion.",
+      "rules": [
+        {
+          "title": "Eat before you go in",
+          "body": "The Vatican Museums route runs several kilometres one way with no re-entry, and the only options inside are a couple of crowded self-service cafeterias. Eat properly beforehand in Borgo Pio or Prati, then refill your bottle at the free drinking fountains in the Cortile della Pigna and around St Peter's Square. Rome's public nasoni water is cold, safe and endless.",
+          "severity": "important",
+          "do": "Have lunch before you enter and carry a refillable water bottle",
+          "dont": "Plan to eat well inside the Museums; there is nothing worth the queue"
+        },
+        {
+          "title": "St Peter's Square is not a picnic site",
+          "body": "Spreading a full lunch across Bernini's colonnade steps, or lounging shirtless in the sun, will get you moved on by the Gendarmerie, and Rome enforces similar decorum rules on its own monuments. A bottle of water and a quiet sit on the low stone are fine. Alcohol in the square is not, and neither is a picnic blanket.",
+          "severity": "important",
+          "do": "Stick to water and eat your lunch outside the colonnade",
+          "dont": "Lay out a picnic or sunbathe on the steps of St Peter's Square"
+        },
+        {
+          "title": "Communion is not a souvenir",
+          "body": "Mass in St Peter's is open to anyone, but the Eucharist is for practising Catholics. If you are not one, stay in your seat, or join the line with your arms crossed over your chest to receive a blessing instead, which is a recognised and welcome option. Catholics intending to receive fast from food and drink, water and medicine excepted, for one hour beforehand.",
+          "severity": "important",
+          "do": "Cross your arms over your chest if you want a blessing rather than the host",
+          "dont": "Join the communion line for the experience if you are not Catholic"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "The Vatican's version of hospitality is the papal audience: free, ticketed, and surrounded by people trying to sell you one. Everything else rests on the understanding that you are a guest in a working church.",
+      "rules": [
+        {
+          "title": "Audience tickets are free, always",
+          "body": "The Wednesday General Audience and the Sunday Angelus from the apostolic palace window at midday are both free. Audience tickets come from the Prefecture of the Papal Household, requested in advance or collected in person at the bronze door the day before, and cost nothing at all. Anyone selling you 'papal audience tickets' is selling you a tour package you did not ask for.",
+          "severity": "important",
+          "do": "Request free audience tickets from the Prefecture of the Papal Household",
+          "dont": "Pay a tout or a website for tickets that are handed out for nothing"
+        },
+        {
+          "title": "Bring your rosary to be blessed",
+          "body": "Taking rosaries, medals and crucifixes to a papal audience or a Mass to be blessed is completely normal and quietly expected, and it is the standard thing to bring home for a Catholic friend. Buy them from the Museums shops or the small shops in Borgo Pio rather than from street stalls. Hold them up during the final blessing and that is that.",
+          "severity": "good-to-know",
+          "do": "Buy a rosary in the Borgo and hold it up during the final blessing",
+          "dont": "Feel self-conscious about it; that is precisely what the blessing is for"
+        },
+        {
+          "title": "A Mass in progress is not a photo op",
+          "body": "St Peter's runs services in its side chapels all day, and the Blessed Sacrament Chapel on the right of the nave is reserved for silent prayer with no cameras and no sightseeing at all. If you walk into a Mass, either sit and stay or leave quietly. Cutting across in front of the altar mid-service, or filming the congregation, is what makes regulars visibly angry.",
+          "severity": "important",
+          "do": "Step round a service in progress and stay out of the prayer chapel",
+          "dont": "Walk through a Mass, or film people at prayer or at confession"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "The Vatican is polyglot, formal and quiet. Volume is the visitor's real giveaway, and the Sistine Chapel is where it goes most obviously wrong.",
+      "rules": [
+        {
+          "title": "Silenzio means silence, not a hush",
+          "body": "The Sistine Chapel is a consecrated chapel rather than a gallery, and staff enforce silence by clapping and calling 'Silenzio!' several times an hour. Guides are not permitted to speak inside, which is why they brief you in the room before. The crowd murmur you can hear is exactly what the guards are trying to stop, so look up, say nothing and move on.",
+          "severity": "important",
+          "do": "Get your briefing before you enter, then stand in silence inside",
+          "dont": "Whisper commentary to your friend in the Sistine Chapel; it carries"
+        },
+        {
+          "title": "Church politics is not small talk",
+          "body": "You may hold any view you like about the papacy, celibacy or the abuse crisis, and nobody in the Vatican will trouble you for it. But the people beside you in the queue are often pilgrims who saved for years to be there, and a great many staff are religious. Save the debate for a bar in Trastevere and keep your voice down inside the walls.",
+          "severity": "good-to-know",
+          "do": "Keep opinions about the church for conversations outside the colonnade",
+          "dont": "Crack jokes about the Pope or the abuse scandals inside the basilica"
+        },
+        {
+          "title": "Ask in Italian, get answered in English",
+          "body": "Vatican staff between them cover dozens of languages, and the confessionals in St Peter's are signed by language so you can find one in your own. Opening with 'Scusi, parla inglese?' rather than assuming gets you further and faster. Latin is the Holy See's language for documents, not for conversation, so resist the urge to try it as an icebreaker.",
+          "severity": "good-to-know",
+          "do": "Open with 'Scusi, parla inglese?' and let them switch for you",
+          "dont": "Assume everyone speaks English, or attempt Latin to be charming"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "The dress code is the most rigorously enforced rule in the Vatican and it applies from the entrance turnstile, not from the chapel door. Guards turn away thousands of people a year, in every season.",
+      "rules": [
+        {
+          "title": "Shoulders and knees, from the door",
+          "body": "Covered shoulders and covered knees are required throughout the Vatican Museums and St Peter's Basilica, all year, at any temperature. That rules out vest tops, spaghetti straps, shorts above the knee, mini skirts and anything low cut, for men and women alike. Guards hand out paper capes or send you away, and August heat has never once worked as an argument.",
+          "severity": "essential",
+          "do": "Wear trousers or a below-knee skirt and a top with actual sleeves",
+          "dont": "Rely on a shawl you plan to produce later; you are checked at entry"
+        },
+        {
+          "title": "Hats off inside the basilica",
+          "body": "Men remove hats and caps on entering St Peter's, as in any Catholic church, and everyone takes off sunglasses. Women have not been required to cover their heads for decades, so a veil is a personal choice rather than an expectation, except at some formal papal events. Religious head coverings are never something anyone is asked to remove.",
+          "severity": "important",
+          "do": "Take your cap and sunglasses off as you cross the threshold",
+          "dont": "Keep a baseball cap on inside the basilica or during an audience"
+        },
+        {
+          "title": "Dress up for a papal event",
+          "body": "For the Wednesday audience the ordinary code is enough, but for a canonisation, a papal Mass or a private audience the expectation rises to properly smart clothes: a jacket for men, a dark dress or trouser suit for women. Formal private audiences still specify black with a veil for women, a convention that now survives mainly for heads of state. When in doubt, dress as you would for a funeral.",
+          "severity": "good-to-know",
+          "do": "Pack one smart dark outfit if you are attending a papal Mass",
+          "dont": "Turn up to a canonisation in the trainers and shorts you toured in"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "The Holy See is a diplomatic and administrative machine that thinks in centuries, and its offices, the dicasteries, are formal, hierarchical and unhurried. Nothing here is achieved by cold call.",
+      "rules": [
+        {
+          "title": "Go through the proper channel",
+          "body": "Approaches to Vatican offices normally travel through your own bishops' conference, your country's embassy to the Holy See, or a religious order with standing. A direct email to a dicastery from a stranger usually goes nowhere at all. Letters are formal, in Italian or English, signed and posted on paper, with titles written out in full rather than abbreviated.",
+          "severity": "important",
+          "do": "Route a request through your embassy to the Holy See or your diocese",
+          "dont": "Cold-email a cardinal's office and expect an answer this month"
+        },
+        {
+          "title": "The Vatican works Roman hours",
+          "body": "Offices run roughly from eight in the morning until half past one, Monday to Friday, with some Saturday mornings. The Vatican Museums close on Sundays except the last Sunday of the month, when entry is free and the queue forms before dawn. Religious holidays close everything, and there are considerably more of them than in a secular calendar.",
+          "severity": "important",
+          "do": "Book meetings for the morning and check the liturgical calendar first",
+          "dont": "Plan a Sunday museum visit unless it is the last Sunday of the month"
+        },
+        {
+          "title": "Patience is the professional skill",
+          "body": "Decisions travel up a long chain and the institution is entirely comfortable letting a question sit for months. Chasing weekly reads as pushy and rarely speeds anything up; a polite follow-up every few weeks is the right rhythm. The person in front of you almost certainly cannot say yes on their own authority, so do not press them for one.",
+          "severity": "good-to-know",
+          "do": "Follow up every few weeks, politely, and keep the same contact",
+          "dont": "Push for an on-the-spot decision or escalate over someone's head"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Practically speaking, the Vatican is a security-screened attraction sitting inside a city with Europe's most industrious pickpockets. Getting the logistics right is most of a good visit.",
+      "rules": [
+        {
+          "title": "Book online or lose the morning",
+          "body": "Vatican Museums entry is timed and the walk-up queue routinely runs two to three hours in summer. Book on the official museums website, save the QR code, and arrive at your slot rather than early. St Peter's Basilica is free and needs no ticket, but has its own airport-style security screening under the colonnade, which has its own queue.",
+          "severity": "important",
+          "do": "Buy timed museum tickets on the official site and arrive at your slot",
+          "dont": "Join the standby line in July expecting to be inside within the hour"
+        },
+        {
+          "title": "The touts and the pickpockets",
+          "body": "The Museums approach, St Peter's Square and the 64 and 40 buses from Termini are the most heavily worked pickpocket routes in Rome. Wear your bag across your body and in front of you on the bus. The men who intercept you outside the Museums offering to skip the queue are selling overpriced tours, not tickets, and the 'free' bracelet or rosary pressed into your hand is not free.",
+          "severity": "important",
+          "do": "Carry your bag in front of you and buy tickets only from official sites",
+          "dont": "Accept a bracelet, rosary or 'gift' from anyone in the square"
+        },
+        {
+          "title": "Post your cards inside the walls",
+          "body": "Vatican City runs its own postal service, and cards carrying Vatican stamps must go into the yellow Poste Vaticane boxes in St Peter's Square or at the Museums, because Vatican stamps are not valid postage in Italy. Vatican post is famously quicker than its neighbour's. While you are there: bags over 40 by 35 by 15 centimetres go in the cloakroom, and selfie sticks, tripods and drones are all banned.",
+          "severity": "good-to-know",
+          "do": "Buy Vatican stamps and post cards in the yellow boxes inside the state",
+          "dont": "Drop a Vatican-stamped card into an Italian postbox; it will not travel"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Two things reliably get people removed by the Gendarmerie: cameras in the Sistine Chapel, and treating a place of worship as a stage. Both happen daily.",
+      "rules": [
+        {
+          "title": "No photos in the Sistine Chapel",
+          "body": "Photography and video are banned outright in the Sistine Chapel, and the ban is contractual as well as devotional: Nippon Television funded the restoration in exchange for image rights. Guards will make you delete shots and can have you escorted out. Everywhere else in the Museums and the basilica, photography without flash, tripod or selfie stick is perfectly fine.",
+          "severity": "essential",
+          "do": "Put your phone away in your pocket before you walk through the door",
+          "dont": "Try a quick discreet shot in the Sistine Chapel; they always see it"
+        },
+        {
+          "title": "Do not stage anything in the square",
+          "body": "St Peter's Square is sovereign territory policed by the Vatican Gendarmerie under Vatican law, and protests, banners, stunts and undressing have all ended in detention and prosecution. Drones are banned and the airspace above is closed. Even a harmless-looking piece of performance art will be handled as a security incident, not as a misunderstanding.",
+          "severity": "essential",
+          "do": "Keep any campaign, film project or stunt outside the colonnade",
+          "dont": "Unfurl a banner, fly a drone or stage a shoot in St Peter's Square"
+        },
+        {
+          "title": "Affection stays outside the walls",
+          "body": "Vatican law does not criminalise same-sex relationships and LGBTQ+ visitors face no legal risk here. What is out of place, for any couple, is kissing and cuddling inside a basilica or during a service, exactly as it would be in a church at home. Rome immediately outside the walls is relaxed and has a large, visible gay scene.",
+          "severity": "important",
+          "do": "Treat the basilica the way you would any place of worship at home",
+          "dont": "Kiss, cuddle or stretch out across the pews inside St Peter's"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "It is 34 degrees in August and you are heading to the Vatican Museums in a vest top and knee-length shorts. What happens?",
+      "options": [
+        "You are fine; the dress code only applies inside the Sistine Chapel",
+        "You are fine, because your shorts reach your knees",
+        "You are stopped at the entrance; shoulders must be covered too",
+        "You are waved through and handed a shawl to use later"
+      ],
+      "answer": 2,
+      "explain": "Shoulders and knees must both be covered from the entrance onwards, throughout the Museums and St Peter's. Guards issue paper capes or turn people away, and the heat is not an exception.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You are standing under Michelangelo's ceiling and everyone around you seems to be sneaking photos. What is the rule?",
+      "options": [
+        "No photography or video at all, and guards will make you delete it",
+        "Photos are fine without flash, as everywhere else in the Museums",
+        "Photos are allowed but video is not",
+        "Photos are allowed only if you bought the premium ticket"
+      ],
+      "answer": 0,
+      "explain": "The Sistine Chapel ban is absolute, and it is contractual as well as religious: Nippon Television funded the restoration in exchange for image rights.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "A man in the square offers you tickets to Wednesday's papal audience for 45 euro each. What is he selling?",
+      "options": [
+        "Genuine tickets; the Vatican charges for the good seats",
+        "Standing places, which are cheaper than seated ones",
+        "A legitimate booking fee for a Vatican reservation service",
+        "A tour package; the audience tickets themselves are free"
+      ],
+      "answer": 3,
+      "explain": "General Audience tickets come free from the Prefecture of the Papal Household, and the Sunday Angelus needs no ticket at all. Anyone charging you is bundling in a tour.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You need directions from a Vatican Museums attendant. How do you open?",
+      "options": [
+        "'Excuse me, do you speak English?' as you walk up",
+        "'Buongiorno' first, then your question in English",
+        "A wave to get her attention, then your question",
+        "'Salve, loquerisne Latine?' since Latin is the official language"
+      ],
+      "answer": 1,
+      "explain": "In Italy the greeting comes before everything, and it changes the tone of the whole exchange. Latin is for documents, not for talking to a ticket attendant.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "You are at Mass in St Peter's, you are not Catholic, and the congregation is going up for communion. What do you do?",
+      "options": [
+        "Join the line; visitors are welcome to take part in everything",
+        "Stay in your seat, or go up with your arms crossed for a blessing",
+        "Go up but decline the host with a shake of the head",
+        "Leave the basilica quietly before the line forms"
+      ],
+      "answer": 1,
+      "explain": "The Eucharist is for practising Catholics. Crossing your arms over your chest is a recognised way to ask for a blessing instead, and nobody will think anything of it.",
+      "difficulty": 3,
+      "category": "dining"
+    },
+    {
+      "q": "You have written postcards, bought Vatican stamps, and you are walking back into Rome. Where do they go?",
+      "options": [
+        "Into a yellow Poste Vaticane box before you leave the Vatican",
+        "Into any Italian red postbox; the two systems are linked",
+        "Into your hotel's outgoing mail tray, which is simplest",
+        "Into a box at Roma Termini, which handles international mail"
+      ],
+      "answer": 0,
+      "explain": "Vatican stamps are not valid postage in Italy, so cards must go into the yellow Vatican boxes. As a bonus, Vatican post has a long-standing reputation for being faster.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "Your guide stops outside the Sistine Chapel and explains the ceiling in detail before you go in. Why there?",
+      "options": [
+        "The acoustics inside make explanation impossible",
+        "It saves the group's timed entry allowance",
+        "The chapel is too dark to see anything while listening",
+        "Guides are not allowed to speak inside; silence is enforced"
+      ],
+      "answer": 3,
+      "explain": "The Sistine Chapel is a consecrated chapel and silence is required. Guards call 'Silenzio!' several times an hour, and guides brief their groups in the room before.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You have one free day in Rome and it is a Sunday in the middle of the month. What can you see in the Vatican?",
+      "options": [
+        "Everything; the Vatican Museums keep normal hours on Sundays",
+        "The Museums only, since the basilica closes for services",
+        "St Peter's Basilica and the square; the Museums are closed",
+        "Nothing at all; the whole state closes on Sundays"
+      ],
+      "answer": 2,
+      "explain": "The Vatican Museums close on Sundays except the last Sunday of the month, when entry is free and the queue starts before dawn. St Peter's stays open and free.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "You are wearing a sun hat and sunglasses and about to walk into St Peter's Basilica. What is expected?",
+      "options": [
+        "Nothing; headwear is a personal matter inside churches",
+        "Women should cover their heads and men should not",
+        "Sunglasses off, hats on, to avoid touching the artworks",
+        "Men remove hats, and everyone takes off sunglasses"
+      ],
+      "answer": 3,
+      "explain": "Hats come off for men in any Catholic church and sunglasses come off for everyone. Head coverings for women stopped being required decades ago.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Someone in St Peter's Square ties a bracelet round your wrist and smiles warmly. What is happening?",
+      "options": [
+        "A pilgrimage tradition; a small donation is customary afterwards",
+        "A blessing offered by a lay confraternity, and it is free",
+        "A well-worn hustle; you will be pressed for money in a moment",
+        "A queue marker showing you have cleared security"
+      ],
+      "answer": 2,
+      "explain": "The 'free' bracelet and rosary routine works the square daily, alongside touts and pickpockets. Keep your hands to yourself and your bag in front of you.",
+      "difficulty": 1,
+      "category": "publicLife"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Buongiorno",
+      "roman": "Buongiorno",
+      "english": "Hello / good day",
+      "context": "Say it first, to everyone, until the late afternoon"
+    },
+    {
+      "native": "Grazie mille",
+      "roman": "Grazie mille",
+      "english": "Thank you very much",
+      "context": "Grazie alone is fine; mille adds a bit of warmth"
+    },
+    {
+      "native": "Per favore",
+      "roman": "Per favore",
+      "english": "Please",
+      "context": "Goes on the end of the request, just as in English"
+    },
+    {
+      "native": "Mi scusi",
+      "roman": "Mi scusi",
+      "english": "Excuse me / I'm sorry",
+      "context": "Getting attention, apologising, or squeezing past someone"
+    },
+    {
+      "native": "Arrivederci",
+      "roman": "Arrivederci",
+      "english": "Goodbye",
+      "context": "Formal and correct; save 'ciao' for people you know"
+    },
+    {
+      "native": "Permesso",
+      "roman": "Permesso",
+      "english": "May I come through?",
+      "context": "The magic word in a Vatican Museums crush"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Shoulders and knees covered from the entrance, not just the chapel",
+    "Phone away in the Sistine Chapel: no photos, no video, no talking",
+    "Book timed Vatican Museums tickets on the official site well ahead",
+    "Papal audience tickets are free from the Prefecture; touts are not",
+    "Men take hats off inside St Peter's, and sunglasses off too",
+    "Bags over 40x35x15 cm go in the cloakroom; no selfie sticks or tripods"
+  ],
+  "taboos": [
+    {
+      "title": "Photographing inside the Sistine Chapel",
+      "why": "The ban is absolute and enforced by staff who will make you delete the shot and can escort you out. It rests on the restoration's image rights as well as on the chapel being consecrated."
+    },
+    {
+      "title": "Bare shoulders or above-the-knee shorts",
+      "why": "You will be stopped at the turnstile, not at the chapel door, and either handed a paper cape or turned away outright. Thousands of visitors lose a booked time slot this way every year."
+    },
+    {
+      "title": "Wandering through a Mass with a camera",
+      "why": "St Peter's runs services all day and cutting across the front of one, or filming the congregation, is the thing that genuinely angers pilgrims and staff. Step round it or sit down."
+    },
+    {
+      "title": "Protests, banners or stunts in the square",
+      "why": "St Peter's Square is sovereign territory under Vatican law and policed by the Gendarmerie. Demonstrations and publicity stunts there have led to detention and prosecution, not a telling-off."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Dipping fingers in holy water, then crossing yourself",
+      "meaning": "What Catholics do at the basilica door. You are not expected to join in, but do not block the stoup or photograph people using it.",
+      "warning": false
+    },
+    {
+      "gesture": "Fingertips pinched together, hand shaken up and down",
+      "meaning": "The all-purpose Italian 'what on earth do you mean?'. Exasperated rather than rude, and you will see it in every queue.",
+      "warning": false
+    },
+    {
+      "gesture": "Flicking the back of your fingers under your chin",
+      "meaning": "'I could not care less.' A real insult in Italian, and a spectacularly poor thing to aim at a guard or a guide.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "The Vatican's cash machines have offered menus in Latin, making them the only place on earth you could withdraw euros in the language of Cicero.",
+    "Vatican citizenship comes with the job and expires when the job does: there are only a few hundred citizens, mostly clergy, diplomats and Swiss Guards, and nobody inherits it.",
+    "The Swiss Guard recruits only unmarried Catholic Swiss men aged 19 to 30 who have completed Swiss military service and stand at least 174 centimetres tall.",
+    "Per head of population the Vatican drinks more wine than any country on earth, helped by a population that is almost entirely adult and a duty-free supermarket."
+  ],
+  "tipping": {
+    "summary": "Not a Vatican custom at all, and Roman rules apply the second you step outside",
+    "restaurant": "5-10% in Rome if there is no servizio on the bill",
+    "taxi": "Round up to the next euro or two, nothing more",
+    "hotel": "1-2 euro a bag, a few euro a night for housekeeping",
+    "cafeBar": "Leave the small coins, or nothing at all"
+  },
+  "bestPhrase": "Buongiorno (good day), the two syllables that change how every Italian treats you"
+}

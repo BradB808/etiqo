@@ -1,4 +1,4 @@
-// Builds Cultra/Assets.xcassets flag imagesets from the vector PDFs,
+// Builds Etiqo/Assets.xcassets flag imagesets from the vector PDFs,
 // and derives a per-country color theme from each flag's real dominant colors.
 import fs from 'fs';
 import path from 'path';

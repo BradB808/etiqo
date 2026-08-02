@@ -1,4 +1,4 @@
-// Writing-system data for Cultra.
+// Writing-system data for Etiqo.
 //
 // Authored by hand rather than generated, because a hallucinated character table is worse
 // than no character table. Anything not confidently known is omitted, never guessed.

@@ -1,0 +1,464 @@
+{
+  "id": "zw",
+  "tagline": "Greet properly first, everything else follows",
+  "overview": "Zimbabwe runs on unhu, the Shona idea that a person is only a person through other people, and it shows up first in greetings: you do not ask anything of anyone until you have asked how they are. It is a warm, formal, remarkably literate country where age commands automatic respect, church shapes the week, and hospitality routinely outruns what a household can afford. It is also a place where politics carries genuine legal risk and the economy runs on cash US dollars, so the two things to pack are good manners and clean small notes.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 2,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 5,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "Mhoroi",
+    "roman": "Mhoroi",
+    "english": "Hello",
+    "note": "An unhurried handshake with a light grip, often with your left hand cupping your own right forearm, followed by a proper exchange of how-are-yous before anything else."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "A Zimbabwean greeting is a short conversation, not a word, and skipping it is the quickest way to be read as rude. Which language you open with matters too: Shona across most of the country, Ndebele in Bulawayo and Matabeleland.",
+      "rules": [
+        {
+          "title": "Greet before you ask for anything",
+          "body": "Walking up to someone and leading with your question lands badly here, whether it is a petrol attendant, a market trader or a government clerk. Open with the time of day, Mangwanani for morning, Masikati for afternoon, Manheru for evening, then Makadii? and wait for the reply, Ndiripo, kana makadiiwo. Only after that do you say what you actually came for.",
+          "severity": "essential",
+          "do": "Ask how someone is and wait for the answer before your real question",
+          "dont": "Open with 'excuse me, where is...', which reads as an order, not a request"
+        },
+        {
+          "title": "Shona in Harare, Ndebele in Bulawayo",
+          "body": "Shona is the first language of roughly three quarters of the country, and Mhoroi will serve you in Harare, Mutare and Masvingo. In Bulawayo and across Matabeleland the language is Ndebele: lead with Salibonani to a group, Sawubona to one person, and thank people with Ngiyabonga. This is not pedantry, it is tied to a painful history, and getting it right is noticed instantly.",
+          "severity": "important",
+          "do": "Switch to Salibonani and Ngiyabonga the moment you reach Matabeleland",
+          "dont": "Assume Shona works nationwide and greet Bulawayo with Mhoroi"
+        },
+        {
+          "title": "Call elders Baba, Amai, Sekuru or Mbuya",
+          "body": "Nobody uses an older person's bare first name. Baba (father) and Amai or Mai (mother) go in front of a name for anyone of your parents' generation, and Sekuru and Mbuya for grandparent age. Parents are also widely known by their eldest child's name, so Amai Tendai is simply Tendai's mother. Professional titles are worn proudly, so use Doctor, Professor or Engineer where someone has earned one.",
+          "severity": "important",
+          "do": "Say Baba Moyo or Amai Ncube rather than reaching for a first name",
+          "dont": "First-name an elder or a senior colleague just because they seem warm"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Sadza, a stiff white maize porridge, sits at the centre of nearly every meal, eaten by hand with a relish of greens, beans or meat. Service follows age, and the water bowl that arrives before the food is not decoration.",
+      "rules": [
+        {
+          "title": "Wash first, then eat sadza right-handed",
+          "body": "Someone will come round with a jug and a basin before the food arrives; hold your hands out over the basin and let them pour, rather than dipping your hands in. Then take a lump of sadza with your right hand only, roll it into a ball, press a dent in it with your thumb and use that to scoop the muriwo or the nyama. The left hand stays off the food entirely.",
+          "severity": "important",
+          "do": "Roll sadza in your right palm and scoop the relish with the thumb dent",
+          "dont": "Dip your hands into the basin or touch shared food with your left hand"
+        },
+        {
+          "title": "Elders are served first, and you wait",
+          "body": "Food goes to the oldest man, then other elders, then guests, then everyone else, and in rural households women and children often eat separately. As an honoured guest you will be handed the best of the meat whether or not you asked for it. Wait until the senior person has begun, and thank the cook with Maita basa and a soft cupped clap rather than a compliment shouted across the room.",
+          "severity": "important",
+          "do": "Let the eldest person start eating, then thank the cook with Maita basa",
+          "dont": "Serve yourself first or refuse the piece of meat you have been given"
+        },
+        {
+          "title": "Braais, Chibuku and buying your round",
+          "body": "Weekends orbit the braai: meat over coals, sadza alongside, Castle or Zambezi lager in hand and Mazoe orange crush for anyone not drinking. Chibuku, the thick sorghum beer sold in brown cartons known as scuds, is a shared drink, so take some and pass it on rather than nursing it. Whoever invited you is paying, and in a bar you buy your round without waiting to be asked.",
+          "severity": "good-to-know",
+          "do": "Drink from the Chibuku scud and pass it straight to the next person",
+          "dont": "Split the bill down the middle when someone has clearly invited you out"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Zimbabwean hospitality is generous well beyond what most households can comfortably afford, which is exactly why what you bring matters. Practical beats decorative every single time.",
+      "rules": [
+        {
+          "title": "Arrive with groceries, not souvenirs",
+          "body": "Cooking oil, a packet of mealie-meal, sugar, tea, bread, rice or a slab of meat for the braai are all received with real gratitude, especially in rural areas where a visit strains the food budget. In a Harare or Bulawayo flat, a cake, good coffee or a bottle of wine works fine. Turning up at a homestead empty-handed is remembered for years.",
+          "severity": "important",
+          "do": "Stop at a supermarket for oil, mealie-meal, sugar and meat on the way",
+          "dont": "Bring a keyring from your home country and count that as a gift"
+        },
+        {
+          "title": "Two hands to give, two hands to take",
+          "body": "Hand anything over, money, a plate, a gift, a business card, with your right hand while your left touches your right forearm, or with both hands together. Receiving works the same way. A soft cupped clap, kuombera, is the traditional thanks that goes with it, and women often dip their knees slightly when serving or receiving from an elder.",
+          "severity": "important",
+          "do": "Support your right forearm with your left hand as you pass anything over",
+          "dont": "Hand money, food or a gift to anyone with your left hand alone"
+        },
+        {
+          "title": "Ask for the sabhuku before you wander",
+          "body": "Rural land sits under a village head, the sabhuku, with a headman and a chief above him. Before you walk through a village, photograph homesteads, camp or visit a sacred site, ask to be taken to greet him, and take a small courtesy gift of tea or sugar. It takes ten minutes and turns you from an intruder into a guest.",
+          "severity": "important",
+          "do": "Ask to greet the sabhuku before photographing or walking through a village",
+          "dont": "Wander into a homestead and start taking pictures without permission"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Zimbabweans speak careful, formal English, are famously courteous, and deliver difficult things sideways. There is also a hard boundary around politics that visitors keep walking straight into.",
+      "rules": [
+        {
+          "title": "Do not start conversations about politics",
+          "body": "Insulting or undermining the authority of the President can be a criminal matter, and people are careful about who is listening in a kombi or a bar. Zimbabweans may well raise the economy, load shedding or corruption with you; if they do, listen rather than pile in with your own verdict, and never repeat what one person told you to a third. Filming or joining a protest as a foreigner risks arrest and deportation.",
+          "severity": "essential",
+          "do": "Let Zimbabweans set the tone on politics and mostly just listen",
+          "dont": "Joke about the President or post political opinions while in the country"
+        },
+        {
+          "title": "A yes is often a polite no",
+          "body": "Flat refusal is considered harsh, so you will get 'we will see', 'it is a bit difficult', 'maybe tomorrow' and a long pause instead. Treat those as no and ask what would actually be possible rather than pressing for a straight answer. Younger people also lower their eyes with elders and authority figures, so a dropped gaze is respect, not shiftiness.",
+          "severity": "important",
+          "do": "Ask 'what time can you manage?' rather than 'can you do it today?'",
+          "dont": "Read a soft yes as a commitment, or push someone for a blunt refusal"
+        },
+        {
+          "title": "Learn the local English",
+          "body": "Zimbabwean English runs on its own timetable and vocabulary: 'now now' means shortly, 'just now' means later than that, 'sharp' or 'sharp sharp' means all good, and 'are we together?' means do you follow me. Shamwari is friend and you will hear it constantly. Literacy here is among the highest in Africa and speech is formal, so heavy slang and swearing land worse than you expect.",
+          "severity": "good-to-know",
+          "do": "Answer 'sharp' when someone checks you are happy with the plan",
+          "dont": "Assume 'just now' means immediately: it can easily mean this afternoon"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Zimbabweans press their clothes and polish their shoes, and read scruffiness as disrespect rather than as travel practicality. Safari kit belongs in the bush, not in a city.",
+      "rules": [
+        {
+          "title": "Iron your shirt, polish your shoes",
+          "body": "Smart dress carries real weight here, and arriving at an office, a church or a good restaurant in creased zip-off trousers and hiking sandals gets you visibly worse treatment. Church and funerals are the most formal events in the calendar: a jacket for men, a dress or a skirt below the knee for women, and a head covering in many congregations.",
+          "severity": "important",
+          "do": "Pack one pressed shirt and closed shoes for offices, church and funerals",
+          "dont": "Wear safari zip-offs and hiking sandals to a meeting in Harare"
+        },
+        {
+          "title": "Cover up away from the tourist zones",
+          "body": "Victoria Falls and the safari lodges are relaxed, and shorts and swimwear are entirely normal there. In downtown Harare, at bus ranks such as Copacabana and Fourth Street, and anywhere rural, women in very short skirts have been harassed by touts and vendors, and knee length or longer is the practical norm. Very short shorts on men in town read as odd rather than offensive.",
+          "severity": "important",
+          "do": "Keep skirts or trousers at knee length or below in town and in villages",
+          "dont": "Walk through a Harare bus rank in a mini skirt or beachwear"
+        },
+        {
+          "title": "Leave camouflage clothing at home",
+          "body": "Military-pattern camouflage is reserved for the security forces in Zimbabwe, and civilians including tourists have been stopped, fined and had the clothing confiscated for wearing it. That covers camo caps, daypacks and children's clothes as well as jackets. Plain khaki, olive and neutral colours do exactly the same job on a game drive.",
+          "severity": "essential",
+          "do": "Pack plain khaki and olive for the bush instead of camouflage print",
+          "dont": "Bring a camouflage jacket, cap or daypack into the country at all"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Harare business is formal, hierarchical and relationship-led, and nothing begins until the greetings have been done properly. What usually breaks a schedule here is the power grid, not the diary.",
+      "rules": [
+        {
+          "title": "Greet everyone, then defer to the senior",
+          "body": "Shake hands with every person in the room, ask after health and family, and let the small talk run for several minutes before anyone touches the agenda. Address the most senior person first and use their title: Zimbabweans are highly educated and Doctor, Professor, Engineer and Honourable are used properly rather than ironically. Juniors will not contradict their boss in front of you, so get their real views one to one.",
+          "severity": "important",
+          "do": "Shake every hand in the room and use full professional titles",
+          "dont": "Open a meeting with the agenda before the greetings have finished"
+        },
+        {
+          "title": "Be punctual; forgive load shedding",
+          "body": "You are expected on time and lateness marks you as unserious, but the person you are meeting may not manage it, and the honest reason is often ZESA. Rolling power cuts can run for many hours a day and take out lifts, traffic lights, internet and card machines with them. Confirm the meeting by WhatsApp that morning and leave slack in any day with more than two appointments.",
+          "severity": "important",
+          "do": "Confirm the meeting the same morning and arrive on time yourself",
+          "dont": "Treat a delayed counterpart as rude when the power has been off all day"
+        },
+        {
+          "title": "Business runs on WhatsApp and EcoCash",
+          "body": "Quotes, invoices, contracts and project groups all move on WhatsApp rather than email, and a message left unanswered for a day is unusual. EcoCash, the Econet mobile money service, handles a large share of everyday local payments. Buy a local SIM and a data bundle on arrival, and swap numbers at the end of the first meeting.",
+          "severity": "good-to-know",
+          "do": "Get a local SIM and swap WhatsApp numbers at the first meeting",
+          "dont": "Send a formal email and assume anyone has seen it"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Zimbabwe runs on cash, mostly American, and on minibuses that follow their own logic. It also has photography rules that are enforced hard and are almost never signposted.",
+      "rules": [
+        {
+          "title": "Bring clean, small US dollar notes",
+          "body": "The US dollar does most of the work, with the gold-backed ZiG legal tender alongside it since 2024, and the notes must be crisp: torn, written-on or pre-2013 dollars are routinely refused. Bring a thick stack of ones, fives and tens, because change is genuinely scarce and you may be handed sweets, airtime or ZiG instead. Cards and ATMs are unreliable outside big hotels, and safari guides expect roughly ten to twenty dollars a day, trackers about half that.",
+          "severity": "essential",
+          "do": "Arrive with plenty of clean $1, $5 and $10 notes for the whole trip",
+          "dont": "Rely on your card, or try to spend a torn or pre-2013 dollar bill"
+        },
+        {
+          "title": "Put the camera away near anything official",
+          "body": "Photographing State House, the Munhumutapa Building, government offices, airports, military and police installations, bridges, dams and embassies is illegal, and people have been detained over shots that looked completely innocuous to them. Never photograph police officers, soldiers or a demonstration. The roads around State House on Harare's Chancellor Avenue are closed to all traffic and pedestrians from 6pm to 6am.",
+          "severity": "essential",
+          "do": "Ask before photographing any person, and stow the camera near officials",
+          "dont": "Snap a police officer, a soldier or a government building, even discreetly"
+        },
+        {
+          "title": "Kombis, roadblocks and the motorcade",
+          "body": "Kombis are the minibus network, with a conductor, the hwindi, hanging out of the door shouting the destination; carry small notes and expect to travel full. Police roadblocks are frequent, so keep your licence and a passport copy to hand, stay polite and pay only official receipted fines. If a presidential motorcade approaches, pull fully off the road, stop, stay in the vehicle and do not film it.",
+          "severity": "essential",
+          "do": "Pull right off the road and stop when a motorcade comes through",
+          "dont": "Film the motorcade or try to overtake it, because people have been hurt"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Around eighty-five percent of Zimbabweans are Christian and church shapes the week, while ancestral belief runs underneath it rather than in competition with it. Two subjects here carry legal risk, not just social risk.",
+      "rules": [
+        {
+          "title": "Gukurahundi is not conversation material",
+          "body": "Between 1983 and 1987 the army's Fifth Brigade killed an estimated twenty thousand civilians, overwhelmingly Ndebele, in Matabeleland and the Midlands. It has never been fully acknowledged, families are still looking for graves, and it remains politically dangerous to discuss openly. If a Zimbabwean raises it with you, listen; do not introduce it yourself and never treat it as an interesting curiosity.",
+          "severity": "essential",
+          "do": "Let a Zimbabwean raise Gukurahundi, and listen without adding opinions",
+          "dont": "Ask a stranger in Bulawayo to explain Gukurahundi over a beer"
+        },
+        {
+          "title": "Sex between men is a criminal offence",
+          "body": "Section 73 of the Criminal Law Code criminalises sodomy and indecent acts between men, carrying up to a year in prison plus a fine, and the 2013 Constitution bars same-sex marriage. Prosecutions are uncommon but blackmail, entrapment and harassment are not, and public attitudes remain largely hostile. Same-sex couples should not show affection in public anywhere in the country, and opposite-sex couples should keep it modest too.",
+          "severity": "essential",
+          "do": "Keep relationships private and book hotels used to international guests",
+          "dont": "Assume tourist areas are safe for same-sex affection in public"
+        },
+        {
+          "title": "Ancestors and totems are living things",
+          "body": "Vadzimu, the ancestral spirits, are consulted through spirit mediums and all-night mbira ceremonies called bira, and most Shona people carry a clan totem, mutupo, such as Shumba (lion), Moyo (heart) or Soko (monkey), which they will not eat. Sacred sites have real rules: do not climb the walls at Great Zimbabwe, and do not go to the Njelele shrine in the Matobo Hills without a custodian. Witchcraft accusations are serious and legally regulated, so never joke about uroyi.",
+          "severity": "important",
+          "do": "Ask someone their totem: it is a compliment and a great conversation",
+          "dont": "Joke about witchcraft or walk into a shrine site uninvited"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You need directions on a street in Mutare. How should you open?",
+      "options": [
+        "Excuse me, where is the bus station?",
+        "Masikati, makadii? and then ask about the bus station",
+        "Sorry to bother you, do you speak English?",
+        "Hold up your map and say 'bus station?'"
+      ],
+      "answer": 1,
+      "explain": "Greetings come before requests, always. The time-of-day greeting plus a genuine 'how are you' costs ten seconds and changes the whole exchange.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "A bowl of sadza and stewed greens arrives, along with a jug and a basin of water. What now?",
+      "options": [
+        "Dip your hands in the basin, then eat with the fork provided",
+        "Drink the water and wait for cutlery to be brought",
+        "Hold your hands over the basin while it is poured, then eat right-handed",
+        "Use the water to soften the sadza before eating it"
+      ],
+      "answer": 2,
+      "explain": "The jug and basin are a hand wash poured over your hands, not dipped into. Sadza is then rolled into a ball and scooped with the right hand only.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You've been invited to a family homestead in rural Mashonaland for the weekend. What do you take?",
+      "options": [
+        "Cooking oil, mealie-meal, sugar and meat for the braai",
+        "A framed photograph of your home city",
+        "Nothing, since offering food suggests they cannot feed you",
+        "Cash in an envelope handed to the mother of the house"
+      ],
+      "answer": 0,
+      "explain": "Practical groceries are the standard gift and genuinely help, because a visit stretches the food budget. Cash can embarrass, and ornaments are politely received then quietly forgotten.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "A taxi driver in Harare starts complaining about the government and asks what you think. What's the safe move?",
+      "options": [
+        "Agree loudly, since he clearly wants to hear it",
+        "Argue the other side to keep the conversation lively",
+        "Record it so you can look up the details later",
+        "Listen, ask questions, and keep your own verdict to yourself"
+      ],
+      "answer": 3,
+      "explain": "Insulting the President can be a criminal matter, and you never know who else is listening. Zimbabweans can discuss their own politics in a way a visitor simply cannot.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You're packing for four days in Hwange followed by a meeting in Harare. Which item should stay at home?",
+      "options": [
+        "Closed leather shoes",
+        "A camouflage-print jacket",
+        "Lightweight trousers or a long skirt",
+        "A pressed collared shirt"
+      ],
+      "answer": 1,
+      "explain": "Camouflage is restricted to the security forces in Zimbabwe, and tourists have been fined and had it confiscated. Plain khaki and olive do the same job in the bush.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your Harare counterpart arrives forty minutes late and apologises for 'ZESA'. What does that mean?",
+      "options": [
+        "A rival meeting overran badly",
+        "There was an accident on the ring road",
+        "The power was out, so lifts, traffic lights and internet all failed",
+        "A public holiday he had forgotten about"
+      ],
+      "answer": 2,
+      "explain": "ZESA is the national power utility, and load shedding can swallow most of a working day. It's a real reason rather than an excuse, so leave slack in your schedule.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You try to settle a Bulawayo restaurant bill with a US$20 note that has a small tear and a pen mark. What happens?",
+      "options": [
+        "It's fine, damaged notes circulate normally here",
+        "They take it but add a small handling fee",
+        "They take it and give you change in sweets",
+        "It's refused, and you'll need a clean note or ZiG"
+      ],
+      "answer": 3,
+      "explain": "Traders reject torn, marked or pre-2013 US notes because the banks reject them too. Bring crisp small bills, and expect change in sweets or airtime when coins run out.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "Traffic on a Harare avenue is being waved aside and a convoy with outriders is approaching. What do you do?",
+      "options": [
+        "Keep driving slowly in your lane and let it pass",
+        "Pull fully off the road, stop, stay in the car and don't film",
+        "Get out and photograph it from the pavement",
+        "Turn around and take the next side street quickly"
+      ],
+      "answer": 1,
+      "explain": "Presidential motorcades expect all traffic to pull over and stop, and drivers who don't have been forced off the road. Filming one is asking for serious trouble.",
+      "difficulty": 3,
+      "category": "publicLife"
+    },
+    {
+      "q": "At a braai in Bulawayo an older guest mentions Gukurahundi and the room goes quiet. What's the right response?",
+      "options": [
+        "Ask him for the numbers and the details, since you're curious",
+        "Change the subject to cricket straight away",
+        "Listen, and let him say as much or as little as he wants",
+        "Offer your view on who was responsible"
+      ],
+      "answer": 2,
+      "explain": "The 1980s Matabeleland massacres are an open wound that has never been officially reckoned with. If a Zimbabwean raises it, your job is to listen, not to interview or opine.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "You've flown from Harare down to Bulawayo. How should your greeting change?",
+      "options": [
+        "Lead with Salibonani instead of Mhoroi, and thank people with Ngiyabonga",
+        "Not at all, since Shona is the national language",
+        "Use English only, because Ndebele is spoken at home rather than in shops",
+        "Use Mhoroi but say it more slowly"
+      ],
+      "answer": 0,
+      "explain": "Bulawayo and Matabeleland are Ndebele-speaking, and defaulting to Shona there carries a history most visitors never see. Salibonani costs nothing and is always noticed.",
+      "difficulty": 2,
+      "category": "greetings"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Mhoroi",
+      "roman": "Mhoroi",
+      "english": "Hello",
+      "context": "Shona hello; say Salibonani instead in Bulawayo and Matabeleland"
+    },
+    {
+      "native": "Maita basa",
+      "roman": "Maita basa",
+      "english": "Thank you",
+      "context": "The everyday thank you; add a soft cupped clap for an elder"
+    },
+    {
+      "native": "Ndapota",
+      "roman": "Ndapota",
+      "english": "Please",
+      "context": "Also carries 'I beg you' when you're asking a genuine favour"
+    },
+    {
+      "native": "Pamusoroi",
+      "roman": "Pamusoroi",
+      "english": "Excuse me",
+      "context": "Say it before you interrupt, enter a room or squeeze past someone"
+    },
+    {
+      "native": "Ndine urombo",
+      "roman": "Ndine urombo",
+      "english": "I'm sorry",
+      "context": "For condolences and real apologies, not for bumping into someone"
+    },
+    {
+      "native": "Chisarai zvakanaka",
+      "roman": "Chisarai zvakanaka",
+      "english": "Goodbye (stay well)",
+      "context": "Said by whoever is leaving; those staying say Fambai zvakanaka"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Greet and ask after health before you ask anyone for anything at all",
+    "Bring clean, small US dollar notes; torn or pre-2013 bills get refused",
+    "Eat sadza with your right hand, after the water basin has come round",
+    "Never photograph police, soldiers, State House or the motorcade",
+    "Say Salibonani in Bulawayo, Mhoroi in Harare, and know why it matters",
+    "Arrive at a rural homestead with groceries, never empty-handed"
+  ],
+  "taboos": [
+    {
+      "title": "Joking about the President",
+      "why": "Insulting or undermining the authority of the President is a criminal matter in Zimbabwe, and it has been used against people over a remark, a placard or a social media post. There is no upside to the joke."
+    },
+    {
+      "title": "Raising Gukurahundi as a talking point",
+      "why": "The 1980s Matabeleland killings remain unacknowledged, unresolved and politically live. Treating them as an interesting historical topic wounds people and can draw official attention to you."
+    },
+    {
+      "title": "Photographing officials or the motorcade",
+      "why": "Police, soldiers, State House, the Munhumutapa Building and presidential convoys are all off limits. Detentions happen, phones get confiscated, and there is often no fine you can pay to make it go away."
+    },
+    {
+      "title": "Recreational drugs, cannabis included",
+      "why": "Zimbabwe licenses medicinal and industrial hemp for export, but recreational use stays illegal and dealing charges carry sentences of up to twelve years. Foreigners are not treated leniently."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Kuombera, the soft cupped clap",
+      "meaning": "Thanks, greeting and respect in one, used when receiving food or a gift and when greeting a chief; men clap with flat aligned palms, women with hands cupped and offset.",
+      "warning": false
+    },
+    {
+      "gesture": "A deliberately raised open palm or clenched fist",
+      "meaning": "Both are party symbols, the open palm for the opposition and the raised fist for ZANU-PF, so a salute near a rally reads as a political declaration. Ordinary waving is fine.",
+      "warning": true
+    },
+    {
+      "gesture": "Pointing with one finger, or beckoning palm up",
+      "meaning": "Both read as rude. Indicate with your whole open hand or a nod of the chin, and beckon with your palm facing down, fingers scooping towards you.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "The country takes its name from Great Zimbabwe, the medieval stone city whose Shona name, dzimba dzemabwe, means houses of stone.",
+    "Zimbabwe's constitution recognises sixteen official languages, among the most of any country on earth, including Khoisan and sign language.",
+    "The hundred-trillion-dollar note left over from the 2008 hyperinflation never bought a loaf of bread, and now sells briskly to tourists as a souvenir.",
+    "Swimmer Kirsty Coventry won seven Olympic medals for Zimbabwe, more than any other African athlete, and in 2025 became the first woman to lead the International Olympic Committee."
+  ],
+  "tipping": {
+    "summary": "Tip in cash US dollars; in tourism it is a real part of what people actually earn",
+    "restaurant": "10% in cash unless a service charge is on the bill",
+    "taxi": "Round up to the next dollar, and agree the fare first",
+    "hotel": "$1-2 a bag for porters, $1-2 a day for housekeeping",
+    "cafeBar": "Loose change or a dollar; nothing at a kombi rank"
+  },
+  "bestPhrase": "Mhoroi, makadii? (Hello, how are you?), the two-part opening that unlocks every conversation in Zimbabwe"
+}

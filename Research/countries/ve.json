@@ -1,0 +1,464 @@
+{
+  "id": "ve",
+  "tagline": "Warmth without limits, and one subject you leave alone",
+  "overview": "Venezuelans are among the warmest, loudest and most immediately generous people in the Americas: strangers become panas within the hour, personal space barely exists, and every sentence comes with a hand on your arm. Underneath that sits a decade of economic collapse and political rupture that has pushed close to eight million people out of the country, so nearly every family you meet is missing somebody. Be warm, be careful with money and security, and let Venezuelans decide when and whether to talk about politics.",
+  "cultureProfile": {
+    "formality": 2,
+    "punctuality": 2,
+    "directness": 4,
+    "personalSpace": 1,
+    "hierarchy": 3,
+    "expressiveness": 5
+  },
+  "greeting": {
+    "native": "¡Epa! ¿Qué más?",
+    "roman": "¡Epa! ¿Qué más?",
+    "english": "Hey! How's it going?",
+    "note": "One kiss on the right cheek between women and between a man and a woman, a handshake or a back-slapping abrazo between men, and the whole round again on the way out."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Venezuelan greetings are physical, unhurried and repeated on the way out. The everyday vocabulary is affectionate to a degree that startles visitors from colder countries.",
+      "rules": [
+        {
+          "title": "One kiss, hello and goodbye",
+          "body": "A single air kiss on the right cheek is standard between women, and between a man and a woman, from the very first introduction. Men shake hands, or trade an abrazo with two thumps on the back if they know each other. The bit visitors forget is the exit: you greet and farewell every person in the room individually, and slipping out without doing the rounds is genuinely rude.",
+          "severity": "important",
+          "do": "Kiss or shake hands with everyone as you arrive, and again before you go",
+          "dont": "Wave a general goodbye at the room and head for the door"
+        },
+        {
+          "title": "Chamo, pana, vale, chévere",
+          "body": "Venezuelan Spanish is its own dialect: chamo and chama for mate, pana for a friend, vale as a conversational full stop, chévere for anything good, burda de for very. Using two or three of these does more for you than perfect grammar ever will. You will also hear musiú, borrowed from the French monsieur, used for foreigners with affection rather than edge.",
+          "severity": "good-to-know",
+          "do": "Drop chévere and vale into conversation and watch faces change",
+          "dont": "Assume Spanish from Spain or Mexico will sound normal here"
+        },
+        {
+          "title": "Tú fast, usted for elders",
+          "body": "Venezuelans move to tú and first names quickly, often within a minute, and clinging to usted can read as standoffish rather than respectful. Keep usted for people much older than you, for officials, and for the first exchange with someone senior. Anyone with a degree may be called doctor or doctora, and señor or señora plus a first name is the safe middle setting.",
+          "severity": "important",
+          "do": "Switch to tú as soon as they do, and use first names",
+          "dont": "Stay on usted with someone your own age; it puts up a wall"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "The arepa sits at the centre of the national diet and the national argument, lunch is the meal that matters, and coffee has more names here than in Italy.",
+      "rules": [
+        {
+          "title": "Arepas are eaten with your hands",
+          "body": "A split, stuffed maize cake is breakfast, dinner and street food all at once: reina pepiada is chicken and avocado, dominó is black beans and white cheese, pelúa is shredded beef and yellow cheese. You pick it up and bite it. Say 'buen provecho' to anyone already eating as you sit down, and expect the same said to you.",
+          "severity": "important",
+          "do": "Pick the arepa up with your hands and say buen provecho to the table",
+          "dont": "Attack an arepa with a knife and fork; it is a sandwich, not a dish"
+        },
+        {
+          "title": "Coffee has its own vocabulary",
+          "body": "Ordering 'un café' gets you a puzzled look. A negrito is a small black espresso, a guayoyo is longer and weaker, a marrón is coffee with milk, marrón claro has more milk and marrón oscuro less, and a tetero is warm milk with a rumour of coffee in it. Coffee is drunk all day, and offering someone one is a small, constant act of friendship.",
+          "severity": "good-to-know",
+          "do": "Order a marrón claro or a guayoyo and sound like you live here",
+          "dont": "Ask for 'a coffee' and hope; nobody will know what you mean"
+        },
+        {
+          "title": "Watch your drink, skip the tap",
+          "body": "Tap water is not reliably safe anywhere in Venezuela and mains supply is intermittent even in Caracas, so stick to bottled or filtered water and be wary of ice outside good restaurants. Separately, drink spiking with scopolamine, known here as burundanga, is a documented risk in bars and clubs. Buy your own drinks, watch them poured, and never leave one on a table.",
+          "severity": "essential",
+          "do": "Drink bottled water and keep your own drink in your hand all evening",
+          "dont": "Accept an open drink from a stranger or leave yours unattended"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Venezuelan hospitality is famously disproportionate to means: people will feed you what they could not really spare, and be offended if you notice. Accept graciously, and never arrive empty-handed.",
+      "rules": [
+        {
+          "title": "Bring what is hard to get",
+          "body": "A bottle of good Venezuelan rum such as Santa Teresa, Diplomático or Cacique, imported chocolate, decent olive oil, coffee or nice toiletries all land well. If a family has asked you to bring specific medicines or vitamins, take that request seriously, because it is not casual. Do not offer a host family cash; it converts hospitality into a transaction and stings.",
+          "severity": "important",
+          "do": "Turn up with a bottle of local rum or a box of imported chocolate",
+          "dont": "Hand your hosts money to cover the food; it will genuinely hurt"
+        },
+        {
+          "title": "Accept, and accept again",
+          "body": "Refusing food or drink outright reads as rejecting the household, and a first refusal is usually treated as good manners rather than an answer. Say yes to the coffee even if it is your fourth. If you genuinely cannot eat, praise the food, take a token amount and blame your own stomach rather than the cooking.",
+          "severity": "important",
+          "do": "Accept the coffee, take a small plate, and compliment the cook loudly",
+          "dont": "Say 'no thanks' once and assume that settles it"
+        },
+        {
+          "title": "Do not comment on the shortages",
+          "body": "Years of scarcity, blackouts and water rationing have shaped every household, and your host has probably worked hard so that you do not see any of it. Remarking on empty shelves, the generator or how cheap everything is for you puts them in an impossible position. Ask instead, gently, about family abroad: almost everyone has a sibling or a child in Colombia, Spain, Chile or the United States.",
+          "severity": "important",
+          "do": "Let your host set the terms and ask kindly about family overseas",
+          "dont": "Comment on empty shelves, blackouts or how far your money goes"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Conversation is loud, overlapping, physical and affectionate. The one topic that carries a real cost is politics, and you should always let Venezuelans open it.",
+      "rules": [
+        {
+          "title": "Let them raise politics",
+          "body": "Venezuela's political division splits families, and after years of surveillance, arrests and mass emigration people read the room carefully before saying anything. Foreigners have been detained in Venezuela over political activity and sometimes over very little at all. Never record a political conversation, never post one, and if someone does open up, listen rather than supplying your analysis.",
+          "severity": "essential",
+          "do": "Listen if a Venezuelan raises politics, and leave your own views at home",
+          "dont": "Ask a stranger, a driver or a hotel worker who they voted for"
+        },
+        {
+          "title": "Close, loud and interrupting is friendly",
+          "body": "Venezuelans stand near enough that a northern European instinctively steps back, touch your arm to hold your attention, and talk over each other as a sign of engagement rather than rudeness. Retreating or waiting politely for a gap reads as cold and faintly superior. Hold your ground, get a bit louder, and interrupt back.",
+          "severity": "important",
+          "do": "Stay put when someone steps close and join the overlapping talk",
+          "dont": "Back away or go quiet; it will be read as dislike"
+        },
+        {
+          "title": "Mi amor from a stranger is not flirting",
+          "body": "Shopkeepers, waiters and taxi drivers will call you mi amor, mi vida, reina or mi cielo without a flicker of romantic intent; it is simply the warm register. Comments on appearance are far more open than in North America or northern Europe, and street piropos still happen, although younger Venezuelans increasingly find them tiresome. Take the endearments as friendliness and let the rest pass.",
+          "severity": "good-to-know",
+          "do": "Answer an endearment in kind and keep the tone light",
+          "dont": "Read 'mi amor' from a waitress as an opening; it is just how people talk"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Venezuelans dress and groom with real care at every income level, and notice when you do not. Security, though, is the reason to dress down the moment you are on the street.",
+      "rules": [
+        {
+          "title": "Grooming is taken seriously",
+          "body": "Hair, nails, ironed clothes and clean shoes matter across the whole class spectrum, and the country's pageant culture is only part of the reason. Scruffy travel clothes read as poor rather than casual and get you visibly worse treatment in restaurants, offices and government buildings. One smart outfit and a decent pair of shoes will change your week.",
+          "severity": "important",
+          "do": "Pack one smart outfit and keep your shoes clean; it is always noticed",
+          "dont": "Turn up to a restaurant or an office in hiking gear and flip-flops"
+        },
+        {
+          "title": "Wear nothing worth taking",
+          "body": "Visible watches, jewellery, camera straps and a phone held in your hand are the most common triggers for street robbery in Caracas, Maracaibo and Valencia. Carry a cheap phone, keep it in a pocket, split your cash between pockets and leave anything you would grieve at the hotel. If you are robbed, hand it over at once and do not argue.",
+          "severity": "essential",
+          "do": "Leave jewellery and good watches at home and keep your phone pocketed",
+          "dont": "Walk down the street reading a map on an expensive phone"
+        },
+        {
+          "title": "Political colours are not neutral",
+          "body": "Red, and a red beret in particular, is the visual signature of chavismo; the yellow, blue and red tricolour with slogans reads as opposition. In a country where those symbols have decided how strangers treat each other, a plain shirt is the sensible choice. Football shirts are safe, and anything carrying a Spanish slogan you have not had translated is not.",
+          "severity": "important",
+          "do": "Stick to plain colours and get any Spanish slogan translated first",
+          "dont": "Wear a red beret, a tricolour wristband or a protest slogan you found online"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Business here is personal, slow to start and legally complicated for foreign firms because of sanctions and banking restrictions. Relationships carry more weight than contracts do.",
+      "rules": [
+        {
+          "title": "Three meetings before business",
+          "body": "The first meeting is coffee and family, the second is more coffee, and business surfaces somewhere in the third. Trying to reach the agenda in the first ten minutes reads as cold and, worse, as someone who will not be around for long. Ask about their children, accept the cafecito, and let your counterpart decide when to steer.",
+          "severity": "important",
+          "do": "Spend the first twenty minutes on family, food and baseball",
+          "dont": "Open a first meeting with an agenda and a delivery timeline"
+        },
+        {
+          "title": "You are on time; they are on Venezuelan time",
+          "body": "Socially, arriving thirty minutes to an hour after the stated time is normal, and turning up on the dot for a party is faintly odd. Business is meant to start on time and frequently does not, especially given Caracas traffic and power cuts. Arrive punctually anyway, bring something to do, and never show irritation when they finally appear.",
+          "severity": "good-to-know",
+          "do": "Arrive on time for business and half an hour late to a party",
+          "dont": "Sigh, check your watch, or mention the delay when they arrive"
+        },
+        {
+          "title": "Dollars, WhatsApp and sanctions",
+          "body": "Deals are quoted and often settled in US dollars, negotiated on WhatsApp rather than by email, and complicated by international sanctions that restrict which Venezuelan entities and banks foreign companies may deal with. Take proper legal advice on sanctions exposure before you sign anything, and do not assume that a local workaround is also your workaround.",
+          "severity": "essential",
+          "do": "Take sanctions advice before contracting and document everything",
+          "dont": "Route a payment through an informal intermediary to keep it simple"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Venezuela runs on cash dollars, WhatsApp and caution. Money, photography and transport are the three areas where getting it wrong has real consequences.",
+      "rules": [
+        {
+          "title": "Bring clean, small US dollars",
+          "body": "Foreign cards mostly do not work, international ATMs are unreliable, and the bolívar functions largely as small change. Bring US dollars in good condition and in small denominations, because almost nobody can break a hundred. Locals pay each other by Pago Móvil or Zelle, neither of which you will have access to. Check your change for torn or heavily worn notes.",
+          "severity": "important",
+          "do": "Arrive with clean 1, 5, 10 and 20 dollar bills, split between pockets",
+          "dont": "Rely on your bank card, an ATM, or a fifty nobody can change"
+        },
+        {
+          "title": "Never photograph anything official",
+          "body": "Military installations, police, checkpoints, government buildings including Miraflores Palace, airports, ports and the Caracas metro are all off limits to cameras. Officers will take your phone, and foreigners have been detained over photographs. If anyone in uniform tells you to stop or to delete, comply immediately and politely rather than debating the point.",
+          "severity": "essential",
+          "do": "Put the camera away near anything with a uniform or a perimeter fence",
+          "dont": "Take a discreet shot of a checkpoint, a soldier or a ministry building"
+        },
+        {
+          "title": "Book your car, never hail one",
+          "body": "Street taxis are the main vector for secuestro express, the express kidnapping where you are driven between cash machines for a few hours. Use a driver arranged by your hotel or a trusted contact, agree the fare in advance, and do not travel between cities after dark. Several regions, including the Colombian border area, carry specific warnings, so check your own government's advice before planning a route.",
+          "severity": "essential",
+          "do": "Use a hotel-arranged driver and finish intercity travel before dusk",
+          "dont": "Flag a taxi in the street or take an unbooked car at the airport"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Venezuela is nominally Catholic with a strong syncretic layer underneath, fiercely proud of Bolívar, and unresolved about almost everything from the last twenty-five years. Tread lightly on the recent past.",
+      "rules": [
+        {
+          "title": "Bolívar sits above the argument",
+          "body": "Simón Bolívar is revered right across the political divide: the country, the currency and half the streets carry his name, and successive governments have built their identity on him. Mocking him, or the sincerity of the reverence, offends chavistas and opposition supporters equally. Learn one real thing about him and you will be in conversation for an hour.",
+          "severity": "important",
+          "do": "Ask about Bolívar and let people tell you what he means to them",
+          "dont": "Joke about the Bolívar cult or call the reverence propaganda"
+        },
+        {
+          "title": "Catholic, plus a great deal more",
+          "body": "Alongside mainstream Catholicism you will find deep devotion to José Gregorio Hernández, the 'doctor of the poor', whose portrait sits in taxis, pharmacies and shop windows nationwide, and the María Lionza cult centred on Sorte mountain in Yaracuy, which blends indigenous, African and Catholic elements. Treat the shrines and the spiritism as living religion rather than folklore or a photo opportunity.",
+          "severity": "important",
+          "do": "Ask permission before photographing a shrine or a María Lionza rite",
+          "dont": "Describe the local devotions as superstition or a tourist curiosity"
+        },
+        {
+          "title": "LGBTQ+ life is legal but unprotected",
+          "body": "Same-sex sexual activity is legal in Venezuela, but there is no same-sex marriage or civil union, no legal gender recognition, and very little anti-discrimination protection. Caracas has a visible scene and younger urban Venezuelans are broadly relaxed; beyond that, public affection between same-sex couples attracts hostility and occasionally worse. Discretion outside the capital is practical advice rather than timidity.",
+          "severity": "important",
+          "do": "Use LGBTQ+ friendly venues in Caracas and stay discreet elsewhere",
+          "dont": "Assume urban tolerance extends to small towns or to police encounters"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You have spent an evening at a Venezuelan family's flat and it is time to leave. What do you do?",
+      "options": [
+        "Thank the host, wave to the room and slip out quietly",
+        "Shake hands with the men and wave to everyone else",
+        "Announce you are leaving and go before the goodbyes start",
+        "Kiss or shake hands with every single person, one at a time"
+      ],
+      "answer": 3,
+      "explain": "Greeting and farewelling every person individually is not optional in Venezuela. A collective wave at the door is the classic foreign misstep and reads as cold.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You want a coffee with a good splash of milk in a Caracas panadería. What do you order?",
+      "options": [
+        "Un marrón claro",
+        "Un guayoyo",
+        "Un negrito",
+        "Un café con leche grande"
+      ],
+      "answer": 0,
+      "explain": "Marrón is coffee with milk, and claro means more milk. A guayoyo is long and black, a negrito is a short black espresso, and 'un café' on its own baffles everyone.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You are at a bar in Caracas and step away to greet someone, leaving your drink on the table. Why is that a mistake?",
+      "options": [
+        "Someone will clear it away; staff are quick here",
+        "It is considered rude to abandon a drink you were bought",
+        "Drink spiking with burundanga is a documented risk here",
+        "Bar bills are settled per drink, so it will be charged twice"
+      ],
+      "answer": 2,
+      "explain": "Scopolamine spiking, known locally as burundanga, happens in Venezuelan nightlife. Buy your own drinks, watch them poured, and keep them in your hand.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You are staying a week with a Venezuelan family. What is the right thing to arrive with?",
+      "options": [
+        "Cash to cover your share of the food and electricity",
+        "A bottle of good local rum and some imported chocolate",
+        "Nothing; a gift implies your hosts cannot provide",
+        "Souvenirs from your home country for each family member"
+      ],
+      "answer": 1,
+      "explain": "Rum, imported chocolate or good toiletries land perfectly. Cash turns hospitality into a transaction and will genuinely hurt people who have gone to trouble for you.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Your taxi driver in Caracas starts telling you what he thinks of the government. What do you do?",
+      "options": [
+        "Share your own view so he knows you are on his side",
+        "Record it on your phone; it is a fascinating first-hand account",
+        "Change the subject firmly to avoid encouraging him",
+        "Listen, keep your own opinions to yourself, and never post it"
+      ],
+      "answer": 3,
+      "explain": "Let Venezuelans set the terms on politics. Listening costs nothing; recording, posting or arguing can create real problems for the person who trusted you.",
+      "difficulty": 1,
+      "category": "communication"
+    },
+    {
+      "q": "You are packing for two weeks in Venezuela. Which item is the one to leave behind?",
+      "options": [
+        "A plain navy football shirt",
+        "A red beret you bought as a souvenir",
+        "Linen trousers and smart shoes",
+        "A cheap phone with a cracked case"
+      ],
+      "answer": 1,
+      "explain": "The red beret is the visual signature of chavismo, and opposition colours carry the mirror image. Plain clothes and a cheap phone are exactly right.",
+      "difficulty": 3,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "First meeting with a potential Venezuelan supplier. How should the first twenty minutes go?",
+      "options": [
+        "Coffee, family, food and baseball, with business coming later",
+        "A crisp agenda, since everyone's time is valuable",
+        "Pricing first, so you know whether to continue",
+        "A tour of your credentials to establish trust quickly"
+      ],
+      "answer": 0,
+      "explain": "Relationships come before contracts here. Reaching for the agenda in the first ten minutes marks you as cold and as someone unlikely to stick around.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "How should you plan to pay for things during a week in Venezuela?",
+      "options": [
+        "A foreign debit card, topped up with ATM withdrawals",
+        "Bolívares changed at the airport on arrival",
+        "Clean, small US dollar bills, with bolívares for change",
+        "A local mobile payment app you download on landing"
+      ],
+      "answer": 2,
+      "explain": "Foreign cards mostly fail and ATMs are unreliable. Small, clean dollars are the working currency, and locals' Pago Móvil and Zelle are not open to visitors.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You need to get from your Caracas hotel to a restaurant across town at night. What is the safe option?",
+      "options": [
+        "Walk; the route is only twenty minutes and well lit",
+        "A car booked through your hotel, with the fare agreed first",
+        "The first taxi you flag down outside the hotel entrance",
+        "The metro, then a short taxi ride at the far end"
+      ],
+      "answer": 1,
+      "explain": "Street taxis are the main vector for express kidnapping. A booked driver with an agreed fare is the standard local precaution, not paranoia.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "At dinner, someone makes a joke about how seriously Venezuelans take Simón Bolívar. What is the safe read?",
+      "options": [
+        "It is fair game; only government supporters revere him",
+        "It is fine among the young, who see him as a state mascot",
+        "Reverence for Bolívar crosses the political divide entirely",
+        "It only matters in Caracas, not in the rest of the country"
+      ],
+      "answer": 2,
+      "explain": "Bolívar is claimed by everyone. The country, the currency and half the streets are named after him, and mocking the reverence irritates all sides equally.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "¡Epa!",
+      "roman": "¡Epa!",
+      "english": "Hey / hi",
+      "context": "The universal Venezuelan hello, friendly and informal"
+    },
+    {
+      "native": "Gracias",
+      "roman": "Gracias",
+      "english": "Thank you",
+      "context": "Say 'mil gracias' when someone has gone out of their way"
+    },
+    {
+      "native": "Por favor",
+      "roman": "Por favor",
+      "english": "Please",
+      "context": "Softens any request; goes at the end of the sentence"
+    },
+    {
+      "native": "Disculpe",
+      "roman": "Disculpe",
+      "english": "Excuse me / sorry",
+      "context": "Getting attention, apologising, or squeezing past someone"
+    },
+    {
+      "native": "Chao",
+      "roman": "Chao",
+      "english": "Bye",
+      "context": "Said constantly, often twice, with a kiss on the way out"
+    },
+    {
+      "native": "¡Qué chévere!",
+      "roman": "¡Qué chévere!",
+      "english": "How great!",
+      "context": "The most Venezuelan reaction there is; use it freely"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Bring clean, small US dollar bills; cards and ATMs mostly fail",
+    "Kiss or shake hands hello and goodbye with every person in the room",
+    "Never photograph police, soldiers, checkpoints or the metro",
+    "Use a booked driver, never a street taxi, and be off the roads by dark",
+    "Let Venezuelans raise politics; never record or post a conversation",
+    "Lunch is the main meal, around 12.30; dinner is late and light"
+  ],
+  "taboos": [
+    {
+      "title": "Taking sides on chavismo or the opposition",
+      "why": "The division runs through families and workplaces, and years of surveillance and arrests have made people cautious. A foreigner offering an opinion helps nobody and can expose the person listening."
+    },
+    {
+      "title": "Photographing soldiers, police or checkpoints",
+      "why": "Cameras near anything official get confiscated, and foreigners have been detained over a single photograph. There is no version of this that is worth the picture."
+    },
+    {
+      "title": "Asking why people did not just leave",
+      "why": "Close to eight million Venezuelans have emigrated. The ones who stayed usually could not afford to, or would not abandon a parent, and the question lands as a judgement."
+    },
+    {
+      "title": "Flashing a phone, watch or camera in the street",
+      "why": "Visible valuables are the single most common trigger for street robbery in Caracas, Maracaibo and Valencia. Keep the phone in your pocket and the good watch at home."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Tapping or patting your own elbow",
+      "meaning": "Calling someone a codo, a tightwad. Funny between close friends, and a real insult aimed at anyone else.",
+      "warning": true
+    },
+    {
+      "gesture": "Pulling down your lower eyelid with a finger",
+      "meaning": "'Watch out' or 'keep your eyes open'. A useful silent warning, and often your first hint that something is off.",
+      "warning": false
+    },
+    {
+      "gesture": "Pointing with pursed lips or a lift of the chin",
+      "meaning": "The ordinary way to indicate a person or a direction. Jabbing an index finger at someone reads as confrontational.",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Angel Falls drops 979 metres off the side of Auyán-tepui, so far that much of the water has turned to mist before it reaches the bottom.",
+    "The Catatumbo lightning over Lake Maracaibo flashes on up to 300 nights a year, the densest lightning on earth, and sailors used it as a natural lighthouse for centuries.",
+    "Baseball, not football, is the national obsession, and Venezuela sends more players to Major League Baseball than any country except the Dominican Republic.",
+    "In Caracas the run-up to Christmas includes patinatas, early morning Masses that families roller-skate to through streets closed for the purpose."
+  ],
+  "tipping": {
+    "summary": "A 10% service charge is often already on the bill; add cash on top, ideally in dollars",
+    "restaurant": "10% extra in cash even if servicio is charged",
+    "taxi": "Round up, and agree the fare before you set off",
+    "hotel": "1-2 dollars a bag, a few dollars a night for the room",
+    "cafeBar": "Small change, or a dollar for a round of drinks"
+  },
+  "bestPhrase": "Chévere (great, cool), the most Venezuelan word there is and an answer to almost anything"
+}

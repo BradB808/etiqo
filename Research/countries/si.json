@@ -1,0 +1,464 @@
+{
+  "id": "si",
+  "tagline": "Alpine manners: shoes off, coffee slow, Triglav sacred",
+  "overview": "Slovenia packs the Alps, the Adriatic, karst caves and the Pannonian plain into a country you can cross in three hours, and its manners are firmly Central European — punctual, understated and a little formal until you are genuinely friends. People are reserved with strangers and remarkably warm once you are inside the circle, usually over food, wine or a mountain path. Get three things right — greet properly, take your shoes off indoors, and never call it Slovakia — and the rest follows easily.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 5,
+    "directness": 3,
+    "personalSpace": 4,
+    "hierarchy": 3,
+    "expressiveness": 2
+  },
+  "greeting": {
+    "native": "Dober dan",
+    "roman": "Dober dan",
+    "english": "Good day",
+    "note": "A firm, brief handshake with direct eye contact, offered to everyone in the room including children; cheek kisses are for close friends only."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Slovenes are courteous and mildly formal with people they do not know, and the handshake plus the formal 'vi' is the safe default. Greeting on entering a space is not optional, even a lift.",
+      "rules": [
+        {
+          "title": "Lead with 'Dober dan', not 'Živjo'",
+          "body": "Dober dan covers roughly mid-morning until dusk, with 'Dobro jutro' before it and 'Dober večer' after dark. Živjo and Zdravo are for friends, students and people your own age — using them on a shopkeeper or an older neighbour sounds far too matey. Slovenes greet when they walk into small shops, lifts, doctors' waiting rooms and when they pass you on a mountain trail.",
+          "severity": "important",
+          "do": "Say 'Dober dan' as you walk into any small shop, bakery or waiting room",
+          "dont": "Don't open with 'Živjo' to someone much older than you or in uniform"
+        },
+        {
+          "title": "Stay on 'vi' until they switch you to 'ti'",
+          "body": "Slovene separates formal vikanje from informal tikanje, and the older or more senior person decides when you drop down — usually with the phrase 'lahko sva na ti'. Address strangers as gospod or gospa plus surname, and in offices and universities the doctorate gets said out loud. Younger Slovenes in Ljubljana bars will move to ti within minutes, so read the room and follow their lead.",
+          "severity": "important",
+          "do": "Use gospod or gospa plus surname until you're invited to first names",
+          "dont": "Don't switch to first names with an older colleague on day one"
+        },
+        {
+          "title": "Shake every hand in the room",
+          "body": "Slovenes work round the whole group with a brief, firm handshake and steady eye contact — children included — and repeat it on the way out. Cheek kissing is not the default here; two kisses happen between close friends and family, and rather more on the coast where Italian habits bleed across the border. Take your glove off before you shake in winter.",
+          "severity": "good-to-know",
+          "do": "Shake every hand on arrival and again when you leave",
+          "dont": "Don't launch into cheek kisses with someone you've only just met"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Slovenian food swings from Alpine to Balkan to Italian within a two-hour drive, and lunch is the day's main event. A meal opens with a wish and often closes with a homemade schnapps.",
+      "rules": [
+        {
+          "title": "Say 'Dober tek' before anyone eats",
+          "body": "Nobody lifts a fork until someone says 'dober tek' — enjoy your meal — and you say it straight back. Wine gets a 'na zdravje' with eye contact around the whole table before the first sip. Wait for the host to start, keep your wrists resting on the table edge rather than your hands in your lap, and don't reach across people for the bread.",
+          "severity": "important",
+          "do": "Wish 'Dober tek' round the table and wait for the host's first bite",
+          "dont": "Don't start eating the moment your plate lands in front of you"
+        },
+        {
+          "title": "Lunch is the real meal, at noon",
+          "body": "Kosilo runs from roughly midday to 2pm and is the day's proper meal — soup, a main, and salad taken from a shared bowl onto your own plate. Workers get malica, a subsidised mid-morning break around 10am, which is why offices empty then. Dinner is lighter and early by southern European standards, starting from 7pm, and small-town kitchens stop serving hot food by about 9.",
+          "severity": "good-to-know",
+          "do": "Eat your main meal at lunch and get to dinner by 8pm outside the cities",
+          "dont": "Don't turn up hungry in a small town at 9:30pm expecting hot food"
+        },
+        {
+          "title": "Accept the žganje, then sip it",
+          "body": "Homemade fruit brandy — žganje, usually slivovka from plums or hruška from pears — appears before or after a meal in homes and gostilnas and at the end of any decent hike, and waving it away flatly reads as refusing the household itself. Wine is ordered by the deci, so 'dva deci cvička' is a completely normal request rather than a pretension. Clink, meet the eye, say na zdravje, and sip rather than shoot.",
+          "severity": "important",
+          "do": "Take the offered žganje, clink with eye contact, and drink it slowly",
+          "dont": "Don't wave away homemade schnapps in someone's kitchen without tasting it"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "A Slovenian home means slippers, food you did not ask for, and a host who refuses to let your glass sit empty. Bring something, and expect to leave carrying leftovers.",
+      "rules": [
+        {
+          "title": "Copati: shoes off, slippers on",
+          "body": "Shoes come off inside the front door of every Slovenian home without exception, and the host will hand you copati — house slippers kept in a basket specifically for guests. Take them even if you would rather stay in socks; padding about barefoot on a cold floor makes Slovene hosts visibly anxious. Plenty of offices, clinics and mountain huts run the same rule.",
+          "severity": "essential",
+          "do": "Step out of your shoes at the door and put on the slippers you're handed",
+          "dont": "Don't walk into a Slovenian living room with your shoes still on"
+        },
+        {
+          "title": "Bring wine, flowers or something edible",
+          "body": "A bottle of decent Slovenian wine, good chocolate, coffee or flowers all land well, and something from your own country lands better still. Give flowers in an odd number and never chrysanthemums or lilies, which belong on graves — Slovenes fill the cemeteries with candles on 1 November and the association is immediate. Gifts are usually opened in front of you, so expect to explain what you brought.",
+          "severity": "important",
+          "do": "Take an odd number of flowers, or a bottle of wine from a named Slovenian cellar",
+          "dont": "Don't bring chrysanthemums — they're the flower Slovenes put on graves"
+        },
+        {
+          "title": "You will be fed more than you planned",
+          "body": "Hosts offer food repeatedly and treat the first 'no, thank you' as good manners rather than an actual answer, so a polite refusal will simply be overridden. Say yes to something modest early to head off the campaign. Potica, the rolled nut cake, and homemade štruklji are the two things you genuinely should not turn down — compliment the cook by name, ask how it was made, and you may well be sent home with the rest of it.",
+          "severity": "good-to-know",
+          "do": "Accept a small portion early and praise the potica specifically",
+          "dont": "Don't say you're not hungry and assume that ends the discussion"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Slovenes are moderately direct, quiet in public and allergic to boasting. Understatement is the register, and loud enthusiasm reads as insincerity rather than warmth.",
+      "rules": [
+        {
+          "title": "Slovenia is not Slovakia",
+          "body": "The two countries get confused so relentlessly that their embassies in Washington famously used to meet up to swap misdirected post, and Slovenes are thoroughly tired of it. Slovenia is Alpine and Central European, was the wealthiest republic of Yugoslavia, and its war of independence in 1991 lasted ten days — filing it under 'the Balkans' or 'Eastern Europe' will visibly cool a conversation. Get the geography right and you have made a friend for free.",
+          "severity": "important",
+          "do": "Say Central European or Alpine, and place Ljubljana correctly on the map",
+          "dont": "Don't call Slovenia Slovakia, or lump it in with 'the Balkans' out loud"
+        },
+        {
+          "title": "Keep your voice down and your claims small",
+          "body": "Public volume is low — buses, trains and restaurants are noticeably quieter than you expect — and Slovenes find loud storytelling and self-promotion awkward to be near. Compliments are handed out sparingly and complaints arrive dry, often with an irony that outsiders miss entirely. Small talk about weather, mountains, mushrooms and where you hiked at the weekend is always safe ground.",
+          "severity": "important",
+          "do": "Match the room's volume and lead with your weekend hike, not your job title",
+          "dont": "Don't hold a loud phone conversation on a bus or in a restaurant"
+        },
+        {
+          "title": "A Slovene 'ne' is a real no",
+          "body": "People here say what they mean without a great deal of cushioning, and a flat 'ne' or 'to ne gre' is information rather than hostility. Silence is not disapproval either — Slovenes are comfortable with a pause and will not rush to fill it on your behalf. Criticism comes plainly, and the deadpan humour that follows is affection, not an attack.",
+          "severity": "good-to-know",
+          "do": "Take a plain 'ne' at face value and move on without pushing",
+          "dont": "Don't read a long silence as anger or scramble to fill it with chatter"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Slovenes dress neatly, practically, and in outdoor gear more often than almost anywhere outside the Alps. Nothing flashy, nothing scruffy, and proper boots for the hills.",
+      "rules": [
+        {
+          "title": "Smart-casual, never sloppy",
+          "body": "The register is tidy and understated — clean shoes, a decent jacket, no logos shouting across your chest — and arriving at a restaurant or an office in beachwear gets noticed. Gym clothes stay at the gym, while hiking gear is worn on the mountain with total conviction. Dark colours dominate through winter and nobody dresses up simply for the sake of it.",
+          "severity": "good-to-know",
+          "do": "Pack one smart layer and shoes that don't look dragged through a field",
+          "dont": "Don't wear shorts and flip-flops to a city restaurant or an office"
+        },
+        {
+          "title": "Cover up for churches and Bled's island",
+          "body": "Slovenia is culturally Catholic and working churches expect shoulders and knees covered, hats off for men and phones silenced. The pilgrimage church on Bled island and the Franciscan church on Ljubljana's Prešeren Square both attract crowds of visitors who forget they are active places of worship. Never wander through a Mass or a funeral with your camera up.",
+          "severity": "important",
+          "do": "Carry a light scarf or layer to cover your shoulders inside churches",
+          "dont": "Don't walk through a service taking photographs"
+        },
+        {
+          "title": "Trail kit is real kit, and Triglav is serious",
+          "body": "Slovenes take the mountains seriously and will judge, kindly but audibly, anyone heading up in trainers with a single plastic bottle. Boots, layers, water and a proper look at the forecast are the minimum, and rescue callouts for the unprepared are a standing national grumble. Down on the coast, swimwear stays at the beach — cover up before you walk into a Piran café.",
+          "severity": "important",
+          "do": "Wear real boots and carry layers for anything above the treeline",
+          "dont": "Don't walk through a coastal town wearing only your swimsuit"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Slovenian business is German in its punctuality and paperwork and personal in how deals actually close. It is a small country where one bad reference travels fast.",
+      "rules": [
+        {
+          "title": "Be five minutes early, every time",
+          "body": "Meetings start at the stated hour and drifting in late without a message is genuinely rude rather than casually forgiven. Five to ten minutes early is the norm and buys you a coffee before you begin. Slovenes plan holidays a long way ahead, and much of the country simply shuts for the first half of August and between Christmas and New Year, so August meetings often cannot be scheduled at all.",
+          "severity": "essential",
+          "do": "Arrive five minutes early and avoid scheduling anything for mid-August",
+          "dont": "Don't turn up ten minutes late and expect an understanding shrug"
+        },
+        {
+          "title": "Titles and qualifications get said out loud",
+          "body": "Business cards carry degrees — univ. dipl. inž., mag., dr. — and Slovenes use them in address and in email signatures. Decisions run up through the boss, though workplaces are less rigid than the titles suggest and a good idea from a junior does get heard. Email is formal, opens with 'Spoštovani', and gets answered; WhatsApp and Viber are for arranging times, not for proposals.",
+          "severity": "important",
+          "do": "Open emails with 'Spoštovani' and use dr. or mag. if it's on the card",
+          "dont": "Don't send a first business proposal as a WhatsApp voice note"
+        },
+        {
+          "title": "Deals are done over a long coffee",
+          "body": "The formal meeting is only half the process — the real conversation happens over a second coffee or a Friday lunch, and Slovenes prefer to do business with people they have been properly introduced to. In a country of two million everyone is two phone calls apart, so treat every meeting as a permanent record of you. Expect thorough due diligence and slower decisions than the size of the deal suggests.",
+          "severity": "good-to-know",
+          "do": "Accept every coffee invitation — that's where the deal actually moves",
+          "dont": "Don't push for a signature at the first meeting"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Slovenia is orderly, quiet and small enough that everywhere is ninety minutes away. Two rules cost visitors real money: the motorway vignette and the Ljubljana bus ticket.",
+      "rules": [
+        {
+          "title": "Buy the motorway vignette before you drive",
+          "body": "Every motorway in Slovenia requires an e-vignette (e-vinjeta) bought online or at a petrol station before you join it, and there are no toll booths to pay at — the fine for driving without one runs into the hundreds of euros and is the most common bill handed to visiting drivers. Winter tyres or chains are compulsory from 15 November to 15 March. Headlights stay on all year round, day and night.",
+          "severity": "essential",
+          "do": "Buy the e-vinjeta online before you cross the border and keep the receipt",
+          "dont": "Don't join a Slovenian motorway assuming you can pay at a toll booth"
+        },
+        {
+          "title": "You can't pay cash on a Ljubljana bus",
+          "body": "City buses don't take cash — you need a prepaid Urbana card, sold at kiosks, post offices and machines, and the driver cannot sell you one. Visitors get caught out by this daily. Ljubljana's centre is closed to cars, so drop your bags and park outside the ring; intercity buses and trains are cheap and reliable, and drivers expect you to load your own luggage into the hold.",
+          "severity": "important",
+          "do": "Buy an Urbana card at a kiosk before you get on a Ljubljana city bus",
+          "dont": "Don't board expecting to hand the driver coins — he can't take them"
+        },
+        {
+          "title": "Sundays are shut and evenings are quiet",
+          "body": "Most shops, supermarkets included, close on Sunday — petrol stations, some bakeries and shops at the station or airport are the exceptions — so do the week's shopping on Saturday. Nights are quiet by law and by habit, and noise in an apartment block after 10pm earns you a knock on the door. Household rubbish is separated into four or five streams and getting it wrong marks you out as careless.",
+          "severity": "good-to-know",
+          "do": "Shop on Saturday and keep the noise down after 10pm in apartments",
+          "dont": "Don't count on a Sunday supermarket run in a small Slovenian town"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Slovenia is nominally Catholic, quietly secular and progressive on paper. The sensitivities that remain are historical, local, and mostly about the twentieth century.",
+      "rules": [
+        {
+          "title": "Yugoslavia: ask, don't assume",
+          "body": "Slovenia left Yugoslavia in 1991 after a ten-day war, and views of the socialist decades vary sharply by family and generation — some remember stability, security and free education, others remember repression and the postwar killings that are still being excavated. Tito is a genuinely divisive figure here rather than a kitsch T-shirt. Listen far more than you offer, and never assume a Slovene is nostalgic or bitter.",
+          "severity": "important",
+          "do": "Ask what someone's family remembers rather than announcing your own take",
+          "dont": "Don't wear a Tito T-shirt or crack Yugoslavia jokes with strangers"
+        },
+        {
+          "title": "Same-sex marriage is legal here",
+          "body": "Slovenia legalised same-sex marriage and adoption in 2022, the first country in the former Yugoslavia and in Central Europe to do so, and Ljubljana holds a Pride parade each June. Attitudes in the capital and among younger people are relaxed, while smaller and more conservative places can be noticeably less so and public affection draws stares outside the cities. The law is on your side everywhere in the country.",
+          "severity": "good-to-know",
+          "do": "Expect full legal equality nationwide and an easy scene in Ljubljana",
+          "dont": "Don't assume a village bar feels the same as a Ljubljana one"
+        },
+        {
+          "title": "The mountains are close to religion here",
+          "body": "Triglav, the three-headed peak that sits on the national flag, is a symbol of the country and climbing it is treated as a rite of passage — first-timers traditionally get a ceremonial whack on the backside at the summit. Mocking that, or treating the Julian Alps as a theme park, does not land well. Mushroom picking is a serious national pastime with a legal limit of two kilos per person per day, and raiding somebody's patch is a real offence.",
+          "severity": "good-to-know",
+          "do": "Take the summit birching in good humour and keep mushroom hauls under 2kg",
+          "dont": "Don't treat Triglav as a casual afternoon walk or joke about the ritual"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a small bakery in Maribor at 11am. What do you say?",
+      "options": [
+        "Nothing — you just point at what you want",
+        "'Živjo!' to the woman behind the counter",
+        "'Dober dan', and then your order",
+        "'Nasvidenje', which covers both hello and goodbye"
+      ],
+      "answer": 2,
+      "explain": "Dober dan is the default greeting from mid-morning until dusk, and Slovenes greet on entering any small shop. Živjo is friends-only and nasvidenje is strictly goodbye.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "Your Slovenian friend opens the front door and waves you in. What's your first move?",
+      "options": [
+        "Take your shoes off and put on the slippers you're offered",
+        "Hand over your gift before anything else happens",
+        "Keep your shoes on until you're specifically asked to remove them",
+        "Ask for a tour of the flat to show you're interested"
+      ],
+      "answer": 0,
+      "explain": "Shoes off at the door is absolute in Slovenia, and the copati waiting in the basket are meant for you. Refusing them to stay in socks makes hosts genuinely uneasy.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You've picked up a hire car in Trieste and you're driving to Ljubljana. What do you need before the motorway?",
+      "options": [
+        "Nothing — you pay at toll booths along the way",
+        "An e-vinjeta bought online or at a petrol station",
+        "A green card certificate from the rental company",
+        "A city permit for entering central Ljubljana"
+      ],
+      "answer": 1,
+      "explain": "Slovenia has no motorway toll booths at all. You buy the e-vinjeta before you join, and driving without one is the most common fine handed to visiting drivers.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "You're buying flowers for a dinner invitation in Ljubljana. Which bunch do you leave in the shop?",
+      "options": [
+        "Five sunflowers",
+        "Seven tulips",
+        "A dozen white chrysanthemums",
+        "Three peonies"
+      ],
+      "answer": 2,
+      "explain": "Chrysanthemums are grave flowers in Slovenia, laid in their thousands on 1 November. The even number makes it worse — flowers are given in odd numbers here.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Everyone's food has arrived and your host raises a glass. What do you say before eating?",
+      "options": [
+        "'Dober tek'",
+        "'Na svidenje'",
+        "'Izvolite'",
+        "'Hvala lepa'"
+      ],
+      "answer": 0,
+      "explain": "Dober tek — enjoy your meal — is said round the table before anyone starts, and you say it straight back. Na zdravje is for the glasses, not the plates.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "A Slovene colleague says your plan 'ne gre', then goes quiet. How do you read it?",
+      "options": [
+        "They're offended and you should apologise",
+        "It's an opening position — push harder",
+        "It's a plain no; ask what would work instead",
+        "They didn't follow you and need it again in English"
+      ],
+      "answer": 2,
+      "explain": "Slovenes say what they mean without much padding, and the silence afterwards is comfort with a pause rather than anger. Take the no and ask a better question.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "Your Ljubljana client proposes a meeting on 5 August. What's the likely problem?",
+      "options": [
+        "Much of Slovenia is on holiday in early August and offices empty out",
+        "It falls on a public holiday for Slovenian statehood",
+        "Businesses only take meetings on Mondays over summer",
+        "Nothing at all — August is the busiest month for business"
+      ],
+      "answer": 0,
+      "explain": "Slovenes plan holidays far ahead and the first half of August largely shuts down, along with the week between Christmas and New Year.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You're walking up to a mountain hut above Bohinj for the day. What do you take?",
+      "options": [
+        "Trainers and a bottle of water — it's a marked path",
+        "Boots, layers, water and a proper look at the forecast",
+        "Swimwear and a towel for the lake at the top",
+        "Very little; the hut sells everything you'll need"
+      ],
+      "answer": 1,
+      "explain": "Slovenian weather turns fast above the treeline and mountain rescue pulls unprepared walkers off the Julian Alps every summer. Going up in trainers is both risky and a national irritation.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "A Slovene asks about your trip and you say you've been 'travelling round the Balkans, including here'. What just happened?",
+      "options": [
+        "Nothing — Slovenes use the term about themselves constantly",
+        "You've mildly annoyed them; most Slovenes place themselves in Central Europe",
+        "You've paid them a compliment about regional connections",
+        "You've implied you already speak some Slovene"
+      ],
+      "answer": 1,
+      "explain": "Slovenia identifies as Alpine and Central European, and being folded into 'the Balkans' or 'Eastern Europe' is a reliable way to cool the conversation.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "Your host in Prekmurje pours a small glass of homemade žganje at 10am. What do you do?",
+      "options": [
+        "Politely decline — it's far too early in the day",
+        "Ask for coffee instead to be safe",
+        "Take it, clink with eye contact, and sip",
+        "Down it in one to show real appreciation"
+      ],
+      "answer": 2,
+      "explain": "Homemade schnapps is the household's pride, and refusing it outright reads as refusing the household. Clinking with eye contact and sipping is exactly right.",
+      "difficulty": 3,
+      "category": "dining"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Dober dan",
+      "roman": "Dober dan",
+      "english": "Good day / hello",
+      "context": "The default hello from mid-morning until dusk, with anyone"
+    },
+    {
+      "native": "Hvala",
+      "roman": "Hvala",
+      "english": "Thank you",
+      "context": "Constant use; 'hvala lepa' when someone's really helped you"
+    },
+    {
+      "native": "Prosim",
+      "roman": "Prosim",
+      "english": "Please / you're welcome / pardon?",
+      "context": "One word that covers please, you're welcome and 'say that again'"
+    },
+    {
+      "native": "Oprostite",
+      "roman": "Oprostite",
+      "english": "Excuse me / I'm sorry",
+      "context": "To squeeze past someone, or to apologise for a small bump"
+    },
+    {
+      "native": "Nasvidenje",
+      "roman": "Nasvidenje",
+      "english": "Goodbye",
+      "context": "Said on leaving any shop, office or someone's home"
+    },
+    {
+      "native": "Na zdravje",
+      "roman": "Na zdravje",
+      "english": "Cheers / to your health",
+      "context": "With eye contact before the first sip — and after a sneeze"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Shoes off in every home — wear the copati slippers you're handed",
+    "Buy the e-vinjeta before your first metre of Slovenian motorway",
+    "Say 'Dober dan' walking into shops, lifts and waiting rooms",
+    "Get an Urbana card before you try to board a Ljubljana city bus",
+    "Do your shopping on Saturday — most shops shut on Sunday",
+    "Flowers in odd numbers, and never chrysanthemums"
+  ],
+  "taboos": [
+    {
+      "title": "Calling Slovenia Slovakia",
+      "why": "The mix-up is relentless and Slovenes are worn out by it. Getting the country right is the cheapest goodwill available to a visitor."
+    },
+    {
+      "title": "Wearing shoes inside a home",
+      "why": "It is the one house rule with no exceptions, and breaking it makes a host feel their floor and their hospitality have both been ignored."
+    },
+    {
+      "title": "Chrysanthemums as a gift",
+      "why": "They are the flower Slovenes lay on graves, especially on 1 November, so a bouquet of them at a dinner party reads like a death notice."
+    },
+    {
+      "title": "Driving after 'just one glass'",
+      "why": "The limit is 0.5 grams per kilo and zero for drivers in their first two years and professional drivers. Police breath-test routinely and penalties are heavy."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Counting starting from the thumb",
+      "meaning": "Thumb is one, thumb plus index is two — hold up an index finger for 'one beer' and you may get two",
+      "warning": false
+    },
+    {
+      "gesture": "Tapping your temple with a finger",
+      "meaning": "'Are you mad?' — insulting when aimed at a person, and common in traffic",
+      "warning": true
+    },
+    {
+      "gesture": "Holding up two clenched fists",
+      "meaning": "Good luck: Slovenes 'hold fists' (držim pesti) rather than crossing fingers",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Slovene is one of the few living languages with a dual — an entire grammatical number reserved for exactly two people, which makes 'midva' the most romantic word in the country.",
+    "Roughly one Slovene in every two hundred keeps bees, and it was Slovenia that persuaded the United Nations to declare 20 May World Bee Day.",
+    "About six-tenths of the country is forest, one of the highest shares in Europe, and brown bears still wander out of the Kočevje woods into villages.",
+    "Postojna Cave is home to the olm, a blind, pale salamander that locals long called the 'baby dragon' and which can survive a decade without eating."
+  ],
+  "tipping": {
+    "summary": "Not expected, always noticed — round up, or 10% if the meal was genuinely good",
+    "restaurant": "Round up, or 10% for good service",
+    "taxi": "Round up to the next euro or two",
+    "hotel": "A euro or two for porters; nothing routine",
+    "cafeBar": "Leave the small coins from your change"
+  },
+  "bestPhrase": "Hvala lepa (thank you very much)"
+}

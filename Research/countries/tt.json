@@ -1,0 +1,464 @@
+{
+  "id": "tt",
+  "tagline": "Greet first, lime often, take Carnival seriously",
+  "overview": "Trinidad and Tobago is the most plural country in the Caribbean: roughly equal Afro- and Indo-Trinidadian populations plus Chinese, Syrian-Lebanese, Venezuelan and European threads, with Christian, Hindu and Muslim holidays all written into the national calendar. Social life runs on the lime, an unhurried gathering with no agenda and no end time, and on picong, the teasing that shows you've been accepted rather than insulted. Manners here are warmer and more formal than the party reputation suggests, and everything begins with a greeting; Tobago is a slower, separate place that resents being folded into Trinidad.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 2,
+    "directness": 4,
+    "personalSpace": 2,
+    "hierarchy": 2,
+    "expressiveness": 5
+  },
+  "greeting": {
+    "native": "Good mornin'",
+    "roman": "Good mornin'",
+    "english": "Good morning",
+    "note": "Called to the whole room rather than one person, followed by a handshake or a fist bump, which Trinis call a knock."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "The greeting is the entry ticket to every transaction in Trinidad and Tobago, and skipping it is the fastest way for a visitor to be quietly written off. After dark, 'good night' is a hello, not a farewell.",
+      "rules": [
+        {
+          "title": "Good morning is the price of admission",
+          "body": "Walk into a shop, a bank, a government office or a doctor's waiting room and greet the room out loud before you ask anything. Good morning, good afternoon and good night all work depending on the hour, and good night confuses visitors nightly because it means hello. Opening with your question instead marks you as badly raised, and service gets noticeably cooler.",
+          "severity": "essential",
+          "do": "Greet the whole room out loud before you ask your first question",
+          "dont": "Don't open with 'excuse me, do you know where...' before greeting"
+        },
+        {
+          "title": "Miss, Mr, Auntie and the knock",
+          "body": "Older people get Mr or Miss with a first name rather than a surname, so your landlady is Miss Anita, and close family friends become Auntie and Uncle regardless of blood. Between men a fist bump, called a knock, does the work of a handshake; among friends of any gender a hug and a cheek kiss are normal. First names alone with someone older reads as forward until they invite it.",
+          "severity": "important",
+          "do": "Use Miss or Mr with a first name for anyone noticeably older than you",
+          "dont": "Don't first-name an older Trini or Tobagonian on first meeting"
+        },
+        {
+          "title": "Greet the maxi, the stall and the room",
+          "body": "Boarding a maxi taxi, joining a doubles queue or entering a small waiting area, you greet the people already there, not just the person serving you. It costs two seconds and completely changes the temperature of the interaction. Leaving without a 'thanks eh' or 'alright' is the other half of the same courtesy.",
+          "severity": "important",
+          "do": "Say good morning or good afternoon as you board a maxi or join a queue",
+          "dont": "Don't get on a maxi taxi or into a waiting room in silence"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Trinidad eats spectacularly and constantly, from 6am doubles on a street corner to bake and shark at Maracas and crab and dumpling in Tobago. Two things trip visitors up: pepper, and how rum is shared.",
+      "rules": [
+        {
+          "title": "Order your doubles by pepper level",
+          "body": "Doubles, two soft bara breads folded around curried channa, is the national breakfast and the vendor will ask 'pepper?' as he builds it. Say 'slight pepper' or 'no pepper' until you know your tolerance, then eat it standing, leaning forward, with both hands, because it will run. It costs a few dollars, it's cash only, and the good stands have a queue at seven in the morning.",
+          "severity": "good-to-know",
+          "do": "Say 'slight pepper' the first time and eat it standing, leaning forward",
+          "dont": "Don't ask for plenty pepper to look game, and don't try to eat it walking"
+        },
+        {
+          "title": "Pepper here is not a garnish",
+          "body": "Trinidad gave the world the Moruga Scorpion, one of the hottest chillies ever measured, and the pepper sauce on the table is not a mild condiment. Taste a fraction before you commit, and remember that 'sauce' at a food stall means hot pepper sauce, not ketchup. Asking is completely normal and nobody thinks less of you for it.",
+          "severity": "good-to-know",
+          "do": "Try a fingertip of pepper sauce before you spoon it onto anything",
+          "dont": "Don't assume 'a little pepper' means what it means back home"
+        },
+        {
+          "title": "Rum comes by the bottle, not the glass",
+          "body": "At a lime someone buys a bottle of rum with ice and a chaser for the table, and everyone shares from it and tops each other up; buying only for yourself reads as mean. Puncheon rum runs to around 75 percent alcohol and is not a sipping drink. If you're not drinking, say so early and take a soft drink from the same table rather than declining each round.",
+          "severity": "good-to-know",
+          "do": "Contribute to the bottle for the table and keep other people's glasses topped",
+          "dont": "Don't drink puncheon like ordinary rum, or buy only for yourself"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Hospitality here is generous and elastic. Invitations are genuine, timings are suggestions, and nobody arrives at a lime carrying nothing.",
+      "rules": [
+        {
+          "title": "'Just now' is not now",
+          "body": "In Trini English 'just now' means later, possibly much later, while 'now for now' means immediately and 'soon come' means it will happen eventually. Arriving thirty to sixty minutes after the stated time for a lime or a house cook is normal and turning up dead on time can catch a host mid-shower. Weddings, funerals, church and business meetings are the exceptions where you should be prompt.",
+          "severity": "important",
+          "do": "Arrive half an hour late to a lime and dead on time to anything formal",
+          "dont": "Don't hear 'just now' as 'right now' or take a vague time literally"
+        },
+        {
+          "title": "Bring something to every lime",
+          "body": "A case of beer, a bottle of rum, ice, or a dish if it's a cook are all standard contributions, and at Christmas you bring or are given sorrel, ponche de creme and black cake. Turning up empty-handed once is forgiven; twice is noticed. Something for the children, or for the grandmother of the house, buys you more goodwill than anything else you could carry.",
+          "severity": "important",
+          "do": "Turn up with beer, rum, ice or a dish, and greet the oldest person first",
+          "dont": "Don't arrive at a house lime or a cook with nothing in your hands"
+        },
+        {
+          "title": "Shoes off where you see a jhandi flag",
+          "body": "Tall bamboo prayer flags in a yard mark a Hindu household, and shoes come off at the door, especially near the prayer area. Many Muslim and some Christian homes expect the same, so watch what's by the door and follow it. You will be fed on arrival whether or not you're hungry, and refusing the plate outright hurts more than eating a little of it.",
+          "severity": "important",
+          "do": "Slip your shoes off at the door and accept at least a small plate",
+          "dont": "Don't walk into a home in shoes without checking, or refuse food flatly"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Trinis are frank, funny and loud, and the humour is a form of intimacy rather than a hazard. Understanding picong is the difference between enjoying the country and feeling attacked by it.",
+      "rules": [
+        {
+          "title": "Picong is affection, not an attack",
+          "body": "Picong, also called making fatigue, is relentless teasing about your accent, your clothes, your team or your bad decisions, and it is aimed at people who are inside the circle. Take it lightly and give some back, badly, and the room will love you for trying. Getting visibly wounded or defensive kills the atmosphere and is the surest way to be treated as an outsider.",
+          "severity": "important",
+          "do": "Laugh, take the teasing, and have a go at teasing back",
+          "dont": "Don't get defensive or correct someone who's making fatigue with you"
+        },
+        {
+          "title": "Loud is normal, steups is not",
+          "body": "Overlapping, high-volume conversation is a sign that things are going well, not that an argument has started, and Trinis will comment freely on your weight, your hair or your love life without malice. What is genuinely hostile is a steups, the long suck of the teeth, aimed at a person. If you hear one directed at you, you have annoyed someone properly.",
+          "severity": "good-to-know",
+          "do": "Match the energy and take personal remarks as interest, not rudeness",
+          "dont": "Don't suck your teeth at anyone, and don't read volume as aggression"
+        },
+        {
+          "title": "Trinidad and Tobago are two places",
+          "body": "Tobago is a separate island with its own accent, pace, history and a strong sense of being ignored by Port of Spain, and calling a Tobagonian a Trinidadian lands badly. Tobago is quieter, more rural and more tourism-dependent; Trinidad is industrial, urban and Carnival-obsessed. Learn which one you're on and speak about it accordingly.",
+          "severity": "important",
+          "do": "Say Tobagonian to someone from Tobago, and ask which island they're from",
+          "dont": "Don't lump Tobago in with Trinidad or assume the two run the same way"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Trinis dress well and notice who doesn't. The country is far more particular about clothing than a beach reputation suggests, with one glorious two-day exception each year.",
+      "rules": [
+        {
+          "title": "Trinis dress up to go in town",
+          "body": "Going into Port of Spain means neat clothes and closed shoes, not beachwear, and plenty of offices, clubs and restaurants turn people away for shorts, vests or slippers. Government offices in particular have posted dress codes and will refuse to serve you. Aim slightly smarter than you would at home and you'll never have a problem.",
+          "severity": "important",
+          "do": "Wear neat trousers or a dress and closed shoes for town and offices",
+          "dont": "Don't turn up at an office, club or restaurant in vest, shorts or slippers"
+        },
+        {
+          "title": "Carnival suspends the dress code, briefly",
+          "body": "For J'ouvert before dawn on Carnival Monday and for the two days on the road, bikini-and-beads costumes, mud, paint and body glitter are the entire point and nobody blinks. The moment Ash Wednesday arrives the ordinary rules snap back and the same outfit becomes a spectacle. Don't assume Carnival licence extends to the beach town you visit in July.",
+          "severity": "good-to-know",
+          "do": "Go all in on costume for the two days of Carnival and the J'ouvert mud",
+          "dont": "Don't treat Carnival dress as a year-round standard once it's over"
+        },
+        {
+          "title": "Cover up for mandir, mosque and church",
+          "body": "At a Hindu mandir remove shoes and leather items and cover your legs; at a mosque women cover hair, arms and legs and everyone removes shoes; at church, modest and neat. Trinidadians dress formally for worship and will do so in heat that would defeat most visitors. Ask before entering during a service rather than wandering in.",
+          "severity": "important",
+          "do": "Remove shoes, cover legs, and ask before entering during a service",
+          "dont": "Don't walk into a mandir in shoes or a mosque with your head uncovered"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Business runs on relationships and on WhatsApp, and the energy sector sets a more formal register than the rest of the economy. The national calendar matters more than any deadline.",
+      "rules": [
+        {
+          "title": "Relationship first, then the agenda",
+          "body": "Expect ten or fifteen minutes of family, cricket, traffic and food before anyone touches the business, and treat that as the meeting rather than a preamble to it. Meetings often start late but you should arrive on time; office hours run roughly eight to four and government counters close firmly at four. In the oil, gas and petrochemical sector the register is noticeably more formal and punctual.",
+          "severity": "important",
+          "do": "Allow real time for small talk and turn up on time yourself",
+          "dont": "Don't open with the agenda or show impatience when things start late"
+        },
+        {
+          "title": "WhatsApp runs the working day",
+          "body": "Deals, schedules and approvals move by WhatsApp message and voice note far more than by email, and a voice note is a normal way to answer a written question. If you send only email, expect long silences that are not rejections. Ask for a number early and use it.",
+          "severity": "good-to-know",
+          "do": "Get a WhatsApp number at the first meeting and follow up there",
+          "dont": "Don't rely on email alone and read the silence as a no"
+        },
+        {
+          "title": "Nothing moves in Carnival week",
+          "body": "The two weeks around Carnival, and Carnival week in particular, are effectively a national shutdown: offices empty, decisions wait, and asking someone to prioritise your project over their band is a losing move. Divali, Eid and the Christmas season also slow things noticeably. Check the date of Carnival before you book anything time-critical, because it moves with Easter.",
+          "severity": "important",
+          "do": "Check the Carnival dates before booking any time-critical business trip",
+          "dont": "Don't push for deadlines during Carnival, Divali, Eid or Christmas week"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Getting around is cheap and well organised if you know the codes, and the codes are colours and number plates. Carnival has its own rules of the road entirely.",
+      "rules": [
+        {
+          "title": "Only ride H-plate taxis and banded maxis",
+          "body": "Legal route taxis and maxi taxis carry an H on the number plate; maxis run fixed routes marked by a coloured band, with yellow for Port of Spain and the west, red for the east-west corridor, green for Chaguanas and central, brown for the southwest and blue for Tobago. You flag one down, pay a fixed fare, and say 'here driver' when you want out. A P-plate private car offering you a ride is neither licensed nor insured for it.",
+          "severity": "essential",
+          "do": "Look for the H plate and the colour band that matches your route",
+          "dont": "Don't get into a P-plate car offering a lift, especially at night"
+        },
+        {
+          "title": "Wining on the road is not a proposition",
+          "body": "During Carnival, wining, a rolling of the hips against another person, happens constantly between strangers in a band and carries no expectation beyond the song. Join in, or step away with a smile, and both are completely acceptable; a no is respected on the road. Outside Carnival the same move in a bar means exactly what it looks like.",
+          "severity": "good-to-know",
+          "do": "Dance if you want to, and simply step away if you don't",
+          "dont": "Don't read Carnival wining as a personal advance, or film masqueraders unasked"
+        },
+        {
+          "title": "Street smarts in Port of Spain",
+          "body": "Violent crime is concentrated in specific neighbourhoods rather than spread across the country, and visitors are mostly affected by opportunistic theft. Keep your phone out of sight on the street, don't wear obvious jewellery, avoid walking in Laventille, Beetham or Sea Lots, and don't walk anywhere unfamiliar after dark. Driving is on the left and a short beep of the horn is a greeting or a warning, almost never a complaint.",
+          "severity": "essential",
+          "do": "Keep phone and jewellery out of sight and take a taxi after dark",
+          "dont": "Don't walk through Laventille, Beetham or Sea Lots or flash valuables"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Three religious calendars run at once here and all of them are official. Race, party politics and their overlap are the live wires that visitors touch without noticing.",
+      "rules": [
+        {
+          "title": "Three religious calendars, all official",
+          "body": "Divali, Eid al-Fitr, Corpus Christi, Spiritual Baptist Liberation Day, Emancipation Day and Indian Arrival Day are all public holidays, and at Divali entire streets are lined with clay deyas that anyone may come and look at. Assume nothing about a person's faith from their surname or appearance. Accept an invitation to a religious celebration warmly, but don't wander into a private puja or a Spiritual Baptist service as a spectator.",
+          "severity": "important",
+          "do": "Go and see the deyas at Divali, and accept invitations when they're offered",
+          "dont": "Don't assume Christian defaults or treat a private ritual as a tourist sight"
+        },
+        {
+          "title": "Race and party politics are live wires",
+          "body": "The two main political parties map loosely onto Afro- and Indo-Trinidadian communities, and the whole subject is discussed constantly among Trinis and disastrously by outsiders. You will hear racial nicknames used between friends; they are not available to you. Listen, ask questions if you're genuinely curious, and don't offer conclusions.",
+          "severity": "essential",
+          "do": "Listen and ask rather than offering opinions about race or party politics",
+          "dont": "Don't repeat racial nicknames you hear locals use with each other"
+        },
+        {
+          "title": "What the law actually says",
+          "body": "Possession of up to 30 grams of cannabis was decriminalised for adults in 2019 and adults may grow a few plants at home, but selling it remains a serious offence and hard drugs carry heavy sentences. The colonial-era buggery law was struck down by the High Court in 2018 and reinstated on appeal in 2025, so same-sex intimacy is technically criminal again even though prosecutions of consenting adults are effectively unheard of; Port of Spain has a visible queer scene and same-sex couples are generally discreet in public. Don't photograph police operations or military installations.",
+          "severity": "essential",
+          "do": "Know that small-quantity cannabis is decriminalised but selling is not",
+          "dont": "Don't photograph police operations or assume any drug tolerance beyond 30g"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a small shop in San Fernando to ask for directions. What comes first?",
+      "options": [
+        "'Good afternoon' to the room, before anything else",
+        "'Excuse me' and then your question",
+        "A smile and a nod while you wait to be noticed",
+        "Holding up your phone with the map open"
+      ],
+      "answer": 0,
+      "explain": "The greeting is the entry ticket to every interaction in Trinidad and Tobago. Asking before greeting reads as badly raised and the service cools instantly.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "It's 7am at a doubles stand and the vendor asks 'pepper?'. What do you say?",
+      "options": [
+        "Plenty pepper, to show you're game",
+        "Nothing, and let him decide for you",
+        "Slight pepper, or none, until you know your tolerance",
+        "Ask for the pepper on the side"
+      ],
+      "answer": 2,
+      "explain": "Trinidad's pepper sauce is built on scorpion-grade chillies. Nobody thinks less of you for asking for slight pepper, and everybody notices if you can't finish it.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You need to get from Port of Spain to Chaguanas without a car. What do you take?",
+      "options": [
+        "Any car that stops for you when you wave",
+        "A green-banded maxi taxi from City Gate",
+        "A P-plate private car, which is cheaper",
+        "A rideshare app, the only legal option"
+      ],
+      "answer": 1,
+      "explain": "Maxi taxis run fixed routes marked by a coloured band, green for Chaguanas and central. P-plate cars are private vehicles and are neither licensed nor insured to carry you.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "A Trini friend says 'come by the house just now'. When should you turn up?",
+      "options": [
+        "Immediately, they're waiting for you",
+        "Never, it's a polite brush-off",
+        "Later the same day, and bring something with you",
+        "Next weekend, once they've had time to prepare"
+      ],
+      "answer": 2,
+      "explain": "'Just now' means later, while 'now for now' means immediately. The invitation is real, and you don't arrive at a house lime with empty hands.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You've spent the morning at Maracas Beach and want to stop at a mall in Port of Spain. What now?",
+      "options": [
+        "Change out of your swimwear and put shoes on first",
+        "A cover-up thrown over the swimsuit is plenty",
+        "It's the Caribbean, beachwear is fine anywhere",
+        "Only a restaurant would object, a mall won't"
+      ],
+      "answer": 0,
+      "explain": "Trinis dress up to go into town and plenty of places will refuse entry in beachwear or slippers. The beach clothes stay at the beach.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "At a lime someone starts loudly ribbing you about your accent and your shirt. What's happening?",
+      "options": [
+        "You've offended somebody and should apologise",
+        "You're being tested to see whether you'll leave",
+        "The group is politely excluding you",
+        "That's picong, so tease back and you're in"
+      ],
+      "answer": 3,
+      "explain": "Picong, or making fatigue, is aimed at people who are already inside the circle. Taking it well, and returning it badly, is how you get adopted.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You need a fast answer from a business contact in Port of Spain. Best channel?",
+      "options": [
+        "A formal email with a stated deadline",
+        "A WhatsApp message or a voice note",
+        "A letter to the company's head office",
+        "Turning up at reception unannounced"
+      ],
+      "answer": 1,
+      "explain": "WhatsApp, including voice notes, carries most day-to-day business here. Email silence usually means the message went to a channel nobody watches.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "Your trip falls over Divali. What's actually true in Trinidad?",
+      "options": [
+        "It's observed privately by the Hindu community only",
+        "It's a national public holiday and streets fill with lit deyas",
+        "It's celebrated in Chaguanas but nowhere else",
+        "Shops close but there's no public celebration"
+      ],
+      "answer": 1,
+      "explain": "Divali, Eid and Christian holidays are all official public holidays in Trinidad and Tobago, and the Divali deyas are a nationwide, open spectacle.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "It's Carnival Tuesday and a stranger starts wining on you in the band. What's the read?",
+      "options": [
+        "You've been targeted and should find security",
+        "You're expected to leave the band immediately",
+        "It's a serious advance requiring a firm response",
+        "It's ordinary Carnival dancing — join in or step away, both fine"
+      ],
+      "answer": 3,
+      "explain": "On the road during Carnival, wining between strangers carries no expectation past the song, and stepping away is completely normal and respected.",
+      "difficulty": 3,
+      "category": "publicLife"
+    },
+    {
+      "q": "At a lime the host sets down a bottle of rum, ice and a chaser. What's expected of you?",
+      "options": [
+        "Everyone drinks from the bottle and tops each other up",
+        "You buy your own glass separately at the bar",
+        "You decline unless you'll be drinking all evening",
+        "The bottle belongs to the host and you wait to be poured"
+      ],
+      "answer": 0,
+      "explain": "Rum is shared by the bottle at a lime and keeping other people's glasses filled is the whole ritual. Buying only for yourself reads as mean.",
+      "difficulty": 3,
+      "category": "dining"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Good mornin'",
+      "roman": "Good mornin'",
+      "english": "Good morning",
+      "context": "Said to the whole room before you ask anyone for anything"
+    },
+    {
+      "native": "Good night",
+      "roman": "Good night",
+      "english": "Hello (after dark)",
+      "context": "A greeting on arrival, not a farewell — this one catches everyone out"
+    },
+    {
+      "native": "Excuse meh, please",
+      "roman": "Excuse meh, please",
+      "english": "Excuse me, please",
+      "context": "To get past someone in a crowded maxi, market or Carnival band"
+    },
+    {
+      "native": "Sorry, eh",
+      "roman": "Sorry, eh",
+      "english": "Sorry",
+      "context": "The everyday apology; the 'eh' softens it and makes it sound local"
+    },
+    {
+      "native": "Yuh limin'?",
+      "roman": "Yuh limin'",
+      "english": "Are you hanging out?",
+      "context": "An invitation, an observation and a whole way of life in two words"
+    },
+    {
+      "native": "Ah gone",
+      "roman": "Ah gone",
+      "english": "Goodbye (I'm off)",
+      "context": "The casual sign-off as you leave a lime or a shop"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Greet with good morning or good night before you ask anything at all",
+    "Only ride H-plate taxis and colour-banded maxis, never a P-plate car",
+    "Say 'slight pepper' until you know what Trinidad pepper actually does",
+    "Change out of beachwear before you go anywhere near town",
+    "'Just now' means later; 'now for now' means immediately",
+    "Carry small TT dollars — doubles stands and maxis are cash only"
+  ],
+  "taboos": [
+    {
+      "title": "Calling a Tobagonian a Trinidadian",
+      "why": "Tobago has its own history, accent and long-standing sense of being overlooked by Port of Spain. Collapsing the two islands into one is heard as exactly the dismissal Tobagonians already complain about."
+    },
+    {
+      "title": "Wearing beachwear into town",
+      "why": "Trinis dress up to go out and read beach clothes in a mall, office or restaurant as disrespect rather than holiday spirit. Government offices will simply refuse to serve you."
+    },
+    {
+      "title": "Offering opinions on race and party politics",
+      "why": "The Afro- and Indo-Trinidadian political divide is discussed endlessly among locals and never welcomingly from a visitor. Repeating a racial nickname you overheard will end the conversation permanently."
+    },
+    {
+      "title": "Filming masqueraders or J'ouvert without asking",
+      "why": "Carnival costumes are paid for, personal and often barely-there, and sticking a phone in someone's face on the road is treated as harassment rather than photography."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Steups (sucking the teeth)",
+      "meaning": "A long suck of air through the teeth signals contempt or disgust. You'll hear it constantly about traffic and politicians; aimed at a person it's a deliberate insult.",
+      "warning": true
+    },
+    {
+      "gesture": "Pointing with the lips or a lift of the chin",
+      "meaning": "Directions and identifications are often given with pursed lips or a chin flick rather than a finger. Follow the face, not the hand.",
+      "warning": false
+    },
+    {
+      "gesture": "Wining",
+      "meaning": "The rolling hip dance done against another person. On the road at Carnival it's ordinary and impersonal; in a bar in June it's a straightforward proposition.",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "The steelpan was hammered out of discarded oil drums in Trinidad in the 1930s and 40s and is often called the only acoustic instrument invented in the twentieth century.",
+    "The Pitch Lake at La Brea is the largest natural asphalt deposit on earth, and its bitumen has surfaced roads on several continents.",
+    "Angostura bitters have been made in Trinidad since the nineteenth century to a recipe reportedly known to only a handful of people alive.",
+    "Calypso, soca, chutney soca, the limbo and the steelband all originated on an island you can drive across in about two hours."
+  ],
+  "tipping": {
+    "summary": "Around 10 percent is normal, but check the bill first because many places already add service",
+    "restaurant": "10-15% if no service charge is printed",
+    "taxi": "Round up; fares are fixed or agreed in advance",
+    "hotel": "TT$10-20 a bag, a little for housekeeping",
+    "cafeBar": "Round up or leave the coins at the bar"
+  },
+  "bestPhrase": "Good mornin' / Good night (hello) — the greeting that has to come before any question, in any shop, maxi or office in the country"
+}

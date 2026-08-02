@@ -1,0 +1,464 @@
+{
+  "id": "ug",
+  "tagline": "Kneeling, matoke and greetings that take five minutes",
+  "overview": "Uganda holds more than fifty ethnic groups and languages together with English, Swahili and an unusually elaborate culture of greeting — you don't open a conversation here so much as open a relationship. Age and rank command visible deference, hospitality is immediate and enormous, and almost nothing is said bluntly. It is also a country where two subjects, sexuality and criticism of the state, carry legal consequences far heavier than most visitors expect, so read those sections properly before you fly.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 2,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 5,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "Oli otya?",
+    "roman": "Oli otya",
+    "english": "How are you? (Luganda)",
+    "note": "Comes with a long handshake, often with your left hand touching your own right forearm as a mark of respect, held while you ask after the family, the journey and the work."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Greeting in Uganda is not a formality you get through before the real conversation — it is the conversation, and skipping it is the fastest way to be quietly written off.",
+      "rules": [
+        {
+          "title": "Never skip the greeting sequence",
+          "body": "You do not walk up to someone and ask a question. You greet, they greet back, and then you ask after the family, the night, the journey and the work, one at a time, before anything you actually came for. In Luganda that starts 'Oli otya?' answered with 'Gyendi'. Cutting straight to your request — even a request for directions — reads as treating a person like a vending machine.",
+          "severity": "essential",
+          "do": "Greet, ask after the family and the work, then finally say what you need",
+          "dont": "Don't open with your question, even at a shop counter or a hotel desk"
+        },
+        {
+          "title": "The two-handed shake, and kneeling",
+          "body": "Shake with your right hand while your left touches your own right forearm or elbow; it is the standard mark of respect and it costs you nothing to learn. Among the Baganda and several other groups, women kneel or dip to greet elders and in-laws, and you'll see it in offices as well as villages. As a visitor you are not expected to kneel — receive it warmly and don't lecture anyone about it, because Ugandans argue over the custom themselves.",
+          "severity": "important",
+          "do": "Touch your left hand to your right forearm as you shake, and hold it a while",
+          "dont": "Don't pull your hand away quickly, or tell a Ugandan that kneeling is demeaning"
+        },
+        {
+          "title": "Ssebo, Nnyabo and 'Gyebale ko'",
+          "body": "'Ssebo' (sir) and 'Nnyabo' (madam) get attached to almost everything in Luganda and are worth using even if the rest of your sentence is English. When you come across anyone working — a mechanic, a market seller, a colleague at a desk — you greet them with 'Gyebale ko', roughly 'well done for the work', and they answer 'Kale'. And if someone tells you 'you are lost', they mean they haven't seen you in a while, not that you took a wrong turn.",
+          "severity": "good-to-know",
+          "do": "Use Ssebo and Nnyabo freely, and greet anyone working with 'Gyebale ko'",
+          "dont": "Don't take 'you are lost' literally — it's a warm complaint about your absence"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Ugandan meals are starch-heavy, communal and served late, and the hand-washing bowl that goes round before you eat tells you everything about how the food is meant to be handled.",
+      "rules": [
+        {
+          "title": "Right hand only, and wash it first",
+          "body": "A jug and basin come round before the meal and everybody washes; the water is poured over your hands, so don't dunk them in the bowl. Then you eat with your right hand — matoke, posho and rice are pinched, rolled and dipped into the sauce. The left hand is the bathroom hand across most of Uganda, so it doesn't touch food, doesn't pass a plate and doesn't hand anything to anyone.",
+          "severity": "essential",
+          "do": "Wash when the basin comes round, then eat and pass everything right-handed",
+          "dont": "Don't touch food, plates or serving spoons with your left hand"
+        },
+        {
+          "title": "Matoke, the rolex and the food mountain",
+          "body": "The staple is matoke, green banana steamed in its own leaves until it collapses, served with groundnut sauce, beans or beef; luwombo, steamed in a banana-leaf parcel, is what you get when someone is honouring you. Portions are heroic and a small plate can offend, so take a proper serving and eat slowly. Out on the street the rolex — a chapati rolled around a fried egg with tomato and cabbage — is the great Ugandan invention, and it costs about the same as nothing.",
+          "severity": "good-to-know",
+          "do": "Take a full plate, eat slowly, and get a rolex from a roadside stand at night",
+          "dont": "Don't take a token spoonful — it reads as a verdict on the cooking"
+        },
+        {
+          "title": "Waragi: what to drink and what to refuse",
+          "body": "Bell and Nile Special are the everyday beers and Uganda Waragi is the commercial gin, all perfectly fine. What you avoid is unregulated local waragi sold loose or from unmarked containers: batches contaminated with methanol have killed and blinded people, and alcohol in sachets was banned outright for exactly this reason. Drinking is widespread and unremarkable, but visible drunkenness is judged much more harshly here than in Europe.",
+          "severity": "essential",
+          "do": "Stick to sealed bottles from a proper bar or supermarket",
+          "dont": "Don't drink homemade or loose-sold waragi — methanol poisoning is a real risk"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Ugandan hospitality is fast, generous and slightly disorientating in scale. Households with very little will still produce a meal for you within twenty minutes of your arriving.",
+      "rules": [
+        {
+          "title": "You will be fed, and 'I've eaten' won't work",
+          "body": "Turning down food in a Ugandan home is heard as turning down the household, and 'I've already eaten' will simply be ignored while a plate is prepared. Take at least a small serving, eat some of it, and praise something specific about it. If you genuinely can't eat, say so before the cooking starts rather than when the plate arrives.",
+          "severity": "important",
+          "do": "Accept a plate and eat some of it, then compliment one specific dish",
+          "dont": "Don't refuse food outright once it has been cooked for you"
+        },
+        {
+          "title": "Give and receive with the right hand",
+          "body": "Gifts, money, business cards and cups all pass with the right hand, or with both hands for extra respect — the left hand alone is a small insult. Bring something practical rather than decorative: sugar, tea, bread, a crate of sodas, or something from your own country. For a rural household, a bag of essentials outclasses anything ornamental you could carry.",
+          "severity": "important",
+          "do": "Hand over gifts and money with your right hand, or with both hands",
+          "dont": "Don't pass anything with your left hand, even a coin or a receipt"
+        },
+        {
+          "title": "You will be asked for help — decide your line",
+          "body": "Requests for school fees, medical bills, transport money or a phone are common and are usually not a scam; they come out of a real system of obligation in which people with more are expected to help people with less, and you have visibly arrived by aeroplane. Decide in advance what you will and won't do, then be straight about it — a clear, kind 'I can't do that, but I can do this' is respected far more than a vague promise you never keep.",
+          "severity": "good-to-know",
+          "do": "Answer requests honestly and consistently, and follow through on what you agree",
+          "dont": "Don't make vague promises to be polite — an unkept word does real damage"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Ugandan communication is indirect, courteous and heavily concerned with letting everyone keep their dignity. What is not said carries at least as much as what is.",
+      "rules": [
+        {
+          "title": "'Sorry' here means sympathy, not blame",
+          "body": "If you trip, sneeze, spill something or look overheated, Ugandans around you will say 'sorry' — sometimes a chorus of it. Nobody is admitting fault; it is an expression of fellow feeling, and the correct response is a smile and a thank you rather than 'it wasn't your fault'. Learn to offer it back, because withholding it when someone stumbles in front of you reads as coldness.",
+          "severity": "good-to-know",
+          "do": "Say 'sorry' when someone trips or struggles, and accept it graciously yourself",
+          "dont": "Don't reply 'it's not your fault' — you've misread a kindness as an apology"
+        },
+        {
+          "title": "Nobody will contradict you to your face",
+          "body": "A direct 'no' embarrasses everyone, so you'll get 'it is possible', 'we shall see', 'maybe tomorrow', or an agreement that quietly never happens. Ugandans will also often tell you the answer they think will please you, particularly if you outrank them or are paying. Ask open questions, ask the same thing twice in different words, and treat enthusiasm without a date attached as a no.",
+          "severity": "important",
+          "do": "Ask open questions and confirm the same detail again a day later",
+          "dont": "Don't corner someone into a flat refusal or a public correction"
+        },
+        {
+          "title": "Keep criticism of the state offline",
+          "body": "Ugandans have been arrested and prosecuted over social media posts about the president and his family, with the Computer Misuse Act used repeatedly against online critics, and the courts have gone back and forth over which parts of it stand. As a foreign visitor you are unlikely to be the target, but the Ugandan whose name sits next to your opinion very well might be. Talk politics privately with people who raise it first, and keep names off your feed.",
+          "severity": "essential",
+          "do": "Let Ugandans raise politics first, and keep those conversations private",
+          "dont": "Don't post criticism of the president or tag Ugandan friends in it"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Ugandans dress carefully and read clothes as a statement of self-respect. Standards tighten sharply the further you get from Kampala's Kololo and Kisementi bars.",
+      "rules": [
+        {
+          "title": "Ugandans dress up; scruffy reads as rude",
+          "body": "Shirts are ironed, shoes are polished and people turn out immaculately for church, offices and any social occasion, whatever the state of the road they walked in on. Arriving at a meeting or a family home in creased travel clothes and hiking sandals is read as not taking the occasion seriously. A collared shirt and clean closed shoes visibly change how you are dealt with all day.",
+          "severity": "important",
+          "do": "Iron the shirt and wear closed shoes for anything more formal than a market",
+          "dont": "Don't turn up at an office or a home in shorts, vest and hiking sandals"
+        },
+        {
+          "title": "Cover the knees, especially upcountry",
+          "body": "Women wearing skirts or dresses to the knee or below, and avoiding low-cut tops, will be far more comfortable outside the capital; the 2014 Anti-Pornography Act, which the press nicknamed the miniskirt law, had its indecency provisions struck down by the Constitutional Court in 2021, but street expectations did not change with the ruling and short skirts still attract harassment in rural areas and on public transport. Trousers are fine in Kampala and unremarkable almost everywhere now.",
+          "severity": "important",
+          "do": "Pack knee-length skirts or trousers and a scarf for travelling upcountry",
+          "dont": "Don't wear very short skirts or shorts outside Kampala's bar districts"
+        },
+        {
+          "title": "Mosques, churches and the Kabaka's places",
+          "body": "About one in seven Ugandans is Muslim, and mosques expect shoes off and hair covered for women — the Uganda National Mosque on Old Kampala hill lends out wraps. Churches expect covered shoulders and no shorts. At the Kasubi Tombs, where the Buganda kings are buried, you remove your shoes and women are given a wrap to tie at the waist; follow the guide's instructions exactly, because it is an active royal shrine rather than a museum.",
+          "severity": "important",
+          "do": "Carry a scarf and slip-on shoes for mosques, churches and royal sites",
+          "dont": "Don't wear shorts or leave your shoes on at the Kasubi Tombs or a mosque"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Ugandan business is relationship-first, steeply hierarchical and conducted overwhelmingly on WhatsApp and mobile money. Kampala's traffic is a genuine and legitimate excuse.",
+      "rules": [
+        {
+          "title": "Time is elastic — but yours shouldn't be",
+          "body": "Meetings start late, sometimes very late, and Kampala's jam genuinely does swallow two hours between Ntinda and the city centre. Turn up on time anyway, because your punctuality is read as respect, and bring something to do while you wait. Build slack into everything and never schedule three meetings across the city in one day.",
+          "severity": "important",
+          "do": "Arrive on time, expect to wait, and plan two meetings a day at most",
+          "dont": "Don't show irritation at a late start — the traffic really is that bad"
+        },
+        {
+          "title": "Titles, hierarchy and who actually decides",
+          "body": "Address the most senior person present, use titles — Honourable, Doctor, Engineer, Reverend — and never correct or contradict someone senior in front of their team. Decisions come from the top and juniors will not commit to anything on their own, so the person who is warm and available to you may not be the person who can say yes. Find out early who signs.",
+          "severity": "important",
+          "do": "Work out who has authority to decide, and address them by title and surname",
+          "dont": "Don't contradict a senior person in front of their staff, however gently"
+        },
+        {
+          "title": "WhatsApp and mobile money run everything",
+          "body": "Email goes unread for days; WhatsApp gets answered in minutes, and voice notes are normal for things you'd write elsewhere. Payments run through MTN MoMo and Airtel Money — rent, salaries, market stalls and boda fares all move that way, and agents in yellow and red kiosks are on every corner. Get a local SIM at the airport with your passport and register mobile money on day one.",
+          "severity": "good-to-know",
+          "do": "Get a local SIM and mobile money account immediately, and follow up on WhatsApp",
+          "dont": "Don't rely on email, and don't assume a card will work outside big hotels"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Kampala runs on boda bodas, fourteen-seater taxis and mobile money, and its roads are the single most dangerous thing most visitors will encounter in Uganda.",
+      "rules": [
+        {
+          "title": "Boda bodas: helmet and app, or don't",
+          "body": "Motorcycle taxis are how the city actually moves, and they are also why Mulago hospital has a ward largely occupied by their casualties. Use SafeBoda or Uber's boda option so you get a helmet, a fixed price and a traceable rider, hold the back rail rather than the driver, and keep your bag in front of you. At night, after rain, or on the highway, take a car instead — no exceptions worth making.",
+          "severity": "essential",
+          "do": "Book bodas through an app, take the helmet, and switch to a car after dark",
+          "dont": "Don't flag a street boda without a helmet or take one on a highway"
+        },
+        {
+          "title": "Cash, mobile money and where to haggle",
+          "body": "Carry small shilling notes, because nobody has change for a fifty thousand and the boda man certainly doesn't. Markets like Owino expect negotiation and the first price for a visitor is a hopeful one; supermarkets, pharmacies and restaurants are fixed. On a fourteen-seater taxi you pass your fare forward to the conductor, and 'extend' means shuffle along the bench to make room for one more.",
+          "severity": "important",
+          "do": "Keep 1,000 and 5,000 notes on you and negotiate cheerfully in markets",
+          "dont": "Don't haggle in a supermarket or pharmacy, and don't expect anyone to have change"
+        },
+        {
+          "title": "The photographs that get people detained",
+          "body": "Do not photograph soldiers, police, State House, airports, bridges, dams or anything the security services consider infrastructure, and put the camera away entirely if a presidential convoy passes — you are also expected to pull over and stop for it. Ask before photographing people, and expect a request for money in tourist areas. Flying a drone requires civil aviation permission arranged well in advance and is otherwise a fast route to confiscation.",
+          "severity": "essential",
+          "do": "Ask permission before photographing anyone, and pull over for a state convoy",
+          "dont": "Don't photograph military, police, airports, dams or bridges anywhere in Uganda"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Religion is loud and central in Ugandan life, history is contested and recent, and one area of law is among the harshest anywhere in the world. Read this section before you book.",
+      "rules": [
+        {
+          "title": "The law on homosexuality is among the harshest",
+          "body": "The Anti-Homosexuality Act of 2023 provides life imprisonment for same-sex acts, the death penalty for what it terms aggravated homosexuality, and up to twenty years for promotion of homosexuality; the Constitutional Court upheld the bulk of it in April 2024. Dating apps have been used for entrapment and blackmail, and Ugandan LGBTQ+ people face eviction, outing and violence. LGBTQ+ travellers should treat this as a serious safety question, keep private things private, and be aware that public support for a Ugandan friend can put them, not you, in prison.",
+          "severity": "essential",
+          "do": "Read your government's current travel advice and disable dating apps in Uganda",
+          "dont": "Don't assume discretion is enough, or that a foreign passport shields anyone local"
+        },
+        {
+          "title": "Religion is public, and you'll be asked",
+          "body": "Roughly four in five Ugandans are Christian, split between Catholic, Anglican and a fast-growing Pentecostal movement, with about one in seven Muslim, and 'which church do you go to?' is ordinary small talk rather than an intrusion. Sunday services run for hours and are joyful rather than solemn. On Uganda Martyrs Day, 3 June, millions walk to Namugongo, some for weeks, and the whole country stops. Saying you have no religion is fine but genuinely surprises people, so expect follow-up questions.",
+          "severity": "good-to-know",
+          "do": "Answer the church question straightforwardly, and accept an invitation to a service",
+          "dont": "Don't dismiss or argue with someone's faith — it will end the friendship"
+        },
+        {
+          "title": "Amin, the north, and the Kabaka",
+          "body": "Idi Amin's rule and the 1972 expulsion of Uganda's Asian community are not comic material, whatever the films suggested, and the war in the north that ran from 1987 to 2006 means an Acholi family's last forty years look nothing like a Kampala family's. In Buganda, the Kabaka is deeply revered and the 1966 storming of his palace is still raw — don't joke about the kingdom or its titles. Museveni has led since 1986 and opinions vary enormously by region and generation, so listen a great deal before you conclude anything.",
+          "severity": "important",
+          "do": "Ask people about their own region's history and let them set the terms",
+          "dont": "Don't make jokes about Amin, the Kabaka, or the northern war to anyone"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You need directions from a shopkeeper in Kampala. How do you open?",
+      "options": [
+        "'Excuse me, where is the Old Taxi Park?'",
+        "Greet her, ask how she is and how the family is, then ask the way",
+        "Hold up your phone map and point at it",
+        "Say 'sorry to bother you' and get to the point quickly"
+      ],
+      "answer": 1,
+      "explain": "The greeting sequence is the conversation, not a preamble to it. Going straight to your question, however politely worded, reads as treating a person like a machine.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "A basin and a jug of water are brought to the table before the meal. What are they for?",
+      "options": [
+        "Washing your hands, with the water poured over them, before you eat right-handed",
+        "Rinsing the serving spoons between dishes",
+        "Drinking water — it's boiled and safe",
+        "Washing the fruit that comes at the end of the meal"
+      ],
+      "answer": 0,
+      "explain": "Hands are washed with poured water before eating, and then food is handled with the right hand only. Don't dunk your hands in the basin — someone pours for you.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "Your host in a village home starts cooking for you although you ate an hour ago. What's the move?",
+      "options": [
+        "Explain that you've eaten and ask her to stop",
+        "Accept but leave the plate untouched to be polite",
+        "Take a proper serving, eat some of it, and praise a specific dish",
+        "Offer money instead of eating"
+      ],
+      "answer": 2,
+      "explain": "Refusing food that has been cooked for you rejects the household, not the meal. If you truly can't eat, you have to say so before the cooking starts.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You ask a supplier if the delivery will arrive Thursday. He says 'it is possible'. What have you been told?",
+      "options": [
+        "Yes, with a normal amount of hedging",
+        "He needs a deposit before he commits",
+        "He hasn't checked yet and will confirm",
+        "Probably no — a soft refusal that avoids embarrassing either of you"
+      ],
+      "answer": 3,
+      "explain": "Flat refusals embarrass everyone, so 'it is possible' and 'we shall see' do the work of no. Ask open questions, and treat agreement without a firm date as a decline.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You're visiting the Kasubi Tombs in Kampala. What should you have with you?",
+      "options": [
+        "Nothing special — it's a World Heritage site with normal visitor rules",
+        "Slip-on shoes you can remove, and a wrap to tie at the waist",
+        "A hard hat, since it's a reconstruction site",
+        "Your passport, for the foreign visitor register"
+      ],
+      "answer": 1,
+      "explain": "Kasubi is an active royal shrine of the Buganda kingdom, not a museum. Shoes come off, women are given a wrap, and you follow the guide's instructions exactly.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You've emailed a Kampala contact three times about a contract and heard nothing. What next?",
+      "options": [
+        "Send a firmer email copying his manager",
+        "Assume he isn't interested and move on",
+        "Message him on WhatsApp — that's where business actually happens",
+        "Wait another week; he's probably travelling"
+      ],
+      "answer": 2,
+      "explain": "Email in Uganda can sit unread for days while WhatsApp gets answered in minutes, voice notes included. Silence on email usually means the wrong channel, not a refusal.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "It's 10pm in Kampala, raining, and you need to get across town. What's the sensible choice?",
+      "options": [
+        "A car, booked through an app or a hotel",
+        "A boda boda — they're fastest in the rain",
+        "A fourteen-seater taxi from the roadside",
+        "Walking, if it's under half an hour"
+      ],
+      "answer": 0,
+      "explain": "Boda bodas fill a dedicated trauma ward at Mulago. Use an app boda with a helmet by day, but at night or after rain, take a car and don't negotiate with yourself about it.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "A convoy of military vehicles and outriders comes down the road while you're filming on your phone. What do you do?",
+      "options": [
+        "Keep filming from the pavement — you're not obstructing anyone",
+        "Film it but don't post until you've left the country",
+        "Ask a police officer whether filming is allowed",
+        "Put the phone away and pull over to the side of the road"
+      ],
+      "answer": 3,
+      "explain": "Filming security forces or a presidential convoy can get your phone taken and you detained, and you're expected to pull over and stop for a state convoy in any case.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "A Ugandan colleague asks which church you go to. What's going on?",
+      "options": [
+        "He's probing whether you can be trusted in business",
+        "It's ordinary small talk — faith is a normal public topic here",
+        "He's about to invite you to a fundraising event",
+        "He's trying to work out your politics"
+      ],
+      "answer": 1,
+      "explain": "Roughly four in five Ugandans are Christian and about one in seven Muslim, and the question is as unremarkable as asking where you're from. Saying you have none is fine, but expect follow-ups.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "What does Uganda's Anti-Homosexuality Act of 2023 provide for?",
+      "options": [
+        "Life imprisonment for same-sex acts and up to 20 years for 'promotion'",
+        "Fines only, after the courts struck down the custodial penalties",
+        "Nothing — it was overturned in full by the Constitutional Court",
+        "Penalties that apply to Ugandan citizens but not to foreign visitors"
+      ],
+      "answer": 0,
+      "explain": "The Act carries life imprisonment, the death penalty for 'aggravated homosexuality', and up to 20 years for promotion; the Constitutional Court upheld most of it in April 2024.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Oli otya?",
+      "roman": "Oli otya",
+      "english": "How are you? (Luganda hello)",
+      "context": "The standard Kampala greeting; the answer is 'Gyendi' — I am fine"
+    },
+    {
+      "native": "Webale nyo",
+      "roman": "Webale nyo",
+      "english": "Thank you very much",
+      "context": "Luganda; use 'asante sana' in Swahili-speaking parts of the country"
+    },
+    {
+      "native": "Mwattu",
+      "roman": "Mwattu",
+      "english": "Please",
+      "context": "Luganda — attach it to any request and it softens completely"
+    },
+    {
+      "native": "Nsonyiwa",
+      "roman": "Nsonyiwa",
+      "english": "Sorry / excuse me",
+      "context": "For apologies and for squeezing past on a crowded fourteen-seater"
+    },
+    {
+      "native": "Weeraba",
+      "roman": "Weeraba",
+      "english": "Goodbye",
+      "context": "The Luganda farewell; 'kwaheri' is the Swahili equivalent"
+    },
+    {
+      "native": "Gyebale ko",
+      "roman": "Gyebale ko",
+      "english": "Well done (for your work)",
+      "context": "Say it to anyone you find working; the reply is 'Kale'"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Greet properly and ask after the family before you say what you want",
+    "Right hand for eating, giving and receiving — the left hand is unclean",
+    "Never photograph soldiers, police, State House, airports or bridges",
+    "Take a helmet and an app boda by day; take a car after dark or rain",
+    "Mobile money beats cards — carry 1,000 and 5,000 shilling notes",
+    "Keep criticism of the president off social media and out of bars"
+  ],
+  "taboos": [
+    {
+      "title": "Assuming LGBTQ+ life is quietly tolerated",
+      "why": "The Anti-Homosexuality Act 2023 carries life imprisonment, the death penalty for 'aggravated' cases and twenty years for 'promotion', and was largely upheld in 2024. Entrapment through dating apps is documented, and visible support for a Ugandan friend endangers them far more than you."
+    },
+    {
+      "title": "Photographing state and security sites",
+      "why": "Soldiers, police, State House, airports, dams and bridges are all off limits, and a presidential convoy should be met by pulling over with the phone down. Phones get seized and people get held for hours over a single frame."
+    },
+    {
+      "title": "Making jokes about Idi Amin",
+      "why": "The 1971-79 dictatorship killed hundreds of thousands and expelled Uganda's entire Asian community in 1972. The people you're talking to have relatives who were killed or driven out; the international film version is not the local one."
+    },
+    {
+      "title": "Disrespecting the Kabaka in Buganda",
+      "why": "The Buganda kingdom and its king are held in genuine reverence in and around Kampala, and the 1966 attack on the palace still stings. Jokes about the monarchy or its titles land as an insult to the person you're talking to."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Handing anything with the left hand",
+      "meaning": "The left hand is the bathroom hand. Money, food, gifts, cards and cups all pass with the right hand, or with both hands when you want to show extra respect.",
+      "warning": true
+    },
+    {
+      "gesture": "A short hiss or 'sssss'",
+      "meaning": "The normal way to get the attention of a waiter, a boda rider or a friend across a room. It carries no rudeness at all and is not aimed at you as an insult.",
+      "warning": false
+    },
+    {
+      "gesture": "Men holding hands in public",
+      "meaning": "Two men walking hand in hand has long meant nothing more than friendship in Uganda, but under the current law many have stopped, and as a visitor it now carries real risk.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Ugandans eat more bananas per person than anyone else on earth — matoke, the steamed green kind, is a national staple rather than a snack.",
+    "The rolex, a chapati rolled around a fried egg, was invented by Kampala street cooks from 'rolled eggs' and now has its own annual festival.",
+    "Uganda protects roughly half the world's surviving mountain gorillas, and a single trekking permit for a foreign visitor costs around eight hundred US dollars.",
+    "The Nile begins its four-thousand-mile run to the Mediterranean at Jinja, where it leaves Lake Victoria — and Ugandans raft the first rapids for fun."
+  ],
+  "tipping": {
+    "summary": "Not traditional, but expected in tourism — safari and gorilla crews genuinely rely on it",
+    "restaurant": "5-10% in Kampala restaurants; nothing in local spots",
+    "taxi": "Round up; agree boda fares before you get on",
+    "hotel": "2,000-5,000 shillings a bag; a little for housekeeping",
+    "cafeBar": "Round up or leave the coins on the table"
+  },
+  "bestPhrase": "Webale nyo (thank you very much, in Luganda) — two words that visibly change how the rest of your day goes"
+}

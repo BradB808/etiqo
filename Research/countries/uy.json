@@ -1,0 +1,464 @@
+{
+  "id": "uy",
+  "tagline": "Mate in one hand, thermos under the other arm",
+  "overview": "Uruguay is small, flat, quietly wealthy and startlingly secular: church and state were separated in 1919, Christmas Day is officially Día de la Familia, and roughly four in ten Uruguayans report no religion at all. Social life runs on two rituals, the mate gourd passed round a circle and the Sunday asado tended by one designated fire-keeper, and both have rules that locals will assume you already know. Uruguayans are noticeably more understated than their neighbours, allergic to showing off, and the fastest way to irritate one is to suggest their country is a quieter province of Argentina.",
+  "cultureProfile": {
+    "formality": 2,
+    "punctuality": 2,
+    "directness": 3,
+    "personalSpace": 2,
+    "hierarchy": 2,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "Hola, ¿cómo andás?",
+    "roman": "OH-la, KOH-mo an-DAHS",
+    "english": "Hi, how's it going?",
+    "note": "One kiss on the cheek, right cheek to right cheek, and Uruguayan men kiss other men hello too, which catches most visitors out."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Uruguayan greetings are physical, informal and quick to drop the formalities. The grammar is the part that marks you out: this is voseo country and the textbook Spanish you learned will sound faintly foreign.",
+      "rules": [
+        {
+          "title": "One kiss, and men kiss men",
+          "body": "The standard social greeting is a single kiss, right cheek to right cheek, given on introduction rather than earned over time. Uruguayan men greet other men the same way among friends and family, which surprises visitors from almost everywhere else, and refusing it reads as cold. In a first business meeting, shake hands instead and let the kiss arrive at the second or third encounter.",
+          "severity": "important",
+          "do": "Lean to your right and give one cheek kiss, even on first introduction",
+          "dont": "Turn a single kiss into the Spanish two and collide awkwardly"
+        },
+        {
+          "title": "Vos, not tú, and the verb moves",
+          "body": "Uruguay uses voseo: vos sos, vos tenés, vos querés, and commands become vení, mirá, dale. A local quirk is that some Uruguayans pair tú with the vos verb, saying tú tenés, which no Argentine does. Tú tienes is perfectly understood but instantly marks you as someone who learned Spanish from a textbook or in Spain.",
+          "severity": "good-to-know",
+          "do": "Swap tú tienes for vos tenés and use vení instead of ven",
+          "dont": "Use vosotros forms; nobody in the Río de la Plata says vosotros tenéis"
+        },
+        {
+          "title": "Titles fall away fast",
+          "body": "Uruguay is one of the flattest societies in Latin America and people move to first names within minutes, including with bosses, doctors and professors. Usted is kept for the elderly, for officials and for the opening moments of a formal meeting, then quietly dropped. Piling on señor and doctor after someone has switched to first names makes you look stiff rather than respectful.",
+          "severity": "good-to-know",
+          "do": "Follow their lead into first names as soon as they offer it",
+          "dont": "Keep addressing someone as señor after they have started using vos"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Two rituals matter more than any restaurant in Uruguay: the mate circle and the asado. Both have a person in charge, and in both cases the correct move is to accept what you are handed and not interfere.",
+      "rules": [
+        {
+          "title": "Never touch the bombilla",
+          "body": "The cebador pours, drinks the first bitter serving themselves and then refills and passes it round, always returning to them between drinkers. Do not stir, wiggle or reposition the metal bombilla, which ruins a carefully packed gourd. Drink the whole thing until it slurps loudly, which is the signal it is finished and not a rudeness, then hand it straight back to the cebador rather than to the person beside you.",
+          "severity": "essential",
+          "do": "Drink it all, let it slurp, and hand the gourd back to the cebador",
+          "dont": "Stir the bombilla or pass the mate on to your neighbour"
+        },
+        {
+          "title": "Gracias means you are out",
+          "body": "Saying gracias when you hand back the mate is not politeness, it is your formal exit from the round, and the cebador will simply stop offering it to you. If you want another, say nothing at all and pass it back. When you have genuinely had enough, then say gracias, and expect a small joke about how quickly you gave up.",
+          "severity": "important",
+          "do": "Stay silent when you pass the gourd back if you want another turn",
+          "dont": "Say gracias out of politeness and then wonder why the mate stopped coming"
+        },
+        {
+          "title": "The asador owns the fire",
+          "body": "A Sunday asado is run by one person who lights wood, waits for coals and cooks slowly for hours; nobody else touches the parrilla, offers to turn the meat or pokes the embers. Chorizo and morcilla come first as choripán, then the offal, then the cuts, so pace yourself. Do not ask for ketchup, and do not ask for anything blue: Uruguayan beef is cooked through and the chimichurri and salsa criolla are the whole sauce list.",
+          "severity": "important",
+          "do": "Compliment the asador, eat the chorizo first, and wait for the good cuts",
+          "dont": "Touch the coals, offer to flip the meat, or ask for ketchup"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Uruguayan hospitality is relaxed rather than ceremonial: you will end up in the kitchen or next to the barbecue rather than in a formal sitting room. The important invitation is the Sunday one.",
+      "rules": [
+        {
+          "title": "Bring wine, or bring dessert",
+          "body": "A bottle of Tannat, the thick national red, or a box of facturas or a dessert from the bakery covers almost every occasion, and offering to contribute meat or drink to an asado is welcomed rather than awkward. Nothing needs wrapping or ceremony, and gifts are opened casually or set aside without fuss. Turning up completely empty-handed is the only real misstep.",
+          "severity": "important",
+          "do": "Bring Tannat, facturas or a dessert, and offer to chip in for the meat",
+          "dont": "Arrive empty-handed at a family lunch because it seemed informal"
+        },
+        {
+          "title": "Shoes stay on; the barbecue is the living room",
+          "body": "Nobody removes their shoes in a Uruguayan home, and you will be led straight past the good furniture to the kitchen or the parrilla. Many flats and houses, including small apartments, have a built-in barbecue on the balcony or terrace, and that is where the afternoon happens. Wander over, keep the asador company, and accept the mate that will be circulating.",
+          "severity": "good-to-know",
+          "do": "Head for the parrilla and keep the person cooking company",
+          "dont": "Take your shoes off in the hall or wait politely in the sitting room"
+        },
+        {
+          "title": "Sunday belongs to the family",
+          "body": "Sunday lunch with extended family is close to an institution, and being folded into one is a genuine compliment rather than a routine invitation. Expect it to start around one, to run until early evening, and to involve more meat than you planned for. Note that the whole country empties in January and during Semana de Turismo at Easter, so business invitations disappear entirely in those weeks.",
+          "severity": "good-to-know",
+          "do": "Accept a Sunday asado invitation and clear the whole afternoon for it",
+          "dont": "Schedule work meetings in January or during Semana de Turismo"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Uruguayans are direct without being loud, ironic without being cruel, and deeply suspicious of anyone who talks themselves up. Their slang is different enough from Argentine Spanish to be worth a few minutes of study.",
+      "rules": [
+        {
+          "title": "Ta carries half the conversation",
+          "body": "Ta, worn down from está, means yes, ok, fine, got it, right, and that's enough, and Uruguayans use it constantly. Bo is the local vocative where Argentines say che, botija means kid, championes are trainers, an ómnibus is a bus, salado means great and ni ahí means absolutely not. Picking up three of these is the fastest social shortcut available to a visitor.",
+          "severity": "good-to-know",
+          "do": "Learn ta, bo and ni ahí and use them; people find it delightful",
+          "dont": "Assume Argentine slang maps exactly; che and bo are not interchangeable"
+        },
+        {
+          "title": "Understatement is the register",
+          "body": "Uruguayans are markedly quieter and more self-deprecating than their neighbours and take real pride in it. Boasting about your job, your salary or your travels goes down badly, and so does loud confidence in a restaurant. Humour is dry, ironic and often at the speaker's own expense, and warmth is shown through steady presence rather than enthusiasm.",
+          "severity": "important",
+          "do": "Underplay your own achievements and let details come out slowly",
+          "dont": "Hold forth loudly about money, status or how much you have travelled"
+        },
+        {
+          "title": "Uruguay is not a smaller Argentina",
+          "body": "They share the accent, the mate, the asado and the tango, and Uruguayans will happily spend an hour on the differences. Suggesting the country is basically a province of Argentina, or crediting Buenos Aires with mate, candombe or the tango's invention, is the single most reliable way to annoy someone here. Ask instead about the 1950 World Cup final in Rio, and settle in.",
+          "severity": "important",
+          "do": "Ask about the Maracanazo and the four stars on the football shirt",
+          "dont": "Describe Uruguay as basically Argentina, or Montevideo as a small Buenos Aires"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Dress in Uruguay is casual, neat and deliberately unflashy. The two things visitors get wrong are the winter and the beach.",
+      "rules": [
+        {
+          "title": "Neat and plain beats expensive",
+          "body": "Jeans, a decent jacket and clean shoes cover most situations, and conspicuous logos, heavy jewellery and designer bags read as showing off rather than as style. There is also a practical reason to keep valuables out of sight in Montevideo. Punta del Este in January is the exception, where evenings genuinely are dressier and people make an effort.",
+          "severity": "good-to-know",
+          "do": "Dress simply and well, and keep the expensive watch in the safe",
+          "dont": "Flash jewellery or a large camera around Ciudad Vieja or the port"
+        },
+        {
+          "title": "The winter is colder than you expect",
+          "body": "June to August in Montevideo runs roughly five to fourteen degrees with a damp wind off the river, and buildings are poorly heated, so indoors can feel worse than outdoors. Visitors routinely arrive with a light jacket and regret it. Pack real layers, a windproof coat and warm socks for winter, and expect the whole country to migrate to the coast between December and February.",
+          "severity": "important",
+          "do": "Pack proper layers and a windproof coat for a winter visit",
+          "dont": "Assume South America means warm in July; the river wind is brutal"
+        },
+        {
+          "title": "Swimwear stays at the beach",
+          "body": "Uruguayans change or cover up before walking back into town, and topless sunbathing is uncommon on ordinary beaches even though nobody polices it. The one well-known nudist beach is Playa Chihuahua near Punta Ballena; everywhere else, keep your swimwear on. Shirtless men wandering into a supermarket or a café will get looks, including in Punta del Este.",
+          "severity": "good-to-know",
+          "do": "Throw on a shirt and shorts for the walk back from the sand",
+          "dont": "Wander into a shop or restaurant shirtless or in a bikini"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Uruguayan business is formal at the opening handshake and informal ten minutes later. It moves slower than Brazil or Chile, and pressure tactics actively backfire.",
+      "rules": [
+        {
+          "title": "Relationships first, decisions later",
+          "body": "First meetings are courteous, unhurried and start with coffee and small talk before any agenda, and you will be judged on whether you seem trustworthy rather than impressive. Decisions take longer than you expect and are often made by consensus. Hard sells, artificial deadlines and pressure closes read as bad faith and will cost you the deal rather than accelerate it.",
+          "severity": "important",
+          "do": "Budget extra meetings and let the relationship build before you push",
+          "dont": "Manufacture urgency or set an artificial deadline to force a decision"
+        },
+        {
+          "title": "On time for work, late for dinner",
+          "body": "Business meetings start roughly on schedule with maybe ten minutes of grace, and lateness in a professional setting is noticed. Social timing runs the other way entirely: a dinner invitation for nine means arriving between twenty past and half past, and turning up exactly on the hour catches your host in the shower. Offices run around nine to six with a long lunch.",
+          "severity": "important",
+          "do": "Be punctual for meetings and twenty to thirty minutes late for dinner",
+          "dont": "Ring the doorbell at exactly the time you were given for a dinner party"
+        },
+        {
+          "title": "The thermos comes to the meeting",
+          "body": "Mate circulates in offices, in meetings and on building sites, and being offered the gourd at work is an act of inclusion rather than a break from professionalism. Take it, drink it all, hand it back to whoever is pouring. Day-to-day coordination happens on WhatsApp rather than email, so expect to be added to a group before the first contract is signed.",
+          "severity": "good-to-know",
+          "do": "Accept the mate when it reaches you in a meeting and follow the rules",
+          "dont": "Decline the office mate as unprofessional; it is the opposite"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Uruguay is one of the easiest countries in Latin America to move around: cashless, well-organised and generally safe. Two of its most famous laws work differently for visitors than the headlines suggest.",
+      "rules": [
+        {
+          "title": "Pay with a foreign card and save the VAT",
+          "body": "Uruguay gives non-resident tourists an automatic tax break when they pay with a foreign-issued card: restaurant, bar and car hire bills get a nine point VAT reduction applied at the terminal, and hotel accommodation is VAT-exempt for foreign visitors. It happens automatically, so use the foreign card rather than cash. The country is broadly cashless anyway, with cards and contactless accepted in small towns and village shops.",
+          "severity": "good-to-know",
+          "do": "Pay restaurant and hotel bills with your foreign card for the VAT discount",
+          "dont": "Pay cash for meals and hotels and hand back the discount for nothing"
+        },
+        {
+          "title": "Cannabis is legal and you still cannot buy it",
+          "body": "Uruguay legalised cannabis in 2013, but the three legal channels, pharmacies, membership clubs and home growing, are all restricted to citizens and permanent residents registered with the IRCCA, with fingerprint verification at the pharmacy counter. Tourists cannot legally buy from any of them, and street purchase remains illegal. Regulators have discussed opening access to visitors, but it has not happened.",
+          "severity": "essential",
+          "do": "Treat legal cannabis as something residents have and visitors do not",
+          "dont": "Turn up at a pharmacy with your passport expecting to be served"
+        },
+        {
+          "title": "Zero means zero behind the wheel",
+          "body": "Uruguay enforces a blood alcohol limit of 0.0 for drivers, with roadside testing and immediate penalties, so one glass of Tannat with lunch means someone else drives. Uber and Cabify both operate in Montevideo alongside licensed taxis. Smoking has been banned in every enclosed public space since 2006, when Uruguay became the first country in the Americas to do it.",
+          "severity": "essential",
+          "do": "Use Uber, a taxi or a designated driver if you have had anything at all",
+          "dont": "Have one beer and drive; the legal limit here is literally zero"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Uruguay is the most secular country in the Americas and one of the most socially liberal, and it is also a country with a dictatorship inside living memory. Those two facts explain most of what is sensitive here.",
+      "rules": [
+        {
+          "title": "The calendar has no saints in it",
+          "body": "Church and state were separated in 1919 and the public holidays were renamed accordingly: Christmas Day is Día de la Familia, Easter week is Semana de Turismo, Epiphany is Día de los Niños and 8 December is Día de las Playas. Around four in ten Uruguayans report no religion, among the highest rates in the Americas. Assuming everyone is Catholic, or opening with religion, misreads the country badly.",
+          "severity": "good-to-know",
+          "do": "Use the local holiday names; Semana de Turismo, not Holy Week",
+          "dont": "Assume a Uruguayan is Catholic or make religion an early conversation topic"
+        },
+        {
+          "title": "The dictatorship is living memory",
+          "body": "Military rule from 1973 to 1985 left disappeared prisoners whose fates are still unresolved, and every 20 May tens of thousands walk in complete silence up Avenida 18 de Julio in the Marcha del Silencio. Uruguayans discuss it, but it is not material for jokes or for casual questions about which side someone's family was on. Let people raise it, and listen.",
+          "severity": "important",
+          "do": "Let Uruguayans introduce the dictatorship and follow their lead",
+          "dont": "Ask someone which side their family took, or treat it as distant history"
+        },
+        {
+          "title": "Socially liberal, and it holds up in practice",
+          "body": "Same-sex marriage has been legal since 2013, adoption rights came earlier, a comprehensive trans law passed in 2018 and abortion has been legal since 2012. Montevideo has a visible queer scene and a large diversity march each September, and same-sex couples are unremarkable in the cities. Small interior towns are more conservative in feel, though the legal protections are identical everywhere.",
+          "severity": "good-to-know",
+          "do": "Expect an easy, unremarkable time as an LGBTQ+ visitor in the cities",
+          "dont": "Assume Latin America means conservative; Uruguay legislated ahead of most of Europe"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You are introduced to a Uruguayan friend of a friend at an asado. How do you greet her?",
+      "options": [
+        "A handshake, since you have only just met",
+        "Two kisses, one on each cheek",
+        "One kiss on the cheek, right cheek to right cheek, even on first meeting",
+        "A wave from across the garden"
+      ],
+      "answer": 2,
+      "explain": "Uruguay does a single kiss, given on introduction rather than earned. Men greet other men the same way among friends and family, which surprises most visitors.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You want to ask a Uruguayan colleague whether she has the file. Which sounds native?",
+      "options": [
+        "¿Vos tenés el archivo?",
+        "¿Tú tienes el archivo?",
+        "¿Usted tiene el archivo?",
+        "¿Vosotros tenéis el archivo?"
+      ],
+      "answer": 0,
+      "explain": "This is voseo country: vos sos, vos tenés, vení, mirá. Tú tienes is understood but marks you as a textbook learner, and nobody in the Río de la Plata uses vosotros.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "The mate reaches you, you drink, and it slurps loudly. What now?",
+      "options": [
+        "Apologise; the noise means you drank too fast",
+        "Refill it from the thermos and pass it to the person next to you",
+        "Say gracias and hand it on around the circle",
+        "Hand it straight back to the cebador, who refills it and continues the round"
+      ],
+      "answer": 3,
+      "explain": "The slurp means it is finished, which is correct rather than rude. The gourd always returns to the cebador, who pours and passes, and it never goes sideways round the circle.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You are at a Sunday asado and the meat is taking hours. What is the right move?",
+      "options": [
+        "Offer to take the tongs so the asador can sit down and eat",
+        "Compliment the asador, take the chorizo that comes out first, and wait",
+        "Ask for yours well done, with ketchup on the side",
+        "Poke the coals to get the heat up"
+      ],
+      "answer": 1,
+      "explain": "One person owns the fire and nobody else touches it. Chorizo and morcilla come first, then the offal, then the cuts, so the slow pace is the design rather than a delay.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You have been invited to a family lunch in Montevideo. What do you take?",
+      "options": [
+        "Nothing; bringing something would embarrass the host",
+        "Flowers, ideally an even number",
+        "A bottle of Tannat or a dessert from the bakery",
+        "A formally wrapped gift for the house, presented on arrival"
+      ],
+      "answer": 2,
+      "explain": "Wine or dessert covers everything, and offering to chip in for the meat is welcomed. Nothing needs wrapping; the only real error is arriving with empty hands.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "A Uruguayan says ta three times in five minutes. What is he telling you?",
+      "options": [
+        "He needs you to repeat what you just said",
+        "Ok, right, fine, got it: the all-purpose Uruguayan filler",
+        "He disagrees but is being too polite to say so",
+        "He wants to wrap the conversation up"
+      ],
+      "answer": 1,
+      "explain": "Ta is worn down from está and does the work of yes, fine, sure and enough. Along with bo and ni ahí it is the fastest slang shortcut a visitor can pick up.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You have booked Montevideo for July. What goes in the suitcase?",
+      "options": [
+        "Shorts and swimwear; it is South America after all",
+        "Light layers, since it rarely drops below twenty degrees",
+        "Nothing special; buildings are well heated in winter",
+        "Real layers and a windproof coat; it is cold, damp and badly heated indoors"
+      ],
+      "answer": 3,
+      "explain": "Winter runs roughly five to fourteen degrees with a damp wind off the river, and heating is poor, so indoors often feels colder than out. Visitors underpack for this every year.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "A Uruguayan client invites you to dinner at their home at nine. When do you knock?",
+      "options": [
+        "Around twenty past to half past nine",
+        "A quarter to nine, to be safe",
+        "At nine exactly",
+        "Around midnight, since nobody eats early"
+      ],
+      "answer": 0,
+      "explain": "Social timing runs late and arriving on the dot catches your host mid-preparation. Business meetings are the reverse: turn up on time for those.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You would like to try Uruguay's legal cannabis while you are visiting. What is the position?",
+      "options": [
+        "Buy it at any pharmacy on production of your passport",
+        "Join a cannabis social club for the day and buy there",
+        "You cannot: legal sales are limited to registered citizens and residents",
+        "You can buy it legally but smoking it in public is the offence"
+      ],
+      "answer": 2,
+      "explain": "All three legal channels require IRCCA registration and fingerprint verification, which is open only to citizens and permanent residents. Street purchase remains illegal.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "It is 25 December and you notice the public holiday is not called Christmas. Why not?",
+      "options": [
+        "A quirk of translation on the official calendar",
+        "Uruguay separated church and state in 1919 and renamed the holidays; this one is Día de la Familia",
+        "Because most Uruguayans are Protestant rather than Catholic",
+        "The renaming applies only to government offices, not to everyone"
+      ],
+      "answer": 1,
+      "explain": "The 1919 separation stripped religion out of the public calendar. Easter week is Semana de Turismo, Epiphany is Día de los Niños, and 8 December is Día de las Playas.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Hola",
+      "roman": "OH-la",
+      "english": "Hello",
+      "context": "Paired with one kiss on the cheek, or a handshake at work"
+    },
+    {
+      "native": "Gracias",
+      "roman": "GRA-syas",
+      "english": "Thank you",
+      "context": "Everywhere except mid-mate, where it means you are out"
+    },
+    {
+      "native": "Por favor",
+      "roman": "por fa-VOR",
+      "english": "Please",
+      "context": "Attach it to any request, from a coffee to a bus fare"
+    },
+    {
+      "native": "Perdón",
+      "roman": "per-DON",
+      "english": "Sorry / excuse me",
+      "context": "For bumping into someone or getting a waiter's attention"
+    },
+    {
+      "native": "Chau",
+      "roman": "chow",
+      "english": "Bye",
+      "context": "The standard goodbye; nos vemos is see you soon"
+    },
+    {
+      "native": "Ta",
+      "roman": "tah",
+      "english": "Ok / right / got it",
+      "context": "The most Uruguayan word there is; use it constantly"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Never touch, stir or rearrange someone else's bombilla",
+    "Say gracias for the mate only when you want out of the round",
+    "Dinner starts at nine or later; nobody eats at seven",
+    "Pay meals and hotels with a foreign card for the automatic VAT discount",
+    "Cannabis is legal but sales are residents-only; tourists cannot buy",
+    "Never tell a Uruguayan their country is basically Argentina"
+  ],
+  "taboos": [
+    {
+      "title": "Calling Uruguay a province of Argentina",
+      "why": "They share the accent, the mate and the asado and are a completely separate country with its own history. It is the single fastest way to sour a friendly conversation."
+    },
+    {
+      "title": "Fiddling with someone else's mate",
+      "why": "Stirring the bombilla wrecks a carefully packed gourd, and passing it sideways instead of back to the cebador breaks the round. Both get you gently but firmly corrected."
+    },
+    {
+      "title": "Joking about the dictatorship",
+      "why": "Military rule from 1973 to 1985 left families still searching for the disappeared. The silent march every 20 May is the measure of how raw it remains."
+    },
+    {
+      "title": "Trying to buy cannabis as a tourist",
+      "why": "Legal sales run through fingerprint-verified registration open only to citizens and residents. Buying on the street is still a criminal matter, legalisation or not."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Fingertips pinched together, hand shaken",
+      "meaning": "Inherited from Italian immigration and used constantly: what do you mean, what are you on about, what were you thinking. Emphatic rather than rude.",
+      "warning": false
+    },
+    {
+      "gesture": "Tapping your own elbow",
+      "meaning": "Calls someone stingy. It is a real accusation rather than a joke, so do not aim it at anyone you have just met.",
+      "warning": true
+    },
+    {
+      "gesture": "Handing the mate back with a gracias",
+      "meaning": "Formally removes you from the round. If you want another turn, hand it back and say nothing at all.",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Uruguayans drink more yerba mate per person than anyone on earth, and driving, working or jogging with a thermos wedged under one arm is entirely normal.",
+    "Christmas Day is officially Día de la Familia and Easter week is Semana de Turismo: religion was stripped out of the public calendar back in 1919.",
+    "Uruguay's Carnival runs roughly forty days, the longest in the world, built around murga choirs and Afro-Uruguayan candombe drum parades.",
+    "Uruguay was the first country in the Americas to ban smoking in every enclosed public space, in 2006, and then beat Philip Morris in international arbitration over it."
+  ],
+  "tipping": {
+    "summary": "Around 10 percent in restaurants, rounding up everywhere else, and never obligatory",
+    "restaurant": "10 percent, usually left in cash on the table",
+    "taxi": "Round up to the next 10 pesos",
+    "hotel": "50 to 100 pesos a bag; nothing expected daily",
+    "cafeBar": "Leave the coins; nothing expected at a counter"
+  },
+  "bestPhrase": "Ta (tah) means ok, right, fine, got it, and it runs half of every Uruguayan conversation"
+}

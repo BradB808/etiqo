@@ -1,0 +1,464 @@
+{
+  "id": "lc",
+  "tagline": "Kwéyòl in the heart, English on the sign",
+  "overview": "Saint Lucia changed hands between Britain and France fourteen times, and the result is an island that governs in English, jokes in Kwéyòl, goes to Catholic mass on Sunday and to a street party on Friday. The Pitons dominate the south and the hotels cluster in the north, but the culture that matters happens in between — at the Castries market, at the fish fry, at the two rival flower festivals. Greet people before you ask them anything, use a little Kwéyòl, and you will be treated like a different category of visitor.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 2,
+    "directness": 4,
+    "personalSpace": 2,
+    "hierarchy": 3,
+    "expressiveness": 5
+  },
+  "greeting": {
+    "native": "Sa ka fèt?",
+    "roman": "Sa ka fet?",
+    "english": "What's happening? / How's it going?",
+    "note": "The everyday Kwéyòl hello, thrown out with a nod, a handshake or a fist bump; the standard answer is 'Mwen la' — I'm here."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Saint Lucians greet first and transact second, and the language you greet in changes the temperature of everything that follows. Kwéyòl is where the warmth lives.",
+      "rules": [
+        {
+          "title": "Open in Kwéyòl, even badly",
+          "body": "English is the official language but Kwéyòl is the language of feeling, and 'Bonjou' before midday, 'Bonswè' after, or 'Sa ka fèt?' any time will visibly change how you're received. Nobody expects fluency and a mangled attempt gets a laugh rather than a correction. Jounen Kwéyòl, on the last Sunday of October, turns the whole island Creole for a day.",
+          "severity": "important",
+          "do": "Lead with Bonjou, Bonswè or Sa ka fèt? before switching to English",
+          "dont": "Don't assume opening in English is neutral — it's noticeably colder"
+        },
+        {
+          "title": "Greet the room before you price anything",
+          "body": "In the Castries market, on a minibus, in a shop or at a government counter, you greet everybody present and wait for it to come back before you ask what something costs. Skipping that and going straight to 'how much?' is the classic tourist opening and it will not get you a better price. After dark, 'Good night' is a hello.",
+          "severity": "essential",
+          "do": "Say good morning to the vendor and the stalls either side of them",
+          "dont": "Don't lead with 'how much is this?' — greet first, always"
+        },
+        {
+          "title": "It's Saint Loo-sha, and it's Mr or Miss",
+          "body": "Locals say Saint LOO-sha, not Loo-SEE-ah, and getting it right on day one saves you a hundred small corrections. Elders and anyone in an official role stay Mr, Mrs or Miss plus surname until they tell you otherwise, and 'Miss' alone is a polite way to address a woman whose name you don't know. Older neighbours become Auntie and Uncle regardless of blood.",
+          "severity": "important",
+          "do": "Say Loo-sha, and use Mr, Mrs or Miss with anyone older than you",
+          "dont": "Don't first-name an older Saint Lucian the moment you're introduced"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "The national plate is salt cod and green banana, the calendar is organised around fish fries, and the bill usually has more on it than the food. All three catch visitors out.",
+      "rules": [
+        {
+          "title": "Green fig and saltfish is breakfast",
+          "body": "The national dish is boiled green banana — 'fig' here — with salted cod, onion and pepper, and it turns up as Saturday breakfast rather than dinner. Ask for bouyon, callaloo soup or a Sunday plate of stewed chicken with provisions if you want the food Saint Lucians actually eat. Eating the resort's international menu all week and then saying you tried the local food is a running joke here.",
+          "severity": "good-to-know",
+          "do": "Order green fig and saltfish for Saturday breakfast at a local spot",
+          "dont": "Don't judge the island's cooking on a hotel buffet's jerk station"
+        },
+        {
+          "title": "Friday is Gros Islet, Saturday is Dennery",
+          "body": "The Friday night street party at Gros Islet has run for decades — grills on the pavement, speakers in the road, everybody welcome — while Anse La Raye does Fish Friday and Dennery holds its Fish Fiesta on Saturday. Bring small EC notes, buy from the grills rather than waiting for table service, and don't haggle over a fish plate. Go early if you want to eat, late if you want to dance.",
+          "severity": "good-to-know",
+          "do": "Take small EC cash, eat off the grills, and turn up before it gets packed",
+          "dont": "Don't haggle over the price of a fish plate at a street fry"
+        },
+        {
+          "title": "Read the bill before you tip",
+          "body": "Restaurants routinely add a service charge and VAT to the total, so the number at the bottom is not the number you saw on the menu, and tipping again on top is common but not expected. Ask for a Piton if you want the local beer, Chairman's Reserve or Bounty if you want the local rum. Rounds are shared; buying only your own drink in a group reads as odd.",
+          "severity": "important",
+          "do": "Check for a service charge before adding a tip, and order a Piton",
+          "dont": "Don't automatically add 15% on top of a bill that already includes service"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Invitations into a Saint Lucian home are meant sincerely and repaid in food. What you bring is less important than that you brought something and that you ate.",
+      "rules": [
+        {
+          "title": "Bring rum, fruit or something from home",
+          "body": "A bottle of Chairman's Reserve, a cake, a bag of mangoes or something from where you come from all land well; expensive gifts make a host uncomfortable and put them under obligation. Whatever arrives gets opened and shared with everyone in the room straight away, so bring enough for the crowd rather than for the host alone.",
+          "severity": "important",
+          "do": "Bring a bottle, a cake or fruit, and enough to go round the room",
+          "dont": "Don't bring something so expensive your host feels they must match it"
+        },
+        {
+          "title": "Sunday lunch means one-thirty, not noon",
+          "body": "The big family meal happens after mass, so an invitation for Sunday lunch really means somewhere between one and two, and arriving at noon lands while the house is still empty. Eat properly, praise the cook by name, and don't stand up the moment the plates are cleared — the sitting around afterwards is the actual invitation.",
+          "severity": "important",
+          "do": "Arrive around one-thirty and stay well after the plates are cleared",
+          "dont": "Don't leave straight after eating — it reads as taking the meal and running"
+        },
+        {
+          "title": "Take some of everything you're offered",
+          "body": "Turning food down outright is heard as a comment on the cook, not on your appetite, so accept a small portion of each dish even if you barely touch it. If you genuinely can't eat, say you'll take it home and mean it — a plate wrapped in foil is a normal and welcome outcome. Compliment the specific dish rather than the meal in general.",
+          "severity": "important",
+          "do": "Take a little of every dish and name the one you liked most",
+          "dont": "Don't wave away a dish untasted, however full you already are"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Saint Lucians are expressive, direct and very funny, and a lot of that happens in Kwéyòl. Volume is not aggression, but a couple of words carry more weight than you'd expect.",
+      "rules": [
+        {
+          "title": "Loud, overlapping and entirely friendly",
+          "body": "Conversations here run hot — several people talking at once, big gestures, laughter that carries across the street — and none of that means an argument is under way. Joining in is welcome; going quiet and stiff in response reads as disapproval. Genuine anger is quieter, more clipped and much easier to spot than the noise.",
+          "severity": "good-to-know",
+          "do": "Match the energy, laugh, and talk over the top like everyone else",
+          "dont": "Don't try to calm down a loud conversation that isn't actually a fight"
+        },
+        {
+          "title": "Never call a grown man 'boy'",
+          "body": "It carries a plantation-era weight across the Caribbean and it is heard as a deliberate insult, however casually you meant it. The same goes for clicking your fingers at staff or addressing an adult by a job — 'driver', 'waitress' — instead of a name or a polite 'excuse me'. Use Mr, Miss, or just ask what someone is called.",
+          "severity": "essential",
+          "do": "Say 'excuse me' or use a name; ask what someone prefers to be called",
+          "dont": "Don't call a man 'boy', snap your fingers, or shout a job title across a room"
+        },
+        {
+          "title": "Kwéyòl is a language, not an accent to do",
+          "body": "People switch into Kwéyòl for jokes, arguments and anything felt strongly, and switch back to English for business — that's code-switching, not evasion. Asking what a phrase means gets you a delighted explanation. Performing the accent back at people, or calling the way they speak broken English, kills the conversation instantly.",
+          "severity": "important",
+          "do": "Ask what a Kwéyòl phrase means and try to use it later",
+          "dont": "Don't imitate the accent or call Kwéyòl a dialect of bad English"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "The line between beach and town is sharp, and Saint Lucians dress carefully on the right side of it. There is also one clothing rule that is a genuine criminal matter.",
+      "rules": [
+        {
+          "title": "Camouflage clothing is illegal",
+          "body": "Camo is reserved for the police and defence services, and civilians wearing it — including a camo cap, a camo daypack or a child's camo shorts — risk having it confiscated and being fined. The rule is the same across most of the Eastern Caribbean and it catches out travellers every season. Check your bag before you fly rather than at the airport.",
+          "severity": "essential",
+          "do": "Strip every camouflage item out of your luggage before you travel",
+          "dont": "Don't wear army-pattern clothing anywhere on the island, beach included"
+        },
+        {
+          "title": "Swimwear stays on the sand",
+          "body": "Bikinis and bare chests in Castries, Rodney Bay's shops, the market or a restaurant are read as disrespect rather than as holiday casual, and nudity and topless sunbathing are not permitted on Saint Lucian beaches. All beaches are public up to the high-water mark, so the resort's stretch is not a private zone. Carry a cover-up and put it on as you leave.",
+          "severity": "essential",
+          "do": "Slip on a dress, shorts or a shirt the second you leave the beach",
+          "dont": "Don't go topless, and don't walk into town or a shop in swimwear"
+        },
+        {
+          "title": "Dress for mass, and for the office",
+          "body": "Saint Lucia is heavily Catholic and Sunday best is real — shoulders and knees covered, hats off indoors for men, and no shorts at the Cathedral of the Immaculate Conception in Castries. Business dress runs long-sleeved and formal despite the heat, and government offices may turn away anyone in a vest or beach sandals. Madras, the island's checked cloth, is proper formal wear on national dress days.",
+          "severity": "important",
+          "do": "Cover shoulders and knees for church, and keep one smart outfit packed",
+          "dont": "Don't enter a church or government office in shorts and flip-flops"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Business here is relationship-led and paperwork-heavy, and the working day is shorter than you'd assume. Time is elastic in one direction only.",
+      "rules": [
+        {
+          "title": "You be punctual; expect flexibility back",
+          "body": "Turn up on time, because a late visitor is read as arrogant, but accept that meetings often start fifteen to thirty minutes behind and that nobody considers this rude. Government offices run roughly 8am to 4:30pm, many close for an hour at lunch, and Friday afternoons are effectively over by three. Don't stack meetings back to back across Castries traffic.",
+          "severity": "important",
+          "do": "Arrive on time, bring something to read, and leave gaps between meetings",
+          "dont": "Don't book anything important for a Friday afternoon"
+        },
+        {
+          "title": "Relationships come before the agenda",
+          "body": "The first ten minutes are for family, church, cricket and where you're staying, and skipping to the proposal signals you see the person as a transaction. An introduction from someone known carries far more weight than a cold email. Use Mr, Mrs, Doctor or Honourable until you're invited to drop it, and expect the most senior person to speak last.",
+          "severity": "important",
+          "do": "Get introduced by a mutual contact and spend real time on small talk",
+          "dont": "Don't open a first meeting by putting your proposal on the table"
+        },
+        {
+          "title": "Follow up on WhatsApp, plan around Carnival",
+          "body": "Email gets read eventually; WhatsApp gets read now, and a voice note is a perfectly professional reply. Saint Lucia moved Carnival to July, so the back half of that month is a write-off for anything official, as is the week around Christmas. Jounen Kwéyòl in late October and Independence Day on 22 February also thin the diary.",
+          "severity": "good-to-know",
+          "do": "Swap WhatsApp numbers at the first meeting and follow up there",
+          "dont": "Don't expect signatures or permits during July's Carnival weeks"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "The island runs on minibuses, narrow mountain roads and small courtesies between strangers. Everything is slower than the map suggests, and the map is lying about the distances.",
+      "rules": [
+        {
+          "title": "Minibuses leave when they fill, not on a clock",
+          "body": "Green-plate minibuses run set routes from the terminals around Castries — different departure points depending on whether you're heading north, south or to Soufrière — and they leave when the seats are full rather than on a timetable. Greet the bus as you board, say 'bus stop, driver' when you want out, and pay as you step off. Service thins out badly after dark and on Sundays.",
+          "severity": "important",
+          "do": "Greet the bus, carry small EC notes, and pay the driver as you get off",
+          "dont": "Don't count on a minibus back to your hotel after dark or on a Sunday"
+        },
+        {
+          "title": "Drive on the left, and buy the local permit",
+          "body": "Traffic keeps left, and visitors need a temporary Saint Lucian driving permit unless they hold an international one; rental companies sell it over the counter for a small fee. The roads over the interior are steep, narrow, blind-cornered and often wet, so the two-hour drive to Soufrière really is two hours. A short toot of the horn on a bend means 'I'm here', not 'get out of the way'.",
+          "severity": "important",
+          "do": "Buy the temporary driving permit and double whatever the map says",
+          "dont": "Don't assume your home licence alone lets you rent and drive here"
+        },
+        {
+          "title": "Ask before you photograph, and pay the dollar",
+          "body": "Market vendors, fishermen and anyone in national dress are photographed constantly and most will ask for a small tip if you want a portrait — that's fair, not a scam, so agree it first or don't take the shot. Ask before photographing children at all. Nobody minds a wide shot of a street, but a lens pushed into someone's stall without a word gets a sharp response.",
+          "severity": "important",
+          "do": "Ask first, agree a couple of EC dollars for a posed portrait, and say thanks",
+          "dont": "Don't photograph vendors, fishermen or children without asking first"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Saint Lucia is Catholic, festival-obsessed and quietly conservative underneath the tourism. Two of the island's institutions and one of its laws are worth knowing about before you arrive.",
+      "rules": [
+        {
+          "title": "Sunday belongs to mass",
+          "body": "Around two-thirds of the island is Catholic, church bells run the morning, and shops, offices and most minibuses stop for it — plan your Sunday around a beach or a hike rather than errands. Village feast days, the Fête Patronale, are bigger than birthdays and the whole community turns out. Visitors are genuinely welcome at services if they're dressed for it.",
+          "severity": "important",
+          "do": "Treat Sunday morning as quiet time and dress up if you attend a service",
+          "dont": "Don't plan shopping, banking or bus travel for a Sunday morning"
+        },
+        {
+          "title": "La Rose and La Marguerite are serious business",
+          "body": "The island is informally split between two rival flower societies — the Roses, who celebrate on 30 August, and the Marguerites, on 17 October — each with its own songs, kings, queens and elaborate parades, a tradition found nowhere else. Villages lean one way or the other and the rivalry is affectionate but real. Ask which one a village belongs to; don't declare yourself for the wrong side in the wrong bar.",
+          "severity": "good-to-know",
+          "do": "Ask locals which flower society their village follows and go to a fête",
+          "dont": "Don't dismiss the flower festivals as folklore staged for tourists"
+        },
+        {
+          "title": "Where the law actually stands",
+          "body": "Cannabis remains illegal in Saint Lucia and possession is still prosecuted, so buying on a beach is a genuinely bad idea whatever the seller tells you. Sexual activity between men remains a criminal offence under the Criminal Code; it is not enforced against consenting adults and resorts are used to same-sex couples, but there is no legal recognition and public affection draws attention. Be honest with yourself about the risk rather than relying on the tourist bubble.",
+          "severity": "essential",
+          "do": "Keep public affection discreet, whoever you're travelling with",
+          "dont": "Don't buy cannabis from anyone approaching you on a beach or street"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You reach a stall in the Castries market with your eye on a bunch of bananas. What comes first?",
+      "options": [
+        "'How much for these?' — vendors appreciate efficiency",
+        "'Bonjou' or 'Good morning', and a pause for the reply",
+        "A firm opening offer at half the asking price",
+        "Picking up the fruit to check it before you speak"
+      ],
+      "answer": 1,
+      "explain": "Greeting comes before pricing everywhere on the island, and opening in Kwéyòl warms the whole exchange. Leading with 'how much?' marks you instantly.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "It's Friday night and you want the island's most famous street party. Where do you go?",
+      "options": [
+        "Soufrière, for the fire dancing under the Pitons",
+        "Dennery, for the Fish Fiesta on the east coast",
+        "Rodney Bay marina, for the yacht-club crowd",
+        "Gros Islet, for the jump-up in the middle of the road"
+      ],
+      "answer": 3,
+      "explain": "The Gros Islet Friday night street party has run for decades. Dennery's Fish Fiesta is Saturday and Anse La Raye does Fish Friday on the west coast.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "Which item in your suitcase could actually get you fined on arrival?",
+      "options": [
+        "A camouflage-patterned daypack",
+        "A drone with no registration paperwork",
+        "More than one carton of cigarettes",
+        "Fresh fruit left over from the flight"
+      ],
+      "answer": 0,
+      "explain": "Camouflage clothing is restricted to the security services in Saint Lucia and across much of the Eastern Caribbean, and civilians can have it seized and be fined.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "A taxi driver has been helpful all week and you want to thank him warmly. What do you avoid saying?",
+      "options": [
+        "'Thank you so much, I really appreciate it'",
+        "'Mèsi anpil' with a handshake and a tip",
+        "'Thanks, boy, you've been brilliant'",
+        "'I'll ask for you next time I'm here'"
+      ],
+      "answer": 2,
+      "explain": "Calling a grown man 'boy' carries a plantation-era weight across the Caribbean and reads as a deliberate insult, however affectionately you meant it.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You've been invited to Sunday lunch at a family home. What time do you knock?",
+      "options": [
+        "Twelve sharp, so you're not keeping anyone waiting",
+        "Around one-thirty, once the family is back from mass",
+        "Three or four, when the cooking will definitely be done",
+        "Whenever suits you — nobody is counting on a Sunday"
+      ],
+      "answer": 1,
+      "explain": "The big family meal follows morning mass, so noon arrives while the house is still empty. Around one-thirty is right, and you stay well after the plates are cleared.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Your restaurant bill is noticeably higher than the menu prices suggested. Most likely reason?",
+      "options": [
+        "A tourist surcharge applied outside the main season",
+        "The exchange rate was applied at the hotel's own rate",
+        "Service charge and VAT have been added to the total",
+        "Bread and water are charged separately as standard"
+      ],
+      "answer": 2,
+      "explain": "Restaurants routinely add a service charge and VAT, so check the bottom of the bill before you tip again on top of it.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You're planning a week of meetings with government departments. Which window do you avoid?",
+      "options": [
+        "Mid-July, when Carnival takes over the island",
+        "Early March, just after the Independence period",
+        "Late September, at the end of the rainy season",
+        "The first week of June, before school holidays"
+      ],
+      "answer": 0,
+      "explain": "Saint Lucia moved Carnival to July, and official business effectively stops for it. Christmas week and Jounen Kwéyòl in late October also thin the diary.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "A fisherman at Anse La Raye is mending nets and it would make a great photo. What's the move?",
+      "options": [
+        "Shoot from a distance with a long lens and move on",
+        "Take it, then offer money if he objects afterwards",
+        "Ask first, and agree a couple of EC dollars if he poses",
+        "Post it and tag the village to send him some business"
+      ],
+      "answer": 2,
+      "explain": "People who are photographed constantly expect to be asked and often expect a small tip for a posed shot. Agreeing it up front is normal and fair, not a scam.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "Someone tells you their village is 'a Marguerite village'. What are they talking about?",
+      "options": [
+        "The patron saint whose feast day the village keeps",
+        "One of the two rival flower societies, celebrated on 17 October",
+        "The political party the constituency traditionally votes for",
+        "The Kwéyòl dialect spoken on that side of the island"
+      ],
+      "answer": 1,
+      "explain": "La Rose and La Marguerite are Saint Lucia's two rival flower societies, with their own songs, royalty and parades on 30 August and 17 October. The rivalry is affectionate but genuine.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "You've hired a car to drive from Castries to Soufrière. What should you budget?",
+      "options": [
+        "About forty minutes on the coastal highway",
+        "Around two hours on steep, narrow, winding roads",
+        "Roughly three hours, since the road closes at midday",
+        "An hour, but only with a four-wheel-drive vehicle"
+      ],
+      "answer": 1,
+      "explain": "The interior roads are steep, narrow and blind-cornered, so the map's distances mean nothing. Traffic keeps left and you'll need a temporary local driving permit.",
+      "difficulty": 2,
+      "category": "publicLife"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Bonjou",
+      "roman": "Bonjou",
+      "english": "Good morning / hello",
+      "context": "Before midday; say it to the whole shop, not just the cashier"
+    },
+    {
+      "native": "Sa ka fèt?",
+      "roman": "Sa ka fet?",
+      "english": "What's happening? / How are you?",
+      "context": "The everyday hello at any hour; answer with 'Mwen la'"
+    },
+    {
+      "native": "Mèsi",
+      "roman": "Mesi",
+      "english": "Thank you",
+      "context": "'Mèsi anpil' when somebody has really gone out of their way"
+    },
+    {
+      "native": "Souplé",
+      "roman": "Souple",
+      "english": "Please",
+      "context": "Tack it onto any request: 'Two Pitons, souplé'"
+    },
+    {
+      "native": "Padon",
+      "roman": "Padon",
+      "english": "Sorry / excuse me",
+      "context": "Squeezing past someone, or apologising for a small mistake"
+    },
+    {
+      "native": "Orevwa",
+      "roman": "Orevwa",
+      "english": "Goodbye",
+      "context": "Said to the room as you leave, not only to the person you came with"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Say it Saint Loo-sha, and learn 'Bonjou' before you land",
+    "Leave camouflage clothing at home — civilians can't wear it here",
+    "Cover up over swimwear before you leave the sand",
+    "Carry small EC notes for minibuses, markets and fish fry nights",
+    "Gros Piton needs a registered local guide — book at Fond Gens Libre",
+    "Friday night is Gros Islet; Saturday night is the Dennery Fish Fiesta"
+  ],
+  "taboos": [
+    {
+      "title": "Wearing camouflage clothing",
+      "why": "Camo is reserved for the security services. Civilians, tourists included, can have it confiscated and be fined, and ignorance is not accepted as a defence."
+    },
+    {
+      "title": "Calling a grown man 'boy'",
+      "why": "It carries plantation-era weight across the Caribbean and is heard as a deliberate insult, no matter how casually or affectionately you intended it."
+    },
+    {
+      "title": "Swimwear in Castries or the market",
+      "why": "The line between beach and town is sharp here, and bare chests or bikinis in shops and offices read as contempt for the place rather than holiday informality."
+    },
+    {
+      "title": "Doing the accent back at people",
+      "why": "Kwéyòl is a language with its own grammar, not a comedy voice. Mimicking it, or calling it broken English, ends the conversation and the goodwill with it."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Sucking the teeth, the drawn-out 'steups'",
+      "meaning": "Disgust or dismissal; directed at a person it's a serious insult",
+      "warning": true
+    },
+    {
+      "gesture": "Beckoning with a curled index finger",
+      "meaning": "Reads as summoning a child or a dog; use an open hand, palm down",
+      "warning": true
+    },
+    {
+      "gesture": "A short 'psst' or hiss to get attention",
+      "meaning": "The normal way to hail a friend, a driver or a server here — not rude",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Saint Lucia has produced two Nobel laureates — Arthur Lewis for economics and Derek Walcott for literature — giving it more Nobel prizes per head than any other country, and both men were born on 23 January.",
+    "Britain and France swapped the island fourteen times, which is why it's nicknamed the Helen of the West Indies and why the Kwéyòl is French while the road signs are English.",
+    "It is the only sovereign country in the world named after a real woman, Saint Lucy of Syracuse.",
+    "The Sulphur Springs at Soufrière let you drive straight into a collapsed volcanic crater — the island bills it, fairly, as the Caribbean's only drive-in volcano."
+  ],
+  "tipping": {
+    "summary": "Most restaurant bills already carry a service charge — check the total before you tip on top",
+    "restaurant": "10% service is usual; add a little more for real warmth",
+    "taxi": "10%, and agree the fare and the currency before you go",
+    "hotel": "US$1-2 a bag; US$2-3 a day for housekeeping",
+    "cafeBar": "Round up; a dollar a round at a beach bar is plenty"
+  },
+  "bestPhrase": "Sa ka fèt? (What's happening? — the greeting that opens every door)"
+}

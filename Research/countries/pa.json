@@ -1,0 +1,464 @@
+{
+  "id": "pa",
+  "tagline": "Two oceans, a hundred cultures, nobody in a hurry",
+  "overview": "Panama has been moving other people's cargo for five centuries, and the culture that grew on the isthmus is layered — Mestizo, Afro-Caribbean, indigenous, Chinese-Panamanian and Levantine, all inside one small country. Warmth arrives fast and formality sits underneath it: professional titles matter, family-controlled firms decide things at the very top, and the canal is a source of real national pride rather than a curiosity. Panama City is a glass-and-traffic finance capital, while the Azuero interior and the Caribbean coast run at a completely different speed.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 2,
+    "directness": 3,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "Buenas",
+    "roman": "Buenas",
+    "english": "Hello / Good day",
+    "note": "Men shake hands; women give one kiss on the right cheek once there's any familiarity at all."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Panamanians are quick to warmth and quick to nicknames, but they are also careful with professional titles. Both things are true at the same time.",
+      "rules": [
+        {
+          "title": "'Buenas' opens every door",
+          "body": "Panamanians greet out loud on entering shops, lifts, waiting rooms and buses, usually clipping buenos días down to a simple buenas. Men shake hands; women greet both men and women with one kiss on the right cheek once there is any familiarity. Skipping the greeting and going straight to your question marks you as rude in a way people quietly file away.",
+          "severity": "important",
+          "do": "Say 'buenas' as you walk into a shop, a lift or a waiting room",
+          "dont": "Don't open with your question before greeting the room"
+        },
+        {
+          "title": "Titles before names, especially at work",
+          "body": "Panama leans hard on professional titles: Licenciado or Licenciada for anyone with a degree, often shortened to Lic., plus Ingeniero, Arquitecto, Doctor and Profe. They go in front of the first name — Licenciada María, not Licenciada Pérez. Getting someone's title right in an email or an introduction signals that you take them seriously.",
+          "severity": "important",
+          "do": "Use 'Licenciado' or 'Ingeniero' plus the first name at work",
+          "dont": "Don't drop into first names alone with someone senior on day one"
+        },
+        {
+          "title": "Qué sopá is street Spanish, not textbook",
+          "body": "Panamanian slang flips syllables, so qué sopá is qué pasó, and you will hear chuleta for anything from surprise to frustration and fren for a mate. It is friendly and worth recognising even if you never use it. Tú is normal between peers here, unlike in some neighbouring countries, but keep usted for elders, officials and first meetings.",
+          "severity": "good-to-know",
+          "do": "Answer '¿qué sopá?' with 'aquí, tranquilo' and you'll get a grin",
+          "dont": "Don't use street slang with an official or with someone much older"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Panamanian food stacks Caribbean, Pacific, Spanish, African and Chinese influences on top of each other, and the best of it comes out of a fonda at lunchtime.",
+      "rules": [
+        {
+          "title": "Sancocho fixes everything",
+          "body": "The national dish is sancocho de gallina — hen, ñame and a fistful of culantro, served with white rice on the side — and it doubles as the standard cure for a hangover or a bad week. Lunch between noon and 2pm is the main meal, and a fonda plate of meat, rice, beans and patacones costs a few dollars. Breakfast is hojaldras or a thick maize tortilla with fried cheese, eaten early.",
+          "severity": "good-to-know",
+          "do": "Order sancocho with rice on the side, and eat lunch before 2pm",
+          "dont": "Don't skip the fondas — the best cheap food isn't on any tourist map"
+        },
+        {
+          "title": "Seco is national, and there are dry days",
+          "body": "Seco Herrerano, distilled from sugarcane, is drunk neat, with milk as seco con leche, or with coconut water, and it turns up at every fiesta in the interior. Panama also enforces a ley seca, a legal ban on alcohol sales, around election days and parts of Holy Week, which catches visitors out every single year. Public drunkenness is frowned on even at Carnival, when the whole country is drinking.",
+          "severity": "important",
+          "do": "Try seco con leche at a fiesta and stock up before any ley seca day",
+          "dont": "Don't count on buying alcohol on election day or Good Friday"
+        },
+        {
+          "title": "Wait to be seated, and ask for the bill",
+          "body": "In sit-down restaurants you wait to be shown to a table, and the bill never arrives until you ask for la cuenta, por favor. Many places add a service charge, so check the paper before you tip on top of it. Prices are quoted in dollars and balboas interchangeably, and the coins in your change will be Panamanian even though the notes are American.",
+          "severity": "good-to-know",
+          "do": "Ask for 'la cuenta, por favor' — nobody brings it unprompted",
+          "dont": "Don't add 10% on top without checking for a service charge first"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Panamanian homes open easily, but the hour on the invitation is a suggestion and the cooler will be raided on your behalf.",
+      "rules": [
+        {
+          "title": "Arrive an hour late to anything social",
+          "body": "Hora panameña means a party called for 7pm gets going around nine, and turning up on the dot leaves you helping your host set out chairs. Work meetings, flights and medical appointments run on real time; birthdays, barbecues and house invitations do not. If you are genuinely unsure, ask whether it is hora exacta.",
+          "severity": "important",
+          "do": "Show up an hour after the stated time for a house party or a birthday",
+          "dont": "Don't arrive punctually to a Panamanian social invitation"
+        },
+        {
+          "title": "Bring rum, or bring the ice",
+          "body": "A bottle of Ron Abuelo or Seco Herrerano, a cake, or a bag of ice and mixers all land well — guests are expected to contribute to the drinks rather than only consume them. If there are children in the house, sweets for them get noticed. Flowers are fine but far less common than something for the table.",
+          "severity": "important",
+          "do": "Turn up with a bottle of Ron Abuelo or a bag of ice and mixers",
+          "dont": "Don't arrive empty-handed and start straight in on the cooler"
+        },
+        {
+          "title": "Eat what's put in front of you, twice",
+          "body": "Panamanian hosts serve generously and offer seconds as a matter of course, and one refusal is treated as politeness rather than as an answer. Take a little more, compliment the cook by name, and expect to be sent home with a plate. Announcing that you are on a diet in front of a Panamanian grandmother is not a defence anyone here accepts.",
+          "severity": "good-to-know",
+          "do": "Accept a second helping and compliment the cook by name",
+          "dont": "Don't refuse food outright — take a small portion instead"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Panama runs on personal networks and on a national concept called juega vivo. Understanding both saves you money and misunderstanding.",
+      "rules": [
+        {
+          "title": "Juega vivo is real, and locals hate it too",
+          "body": "Juega vivo describes cutting the line, inflating a price for an outsider or bending a rule because you can get away with it — it is a recognised national complaint, not a slur invented by tourists. Naming it out loud, with 'no me juegue vivo', is normal and usually settles a taxi fare. Do it with a smile; delivered angrily it just becomes a scene.",
+          "severity": "important",
+          "do": "Say 'no me juegue vivo' with a laugh when a price suddenly changes",
+          "dont": "Don't accept the first quoted fare without asking what locals pay"
+        },
+        {
+          "title": "'Ahí vamos' is not a schedule",
+          "body": "Panamanians avoid flat refusals, so vague commitments do the work instead: ahí vamos, déjame ver, te aviso. Silence after a promise means it is not happening. WhatsApp is the national nervous system — voice notes more than typed messages — and something sent there gets answered when an email will not.",
+          "severity": "important",
+          "do": "Chase everything on WhatsApp, ideally with a short voice note",
+          "dont": "Don't treat 'te aviso' as a yes — quietly line up a plan B"
+        },
+        {
+          "title": "Class and colour talk is a minefield",
+          "body": "Panama is Mestizo, Afro-Caribbean, indigenous, Chinese-Panamanian and Levantine all at once, and locals use blunt physical nicknames — flaco, gordo, chino, negro — among friends with genuine affection. Coming from a visitor those same words land completely differently. Terms like rabiblanco, for the old elite families, carry political charge you probably don't want to pick up.",
+          "severity": "important",
+          "do": "Let Panamanians use the nicknames; you stick to actual names",
+          "dont": "Don't copy the affectionate physical nicknames you hear between friends"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Panama City dresses up and air-conditions hard. The heat is not an excuse anybody here accepts for turning up scruffy.",
+      "rules": [
+        {
+          "title": "Smart, pressed, and bring a layer",
+          "body": "Panamanians in the capital dress carefully — pressed shirts, neat shoes, good hair — and offices, banks, buses and restaurants are air-conditioned to arctic. Shorts and flip-flops belong on the beach and in the interior, not in a bank, a government office or a Casco Viejo restaurant. Carry a light jacket, because you will want it indoors.",
+          "severity": "important",
+          "do": "Pack a light jacket for indoors and closed shoes for the city",
+          "dont": "Don't wear shorts and sandals to a bank, an office or a good restaurant"
+        },
+        {
+          "title": "The camisilla beats a suit in the heat",
+          "body": "For weddings, government functions and formal evenings, Panamanian men wear the camisilla, a tailored embroidered shirt worn untucked, and it counts as full formal dress. The women's equivalent at national festivities is the pollera, a hand-embroidered dress that can take a year to make and cost as much as a car. Complimenting a pollera always lands well; touching one does not.",
+          "severity": "good-to-know",
+          "do": "Buy a camisilla for formal events — it's cooler and it's local",
+          "dont": "Don't handle someone's pollera; they're heirlooms, not costumes"
+        },
+        {
+          "title": "The Panama hat isn't from Panama",
+          "body": "The famous straw hat is woven in Ecuador and took its name from being shipped through the isthmus during the gold rush and canal construction. Panama's own hat is the sombrero pintao from the Azuero peninsula, woven from local fibres and listed by UNESCO. Buying one in Penonomé rather than at the airport gets you the real thing and a much better story.",
+          "severity": "good-to-know",
+          "do": "Buy a sombrero pintao in the Azuero interior instead of an airport hat",
+          "dont": "Don't assume the 'Panama hat' in the souvenir shop is Panamanian"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Panama is Latin America's logistics and banking crossroads, and its business culture is more formal and more relationship-driven than the skyline suggests.",
+      "rules": [
+        {
+          "title": "You arrive on time; they may not",
+          "body": "Business punctuality is expected of you, and Panama City traffic is genuinely brutal between 7 and 9am and again from 4 to 7pm, so plan around it rather than through it. Meetings often start ten or twenty minutes late with no comment made. Never schedule two meetings in different parts of the city inside the same half-day.",
+          "severity": "important",
+          "do": "Arrive on time and build an hour of traffic margin around rush hour",
+          "dont": "Don't book meetings on both sides of the city in one morning"
+        },
+        {
+          "title": "The decision sits at the top",
+          "body": "Many Panamanian firms are family-controlled and steeply hierarchical, so the person across the table may be gathering information rather than deciding anything. Ask early and politely who signs off. Small talk about family, baseball and where you have travelled in the country is part of the work rather than a delay before it.",
+          "severity": "important",
+          "do": "Find out who actually signs, and invest in the relationship first",
+          "dont": "Don't push for a decision in the first meeting — it stalls things"
+        },
+        {
+          "title": "The calendar dies at Carnival",
+          "body": "The four days before Ash Wednesday shut Panama down completely: offices close, the highways to the interior jam solid and Las Tablas fills with water trucks. Holy Week and the stretch from late December into early January are similarly dead, and 3 November and 9 January are national holidays. Book anything decisive well outside those windows.",
+          "severity": "good-to-know",
+          "do": "Schedule serious meetings well away from Carnival and Holy Week",
+          "dont": "Don't expect anyone at a desk during the four days of Carnaval"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Panama City has Central America's only metro and some of its worst traffic, and the rules of the road are more improvisational than written.",
+      "rules": [
+        {
+          "title": "Agree the taxi fare before you get in",
+          "body": "Panamanian taxis are unmetered: you name your destination, the driver names a price, and you settle it through the window before opening the door. Drivers routinely pick up other passengers heading the same way, which is normal rather than alarming. Uber operates in the capital and removes the negotiation entirely.",
+          "severity": "important",
+          "do": "Name your destination and agree the fare through the window first",
+          "dont": "Don't get into a taxi and ask the price when you arrive"
+        },
+        {
+          "title": "Dollars in notes, balboas in coins",
+          "body": "Panama uses the US dollar as its paper currency and mints its own balboa coins at exactly the same value and size, so your change is a mix of the two. Locals call a nickel un real and a quarter un cuara. Small notes matter — taxis, buses and fondas rarely break a fifty, and worn or torn US notes are frequently refused outright.",
+          "severity": "important",
+          "do": "Carry small dollar notes and expect Panamanian coins in your change",
+          "dont": "Don't hand over a torn or heavily marked note — it'll come back"
+        },
+        {
+          "title": "Guna Yala runs by its own rules",
+          "body": "The San Blas islands are the autonomous comarca of Guna Yala, governed by Guna congresses and their sailas rather than by a tour company. There are community entry fees, a charge of roughly a dollar to photograph a person, and drones and diving are restricted or banned. Ask permission before pointing a camera at anyone, and buy molas directly from the woman who stitched them.",
+          "severity": "essential",
+          "do": "Ask before photographing anyone in Guna Yala and pay the fee gladly",
+          "dont": "Don't fly a drone or photograph Guna people without permission"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Two subjects come loaded in Panama: the canal, and 1989. Both are national memory rather than trivia, and both are worth handling carefully.",
+      "rules": [
+        {
+          "title": "The canal is Panamanian — say it carefully",
+          "body": "The canal passed to full Panamanian control on 31 December 1999 under the Torrijos–Carter treaties, and 9 January is Martyrs' Day, marking the students killed in 1964 while trying to raise the Panamanian flag in the Canal Zone. Panamanians run the canal, expanded it in 2016 and are enormously proud of it. Jokes about the Americans building it or taking it back land very badly indeed.",
+          "severity": "important",
+          "do": "Ask how the handover worked — people genuinely love explaining it",
+          "dont": "Don't joke about the US owning or reclaiming the canal"
+        },
+        {
+          "title": "1989 and Noriega are still raw",
+          "body": "The US invasion of December 1989 killed hundreds of civilians, flattened the El Chorrillo neighbourhood and remains contested here — some Panamanians describe it as a liberation and others as an atrocity, often within the same family. Let people tell you where they stand rather than guessing. Panama abolished its army afterwards, and the constitution has banned a standing military since 1994.",
+          "severity": "important",
+          "do": "Let Panamanians raise 1989 first, then listen to their version",
+          "dont": "Don't assume everyone welcomed the invasion, or that nobody did"
+        },
+        {
+          "title": "Catholic country, no marriage equality",
+          "body": "Panama is majority Catholic with fast-growing evangelical churches, and processions like the Black Christ pilgrimage to Portobelo each 21 October draw enormous crowds. Same-sex sexual activity has been legal since 2008, but the Supreme Court rejected same-sex marriage in 2023 and there are no civil unions; Panama City has an open scene while the interior is markedly conservative. Cannabis is legal for medical use only and drug possession is prosecuted hard.",
+          "severity": "essential",
+          "do": "Read the room outside the capital; the interior is conservative",
+          "dont": "Don't carry cannabis — only medical use is legal and courts are strict"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a small fonda in Panama City for lunch. What comes first?",
+      "options": [
+        "'Buenas', out loud, to the room",
+        "A wave to the nearest waiter and a seat by the window",
+        "'Hola, ¿hablan inglés?' before you sit down",
+        "Nothing — you take a table and wait for a menu"
+      ],
+      "answer": 0,
+      "explain": "Panamanians greet out loud on entering shops, lifts and waiting rooms. Going straight to your question is remembered as rude.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "It's Good Friday and you want to buy beer for a barbecue. What's the situation?",
+      "options": [
+        "Shops sell alcohol as normal; only the bars are closed",
+        "You can buy it, but not drink it outside a private home",
+        "A ley seca applies — alcohol sales are banned that day",
+        "Sales stop only after 6pm on Good Friday itself"
+      ],
+      "answer": 2,
+      "explain": "Panama enforces a 'ley seca' banning alcohol sales around election days and parts of Holy Week. Buy in advance or go without.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "A Panamanian friend invites you to a house party at 7pm. When do you turn up?",
+      "options": [
+        "Ten minutes early, to help set up the chairs",
+        "At 7pm exactly, carrying a bottle of wine",
+        "At 7:15, which is polite enough anywhere",
+        "Around 8 or 9, with rum or a bag of ice"
+      ],
+      "answer": 3,
+      "explain": "'Hora panameña' means a 7pm party gets going nearer nine, and guests are expected to contribute to the drinks rather than just consume them.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "A taxi driver quotes you $20 for a ride locals pay $5 for. What's the local move?",
+      "options": [
+        "Pay it and put it down to being a visitor here",
+        "Laugh and say 'no me juegue vivo', then name your price",
+        "Get out and report the driver to the tourist police",
+        "Argue firmly until he agrees to switch the meter on"
+      ],
+      "answer": 1,
+      "explain": "'Juega vivo' is a recognised national complaint about sharp practice, and naming it with a smile usually settles a fare. Panamanian taxis have no meters.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You're invited to a Panamanian wedding in the capital. What does a man wear?",
+      "options": [
+        "A linen suit, tie and dress shoes despite the heat",
+        "Smart shorts and a collared shirt — it's the tropics",
+        "A camisilla, the embroidered shirt worn untucked",
+        "A Panama hat with whatever else you fancy"
+      ],
+      "answer": 2,
+      "explain": "The camisilla counts as full formal dress in Panama, including at government functions. And the 'Panama hat' is Ecuadorian.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your Panamanian counterpart nods warmly all the way through your pitch. What have you learned?",
+      "options": [
+        "Little — many firms are family-run and the owner decides",
+        "That the deal is effectively agreed, subject to paperwork",
+        "That he'll push it through with his team by Friday",
+        "That he disagrees but is too polite to say so out loud"
+      ],
+      "answer": 0,
+      "explain": "Panamanian companies are often family-controlled and hierarchical. The person in the room may be gathering information, so find out early who signs.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "You flag down a taxi in Panama City. What do you do before opening the door?",
+      "options": [
+        "Check the meter is switched on and reading zero",
+        "Confirm the driver won't pick up other passengers",
+        "Show him the address on your phone and get in",
+        "Name your destination and agree the fare"
+      ],
+      "answer": 3,
+      "explain": "Panamanian taxis are unmetered, so you negotiate through the window first. Drivers picking up others going the same way is normal, not a problem.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "In Guna Yala you'd like a photo of a woman in traditional dress selling molas. What now?",
+      "options": [
+        "Take it quickly from a distance so as not to intrude",
+        "Ask, and pay the customary fee of about a dollar",
+        "Buy a mola first, which includes the photograph",
+        "Ask your boat guide to take it discreetly for you"
+      ],
+      "answer": 1,
+      "explain": "Guna Yala is an autonomous comarca with its own rules, and a small charge for photographing a person is standard and expected.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "A Panamanian brings up the canal over dinner. Which joke do you not make?",
+      "options": [
+        "That the transit fees have become extraordinarily expensive",
+        "That the locks somehow still look like they're worked by hand",
+        "That the Americans built it and ought to take it back",
+        "That the queue of waiting ships is visible from the shore"
+      ],
+      "answer": 2,
+      "explain": "The canal passed to Panama on 31 December 1999, and 9 January marks students killed raising the flag in the Canal Zone in 1964. It isn't a punchline.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "Where does Panama currently stand on same-sex marriage?",
+      "options": [
+        "Legal since 2008, when same-sex activity was decriminalised",
+        "Legal in Panama City but not recognised in the interior",
+        "Not legal, but civil unions carry the same legal rights",
+        "Not recognised — the Supreme Court rejected it in 2023"
+      ],
+      "answer": 3,
+      "explain": "Same-sex sexual activity has been legal since 2008, but Panama's Supreme Court rejected marriage equality in 2023 and there is no civil union framework.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Buenas",
+      "roman": "Buenas",
+      "english": "Hello / Good day",
+      "context": "The all-hours greeting; say it entering any shop or lift"
+    },
+    {
+      "native": "Gracias",
+      "roman": "Gracias",
+      "english": "Thank you",
+      "context": "Answered with 'con mucho gusto' as often as 'de nada'"
+    },
+    {
+      "native": "Por favor",
+      "roman": "Por favor",
+      "english": "Please",
+      "context": "Attach it to every request, however small it seems"
+    },
+    {
+      "native": "Disculpe",
+      "roman": "Disculpe",
+      "english": "Excuse me / sorry",
+      "context": "For squeezing past, apologising, or opening a complaint"
+    },
+    {
+      "native": "Nos vemos",
+      "roman": "Nos vemos",
+      "english": "See you / goodbye",
+      "context": "The everyday farewell; 'chao' works just as well"
+    },
+    {
+      "native": "¿Qué sopá?",
+      "roman": "Que sopa?",
+      "english": "What's up?",
+      "context": "Street Panamanian for qué pasó; reply 'aquí, tranquilo'"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Say 'buenas' entering any shop, lift or waiting room",
+    "Agree the taxi fare through the window before you get in",
+    "Carry small dollar notes; the coins you get back are balboas",
+    "Add an hour to any social invitation — hora panameña is real",
+    "Pack a jacket: Panama's air conditioning is set to arctic",
+    "In Guna Yala, ask and pay before photographing anyone"
+  ],
+  "taboos": [
+    {
+      "title": "Joking that the canal is really American",
+      "why": "The handover in 1999 and the deaths on Martyrs' Day in 1964 are central to Panamanian identity. The joke reads as contempt rather than as wit."
+    },
+    {
+      "title": "Photographing Guna people without asking",
+      "why": "Guna Yala is self-governing and sets its own rules, including a small fee per photograph. Ignoring them gets you removed from the community's islands."
+    },
+    {
+      "title": "Copying Panamanians' physical nicknames",
+      "why": "Flaco, gordo, chino and negro are affectionate between friends and something quite different from a stranger. Use people's actual names."
+    },
+    {
+      "title": "Camera sightseeing in Colón or El Chorrillo",
+      "why": "These are among the poorest and most dangerous neighbourhoods in the country. Turning up to photograph them is unsafe and reads exactly as what it is."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Pointing with pursed lips or a lift of the chin",
+      "meaning": "The normal way to indicate a person or a direction; an index finger aimed at someone feels accusatory",
+      "warning": false
+    },
+    {
+      "gesture": "Beckoning with your palm up and one finger",
+      "meaning": "How you'd call a dog — Panamanians beckon with the palm down and the fingers scooping",
+      "warning": true
+    },
+    {
+      "gesture": "A loose downward flick that cracks the fingers",
+      "meaning": "An all-purpose intensifier — huge, fast, expensive. Never aim it at a waiter to get attention",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "The Panama hat has always been Ecuadorian — it took its name from the isthmus it was shipped through during the California gold rush.",
+    "Because the isthmus curves, a ship sailing from the Atlantic to the Pacific through the canal comes out further east than it went in.",
+    "Panama abolished its army in 1990 and wrote the ban into the constitution in 1994; there is no military, only police forces.",
+    "Geisha coffee grown on the slopes of Volcán Barú near Boquete regularly breaks world auction records, selling for thousands of dollars a pound."
+  ],
+  "tipping": {
+    "summary": "10% in restaurants, nothing in taxis — and check whether service is already added",
+    "restaurant": "10%; some places add it, so read the bill first",
+    "taxi": "Not expected — the fare you agreed is the fare",
+    "hotel": "$1–2 a bag; a few dollars a night for housekeeping",
+    "cafeBar": "Round up or leave the coins; nothing required"
+  },
+  "bestPhrase": "Buenas (the all-hours hello you say walking into absolutely everywhere in Panama)"
+}

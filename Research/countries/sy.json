@@ -1,0 +1,464 @@
+{
+  "id": "sy",
+  "tagline": "Hospitality is not optional, and neither is caution",
+  "overview": "Syria is a country of overwhelming generosity being rebuilt in real time: the Assad government fell in December 2024, most Western sanctions came off through 2025, and Damascus and Aleppo are taking visitors again, though parts of the country still see violence and the rules can change from month to month. Socially the logic is honour and hospitality, so you will be fed, refused payment and invited back, and your job as a guest is to accept gracefully and repay it later. Politically the logic is caution: sect, the war and anything with a uniform in it are subjects to leave alone.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 2,
+    "directness": 3,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "السلام عليكم",
+    "roman": "As-salaam alaykum",
+    "english": "Peace be upon you",
+    "note": "Shake with the right hand and then lay your palm on your heart; men who know each other add cheek kisses, and nobody offers a hand across the gender line unless the woman offers first."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "A Syrian greeting is a small ceremony, not a word. The salaam opens it, then come several rounds of asking after your health, your journey and your family before anyone mentions why they came.",
+      "rules": [
+        {
+          "title": "Salaam first, then the rounds",
+          "body": "Say 'As-salaam alaykum' and wait for 'Wa alaykum as-salaam' back. Then comes the real greeting: keefak (how are you), shu akhbarak (what's your news), kif al-ahel (how's the family), asked and answered two or three times over, with nobody listening closely to the answers. Skipping that loop to get to your question is what reads as rude.",
+          "severity": "important",
+          "do": "Let two or three rounds of keefak and shu akhbarak run before you ask anything",
+          "dont": "Open with your question the moment someone says hello"
+        },
+        {
+          "title": "Hand on the heart across the gender line",
+          "body": "Men shake hands warmly with men, often holding on through the first exchange, and close male friends add cheek kisses. With a woman you have just met, wait: many Syrian women, especially religious ones, will not shake hands with a man. If no hand comes, place your right palm flat on your chest and give a small nod, which is warm and completely correct.",
+          "severity": "essential",
+          "do": "Wait to see if a hand is offered, and put your palm on your heart if not",
+          "dont": "Reach for a handshake, hug or kiss with a woman you have just met"
+        },
+        {
+          "title": "Abu and Umm outrank first names",
+          "body": "Syrians address parents by the name of their eldest son: a man called Ahmad with a son named Khalid is Abu Khalid, and his wife is Umm Khalid. It is the warmest and most respectful way to address someone middle-aged. Failing that, use Ustaz for an educated man, Hajj or Hajji for an older person who has made the pilgrimage, and Doktor for anyone with a title.",
+          "severity": "good-to-know",
+          "do": "Ask for someone's Abu name and use it once you have it",
+          "dont": "Use a bare first name for a much older man you have just met"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Syrian food is shared from the middle of the table and eaten in a long, unhurried sequence, with bread doing most of the work your cutlery would do at home. Expect far more food than the number of people can plausibly eat.",
+      "rules": [
+        {
+          "title": "Bread is a tool, and it is never wasted",
+          "body": "Khubz, the thin flatbread, is torn with your right hand and used to pinch up hummus, mutabbal and stew; you will barely touch a fork. Bread is called aish in Arabic, meaning life, and it is treated accordingly: if a piece falls, pick it up, touch it to your lips or forehead and set it aside rather than binning it or stepping over it.",
+          "severity": "important",
+          "do": "Tear bread with your right hand and scoop, one small piece at a time",
+          "dont": "Throw leftover bread away or leave it on the floor where feet go"
+        },
+        {
+          "title": "Mezze first, and pace yourself",
+          "body": "The small plates are the opening act, not the meal: hummus, mutabbal, fattoush, muhammara, kibbeh, and then the grills arrive when you think you have finished. Say 'sahtein' when you start and 'daymeh' to the cook afterwards, which means may your table always be like this. Praise specific dishes rather than the spread in general.",
+          "severity": "good-to-know",
+          "do": "Go slowly on the mezze and say daymeh to whoever cooked",
+          "dont": "Fill up on the small plates and wave away the grilled meat"
+        },
+        {
+          "title": "Do not try to pay the bill",
+          "body": "Fighting over the bill is a Syrian sport and the person who invited you has already decided they are paying, often before the food arrived. Making a real attempt is polite; winning is not. Offer once, lose gracefully, thank them properly, and settle the debt by inviting them out next time, which is exactly what they want.",
+          "severity": "important",
+          "do": "Offer once, then thank them warmly and invite them out next time",
+          "dont": "Insist on splitting the bill or push cash into your host's hand"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Syrians will spend money they do not have on a guest and consider it an honour rather than a burden. The whole system depends on you not taking it too literally the first time it is offered.",
+      "rules": [
+        {
+          "title": "Refuse once, then accept",
+          "body": "An offer of food, coffee or a favour is expected to be declined once or twice out of politeness before it is accepted, and the host is expected to insist three times. If you say yes to the very first offer you look greedy; if you say no three times, you may actually get nothing. Refuse lightly, let them press, then accept with thanks.",
+          "severity": "important",
+          "do": "Decline the first offer with a smile, then accept when they insist",
+          "dont": "Take a firm no from a host at face value, or accept instantly"
+        },
+        {
+          "title": "Shoes off, and sit where you are put",
+          "body": "Most Syrian homes are shoes-off at the door, with slippers waiting for guests. You will be shown into the salon, the formal front room, and given the best seat, which you should take rather than modestly refusing. Coffee, tea and a plate of fruit and sweets will appear within minutes whether you asked or not.",
+          "severity": "important",
+          "do": "Leave your shoes at the door and take the seat you are shown to",
+          "dont": "Wander into the family rooms or wave away the tray of sweets"
+        },
+        {
+          "title": "Bring sweets from a named shop",
+          "body": "The standard gift is a box of baklava, barazek or maamoul from a patisserie people have heard of, or good chocolate and something for the children. Flowers alone are thin. Do not bring alcohol unless you know for certain the household drinks, and hand the box over with your right hand; it will be set aside rather than opened in front of you.",
+          "severity": "good-to-know",
+          "do": "Turn up with a boxed tray of sweets and something small for the kids",
+          "dont": "Arrive empty-handed or bring wine to a household you don't know"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Syrians are warm, loud, funny and extremely polite all at once, and the politeness does a lot of work. Volume and interruption are normal; bluntness about difficult subjects is not.",
+      "rules": [
+        {
+          "title": "Inshallah can quietly mean no",
+          "body": "Flat refusals are avoided, so a request that cannot be met comes back as inshallah, bukra (tomorrow), or a warm promise with no date attached. None of this is dishonesty; it is a way of not embarrassing either of you. Ask for a specific time or a specific next step, and read the hesitation rather than the words.",
+          "severity": "important",
+          "do": "Ask when exactly rather than whether, and confirm again the day before",
+          "dont": "Treat an enthusiastic inshallah as a firm commitment"
+        },
+        {
+          "title": "Let them raise the war",
+          "body": "More than half the country was displaced and almost every family has someone killed, detained or missing. Syrians often do want to talk about it, sometimes within an hour of meeting you, but the choice has to be theirs. If it comes up, listen without comparing it to anything, and never ask which side someone or their family was on.",
+          "severity": "essential",
+          "do": "Listen if someone tells you their story, and let them decide how far to go",
+          "dont": "Open with questions about the war, or ask who a family supported"
+        },
+        {
+          "title": "Sect is not small talk",
+          "body": "Syria is Sunni-majority with Alawite, Christian, Druze, Ismaili and Kurdish communities, and after 2024 the balance of power between them is raw and unsettled. Asking someone their sect, guessing it from their surname or village, or theorising about the new government's sectarian intentions in a cafe puts your host in a difficult position, not just you.",
+          "severity": "essential",
+          "do": "Talk about food, football, family and where to find the best knafeh",
+          "dont": "Ask which sect someone belongs to or debate sectarian politics in public"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Damascus and Aleppo were historically among the most relaxed cities in the Arab world for dress, and you will still see women in jeans without a headscarf. Since 2024 the street has grown noticeably more conservative, so aim a notch above what you think is needed.",
+      "rules": [
+        {
+          "title": "Shoulders and knees, city or not",
+          "body": "For women, loose trousers or a long skirt with sleeves to the elbow will take you anywhere; a headscarf is not required in the street but is expected in mosques and shrines. Men wear long trousers, and shorts in a city read as beachwear or underwear rather than heat management. In smaller towns and the countryside, dress a step more covered again.",
+          "severity": "important",
+          "do": "Keep a light long-sleeved layer and a scarf in your bag every day",
+          "dont": "Walk around Damascus or Aleppo in shorts, vests or short skirts"
+        },
+        {
+          "title": "Mosques will hand you a cloak",
+          "body": "At the Umayyad Mosque in Damascus, women are given a hooded grey cloak at the entrance and everyone takes their shoes off and carries them in. Cover your hair, avoid walking in front of anyone praying, and stop photographing during prayer times. The Shia shrines of Sayyida Zaynab and Sayyida Ruqayya are stricter again and busiest on Thursday evenings.",
+          "severity": "essential",
+          "do": "Take the cloak they offer and carry your shoes rather than leaving them",
+          "dont": "Photograph people mid-prayer or cross in front of a praying line"
+        },
+        {
+          "title": "Looking scruffy costs you",
+          "body": "Syrians dress carefully even after fourteen years of war: ironed shirts, polished shoes, tidy hair. Turning up to an office, a family home or a checkpoint in stained travel clothes reads as disrespect and gets you visibly worse treatment. A clean collared shirt does more for you here than any amount of gear.",
+          "severity": "good-to-know",
+          "do": "Pack one smart, ironed outfit and wear it for offices and home visits",
+          "dont": "Assume a rugged backpacker look signals that you're low-maintenance"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Syrian business runs on personal trust, family networks and a great deal of tea, and it is being rewired fast as sanctions lift and returnees arrive. Nothing moves at the first meeting.",
+      "rules": [
+        {
+          "title": "The weekend is Friday and Saturday",
+          "body": "The working week runs Sunday to Thursday, and government offices largely work mornings. Friday is the main prayer day and the country pauses around midday, so never schedule anything for Friday lunchtime. During Ramadan the working day shortens dramatically and everything reorganises itself around iftar at sunset.",
+          "severity": "important",
+          "do": "Book meetings Sunday to Thursday, ideally in the morning",
+          "dont": "Propose a Friday midday meeting or a Ramadan afternoon deadline"
+        },
+        {
+          "title": "Three glasses of tea before business",
+          "body": "Expect coffee, then tea, then more tea, and a long conversation about your family, your journey and your impressions of Damascus before anyone opens a folder. Cutting that short to be efficient signals that you see the person as a transaction. Let your counterpart steer to the actual subject, and expect several meetings before anything is agreed.",
+          "severity": "important",
+          "do": "Accept the coffee and let your host decide when business starts",
+          "dont": "Open your laptop and start presenting in the first ten minutes"
+        },
+        {
+          "title": "WhatsApp, generators and cash",
+          "body": "WhatsApp is where work actually happens, so swap numbers at the first meeting rather than emails. State electricity still arrives in blocks of a few hours and most buildings run on shared generator subscriptions, so allow for meetings and calls dropping out. Banking is only slowly reconnecting after sanctions, so assume transfers and cards will not work.",
+          "severity": "good-to-know",
+          "do": "Swap WhatsApp numbers on day one and confirm meetings the morning of",
+          "dont": "Rely on email, bank transfers or an uninterrupted video call"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Day-to-day life in Damascus and Aleppo looks far more ordinary than the headlines suggest, with markets, cafes and traffic jams. The things that catch visitors out are money, checkpoints and where it is safe to put your feet.",
+      "rules": [
+        {
+          "title": "Cash only, and bring clean dollars",
+          "body": "Syria is a cash economy: international cards and foreign bank transfers are still largely unusable, ATMs will not serve your card, and you cannot rely on getting money sent to you. Bring crisp, untorn US dollars or euros and change them at a licensed exchange office rather than in the street. Carry small notes because change is scarce.",
+          "severity": "essential",
+          "do": "Bring more clean US dollars than you think you need, in small notes",
+          "dont": "Count on an ATM, a card or a wire transfer working anywhere in Syria"
+        },
+        {
+          "title": "Checkpoints: slow, polite, no camera",
+          "body": "Internal checkpoints are a normal part of any journey. Slow down well before them, keep your hands visible, put the phone away, let your driver or guide do the talking, and hand over your passport when asked. Never film or photograph a checkpoint, the men on it or their vehicles, and avoid travelling between cities after dark.",
+          "severity": "essential",
+          "do": "Keep your passport handy and let your local driver handle the talking",
+          "dont": "Raise a phone or camera anywhere near a checkpoint or soldiers"
+        },
+        {
+          "title": "Stay out of the rubble",
+          "body": "Destroyed districts in Aleppo, Homs, Douma and eastern Ghouta contain unexploded ordnance, unstable floors and mines, and people are still killed by them. Do not wander into flattened neighbourhoods for photographs and do not step off marked paths. Some regions, including parts of the coast, Suwayda and the northeast, still see episodes of serious violence, so take local advice on the day rather than the week.",
+          "severity": "essential",
+          "do": "Take a local guide into damaged areas and stick to paths people use",
+          "dont": "Climb into ruins for a photograph or leave the road in a bombed district"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Syria is majority Sunni Muslim with ancient Christian communities that still speak Aramaic in a few villages, and religion is woven through the calendar and the language. A handful of the rules here are enforced by law rather than by disapproval.",
+      "rules": [
+        {
+          "title": "Cameras and uniforms do not mix",
+          "body": "Photographing soldiers, police, checkpoints, ministries, airports, bridges and military vehicles can get you detained and your phone wiped, and nobody will care that you meant no harm. Drones are effectively out of the question. With people, always ask first, and expect a firm no when photographing women or children in conservative neighbourhoods.",
+          "severity": "essential",
+          "do": "Ask before photographing anyone, and put the phone away near anything official",
+          "dont": "Photograph checkpoints, ministries or soldiers, even from a moving car"
+        },
+        {
+          "title": "Ramadan is observed in the street",
+          "body": "During Ramadan, eating, drinking or smoking in public in daylight is offensive and in some places will get you stopped. Carry water discreetly, use your hotel room, and expect most kitchens to be shut until sunset. In exchange, you will get iftar invitations from near-strangers, and accepting one is the best evening you will have.",
+          "severity": "essential",
+          "do": "Eat and drink out of sight in daylight, and say yes to an iftar invitation",
+          "dont": "Sip a coffee or light a cigarette in the street during Ramadan daylight"
+        },
+        {
+          "title": "Same-sex relations are criminalised",
+          "body": "Syria's penal code criminalises same-sex relations with prison terms of up to three years, and the transitional authorities have not changed that. There is no legal protection and no public scene. Public affection of any kind, including between men and women, is frowned on across the country, so hand-holding in the street is best left alone entirely.",
+          "severity": "essential",
+          "do": "Keep private life private and avoid dating apps entirely while in Syria",
+          "dont": "Show physical affection with a partner in public, whoever they are"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "A Syrian colleague introduces you to his wife at a family lunch. She smiles and nods but keeps her hands at her sides. What do you do?",
+      "options": [
+        "Offer your hand anyway; refusing would be awkward for her",
+        "Kiss her on both cheeks the way you greeted her husband",
+        "Put your right palm on your chest, nod and say ahlan",
+        "Wait for her husband to tell you what's appropriate"
+      ],
+      "answer": 2,
+      "explain": "Many Syrian women do not shake hands with men outside the family. The hand on the heart with a nod is warm, respectful and completely standard.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You're eating mezze and a piece of flatbread slips off the table onto the floor. What's the Syrian response?",
+      "options": [
+        "Leave it; picking food off the floor looks unhygienic",
+        "Pick it up, touch it to your lips or forehead and set it aside",
+        "Kick it discreetly under the table and carry on",
+        "Hand it to the waiter and apologise for the waste"
+      ],
+      "answer": 1,
+      "explain": "Bread is called aish, meaning life, and treating it carelessly genuinely upsets people. Retrieving it with a small gesture of respect is what Syrians do automatically.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "Dinner ends and your Syrian host reaches for the bill. You invited yourself along. What now?",
+      "options": [
+        "Split it down the middle so nobody is out of pocket",
+        "Let it go without a word; he offered, after all",
+        "Slip the waiter your card while your host is talking",
+        "Make one genuine attempt, then thank him and invite him out next"
+      ],
+      "answer": 3,
+      "explain": "The fight for the bill is expected but the host has already decided. Offering once is polite, winning is not, and reciprocating later is the correct settlement.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "A shopkeeper in the Damascus souk offers you tea. You'd like some but don't want to seem greedy. What's the move?",
+      "options": [
+        "Decline lightly once, then accept warmly when he insists",
+        "Accept immediately and enthusiastically",
+        "Decline three times so he knows you're not imposing",
+        "Accept but insist on paying for the tea"
+      ],
+      "answer": 0,
+      "explain": "The offer-refuse-insist cycle is the mechanism of Syrian hospitality. One light refusal invites the insistence that lets you accept without looking grasping.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Over dinner, a Syrian friend mentions that his brother disappeared in 2013. How do you respond?",
+      "options": [
+        "Ask which side the family supported during the war",
+        "Change the subject quickly to spare him the pain",
+        "Listen, say you're sorry, and let him decide how much to say",
+        "Compare it to a conflict you know well, to show you understand"
+      ],
+      "answer": 2,
+      "explain": "Syrians often do want to talk, but the pace has to be theirs. Listening without interrogating or drawing comparisons is what earns you the rest of the story.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You're visiting the Umayyad Mosque in Damascus on a hot afternoon. What should you expect?",
+      "options": [
+        "Shoes stay on; only the prayer hall is shoes-free",
+        "Women are given a hooded cloak, and everyone carries their shoes in",
+        "Non-Muslims can only view the courtyard from the gate",
+        "You can enter in any clothing outside prayer times"
+      ],
+      "answer": 1,
+      "explain": "Cloaks are handed out to women at the entrance and everyone removes their shoes and carries them, rather than leaving them by the door.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "A Damascus contact asks when you'd like to meet. Which slot do you suggest?",
+      "options": [
+        "Friday around midday, before the weekend starts",
+        "Saturday morning, when the week begins",
+        "Any afternoon during Ramadan, when things are quiet",
+        "Tuesday morning, with time built in for coffee first"
+      ],
+      "answer": 3,
+      "explain": "Syria's weekend is Friday and Saturday, Friday midday is prayers, and Ramadan afternoons are the worst hours of the day. Sunday to Thursday mornings work.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You're planning a two-week trip to Syria. How should you handle money?",
+      "options": [
+        "Bring clean US dollars in small notes and change them at licensed offices",
+        "Use ATMs on arrival, as you would anywhere else",
+        "Pay by card and keep a small dollar reserve for emergencies",
+        "Have money wired to a Damascus bank on arrival"
+      ],
+      "answer": 0,
+      "explain": "Syria still runs on cash. Foreign cards, ATMs and transfers are largely unusable, and torn or marked notes get rejected at exchange offices.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "Your taxi slows for a checkpoint on the road to Homs and you'd like a photo of the scene. What do you do?",
+      "options": [
+        "Take it discreetly from inside the car, phone low",
+        "Ask the soldier politely if a photo is acceptable",
+        "Put the phone away entirely and let the driver do the talking",
+        "Film it and delete the footage if anyone objects"
+      ],
+      "answer": 2,
+      "explain": "Photographing checkpoints, soldiers or military vehicles can get you detained and your phone wiped. Hands visible, phone away, driver talking is the whole procedure.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "It's midday during Ramadan and you're thirsty walking through Aleppo. What's acceptable?",
+      "options": [
+        "Drinking water openly; nobody expects visitors to fast",
+        "Stepping into your hotel or a private space to drink",
+        "Buying a coffee to go, since the cafes are open anyway",
+        "Drinking as long as you don't do it near a mosque"
+      ],
+      "answer": 1,
+      "explain": "Eating, drinking and smoking in public during Ramadan daylight causes real offence and can draw official attention. Do it out of sight and accept an iftar invitation instead.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "مرحبا",
+      "roman": "Marhaba",
+      "english": "Hello",
+      "context": "The easy everyday hello; ahlan works just as well"
+    },
+    {
+      "native": "شكراً",
+      "roman": "Shukran",
+      "english": "Thank you",
+      "context": "Add your palm on your heart and it lands twice as warmly"
+    },
+    {
+      "native": "لو سمحت",
+      "roman": "Law samaht",
+      "english": "Excuse me / please",
+      "context": "How you get a waiter's attention or start any request"
+    },
+    {
+      "native": "آسف",
+      "roman": "Aasif",
+      "english": "Sorry",
+      "context": "Men say aasif, women say aasfeh"
+    },
+    {
+      "native": "مع السلامة",
+      "roman": "Maa as-salaama",
+      "english": "Goodbye",
+      "context": "Said to the person leaving; they reply allah ysalmak"
+    },
+    {
+      "native": "يعطيك العافية",
+      "roman": "Yaateek al-aafiye",
+      "english": "May God give you strength",
+      "context": "Said to anyone working: drivers, cooks, shopkeepers, builders"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Bring clean US dollars in small notes; cards and ATMs won't work",
+    "Right hand for eating, passing bread and handing over money",
+    "Never photograph checkpoints, soldiers or government buildings",
+    "Refuse the first offer, accept the second; hosts are meant to insist",
+    "Carry a scarf and long sleeves for mosques and smaller towns",
+    "Let Syrians raise the war, and never ask anyone their sect"
+  ],
+  "taboos": [
+    {
+      "title": "Photographing anything official",
+      "why": "Checkpoints, soldiers, ministries, airports and bridges are all off-limits, and a phone raised in the wrong direction can mean detention and a wiped device."
+    },
+    {
+      "title": "Asking someone their sect",
+      "why": "Sectarian identity is raw after 2024 and the question puts your host at risk long after you've gone home. Village of origin and surname are read the same way."
+    },
+    {
+      "title": "Eating or smoking publicly in Ramadan",
+      "why": "Daylight eating, drinking and smoking in the street during Ramadan causes genuine offence and in some areas will get you stopped by the authorities."
+    },
+    {
+      "title": "Bringing alcohol through the border",
+      "why": "Customs officers have been confiscating alcohol at airports and land crossings, including duty-free. Arak and wine are still sold in Christian quarters, but don't import your own."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Right palm flat on your heart",
+      "meaning": "Sincerity and warmth, used after a handshake and instead of one when greeting the opposite sex. The single most useful gesture you can learn here.",
+      "warning": false
+    },
+    {
+      "gesture": "Fingertips pinched together, pointing up",
+      "meaning": "Wait a moment, be patient. In Syria it means hang on, not the Italian what-do-you-want, so read it as a request for a few seconds.",
+      "warning": false
+    },
+    {
+      "gesture": "Sole of your shoe pointed at someone",
+      "meaning": "The bottom of the foot is the lowest and dirtiest thing you own, so crossing your legs so a sole faces a person or a Quran is a real insult.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Syria drinks more yerba mate than anywhere outside South America, a habit brought home by returning migrants, and the gourd is passed around the room.",
+    "Damascus is one of the oldest continuously inhabited cities on earth, and the Old City's main east-west road, Straight Street, is named in the Book of Acts.",
+    "The national flag changed in 2025: the green, white and black tricolour with three red stars, first flown under the independence movement, replaced the Assad-era flag.",
+    "Bakdash in the Hamidiyah souk has been pounding stretchy mastic ice cream with wooden mallets since the 1880s, and you can hear it before you can see it."
+  ],
+  "tipping": {
+    "summary": "Baksheesh oils everything: small notes, given quietly and often",
+    "restaurant": "Round up generously, or 10% at a proper restaurant",
+    "taxi": "Agree the fare first, then round up",
+    "hotel": "A dollar or so a bag; a little more for a guide",
+    "cafeBar": "Leave the change on the tray"
+  },
+  "bestPhrase": "تفضل (Tfaddal), 'go ahead, help yourself', the all-purpose word Syrians use to offer you anything"
+}

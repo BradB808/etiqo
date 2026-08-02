@@ -1,0 +1,464 @@
+{
+  "id": "ws",
+  "tagline": "Fa'a Samoa: sit low, speak softly, stop for the bell",
+  "overview": "Samoa runs on fa'a Samoa — the Samoan way — where the extended family (aiga), the titled chief (matai) and the church between them organise almost everything, including who speaks, who sits where and what happens to land. Around nine tenths of the country is customary land held by families rather than individuals, so a beach, a waterfall or a footpath usually belongs to someone, and access is a matter of asking rather than paying a ticket. Visitors are welcomed warmly and forgiven a lot, but two things are watched closely: whether you lower yourself in the presence of others, and whether you respect Sunday.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 2,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 5,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "Talofa lava",
+    "roman": "Talofa lava",
+    "english": "Hello (respectful)",
+    "note": "A handshake and a warm smile, with a slight dip of the head and knees if the person you are greeting is seated or is a matai."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Samoan greeting is about rank and posture as much as words. Who you acknowledge first, and how low you are when you do it, says more than the sentence itself.",
+      "rules": [
+        {
+          "title": "Talofa lava, and greet the eldest first",
+          "body": "'Talofa' is hello and 'talofa lava' is the warmer, more respectful version you should default to with anyone older than you. Work around a room from the oldest or highest-ranking person down, and if someone is seated, dip your knees and head as you shake so you are not looming over them. 'Malo' is the casual version friends throw at each other in the street.",
+          "severity": "important",
+          "do": "Greet the oldest or most senior person present before anyone else",
+          "dont": "Don't greet the person nearest the door first just because they're closest"
+        },
+        {
+          "title": "Say tulou when you cross in front",
+          "body": "'Tulou' means roughly 'excuse me, forgive my body being where it is'. You say it every single time you pass in front of someone sitting down, step over an outstretched leg, walk through a group, or duck into a fale. Samoans say it dozens of times a day and notice immediately when a visitor doesn't.",
+          "severity": "essential",
+          "do": "Murmur 'tulou' and stoop slightly whenever you pass a seated person",
+          "dont": "Don't walk upright through a seated group without a word"
+        },
+        {
+          "title": "Use the matai title, not the first name",
+          "body": "A matai is a titled head of an extended family, and the title itself becomes their name in public life — you address them by it, not by the name their mother used. If you are introduced to someone as Tuiletufuga or Leota, that is what you call them. When in doubt, ask a younger relative quietly how you should address someone.",
+          "severity": "important",
+          "do": "Ask quietly how to address a matai, and then use the title every time",
+          "dont": "Don't shorten a matai title or swap to a first name to seem friendly"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Food in Samoa is abundance made visible — the umu, the stone oven, is fired for anything that matters. Guests eat first and best, which is unnerving the first time it happens to you.",
+      "rules": [
+        {
+          "title": "Wait for the prayer, then eat first",
+          "body": "Every meal opens with a short grace, so keep your hands off the food until it's finished. At a formal meal or a Sunday to'ona'i, guests are served and eat while the hosts stand by, fan flies away and refill your plate — they eat afterwards. Do not insist that they sit down with you; you are being honoured, and refusing it is the rude move.",
+          "severity": "important",
+          "do": "Eat properly and praise the food while your hosts serve you",
+          "dont": "Don't demand that your hosts sit and eat with you before you start"
+        },
+        {
+          "title": "Hands are the utensils, and it's the right one",
+          "body": "Taro, breadfruit, palusami and oka are eaten with the right hand at home, and hands are washed at the table or from a bowl brought round first. Take a little to start with — refusing a second helping is much easier than leaving food on your plate. Chewy coconut-cream dishes are meant to be a bit messy.",
+          "severity": "good-to-know",
+          "do": "Wash your hands first and eat with your right hand like everyone else",
+          "dont": "Don't ask for a knife and fork at a family umu and make a point of it"
+        },
+        {
+          "title": "'Ava: spill a drop and say manuia",
+          "body": "The 'ava ceremony welcomes guests, and the cup is brought to you in strict order of rank. Take the coconut-shell cup in your right hand, tip a small amount onto the mat or the ground in front of you, say 'manuia' — good health — and then drink it down in one. It tastes like muddy water and numbs your lips; drink it anyway.",
+          "severity": "important",
+          "do": "Tip a few drops out, say 'manuia', then drink the cup in one go",
+          "dont": "Don't sip the 'ava, and don't hand the cup back untouched"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Hospitality in Samoa is family business, not a transaction, and it will be more generous than you expect. Your job is to arrive with something and to sit correctly once you're inside.",
+      "rules": [
+        {
+          "title": "Shoes off, and sit cross-legged inside",
+          "body": "The fale is an open-sided oval house with a raised floor covered in woven mats — leave your shoes at the edge and step up barefoot. Once inside you sit cross-legged on the floor, and if your legs give out, pull a mat or a corner of your lavalava over them rather than stretching them out. Standing up inside while others are seated is the classic visitor mistake.",
+          "severity": "essential",
+          "do": "Leave shoes outside and sit cross-legged on the mats",
+          "dont": "Don't stand around inside a fale while everyone else is seated"
+        },
+        {
+          "title": "Bring a mea alofa people can use",
+          "body": "A mea alofa is a gift of love, and in a village it is practical rather than decorative — an envelope of tālā, a box of tinned fish, a sack of rice, sugar, bread or a carton of soap. If you're being formally received by a matai, dried 'ava root is the traditional offering. Hand it to the head of the household, not to individual children.",
+          "severity": "important",
+          "do": "Give an envelope of tālā or a box of staples to the head of the household",
+          "dont": "Don't hand gifts or cash directly to children in front of their parents"
+        },
+        {
+          "title": "Pay the custom fee at beaches and falls",
+          "body": "Almost every beach, waterfall, lava tube and swimming hole sits on land held by a family, so there will be a small custom fee — usually a few tālā per person — collected from a hut or by whoever is sitting under a tree. This is not a scam; it is how families are compensated for opening their land. Carry coins and small notes, because nobody has change.",
+          "severity": "important",
+          "do": "Carry small tālā notes for custom fees at beaches and waterfalls",
+          "dont": "Don't argue about the fee or wander onto land looking for a free way in"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Samoan conversation is layered, oratorical and heavily concerned with not embarrassing anyone. Directness reads as aggression; the softer route is almost always the faster one.",
+      "rules": [
+        {
+          "title": "Speak sitting down, not standing up",
+          "body": "Inside a fale, standing to make a speech is a chief's privilege, and doing it as a visitor looks like you are claiming rank. Stay cross-legged on the mat and speak from where you are, however awkward it feels — even a two-sentence thank you. If you must move, keep your head lower than the seated elders as you go.",
+          "severity": "essential",
+          "do": "Deliver even a short thank-you from a seated, cross-legged position",
+          "dont": "Don't stand up to address a room inside a fale"
+        },
+        {
+          "title": "A yes can mean 'I've heard you'",
+          "body": "Refusing outright embarrasses everyone, so requests are met with agreement, then quietly not acted on. If a plan matters, confirm it a second time in a different way, and give people an easy exit — 'is that difficult for you?' will get a more honest answer than 'can you do it?'.",
+          "severity": "important",
+          "do": "Offer people a face-saving way to say no, and confirm plans twice",
+          "dont": "Don't press for a firm commitment in front of other people"
+        },
+        {
+          "title": "Ask about the aiga, the village, the church",
+          "body": "Small talk here is about which village you're from, who your family are and which church you attend — questions that would feel intrusive elsewhere are simply how people place you. Have an answer ready about your own family, and expect to be asked whether you're married and how many children you have within about ninety seconds.",
+          "severity": "good-to-know",
+          "do": "Ask which village someone is from and about their family",
+          "dont": "Don't treat questions about your marriage or children as an intrusion"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Samoa is hot and humid and still dresses modestly and neatly, especially near a church or a village. The lavalava — a wrapped length of cloth — is the single most useful thing in your bag.",
+      "rules": [
+        {
+          "title": "Shoulders to knees covered in villages",
+          "body": "Resort beaches and hotel pools are relaxed, but the moment you walk into a village, both men and women cover shoulders and knees. A lavalava tied over swimwear does the whole job in three seconds. Topless or very brief swimwear anywhere near a village is genuinely offensive rather than merely unusual.",
+          "severity": "essential",
+          "do": "Tie a lavalava over swimwear before leaving the beach or resort",
+          "dont": "Don't walk through a village in a bikini, board shorts or a vest"
+        },
+        {
+          "title": "Sunday means white and formal",
+          "body": "Church is the social event of the week and people dress accordingly — many Congregational congregations wear head-to-toe white, women in puletasi and hats, men in a shirt and an ie faitaga, the tailored wrap worn instead of trousers. If you're invited to a service, dress up properly and sit where you're put; a modest dress or long skirt for women, collared shirt and long wrap or trousers for men.",
+          "severity": "important",
+          "do": "Wear your smartest modest clothes if you're invited to a Sunday service",
+          "dont": "Don't turn up to church in shorts, sandals and a t-shirt"
+        },
+        {
+          "title": "Don't stare at, or grab a photo of, a pe'a",
+          "body": "The pe'a is the male tattoo running from waist to knee and the malu is its female counterpart on the thighs; both are given over days of extraordinary pain and carry serious family meaning. Admiring one is fine if you say so respectfully; photographing a stranger's tattoo, touching it, or treating it as a design idea for your own holiday ink is not.",
+          "severity": "important",
+          "do": "Ask permission and ask about the meaning if you want to know more",
+          "dont": "Don't photograph or touch someone's pe'a or malu without asking"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Business in Samoa is family business at one remove — the same respect for age, rank and consensus applies in an Apia boardroom as in a village fale. It is also faster than you think once someone has decided to help you.",
+      "rules": [
+        {
+          "title": "Meetings open with a prayer",
+          "body": "A silence at the start of a meeting, in a government office or a private company, is usually an opening prayer rather than an awkward pause. Sit still, bow your head slightly and wait; don't fill the gap with your pitch. The same is true of workshops, openings and any event with a formal programme.",
+          "severity": "important",
+          "do": "Sit quietly with your head slightly bowed for the opening prayer",
+          "dont": "Don't start talking or checking your phone during the opening prayer"
+        },
+        {
+          "title": "Decisions travel through the family",
+          "body": "The person in the room may not be the person who decides, especially where land, village permission or a family business is involved — it goes back to the matai and the aiga. Expect a first meeting to be about establishing who you are, and plan a second and third. Pushing for a same-day answer makes you look like you don't understand how anything works.",
+          "severity": "important",
+          "do": "Budget for several meetings and be introduced by someone local",
+          "dont": "Don't push for a yes in the first meeting or go over someone's head"
+        },
+        {
+          "title": "Work early, and the day ends early",
+          "body": "Offices generally open around eight and start emptying by mid-afternoon, with Friday winding down noticeably; nothing official happens after the evening prayer curfew, and nothing at all happens on Sunday. Heat and church commitments both shape the week, so book meetings in the morning and confirm the day before.",
+          "severity": "good-to-know",
+          "do": "Schedule meetings in the morning and confirm them the day before",
+          "dont": "Don't propose a late-afternoon Friday meeting or anything on Sunday"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Public life is village life, even in Apia. Two rhythms govern the day: the evening prayer curfew, and the fact that everybody is going the same way on the same bus.",
+      "rules": [
+        {
+          "title": "Freeze when the sa bell rings",
+          "body": "Around dusk — usually somewhere between six and seven — a bell, gong or conch shell sounds in each village for sa, the evening prayer. Everything stops for ten to twenty minutes: walking, driving through, playing, loud talking. If you're on foot, stand or sit still where you are until the second signal releases everyone; if you're driving, pull over. Villages take this seriously and can fine people who ignore it.",
+          "severity": "essential",
+          "do": "Stop, sit or stand quietly until the second bell ends sa",
+          "dont": "Don't keep walking, driving or talking through a village during sa"
+        },
+        {
+          "title": "Buses leave when full, and laps are seats",
+          "body": "Village buses are wooden-bodied, brightly painted, gloriously loud and have no timetable — they leave when the driver decides they're full enough. You pay the driver as you get off, seats are given up for elders and women, and when it's packed it is completely normal for passengers to sit on each other's laps. Bring small notes and a sense of humour.",
+          "severity": "good-to-know",
+          "do": "Pay the driver on your way off, and give your seat to an elder",
+          "dont": "Don't expect a timetable, air conditioning or a seat of your own"
+        },
+        {
+          "title": "Drive on the left, slowly, watch for pigs",
+          "body": "Samoa switched from driving on the right to the left in 2009, so plenty of vehicles still have the steering wheel on the 'wrong' side. Speed limits are genuinely low — around 40 km/h through villages — and they exist because children, dogs, pigs and volleyball games all use the road. Villages notice fast drivers and remember them.",
+          "severity": "important",
+          "do": "Keep left, crawl through villages, and expect animals on the road",
+          "dont": "Don't overtake through a village or treat the speed limits as advisory"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Samoa amended its constitution in 2017 to declare itself a Christian nation, and church membership shapes the week, the wallet and the social map. Alongside that sits a deep body of custom about the body, rank and land.",
+      "rules": [
+        {
+          "title": "Sunday belongs to church and family",
+          "body": "Aso Sā is the sacred day: morning service, then to'ona'i, the big family lunch from the umu, then rest. Most shops are shut, many villages ban swimming and noisy activity within their boundaries, and some bar vehicles from passing during services. Resorts operate normally — outside them, plan a slow day and ask the family you're staying with what's acceptable.",
+          "severity": "essential",
+          "do": "Ask your hosts what's acceptable on Sunday, and plan a quiet day",
+          "dont": "Don't swim, jog, play music or run errands through a village on Sunday"
+        },
+        {
+          "title": "The village fono makes law, and can fine you",
+          "body": "Each village is governed by its council of matai, and its bylaws — on dress, curfew, swimming, noise, where you may camp — apply to visitors on that land. The pulenu'u, the village mayor, is the person to ask. If you're pulled up for something, apologise properly rather than arguing about national law; a sincere apology resolves nearly everything here.",
+          "severity": "important",
+          "do": "Ask the pulenu'u or your host family before camping, filming or fishing",
+          "dont": "Don't argue that a village rule doesn't apply to tourists"
+        },
+        {
+          "title": "The law on same-sex acts, stated plainly",
+          "body": "Samoa's Crimes Act still criminalises sodomy and indecency between males, with penalties of several years' imprisonment; prosecutions of visitors are not a live phenomenon, but the law is on the books. Alongside that, fa'afafine — people assigned male at birth who live in a feminine role — are a long-recognised and generally respected part of Samoan society. Public affection of any kind is restrained here, so discretion is the ordinary local behaviour rather than a special precaution.",
+          "severity": "essential",
+          "do": "Keep public affection minimal, as Samoan couples of all kinds do",
+          "dont": "Don't assume the law matches the visible social acceptance of fa'afafine"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You need to walk past a family sitting cross-legged on mats inside their fale. What do you say?",
+      "options": [
+        "Talofa — hello",
+        "Fa'afetai — thank you",
+        "Tulou — excuse me",
+        "Manuia — good health"
+      ],
+      "answer": 2,
+      "explain": "'Tulou' apologises for your body passing above or in front of seated people. Samoans say it constantly, and stooping slightly as you pass makes it complete.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "An 'ava cup is handed to you at a village welcome. What comes first?",
+      "options": [
+        "Drink it in one and hand the cup straight back",
+        "Tip a few drops onto the mat, say 'Manuia', then drink",
+        "Pass it to the oldest person in the fale first",
+        "Sip a little and set the cup down beside you"
+      ],
+      "answer": 1,
+      "explain": "The small libation and the word 'manuia' are the whole point of the gesture. The cup is already brought to you in the correct order of rank, so passing it on undoes the protocol.",
+      "difficulty": 3,
+      "category": "dining"
+    },
+    {
+      "q": "You've been invited to stay overnight with a family in a village. What do you bring?",
+      "options": [
+        "Souvenirs from your home country for each of the children",
+        "Nothing — you're already paying for the room",
+        "A bottle of duty-free spirits for the head of the household",
+        "An envelope with tālā, or a box of tinned fish, rice and sugar"
+      ],
+      "answer": 3,
+      "explain": "A mea alofa is practical and goes to the household, not to individuals. Cash in an envelope or a box of staples is the normal, welcome form.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Seated in a fale, you want to thank the matai for hosting you. What do you do?",
+      "options": [
+        "Stay seated cross-legged and speak from where you are",
+        "Stand up so that everyone in the fale can hear you",
+        "Kneel beside him and say it quietly, just to him",
+        "Wait and say it outside once the gathering breaks up"
+      ],
+      "answer": 0,
+      "explain": "Standing to address a room inside a fale is a chief's privilege. Speaking from a seated position is the respectful form, however unnatural it feels.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You're walking from your beach fale to the village shop in swim shorts. What should you do?",
+      "options": [
+        "Go as you are — it's a beach village and everyone swims",
+        "Ask the shopkeeper to bring what you need down to the beach",
+        "Wrap a lavalava over your swimwear and cover your shoulders",
+        "Change into full church clothes — nothing less will do"
+      ],
+      "answer": 2,
+      "explain": "Swimwear stops at the sand. A lavalava tied over your shorts takes three seconds and is exactly what Samoans do themselves.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "It's around six in the evening and a gong sounds as you walk through a village. What now?",
+      "options": [
+        "Keep walking, but quietly and without stopping",
+        "Stop where you are and stay still until the second signal",
+        "Walk quickly to the edge of the village boundary",
+        "Go into the nearest house and join the family's prayers"
+      ],
+      "answer": 1,
+      "explain": "That's sa, the evening prayer curfew. Everything pauses for ten to twenty minutes, and a second signal releases the village. Uninvited entry into a house is not part of it.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "It's Sunday morning and the beach in front of your village guesthouse looks perfect. What's the move?",
+      "options": [
+        "Swim early, before the church service finishes",
+        "Swim, but stay quiet and keep out of sight",
+        "Swim only once other tourists are already in the water",
+        "Wait until the afternoon, and ask the family first"
+      ],
+      "answer": 3,
+      "explain": "Many villages prohibit swimming and noisy activity on Aso Sā, at least until after the service and the family lunch. Asking your hosts settles it in one sentence.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "Your first meeting at a Samoan government office opens with everyone falling silent. What's happening?",
+      "options": [
+        "An opening prayer — sit still, head slightly bowed, and wait",
+        "A translation delay, so you should start speaking to fill it",
+        "They are waiting for you to present first as the visitor",
+        "The meeting has been cancelled and nobody wants to say so"
+      ],
+      "answer": 0,
+      "explain": "Meetings, workshops and public events routinely open with a prayer. Talking through it is the single fastest way to start badly.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "At a Sunday to'ona'i, your hosts serve you generously but don't sit down to eat. What do you do?",
+      "options": [
+        "Insist they join you before you take a single bite",
+        "Eat only a token amount so there's plenty left for them",
+        "Eat properly and thank them — hosts eat after their guests",
+        "Serve them a plate yourself to even things up"
+      ],
+      "answer": 2,
+      "explain": "Feeding guests first is the honour, not an oversight. Eating well and praising the umu is the response your hosts are hoping for.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You flag down one of the wooden village buses in Apia and it's already packed. What happens?",
+      "options": [
+        "The driver waves you on to wait for the next bus",
+        "Someone shifts up, and you may end up sitting on a lap",
+        "You stand in the aisle and hold on to the rail",
+        "You pay double for one of the reserved front seats"
+      ],
+      "answer": 1,
+      "explain": "Lap-sitting is normal and cheerful on a full bus, and seats are surrendered to elders and women. You pay the driver on the way out, so keep small notes handy.",
+      "difficulty": 1,
+      "category": "publicLife"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Talofa lava",
+      "roman": "Talofa lava",
+      "english": "Hello (respectful)",
+      "context": "Your default greeting for anyone older or senior to you"
+    },
+    {
+      "native": "Fa'afetai tele lava",
+      "roman": "Faafetai tele lava",
+      "english": "Thank you very much",
+      "context": "After a meal, a gift, or being shown onto family land"
+    },
+    {
+      "native": "Fa'amolemole",
+      "roman": "Faamolemole",
+      "english": "Please",
+      "context": "Softens any request, especially to someone older than you"
+    },
+    {
+      "native": "Tulou",
+      "roman": "Tulou",
+      "english": "Excuse me (passing by)",
+      "context": "Every time you pass in front of, or step over, a seated person"
+    },
+    {
+      "native": "Fa'amalie atu",
+      "roman": "Faamalie atu",
+      "english": "I'm sorry / my apologies",
+      "context": "A sincere apology fixes almost any misstep in a village"
+    },
+    {
+      "native": "Tofa soifua",
+      "roman": "Tofa soifua",
+      "english": "Goodbye (with good health)",
+      "context": "Leaving a house, a village or a formal gathering"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Say 'tulou' every time you pass in front of someone seated",
+    "Pack a lavalava — it covers you for villages, churches and waterfalls",
+    "Stop moving when the sa bell or conch sounds at dusk",
+    "Carry small tālā notes for beach and waterfall custom fees",
+    "Sunday is church, family lunch and rest — plan nothing else",
+    "Sit cross-legged in a fale and never point your feet at anyone"
+  ],
+  "taboos": [
+    {
+      "title": "Touching someone's head",
+      "why": "The head is the most tapu part of the body in Samoa, and ruffling a child's hair or patting an adult's head is a real transgression rather than a bit of affection."
+    },
+    {
+      "title": "Stepping over a person, a mat or food",
+      "why": "Walking over someone lying down, over the eating mat, or over a dish of food is treated as putting yourself above them. Walk around, and say 'tulou' if you cannot."
+    },
+    {
+      "title": "Photographing inside a church service",
+      "why": "Congregations are dressed at their best and singing is extraordinary, which makes the temptation obvious — but cameras inside a service are intrusive. Ask a deacon first, or shoot outside afterwards."
+    },
+    {
+      "title": "Treating land and beaches as public",
+      "why": "Roughly nine tenths of Samoa is customary land held by families, so cutting across a plantation or setting up on an empty beach is walking into someone's living room. Ask, and pay the small custom fee."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Raised eyebrows with a quick upward flick of the head",
+      "meaning": "Yes, agreed, or go ahead — a full silent answer, not a flirtation",
+      "warning": false
+    },
+    {
+      "gesture": "Pointing the soles of your feet at someone",
+      "meaning": "Deeply disrespectful, especially towards an elder or matai — sit cross-legged and cover your legs with a mat instead",
+      "warning": true
+    },
+    {
+      "gesture": "Beckoning with your palm up and a curled finger",
+      "meaning": "Reads as summoning an animal — beckon with the palm facing down and the fingers scooping towards you",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Samoa deleted 30 December 2011 from its calendar entirely, jumping west across the international date line so it would stop being almost a full day behind its main trading partners in New Zealand and Australia.",
+    "In 2009 Samoa became one of the very few countries ever to switch which side of the road it drives on, moving from the right to the left so families could import cheaper used cars from New Zealand.",
+    "Robert Louis Stevenson spent his last years above Apia at Vailima and is buried on Mount Vaea; Samoans knew him as Tusitala, the teller of tales.",
+    "Kirikiti, the Samoan version of cricket, is played with a three-sided bat by teams of dozens, with singing, dancing and a brass band between deliveries."
+  ],
+  "tipping": {
+    "summary": "Not a tipping culture — a proper 'fa'afetai tele lava' counts for more than coins",
+    "restaurant": "Not expected; round up at tourist places in Apia",
+    "taxi": "Agree the fare before setting off; no tip on top",
+    "hotel": "Use the shared resort staff box, not individual tips",
+    "cafeBar": "Nothing expected — leave the small change if you like"
+  },
+  "bestPhrase": "Tulou (Excuse me — say it every single time you pass in front of someone seated)"
+}

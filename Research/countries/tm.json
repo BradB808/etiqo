@@ -1,0 +1,464 @@
+{
+  "id": "tm",
+  "tagline": "White marble streets, green tea, and a guide beside you",
+  "overview": "Turkmenistan is one of the most closed countries on earth: tourist visas require a letter of invitation from a licensed local agency and a state-approved guide who stays with you for the whole itinerary, and Ashgabat is a capital of imported white marble, gold statues and immaculate empty boulevards. Under that surface sits a genuinely warm desert culture built on carpets, horses, bread and endless green tea, where the guest is fed far past capacity and refusing is not really an option. The line to learn quickly is that private hospitality is boundless and public life is watched, and the person who pays for your mistake is usually the Turkmen standing next to you.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 3,
+    "directness": 2,
+    "personalSpace": 3,
+    "hierarchy": 5,
+    "expressiveness": 2
+  },
+  "greeting": {
+    "native": "Salam",
+    "roman": "Salam",
+    "english": "Hello",
+    "note": "Men shake with the right hand, often two-handed, with the left palm laid on the heart; the fuller Salawmaleýkim gets Waleýkim salam back."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Turkmen greetings are unhurried and layered with age. Getting the honorific right does more for you than fluent Russian, and reaching for the wrong hand does more damage than a mangled sentence.",
+      "rules": [
+        {
+          "title": "Salam, then the hand on the heart",
+          "body": "Salam covers everyone; the fuller Salawmaleýkim is answered with Waleýkim salam and is used man to man. The handshake is soft rather than crushing, often with both hands, and is finished by placing your right palm briefly on your chest. Russian works everywhere in Ashgabat, so Zdravstvuyte is a perfectly good fallback in the city.",
+          "severity": "important",
+          "do": "Shake gently and touch your right hand to your heart as you let go",
+          "dont": "Deliver a hard, brisk Western handshake and move straight to business"
+        },
+        {
+          "title": "Aga and eje do the work of surnames",
+          "body": "An older man is addressed by first name plus aga, so Myrat aga, and an older woman by first name plus eje or daýza. In Russian-speaking offices you may get first name plus patronymic instead. Using a bare first name with anyone noticeably older sounds startlingly rude, and it is the mistake foreigners make most often here.",
+          "severity": "important",
+          "do": "Add aga for an older man and eje or daýza for an older woman",
+          "dont": "Call a man twenty years your senior by his first name alone"
+        },
+        {
+          "title": "Men do not offer a woman their hand",
+          "body": "In mixed company a man greets a Turkmen woman with a nod and a hand on the heart, not an outstretched hand, unless she offers hers first, and this holds much more firmly outside Ashgabat. Greet the eldest person in any room before anyone else, stand when an elder comes in, and let them go through doorways ahead of you. Age outranks job title in almost every social setting.",
+          "severity": "important",
+          "do": "Greet the oldest person present first and stand when an elder enters",
+          "dont": "Stick your hand out to a Turkmen woman before she has offered hers"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Meals are often eaten seated on the floor around a cloth spread with dishes, and the guest is placed, served and refilled rather than left to help themselves. Bread and tea carry more meaning here than the main course.",
+      "rules": [
+        {
+          "title": "Bread is close to sacred",
+          "body": "Çörek, the round flatbread baked in a clay tamdyr oven, is treated with real reverence: it is broken with the hands rather than cut, never laid upside down, never put on the ground and never thrown away. If a piece falls, pick it up, touch it to your forehead and set it somewhere clean. Oaths are sworn on bread here, which tells you how seriously it is taken.",
+          "severity": "important",
+          "do": "Tear bread by hand and keep it on the cloth, right way up",
+          "dont": "Bin a leftover crust or leave a loaf lying face down on the table"
+        },
+        {
+          "title": "Take the seat you are given",
+          "body": "The place of honour is the one facing the door and farthest from it, and the guest is put there deliberately; sit where you are shown rather than picking a spot. If the meal is on the floor, shoes come off, you sit cross-legged or kneeling, and your soles never point at the food or at another person. Wait for the eldest person to begin before you start.",
+          "severity": "important",
+          "do": "Let your host place you, and tuck your feet away from the food cloth",
+          "dont": "Stretch your legs out so your soles face the dishes or an elder"
+        },
+        {
+          "title": "Green tea, poured a third full",
+          "body": "Gök çäý, green tea, arrives before, during and after everything, served in small handleless bowls filled only about a third of the way. That is not stinginess: it keeps the tea hot and gives your host the pleasure of refilling you repeatedly. Leave the bowl empty for another, and turn it over or cover it with your palm when you genuinely cannot manage more.",
+          "severity": "good-to-know",
+          "do": "Hand your bowl back with two hands and accept at least three refills",
+          "dont": "Read the small pour as meanness and ask for a full cup"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Turkmen hospitality is close to obligatory: a guest is fed whatever the hour and whatever the household has. Your job is to accept enthusiastically and to arrive with something that is genuinely hard to buy here.",
+      "rules": [
+        {
+          "title": "Shoes off, and do not refuse the food",
+          "body": "Shoes come off at the door of every home and slippers appear. Whatever time you arrive, food will follow, and declining it entirely reads as a rejection of the household rather than as politeness. Eat something, praise it specifically, and expect a second and third round to be pressed on you long after you are full.",
+          "severity": "essential",
+          "do": "Leave your shoes at the door and eat at least a little of everything",
+          "dont": "Say you have already eaten and expect that to end the matter"
+        },
+        {
+          "title": "Bring what the shops do not stock",
+          "body": "Imported chocolate, good coffee, perfume, cosmetics and duty-free spirits carry real weight in a country with tight import controls and a heavily restricted currency. Sweets, stationery and school supplies for the children are always welcome. Hand gifts over with your right hand or both hands, and do not offer cash to a host, which turns hospitality into a transaction.",
+          "severity": "important",
+          "do": "Pack duty-free chocolate, coffee or perfume as house gifts before you fly",
+          "dont": "Press money on a host to cover the cost of the meal"
+        },
+        {
+          "title": "Admire the carpet, it is the family record",
+          "body": "Turkmen carpets are wealth, art and lineage in one object, and the gül, the repeating medallion, identifies the tribe that wove it. The five ornaments down the national flag are exactly these, one each for the Teke, Yomut, Saryk, Chowdur and Ersary. Asking a family which gül theirs carries is the single best conversational move you can make in a Turkmen living room.",
+          "severity": "good-to-know",
+          "do": "Ask whose gül is woven into the family carpet and let them tell the story",
+          "dont": "Walk across a carpet in outdoor shoes or drag furniture over it"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Conversation is measured, hierarchical and careful, and the boundaries of what can be said out loud are much narrower than in almost any country you have visited. Assume that what you say to a Turkmen person costs them, not you.",
+      "rules": [
+        {
+          "title": "Politics is off the table entirely",
+          "body": "Turkmenistan tolerates no public criticism of the president, the National Leader or state policy, there is no independent domestic media, and a Turkmen citizen overheard discussing any of it with a foreigner faces consequences a visitor will not. Do not fish for opinions, even gently, and do not assume a hotel room, a car or a restaurant table is private. Praise or silence are the only two safe registers.",
+          "severity": "essential",
+          "do": "Change the subject warmly if a local starts steering towards politics",
+          "dont": "Ask a driver or a guide what they really think about the government"
+        },
+        {
+          "title": "Plan to be offline",
+          "body": "Most Western social media and messaging apps are blocked, VPNs are actively detected and blocked, and selling or supplying them has led to prosecutions. International roaming is patchy and calls home are unreliable. Warn people at home that you will be quiet, download offline maps, tickets and documents before you land, and do not make a performance of trying to get around the firewall.",
+          "severity": "important",
+          "do": "Download offline maps and documents and tell people you will be silent",
+          "dont": "Advertise your VPN or offer to set one up for a Turkmen acquaintance"
+        },
+        {
+          "title": "Compliments about the country land well",
+          "body": "Praising the melons, the carpets, the Akhal-Teke horses, the cleanliness of Ashgabat and the food is not empty flattery here; national pride is genuine and specific, and warmth is returned instantly. Disagreement, on the other hand, is done privately and never in front of an elder or a superior. If you need to push back on something, do it one to one and gently.",
+          "severity": "good-to-know",
+          "do": "Compliment the melons, the horses and the carpets, and mean it",
+          "dont": "Contradict an elder or an official in front of other people"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Turkmenistan is conservative in dress and unusually literal about enforcing it. What counts as acceptable can change without notice, and the police in Ashgabat are the ones who decide.",
+      "rules": [
+        {
+          "title": "Modest and tidy, not casual",
+          "body": "Shoulders and knees covered for everyone, no shorts for men in cities, and nothing tight or sheer. Turkmen women wear the long köynek dress with an embroidered collar, and students and state employees wear green national dress as a uniform. Scruffy hiking clothes and beachwear will get you stopped and questioned long before they get you into a government building.",
+          "severity": "important",
+          "do": "Wear long trousers or a long skirt and keep your shoulders covered",
+          "dont": "Walk around Ashgabat in shorts, a vest or gym clothes"
+        },
+        {
+          "title": "Appearance rules are policed in Ashgabat",
+          "body": "The capital runs periodic and unannounced crackdowns, with reported enforcement against women in tight clothing, dyed hair, false nails and eyelashes, and against men with long hair or untidy beards. Cars must be kept clean, and white and light-coloured cars are strongly favoured over dark ones. The rules shift, so follow your guide's instruction on the day without arguing about it.",
+          "severity": "important",
+          "do": "Ask your guide what is currently being enforced and simply comply",
+          "dont": "Argue with a police officer in Ashgabat about how you look"
+        },
+        {
+          "title": "Shrines and mosques: scarf, shoes, silence",
+          "body": "Women cover their heads at mosques and at mazar shrines, everyone leaves their shoes at the door, and shorts are not acceptable at either. At desert shrines such as Parau Bibi you will see pilgrims tying strips of cloth, circling the tomb and rolling under sacred trees; this is living devotion, not folklore. Watch what the group does, copy it, and put the camera away unless you have asked.",
+          "severity": "important",
+          "do": "Cover your head as a woman and follow exactly what the pilgrims do",
+          "dont": "Photograph people praying at a shrine without asking first"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Almost anything of scale in Turkmenistan runs through the state, and the decision is rarely made by the person sitting opposite you. Patience and formality get further than energy.",
+      "rules": [
+        {
+          "title": "Suits, titles and the man at the top",
+          "body": "Meetings are formal: suit and tie, punctual arrival, full titles, and business cards presented with the right hand and read properly. The senior person speaks and juniors will not contradict them in the room, so a silence is not agreement and a nod is not a decision. Expect several rounds of meetings and formal letters before anything moves.",
+          "severity": "important",
+          "do": "Dress formally, arrive on time and direct your case to the most senior person",
+          "dont": "Treat verbal enthusiasm in a meeting as a commitment you can act on"
+        },
+        {
+          "title": "Bring cash dollars; cards will not save you",
+          "body": "Foreign cards work in a handful of international hotels and essentially nowhere else, ATMs are unreliable, and the official manat exchange rate is far stronger than the rate the street uses, which distorts every price you are quoted. Bring clean, undamaged US dollars in cash and budget for them. Check the current sanctions and banking picture before signing anything.",
+          "severity": "essential",
+          "do": "Carry clean US dollar notes and assume your card will not work",
+          "dont": "Arrive expecting to draw cash from an ATM or tap a card in a shop"
+        },
+        {
+          "title": "The dinner is part of the deal",
+          "body": "Business dinners are long, structured and full of toasts, and a foreign guest is often invited to make one; keep it short, thank the host, praise Turkmenistan and raise the glass to friendship and cooperation. Alcohol is served, but drinking heavily and talking loosely is a bad combination in a country where conversations travel. Follow the seniority order round the table.",
+          "severity": "good-to-know",
+          "do": "Prepare a short toast thanking your hosts and praising the country",
+          "dont": "Get drunk at a business dinner and start giving your political views"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "The practical shape of a trip here is set by the visa system and by rules in Ashgabat that are enforced literally. Almost none of them are signposted, which is what the guide is for.",
+      "rules": [
+        {
+          "title": "The guide is not optional",
+          "body": "A tourist visa requires a letter of invitation arranged by a licensed Turkmen agency, and the licensed guide accompanies your entire itinerary; the three to five day transit visa is the only genuinely unguided route in and is granted sparingly. Do not try to slip away for an unaccompanied day: it is the guide's licence, and potentially their liberty, that is on the line rather than your holiday.",
+          "severity": "essential",
+          "do": "Book through a licensed agency months ahead and stay with your guide",
+          "dont": "Plan a day of solo wandering on a guided tourist visa"
+        },
+        {
+          "title": "Cameras down near anything official",
+          "body": "Photographing the presidential palace, ministries, government buildings, soldiers, police, airports, border zones and checkpoints is prohibited, and plain-clothes officers as well as uniformed ones will approach you fast. Ask your guide before every shot in central Ashgabat, since the list is longer than you would guess. Ask individuals before photographing them, especially women in rural areas.",
+          "severity": "essential",
+          "do": "Check with your guide before photographing anything in central Ashgabat",
+          "dont": "Photograph a ministry, a checkpoint or a soldier, even from a moving car"
+        },
+        {
+          "title": "Ashgabat has invisible rules",
+          "body": "Jaywalking is whistled at and fined, walking on the grass and the ornamental lawns is prohibited, and the city goes quiet and near-empty after about eleven at night. Smoking is banned in effectively all public places and Turkmenistan runs one of the strictest tobacco regimes in the world. Alcohol is legal and served in hotels, but retail sales are limited by hours and periodically suspended around religious holidays and state occasions.",
+          "severity": "important",
+          "do": "Use marked crossings, keep off the lawns, and buy any alcohol in advance",
+          "dont": "Light a cigarette outside a public building or cut across a park lawn"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Around nine in ten Turkmen are Sunni Muslims of the Hanafi school, with a deep pre-Islamic layer of shrine pilgrimage and ancestor veneration underneath. Above all of it sits a state cult of leadership that visitors should treat as a legal matter rather than a cultural quirk.",
+      "rules": [
+        {
+          "title": "The leader cult is not a joke here",
+          "body": "The gold statues, the giant portraits in every office, the marble monuments and Niyazov's Ruhnama are all part of a state ideology that is enforced rather than merely displayed. Sarcastic photographs, memes, jokes and repeated internet gossip are noticed, and the person who carries the consequence is usually your Turkmen guide or host. Photograph monuments straight, or not at all.",
+          "severity": "essential",
+          "do": "Photograph monuments respectfully and keep your commentary to yourself",
+          "dont": "Pose mockingly with a presidential statue or post a joke about it"
+        },
+        {
+          "title": "Islam here is quiet and shrine-centred",
+          "body": "Practice is relatively relaxed by regional standards: Ramadan is observed but not enforced on visitors, restaurants stay open and alcohol keeps being served. Oraza Baýramy and Gurban Baýramy are the big public holidays. The most visible devotion is pilgrimage to mazar shrines and to sites like ancient Merv, where people tie cloth, circle tombs and leave offerings; treat those places as active and sacred.",
+          "severity": "good-to-know",
+          "do": "Behave at a mazar the way you would in a church, and follow the pilgrims",
+          "dont": "Assume a shrine is an archaeological ruin you can climb on"
+        },
+        {
+          "title": "Sex between men is a criminal offence",
+          "body": "Turkmenistan is one of the few countries that still criminalises consensual sexual activity between men, with a penalty of up to two years' imprisonment under the criminal code, and there are no legal protections of any kind. Dating apps are blocked and have been used for entrapment. LGBTQ+ visitors travel here safely by being entirely private, on and offline.",
+          "severity": "essential",
+          "do": "Keep your private life private and avoid dating apps entirely",
+          "dont": "Assume discretion is optional because you are a foreign national"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You are introduced to a Turkmen man in his sixties named Myrat. What do you call him?",
+      "options": [
+        "Myrat, since first names are normal in Central Asia",
+        "Myrat aga",
+        "Mr Myrat, translating the English title",
+        "By his surname only, as in a Russian office"
+      ],
+      "answer": 1,
+      "explain": "Aga is the respect term for an older man and goes after the first name; eje or daýza does the same job for an older woman. A bare first name sounds startlingly blunt.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "Someone has left a round loaf of çörek sitting upside down on the table. What does that mean?",
+      "options": [
+        "Nothing, it is just how it landed",
+        "The loaf is stale and set aside for the animals",
+        "It is genuinely wrong; turn it the right way up",
+        "The meal has finished and the cloth is about to be cleared"
+      ],
+      "answer": 2,
+      "explain": "Bread is treated as close to sacred: never upside down, never on the ground, never binned. A dropped piece is picked up, touched to the forehead and put somewhere clean.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "Your host keeps filling your tea bowl only a third of the way. Why?",
+      "options": [
+        "It keeps the tea hot and lets him keep refilling you, which is the respectful way",
+        "Tea is expensive and carefully rationed",
+        "It is a gentle hint that your visit should wind up",
+        "The bowl is meant to be passed round the table, not kept"
+      ],
+      "answer": 0,
+      "explain": "Small pours mean frequent service, and frequent service means attentive hospitality. Cover the bowl with your palm or turn it over when you have genuinely had enough.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You have been invited to a family home in Mary. What do you take?",
+      "options": [
+        "Flowers, in an even number",
+        "A bottle of local vodka and nothing else",
+        "Cash in an envelope, which is the most useful thing",
+        "Imported chocolate or good coffee, plus sweets for the children"
+      ],
+      "answer": 3,
+      "explain": "Import controls and currency restrictions make foreign chocolate, coffee, perfume and cosmetics genuinely prized. Offering money to a host turns hospitality into a transaction.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Your driver in Ashgabat asks, apparently casually, what you think of the president. What do you say?",
+      "options": [
+        "Give your honest opinion; he asked, after all",
+        "Stay neutral or complimentary and move the conversation on",
+        "Repeat a joke you read online to show you are relaxed about it",
+        "Turn it around and press him for his own view first"
+      ],
+      "answer": 1,
+      "explain": "There is no safe way to have this conversation, and the risk falls on the Turkmen citizen rather than on you. Praise or a change of subject are the only two sensible options.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "Your guide takes you to a desert mazar shrine where pilgrims are tying strips of cloth to a tree. What do you do?",
+      "options": [
+        "Photograph the pilgrims; the colours are the whole point of coming",
+        "Keep your hat and sunglasses on, since it is a shrine rather than a mosque",
+        "Cover your head if you are a woman, take your shoes off where others do, and follow the group",
+        "Wait in the car; foreigners are not permitted at shrines"
+      ],
+      "answer": 2,
+      "explain": "Mazar pilgrimage is living devotion, not folklore. Copy what the group does, cover up, and ask before pointing a camera at anyone praying.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your Ashgabat hotel bill comes to 700 manat and you reach for a Visa card. What happens?",
+      "options": [
+        "It probably fails; foreign cards work almost nowhere, so bring US dollars in cash",
+        "It goes through fine; the country is fully card-enabled",
+        "You are charged in dollars at the unofficial street rate",
+        "Reception takes an international bank transfer instead"
+      ],
+      "answer": 0,
+      "explain": "Card acceptance is limited to a few international hotels, ATMs are unreliable, and the official manat rate is far stronger than the street rate. Clean US dollar cash solves most of it.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "Your tourist visa was issued on a letter of invitation. Can you spend a day exploring Ashgabat on your own?",
+      "options": [
+        "Yes, the guide is only required for the desert and border legs",
+        "No, a licensed guide must accompany your entire itinerary",
+        "Yes, provided you leave your passport at the hotel reception",
+        "Only during daylight hours, between 09:00 and 17:00"
+      ],
+      "answer": 1,
+      "explain": "The guided requirement is the price of the tourist visa, and slipping away puts the guide's licence and liberty at risk rather than just your itinerary.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You step outside a shopping centre in Ashgabat and reach for a cigarette. What is the position?",
+      "options": [
+        "Fine anywhere outdoors, as long as you are away from the entrance",
+        "Fine, but only if you are over 21 and carrying ID",
+        "Fine, though only Turkmen-made brands are legally sold",
+        "Smoking is banned in effectively all public places under some of the world's strictest tobacco laws"
+      ],
+      "answer": 3,
+      "explain": "Turkmenistan runs one of the toughest tobacco regimes anywhere, with public smoking banned and sales heavily restricted. Assume you cannot light up in public at all.",
+      "difficulty": 3,
+      "category": "publicLife"
+    },
+    {
+      "q": "You want to post a wry photo of yourself next to a golden presidential statue. What is the actual risk?",
+      "options": [
+        "None at all; it is a public monument in a public square",
+        "A small on-the-spot fine if a police officer happens to see it",
+        "Real trouble, and it lands hardest on the Turkmen guide responsible for you",
+        "Nothing, because the post will simply fail to upload"
+      ],
+      "answer": 2,
+      "explain": "The leader cult is state ideology, not decoration, and your guide carries formal responsibility for your conduct. Photograph monuments straight, and keep the commentary for home.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Salam",
+      "roman": "Sa-lam",
+      "english": "Hello",
+      "context": "Works for everyone; Salawmaleýkim is the fuller male version"
+    },
+    {
+      "native": "Sag boluň",
+      "roman": "Sag bo-lung",
+      "english": "Thank you",
+      "context": "Literally be healthy; sag bol is the informal version"
+    },
+    {
+      "native": "Haýyş",
+      "roman": "Ha-yish",
+      "english": "Please",
+      "context": "Softens any request, at a counter or across a table"
+    },
+    {
+      "native": "Bagyşlaň",
+      "roman": "Ba-gish-lang",
+      "english": "Sorry / excuse me",
+      "context": "For apologies and for getting past someone politely"
+    },
+    {
+      "native": "Hoş galyň",
+      "roman": "Hosh ga-ling",
+      "english": "Goodbye",
+      "context": "Said by the one leaving; sag boluň also works as a farewell"
+    },
+    {
+      "native": "Näçe?",
+      "roman": "Nya-che",
+      "english": "How much?",
+      "context": "For bazaars and taxis; always agree the price first"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Your tourist visa comes with a state guide, so stay with them",
+    "Shoes off in every home; sit where your host puts you",
+    "Never lay a loaf upside down or leave bread on the ground",
+    "No photos of palaces, ministries, soldiers, airports or borders",
+    "Bring clean US dollars in cash; foreign cards mostly do not work",
+    "Expect blocked apps and no working VPN, so download things first"
+  ],
+  "taboos": [
+    {
+      "title": "Mocking the president or the monuments",
+      "why": "The leader cult is enforced state ideology. A sarcastic photo or a repeated joke can mean detention for you and far worse for the Turkmen guide who is formally responsible for you."
+    },
+    {
+      "title": "Photographing anything official",
+      "why": "Palaces, ministries, checkpoints, airports, border zones and anyone in uniform are all prohibited, and plain-clothes officers watch the main squares in Ashgabat."
+    },
+    {
+      "title": "Disrespecting bread",
+      "why": "Çörek is sworn on, shared and never wasted. Binning a crust, laying a loaf face down or dropping it on the floor genuinely upsets people at the table."
+    },
+    {
+      "title": "Any open same-sex relationship",
+      "why": "Sex between men is a criminal offence carrying up to two years in prison, dating apps are blocked and have been used for entrapment, and there are no legal protections."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Right palm on the heart",
+      "meaning": "Respect, thanks and greeting in one. It is also how a man greets a Turkmen woman without offering his hand.",
+      "warning": false
+    },
+    {
+      "gesture": "Soles of the feet showing",
+      "meaning": "Sitting at a floor cloth with your legs stretched out points the lowest part of you at the food and at your elders. Kneel or sit cross-legged instead.",
+      "warning": true
+    },
+    {
+      "gesture": "Touching dropped bread to your forehead",
+      "meaning": "The correct response to bread hitting the floor: pick it up, touch it to your forehead, and put it somewhere clean rather than in the bin.",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Ashgabat holds the Guinness world record for the highest concentration of white marble buildings, clad in millions of square metres of imported Italian stone.",
+    "The five ornaments running down the national flag are carpet güls, one for each of the main Turkmen tribes, which makes it one of the most intricate flags in the world.",
+    "Melon Day is a national public holiday: the second Sunday of August is set aside for the Turkmen melon, and the vaharman variety is the star of it.",
+    "The Darvaza gas crater in the Karakum desert has been burning since the 1970s, and successive presidents have ordered it extinguished without ever managing it."
+  ],
+  "tipping": {
+    "summary": "Not a tipping culture, but guides and drivers are tipped at the end in US dollars",
+    "restaurant": "Round up, or 10 percent in Ashgabat's smarter places",
+    "taxi": "Agree the fare first, then round up to the manat",
+    "hotel": "A dollar or two a bag; nothing expected for housekeeping",
+    "cafeBar": "Leave the change; nothing expected at a çaýhana"
+  },
+  "bestPhrase": "Sag boluň (sag bo-lung) is thank you, and it literally means may you be healthy"
+}

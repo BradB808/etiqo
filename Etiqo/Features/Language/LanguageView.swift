@@ -276,6 +276,17 @@ struct LanguageView: View {
                     }
                 }
             }
+        } else if let lang = language, lang.isUnwritten {
+            // A signed language has no word list to be "on the way". Saying it is coming soon
+            // would be a promise we can never keep, and it misrepresents the language.
+            EmptyStateView(
+                symbol: "hands.sparkles",
+                title: "\(lang.name) is a signed language",
+                message: lang.note.isEmpty
+                    ? "It has no written form, so there is no alphabet or word list to show. It is learned in person, from its community."
+                    : lang.note
+            )
+            .cuGutter()
         } else {
             EmptyStateView(
                 symbol: "text.book.closed",

@@ -1,0 +1,464 @@
+{
+  "id": "vu",
+  "tagline": "Kastom first: ask the chief, then drink the kava",
+  "overview": "Vanuatu is 83 islands, more than 110 living languages and one shared creole, Bislama, that lets everyone talk to everyone. Almost all land is customary land owned by families and clans rather than the state, so the country runs on permission: you ask before you walk, photograph, swim or build. Underneath the easy Pacific warmth sits a serious framework of kastom and church, and visitors who greet people properly and pay the small fees without arguing get a welcome that is hard to match anywhere.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 2,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "Halo, olsem wanem?",
+    "roman": "Halo, olsem wanem?",
+    "english": "Hello, how are you?",
+    "note": "A soft handshake that is often held while you carry on talking, plus a quick raise of the eyebrows to say yes."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Bislama is the great leveller: a national creole everyone speaks whatever island or school they came from. Greetings are unhurried, physically warm, and usually turn straight to where you belong.",
+      "rules": [
+        {
+          "title": "Halo, olsem wanem?",
+          "body": "Bislama binds more than a hundred island languages together, and 'Olsem wanem?' (how is it going?) is the universal opener, answered with 'Mi gud' or 'Oraet nomo'. Handshakes are soft and slow and are often kept hold of while the conversation continues, so pulling your hand back quickly reads as cold. In villages you greet every person you pass, children included.",
+          "severity": "important",
+          "do": "Say 'Halo, olsem wanem?' and let the handshake linger while you talk",
+          "dont": "Stride through a village without greeting the people you pass"
+        },
+        {
+          "title": "Find the chief before you explore",
+          "body": "Almost all land in Vanuatu is customary land owned by a family or clan, so walking onto a village, a beach path or a waterfall trail is walking into someone's home. Ask for the jif, the chief, or the nearest adult, introduce yourself and say where you are heading. Nine times out of ten you will be welcomed and possibly fed; the offence is entirely in not asking.",
+          "severity": "essential",
+          "do": "Ask for the jif, introduce yourself and say where you are heading",
+          "dont": "Wander into a village or up a bush track because nobody stopped you"
+        },
+        {
+          "title": "Ask which island they belong to",
+          "body": "Ni-Vanuatu identity is island first and national second: Tanna, Ambrym, Malekula, Pentecost and Ambae each have their own languages, custom and reputations. 'Yu blong wanem aelan?' is the standard second question and will get you a far longer conversation than anything about your holiday. Port Vila is full of people who live there but belong somewhere else entirely.",
+          "severity": "good-to-know",
+          "do": "Ask 'Yu blong wanem aelan?' and listen to the whole answer",
+          "dont": "Assume everyone living in Port Vila is from Efate"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Food is shared, root crops do the heavy lifting, and nearly every meal opens with a prayer. The real dining ritual, though, happens after dark in the nakamal.",
+      "rules": [
+        {
+          "title": "Laplap is eaten with your hands",
+          "body": "The national dish is laplap: grated yam, taro or banana mixed with coconut cream, wrapped in banana leaves and baked in a stone oven for hours. It arrives as a warm slab on a leaf and you tear a piece off with your right hand. Ask for the version with fish or chicken if you want the full treatment, and expect island cabbage alongside.",
+          "severity": "important",
+          "do": "Tear laplap with your right hand and eat it straight off the leaf",
+          "dont": "Ask for cutlery when the food has been served on a banana leaf"
+        },
+        {
+          "title": "Wait for the prayer",
+          "body": "Around eight in ten Ni-Vanuatu are practising Christians and grace before eating is standard in homes, guesthouses and even at a beach picnic. Sit, put your hands in your lap and wait until it finishes, whatever you believe yourself. Seventh-day Adventist families, common on several islands, will also avoid pork and shellfish, so do not press either on them.",
+          "severity": "important",
+          "do": "Sit still and stay quiet until grace is finished, then start eating",
+          "dont": "Start on your food the moment the plate lands on the table"
+        },
+        {
+          "title": "Kava is a ritual, not a round",
+          "body": "Vanuatu kava is the strongest in the Pacific and a nakamal is closer to a chapel than a pub. Drinking starts at dusk, you take the coconut shell with a single soft clap, drink the whole thing in one go without pausing, then step outside and spit. After that you sit down, keep your voice low and let it work; loud talk, bright phone screens and cameras all break the room.",
+          "severity": "important",
+          "do": "Down the whole shell in one go, spit outside, then sit quietly",
+          "dont": "Sip kava, take photos in the nakamal, or drive afterwards"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Hospitality here is generous and quietly obligating: people give what they have and expect a relationship to follow. The right gift is useful, never decorative.",
+      "rules": [
+        {
+          "title": "Bring rice, not souvenirs",
+          "body": "If you are staying in a village or visiting a family, arrive with a bag of rice, tinned fish, sugar, tea, soap or exercise books for the children. These are genuinely valuable on outer islands where the supply boat may come once a month, and they will be shared with the whole household. A duty-free trinket will be politely admired and then quietly put away.",
+          "severity": "important",
+          "do": "Buy rice, tinned tuna and school exercise books before you get on the boat",
+          "dont": "Hand over an imported souvenir when the family needs staples"
+        },
+        {
+          "title": "Custom fees are rent, not a scam",
+          "body": "The waterfall, the blue hole, the beach and the volcano rim all belong to a family, and the fee, anything from a few hundred vatu to several thousand at Mount Yasur, is the landowner's share rather than a tourist tax invented on the spot. Pay it in cash without haggling and take a receipt if one is offered. Walking past a custom gate is the fastest way to be sent home.",
+          "severity": "important",
+          "do": "Carry small vatu notes and pay the custom fee without arguing",
+          "dont": "Duck round a custom gate because the site looks like public land"
+        },
+        {
+          "title": "Eat what you are given",
+          "body": "A host family will often serve you first and best, then eat separately or afterwards, and they will never tell you they went short. Take a modest portion, finish it, and say out loud how good it is. If you genuinely cannot eat something, say you are full rather than describing what you do not like about it.",
+          "severity": "good-to-know",
+          "do": "Finish what you are served and tell the cook 'hemi gud tumas'",
+          "dont": "Leave food on the plate or explain what you dislike about it"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Ni-Vanuatu conversation is gentle, indirect and very slow to disagree. Volume and impatience are the two habits that mark a visitor out badly.",
+      "rules": [
+        {
+          "title": "Nobody will say no to your face",
+          "body": "A flat refusal is close to rude here, so 'maybe', 'tumoro' and a long pause frequently mean no. If a boat, a guide or a repair keeps not happening, the answer was never really yes. Ask open questions, ask again on a different day, and treat enthusiastic agreement about timing as optimism rather than a commitment.",
+          "severity": "important",
+          "do": "Ask 'wanem taem?' and get a specific day rather than a yes or no",
+          "dont": "Treat a polite 'maybe tumoro' as a confirmed booking"
+        },
+        {
+          "title": "Anger is genuinely shocking",
+          "body": "Public shouting is rare enough in Vanuatu that it stops conversations dead, and the person losing their temper loses the room completely. Shame carries real weight, and humiliating someone in front of their family or village is a serious matter that can require a custom apology with gifts to settle. Lower your voice, smile, and raise it again tomorrow.",
+          "severity": "important",
+          "do": "Drop your voice and bring the problem up again calmly the next day",
+          "dont": "Shout at staff or a driver, however long you have been waiting"
+        },
+        {
+          "title": "Bislama is a language, not baby talk",
+          "body": "Bislama has its own grammar and around 95 percent English-derived vocabulary, which makes it sound comic to English speakers. It is not. 'Bigfala' is not baby talk and 'Yu save toktok Bislama?' is a real question. Learning ten words will change how you are treated; performing the accent for laughs will do the opposite.",
+          "severity": "good-to-know",
+          "do": "Learn ten Bislama words and use them without putting on an accent",
+          "dont": "Mimic the accent for laughs or treat Bislama as simplified English"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Vanuatu is hot, Christian and modest, and the rules tighten sharply the moment you leave a resort. Legs matter far more than shoulders here.",
+      "rules": [
+        {
+          "title": "Swimwear is for the resort beach only",
+          "body": "Bikinis, board shorts and bare chests are fine at your hotel pool and on the sand in front of it, and out of place absolutely everywhere else. Walking through Port Vila market or a village in swimwear reads as genuinely disrespectful rather than eccentric. Throw on a shirt and a lava-lava for the walk back.",
+          "severity": "important",
+          "do": "Pull on a T-shirt and a lava-lava before you leave the sand",
+          "dont": "Walk into Port Vila market or a village shirtless or in a bikini"
+        },
+        {
+          "title": "Cover your thighs in villages",
+          "body": "Village modesty is about legs rather than shoulders: knee-length or longer for women, and shorts to the knee for men. A lava-lava, the wrap-around cloth sold in every market, solves it for a few hundred vatu. You will also see the island dress, a long floral Mother Hubbard introduced by missionaries and now worn with real pride, especially on Sundays.",
+          "severity": "important",
+          "do": "Buy a lava-lava at the market and wrap it over shorts inland",
+          "dont": "Wear short shorts or a mini skirt into a village or a church"
+        },
+        {
+          "title": "Sunday belongs to church",
+          "body": "Most villages go quiet on their rest day: shops shut, boats do not run, and swimming, loud music and work near the village are discouraged. Seventh-day Adventist communities, which are large on several islands, keep Saturday instead, so check which applies where you are. If you are invited to a service, and you probably will be, dress smartly and expect two hours of extraordinary harmony singing.",
+          "severity": "good-to-know",
+          "do": "Check whether the village rests on Saturday or Sunday, then plan round it",
+          "dont": "Run a noisy boat trip or play music past a village on its rest day"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Business runs on relationships, chiefs and consensus, and moves at the pace of the slowest boat. Deadlines here exist mostly in the minds of visitors.",
+      "rules": [
+        {
+          "title": "Island time is a system, not laziness",
+          "body": "Meetings start when enough people have arrived and an hour's drift is unremarkable. What does run on a hard clock is anything involving a boat, a plane or a tide, and domestic flight schedules change often enough to be a national sport. Turn up on time yourself, bring something to read, and build slack into every itinerary.",
+          "severity": "good-to-know",
+          "do": "Arrive on time, expect to wait, and keep your schedule loose",
+          "dont": "Book a same-day international connection off an outer island flight"
+        },
+        {
+          "title": "Decisions go through the chief",
+          "body": "Nothing significant, from a land lease to a filming permit to a village homestay, is agreed by one person alone. The chief and the family council will discuss it, sometimes over weeks, and a quick yes from an individual is not authority. Ask who else needs to be consulted, and accept that pushing for speed usually slows everything down.",
+          "severity": "important",
+          "do": "Ask who else needs to agree, then give it time and follow up gently",
+          "dont": "Take one person's yes as a decision the community has made"
+        },
+        {
+          "title": "Phone credit, not email",
+          "body": "Business runs on mobile calls and text messages, and outer islands have patchy coverage and unreliable power, so email replies can take weeks. Buy a local SIM at the airport, top it up generously, and expect to arrange everything by phone. Bank on cash too: cards work in Port Vila hotels and almost nowhere else.",
+          "severity": "good-to-know",
+          "do": "Get a local SIM on arrival and confirm everything by phone or text",
+          "dont": "Rely on email or a bank card outside Port Vila and Luganville"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Port Vila is small, friendly and easy to move around once you understand the buses. Outside it, the rules are custom rules and permission is the currency.",
+      "rules": [
+        {
+          "title": "Ask before you photograph anyone",
+          "body": "Pointing a camera at people, and especially at children, without asking is the complaint you will hear most often from Ni-Vanuatu. Custom ceremonies, the Pentecost land dive and custom dances usually carry a photography fee that goes to the performers and the landowner. Ask, pay if you are asked, and accept a no when you get one.",
+          "severity": "important",
+          "do": "Ask 'Mi save tekem foto?' and wait for a proper yes",
+          "dont": "Photograph children, ceremonies or custom sites without permission"
+        },
+        {
+          "title": "Buses have a B and no timetable",
+          "body": "Port Vila's minibuses are the ones with a B on the number plate. Wave one down anywhere, tell the driver where you are going, and he will build a route around everyone already on board, so your trip may wander scenically. The town fare is a flat few hundred vatu, paid when you get out. Taxis carry a T and cost several times more, so agree the price first.",
+          "severity": "good-to-know",
+          "do": "Flag a B-plate bus, name your destination, and pay when you get out",
+          "dont": "Get into a T-plate taxi without agreeing the fare first"
+        },
+        {
+          "title": "Keep affection private",
+          "body": "Public kissing and cuddling are rare and draw stares even between married couples. Same-sex relationships were decriminalised in 2007 and there is no legal risk, but the churches are influential and social attitudes are conservative, so LGBTQ+ visitors usually find discretion the easier path outside resorts. Same-sex friends holding hands, by contrast, is completely ordinary and means nothing romantic.",
+          "severity": "important",
+          "do": "Keep displays of affection for private spaces, whoever you are with",
+          "dont": "Assume resort tolerance carries into a village or a small island"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Christianity and kastom sit on top of each other rather than side by side, and both are taken entirely seriously. The things that cause real trouble here are sorcery talk, land and drugs.",
+      "rules": [
+        {
+          "title": "Never joke about black magic",
+          "body": "Belief in nakaimas, sorcery, is widespread and is not folklore: illness and death are often attributed to it, and accusations have led to violence and to families leaving their villages. Joking that you will curse someone, or asking to meet a sorcerer as a novelty, is offensive and genuinely reckless. If the subject comes up, listen and say nothing clever.",
+          "severity": "essential",
+          "do": "Listen without comment if sorcery comes up, then change the subject",
+          "dont": "Joke about curses or ask to be shown a custom magic man"
+        },
+        {
+          "title": "Drugs mean prison; kava does not",
+          "body": "Kava is legal, cultural and everywhere, which leads some visitors to assume the country is relaxed about everything else. It is not. Cannabis and other drugs are illegal in Vanuatu, penalties include imprisonment, and police take dealing seriously, particularly around the Port Vila tourist strip. Carry prescription medicines in their original packaging with the prescription.",
+          "severity": "essential",
+          "do": "Keep prescription drugs labelled and stick to kava for a local high",
+          "dont": "Assume kava culture means cannabis is quietly tolerated here"
+        },
+        {
+          "title": "Land is the most sensitive subject",
+          "body": "Independence in 1980 followed joint British and French rule that Ni-Vanuatu still call the Condominium, and land taken by settlers is the wound underneath it. Customary ownership was restored at independence and lease disputes, especially around Port Vila, remain bitter. Foreigners cannot buy land outright, only lease it, and asking who really owns a plot is not small talk.",
+          "severity": "important",
+          "do": "Treat land ownership as serious and let Ni-Vanuatu raise it first",
+          "dont": "Speculate about buying land or joke about the colonial condominium"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk up to a village on Tanna, hoping to reach a waterfall on the ridge behind it. What do you do first?",
+      "options": [
+        "Follow the path; a waterfall is a natural feature and open to everyone",
+        "Leave a few hundred vatu on a rock at the start of the trail",
+        "Ask for the chief, introduce yourself and say where you are going",
+        "Wait at the edge of the village until somebody comes out to you"
+      ],
+      "answer": 2,
+      "explain": "Nearly all land in Vanuatu is customary land belonging to a family or clan. Asking the chief costs you five minutes and is the difference between a welcome and a trespass.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "At dusk in a nakamal, someone hands you a coconut shell of kava. What is the correct way to take it?",
+      "options": [
+        "Sip it slowly and keep chatting while the shell goes round",
+        "Clap once to accept, drink the whole shell in one go, then spit outside",
+        "Take a small taste and pass it straight on to the next person",
+        "Raise it in a toast to the room, then finish it in two or three goes"
+      ],
+      "answer": 1,
+      "explain": "Kava is drunk in one continuous go and the shell is accepted with a single soft clap. After you drink you step out to spit, then sit quietly; a nakamal is a calm space, not a bar.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "Dinner is served at your homestay on Malekula and the food is in front of you. What happens next?",
+      "options": [
+        "The host serves you first, so you should begin straight away",
+        "Everyone starts once the eldest person has taken a mouthful",
+        "You are expected to say a few words of thanks in Bislama",
+        "Someone says grace, so wait with your hands in your lap"
+      ],
+      "answer": 3,
+      "explain": "Vanuatu is overwhelmingly Christian and grace before eating is standard in homes and guesthouses. Sit quietly until it is finished, whatever your own beliefs.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "At the entrance to a blue hole, a family asks you for 1,000 vatu. What is going on?",
+      "options": [
+        "It is the landowner's custom fee, and you pay it without haggling",
+        "It is an informal toll you can walk past if you are polite about it",
+        "It is a donation, so pay whatever you feel the site is worth",
+        "It is a scam; national parks in Vanuatu are free to enter"
+      ],
+      "answer": 0,
+      "explain": "Waterfalls, caves and volcano rims sit on customary land, and the fee is the owning family's share. Refusing and walking on anyway is the quickest way to be turned back.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You ask a boat owner if he can take you across on Thursday. He smiles and says 'maybe, tumoro we look'. What does that mean?",
+      "options": [
+        "Yes, with the usual uncertainty about the exact departure time",
+        "He needs a deposit before he will commit to the crossing",
+        "Probably no; a direct refusal would be rude, so he softened it",
+        "He wants you to ask his brother, who owns the other boat"
+      ],
+      "answer": 2,
+      "explain": "Flat refusals are close to rude in Vanuatu, so hedged agreement is often the no. Ask for a specific day and time, ask again another day, and read the pattern rather than the words.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You are walking from your resort beach into a nearby village to buy fruit. What should you be wearing?",
+      "options": [
+        "Swimwear is fine; the village is only ten minutes from the sand",
+        "A T-shirt and something covering your knees, like a lava-lava",
+        "Anything, as long as your shoulders are covered",
+        "Full-length trousers and long sleeves, whatever the temperature"
+      ],
+      "answer": 1,
+      "explain": "Modesty in Vanuatu is about legs rather than shoulders. Swimwear belongs on the resort beach, and a lava-lava wrapped over shorts makes you correctly dressed anywhere.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "A villager agrees enthusiastically that you can film a custom dance next week. Can you go ahead and book the crew?",
+      "options": [
+        "Yes, an agreement is an agreement wherever you are",
+        "Yes, provided you put the arrangement in writing that day",
+        "Only if you also pay a deposit to the person who agreed",
+        "No; the chief and family council need to discuss it first"
+      ],
+      "answer": 3,
+      "explain": "Decisions about land, filming and ceremonies belong to the community, not to whoever you happened to meet. Ask who else needs to agree and allow weeks rather than days.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "You need to get across Port Vila. A minibus with a B on the plate stops. How does it work?",
+      "options": [
+        "Tell the driver your destination, ride the wandering route, pay when you get out",
+        "Check the route number on the windscreen and pay the fare as you board",
+        "Agree a price with the driver first, as you would with a taxi",
+        "Wait at a marked bus stop; drivers cannot pick up anywhere else"
+      ],
+      "answer": 0,
+      "explain": "B-plate buses have no fixed route or timetable. The driver assembles a route from everyone on board, the town fare is flat, and you hand it over at the end.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "Over kava, someone mentions that a death in the village is being blamed on sorcery. How do you respond?",
+      "options": [
+        "Laugh it off and say you would like to meet the sorcerer",
+        "Explain politely that there is usually a medical explanation",
+        "Listen, say nothing clever, and let the conversation move on",
+        "Ask which family is suspected so you know who to avoid"
+      ],
+      "answer": 2,
+      "explain": "Nakaimas is a live belief and accusations have driven families out of villages and worse. Treating it as entertainment is both offensive and genuinely reckless.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "Kava is legal and served openly across Vanuatu. What does that tell you about cannabis?",
+      "options": [
+        "It is tolerated in practice, like kava, as long as you are discreet",
+        "Nothing; cannabis is illegal and possession can mean prison",
+        "It is legal for personal amounts but not for sale",
+        "It is legal for visitors but restricted for Ni-Vanuatu"
+      ],
+      "answer": 1,
+      "explain": "Kava's central place in Vanuatu life says nothing about other drugs. Cannabis is illegal, penalties include imprisonment, and police pay attention around the Port Vila tourist strip.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Halo",
+      "roman": "Halo",
+      "english": "Hello",
+      "context": "Works everywhere; add 'olsem wanem?' to ask how they are"
+    },
+    {
+      "native": "Tangkiu tumas",
+      "roman": "Tangkiu tumas",
+      "english": "Thank you very much",
+      "context": "'Tangkiu' on its own is fine for everyday small things"
+    },
+    {
+      "native": "Plis",
+      "roman": "Plis",
+      "english": "Please",
+      "context": "Tacked onto a request, exactly as you would in English"
+    },
+    {
+      "native": "Sori",
+      "roman": "Sori",
+      "english": "Sorry",
+      "context": "Apology and sympathy both, and for squeezing past someone"
+    },
+    {
+      "native": "Lukim yu",
+      "roman": "Lukim yu",
+      "english": "See you",
+      "context": "The everyday goodbye; 'gudbae' is the more formal version"
+    },
+    {
+      "native": "Hamas?",
+      "roman": "Hamas?",
+      "english": "How much?",
+      "context": "Markets and buses; 'hamas long hem?' for a specific item"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Ask for the chief before entering a village or crossing custom land",
+    "Pay custom fees at waterfalls and volcanoes; it is the owner's share",
+    "Down your kava in one go, spit outside, then keep your voice low",
+    "Carry cash vatu: ATMs exist only in Port Vila and Luganville",
+    "Swimwear stays at the resort; wrap a lava-lava for town and villages",
+    "Ask before photographing people, children or custom ceremonies"
+  ],
+  "taboos": [
+    {
+      "title": "Walking into a village unannounced",
+      "why": "All land is customary land owned by a family or clan. Arriving without greeting the chief is treated as walking into someone's home, however open and inviting the path looks."
+    },
+    {
+      "title": "Touching a nasara or custom stones",
+      "why": "Village dancing grounds, standing stones and burial sites carry restrictions on who may enter or touch them. Climbing one for a photograph can require a compensation ceremony to put right."
+    },
+    {
+      "title": "Joking about sorcery",
+      "why": "Nakaimas is a live belief, and accusations have wrecked reputations and driven families out of their villages. Treating it as a party trick reads as ignorant and dangerous at once."
+    },
+    {
+      "title": "Losing your temper in public",
+      "why": "Shaming someone in front of their community is a serious matter in kastom terms and can require a formal apology with gifts. It also guarantees that whatever you asked for stops happening."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "A quick raise of the eyebrows",
+      "meaning": "Yes, or 'I agree'. It is a complete answer, so do not repeat the question just because nobody spoke.",
+      "warning": false
+    },
+    {
+      "gesture": "One clap, then three claps, at kava",
+      "meaning": "A single soft clap accepts the shell you are handed; three claps after you drink thank the person who prepared it.",
+      "warning": false
+    },
+    {
+      "gesture": "Jabbing an index finger at a person",
+      "meaning": "Reads as an accusation. Ni-Vanuatu indicate people with an open hand, a lift of the chin or pursed lips instead.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Vanuatu has more than 110 living languages for roughly 330,000 people, the highest density of languages per head anywhere on earth.",
+    "Bungee jumping was copied from the naghol land dive on Pentecost Island, where men leap from a 30 metre wooden tower with forest vines tied to their ankles and no elastic whatsoever.",
+    "Vanuatu levies no income tax, no capital gains tax and no inheritance tax, which is why so much of the national budget leans on tourism and company registrations.",
+    "On Tanna, villages of the Prince Philip Movement venerated the Duke of Edinburgh as a divine figure who had left the island, and held mourning ceremonies when he died in 2021."
+  ],
+  "tipping": {
+    "summary": "Not expected and quietly discouraged: sharing, not tipping, is the custom here",
+    "restaurant": "Not expected; round up in Port Vila if service was great",
+    "taxi": "No tip; agree the fare before you get in",
+    "hotel": "Nothing per bag; many resorts run a shared staff tip box",
+    "cafeBar": "Nothing at all, and certainly not in a nakamal"
+  },
+  "bestPhrase": "Tangkiu tumas (thank you very much), the two words that open every door in Vanuatu"
+}

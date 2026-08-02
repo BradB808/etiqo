@@ -1,0 +1,464 @@
+{
+  "id": "sc",
+  "tagline": "Say bonzour to everyone, and leave the shells",
+  "overview": "Seychelles is barely a hundred thousand people scattered across granite islands, which means almost everyone is connected to almost everyone and a reputation travels faster than the bus. Life is Creole: unhurried, Catholic, family-centred, and conducted in Seselwa even where the paperwork is in English. Greet the people you pass, dress like you respect where you are, and take nothing that belongs to the reef.",
+  "cultureProfile": {
+    "formality": 2,
+    "punctuality": 2,
+    "directness": 3,
+    "personalSpace": 3,
+    "hierarchy": 2,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "Bonzour",
+    "roman": "Bonzour",
+    "english": "Hello / good morning",
+    "note": "A handshake and a smile for new people; friends exchange a light kiss on each cheek, and on a village path a nod and 'bonzour' to a stranger is simply expected."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Seychellois Creole is the mother tongue of almost everyone, even though English runs the government and French runs the church. Greeting is the social entry fee, and skipping it is the fastest way to be written off as an arrogant visitor.",
+      "rules": [
+        {
+          "title": "Greet everyone you walk past",
+          "body": "On a footpath, in a shop, boarding a bus or waiting at a clinic, you acknowledge people — a nod and 'bonzour' before noon, 'bonswar' after. On small islands like La Digue this is close to universal. Walking past someone in silence reads as thinking yourself above them, and Seychellois notice it instantly.",
+          "severity": "important",
+          "do": "Say 'bonzour' to the driver, the shopkeeper and anyone you pass",
+          "dont": "Don't walk into a shop and start with your question"
+        },
+        {
+          "title": "Ki manyer? wants a real answer",
+          "body": "'Ki manyer?' is the everyday 'how are you' and it expects 'Mon byen, mersi' back, not silence. The exchange takes five seconds and completely changes the temperature of what follows. Adding 'e ou?' — and you? — will get you a grin every time.",
+          "severity": "important",
+          "do": "Answer 'Mon byen, mersi' and ask 'e ou?' back",
+          "dont": "Don't treat 'ki manyer' as rhetorical and plough straight on"
+        },
+        {
+          "title": "Three languages, one that matters",
+          "body": "Seselwa Creole, English and French are all official, and staff will switch to English for you without blinking. But Seselwa is the language of home, and a visitor using 'bonzour', 'mersi' and 'ki manyer' is treated noticeably differently from one who assumes English. French gets you further than you'd expect in church and older company.",
+          "severity": "good-to-know",
+          "do": "Learn four words of Seselwa and use them constantly",
+          "dont": "Don't assume Creole is 'broken French' — say so and you've lost the room"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Creole food is fish, coconut milk, rice and chilli — grilled bourzwa, octopus curry, breadfruit, and ladob for pudding. Drinks are SeyBrew beer, Takamaka rum and, if you're lucky and it's fresh, kalou palm toddy.",
+      "rules": [
+        {
+          "title": "The fish arrives whole, with bones",
+          "body": "Grilled fish comes head, tail and all, and eating around the bones with your hands is completely normal at a takeaway or a beach shack. Rice comes with everything, curry is coconut-based rather than fiery by default, and octopus curry is the dish to order once. Sending a whole fish back because it still has a face will bewilder everybody.",
+          "severity": "good-to-know",
+          "do": "Order the day's catch grilled and eat around the bones",
+          "dont": "Don't expect boneless fillets at a Creole takeaway"
+        },
+        {
+          "title": "Respect the piman",
+          "body": "The small chilli condiment on the table — often bright and innocent-looking, sometimes made with bilimbi — is far hotter than it appears, and locals use it in tiny amounts. Try a smear on the side of your plate before you commit. 'Piman' is also how you order it, and asking for it earns real approval.",
+          "severity": "good-to-know",
+          "do": "Take a small smear of piman first and build up from there",
+          "dont": "Don't spoon the chilli on like a chutney — it will end your meal"
+        },
+        {
+          "title": "Sunday is church, then family lunch",
+          "body": "Most of the country is Catholic and Sunday runs on Mass followed by a long family meal, so shops shut, Victoria's market is closed and even some restaurants take the day off. Do your food shopping on Saturday morning, when the Sir Selwyn Selwyn-Clarke market in Victoria is at full volume. If a Seychellois family invites you to Sunday lunch, clear the whole afternoon.",
+          "severity": "important",
+          "do": "Shop Saturday morning and treat Sunday as a slow day",
+          "dont": "Don't plan a Sunday around shops, markets or errands"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Homes are open and casual, and visitors are fed. The main thing a foreigner gets wrong here is assumptions about who lives with whom.",
+      "rules": [
+        {
+          "title": "Shoes come off at the door",
+          "body": "Most Seychellois homes are shoe-free — sand and rain make it practical as much as polite — and there will be a pile of flip-flops by the step. Watch what your host does and copy it. Nobody will correct you out loud, which is exactly why you should look.",
+          "severity": "good-to-know",
+          "do": "Glance at the doorstep and leave your sandals with the rest",
+          "dont": "Don't track beach sand through someone's living room"
+        },
+        {
+          "title": "Bring something for the table",
+          "body": "Turning up empty-handed to a home isn't scandalous but bringing something is much better: a bottle of Takamaka rum, wine, a cake, or fruit. Expect to be fed more than you planned and pressed to take a second plate. Praise the cook directly — food is a household's pride here, not a chore.",
+          "severity": "good-to-know",
+          "do": "Arrive with rum, wine, cake or fruit and compliment the cooking",
+          "dont": "Don't decline the food outright — take a small plate at least"
+        },
+        {
+          "title": "Don't assume who's married to whom",
+          "body": "Seychellois family life is often matrifocal and living together — 'en ménage' — without marriage is completely ordinary, with grandmothers frequently at the centre of the household. Asking about someone's 'husband' or 'wife' can land awkwardly. Say 'partner' and let people tell you the shape of their family themselves.",
+          "severity": "important",
+          "do": "Say 'your partner' and let people fill in the details",
+          "dont": "Don't ask why a couple with children never married"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Seychellois are warm, gently indirect and allergic to public scenes. In a country this small, everything you say about someone reaches them, usually by the following day.",
+      "rules": [
+        {
+          "title": "'We'll see' usually means no",
+          "body": "Flat refusals are avoided as impolite, so a request that can't be met comes back as 'maybe', 'later', 'we'll see' or a slow smile. Push once, gently, to confirm; if the answer softens rather than firms up, it's a no. Reading the softening saves you a day of waiting for something that was never going to happen.",
+          "severity": "important",
+          "do": "Ask a second time gently and read the hedge as a decline",
+          "dont": "Don't take 'maybe tomorrow' as a commitment and build a plan on it"
+        },
+        {
+          "title": "Never lose your temper in public",
+          "body": "Raising your voice at staff, a driver or an official is the single most damaging thing a visitor can do here — it marks you permanently and the story will circulate. Complaints get results when they're made calmly, privately and to the right person. Shouting gets you polite silence and nothing else.",
+          "severity": "important",
+          "do": "Take a problem quietly to the manager and stay friendly",
+          "dont": "Don't dress anyone down in front of other people"
+        },
+        {
+          "title": "Politics is personal here",
+          "body": "Seychelles is intensely party-political for its size, with the same one-party era and the 2020 handover still shaping how families vote and who speaks to whom. People will happily discuss it, but a visitor picking a side is graceless. Ask, listen, and leave your analysis at the hotel.",
+          "severity": "good-to-know",
+          "do": "Ask questions about island politics and let people answer",
+          "dont": "Don't offer opinions about Seychellois parties or leaders"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "This is a beach country with land manners. What is fine on the sand becomes rude the moment you cross the road, and the church still sets the Sunday standard.",
+      "rules": [
+        {
+          "title": "Swimwear stays on the beach",
+          "body": "Walking into a shop, a bus, Victoria market or a restaurant in a bikini or bare-chested is genuinely offensive to Seychellois, however relaxed the setting looks. Throw on a shirt or a sarong for the fifty-metre walk to the road. Resorts are their own bubble; the moment you leave one, the rules change.",
+          "severity": "important",
+          "do": "Keep a sarong or shirt in your bag for the walk off the sand",
+          "dont": "Don't buy groceries or board a bus in swimwear"
+        },
+        {
+          "title": "Topless is tolerated, nude is illegal",
+          "body": "Topless sunbathing is common at resort beaches and unremarkable on quieter ones, but full nudity is against the law in Seychelles and can bring a fine. Beaches next to villages — where families swim and children play — are not the place for either. Read the beach before you undress.",
+          "severity": "essential",
+          "do": "Check whether local families are using the beach before going topless",
+          "dont": "Don't sunbathe nude anywhere in Seychelles — it's a criminal matter"
+        },
+        {
+          "title": "Dress up for church and for dinner",
+          "body": "Sunday Mass is a properly smart occasion — shirts, dresses, polished shoes — and visitors are welcome if they match the effort and stay for the service rather than photographing it. Several hotel restaurants ask for long trousers and covered shoulders at dinner. Light, neat and covered is the safe daily setting away from the beach.",
+          "severity": "good-to-know",
+          "do": "Wear a shirt and long trousers or a dress to church and evening meals",
+          "dont": "Don't wander into a church during Mass in shorts with a camera"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "The state is the biggest player in a tiny economy, and everyone in the room is somebody's cousin. Patience and personal relationships do the work that pressure does elsewhere.",
+      "rules": [
+        {
+          "title": "Meetings run on Creole time",
+          "body": "You should arrive when you said you would; the other side may not, and a fifteen-to-thirty minute drift is unremarkable rather than rude. Meetings open with family and weather before any agenda. Visibly checking your watch signals that you think your time is worth more than theirs.",
+          "severity": "good-to-know",
+          "do": "Turn up on time, build slack into the day, and start with small talk",
+          "dont": "Don't tap your watch or open with 'let's get straight to it'"
+        },
+        {
+          "title": "Everything early, nothing late",
+          "body": "Offices and government departments generally start around 8am and are finished by 4pm, shops close by five or six, and Saturday afternoon is quiet. Get anything official done before lunch — the queue at 3.30pm may simply not be served that day. Banks and ministries in Victoria are the choke point for the whole country.",
+          "severity": "good-to-know",
+          "do": "Do official errands in the morning, ideally before 11am",
+          "dont": "Don't leave a bank or ministry visit until late afternoon"
+        },
+        {
+          "title": "Permits take the time they take",
+          "body": "A country of a hundred thousand people runs on a small number of officials, and paperwork for filming, drones, diving, fishing or business moves at its own pace. Go through the correct office, be pleasant to everyone including the person at the desk, and follow up in person rather than by email. Frustration expressed out loud slows things down further.",
+          "severity": "important",
+          "do": "Start permit applications weeks early and follow up politely in person",
+          "dont": "Don't try to speed a permit up by escalating or complaining loudly"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Mahé and Praslin have narrow mountain roads and a cheap, functional bus network; La Digue mostly has bicycles. Everything shuts earlier than you expect.",
+      "rules": [
+        {
+          "title": "Drive on the left, and slowly",
+          "body": "Seychelles drives on the left, and Mahé's roads are steep, single-lane in places, and shared with buses that need the whole width on a bend. A short toot of the horn is a greeting or a warning, not aggression. Hire cars are available on Mahé and Praslin only; La Digue runs on bicycles and a handful of taxis.",
+          "severity": "important",
+          "do": "Keep left, take the mountain roads slowly, and give buses the road",
+          "dont": "Don't take a hire car onto La Digue — rent a bike instead"
+        },
+        {
+          "title": "The bus is a flat fare, paid to the driver",
+          "body": "SPTC buses charge the same low fare whatever the distance, paid in cash to the driver as you board, so keep small coins. Press the buzzer well before your stop, since drivers won't guess. Services thin out sharply in the evening, so check the last bus before you commit to a sunset somewhere remote.",
+          "severity": "good-to-know",
+          "do": "Carry coins, greet the driver, and check the last bus time",
+          "dont": "Don't rely on catching a bus back after dark"
+        },
+        {
+          "title": "Same-sex relations are legal here",
+          "body": "Seychelles repealed its colonial-era sodomy law in 2016 and same-sex activity is no longer a crime, which is not true of much of the region. There is no legal recognition of same-sex partnerships, and in a strongly Catholic society public affection of any kind — gay or straight — stays fairly restrained outside resorts. Attitudes are generally easy-going in practice.",
+          "severity": "essential",
+          "do": "Travel with the confidence that the law is on your side here",
+          "dont": "Don't expect legal recognition of a partnership, or big-city PDA norms"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Two things carry real weight in Seychelles: the Catholic calendar, and the environmental law. The second one is where visitors actually get fined.",
+      "rules": [
+        {
+          "title": "Take nothing off the beach",
+          "body": "Removing shells, coral (dead or alive), sand or turtle products is illegal and bags are checked at Seychelles International. Turtles are protected — approaching a nesting green or hawksbill, touching one, or shining lights at a nest is an offence. Standing on coral in a marine park does damage that takes decades to undo.",
+          "severity": "essential",
+          "do": "Photograph the shell and put it back exactly where it was",
+          "dont": "Don't pack shells, coral or sand — customs do look, and do fine"
+        },
+        {
+          "title": "Coco de mer needs its permit tag",
+          "body": "The giant double coconut grows wild almost nowhere but Praslin and Curieuse, and every legally sold nut carries an official government permit and serial number. Buying an untagged one from a beach seller means confiscation at the airport and a fine for you. Licensed shops issue the export paperwork with the nut.",
+          "severity": "essential",
+          "do": "Buy only from a licensed seller and keep the permit with the nut",
+          "dont": "Don't buy a coco de mer, shell or 'souvenir' from an informal seller"
+        },
+        {
+          "title": "Sunday and the church still set the rhythm",
+          "body": "Roughly three-quarters of Seychellois are Roman Catholic and church anchors the week, with Anglican and Hindu communities alongside. Visitors are welcome at Mass if they dress properly and put the camera away. Some older Seychellois also keep quieter folk beliefs around gris-gris and bonom dibwa; treat them as you would anyone's private belief.",
+          "severity": "important",
+          "do": "Attend Mass if you're curious — dressed smartly, camera in your bag",
+          "dont": "Don't joke about gris-gris or treat local belief as island colour"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a small shop on La Digue to ask about bike hire. What comes first?",
+      "options": [
+        "'Bonzour' — greet before you ask anything",
+        "Your question, so as not to waste their time",
+        "A handshake with everyone in the shop",
+        "'Bonswar', regardless of the hour"
+      ],
+      "answer": 0,
+      "explain": "Greeting is the entry fee to every interaction in Seychelles. Opening with a request, however polite, reads as brushing past the person.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You've swum at Beau Vallon and want to grab groceries on the way back. What do you do?",
+      "options": [
+        "Go in as you are — it's a beach country",
+        "Pull on a shirt or sarong before you leave the sand",
+        "Go barefoot but keep your swimwear covered",
+        "Only shops in Victoria require you to cover up"
+      ],
+      "answer": 1,
+      "explain": "Swimwear on the beach is fine; swimwear in shops, buses or restaurants genuinely offends Seychellois. The cover-up goes on before you cross the road.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "A beach seller offers you a coco de mer at half the shop price. What's the catch?",
+      "options": [
+        "It's a smaller nut than the licensed shops sell",
+        "You'd need to declare it as agricultural produce",
+        "Without an official permit tag it's confiscated at the airport",
+        "Nothing — informal sales are legal for tourists"
+      ],
+      "answer": 2,
+      "explain": "Every legally sold coco de mer carries a government permit and serial number. Buying an untagged one means confiscation on departure and a fine.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "Your guesthouse host asks if you'd like to join Sunday lunch. What should you expect?",
+      "options": [
+        "A quick bite before everyone heads out for the day",
+        "Mass first, then a long afternoon meal with the whole family",
+        "A buffet you pay for at the end",
+        "Something informal — Sunday is a working day here"
+      ],
+      "answer": 1,
+      "explain": "Seychelles is largely Catholic and Sunday runs on church followed by a slow family meal. Shops close, and the invitation means the whole afternoon.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You've asked a boat operator to move a trip an hour earlier. He says 'we'll see, maybe'. What's that?",
+      "options": [
+        "A firm yes he'll confirm by message",
+        "A request for more money",
+        "A polite no — build your plan around the original time",
+        "An invitation to negotiate the price"
+      ],
+      "answer": 2,
+      "explain": "Flat refusals are considered impolite, so 'maybe' and 'we'll see' usually carry the no. Read the hedge rather than waiting for a definite answer.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "Your hotel booking has gone wrong and you're annoyed. What gets it fixed fastest?",
+      "options": [
+        "Raising your voice at reception so it's taken seriously",
+        "Posting a review and showing them on your phone",
+        "Demanding the owner's number in front of other guests",
+        "Asking calmly for the manager and explaining it privately"
+      ],
+      "answer": 3,
+      "explain": "Public anger is the most damaging thing a visitor can do here — it's remembered and repeated. Calm and private gets action; shouting gets polite silence.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You're catching an SPTC bus from Victoria to Anse Royale. How do you pay?",
+      "options": [
+        "Cash to the driver, one flat fare whatever the distance",
+        "A contactless card tapped on boarding",
+        "A ticket bought in advance at the terminus",
+        "By distance, paid to a conductor on board"
+      ],
+      "answer": 0,
+      "explain": "Buses charge a single low flat fare paid in coins to the driver as you board. Press the buzzer before your stop — they won't guess where you're going.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "You need a filming permit and it's dragging. What actually helps?",
+      "options": [
+        "Emailing daily until someone replies",
+        "Turning up in person, politely, and being patient",
+        "Going straight to a minister's office",
+        "Warning them you'll cancel the trip"
+      ],
+      "answer": 1,
+      "explain": "A tiny civil service runs the whole country and pressure backfires. Face-to-face courtesy and early applications move things; escalation and irritation don't.",
+      "difficulty": 3,
+      "category": "businessWork"
+    },
+    {
+      "q": "You're invited to a Seychellois home for dinner. What's the safest move?",
+      "options": [
+        "Bring flowers and keep your shoes on",
+        "Arrive exactly on time and eat lightly",
+        "Bring rum, wine or cake and leave your sandals at the door",
+        "Bring nothing — gifts imply the host can't provide"
+      ],
+      "answer": 2,
+      "explain": "Something for the table is always welcome, and most homes are shoe-free. Expect to be fed considerably more than you planned.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "A Seychellois colleague mentions 'my partner and our kids' but no wedding. What now?",
+      "options": [
+        "Ask when they're planning to get married",
+        "Use 'partner' too and carry on as normal",
+        "Assume they're recently separated",
+        "Say 'husband' or 'wife' to be polite"
+      ],
+      "answer": 1,
+      "explain": "Living together without marriage is completely ordinary in Seychelles, and households often centre on mothers and grandmothers. Follow the words people use for themselves.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Bonzour",
+      "roman": "Bonzour",
+      "english": "Hello / good morning",
+      "context": "Say it to everyone you pass, and to the bus driver as you board"
+    },
+    {
+      "native": "Ki manyer?",
+      "roman": "Ki manyer?",
+      "english": "How are you?",
+      "context": "The standard follow-up to bonzour; reply 'Mon byen, mersi'"
+    },
+    {
+      "native": "Mersi",
+      "roman": "Mersi",
+      "english": "Thank you",
+      "context": "'Mersi bokou' for a bigger thank you"
+    },
+    {
+      "native": "Silvouple",
+      "roman": "Silvouple",
+      "english": "Please",
+      "context": "Tacked onto any request, in a shop or at a takeaway counter"
+    },
+    {
+      "native": "Pardon",
+      "roman": "Pardon",
+      "english": "Sorry / excuse me",
+      "context": "Squeezing past someone, or apologising for a small mistake"
+    },
+    {
+      "native": "Orevwar",
+      "roman": "Orevwar",
+      "english": "Goodbye",
+      "context": "Leaving a shop or a home; 'bonn nwit' for goodnight"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Greet everyone you pass — 'bonzour' before noon, 'bonswar' after",
+    "Cover up before you leave the sand; swimwear off the beach offends",
+    "Never pocket shells, coral or sand — bags are checked at the airport",
+    "Carry coins for the flat-fare bus and check the last one back",
+    "Do banks and government errands in the morning",
+    "Bring a refillable bottle and bag — single-use plastics are banned"
+  ],
+  "taboos": [
+    {
+      "title": "Drugs, especially heroin and cannabis",
+      "why": "Seychelles has a severe heroin problem and enforcement is correspondingly hard. Possession and importation carry heavy penalties, and customs at the airport are thorough with arriving passengers."
+    },
+    {
+      "title": "Flying a drone without authorisation",
+      "why": "Drone use requires permission from the civil aviation authority, and resorts ban them outright for guest privacy. Flying one over a beach or hotel will get you challenged fast and can end with the kit confiscated."
+    },
+    {
+      "title": "Bringing single-use plastic",
+      "why": "Seychelles banned plastic bags, straws, cutlery and polystyrene takeaway boxes years ago and takes it seriously. Producing a plastic straw marks you as the visitor who didn't bother to read anything."
+    },
+    {
+      "title": "Photographing people without asking",
+      "why": "Fishermen, market traders and children are not scenery, and pointing a long lens at someone's working day is resented. Police stations, the port and military areas are also off limits to cameras."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "A short toot of the car horn",
+      "meaning": "Hello, thanks, or 'I'm on this blind bend' — almost never anger on Mahé's mountain roads",
+      "warning": false
+    },
+    {
+      "gesture": "Beckoning with palm up and one finger",
+      "meaning": "How you'd call a dog; use the whole hand palm-down to call a person over",
+      "warning": true
+    },
+    {
+      "gesture": "Pointing with the chin or lips",
+      "meaning": "A relaxed way of indicating direction or a person without singling them out rudely",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "The coco de mer, the largest and heaviest seed on earth, grows wild in only two places on the planet — both of them in Seychelles.",
+    "Nobody lived here until the French arrived in 1770, which makes Seychelles one of the very few countries with no indigenous population: every family came by boat.",
+    "Close to half the country's land is protected as national park or reserve, one of the highest proportions anywhere in the world.",
+    "Aldabra, the world's second-largest coral atoll, has roughly 100,000 giant tortoises and no permanent human population beyond a handful of researchers."
+  ],
+  "tipping": {
+    "summary": "Not expected — most hotel and restaurant bills already add a service charge, so just round up",
+    "restaurant": "Round up, or 5–10% if there's no service charge",
+    "taxi": "Round the fare up to the nearest note",
+    "hotel": "SCR 50–100 for a porter; leave a note for housekeeping",
+    "cafeBar": "Leave the coins; nothing more is expected"
+  },
+  "bestPhrase": "Bonzour, ki manyer? (Hello, how are you? — the door-opener to every conversation here)"
+}

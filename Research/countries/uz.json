@@ -1,0 +1,464 @@
+{
+  "id": "uz",
+  "tagline": "Hand on heart, tea half-poured, plov at noon",
+  "overview": "Uzbekistan runs on hospitality with Islamic roots and a Soviet overlay: guests are fed to bursting, elders are obeyed without discussion, and the mahalla — your neighbourhood committee — knows everything about everyone. It is a secular state with a Muslim majority, so bars are ordinary, headscarves are a personal choice, and you read the person in front of you rather than assuming. Tashkent is Russian-speaking and cosmopolitan; the Fergana Valley and old Bukhara are far more traditional and the rules tighten fast.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 2,
+    "directness": 2,
+    "personalSpace": 2,
+    "hierarchy": 5,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "Assalomu alaykum",
+    "roman": "Assalomu alaykum",
+    "english": "Peace be upon you (hello)",
+    "note": "Shake with your right hand while laying your left over your heart; with women and elders you can skip the handshake and just bow slightly with a hand on the heart."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Uzbek greetings are slow, physical between men, and strictly hierarchical: the younger person greets first and the elder sets the pace. Assalomu alaykum works everywhere, from a marble ministry to a melon stall.",
+      "rules": [
+        {
+          "title": "Greet with a hand over your heart",
+          "body": "The full Uzbek greeting is a right-hand shake plus your left hand laid over your heart and a small bow — warmth and respect in one movement. Men shake hands with every other man present, including the driver and the guard at the gate. With a woman, do not put your hand out first: many will simply nod with a hand on the heart, and that is a complete greeting.",
+          "severity": "important",
+          "do": "Shake with your right hand and lay your left over your heart",
+          "dont": "Offer your hand to an Uzbek woman before she offers hers"
+        },
+        {
+          "title": "Call people aka and opa, not by bare name",
+          "body": "Anyone slightly older than you is aka (older brother) or opa (older sister) attached to their first name — Bobur aka, Nigora opa. Much older people get amaki and xola, uncle and aunt, even when they are strangers on a bus. Using a bare first name with someone senior sounds abrupt, and Uzbeks rarely use surnames in speech at all.",
+          "severity": "good-to-know",
+          "do": "Add aka or opa to the first name of anyone older than you",
+          "dont": "Use surnames or bare first names with elders"
+        },
+        {
+          "title": "Let elders go first, always",
+          "body": "Age outranks money, job title and gender here. The oldest person enters a room first, is served first, speaks first and takes the seat furthest from the door, which is the place of honour. Stand up when an elder arrives and give up your seat on the Tashkent metro before anyone has to ask.",
+          "severity": "important",
+          "do": "Stand and offer your seat the moment an older person appears",
+          "dont": "Grab the seat furthest from the door — it belongs to the eldest"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Meals happen around a low table or a raised tapchan platform, run on tea from start to finish, and end when the host says so. Osh — the plov you have heard about — is lunch food, not dinner food.",
+      "rules": [
+        {
+          "title": "Never put bread face down",
+          "body": "Uzbek non is stamped, slapped onto the wall of a tandir and treated with real reverence. It is torn by hand, never cut with a knife, never laid upside down on the table, and never binned — leftovers get left on a wall or windowsill for whoever needs them. Turning a loaf face down is read as wishing misfortune on the household.",
+          "severity": "important",
+          "do": "Tear non by hand and lay it stamped-side up",
+          "dont": "Slice bread with a knife or turn a loaf upside down"
+        },
+        {
+          "title": "A half-poured piyola is respect",
+          "body": "Tea arrives in handleless bowls called piyola and yours will be filled barely a third — that is deliberate. A small pour means the host has to keep coming back to you, which is the whole point of hospitality; a brim-full bowl is a gentle hint that you have outstayed your welcome. Take it with your right hand, or both, and let the host do the pouring.",
+          "severity": "good-to-know",
+          "do": "Take the small pour with your right hand and hold the bowl low",
+          "dont": "Ask for a full cup or top up your own bowl first"
+        },
+        {
+          "title": "Eat osh at lunchtime, with your right hand",
+          "body": "Plov — osh here — is a midday dish cooked in a metre-wide kazan, and Thursday and Sunday are the big days for it. In a chaikhana it arrives on a shared platter and locals eat it with the right hand, pressing rice into a small ball with the fingers; a spoon is always available and nobody minds. What does matter is which hand, because the left is reserved for the bathroom.",
+          "severity": "important",
+          "do": "Eat from the shared platter with your right hand only",
+          "dont": "Reach into shared food or hand over bread with your left hand"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Being invited home is normal and happens fast — sometimes an hour after meeting you. The table will be laid before you arrive, and refusing food outright is the one thing that genuinely stings.",
+      "rules": [
+        {
+          "title": "Shoes off, and expect the floor",
+          "body": "Shoes come off inside the door of every home and a pair of guest slippers appears. Many families still eat sitting on korpacha — thin quilted mattresses — around a low table, so wear socks you would be happy to show and trousers you can sit cross-legged in. Keep the soles of your feet pointed away from the food and from other people.",
+          "severity": "important",
+          "do": "Leave shoes at the door and sit cross-legged on the korpacha",
+          "dont": "Stretch your legs out with your soles pointing at the dishes"
+        },
+        {
+          "title": "Bring sweets, and count the flowers",
+          "body": "The standard gift is a cake, a box of chocolates or good fruit for the household, plus something small for the children; nobody expects anything expensive. If you bring flowers, the count matters — odd numbers are for the living and even numbers are taken to graves. Hand the gift over with your right hand or both hands, and do not be offended when it is set aside unopened.",
+          "severity": "good-to-know",
+          "do": "Arrive with a cake or fruit and an odd number of stems",
+          "dont": "Hand over a bunch of six roses or expect it opened in front of you"
+        },
+        {
+          "title": "Take some of everything, then slow down",
+          "body": "Your plate will be refilled without consultation, because overfeeding you is the host's job. Refusing a dish outright reads as rejecting the household, so take a little of everything, praise it, and then leave a small amount on the plate to signal you are genuinely full. Saying rahmat, juda mazali — thank you, very tasty — buys more goodwill than clearing the dish.",
+          "severity": "important",
+          "do": "Taste everything, then leave a little food to show you're full",
+          "dont": "Turn a dish down flat or clear your plate if you want it to stop"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Uzbeks are warm, indirect and allergic to public embarrassment. Russian is the language of business in Tashkent, Uzbek is the language of feeling everywhere, and neither conversation gets to the point quickly.",
+      "rules": [
+        {
+          "title": "Ha means maybe as often as yes",
+          "body": "A flat no is considered harsh, so you will get 'we will see', 'inshallah', or a cheerful yes that never turns into anything at all. Judge by whether someone gives you a date, a name and a next step. If you need a real answer, ask the same thing twice in different ways rather than pressing for a commitment on the spot.",
+          "severity": "important",
+          "do": "Ask for a specific date and person before treating a yes as a yes",
+          "dont": "Push someone into a public commitment they cannot refuse"
+        },
+        {
+          "title": "Personal questions are just friendliness",
+          "body": "Within ten minutes you will be asked whether you are married, how many children you have and what you earn. It is genuine interest and a way of placing you on the social map, not nosiness. Answer lightly or deflect with a joke, and ask the same back — being asked is a sign you are being let in.",
+          "severity": "good-to-know",
+          "do": "Answer 'are you married?' with a smile and ask them the same",
+          "dont": "Bristle at questions about salary, children or religion"
+        },
+        {
+          "title": "Uzbek first, Russian second",
+          "body": "Uzbek is the state language; Russian remains the language of the capital, of business and of the older generation, while younger Tashkenters are switching to Uzbek and English. In Samarkand and Bukhara you will also hear Tajik spoken at home. Three words of Uzbek — assalomu alaykum, rahmat, xayr — land far better than fluent Russian does.",
+          "severity": "good-to-know",
+          "do": "Open in Uzbek, then switch to Russian or English if it stalls",
+          "dont": "Assume everyone under thirty is comfortable in Russian"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Uzbekistan is a secular state with a Muslim majority, so everyday dress reads as personal choice rather than rule — but modesty still wins outside Tashkent, and working mosques have their own standards.",
+      "rules": [
+        {
+          "title": "Cover knees and shoulders at religious sites",
+          "body": "The Registan, Shah-i-Zinda and the working mosques of Bukhara all expect covered knees and shoulders; women should carry a scarf for the head at active mosques and mausoleums, and shoes come off at the carpet. Some sites lend a wrap at the gate, but the queue for one in July is not where you want to be. Men in shorts are turned away from working mosques.",
+          "severity": "important",
+          "do": "Keep a light scarf in your bag for mosques and mausoleums",
+          "dont": "Turn up at a working mosque in shorts or a strappy top"
+        },
+        {
+          "title": "Dress up — scruffy reads as careless",
+          "body": "Uzbeks present themselves carefully: pressed shirts, polished shoes, hair done, even for a long bus journey. Hiking gear and cargo shorts in a city restaurant mark you as a visitor who did not think it mattered. Smart-casual costs you nothing and quietly changes how you are treated in shops, offices and at border posts.",
+          "severity": "good-to-know",
+          "do": "Pack one collared shirt and shoes you can polish",
+          "dont": "Wear zip-off trekking trousers to dinner in Tashkent"
+        },
+        {
+          "title": "Wear a do'ppi only if you're given one",
+          "body": "The square embroidered skullcap is a marker of region and status, not a souvenir hat — the Chust caps of the Fergana Valley have their own pattern and Bukhara has another. If a host places one on your head at a wedding, wear it with pleasure. Buying one at the bazaar and wearing it around town for photographs lands as costume.",
+          "severity": "good-to-know",
+          "do": "Wear a do'ppi when a host places one on you at a celebration",
+          "dont": "Buy a skullcap and wear it as holiday fancy dress"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Business is relationship-first and top-down: nothing is agreed until the senior person nods, and the senior person may say almost nothing all meeting. Tea comes before anything else.",
+      "rules": [
+        {
+          "title": "Tea and small talk come before business",
+          "body": "The first twenty minutes are about your family, your flight and how you are finding Uzbekistan; pushing to the agenda early reads as cold. Meetings often start late by Western standards, but you should still arrive on time — the hierarchy is allowed to be late, you are not. Contracts move at the speed of trust, not the speed of email.",
+          "severity": "important",
+          "do": "Arrive on time, drink the tea, and let them raise business first",
+          "dont": "Open your laptop and start the agenda in the first five minutes"
+        },
+        {
+          "title": "Aim your pitch at the oldest person present",
+          "body": "Uzbek organisations are steeply hierarchical and the decision belongs to the boss even when a junior does all the talking. Address your key points to the most senior person, use their name plus aka or their title, and never correct or contradict them in front of their staff. Enthusiasm from the team is not approval.",
+          "severity": "important",
+          "do": "Direct your main points to the most senior person present",
+          "dont": "Contradict the boss in front of their subordinates"
+        },
+        {
+          "title": "Hand your card and take theirs with two hands",
+          "body": "Cards are exchanged at the start, given and received with two hands or the right hand, and read properly before being set on the table rather than pocketed. Get one side printed in Russian or Uzbek — Cyrillic Uzbek is still widely read even though the Latin alphabet is official. Titles and degrees on your card carry real weight here.",
+          "severity": "good-to-know",
+          "do": "Offer your card with both hands and read theirs before sitting",
+          "dont": "Slide a card across the table or stuff it into a back pocket"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Everyday Uzbekistan runs on cash, shared taxis and the mahalla. It is a low-crime, high-paperwork country: police are visible, polite and interested in documents.",
+      "rules": [
+        {
+          "title": "Keep every registration slip",
+          "body": "Foreign visitors have to be registered at their place of stay, and hotels do it automatically, handing you a small paper slip when you check out. Keep all of them together in your passport, because officers can ask for the whole chain when you leave and gaps turn a ten-minute departure into an hour. If you are staying with friends or in a homestay, ask before you arrive how your registration will be handled.",
+          "severity": "essential",
+          "do": "Collect and keep every hotel registration slip until you fly out",
+          "dont": "Bin the little paper slips at checkout"
+        },
+        {
+          "title": "Agree the taxi fare through the window",
+          "body": "Ordinary cars work as taxis: put your arm out at waist height, say where you are going through the window, and settle the price before you open the door — Yandex Go is the safer, pre-priced default in Tashkent. Between cities, shared taxis leave from set lots when the fourth seat fills, and buying the empty seat is how you skip a two-hour wait. The metro costs a flat, tiny fare and is worth riding for the stations alone.",
+          "severity": "good-to-know",
+          "do": "Agree the fare through the window before opening the door",
+          "dont": "Get into an unmarked car without settling the price"
+        },
+        {
+          "title": "Photograph freely, except the uniforms",
+          "body": "Photography in the Tashkent metro was banned for decades and has been allowed since 2018, so the mosaics and chandeliers are all yours. What remains off-limits is anything official: soldiers, police, checkpoints, border zones, government buildings and the presidential residence. Ask before photographing people at prayer or women in a village — a smile and a gesture at the camera usually does it.",
+          "severity": "essential",
+          "do": "Ask with a smile before photographing people; shoot the metro freely",
+          "dont": "Point a camera at soldiers, police, checkpoints or ministries"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Islam here is cultural, Sufi-inflected and lightly worn by most, with the Fergana Valley noticeably more observant than the capital. The recent political past and the legal status of gay men are the two places to tread carefully.",
+      "rules": [
+        {
+          "title": "Male same-sex relations are a criminal offence",
+          "body": "Consensual sex between men is illegal in Uzbekistan and carries a prison sentence; the country is one of the last in the region to keep the Soviet-era article on the books. There is no legal recognition of same-sex relationships and no public LGBTQ+ scene. Gay and bisexual travellers are generally left alone in practice, but discretion is not optional and dating apps are known to be used for entrapment.",
+          "severity": "essential",
+          "do": "Keep relationships private and be careful with dating apps",
+          "dont": "Assume a quiet gay scene exists because Tashkent looks liberal"
+        },
+        {
+          "title": "Respect Ramazon without pretending to fast",
+          "body": "During Ramazon a large minority fasts, restaurants stay open and nobody expects a foreigner to join in; eating and drinking in public is tolerated, but doing it conspicuously in front of someone fasting is simply unkind. If you are invited to an iftar, go — it will be one of the warmest meals of your trip. On Fridays around midday prayer, mosques fill and the traffic around them seizes up.",
+          "severity": "good-to-know",
+          "do": "Eat discreetly during Ramazon and say yes to any iftar invitation",
+          "dont": "Eat and drink openly in front of people who are fasting"
+        },
+        {
+          "title": "Go easy on politics and the Karimov years",
+          "body": "Uzbekistan has opened up considerably since 2016 and people will happily discuss the changes, but criticism of the government still makes people uncomfortable, especially in public or with someone they have just met. The Andijan events of 2005 and forced cotton-picking are real subjects with real weight — let locals raise them and do not push. Admiration for Amir Timur, by contrast, is always welcome.",
+          "severity": "important",
+          "do": "Let your host set how far the political conversation goes",
+          "dont": "Press a stranger for their opinion on the president"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a Samarkand office where four men and one woman are working. How do you greet them?",
+      "options": [
+        "Shake every hand in the room, the woman's included",
+        "Nod at the room and quietly take a seat",
+        "Shake the men's hands; nod to the woman unless she offers hers",
+        "Kiss everyone once on the right cheek"
+      ],
+      "answer": 2,
+      "explain": "Men shake hands with men, one by one. With a woman you wait, and a hand on the heart with a small bow is a complete, respectful greeting.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "Your host fills your tea bowl only a third full. What does that mean?",
+      "options": [
+        "The pot is nearly empty and more is brewing",
+        "It is a mark of respect — you'll be served again and again",
+        "You have had enough and should stop drinking",
+        "It is scalding, so you should drink it fast"
+      ],
+      "answer": 1,
+      "explain": "A small pour keeps the host coming back to you, which is the point of hospitality. A brim-full bowl is the polite hint that it is time to leave.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "Half a round of non is left at the end of lunch in a Bukhara home. What happens to it?",
+      "options": [
+        "It gets cut into slices and put in the fridge",
+        "It goes in the bin with the rest of the scraps",
+        "It is turned face down to show the meal is over",
+        "It stays on the table stamped-side up, never binned"
+      ],
+      "answer": 3,
+      "explain": "Bread carries real reverence in Uzbekistan: torn not cut, never upside down, and never thrown away — leftovers are left where someone else can take them.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You are buying flowers for the family who invited you to dinner in Tashkent. How many stems?",
+      "options": [
+        "Seven — an odd number",
+        "Twelve, to look generous",
+        "Six, a standard bunch",
+        "Ten, so it fills the vase"
+      ],
+      "answer": 0,
+      "explain": "Odd numbers are for the living and even numbers go to graves. A bunch of six quietly turns your gift into a funeral offering.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Your Uzbek supplier answers a deadline question with 'yes, of course, inshallah'. What have you got?",
+      "options": [
+        "A firm commitment you can build a plan around",
+        "A request for a larger deposit up front",
+        "Politeness that may or may not become a delivery",
+        "A refusal you should not pursue any further"
+      ],
+      "answer": 2,
+      "explain": "Flat refusals embarrass everyone, so agreement is the default sound. Treat it as real only once you have a date, a named person and a next step.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You want to go inside a working mosque in Bukhara in August. What do you wear?",
+      "options": [
+        "Shorts and a T-shirt are fine at Silk Road sites",
+        "Knees and shoulders covered, a scarf for women, shoes off",
+        "A full-length robe bought at the bazaar beforehand",
+        "Anything, as long as you put on a do'ppi inside"
+      ],
+      "answer": 1,
+      "explain": "Uzbekistan is secular on the street, but working mosques expect covered knees and shoulders, hair covered for women, and shoes left at the carpet.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "In a Tashkent meeting the young manager talks non-stop while the grey-haired director says nothing. Who decides?",
+      "options": [
+        "The young manager, who clearly owns the project",
+        "The team, by consensus once you have left the room",
+        "Whoever asks the most detailed technical questions",
+        "The director — aim your key points there regardless"
+      ],
+      "answer": 3,
+      "explain": "Hierarchy is steep and silence from the senior person is normal, not disengagement. Junior enthusiasm is never the same thing as a decision.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You check out of your third Uzbek hotel and are handed a small paper slip. What do you do with it?",
+      "options": [
+        "Keep it in your passport with all the others until you leave",
+        "Hand it in at the next hotel you check into",
+        "Bin it — the hotel keeps the official record anyway",
+        "Photograph it and throw the paper away"
+      ],
+      "answer": 0,
+      "explain": "Registration slips prove where you stayed, and officers can ask for the full chain when you exit. Gaps turn a quick departure into a long conversation.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "You are photographing the mosaics on a Tashkent metro platform when soldiers walk in. What now?",
+      "options": [
+        "Keep shooting — the metro ban was lifted years ago",
+        "Ask them to pose under the chandelier",
+        "Lower the camera until they are out of frame",
+        "Delete the photos you already took, to be safe"
+      ],
+      "answer": 2,
+      "explain": "Metro photography has been legal since 2018, but uniforms, checkpoints, ministries and border zones remain firmly off-limits.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "You are a gay traveller planning a month in Uzbekistan. What is the legal position?",
+      "options": [
+        "Legal, though same-sex marriage is not recognised",
+        "Sex between men is a criminal offence carrying prison time",
+        "Legal in Tashkent, restricted in the regions",
+        "Decriminalised in 2021 with the new criminal code"
+      ],
+      "answer": 1,
+      "explain": "Uzbekistan keeps the Soviet-era article criminalising consensual sex between men. Travellers are rarely targeted, but discretion matters and dating apps carry real entrapment risk.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Assalomu alaykum",
+      "roman": "Assalomu alaykum",
+      "english": "Hello (peace be upon you)",
+      "context": "The universal greeting; the reply is va alaykum assalom"
+    },
+    {
+      "native": "Rahmat",
+      "roman": "Rahmat",
+      "english": "Thank you",
+      "context": "For everything; add katta — big — when you really mean it"
+    },
+    {
+      "native": "Iltimos",
+      "roman": "Iltimos",
+      "english": "Please",
+      "context": "Softens any request, from a taxi fare to a second helping"
+    },
+    {
+      "native": "Kechirasiz",
+      "roman": "Kechirasiz",
+      "english": "Excuse me / sorry",
+      "context": "Getting attention in a bazaar or squeezing past on the metro"
+    },
+    {
+      "native": "Xayr",
+      "roman": "Xayr",
+      "english": "Goodbye",
+      "context": "Casual farewell; ko'rishguncha is see you later"
+    },
+    {
+      "native": "Juda mazali",
+      "roman": "Juda mazali",
+      "english": "Very tasty",
+      "context": "Say it over the plov and watch your host's face change"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Carry cash in so'm — cards fail fast outside Tashkent and Samarkand",
+    "Keep every hotel registration slip in your passport until you leave",
+    "Shoes off at the door of every home, even for two minutes",
+    "Right hand for food, money and handing anything to anyone",
+    "Pack a scarf and long trousers for mosques and mausoleums",
+    "Add aka or opa to the name of anyone older than you"
+  ],
+  "taboos": [
+    {
+      "title": "Putting bread upside down",
+      "why": "Non is treated as close to sacred; laying a loaf face down or throwing it away reads as inviting misfortune on the household."
+    },
+    {
+      "title": "Photographing soldiers or checkpoints",
+      "why": "Military sites, border zones and government buildings are off-limits, and being caught costs you your photos and possibly several hours."
+    },
+    {
+      "title": "Blowing your nose at the table",
+      "why": "It is considered genuinely disgusting in company; step outside or to the bathroom, however streaming your cold is."
+    },
+    {
+      "title": "Pointing your soles at people or food",
+      "why": "Feet are the unclean end of the body. Sit cross-legged or tuck your feet under you so they never aim at anyone's dinner."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Right hand laid over the heart",
+      "meaning": "Thank you, respect, or a greeting across a room — the single most useful gesture you can learn here",
+      "warning": false
+    },
+    {
+      "gesture": "Omin — cupped hands drawn down over the face",
+      "meaning": "The closing gesture after a blessing or a meal; copy your hosts rather than sitting still",
+      "warning": false
+    },
+    {
+      "gesture": "Beckoning with an upturned curled finger",
+      "meaning": "How you call an animal; summon a person with a whole hand, palm down, instead",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Uzbekistan is one of only two double-landlocked countries on earth — you have to cross two borders to reach any sea.",
+    "A proper host pours the tea back into the pot three times before serving, and the three pours have names: loy, moy, choy — mud, oil, tea.",
+    "Tashkent's metro doubled as a nuclear shelter and photography inside was banned until 2018; the stations are chandeliered marble halls.",
+    "Uzbek palov is on UNESCO's intangible heritage list, and the men who cook it in metre-wide kazans are oshpaz — a trade you inherit."
+  ],
+  "tipping": {
+    "summary": "Not traditional, but city restaurants now expect around 10% if no service charge is added",
+    "restaurant": "10%, unless a service charge is already on the bill",
+    "taxi": "Round up to the nearest 5,000 so'm; agreed fares stand",
+    "hotel": "5,000-10,000 so'm for porters; nothing expected otherwise",
+    "cafeBar": "Leave the coins from your change; nothing more needed"
+  },
+  "bestPhrase": "Assalomu alaykum (peace be upon you) — the greeting that opens every door in Uzbekistan"
+}

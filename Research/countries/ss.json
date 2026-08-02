@@ -1,0 +1,464 @@
+{
+  "id": "ss",
+  "tagline": "Greet everyone, trust slowly, carry clean dollars",
+  "overview": "South Sudan is the world's youngest country, independent since 2011 and still assembling itself after years of civil war, which means everything here runs on personal relationships, patience and knowing exactly who you are dealing with. English is the official language and Juba Arabic is what people actually speak on the street, across more than sixty language groups of which Dinka and Nuer are the largest. Cattle are wealth, greetings are long and physical, and a camera is the fastest way for a visitor to get into trouble.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 2,
+    "directness": 3,
+    "personalSpace": 2,
+    "hierarchy": 4,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "Salaam alekum",
+    "roman": "Salaam alekum",
+    "english": "Peace be with you",
+    "note": "Shake with your right hand while your left touches your own right forearm, and expect the handshake to last through several questions about your family."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Greetings here are long, physical and unskippable, and Juba Arabic carries them regardless of which of the country's sixty-odd languages someone speaks at home.",
+      "rules": [
+        {
+          "title": "Greet every person, one by one",
+          "body": "Walking into a room means shaking every hand in it, starting with the eldest, and asking after health and family before anything else — 'Salaam alekum', 'Ita kef?' (how are you), 'Ana kwes' (I'm fine). Missing someone out is noticed instantly. Handshakes are long and soft, often held while you keep talking, and men frequently follow up with a shoulder-to-shoulder bump.",
+          "severity": "essential",
+          "do": "Shake every hand in the room, eldest first, and ask after their family",
+          "dont": "Don't greet the group collectively and go straight to your point"
+        },
+        {
+          "title": "Learn Juba Arabic, not just English",
+          "body": "English is official and dominates Juba's offices, ministries and NGO compounds, but Juba Arabic is the common tongue on the street and in the markets, and a handful of words changes how you are received completely. 'Shukran' (thank you), 'kwes' (good), 'mafi' (there isn't any) and 'kam?' (how much) will carry you a long way. Outside the capital, English thins out fast.",
+          "severity": "important",
+          "do": "Learn 'Salaam alekum', 'Ita kef', 'Shukran' and 'Kam?' before you land",
+          "dont": "Don't assume everyone outside Juba speaks fluent English"
+        },
+        {
+          "title": "Elders get a title, and you'll get one too",
+          "body": "Address older people as Uncle, Auntie, Mama or Baba rather than by first name, use Chief for a traditional leader, and take ranks seriously — General, Honourable and Doctor are all used socially and matter a great deal. Meanwhile you will be called 'kawaja', foreigner, by children and sometimes adults; it is descriptive rather than hostile, and a wave and a grin is the right answer.",
+          "severity": "good-to-know",
+          "do": "Call older people Uncle, Auntie or Mama, and use military and political titles",
+          "dont": "Don't take 'kawaja' as an insult — it's a description, not an attack"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Meals are shared from a common bowl, eaten with the right hand, and mopped up with kisra, the sour sorghum flatbread that appears at almost every table.",
+      "rules": [
+        {
+          "title": "Right hand, shared bowl, torn bread",
+          "body": "Food arrives as a communal dish — kisra or asida with a stew of goat, okra, greens or Nile perch — and you tear bread with your right hand and scoop from the part of the bowl nearest you. Wash your hands first from the jug and basin that get carried round. Guests are given the meat, and eating a decent amount is how you thank the cook.",
+          "severity": "important",
+          "do": "Wash from the jug, then scoop with your right hand from your side of the bowl",
+          "dont": "Don't eat with your left hand or reach across into someone else's side"
+        },
+        {
+          "title": "Tea is a whole social institution",
+          "body": "Roadside tea ladies sell strong, very sweet shai in small glasses, often with ginger, and sitting down for one is how conversations and deals actually begin across the country. Coffee comes Sudanese-style, spiced and poured from a jebena flask. Accept when it is offered, take the glass with your right hand, and pay for the round if you were the one who invited someone.",
+          "severity": "good-to-know",
+          "do": "Accept the tea, take the glass in your right hand, and settle in to talk",
+          "dont": "Don't refuse offered tea and then expect the conversation to go anywhere"
+        },
+        {
+          "title": "Beer is fine; the homebrew is a gamble",
+          "body": "Alcohol is legal and Juba drinks, with imported Ugandan and Kenyan beers dominating the bars. Local brews are a different matter: merisa, a thick sorghum beer, is a village staple, while siko, a distilled spirit, is strong, unregulated and has caused poisonings. Public drinking is heavily male, and getting visibly drunk in front of hosts damages your standing badly and lastingly.",
+          "severity": "important",
+          "do": "Stick to bottled beer or soft drinks and keep your drinking moderate",
+          "dont": "Don't drink homemade distilled siko from a source you don't know"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Households will share whatever they have with a visitor, often more than they can spare. Turn up with something practical and never with empty hands.",
+      "rules": [
+        {
+          "title": "Bring sugar and soap, not souvenirs",
+          "body": "The gifts that mean something in a South Sudanese household are the useful ones: sugar, tea, soap, cooking oil, salt, or exercise books and pens for the children. Hand things over with your right hand or with both. If you have been hosted for several days, a discreet contribution of cash to the head of the household is completely normal and not remotely insulting.",
+          "severity": "important",
+          "do": "Arrive with sugar, tea, soap or school books and hand them over with both hands",
+          "dont": "Don't turn up at a rural home empty-handed or with a fragile souvenir"
+        },
+        {
+          "title": "Never joke about someone's cattle",
+          "body": "Among Dinka, Nuer, Mundari and other pastoralist communities cattle are wealth, status, bride price and identity all at once — men take poetic names from a favourite ox and compose songs about them. Asking how many head a family owns is like demanding to see a bank statement, and treating a herd as a photo opportunity without permission causes serious offence. Ask about cattle respectfully and you'll get a long, generous answer.",
+          "severity": "essential",
+          "do": "Ask about cattle with genuine interest and always ask before photographing them",
+          "dont": "Don't ask how many head a family owns or use a cattle camp as a backdrop"
+        },
+        {
+          "title": "Sit where you're put and stay a while",
+          "body": "Visits are unhurried, and leaving soon after eating reads as having come only for the food, so plan on hours rather than minutes. You'll be given the best chair, usually in the shade outside, and refusing it out of modesty simply confuses people. Take the seat, accept the water and the tea, and let the conversation wander wherever it wants to go.",
+          "severity": "good-to-know",
+          "do": "Take the seat you're offered and stay well past the end of the meal",
+          "dont": "Don't eat and then leave within half an hour of arriving"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "People are warm, curious and very talkative, but the politics are raw and recent, and the wrong question in the wrong company lands badly.",
+      "rules": [
+        {
+          "title": "Don't ask what tribe someone is",
+          "body": "Ethnicity was weaponised in the war that began in 2013, and asking a stranger which group they belong to reads as sorting them onto a side. People will tell you if they want you to know. In the same spirit, never carry political opinions between people, avoid naming individuals critically, and assume any conversation in a bar or a shared vehicle is overheard.",
+          "severity": "essential",
+          "do": "Let people volunteer their background and keep political opinions to yourself",
+          "dont": "Don't ask 'which tribe are you?' or repeat one person's politics to another"
+        },
+        {
+          "title": "Yes can just mean 'I heard you'",
+          "body": "Direct refusal is avoided with guests and with superiors, so warm agreement may be nothing more than politeness — 'no problem', 'tomorrow' and 'we will see' all need reconfirming. Ask open questions and get the same answer from two different people before you rely on it. Bad news often arrives indirectly through a third party, so take the hint instead of demanding a straight answer.",
+          "severity": "important",
+          "do": "Reconfirm every arrangement with a second person, and again on the day",
+          "dont": "Don't treat 'no problem, tomorrow' as a commitment you can plan around"
+        },
+        {
+          "title": "Take blunt questions in good part",
+          "body": "Personal questions arrive fast and early — your religion, whether you're married, why you have no children, what you earn — and they're curiosity and warmth rather than intrusion. A cheerful, vague answer is entirely acceptable; visible offence is not. Expect to be asked repeatedly what you think of South Sudan, and have something specific and genuine ready.",
+          "severity": "good-to-know",
+          "do": "Answer personal questions cheerfully and vaguely, then ask one back",
+          "dont": "Don't bristle at being asked your salary, religion or why you're unmarried"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Juba is more relaxed than much of the region but still conservative by international standards, and neatness carries real social weight here.",
+      "rules": [
+        {
+          "title": "Cover knees and shoulders in town",
+          "body": "Women are most comfortable in trousers or a skirt below the knee with sleeves; short skirts and shorts attract comment and unwanted attention in Juba's streets and markets. Men wear long trousers to any office, ministry or church, because shorts read as beachwear and will get you turned back at the door of some government buildings. Rural areas are more conservative again.",
+          "severity": "important",
+          "do": "Keep knees and shoulders covered in towns and wear long trousers to offices",
+          "dont": "Don't wear shorts to a ministry, a church, or a meeting of any kind"
+        },
+        {
+          "title": "Never wear camouflage",
+          "body": "Military-pattern clothing is reserved for the armed forces, and wearing it as a civilian — including a camo cap, backpack or phone case — can get you detained. The rule applies to visitors and locals alike, and it holds across the region rather than just in Juba. Plain khaki, olive or grey does exactly the same job with none of the risk.",
+          "severity": "essential",
+          "do": "Pack plain khaki or olive kit and leave every camo item at home",
+          "dont": "Don't wear or carry anything in a military camouflage pattern"
+        },
+        {
+          "title": "Clean and pressed beats expensive",
+          "body": "People dress carefully for church, work and any occasion at all, and turning up dusty and creased reads as not taking the occasion seriously — laundry and ironing are cheap and easy to arrange wherever you're staying. Sunday best is genuinely best: suits, bright dresses, polished shoes. Sunglasses come off indoors and whenever you're speaking to someone senior.",
+          "severity": "good-to-know",
+          "do": "Get your clothes pressed and take your sunglasses off when greeting someone",
+          "dont": "Don't show up at a church or a ministry in creased, dusty clothes"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Juba runs on government, oil, trade and aid, and on who knows whom. Nothing moves without a face-to-face meeting and a letter with a stamp on it.",
+      "rules": [
+        {
+          "title": "Bring clean, new US dollars",
+          "body": "The South Sudanese pound is unstable and US dollars do most of the heavy lifting, but notes must be crisp, unmarked and dated 2009 or later — torn or older bills are simply refused. Foreign cards and ATMs range from unreliable to non-existent, so bring everything you need as cash and split it between bags. Change money through your hotel or a reputable dealer, never with a street tout.",
+          "severity": "essential",
+          "do": "Carry clean post-2009 US dollar notes and change them through your hotel",
+          "dont": "Don't rely on an ATM or a card, or change money on the street"
+        },
+        {
+          "title": "Paper, stamps and letters still rule",
+          "body": "Government offices want a formal letter of introduction on headed paper, signed and stamped, plus photocopies of everything, so carry a folder of passport and visa copies at all times. Processes take days rather than hours and pressure rarely speeds them up, whereas a patient, courteous follow-up in person often does. Meetings begin late, so keep the diary loose and never schedule anything critical for a Friday afternoon.",
+          "severity": "important",
+          "do": "Carry stamped letters and passport photocopies to every official appointment",
+          "dont": "Don't expect an official process to be finished in a single visit"
+        },
+        {
+          "title": "Decisions live at the very top",
+          "body": "Authority is concentrated, so the person across the table may genuinely be unable to agree anything without their director — work out early who actually decides and ask for the meeting you need rather than accepting the one you were offered. Seniority is shown visibly: stand when a senior person enters, let them speak first, address them by title. Follow every meeting up in writing to protect everyone involved.",
+          "severity": "important",
+          "do": "Find out who actually signs off, and follow every meeting up in writing",
+          "dont": "Don't press a junior official to commit to something above their level"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Juba is a low-rise, dusty, fast-growing city where boda-bodas outnumber cars and checkpoints are part of the landscape. Move in daylight and keep your documents on you.",
+      "rules": [
+        {
+          "title": "Photography is the biggest risk you'll take",
+          "body": "Photographing bridges, government buildings, the airport, checkpoints, soldiers, police or the Nile crossings gets people detained, cameras confiscated and phones wiped, and it happens to visitors regularly. A photography permit is commonly required of tourists, so have your host or operator arrange one before you arrive. Even holding one, ask before pointing a camera at any person, and never argue with an official about it.",
+          "severity": "essential",
+          "do": "Have a permit arranged, and ask permission before every single photograph",
+          "dont": "Don't photograph bridges, the airport, uniforms or anything official"
+        },
+        {
+          "title": "Carry ID and move in daylight",
+          "body": "Checkpoints are routine and officials will ask for your passport or a certified copy, so keep documents on you and hand them over politely without argument. Road travel between towns after dark is dangerous and generally banned by employers and the UN, and curfews in Juba come and go, so ask locally every week. Boda-boda motorbikes are the fastest way around Juba and the easiest way to get hurt — agree the fare first and insist on a helmet.",
+          "severity": "essential",
+          "do": "Keep your passport or a certified copy on you and finish travel before dusk",
+          "dont": "Don't drive between towns at night or argue with a checkpoint officer"
+        },
+        {
+          "title": "Sunday is church, and it takes hours",
+          "body": "South Sudan is majority Christian and Sunday services run long, loud and joyful, with singing, dancing and several separate collections. Being invited is common and going is genuinely worth it: dress smartly, bring a note for the offering, and expect to be introduced to the congregation and possibly asked to say a few words. Government offices and many businesses are closed Sunday and quiet from Saturday afternoon.",
+          "severity": "good-to-know",
+          "do": "Say yes to a church invitation, dress well, and bring a note for the collection",
+          "dont": "Don't slip out halfway through — a service runs two hours or more"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Christianity, traditional belief and a small Muslim minority sit side by side, and the war is the sensitivity that outranks absolutely everything else.",
+      "rules": [
+        {
+          "title": "The civil war is not small talk",
+          "body": "The fighting that broke out in December 2013 killed hundreds of thousands and displaced millions, and nearly everyone you meet lost someone or was displaced themselves. People may speak about it openly and at length, but that is their choice to make rather than your question to ask. Never take a position on the country's leaders or the peace agreement in a public place, and never record someone describing what happened to them without asking first.",
+          "severity": "essential",
+          "do": "Let people tell you what they want to tell you, and listen without steering",
+          "dont": "Don't offer your analysis of South Sudanese politics in a bar or a vehicle"
+        },
+        {
+          "title": "Don't stare at facial scars",
+          "body": "The forehead scarring you may see — parallel lines among Nuer, a V or arc among some Dinka — is gaar, the mark of initiation into adulthood, and the practice is declining sharply among younger people. Staring at it, touching it or photographing someone's face without permission is offensive. If you're curious, ask a friend to explain rather than interrogating the person wearing them.",
+          "severity": "important",
+          "do": "Ask a friend to explain gaar rather than questioning a stranger about theirs",
+          "dont": "Don't photograph or comment on someone's facial scarring uninvited"
+        },
+        {
+          "title": "Same-sex relations are illegal",
+          "body": "South Sudan's penal code criminalises same-sex acts with prison sentences of up to ten years, and church-led social attitudes are strongly opposed, so there is no visible LGBTQ+ life and disclosure is genuinely unsafe. Public affection between couples is uncommon in any case, so discretion is the norm for everyone. Note the flip side: men holding hands in the street is ordinary friendship here and carries no romantic meaning at all.",
+          "severity": "essential",
+          "do": "Keep relationships private; public affection isn't done by any couple here",
+          "dont": "Don't come out to new acquaintances or assume any space is safe"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a Juba office with six people in it. What's your opening move?",
+      "options": [
+        "Shake every hand, starting with the eldest, and ask after families",
+        "Wave to the room and ask for the person you came to see",
+        "Wait by the door to be formally introduced",
+        "Announce yourself in English and hand over your business card"
+      ],
+      "answer": 0,
+      "explain": "Individual greetings are non-negotiable and skipping anyone is noticed immediately. The handshake is long, soft, and comes with questions about health and family.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You're packing for two weeks in Juba and Terekeka. Which item stays home?",
+      "options": [
+        "Long trousers in plain khaki",
+        "A collared shirt for meetings",
+        "Your camouflage-print daypack",
+        "A wide-brimmed sun hat"
+      ],
+      "answer": 2,
+      "explain": "Military camouflage is reserved for the armed forces, and civilians carrying it — even as a bag or a cap — risk being detained. Plain khaki or olive is fine.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "You want a photograph of the Nile bridge in Juba. What's the right call?",
+      "options": [
+        "Take it quickly from inside a moving car",
+        "Ask a soldier's permission before shooting",
+        "Don't — bridges and crossings are off-limits to cameras",
+        "Shoot it at dawn when nobody's around"
+      ],
+      "answer": 2,
+      "explain": "Bridges, the airport, government buildings and anyone in uniform are all off-limits. Cameras get confiscated and people get held, and arguing makes it worse.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "You've brought US dollars to change in Juba. Which notes will be refused?",
+      "options": [
+        "Fifty-dollar bills",
+        "Anything larger than a twenty",
+        "New notes still in their bank wrapper",
+        "Notes printed before 2009, or with tears"
+      ],
+      "answer": 3,
+      "explain": "Dealers across the region only take crisp, unmarked notes dated 2009 or later. Older or damaged bills are simply handed back, whatever their face value.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "You're staying with a family near Bor for a few days. What do you bring?",
+      "options": [
+        "A framed photograph of your home city",
+        "A bottle of imported whisky",
+        "Sugar, tea, soap and school exercise books",
+        "Nothing — offering goods implies they're poor"
+      ],
+      "answer": 2,
+      "explain": "Practical staples are the gifts that actually help a household, and a discreet cash contribution after a long stay is normal rather than insulting.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Your counterpart says 'no problem, tomorrow' about a permit you need. How do you plan?",
+      "options": [
+        "Treat it as confirmed and book your onward flight",
+        "Reconfirm with someone else and build in slack",
+        "Push for a written commitment on the spot",
+        "Assume it's a refusal and give up on it"
+      ],
+      "answer": 1,
+      "explain": "Direct refusal is avoided, so friendly agreement often means 'I heard you'. Checking with a second person and leaving spare days is how things actually get done.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "A colleague starts telling you where he was in December 2013. What do you do?",
+      "options": [
+        "Ask which side his family supported",
+        "Change the subject to spare him the memory",
+        "Listen, don't steer, and don't record it",
+        "Offer your view on who was responsible"
+      ],
+      "answer": 2,
+      "explain": "Almost everyone lost someone in the war. Telling you is their choice, and following their lead without questions, opinions or a recorder is the respectful response.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "A shared bowl of kisra and goat stew arrives at the table. How do you eat?",
+      "options": [
+        "Tear the bread with your right hand and scoop from your side",
+        "Wait for a fork and a separate plate to be brought",
+        "Take a portion from the middle where the meat is",
+        "Use both hands to tear the bread evenly"
+      ],
+      "answer": 0,
+      "explain": "Eating is right-handed and you work the section of the bowl in front of you. Reaching across to someone else's side or into the middle is poor manners.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "You're at a Mundari cattle camp near Terekeka and the light is perfect. What comes first?",
+      "options": [
+        "Shoot fast before the light goes, then ask",
+        "Permission from the camp's owner, and a fee if one is asked for",
+        "A donation to the nearest church",
+        "A signed release form from each herder"
+      ],
+      "answer": 1,
+      "explain": "Cattle are wealth and identity, not scenery. Permission from whoever runs the camp, and a payment if requested, is the difference between a welcome and a confrontation.",
+      "difficulty": 3,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You've been invited to a Sunday service in Juba. What should you expect?",
+      "options": [
+        "A quiet forty-five minutes, then coffee",
+        "A service in Arabic that visitors don't attend",
+        "Men and women worshipping in separate buildings",
+        "Two hours or more of singing, several collections, and an introduction"
+      ],
+      "answer": 3,
+      "explain": "Services are long, loud and joyful, with multiple collections, and visitors are routinely introduced to the congregation. Dress smartly and bring a note for the offering.",
+      "difficulty": 2,
+      "category": "publicLife"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Salaam alekum",
+      "roman": "Salaam alekum",
+      "english": "Peace be with you (hello)",
+      "context": "Opens every conversation; the reply is 'Alekum salaam'"
+    },
+    {
+      "native": "Shukran",
+      "roman": "Shukran",
+      "english": "Thank you",
+      "context": "Add 'ktir' to make it thank you very much"
+    },
+    {
+      "native": "Min fadlak",
+      "roman": "Min fadlak",
+      "english": "Please",
+      "context": "Understood everywhere; 'min fadlik' to a woman"
+    },
+    {
+      "native": "Ma'alesh",
+      "roman": "Ma'alesh",
+      "english": "Sorry / never mind",
+      "context": "For a small apology, or to say 'never mind, it's fine'"
+    },
+    {
+      "native": "Ma'a salaama",
+      "roman": "Ma'a salaama",
+      "english": "Goodbye (go in peace)",
+      "context": "The standard farewell, said with a handshake"
+    },
+    {
+      "native": "Ita kef?",
+      "roman": "Ita kef?",
+      "english": "How are you?",
+      "context": "Part of every greeting; answer 'Ana kwes' — I'm fine"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Shake every hand in the room, eldest first, every single time",
+    "Bring clean US dollars dated 2009 or later — worn notes get refused",
+    "No camouflage clothing, not even a cap or a phone case",
+    "Never photograph bridges, airports, uniforms or government buildings",
+    "Right hand for eating, giving and receiving — always",
+    "Finish road travel before dark and carry your passport copy"
+  ],
+  "taboos": [
+    {
+      "title": "Asking someone's tribe",
+      "why": "Ethnicity was the fault line of the civil war, so a stranger asking reads as sorting people onto sides, and the answer can put the person at risk."
+    },
+    {
+      "title": "Wearing camouflage",
+      "why": "Military pattern is reserved for the armed forces, and civilians wearing it — including a camo cap or daypack — are regularly detained."
+    },
+    {
+      "title": "Photographing officials or infrastructure",
+      "why": "Cameras get confiscated and people held for hours or days. Bridges, the airport, checkpoints and anyone in uniform are all completely off-limits."
+    },
+    {
+      "title": "Counting a family's cattle",
+      "why": "Cattle are wealth, bride price and identity in pastoralist communities, so asking how many someone owns is like demanding to see their bank balance."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Handshake with your left hand on your own right forearm",
+      "meaning": "Added respect, used with elders and officials; the standard formal greeting",
+      "warning": false
+    },
+    {
+      "gesture": "Beckoning with your palm up and a curled finger",
+      "meaning": "How you call an animal; beckon with the whole hand, palm down, fingers scooping",
+      "warning": true
+    },
+    {
+      "gesture": "Pointing the soles of your feet at someone",
+      "meaning": "Disrespectful, especially towards an elder; sit with your feet flat or tucked back",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "South Sudan is the world's youngest country: it voted for independence in January 2011 and raised its own flag that July.",
+    "An aerial survey in 2023 found around six million antelope moving across the Boma and Badingilo landscapes — the largest land mammal migration on earth.",
+    "The national basketball team reached the Olympics in 2024, barely a decade after the country existed at all, and came within a point of beating the United States in a warm-up game.",
+    "The Sudd, the vast swamp where the White Nile spreads out and loses itself, is one of the largest wetlands on the planet and defeated nearly every nineteenth-century expedition that tried to row through it."
+  ],
+  "tipping": {
+    "summary": "No formal tipping culture, but small notes for good service are welcome and remembered",
+    "restaurant": "Round up, or 10% in Juba hotel restaurants",
+    "taxi": "Agree the fare before you get in; no tip",
+    "hotel": "A dollar or two for porters and cleaners",
+    "cafeBar": "Round up at a tea stall; nothing expected"
+  },
+  "bestPhrase": "Ita kef? (How are you?)"
+}

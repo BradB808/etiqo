@@ -1,0 +1,464 @@
+{
+  "id": "ua",
+  "tagline": "Warm hosts, hard history, and an app for air raids",
+  "overview": "Ukraine is a country of enormous private warmth and almost no public small talk: strangers do not smile, service is brisk, and then the moment you are inside someone's kitchen you cannot leave without eating three times. Since February 2022 it has also been a country at war, under nationwide martial law, with a nightly curfew, air raid alerts, power cuts and one of the heaviest landmine problems on earth, and none of that is background detail for a visitor. Getting the culture right here starts with getting the names right: it is Ukraine, not the Ukraine, and Kyiv, not Kiev.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 4,
+    "directness": 4,
+    "personalSpace": 3,
+    "hierarchy": 3,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "Добрий день",
+    "roman": "Dobryi den",
+    "english": "Good day",
+    "note": "A firm handshake with direct eye contact between men; wait for a Ukrainian woman to offer her hand, and take your glove off first."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Ukrainian greetings are short, unsmiling and perfectly friendly. Which language you reach for carries more weight than how warmly you say it.",
+      "rules": [
+        {
+          "title": "Dobryi den covers almost everything",
+          "body": "Добрий день, dobryi den, works from mid-morning to evening with anyone; доброго ранку for the morning, привіт only with friends. Say it out loud entering a shop, a lift or a café rather than going straight to your request. A few Ukrainian words from a foreigner are noticed and appreciated far out of proportion to the effort, and nobody expects your accent to be good.",
+          "severity": "important",
+          "do": "Open with dobryi den in shops, taxis and offices before anything else",
+          "dont": "Default to Russian greetings because you think they will be understood"
+        },
+        {
+          "title": "Pan and pani, or name plus patronymic",
+          "body": "Пан and пані, the Ukrainian Mr and Ms, are standard and have fully replaced the Soviet-era forms. In formal, academic and older settings you will meet first name plus patronymic, so Olena Ivanivna, and you should mirror it. Kyiv's tech and startup world runs on first names and casual English, so read the room rather than applying one rule everywhere.",
+          "severity": "good-to-know",
+          "do": "Use pan or pani plus the surname until you are told to drop it",
+          "dont": "Use a bare first name with an older official or an academic"
+        },
+        {
+          "title": "Never shake hands across a threshold",
+          "body": "Shaking hands or passing anything over a doorway is a genuine superstition that Ukrainians of all ages still observe, so step fully inside or wait for the other person to come out. Handshakes are firm, direct and between men by default; a Ukrainian woman may or may not offer her hand, so wait for hers. Gloves come off, and so does your hat indoors.",
+          "severity": "good-to-know",
+          "do": "Step inside the flat first, then shake hands and say hello properly",
+          "dont": "Reach across an open doorway to shake someone's hand"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Ukrainian hosts cook for twice the number of people present and treat your fullness as a challenge. Toasting has a structure, and one of the toasts has changed meaning since 2022.",
+      "rules": [
+        {
+          "title": "Borshch is Ukrainian, and this matters",
+          "body": "UNESCO listed the culture of Ukrainian borshch as intangible heritage in urgent need of safeguarding in 2022, and calling it Russian soup is a genuine offence rather than a pedantic slip. The same goes for varenyky, salo and holubtsi. Praise the food specifically and by name, expect to be given a second helping you did not ask for, and accept it at least once.",
+          "severity": "important",
+          "do": "Ask whose recipe the borshch is; every family insists theirs is the real one",
+          "dont": "Describe Ukrainian dishes as Russian, even casually"
+        },
+        {
+          "title": "The silent toast is not optional",
+          "body": "Toasts run in a sequence and horilka is drunk in one with something to chase it. Будьмо, budmo, meaning let us be, is the classic and gets a shouted hey back. Since 2022 almost every gathering includes a toast to the fallen and to those defending the country, drunk standing, in silence, with no clinking; do not raise a joke immediately afterwards. Empty bottles go under the table, never back onto it.",
+          "severity": "important",
+          "do": "Stand, stay silent and do not clink for the toast to the fallen",
+          "dont": "Clink glasses or crack a joke during the memorial toast"
+        },
+        {
+          "title": "The night ends earlier than you think",
+          "body": "Under martial law, alcohol sales are restricted by hour and the rules are set regionally, so a shop that sold you wine in Lviv at nine may refuse in Kyiv, and some oblasts restrict spirits far more tightly. Bars and restaurants close well before curfew so that staff and customers can get home. Plan dinner for seven or eight rather than ten, and buy anything you want for later in the afternoon.",
+          "severity": "important",
+          "do": "Check the local alcohol hours and book dinner early enough to get home",
+          "dont": "Assume you can pick up a bottle late or stay out until the small hours"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Being invited into a Ukrainian home is a real step and the household will spend beyond its means on you. Two small rules, about shoes and about flower arithmetic, carry disproportionate weight.",
+      "rules": [
+        {
+          "title": "Shoes off, slippers on, always",
+          "body": "Outdoor shoes come off the second you step into a flat, no matter how briefly you are staying or how clean the streets look, and a pile of tapochky slippers will be pushed towards you. Refusing the slippers and padding around in socks is fine; keeping your boots on is not, and your host will be too polite to insist twice.",
+          "severity": "essential",
+          "do": "Take your shoes off in the hallway and put on the slippers offered",
+          "dont": "Step into a Ukrainian flat in outdoor shoes, even for two minutes"
+        },
+        {
+          "title": "Flowers in odd numbers only",
+          "body": "Even-numbered bouquets are for funerals and for laying at graves, and handing your host a dozen roses lands badly. Buy three, five, seven or nine, and buy them from one of the flower kiosks that are open on almost every corner. Cake, good coffee, chocolate and wine are all safe alternatives, and are handed over once you are inside rather than in the doorway.",
+          "severity": "important",
+          "do": "Ask the florist for an odd number: three, five or seven stems",
+          "dont": "Turn up with an even-numbered bouquet, which reads as funeral flowers"
+        },
+        {
+          "title": "The best gift is the collection",
+          "body": "Most social gatherings now double as a збір, a fundraiser for a drone, a pickup truck, a tourniquet order or a specific unit, and hosts will mention it without pressure. Contributing something, even modestly, means more than any imported present. During blackouts, power banks, headlamps, good batteries and thermal socks were genuinely the most useful things a visitor could bring.",
+          "severity": "good-to-know",
+          "do": "Chip in to the zbir your host mentions rather than buying a fancy gift",
+          "dont": "Make a show of your donation or ask for a photo of the handover"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Ukrainians are direct, unsentimental and much warmer than their resting faces suggest. The main thing a visitor has to learn is when to stop asking questions.",
+      "rules": [
+        {
+          "title": "No smiling at strangers is not hostility",
+          "body": "A smile at a stranger reads as odd or insincere here, and shop and café staff are brisk rather than performatively friendly; none of it is aimed at you. Speech is direct: you will get a plain no, a plain criticism and a plain answer, without cushioning. Match it. Once you are a guest rather than a customer, the temperature changes completely and permanently.",
+          "severity": "good-to-know",
+          "do": "Be direct and matter-of-fact; it reads as respect rather than coldness",
+          "dont": "Read brisk service or an unsmiling face as rudeness"
+        },
+        {
+          "title": "Let them raise the war",
+          "body": "Almost everyone has lost someone, been displaced or has family serving, and many will talk about it readily. Asking a stranger to describe the worst day of their life, or opening with how the war is going, is intrusive. Follow rather than lead, ask about their city and their work, and never offer your own view on which territory should be traded away or whether Ukraine can win.",
+          "severity": "essential",
+          "do": "Ask about their city and their work, and follow wherever they take it",
+          "dont": "Offer your peace plan or ask a stranger to relive a bombardment"
+        },
+        {
+          "title": "Language and place names are political",
+          "body": "Millions of Ukrainians grew up speaking Russian and switched to Ukrainian after 2022; plenty still speak Russian at home, particularly in the south and east, and that is their business rather than yours. Never assume Russian, never suggest the two cultures are basically the same, and use the Ukrainian spellings: Kyiv, Lviv, Odesa with one s, Kharkiv. And it is Ukraine, never the Ukraine.",
+          "severity": "essential",
+          "do": "Write and say Kyiv, Lviv, Odesa and Kharkiv, and drop the definite article",
+          "dont": "Tell a Ukrainian that Ukrainians and Russians are basically one people"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Ukrainians dress noticeably well, and kept doing it through blackouts and displacement partly as a point of pride. Churches and wartime rules add two specific constraints.",
+      "rules": [
+        {
+          "title": "Kyiv is better dressed than you are",
+          "body": "Grooming and clothes are taken seriously across the country and especially in Kyiv, Lviv and Odesa, where people turn out sharply for a coffee. Technical outdoor gear, hiking sandals and cargo shorts mark you as a foreigner instantly and get you noticeably worse service. Pack one decent outfit and proper shoes; you will need them for restaurants, theatres and any office.",
+          "severity": "good-to-know",
+          "do": "Bring smart shoes and one good outfit; Ukrainians dress up for everything",
+          "dont": "Live in hiking gear and expect the same welcome in a good restaurant"
+        },
+        {
+          "title": "Churches: heads covered, phones down",
+          "body": "In Orthodox and Greek Catholic churches, and strictly at monasteries such as the Kyiv Pechersk Lavra and Pochaiv, women cover their heads with a scarf, everyone covers shoulders and knees, and men take their hats off. There are usually no pews, so people stand throughout. Keep your hands out of your pockets, do not talk, and never turn your back on the iconostasis for a photograph.",
+          "severity": "important",
+          "do": "Carry a scarf for monasteries and stand quietly through the liturgy",
+          "dont": "Wear shorts into a monastery or photograph a service without permission"
+        },
+        {
+          "title": "Leave the camouflage at home",
+          "body": "Civilians wearing military-pattern clothing is discouraged in wartime Ukraine and will get you stopped and questioned at checkpoints, which is a waste of everyone's afternoon. The embroidered vyshyvanka is the opposite case: buying and wearing one is warmly received, not appropriation, and it has its own national day on the third Thursday of May, when the whole country wears one to work.",
+          "severity": "important",
+          "do": "Buy a real vyshyvanka and wear it; it is taken as a compliment",
+          "dont": "Wear camouflage or military-surplus clothing as a civilian"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Ukrainian professional culture is punctual, direct and startlingly resilient. Meetings continue through alerts, generators and outages, and the expected response from a foreign counterpart is practicality rather than sympathy.",
+      "rules": [
+        {
+          "title": "Be on time and get to the point",
+          "body": "Punctuality is expected and lateness reads as disorganisation. Meetings open with a handshake round the table, business cards are still exchanged in older sectors, and the conversation goes to substance quickly with very little warm-up. Ukrainians will tell you directly if your proposal is weak, which is information, not an insult.",
+          "severity": "important",
+          "do": "Arrive on time, shake every hand, and lead with the substance",
+          "dont": "Fill twenty minutes with pleasantries before reaching the point"
+        },
+        {
+          "title": "Work continues through the alerts",
+          "body": "Calls get paused for air raid alerts, teams move to shelters and offices run on generators and Starlink through blackouts; schedules slip by hours and then everything is delivered. The right response is a shrug and a rescheduled slot, not a long expression of sympathy or a renegotiated timeline. Build buffer into deadlines and let your Ukrainian counterparts tell you what they need.",
+          "severity": "important",
+          "do": "Say no problem, agree a new time, and carry on exactly as before",
+          "dont": "Treat an air alert as a reason to question the team's reliability"
+        },
+        {
+          "title": "The digital state is genuinely ahead",
+          "body": "Diia, the government app, carries a legally valid passport, driving licence and tax number on your phone, and many state services are entirely online. The IT sector is huge, works Western hours and communicates in fluent English on Slack and Zoom. Note that martial law imposes currency controls on outbound transfers, so check with a Ukrainian accountant before structuring payments.",
+          "severity": "good-to-know",
+          "do": "Ask counterparts about Diia and expect fully digital paperwork",
+          "dont": "Assume you can move money out of Ukraine as freely as into it"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Daily life in Ukraine is organised around three things a visitor must internalise before arriving: the curfew, the alert system and the mines. Everything else, from transport to payments, is easier here than in most of Europe.",
+      "rules": [
+        {
+          "title": "Curfew is law, and it is enforced",
+          "body": "Nationwide martial law has been in force since February 2022 and every region sets a curfew, typically around midnight to 05:00 and considerably wider near the front. Being outside during curfew means being stopped and held until morning at best. Check the exact hours for the city you are in on the day, aim to be indoors thirty minutes early, and carry your original passport at all times for checkpoint ID checks.",
+          "severity": "essential",
+          "do": "Learn the local curfew hours on arrival and be inside well before them",
+          "dont": "Walk home after midnight assuming curfew is only for locals"
+        },
+        {
+          "title": "Install the alert app, use the shelter",
+          "body": "Download Повітряна тривога, the Air Alert app, plus your city's Telegram alert channel, and keep mobile data on. When the siren sounds, go to the nearest shelter or metro station; if you cannot, use the two-walls rule and stay away from windows. Shops, museums and metro services pause during alerts. Filming air defence at work, checkpoints, troop movements or the aftermath of a strike before officials clear it is prohibited and people are detained for it regularly.",
+          "severity": "essential",
+          "do": "Keep the Air Alert app running and head for the metro when it sounds",
+          "dont": "Film air defence, a checkpoint or a fresh strike site, even for yourself"
+        },
+        {
+          "title": "Ukraine is heavily mined",
+          "body": "Ukraine is among the most heavily mined countries in the world, and that includes farmland, forests, riverbanks and roadside verges far from the current front line. Stay on tarmac and marked paths, obey the red signs with a skull on them, never enter a de-occupied area without official guidance, and never pick up an unfamiliar object. Do not take a shortcut across a field for a photograph.",
+          "severity": "essential",
+          "do": "Stay on marked paths and hard surfaces and obey every red mine sign",
+          "dont": "Walk into a field, a wood or a de-occupied village to look around"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Ukraine is largely Orthodox, with Greek Catholicism dominant in Galicia and a deep Jewish history that still draws tens of thousands of pilgrims to Uman each autumn. History and symbols are governed by law here as much as by manners.",
+      "rules": [
+        {
+          "title": "Russian and Soviet symbols are illegal",
+          "body": "The St George ribbon and the Z symbol are banned by law, and Soviet and Nazi symbols including the hammer and sickle have been prohibited since the 2015 decommunisation laws. Publicly denying or justifying Russian armed aggression is a criminal offence. Do not bring Russian souvenirs into the country, do not wear Soviet-nostalgia clothing, and do not treat any of this as an interesting debate.",
+          "severity": "essential",
+          "do": "Leave anything Soviet or Russian-branded at home, including as a joke",
+          "dont": "Wear or carry a St George ribbon, a Z or a hammer and sickle"
+        },
+        {
+          "title": "The Holodomor is not up for debate",
+          "body": "The famine engineered in 1932 and 1933 killed millions of Ukrainians and is commemorated on the fourth Saturday of November, when people put a lit candle in the window. Calling it a myth, or just Soviet agricultural policy, is deeply offensive. The same applies to Crimea and the occupied territories, which Ukrainians consider Ukraine, full stop, rather than a complicated question.",
+          "severity": "essential",
+          "do": "Light a candle in the window if you are here for Holodomor Remembrance Day",
+          "dont": "Argue that the famine or the 2014 annexation is historically ambiguous"
+        },
+        {
+          "title": "LGBTQ+: legal, and unevenly welcomed",
+          "body": "Same-sex activity has been legal since 1991 and attitudes have shifted markedly since 2022, partly because LGBTQ+ Ukrainians serve openly in the armed forces; there is still no same-sex marriage or civil partnership, though a bill has been repeatedly debated. Kyiv, Lviv and Odesa have visible queer scenes. Outside the big cities, public affection can draw hostility, so read the setting.",
+          "severity": "important",
+          "do": "Expect an easy time in Kyiv and Lviv and more caution in small towns",
+          "dont": "Assume legal status means uniform acceptance across the whole country"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You walk into a café in Lviv. What is the best opener?",
+      "options": [
+        "Zdravstvuyte, since almost everyone understands Russian",
+        "English straight away, and hope someone speaks it",
+        "A silent nod and a finger at the menu",
+        "Dobryi den, which works with anyone anywhere in the country"
+      ],
+      "answer": 3,
+      "explain": "Добрий день is the universal daytime greeting and a few Ukrainian words from a foreigner land far better than fluent Russian, especially in the west.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "Your host opens the flat door and puts out a hand while you are still on the landing. What do you do?",
+      "options": [
+        "Step fully inside first, then shake hands",
+        "Shake straight away; leaving a hand hanging is worse",
+        "Shake with both hands to show extra warmth",
+        "Take your shoes off on the landing and then shake"
+      ],
+      "answer": 0,
+      "explain": "Shaking hands or passing anything across a threshold is a superstition Ukrainians of every age still keep. Step in, then greet properly.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "At a dinner in Kyiv someone stands with a glass, the room falls silent and nobody clinks. What is happening?",
+      "options": [
+        "The birthday toast, which is always taken standing",
+        "A toast thanking the hosts for the meal",
+        "The toast to the fallen and the defenders, drunk standing and in silence",
+        "A signal that the meal is finished and people should leave"
+      ],
+      "answer": 2,
+      "explain": "Since 2022 this toast is part of almost every gathering. Stand, stay quiet, do not clink, and do not follow it with a joke.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You are buying flowers for a Ukrainian host. How many stems?",
+      "options": [
+        "Twelve, the classic bouquet size",
+        "An odd number: three, five or seven",
+        "It does not matter as long as they are not red",
+        "Two, one for each member of the couple"
+      ],
+      "answer": 1,
+      "explain": "Even-numbered bouquets are for funerals and graves, so a dozen roses arrives looking like a wreath. Odd numbers only, and hand them over inside the flat.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Your taxi driver mentions his brother is serving near the front. What is the right move?",
+      "options": [
+        "Ask how he thinks the war ends and offer your own analysis",
+        "Ask him to describe the worst thing his brother has seen",
+        "Ask about his brother if he keeps talking, and let him steer the conversation",
+        "Change the subject to football to spare him the topic"
+      ],
+      "answer": 2,
+      "explain": "Almost everyone has a story and many want to tell it, but on their terms. Follow rather than lead, and keep your geopolitical opinions to yourself.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You are visiting the Kyiv Pechersk Lavra in July. What do you wear?",
+      "options": [
+        "Anything clean; much of it functions as a museum complex",
+        "Knees and shoulders covered, a scarf if you are a woman, hat off if you are a man",
+        "Shorts are fine as long as your shoulders are covered",
+        "All black, as you would for a funeral"
+      ],
+      "answer": 1,
+      "explain": "Monasteries enforce this properly. There are few pews, so you stand through the service, keep your hands out of your pockets and do not photograph the liturgy.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your morning call with a Kyiv team is cut short: they are moving to the shelter. What is the professional response?",
+      "options": [
+        "Ask them to stay on the line; it is only a siren",
+        "Escalate to their management about project risk",
+        "Spend ten minutes expressing sympathy when they come back",
+        "Say no problem, agree a new time, and carry on as normal"
+      ],
+      "answer": 3,
+      "explain": "Ukrainian teams work through alerts, blackouts and generators and deliver anyway. Practicality is respectful; extended sympathy and questioned timelines are not.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "It is 23:40 in Kharkiv and you are two streets from your flat. What matters most?",
+      "options": [
+        "Curfew: get indoors now, because being out during it means being detained",
+        "Nothing; curfew applies only to Ukrainian citizens",
+        "You may be fined but you can keep walking",
+        "Only vehicles are restricted overnight, not pedestrians"
+      ],
+      "answer": 0,
+      "explain": "Curfew under martial law is typically around midnight to 05:00, wider near the front, and applies to everyone. Being stopped after it means a night in custody at best.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "Air defence starts working loudly over your neighbourhood and your phone is in your hand. What do you do?",
+      "options": [
+        "Film it; footage like this is extraordinary",
+        "Film it but wait a day before posting anything",
+        "Put the phone away and get to a shelter; filming air defence is prohibited",
+        "Take stills rather than video, which is allowed"
+      ],
+      "answer": 2,
+      "explain": "Filming air defence, checkpoints, troop movements or fresh strike sites is banned because it helps target correction. People are detained for it regularly.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "A friend offers to bring you a souvenir decorated with a St George ribbon as a historical item. What is the problem?",
+      "options": [
+        "Nothing; it is a Second World War commemorative symbol",
+        "It is banned in Ukraine and reads as open support for the invasion",
+        "It is acceptable in the east but not in the west",
+        "It only creates difficulties for Ukrainian citizens, not visitors"
+      ],
+      "answer": 1,
+      "explain": "The St George ribbon and the Z are prohibited by law, along with Soviet and Nazi symbols. Bringing one in is a legal problem, not just a social one.",
+      "difficulty": 2,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Добрий день",
+      "roman": "Dobryi den",
+      "english": "Good day / hello",
+      "context": "The all-purpose greeting from mid-morning until evening"
+    },
+    {
+      "native": "Дякую",
+      "roman": "Diakuiu",
+      "english": "Thank you",
+      "context": "Дуже дякую, duzhe diakuiu, is thank you very much"
+    },
+    {
+      "native": "Будь ласка",
+      "roman": "Bud laska",
+      "english": "Please / you're welcome",
+      "context": "Does double duty for please and for don't mention it"
+    },
+    {
+      "native": "Вибачте",
+      "roman": "Vybachte",
+      "english": "Sorry / excuse me",
+      "context": "For apologies and for squeezing past on the metro"
+    },
+    {
+      "native": "До побачення",
+      "roman": "Do pobachennia",
+      "english": "Goodbye",
+      "context": "Formal farewell; бувай, buvai, works with friends"
+    },
+    {
+      "native": "Слава Україні!",
+      "roman": "Slava Ukraini",
+      "english": "Glory to Ukraine",
+      "context": "A salute, not a hello; the reply is Героям слава"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Say Kyiv, Lviv, Odesa and Kharkiv, and never 'the Ukraine'",
+    "Install the Air Alert app and learn your city's curfew hours",
+    "Shoes off the moment you step into a Ukrainian flat",
+    "Buy flowers in odd numbers; even bouquets are for graves",
+    "Never film air defence, checkpoints or the aftermath of a strike",
+    "Cards work almost everywhere, including village shops; tip 10 percent"
+  ],
+  "taboos": [
+    {
+      "title": "Saying 'the Ukraine' or 'Kiev'",
+      "why": "Both are read as the Russian imperial framing of the country. Ukrainians notice immediately, and correcting yourself once you know is far better than defending the habit."
+    },
+    {
+      "title": "Russian and Soviet symbols",
+      "why": "The St George ribbon, the Z, the hammer and sickle and Nazi symbols are all prohibited by law, and publicly justifying the invasion is a criminal offence."
+    },
+    {
+      "title": "Filming strikes, air defence or checkpoints",
+      "why": "Footage helps the attacker correct their aim, so it is banned outright. Police and passers-by both intervene, and detention while your phone is examined is routine."
+    },
+    {
+      "title": "Offering your own peace plan",
+      "why": "Suggesting which regions Ukraine should give up, to a country where nearly everyone has lost someone, ends a conversation and a friendship in the same sentence."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Slava Ukraini, Heroiam slava",
+      "meaning": "Glory to Ukraine, glory to the heroes: an exchange rather than a greeting, and the official salute of the armed forces. Learn the reply before you use it.",
+      "warning": false
+    },
+    {
+      "gesture": "Shaking hands over a threshold",
+      "meaning": "Considered genuinely unlucky, and Ukrainians will physically pull you inside first. Step in, then shake.",
+      "warning": true
+    },
+    {
+      "gesture": "The fig: thumb between index and middle finger",
+      "meaning": "Means you will get absolutely nothing. It is rude rather than obscene, but it is not a playful gesture.",
+      "warning": true
+    }
+  ],
+  "funFacts": [
+    "Arsenalna on the Kyiv metro is the deepest underground station in the world at 105.5 metres, and its platforms double as an air-raid shelter.",
+    "UNESCO added the culture of Ukrainian borshch to its list of heritage in urgent need of safeguarding in 2022, which turned a soup into a statement.",
+    "Ukraine's Diia app puts a legally valid passport and driving licence on your phone, making it one of the first countries where the digital version is the real document.",
+    "The embroidered vyshyvanka has its own national day on the third Thursday of May, when offices, schools and parliament fill up with embroidered shirts."
+  ],
+  "tipping": {
+    "summary": "10 percent is standard and rarely included, and almost everywhere takes cards",
+    "restaurant": "10 percent, in cash or added on the card terminal",
+    "taxi": "Round up; Bolt and Uklon both have an in-app tip",
+    "hotel": "50 to 100 hryvnia a bag or per night for housekeeping",
+    "cafeBar": "Round up, or drop the coins in the jar by the till"
+  },
+  "bestPhrase": "Дякую (Dya-koo-yu) is thank you, and saying it in Ukrainian rather than Russian matters"
+}

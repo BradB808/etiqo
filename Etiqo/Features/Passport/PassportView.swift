@@ -1,17 +1,13 @@
 import SwiftUI
 
-// MARK: - Cover inks
-//
-// The passport cover is always dark, whatever the system appearance, so it uses fixed
-// inks rather than the adaptive tokens — foil has to read as foil on violet in both schemes.
-private enum PassportInk {
-    static let foil       = Color(hex: "#E9C766")   // CU.C.gold, dark-scheme value
-    static let foilBright = Color(hex: "#F7E3B0")
-    static let jade       = Color(hex: "#35D6BE")   // CU.C.jade, dark-scheme value
-    static let paper      = Color(hex: "#F8F5F2")
-}
-
 // MARK: - Passport
+//
+// The passport is the one screen in the app that is an object rather than a document. It is a
+// book you hold and turn, not a scroll of cards: a hard cover, a data page, endorsements, then
+// a spread of inked entries, one leaf per continent.
+//
+// Everything on the printed pages uses PassportInk rather than the app's adaptive tokens. Paper
+// is paper in both appearances, so adaptive text would come out white-on-ivory at night.
 
 struct PassportView: View {
     @Environment(ContentStore.self) private var content
@@ -28,58 +24,108 @@ struct PassportView: View {
     private var regionTotal: Int { ContentStore.continentOrder.count }
     private var totalCountries: Int { content.countries.count }
 
-    /// Every stamped country, most recent first, paired with the day it was earned.
-    private var recentStamps: [(country: Country, date: Date)] {
-        progress.data.countries
-            .compactMap { (id, p) -> (Country, Date)? in
-                guard let earned = p.stampedAt, let c = content.country(id) else { return nil }
-                return (c, earned)
-            }
-            .sorted { $0.1 > $1.1 }
-            .prefix(10)
-            .map { (country: $0.0, date: $0.1) }
+    /// The day the passport was issued: the first day with any recorded activity.
+    private var issueDate: Date? {
+        progress.data.history.map(\.day).min().map(DayIndex.date(from:))
     }
 
-    /// The country we nudge a brand-new traveller toward — a deep-tier one, rotating daily.
+    private func stampDate(_ id: String) -> Date? {
+        progress.data.countries[id]?.stampedAt
+    }
+
+    /// Every stamped country grouped by continent, in the app's continent order.
+    private var entriesByContinent: [(continent: String, countries: [Country])] {
+        content.continents.compactMap { name in
+            let items = (content.byContinent[name] ?? [])
+                .filter { stampedSet.contains($0.id) }
+                .sorted { (stampDate($0.id) ?? .distantPast) < (stampDate($1.id) ?? .distantPast) }
+            return items.isEmpty ? nil : (continent: name, countries: items)
+        }
+    }
+
+    /// The country we nudge a brand-new traveller toward, rotating daily.
     private var suggestion: Country? {
         let pool = content.featured.isEmpty ? content.countries : content.featured
         guard !pool.isEmpty else { return nil }
         return content.countryOfTheDay(for: DayIndex.today()) ?? pool.first
     }
 
+    // MARK: Leaves
+
+    private enum Leaf: Identifiable {
+        case cover
+        case identity
+        case endorsements
+        case territories
+        case entries(continent: String, countries: [Country], part: Int, parts: Int)
+        case unstamped
+        case visas
+
+        var id: String {
+            switch self {
+            case .cover:        return "cover"
+            case .identity:     return "identity"
+            case .endorsements: return "endorsements"
+            case .territories:  return "territories"
+            case .unstamped:    return "unstamped"
+            case .visas:        return "visas"
+            case .entries(let c, _, let part, _): return "entries-\(c)-\(part)"
+            }
+        }
+
+        var title: String {
+            switch self {
+            case .cover:        return "Cover"
+            case .identity:     return "Holder"
+            case .endorsements: return "Endorsements"
+            case .territories:  return "Territories"
+            case .unstamped:    return "Entries"
+            case .visas:        return "Awards"
+            case .entries(let c, _, let part, let parts):
+                return parts > 1 ? "\(c) \(part + 1)/\(parts)" : c
+            }
+        }
+    }
+
+    private var leaves: [Leaf] {
+        var out: [Leaf] = [.cover, .identity, .endorsements]
+        if stampCount == 0 {
+            out.append(.unstamped)
+        } else {
+            out.append(.territories)
+            for group in entriesByContinent {
+                let pages = chunk(group.countries, 6)
+                for (i, page) in pages.enumerated() {
+                    out.append(.entries(continent: group.continent, countries: page,
+                                        part: i, parts: pages.count))
+                }
+            }
+        }
+        out.append(.visas)
+        return out
+    }
+
+    private func chunk<T>(_ items: [T], _ n: Int) -> [[T]] {
+        stride(from: 0, to: items.count, by: n).map { Array(items[$0..<min($0 + n, items.count)]) }
+    }
+
     // MARK: Body
 
     var body: some View {
-        ScrollView {
-            VStack(alignment: .leading, spacing: CU.S.xl) {
-                PassportCoverCard(
-                    rank: progress.rank,
-                    stamps: stampCount,
-                    sealed: sealedCount,
-                    regions: regionCount,
-                    regionTotal: regionTotal,
-                    total: totalCountries
-                )
-                .cuScrollReveal()
+        let pages = leaves
 
-                rankSection
-
-                if stampCount == 0 {
-                    emptyCollection
-                } else {
-                    coverageSection
-                    recentSection
-                    previewSection
-                }
-
-                Color.clear.frame(height: CU.S.xs)
+        return GeometryReader { geo in
+            let size = bookSize(in: geo.size)
+            PageTurner(pageCount: pages.count, size: size) { i in
+                leafView(pages[min(i, pages.count - 1)], folio: i)
+            } controls: { c in
+                controlBar(c, pages: pages)
             }
-            .cuGutter()
-            .padding(.top, CU.S.xs)
+            .frame(maxWidth: .infinity, maxHeight: .infinity)
         }
-        .background(CU.C.surface0)
+        .background(desk)
         .navigationTitle("Passport")
-        .navigationBarTitleDisplayMode(.large)
+        .navigationBarTitleDisplayMode(.inline)
         .toolbar {
             ToolbarItem(placement: .topBarTrailing) {
                 NavigationLink(value: Route.badges) {
@@ -87,185 +133,153 @@ struct PassportView: View {
                         .font(.system(size: 15, weight: .bold))
                         .foregroundStyle(CU.C.text)
                 }
-                .accessibilityLabel("Badges")
+                .accessibilityLabel("All badges")
             }
         }
         .etiqoDestinations()
     }
 
-    // MARK: Rank progress
+    /// Passports are roughly 125 × 88mm. Keep that ratio, then shrink to whatever the phone
+    /// actually has left after the nav bar, the control strip and the tab bar.
+    private func bookSize(in available: CGSize) -> CGSize {
+        let maxWidth = min(available.width - 40, 358)
+        let maxHeight = available.height - 96
+        let width = max(200, min(maxWidth, maxHeight / 1.42))
+        return CGSize(width: width, height: width * 1.42)
+    }
+
+    /// The surface the book is lying on.
+    private var desk: some View {
+        ZStack {
+            CU.C.surface0
+            RadialGradient(colors: [CU.C.brand.opacity(0.10), .clear],
+                           center: .top, startRadius: 20, endRadius: 460)
+        }
+        .ignoresSafeArea()
+    }
+
+    // MARK: Control strip
+
+    private func controlBar(_ c: PageTurnControls, pages: [Leaf]) -> some View {
+        HStack(spacing: CU.S.sm) {
+            turnButton("chevron.left", "Previous page", enabled: c.canGoBack, action: c.back)
+
+            Menu {
+                ForEach(Array(pages.enumerated()), id: \.element.id) { index, leaf in
+                    Button {
+                        c.jump(index)
+                    } label: {
+                        Label(leaf.title, systemImage: index == c.index ? "checkmark" : "book.pages")
+                    }
+                }
+            } label: {
+                VStack(spacing: 1) {
+                    Text(pages[min(c.index, pages.count - 1)].title)
+                        .font(.cuLabel)
+                        .foregroundStyle(CU.C.text)
+                        .lineLimit(1)
+                    Text("PAGE \(c.index + 1) OF \(c.count)")
+                        .font(.cuMicro)
+                        .tracking(1.0)
+                        .foregroundStyle(CU.C.textFaint)
+                }
+                .frame(maxWidth: .infinity)
+                .contentShape(Rectangle())
+            }
+            .accessibilityLabel("Contents. Page \(c.index + 1) of \(c.count)")
+
+            turnButton("chevron.right", "Next page", enabled: c.canGoForward, action: c.forward)
+        }
+        .padding(.horizontal, CU.S.lg)
+        .padding(.bottom, CU.S.xs)
+    }
+
+    private func turnButton(_ symbol: String, _ label: String,
+                            enabled: Bool, action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            Image(systemName: symbol)
+                .font(.system(size: 14, weight: .bold))
+                .foregroundStyle(enabled ? CU.C.text : CU.C.textFaint.opacity(0.4))
+                .frame(width: 42, height: 42)
+                .background(Circle().fill(CU.C.surface2))
+                .overlay(Circle().strokeBorder(CU.C.hairline, lineWidth: 1))
+        }
+        .disabled(!enabled)
+        .cuPressable()
+        .accessibilityLabel(label)
+    }
+
+    // MARK: Leaf routing
 
     @ViewBuilder
-    private var rankSection: some View {
-        if let next = TravellerRank.next(after: progress.rank) {
-            PassportNextRankCard(next: next, stamps: stampCount, regions: regionCount)
-        } else {
-            HStack(spacing: CU.S.sm) {
-                Image(systemName: progress.rank.symbol)
-                    .font(.system(size: 17, weight: .bold))
-                    .foregroundStyle(CU.C.gold)
-                    .frame(width: 42, height: 42)
-                    .background(Circle().fill(CU.C.goldTint))
-                VStack(alignment: .leading, spacing: 2) {
-                    Text("Top of the ladder")
-                        .font(.cuSubhead).foregroundStyle(CU.C.text)
-                    Text("Ambassador. There is no higher class, now go and seal them.")
-                        .font(.cuCaption).foregroundStyle(CU.C.textSoft)
-                        .fixedSize(horizontal: false, vertical: true)
-                }
-                Spacer(minLength: 0)
+    private func leafView(_ leaf: Leaf, folio: Int) -> some View {
+        switch leaf {
+        case .cover:
+            PassportCoverLeaf(rank: progress.rank, stamps: stampCount, total: totalCountries)
+
+        case .identity:
+            PassportPage {
+                IdentityLeaf(rank: progress.rank,
+                             level: progress.level,
+                             stamps: stampCount,
+                             sealed: sealedCount,
+                             regions: regionCount,
+                             regionTotal: regionTotal,
+                             total: totalCountries,
+                             issued: issueDate,
+                             miles: progress.data.miles,
+                             streak: progress.data.currentStreak,
+                             phrases: progress.data.countries.values.reduce(0) { $0 + $1.phrasesLearned.count })
             }
-            .padding(CU.S.md)
-            .cuCard(radius: CU.R.md)
-            .accessibilityElement(children: .combine)
-        }
-    }
 
-    // MARK: World coverage
+        case .endorsements:
+            PassportPage {
+                EndorsementLeaf(rank: progress.rank,
+                                next: TravellerRank.next(after: progress.rank),
+                                stamps: stampCount,
+                                regions: regionCount,
+                                folio: folio)
+            }
 
-    private var coverageSection: some View {
-        VStack(alignment: .leading, spacing: CU.S.sm) {
-            SectionHeader(title: "World coverage",
-                          subtitle: "\(regionCount) of \(regionTotal) continents opened")
-            VStack(spacing: CU.S.md) {
-                ForEach(content.continents, id: \.self) { name in
+        case .territories:
+            PassportPage {
+                TerritoriesLeaf(rows: content.continents.map { name in
                     let all = content.byContinent[name] ?? []
-                    let stamped = all.filter { stampedSet.contains($0.id) }.count
-                    let sealed = all.filter { sealedSet.contains($0.id) }.count
-                    PassportCoverageRow(name: name, stamped: stamped, sealed: sealed, total: all.count)
-                }
-            }
-            .padding(CU.S.md)
-            .cuCard()
-        }
-        .cuScrollReveal()
-    }
-
-    // MARK: Recent stamps
-
-    private var recentSection: some View {
-        VStack(alignment: .leading, spacing: CU.S.sm) {
-            SectionHeader(title: "Recent stamps", subtitle: "Freshly inked")
-            ScrollView(.horizontal, showsIndicators: false) {
-                HStack(alignment: .top, spacing: CU.S.md) {
-                    ForEach(recentStamps, id: \.country.id) { entry in
-                        NavigationLink(value: Route.country(entry.country.id)) {
-                            VStack(spacing: 7) {
-                                PassportStamp(country: entry.country,
-                                              state: progress.state(of: entry.country),
-                                              size: 104)
-                                Text(entry.date.formatted(.dateTime.day().month(.abbreviated)))
-                                    .font(.cuMicro)
-                                    .foregroundStyle(CU.C.textFaint)
-                            }
-                            .frame(width: 112)
-                            .contentShape(Rectangle())
-                        }
-                        .cuPressable()
-                        .accessibilityLabel("\(entry.country.name), \(progress.state(of: entry.country).label) on \(entry.date.formatted(.dateTime.day().month(.wide)))")
-                    }
-                }
-                .padding(.horizontal, CU.S.gutter)
-                .padding(.vertical, 6)
-            }
-            .padding(.horizontal, -CU.S.gutter)
-        }
-    }
-
-    // MARK: Collection preview
-
-    private var previewSection: some View {
-        let shown = Array(recentStamps.prefix(6).map(\.country))
-        let ghostCount = max(3, 9 - shown.count)
-        let remaining = max(0, totalCountries - stampCount)
-
-        return VStack(alignment: .leading, spacing: CU.S.md) {
-            HStack(alignment: .firstTextBaseline) {
-                SectionHeader(title: "The collection",
-                              subtitle: "\(stampCount) of \(totalCountries) countries")
-                NavigationLink(value: Route.stamps) {
-                    HStack(spacing: 3) {
-                        Text("See all")
-                        Image(systemName: "chevron.right").font(.system(size: 11, weight: .bold))
-                    }
-                    .font(.cuLabel)
-                    .foregroundStyle(CU.C.brand)
-                }
-                .accessibilityLabel("See all stamps")
+                    return TerritoriesLeaf.Row(
+                        name: name,
+                        stamped: all.filter { stampedSet.contains($0.id) }.count,
+                        sealed: all.filter { sealedSet.contains($0.id) }.count,
+                        total: all.count
+                    )
+                }, folio: folio)
             }
 
-            LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: CU.S.sm), count: 3),
-                      spacing: CU.S.md) {
-                ForEach(shown) { c in
-                    NavigationLink(value: Route.country(c.id)) {
-                        PassportStamp(country: c, state: progress.state(of: c), size: 92)
-                            .frame(maxWidth: .infinity)
-                            .contentShape(Rectangle())
-                    }
-                    .cuPressable()
-                }
-                ForEach(0..<ghostCount, id: \.self) { _ in
-                    EmptyStampSlot(size: 92)
-                        .frame(maxWidth: .infinity)
-                        .accessibilityHidden(true)
-                }
+        case .entries(let continent, let countries, let part, let parts):
+            PassportPage {
+                EntriesLeaf(continent: continent,
+                            part: part,
+                            parts: parts,
+                            entries: countries.map {
+                                EntriesLeaf.Entry(country: $0,
+                                                  sealed: sealedSet.contains($0.id),
+                                                  date: stampDate($0.id))
+                            },
+                            folio: folio)
             }
 
-            if remaining > 0 {
-                Text("\(remaining) more waiting to be earned.")
-                    .font(.cuCaption)
-                    .foregroundStyle(CU.C.textFaint)
-                    .frame(maxWidth: .infinity, alignment: .center)
+        case .unstamped:
+            PassportPage {
+                UnstampedLeaf(suggestion: suggestion, folio: folio)
             }
-        }
-        .padding(CU.S.md)
-        .cuCard()
-        .cuScrollReveal()
-    }
 
-    // MARK: Empty
-
-    private var emptyCollection: some View {
-        VStack(spacing: CU.S.md) {
-            HStack(spacing: CU.S.sm) {
-                ForEach(0..<4, id: \.self) { _ in
-                    EmptyStampSlot(size: 72)
-                }
-            }
-            .frame(maxWidth: .infinity)
-            .accessibilityHidden(true)
-
-            EmptyStateView(
-                symbol: "book.closed",
-                title: "Blank pages, for now",
-                message: "Work through a country's eight modules, then score 70% or better on its quiz. That's a stamp, and once it's in the book, it stays."
-            )
-            .padding(.top, -CU.S.md)
-
-            if let pick = suggestion {
-                NavigationLink(value: Route.country(pick.id)) {
-                    HStack(spacing: CU.S.sm) {
-                        FlagView(id: pick.id, width: 46, corner: 9)
-                        VStack(alignment: .leading, spacing: 2) {
-                            Text("Start with \(pick.name)")
-                                .font(.cuSubhead).foregroundStyle(CU.C.text)
-                            Text(pick.tagline)
-                                .font(.cuCaption).foregroundStyle(CU.C.textSoft)
-                                .lineLimit(2)
-                                .fixedSize(horizontal: false, vertical: true)
-                        }
-                        Spacer(minLength: 0)
-                        Image(systemName: "chevron.right")
-                            .font(.system(size: 13, weight: .bold))
-                            .foregroundStyle(CU.C.textFaint)
-                    }
-                    .padding(CU.S.md)
-                    .frame(maxWidth: .infinity, alignment: .leading)
-                    .cuCard(radius: CU.R.md, fill: CU.C.brandTint, stroke: CU.C.brand.opacity(0.22))
-                    .contentShape(Rectangle())
-                }
-                .cuPressable()
-                .accessibilityLabel("Start with \(pick.name). \(pick.tagline)")
+        case .visas:
+            PassportPage {
+                // Read the awarded record, not the live predicate. `checkBadges()` is what turns
+                // a met condition into an award, and going straight to `isEarned` would show a
+                // badge here that Profile and the badge list still consider unearned.
+                AwardsLeaf(earned: Badge.all.filter { progress.hasBadge($0.id) },
+                           total: Badge.all.count,
+                           folio: folio)
             }
         }
     }
@@ -273,358 +287,868 @@ struct PassportView: View {
 
 // MARK: - Cover
 
-private struct PassportCoverCard: View {
+private struct PassportCoverLeaf: View {
     let rank: TravellerRank
     let stamps: Int
-    let sealed: Int
-    let regions: Int
-    let regionTotal: Int
     let total: Int
 
-    private var fill: Double {
-        total > 0 ? min(1, Double(stamps) / Double(total)) : 0
-    }
-
-    private var foilFill: LinearGradient {
+    private var foil: LinearGradient {
         LinearGradient(colors: [PassportInk.foilBright, PassportInk.foil],
                        startPoint: .top, endPoint: .bottom)
     }
 
     var body: some View {
-        VStack(alignment: .leading, spacing: CU.S.lg) {
-            eyebrow
-            insigniaRow
-            countRow
-            statsRow
-        }
-        .padding(CU.S.lg)
-        .background(cover)
-        .clipShape(RoundedRectangle(cornerRadius: CU.R.xl, style: .continuous))
-        .overlay(
-            // Embossed edge: light catches the top-left, the bottom-right falls away.
-            RoundedRectangle(cornerRadius: CU.R.xl, style: .continuous)
-                .strokeBorder(
-                    LinearGradient(colors: [PassportInk.foil.opacity(0.55), PassportInk.foil.opacity(0.08)],
-                                   startPoint: .topLeading, endPoint: .bottomTrailing),
-                    lineWidth: 1
-                )
-        )
-        .overlay(
-            RoundedRectangle(cornerRadius: CU.R.xl - 3, style: .continuous)
-                .strokeBorder(PassportInk.foil.opacity(0.16), lineWidth: 0.6)
-                .padding(5)
-        )
-        .shadow(color: CU.C.brandDeep.opacity(0.45), radius: 24, y: 14)
-        .accessibilityElement(children: .ignore)
-        .accessibilityLabel("Traveller rank \(rank.title). \(stamps) of \(total) countries stamped, \(sealed) sealed, \(regions) of \(regionTotal) continents covered.")
-    }
-
-    // MARK: Pieces
-
-    private var eyebrow: some View {
-        HStack {
+        VStack(spacing: 0) {
             Text("ETIQO")
-                .font(.cuMicro).tracking(3.0)
-                .foregroundStyle(foilFill)
-            Spacer(minLength: CU.S.sm)
-            Text("TRAVEL DOCUMENT")
-                .font(.cuMicro).tracking(1.8)
-                .foregroundStyle(PassportInk.paper.opacity(0.5))
-        }
-    }
+                .font(.system(size: 12, weight: .black, design: .rounded))
+                .tracking(6)
+                .foregroundStyle(foil)
+                .padding(.top, 34)
 
-    private var insigniaRow: some View {
-        HStack(alignment: .center, spacing: CU.S.md) {
-            ZStack {
-                Circle()
-                    .fill(RadialGradient(colors: [PassportInk.foil.opacity(0.30), PassportInk.foil.opacity(0.04)],
-                                         center: .topLeading, startRadius: 2, endRadius: 74))
-                Circle()
-                    .strokeBorder(
-                        LinearGradient(colors: [PassportInk.foilBright.opacity(0.9), PassportInk.foil.opacity(0.25)],
-                                       startPoint: .topLeading, endPoint: .bottomTrailing),
-                        lineWidth: 1.4
-                    )
-                Circle()
-                    .strokeBorder(PassportInk.foil.opacity(0.35), style: StrokeStyle(lineWidth: 1, dash: [2, 3]))
-                    .padding(6)
-                Image(systemName: rank.symbol)
-                    .font(.system(size: 26, weight: .semibold))
-                    .foregroundStyle(foilFill)
-            }
-            .frame(width: 70, height: 70)
-
-            VStack(alignment: .leading, spacing: 3) {
-                Text("CLASS")
-                    .font(.cuMicro).tracking(1.4)
-                    .foregroundStyle(PassportInk.paper.opacity(0.5))
-                Text(rank.title)
-                    .font(.system(size: 27, weight: .heavy, design: .rounded))
-                    .foregroundStyle(foilFill)
-                    .lineLimit(1)
-                    .minimumScaleFactor(0.7)
-                Text(subtitle)
-                    .font(.cuCaption)
-                    .foregroundStyle(PassportInk.paper.opacity(0.68))
-                    .fixedSize(horizontal: false, vertical: true)
-            }
             Spacer(minLength: 0)
-        }
-    }
 
-    private var subtitle: String {
-        if stamps == 0 { return "Every passport starts this way." }
-        let countries = stamps == 1 ? "1 country" : "\(stamps) countries"
-        let places = regions == 1 ? "1 continent" : "\(regions) continents"
-        return "\(countries) across \(places)"
-    }
+            crest
 
-    private var countRow: some View {
-        VStack(alignment: .leading, spacing: 9) {
-            HStack(alignment: .firstTextBaseline, spacing: 5) {
-                Text("\(stamps)")
-                    .font(.cuStat(36))
-                    .foregroundStyle(PassportInk.paper)
-                Text("/ \(total)")
-                    .font(.cuStat(15))
-                    .foregroundStyle(PassportInk.paper.opacity(0.5))
-                Spacer(minLength: CU.S.sm)
-                Text("STAMPED")
-                    .font(.cuMicro).tracking(1.6)
-                    .foregroundStyle(PassportInk.paper.opacity(0.45))
+            Text("PASSPORT")
+                .font(.system(size: 25, weight: .heavy, design: .rounded))
+                .tracking(4)
+                .foregroundStyle(foil)
+                .padding(.top, 20)
+
+            Text("TRAVEL DOCUMENT")
+                .font(.system(size: 9, weight: .bold, design: .rounded))
+                .tracking(2.6)
+                .foregroundStyle(PassportInk.coverText.opacity(0.45))
+                .padding(.top, 6)
+
+            Spacer(minLength: 0)
+
+            VStack(spacing: 5) {
+                Text(rank.title.uppercased())
+                    .font(.system(size: 12, weight: .bold, design: .rounded))
+                    .tracking(2.4)
+                    .foregroundStyle(PassportInk.coverText.opacity(0.82))
+                Text(stamps == 0 ? "No entries yet" : "\(stamps) of \(total) countries")
+                    .font(.system(size: 11, weight: .medium, design: .rounded))
+                    .foregroundStyle(PassportInk.coverText.opacity(0.42))
             }
 
-            GeometryReader { geo in
-                ZStack(alignment: .leading) {
-                    Capsule().fill(PassportInk.paper.opacity(0.14))
-                    Capsule()
-                        .fill(LinearGradient(colors: [PassportInk.jade.opacity(0.8), PassportInk.jade],
-                                             startPoint: .leading, endPoint: .trailing))
-                        .frame(width: fill > 0 ? max(6, geo.size.width * fill) : 0)
-                        .cuAnimation(CU.A.smooth, value: fill)
-                }
+            // The chip on a modern biometric passport, and the only hint about how to open it.
+            HStack(spacing: 7) {
+                Image(systemName: "dot.radiowaves.right")
+                    .font(.system(size: 11, weight: .bold))
+                Text("SWIPE TO OPEN")
+                    .font(.system(size: 8.5, weight: .bold, design: .rounded))
+                    .tracking(1.8)
             }
-            .frame(height: 4)
+            .foregroundStyle(PassportInk.foil.opacity(0.62))
+            .padding(.top, 20)
+            .padding(.bottom, 30)
         }
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .background(material)
+        .clipShape(PassportPage<EmptyView>.shape)
+        .overlay(
+            PassportPage<EmptyView>.shape
+                .strokeBorder(LinearGradient(colors: [PassportInk.foil.opacity(0.5),
+                                                      PassportInk.foil.opacity(0.06)],
+                                             startPoint: .topLeading, endPoint: .bottomTrailing),
+                              lineWidth: 1)
+        )
+        .overlay(
+            // Inner blind-embossed rule, 5pt in from the edge, as on a real cover.
+            PassportPage<EmptyView>.shape
+                .strokeBorder(PassportInk.foil.opacity(0.16), lineWidth: 0.7)
+                .padding(7)
+        )
+        .shadow(color: .black.opacity(0.42), radius: 22, x: 4, y: 14)
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel("Passport cover. Class \(rank.title). \(stamps) of \(total) countries stamped. Swipe left to open.")
     }
 
-    private var statsRow: some View {
-        HStack(spacing: 0) {
-            coverStat("checkmark.seal.fill", "\(stamps)", "Stamps", PassportInk.paper)
-            rule
-            coverStat("seal.fill", "\(sealed)", "Sealed", PassportInk.foil)
-            rule
-            coverStat("globe.europe.africa.fill", "\(regions)/\(regionTotal)", "Continents", PassportInk.paper)
-        }
-        .padding(.top, 2)
-    }
-
-    private var rule: some View {
-        Rectangle()
-            .fill(PassportInk.paper.opacity(0.14))
-            .frame(width: 1, height: 34)
-    }
-
-    private func coverStat(_ symbol: String, _ value: String, _ label: String, _ tint: Color) -> some View {
-        VStack(spacing: 4) {
-            HStack(spacing: 4) {
-                Image(systemName: symbol)
-                    .font(.system(size: 10, weight: .bold))
-                    .foregroundStyle(tint.opacity(0.85))
-                Text(value)
-                    .font(.cuStat(18))
-                    .foregroundStyle(tint)
-            }
-            Text(label.uppercased())
-                .font(.cuMicro).tracking(0.9)
-                .foregroundStyle(PassportInk.paper.opacity(0.45))
-        }
-        .frame(maxWidth: .infinity)
-    }
-
-    private var cover: some View {
+    private var crest: some View {
         ZStack {
-            LinearGradient(colors: [CU.C.brandMid.opacity(0.9), CU.C.brandDeep, Color(hex: "#241009")],
+            Circle()
+                .fill(RadialGradient(colors: [PassportInk.foil.opacity(0.26), PassportInk.foil.opacity(0.03)],
+                                     center: .topLeading, startRadius: 2, endRadius: 90))
+            Circle()
+                .strokeBorder(LinearGradient(colors: [PassportInk.foilBright.opacity(0.9),
+                                                      PassportInk.foil.opacity(0.22)],
+                                             startPoint: .topLeading, endPoint: .bottomTrailing),
+                              lineWidth: 1.5)
+            Circle()
+                .strokeBorder(PassportInk.foil.opacity(0.34), style: StrokeStyle(lineWidth: 1, dash: [2, 3]))
+                .padding(8)
+            Image(systemName: rank.symbol)
+                .font(.system(size: 34, weight: .semibold))
+                .foregroundStyle(foil)
+        }
+        .frame(width: 104, height: 104)
+    }
+
+    private var material: some View {
+        ZStack {
+            LinearGradient(colors: [CU.C.brandMid.opacity(0.85), CU.C.brandDeep, Color(hex: "#1F0D06")],
                            startPoint: .topLeading, endPoint: .bottomTrailing)
 
-            RadialGradient(colors: [PassportInk.foil.opacity(0.16), .clear],
-                           center: .topTrailing, startRadius: 6, endRadius: 300)
+            RadialGradient(colors: [PassportInk.foil.opacity(0.14), .clear],
+                           center: .topTrailing, startRadius: 6, endRadius: 320)
 
-            // Guilloché line-work — the security-print texture that makes it read as an object.
             GuillocheRosette(petals: 13)
-                .stroke(PassportInk.foil.opacity(0.14), lineWidth: 0.5)
-                .frame(width: 300, height: 300)
-                .offset(x: 118, y: 66)
+                .stroke(PassportInk.foil.opacity(0.10), lineWidth: 0.5)
+                .frame(width: 320, height: 320)
+                .offset(x: 96, y: 130)
 
             GuillocheRosette(petals: 9, innerRatio: 0.42)
-                .stroke(PassportInk.paper.opacity(0.05), lineWidth: 0.5)
-                .frame(width: 190, height: 190)
-                .offset(x: -128, y: -58)
+                .stroke(PassportInk.coverText.opacity(0.04), lineWidth: 0.5)
+                .frame(width: 210, height: 210)
+                .offset(x: -110, y: -150)
 
-            LinearGradient(colors: [.clear, .black.opacity(0.28)], startPoint: .top, endPoint: .bottom)
+            LinearGradient(colors: [.clear, .black.opacity(0.3)], startPoint: .top, endPoint: .bottom)
         }
         .allowsHitTesting(false)
     }
 }
 
-/// Spirograph rosette used as the cover's security print.
-private struct GuillocheRosette: Shape {
-    var petals: Int = 12
-    var innerRatio: CGFloat = 0.34
+// MARK: - Data page
 
-    func path(in rect: CGRect) -> Path {
-        var path = Path()
-        let count = max(1, petals)
-        let centre = CGPoint(x: rect.midX, y: rect.midY)
-        let radius = min(rect.width, rect.height) / 2
-        let ring = radius * (1 - innerRatio)
+private struct IdentityLeaf: View {
+    let rank: TravellerRank
+    let level: Int
+    let stamps: Int
+    let sealed: Int
+    let regions: Int
+    let regionTotal: Int
+    let total: Int
+    let issued: Date?
+    let miles: Int
+    let streak: Int
+    let phrases: Int
 
-        for i in 0..<count {
-            let angle = (Double(i) / Double(count)) * 2 * .pi
-            let cx = centre.x + radius * innerRatio * CGFloat(cos(angle))
-            let cy = centre.y + radius * innerRatio * CGFloat(sin(angle))
-            path.addEllipse(in: CGRect(x: cx - ring, y: cy - ring, width: ring * 2, height: ring * 2))
+    /// Deterministic and derived only from progress. There is no personal data in this app and
+    /// there is none printed here either.
+    private var documentNumber: String {
+        let day = issued.map { DayIndex.today($0) } ?? 0
+        return "ETQ" + String(format: "%06d", (day % 900_000) + 100_000)
+    }
+
+    private var issuedText: String {
+        guard let issued else { return "PENDING" }
+        return issued.formatted(.dateTime.day(.twoDigits).month(.abbreviated).year()).uppercased()
+    }
+
+    var body: some View {
+        PassportPageChrome(title: "Etiqo · Travel Document", subtitle: "Holder", folio: 1) {
+            VStack(alignment: .leading, spacing: 13) {
+                HStack(alignment: .top, spacing: 14) {
+                    portrait
+                    VStack(alignment: .leading, spacing: 9) {
+                        field("TYPE / CODE", "P / ETQ")
+                        field("DOCUMENT NO.", documentNumber)
+                        field("CLASS", rank.title.uppercased())
+                        field("LEVEL", "\(level)")
+                    }
+                    Spacer(minLength: 0)
+                }
+
+                Rectangle().fill(PassportInk.rule).frame(height: 1)
+
+                HStack(alignment: .top, spacing: 0) {
+                    stat("\(stamps)", "STAMPS")
+                    divider
+                    stat("\(sealed)", "SEALED")
+                    divider
+                    stat("\(regions)/\(regionTotal)", "REGIONS")
+                    divider
+                    stat("\(total)", "ISSUED FOR")
+                }
+
+                Rectangle().fill(PassportInk.rule).frame(height: 1)
+
+                HStack(alignment: .top, spacing: 18) {
+                    field("DATE OF ISSUE", issuedText)
+                    field("MILES FLOWN", miles.formatted())
+                    Spacer(minLength: 0)
+                }
+
+                observations
+
+                Spacer(minLength: 0)
+
+                mrz
+            }
         }
-        path.addEllipse(in: CGRect(x: centre.x - radius * 0.44, y: centre.y - radius * 0.44,
-                                   width: radius * 0.88, height: radius * 0.88))
-        return path
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel("Holder page. Class \(rank.title), level \(level). \(stamps) stamps, \(sealed) sealed, \(regions) of \(regionTotal) regions. Issued \(issuedText).")
+    }
+
+    private var portrait: some View {
+        ZStack {
+            Rectangle().fill(PassportInk.ink.opacity(0.05))
+            Rectangle().strokeBorder(PassportInk.ink.opacity(0.22), lineWidth: 1)
+            // Security hatching behind the insignia, as on a printed portrait panel.
+            GuillocheRosette(petals: 8, innerRatio: 0.4)
+                .stroke(PassportInk.ink.opacity(0.10), lineWidth: 0.5)
+                .frame(width: 96, height: 96)
+            Image(systemName: rank.symbol)
+                .font(.system(size: 34, weight: .medium))
+                .foregroundStyle(PassportInk.ink.opacity(0.72))
+        }
+        .frame(width: 82, height: 104)
+    }
+
+    private func field(_ label: String, _ value: String) -> some View {
+        VStack(alignment: .leading, spacing: 1) {
+            Text(label)
+                .font(.system(size: 7.5, weight: .bold, design: .rounded))
+                .tracking(1.1)
+                .foregroundStyle(PassportInk.inkFaint)
+            Text(value)
+                .font(.system(size: 13.5, weight: .semibold, design: .monospaced))
+                .foregroundStyle(PassportInk.ink)
+                .lineLimit(1)
+                .minimumScaleFactor(0.7)
+        }
+    }
+
+    private func stat(_ value: String, _ label: String) -> some View {
+        VStack(spacing: 2) {
+            Text(value)
+                .font(.system(size: 17, weight: .heavy, design: .rounded))
+                .foregroundStyle(PassportInk.ink)
+            Text(label)
+                .font(.system(size: 7, weight: .bold, design: .rounded))
+                .tracking(0.8)
+                .foregroundStyle(PassportInk.inkFaint)
+        }
+        .frame(maxWidth: .infinity)
+    }
+
+    private var divider: some View {
+        Rectangle().fill(PassportInk.rule).frame(width: 1, height: 26)
+    }
+
+    /// Real data pages carry an observations panel. Ours holds the numbers that don't fit the
+    /// stat strip, written out rather than abbreviated, on ruled lines that fill the sheet.
+    private var observations: some View {
+        VStack(alignment: .leading, spacing: 0) {
+            Text("OBSERVATIONS")
+                .font(.system(size: 7.5, weight: .bold, design: .rounded))
+                .tracking(1.1)
+                .foregroundStyle(PassportInk.inkFaint)
+                .padding(.bottom, 5)
+
+            observation("Day streak", streak == 0 ? "None running" : "\(streak) \(streak == 1 ? "day" : "days")")
+            observation("Phrases saved", phrases == 0 ? "None yet" : phrases.formatted())
+            observation("Seal check", sealed > 0 ? "Passed on \(sealed)" : "Two weeks after a stamp")
+
+            // Blank ruled lines carry the page down to the machine-readable zone, the way an
+            // unused observations panel does on a real document.
+            ForEach(0..<3, id: \.self) { _ in
+                Rectangle().fill(PassportInk.rule).frame(height: 1).padding(.top, 17)
+            }
+        }
+    }
+
+    private func observation(_ label: String, _ value: String) -> some View {
+        VStack(spacing: 3) {
+            HStack(alignment: .firstTextBaseline, spacing: 6) {
+                Text(label)
+                    .font(.system(size: 11, weight: .medium, design: .rounded))
+                    .foregroundStyle(PassportInk.inkSoft)
+                Spacer(minLength: 4)
+                Text(value)
+                    .font(.system(size: 11, weight: .bold, design: .monospaced))
+                    .foregroundStyle(PassportInk.ink.opacity(0.8))
+            }
+            Rectangle().fill(PassportInk.rule).frame(height: 1)
+        }
+        .padding(.top, 5)
+    }
+
+    /// The machine-readable zone. Two fixed-width lines is what makes a data page read as one.
+    private var mrz: some View {
+        let name = "TRAVELLER"
+        let l1 = pad("P<ETQ\(slug(rank.title))<<\(name)", 40)
+        let l2 = pad("\(documentNumber)<ETQ\(String(format: "%03d", min(999, stamps)))\(String(format: "%03d", min(999, sealed)))\(regions)", 40)
+
+        return VStack(alignment: .leading, spacing: 3) {
+            Text(l1)
+            Text(l2)
+        }
+        .font(.system(size: 9.5, weight: .semibold, design: .monospaced))
+        .tracking(0.4)
+        .foregroundStyle(PassportInk.ink.opacity(0.72))
+        .lineLimit(1)
+        .minimumScaleFactor(0.55)
+        .padding(.vertical, 8)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .overlay(alignment: .top) { Rectangle().fill(PassportInk.rule).frame(height: 1) }
+        .accessibilityHidden(true)
+    }
+
+    private func slug(_ s: String) -> String {
+        s.uppercased().filter { $0.isLetter }
+    }
+
+    private func pad(_ s: String, _ n: Int) -> String {
+        s.count >= n ? String(s.prefix(n)) : s + String(repeating: "<", count: n - s.count)
     }
 }
 
-// MARK: - Next rank
+// MARK: - Endorsements
 
-private struct PassportNextRankCard: View {
-    let next: TravellerRank
+private struct EndorsementLeaf: View {
+    let rank: TravellerRank
+    let next: TravellerRank?
     let stamps: Int
     let regions: Int
+    let folio: Int
 
-    private var stampsShort: Int { max(0, next.stampsNeeded - stamps) }
-    private var regionsShort: Int { max(0, next.regionsNeeded - regions) }
+    private var stampsShort: Int { max(0, (next?.stampsNeeded ?? 0) - stamps) }
+    private var regionsShort: Int { max(0, (next?.regionsNeeded ?? 0) - regions) }
 
     private var fraction: Double {
+        guard let next else { return 1 }
         let s = next.stampsNeeded > 0 ? min(1, Double(stamps) / Double(next.stampsNeeded)) : 1
         let r = next.regionsNeeded > 0 ? min(1, Double(regions) / Double(next.regionsNeeded)) : 1
         return min(s, r)
     }
 
     private var line: String {
-        let stampWord = stampsShort == 1 ? "stamp" : "stamps"
+        guard let next else {
+            return "Ambassador. There is no higher class, so go and seal what you have."
+        }
+        let word = stampsShort == 1 ? "stamp" : "stamps"
         switch (stampsShort, regionsShort) {
-        case (0, 0):
-            return "Everything's in place, \(next.title) lands with your next stamp."
-        case (let s, 0):
-            return "\(s) more \(stampWord) and the \(next.title) insignia is yours."
-        case (0, let r):
-            return r == 1
-                ? "Stamp a country on one new continent and you're a \(next.title)."
-                : "Stamp countries on \(r) more continents and you're a \(next.title)."
-        default:
-            return regionsShort == 1
-                ? "\(stampsShort) more \(stampWord), one of them on a new continent, and you're a \(next.title)."
-                : "\(stampsShort) more \(stampWord), spread over \(regionsShort) new continents, and you're a \(next.title)."
+        case (0, 0):  return "Everything is in place. \(next.title) lands with your next stamp."
+        case (let s, 0): return "\(s) more \(word) and the \(next.title) insignia is yours."
+        case (0, let r): return r == 1
+            ? "Stamp a country on one new continent and you are a \(next.title)."
+            : "Stamp countries on \(r) more continents and you are a \(next.title)."
+        default: return regionsShort == 1
+            ? "\(stampsShort) more \(word), one on a new continent, and you are a \(next.title)."
+            : "\(stampsShort) more \(word) across \(regionsShort) new continents, and you are a \(next.title)."
         }
     }
 
     var body: some View {
-        VStack(alignment: .leading, spacing: CU.S.sm) {
-            HStack(spacing: CU.S.sm) {
-                Image(systemName: next.symbol)
-                    .font(.system(size: 17, weight: .bold))
-                    .foregroundStyle(CU.C.gold)
-                    .frame(width: 42, height: 42)
-                    .background(Circle().fill(CU.C.goldTint))
-                    .overlay(Circle().strokeBorder(CU.C.gold.opacity(0.28), lineWidth: 1))
-
-                VStack(alignment: .leading, spacing: 2) {
-                    Text("NEXT CLASS")
-                        .font(.cuMicro).tracking(1.2)
-                        .foregroundStyle(CU.C.textFaint)
-                    Text(next.title)
-                        .font(.cuSubhead)
-                        .foregroundStyle(CU.C.text)
+        PassportPageChrome(title: "Official endorsements", subtitle: "Class and standing", folio: folio) {
+            VStack(alignment: .leading, spacing: 15) {
+                HStack(spacing: 12) {
+                    RubberStamp(text: rank.title.uppercased(),
+                                caption: "CURRENT CLASS",
+                                symbol: rank.symbol,
+                                tint: Color(hex: "#8C6A12"),
+                                rotation: -7)
+                    Spacer(minLength: 0)
                 }
-                Spacer(minLength: 0)
-                Text("\(Int((fraction * 100).rounded()))%")
-                    .font(.cuStat(17))
-                    .foregroundStyle(CU.C.jade)
-            }
 
-            Text(line)
-                .font(.cuCallout)
-                .foregroundStyle(CU.C.textSoft)
-                .fixedSize(horizontal: false, vertical: true)
+                if let next {
+                    VStack(alignment: .leading, spacing: 7) {
+                        Text("NEXT CLASS")
+                            .font(.system(size: 7.5, weight: .bold, design: .rounded))
+                            .tracking(1.1)
+                            .foregroundStyle(PassportInk.inkFaint)
 
-            XPBar(
-                progress: fraction,
-                height: 8,
-                tint: LinearGradient(colors: [CU.C.jade.opacity(0.7), CU.C.jade],
-                                     startPoint: .leading, endPoint: .trailing)
-            )
-            .padding(.top, 2)
+                        HStack(alignment: .firstTextBaseline) {
+                            Text(next.title)
+                                .font(.system(size: 19, weight: .heavy, design: .rounded))
+                                .foregroundStyle(PassportInk.ink)
+                            Spacer(minLength: 0)
+                            Text("\(Int((fraction * 100).rounded()))%")
+                                .font(.system(size: 15, weight: .heavy, design: .monospaced))
+                                .foregroundStyle(PassportInk.ink.opacity(0.6))
+                        }
 
-            HStack(spacing: CU.S.xs) {
-                Chip(text: "Stamps \(min(stamps, next.stampsNeeded))/\(next.stampsNeeded)",
-                     symbol: stampsShort == 0 ? "checkmark" : "checkmark.seal",
-                     tint: stampsShort == 0 ? CU.C.jade : CU.C.textSoft,
-                     background: stampsShort == 0 ? CU.C.jadeTint : CU.C.surface2)
-                if next.regionsNeeded > 0 {
-                    Chip(text: "Continents \(min(regions, next.regionsNeeded))/\(next.regionsNeeded)",
-                         symbol: regionsShort == 0 ? "checkmark" : "globe.europe.africa",
-                         tint: regionsShort == 0 ? CU.C.jade : CU.C.textSoft,
-                         background: regionsShort == 0 ? CU.C.jadeTint : CU.C.surface2)
+                        InkBar(fraction: fraction)
+
+                        Text(line)
+                            .font(.system(size: 12.5, weight: .medium, design: .rounded))
+                            .foregroundStyle(PassportInk.inkSoft)
+                            .fixedSize(horizontal: false, vertical: true)
+
+                        HStack(spacing: 8) {
+                            requirement("STAMPS", min(stamps, next.stampsNeeded), next.stampsNeeded)
+                            if next.regionsNeeded > 0 {
+                                requirement("REGIONS", min(regions, next.regionsNeeded), next.regionsNeeded)
+                            }
+                        }
+                        .padding(.top, 2)
+                    }
+                } else {
+                    Text(line)
+                        .font(.system(size: 13, weight: .medium, design: .rounded))
+                        .foregroundStyle(PassportInk.inkSoft)
+                        .fixedSize(horizontal: false, vertical: true)
                 }
+
+                ladder
+
                 Spacer(minLength: 0)
+
+                Text("Classes are earned by breadth, not by volume. A stamp on a new continent is worth more than a fifth one on a continent you already know.")
+                    .font(.system(size: 10.5, weight: .medium, design: .rounded))
+                    .foregroundStyle(PassportInk.inkFaint)
+                    .fixedSize(horizontal: false, vertical: true)
             }
         }
-        .padding(CU.S.md)
-        .cuCard()
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel("Next class \(next.title), \(Int((fraction * 100).rounded()))% of the way there. \(line)")
+        .accessibilityLabel("Endorsements. Current class \(rank.title). \(line)")
+    }
+
+    /// The whole ladder, printed. Seeing all ten classes is the point of an endorsements page,
+    /// and it is what tells you the grind has an end.
+    private var ladder: some View {
+        VStack(alignment: .leading, spacing: 0) {
+            Text("CLASSES")
+                .font(.system(size: 7.5, weight: .bold, design: .rounded))
+                .tracking(1.1)
+                .foregroundStyle(PassportInk.inkFaint)
+                .padding(.bottom, 4)
+
+            ForEach(Array(TravellerRank.ladder.enumerated()), id: \.element.title) { _, r in
+                let earned = stamps >= r.stampsNeeded && regions >= r.regionsNeeded
+                let isCurrent = r.title == rank.title
+                HStack(spacing: 7) {
+                    Image(systemName: earned ? "checkmark.seal.fill" : "circle.dotted")
+                        .font(.system(size: 9, weight: .bold))
+                        .foregroundStyle(earned ? Color(hex: "#8C6A12") : PassportInk.inkFaint.opacity(0.7))
+                        .frame(width: 12)
+                    Text(r.title)
+                        .font(.system(size: 10.5, weight: isCurrent ? .black : .medium, design: .rounded))
+                        .foregroundStyle(earned ? PassportInk.ink : PassportInk.inkFaint)
+                    Spacer(minLength: 4)
+                    Text(r.stampsNeeded == 0 ? "start" : "\(r.stampsNeeded) · \(r.regionsNeeded)")
+                        .font(.system(size: 9, weight: .bold, design: .monospaced))
+                        .foregroundStyle(PassportInk.inkFaint)
+                }
+                .padding(.vertical, 2.5)
+                .background(alignment: .leading) {
+                    if isCurrent {
+                        RoundedRectangle(cornerRadius: 3)
+                            .fill(Color(hex: "#8C6A12").opacity(0.09))
+                            .padding(.horizontal, -5)
+                    }
+                }
+            }
+
+            Text("STAMPS · CONTINENTS REQUIRED")
+                .font(.system(size: 6.5, weight: .bold, design: .rounded))
+                .tracking(0.8)
+                .foregroundStyle(PassportInk.inkFaint.opacity(0.8))
+                .frame(maxWidth: .infinity, alignment: .trailing)
+                .padding(.top, 4)
+        }
+    }
+
+    private func requirement(_ label: String, _ have: Int, _ need: Int) -> some View {
+        let done = have >= need
+        return HStack(spacing: 5) {
+            Image(systemName: done ? "checkmark.seal.fill" : "circle.dotted")
+                .font(.system(size: 9, weight: .bold))
+            Text("\(label) \(have)/\(need)")
+                .font(.system(size: 9.5, weight: .bold, design: .monospaced))
+        }
+        .foregroundStyle(done ? Color(hex: "#0E7A5F") : PassportInk.inkSoft)
+        .padding(.horizontal, 8)
+        .padding(.vertical, 5)
+        .overlay(
+            RoundedRectangle(cornerRadius: 5, style: .continuous)
+                .strokeBorder((done ? Color(hex: "#0E7A5F") : PassportInk.inkFaint).opacity(0.4),
+                              lineWidth: 1)
+        )
     }
 }
 
-// MARK: - Continent coverage
+// MARK: - Territories
 
-private struct PassportCoverageRow: View {
-    let name: String
-    let stamped: Int
-    let sealed: Int
-    let total: Int
+private struct TerritoriesLeaf: View {
+    struct Row: Identifiable {
+        let name: String
+        let stamped: Int
+        let sealed: Int
+        let total: Int
+        var id: String { name }
+    }
 
-    private var fraction: Double {
-        total > 0 ? min(1, Double(stamped) / Double(total)) : 0
+    let rows: [Row]
+    let folio: Int
+
+    private var stamped: Int { rows.reduce(0) { $0 + $1.stamped } }
+    private var total: Int { rows.reduce(0) { $0 + $1.total } }
+    private var opened: Int { rows.filter { $0.stamped > 0 }.count }
+
+    var body: some View {
+        PassportPageChrome(title: "Territories", subtitle: "Where the book has been", folio: folio) {
+            VStack(spacing: 11) {
+                ForEach(rows) { row in
+                    VStack(alignment: .leading, spacing: 4) {
+                        HStack(alignment: .firstTextBaseline, spacing: 6) {
+                            Text(row.name)
+                                .font(.system(size: 12.5, weight: .bold, design: .rounded))
+                                .foregroundStyle(row.stamped > 0 ? PassportInk.ink : PassportInk.inkFaint)
+                            if row.sealed > 0 {
+                                Image(systemName: "seal.fill")
+                                    .font(.system(size: 8, weight: .bold))
+                                    .foregroundStyle(Color(hex: "#8C6A12"))
+                                Text("\(row.sealed)")
+                                    .font(.system(size: 9, weight: .bold, design: .monospaced))
+                                    .foregroundStyle(Color(hex: "#8C6A12"))
+                            }
+                            Spacer(minLength: 4)
+                            Text("\(row.stamped)/\(row.total)")
+                                .font(.system(size: 10.5, weight: .bold, design: .monospaced))
+                                .foregroundStyle(PassportInk.inkSoft)
+                        }
+                        InkBar(fraction: row.total > 0 ? Double(row.stamped) / Double(row.total) : 0)
+                    }
+                }
+
+                Rectangle().fill(PassportInk.rule).frame(height: 1).padding(.top, 3)
+
+                HStack(alignment: .firstTextBaseline) {
+                    Text("TOTAL")
+                        .font(.system(size: 9, weight: .black, design: .rounded))
+                        .tracking(1.2)
+                        .foregroundStyle(PassportInk.inkFaint)
+                    Spacer(minLength: 4)
+                    Text("\(stamped) of \(total) · \(opened)/\(rows.count) continents")
+                        .font(.system(size: 10.5, weight: .bold, design: .monospaced))
+                        .foregroundStyle(PassportInk.ink.opacity(0.75))
+                }
+
+                // Ruled to the foot of the sheet, as an official record page is.
+                VStack(spacing: 17) {
+                    ForEach(0..<9, id: \.self) { _ in
+                        Rectangle().fill(PassportInk.rule).frame(height: 1)
+                    }
+                }
+                .padding(.top, 6)
+
+                Spacer(minLength: 0)
+            }
+        }
+    }
+}
+
+// MARK: - Entries
+
+private struct EntriesLeaf: View {
+    struct Entry: Identifiable {
+        let country: Country
+        let sealed: Bool
+        let date: Date?
+        var id: String { country.id }
+    }
+
+    let continent: String
+    let part: Int
+    let parts: Int
+    let entries: [Entry]
+    let folio: Int
+
+    private let columns = [GridItem(.flexible(), spacing: 4), GridItem(.flexible(), spacing: 4)]
+
+    var body: some View {
+        PassportPageChrome(
+            title: "Entries and exits",
+            subtitle: parts > 1 ? "\(continent) · sheet \(part + 1) of \(parts)" : continent,
+            folio: folio
+        ) {
+            LazyVGrid(columns: columns, spacing: 10) {
+                ForEach(entries) { entry in
+                    NavigationLink(value: Route.country(entry.country.id)) {
+                        InkStamp(country: entry.country, sealed: entry.sealed, date: entry.date)
+                            .frame(maxWidth: .infinity)
+                            .contentShape(Rectangle())
+                    }
+                    .buttonStyle(.plain)
+                }
+                // Keep the sheet's geometry stable so a half-full page still reads as a page.
+                ForEach(0..<max(0, 6 - entries.count), id: \.self) { _ in
+                    Color.clear.frame(height: 104)
+                }
+            }
+        }
+    }
+}
+
+/// A single inked entry. Real passport stamps are one colour of ink, so each country stamps in
+/// its own flag's primary rather than in the app's palette.
+private struct InkStamp: View {
+    let country: Country
+    let sealed: Bool
+    let date: Date?
+
+    private var ink: Color { sealed ? Color(hex: "#8C6A12") : country.palette.primary }
+
+    /// Deterministic per country. Swift seeds String.hashValue per process, so hashing here
+    /// would re-tilt every stamp on each launch: the same book would look different every time
+    /// you opened it.
+    private var tilt: Double {
+        let h = country.id.unicodeScalars.reduce(0) { ($0 &* 31 &+ Int($1.value)) % 997 }
+        return Double(h % 13) - 6
+    }
+
+    private var dateText: String {
+        guard let date else { return "" }
+        return date.formatted(.dateTime.day(.twoDigits).month(.abbreviated).year(.twoDigits)).uppercased()
     }
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 6) {
-            HStack(alignment: .firstTextBaseline, spacing: CU.S.xs) {
-                Text(name)
-                    .font(.cuLabel)
-                    .foregroundStyle(CU.C.text)
-                if sealed > 0 {
-                    HStack(spacing: 3) {
-                        Image(systemName: "seal.fill").font(.system(size: 9, weight: .bold))
-                        Text("\(sealed)").font(.cuMicro)
-                    }
-                    .foregroundStyle(CU.C.gold)
-                }
-                Spacer(minLength: CU.S.xs)
-                Text("\(stamped)/\(total)")
-                    .font(.cuCaption)
-                    .foregroundStyle(stamped > 0 ? CU.C.textSoft : CU.C.textFaint)
-                    .monospacedDigit()
-            }
+        ZStack {
+            Circle().strokeBorder(ink.opacity(0.62), lineWidth: 2)
+            Circle().strokeBorder(ink.opacity(0.34), lineWidth: 0.8).padding(5)
 
-            XPBar(
-                progress: fraction,
-                height: 7,
-                tint: LinearGradient(colors: [CU.C.jade.opacity(0.65), CU.C.jade],
-                                     startPoint: .leading, endPoint: .trailing)
-            )
+            VStack(spacing: 2) {
+                Text(country.name.uppercased())
+                    .font(.system(size: 8, weight: .black, design: .rounded))
+                    .tracking(0.4)
+                    .foregroundStyle(ink.opacity(0.85))
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.5)
+                    .padding(.horizontal, 10)
+
+                FlagView(id: country.id, width: 30, corner: 3)
+                    .opacity(0.92)
+
+                Text(dateText)
+                    .font(.system(size: 6.5, weight: .bold, design: .monospaced))
+                    .foregroundStyle(ink.opacity(0.7))
+
+                Text(sealed ? "SEALED" : "ENTRY")
+                    .font(.system(size: 6, weight: .black, design: .rounded))
+                    .tracking(1.0)
+                    .foregroundStyle(ink.opacity(0.6))
+            }
         }
+        .frame(width: 96, height: 96)
+        .rotationEffect(.degrees(tilt))
+        // Ink soaks unevenly into paper; a perfectly opaque stamp looks printed, not stamped.
+        .opacity(0.94)
+        .frame(height: 104)
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel(sealed > 0
-            ? "\(name): \(stamped) of \(total) stamped, \(sealed) sealed"
-            : "\(name): \(stamped) of \(total) stamped")
+        .accessibilityLabel("\(country.name), \(sealed ? "sealed" : "stamped")\(date == nil ? "" : " on \(dateText)")")
+    }
+}
+
+// MARK: - Empty book
+
+private struct UnstampedLeaf: View {
+    let suggestion: Country?
+    let folio: Int
+
+    var body: some View {
+        PassportPageChrome(title: "Entries and exits", subtitle: "No entries yet", folio: folio) {
+            VStack(alignment: .leading, spacing: 14) {
+                // Ruled, waiting lines. An empty passport page is not blank, it is ruled.
+                VStack(spacing: 17) {
+                    ForEach(0..<5, id: \.self) { _ in
+                        Rectangle().fill(PassportInk.rule).frame(height: 1)
+                    }
+                }
+                .padding(.top, 4)
+
+                Text("Work through a country's eight modules, then score 70% or better on its quiz. That is a stamp, and once it is in the book it stays.")
+                    .font(.system(size: 12.5, weight: .medium, design: .rounded))
+                    .foregroundStyle(PassportInk.inkSoft)
+                    .fixedSize(horizontal: false, vertical: true)
+
+                if let suggestion {
+                    NavigationLink(value: Route.country(suggestion.id)) {
+                        HStack(spacing: 10) {
+                            FlagView(id: suggestion.id, width: 38, corner: 6)
+                            VStack(alignment: .leading, spacing: 1) {
+                                Text("Start with \(suggestion.name)")
+                                    .font(.system(size: 13, weight: .bold, design: .rounded))
+                                    .foregroundStyle(PassportInk.ink)
+                                Text(suggestion.tagline)
+                                    .font(.system(size: 11, weight: .medium, design: .rounded))
+                                    .foregroundStyle(PassportInk.inkSoft)
+                                    .lineLimit(2)
+                                    .fixedSize(horizontal: false, vertical: true)
+                            }
+                            Spacer(minLength: 0)
+                            Image(systemName: "chevron.right")
+                                .font(.system(size: 11, weight: .bold))
+                                .foregroundStyle(PassportInk.inkFaint)
+                        }
+                        .padding(11)
+                        .overlay(
+                            RoundedRectangle(cornerRadius: 8, style: .continuous)
+                                .strokeBorder(PassportInk.ink.opacity(0.2),
+                                              style: StrokeStyle(lineWidth: 1, dash: [4, 3]))
+                        )
+                        .contentShape(Rectangle())
+                    }
+                    .buttonStyle(.plain)
+                }
+
+                // An unused passport page is ruled, not blank. Carrying the rules to the foot of
+                // the sheet is what makes it read as waiting rather than broken.
+                VStack(spacing: 17) {
+                    ForEach(0..<8, id: \.self) { _ in
+                        Rectangle().fill(PassportInk.rule).frame(height: 1)
+                    }
+                }
+                .padding(.top, 4)
+
+                Spacer(minLength: 0)
+            }
+        }
+    }
+}
+
+// MARK: - Awards
+
+private struct AwardsLeaf: View {
+    let earned: [Badge]
+    let total: Int
+    let folio: Int
+
+    private let columns = [GridItem(.flexible(), spacing: 8), GridItem(.flexible(), spacing: 8)]
+
+    var body: some View {
+        PassportPageChrome(title: "Awards and citations",
+                           subtitle: "\(earned.count) of \(total) earned",
+                           folio: folio) {
+            VStack(alignment: .leading, spacing: 12) {
+                if earned.isEmpty {
+                    Text("Nothing certified yet. Badges are awarded for reading, remembering and coming back, and they land here as you earn them.")
+                        .font(.system(size: 12.5, weight: .medium, design: .rounded))
+                        .foregroundStyle(PassportInk.inkSoft)
+                        .fixedSize(horizontal: false, vertical: true)
+                } else {
+                    LazyVGrid(columns: columns, spacing: 8) {
+                        ForEach(earned.prefix(12)) { badge in
+                            visa(badge)
+                        }
+                    }
+                    if earned.count > 12 {
+                        Text("and \(earned.count - 12) more")
+                            .font(.system(size: 10.5, weight: .bold, design: .rounded))
+                            .foregroundStyle(PassportInk.inkFaint)
+                    }
+                }
+
+                Spacer(minLength: 0)
+
+                NavigationLink(value: Route.badges) {
+                    HStack(spacing: 5) {
+                        Text("SEE ALL \(total) BADGES")
+                            .font(.system(size: 9, weight: .black, design: .rounded))
+                            .tracking(1.2)
+                        Image(systemName: "chevron.right").font(.system(size: 8, weight: .black))
+                    }
+                    .foregroundStyle(PassportInk.ink.opacity(0.7))
+                    .padding(.vertical, 8)
+                    .frame(maxWidth: .infinity)
+                    .overlay(
+                        RoundedRectangle(cornerRadius: 6, style: .continuous)
+                            .strokeBorder(PassportInk.ink.opacity(0.25),
+                                          style: StrokeStyle(lineWidth: 1, dash: [4, 3]))
+                    )
+                    .contentShape(Rectangle())
+                }
+                .buttonStyle(.plain)
+            }
+        }
+    }
+
+    /// A visa sticker: rectangular, tinted, and stuck on slightly crooked.
+    private func visa(_ badge: Badge) -> some View {
+        let tint = rarityInk(badge.rarity)
+        return HStack(spacing: 7) {
+            Image(systemName: badge.symbol)
+                .font(.system(size: 13, weight: .bold))
+                .foregroundStyle(tint)
+                .frame(width: 24, height: 24)
+                .background(Circle().fill(tint.opacity(0.12)))
+            Text(badge.title)
+                .font(.system(size: 9.5, weight: .bold, design: .rounded))
+                .foregroundStyle(PassportInk.ink)
+                .lineLimit(2)
+                .minimumScaleFactor(0.8)
+            Spacer(minLength: 0)
+        }
+        .padding(.horizontal, 7)
+        .padding(.vertical, 6)
+        .background(RoundedRectangle(cornerRadius: 5, style: .continuous).fill(tint.opacity(0.07)))
+        .overlay(
+            RoundedRectangle(cornerRadius: 5, style: .continuous)
+                .strokeBorder(tint.opacity(0.35), lineWidth: 1)
+        )
+        .rotationEffect(.degrees(Double(badge.id.unicodeScalars.reduce(0) { ($0 &* 31 &+ Int($1.value)) % 997 } % 5) - 2))
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel("\(badge.title). \(badge.detail)")
+    }
+
+    /// Paper-safe rarity inks. The app's adaptive rarity tints would invert on ivory at night.
+    private func rarityInk(_ r: Badge.Rarity) -> Color {
+        switch r {
+        case .common:    return Color(hex: "#6A5C4C")
+        case .rare:      return Color(hex: "#BC521F")
+        case .epic:      return Color(hex: "#0E7A5F")
+        case .legendary: return Color(hex: "#8C6A12")
+        }
+    }
+}
+
+// MARK: - Shared bits
+
+/// A printed progress rule. Flat ink, no gradients: this is a page, not a dashboard.
+private struct InkBar: View {
+    let fraction: Double
+
+    var body: some View {
+        GeometryReader { geo in
+            ZStack(alignment: .leading) {
+                Capsule().fill(PassportInk.ink.opacity(0.10))
+                Capsule()
+                    .fill(PassportInk.ink.opacity(0.55))
+                    .frame(width: fraction > 0 ? max(4, geo.size.width * min(1, fraction)) : 0)
+            }
+        }
+        .frame(height: 5)
+    }
+}
+
+/// The rubber-stamped class mark on the endorsements page.
+private struct RubberStamp: View {
+    let text: String
+    let caption: String
+    let symbol: String
+    let tint: Color
+    let rotation: Double
+
+    var body: some View {
+        VStack(spacing: 3) {
+            Image(systemName: symbol)
+                .font(.system(size: 15, weight: .bold))
+            Text(text)
+                .font(.system(size: 12, weight: .black, design: .rounded))
+                .tracking(1.4)
+                .lineLimit(1)
+                .minimumScaleFactor(0.6)
+            Text(caption)
+                .font(.system(size: 6.5, weight: .bold, design: .rounded))
+                .tracking(1.0)
+                .opacity(0.75)
+        }
+        .foregroundStyle(tint.opacity(0.8))
+        .padding(.horizontal, 14)
+        .padding(.vertical, 9)
+        .overlay(
+            RoundedRectangle(cornerRadius: 6, style: .continuous)
+                .strokeBorder(tint.opacity(0.65), lineWidth: 2)
+        )
+        .overlay(
+            RoundedRectangle(cornerRadius: 4, style: .continuous)
+                .strokeBorder(tint.opacity(0.3), lineWidth: 0.8)
+                .padding(3)
+        )
+        .rotationEffect(.degrees(rotation))
+        .opacity(0.93)
     }
 }

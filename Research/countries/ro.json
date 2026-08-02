@@ -1,0 +1,464 @@
+{
+  "id": "ro",
+  "tagline": "Say bună ziua, take your shoes off, and fear the draught",
+  "overview": "Romania is a Latin country wrapped in a Slavic and Hungarian neighbourhood — a Romance language, an Orthodox church, and manners that are stiff and title-heavy on first contact then extravagantly generous once you're through the front door. Hospitality is measured in homemade plum brandy and in how impossible your host makes it to stop eating, while formality survives in how people are addressed and how age is deferred to. Communism ended in a shooting revolution in December 1989, well within living memory, and that history sits closer to the surface of conversation than most visitors expect.",
+  "cultureProfile": {
+    "formality": 4,
+    "punctuality": 3,
+    "directness": 3,
+    "personalSpace": 3,
+    "hierarchy": 4,
+    "expressiveness": 3
+  },
+  "greeting": {
+    "native": "Bună ziua",
+    "roman": "Buna ziua",
+    "english": "Good day / hello",
+    "note": "A firm handshake with direct eye contact; friends give two cheek kisses, and older men may still greet a woman with 'sărut mâna' and a hand-kiss."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "Romanians open formally and stay that way until someone senior decides otherwise. The words are compulsory; the warmth arrives afterwards.",
+      "rules": [
+        {
+          "title": "Bună ziua opens every room",
+          "body": "Say bună ziua — good day — walking into a shop, a lift, a doctor's waiting room or a block's stairwell, and la revedere on the way out. Before about ten it's bună dimineața and after dark bună seara. Salut and bună are the informal versions for people your own age, and in Transylvania you'll hear servus used the same way.",
+          "severity": "important",
+          "do": "Greet the room aloud entering any shop, lift or waiting area, and say la revedere leaving",
+          "dont": "Walk in and start your question — silence reads as rudeness, not efficiency"
+        },
+        {
+          "title": "Domnule, Doamnă and dumneavoastră",
+          "body": "Romanian has a formal 'you' — dumneavoastră — that you use with anyone older, senior or newly met, alongside domnule for a man and doamnă for a woman with their surname. The switch to the informal tu is offered by the older or more senior person, usually over a drink, and jumping there yourself is presumptuous. Professional titles double as address: domnule doctor, doamna profesoară.",
+          "severity": "important",
+          "do": "Use dumneavoastră and domnule or doamnă until you're invited to use tu",
+          "dont": "Assume a friendly first-name email signature means you can drop the formal you"
+        },
+        {
+          "title": "Sărut mâna is still said",
+          "body": "Literally 'I kiss your hand', sărut mâna is said by men to older women, by children to grandparents and elders, and in shops by older customers — it functions as a respectful hello and thank you in one. Actual hand-kissing has faded among younger people but still happens, and if an older man does it to you, let it happen without comment. Using the phrase to a friend's grandmother will earn you more goodwill than any amount of Romanian grammar.",
+          "severity": "good-to-know",
+          "do": "Say 'sărut mâna' to an older woman or a friend's grandmother when you arrive",
+          "dont": "Pull your hand back or look startled if an older man goes to kiss it"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "A Romanian meal starts with homemade spirits, moves through a sour soup and ends with you insisting you cannot eat any more while a third helping lands on your plate. Everything here is more than you planned for.",
+      "rules": [
+        {
+          "title": "Țuică arrives before the food",
+          "body": "You'll be handed a small glass of țuică — plum brandy — or its stronger Transylvanian cousin palincă, often homemade and often around 50 percent, before anyone sits down. Toast with noroc, meet everyone's eyes, and drink it; then pace yourself, because the host will refill your glass every time it empties. If you're not drinking, say so warmly at the very start rather than leaving full glasses around.",
+          "severity": "important",
+          "do": "Say noroc with eye contact, drink the first țuică, then slow down deliberately",
+          "dont": "Assume the homemade palincă is wine-strength — it is routinely double that"
+        },
+        {
+          "title": "Poftă bună, then the ciorbă",
+          "body": "Nobody starts until someone says poftă bună — enjoy your meal — which is also said to strangers already eating as you pass them. A proper meal runs țuică, then ciorbă (a sour soup, often soured with borș or lemon), then the main, and bread arrives with everything and is expected to be eaten. Sarmale — cabbage rolls with mămăligă and sour cream — is the celebration dish and refusing it outright will genuinely disappoint your host.",
+          "severity": "important",
+          "do": "Say poftă bună before the first bite and finish your ciorbă rather than skipping it",
+          "dont": "Push the bread aside or wave away the sarmale — both land as a verdict on the cooking"
+        },
+        {
+          "title": "Mici, terraces and who pays",
+          "body": "In summer, life relocates to the terasă for mici — skinless grilled minced-meat rolls ordered by the piece, eaten with mustard, bread and cold beer. Bills are usually split by what each person ordered rather than divided evenly, but whoever issued the invitation is the host and will insist on paying the whole thing. Let them; offer to get the next round instead.",
+          "severity": "good-to-know",
+          "do": "Order mici by the piece with mustard, and let the person who invited you pay",
+          "dont": "Split a bill evenly by default, or fight your host at the card machine"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Being invited to a Romanian home means being overfed on purpose. The rules that trip visitors up are about flowers and about how many times you have to say no.",
+      "rules": [
+        {
+          "title": "Shoes off, slippers on",
+          "body": "Shoes come off at the door in every Romanian home without exception, and a pair of guest papuci — slippers — will appear from a cupboard within seconds. Don't argue, and don't offer to keep your shoes on because they're clean. Bring decent socks; this is the moment they get inspected.",
+          "severity": "important",
+          "do": "Step out of your shoes at the threshold and put on the slippers you're handed",
+          "dont": "Insist on keeping your shoes on because you're 'only staying a minute'"
+        },
+        {
+          "title": "Odd numbers, never chrysanthemums",
+          "body": "Flowers for a host must be an odd number — even-numbered bouquets are for funerals — and chrysanthemums specifically are grave flowers. Any florist will count them out correctly if you say they're a gift. Wine, good coffee, chocolate or something distinctive from your own country all work alongside them; for a first visit, arriving with nothing is not an option.",
+          "severity": "important",
+          "do": "Bring five or seven stems plus wine or coffee, and tell the florist it's a gift",
+          "dont": "Hand over a dozen roses or any chrysanthemums — both read as a funeral tribute"
+        },
+        {
+          "title": "Refuse twice, accept the third time",
+          "body": "Offers of food, drink and more of both are made repeatedly, and a first refusal is heard as good manners rather than as a decision — the host will simply ask again. Take a small second helping, praise the specific dish, and expect to leave with a container of leftovers regardless. Mărțișor, on 1 March, is the one calendar gift that catches visitors out: everyone gives women a small red-and-white trinket.",
+          "severity": "important",
+          "do": "Accept a second helping and name the dish you liked when you praise it",
+          "dont": "Refuse once, firmly, and assume the subject is closed — it isn't"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Romanians are formal upwards, blunt sideways, and extremely funny about their own country. Two conversational moves land badly, and one of them involves vampires.",
+      "rules": [
+        {
+          "title": "Complaining is a national sport",
+          "body": "Romanians are fluent, inventive and darkly funny about their own bureaucracy, politicians, roads and weather, and joining in gently is fine. Leading the criticism as a foreigner is not — the same complaint from an outsider stops being a joke and starts being a judgement. The safe move is to ask, laugh, and let Romanians supply the material.",
+          "severity": "important",
+          "do": "Ask what people think of something and let them do the demolishing",
+          "dont": "Open with your own critique of Romanian roads, politics or service — it won't land"
+        },
+        {
+          "title": "Formal upwards, blunt sideways",
+          "body": "With authority, officials, elders and anyone senior, Romanians are careful, deferential and indirect; among friends and peers, conversation is direct to the point of bluntness, with strong opinions and no cushioning. Personal questions about your salary, your rent, your marital status and why you don't have children arrive early and are not intended as intrusion. Answering vaguely and turning the question round works fine.",
+          "severity": "good-to-know",
+          "do": "Match the register: careful with the professor, straight-talking with the friend",
+          "dont": "Take a blunt personal question as hostility — it's interest, and you can deflect it"
+        },
+        {
+          "title": "Skip the vampire jokes",
+          "body": "Vlad Țepeș was a fifteenth-century Wallachian prince remembered here for defending the country, not for drinking blood; Dracula is a Victorian novel written by an Irishman who never visited. Bran Castle's connection to either is thin and locals know it. Romanians are polite about the joke because they hear it constantly, which is exactly why it's worth not making.",
+          "severity": "good-to-know",
+          "do": "Ask about Vlad Țepeș as a historical figure if you're genuinely curious",
+          "dont": "Greet a Romanian with a vampire gag — you'll be the fortieth person this year"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Bucharest is a well-turned-out city and effort is visible. The one place with actual rules is the church door.",
+      "rules": [
+        {
+          "title": "Dress up, not down",
+          "body": "Romanians put real care into how they look in public — pressed clothes, done hair, proper shoes — and tracksuits or gym gear outside the gym read as not bothering. For a restaurant, a theatre or anything with an invitation, aim a level smarter than you would at home, and note that black tie means it. Business dress in Bucharest law and banking is conservative and dark.",
+          "severity": "good-to-know",
+          "do": "Wear proper shoes and something ironed for dinner, theatre or a first meeting",
+          "dont": "Turn up to a Bucharest restaurant in sportswear and trainers"
+        },
+        {
+          "title": "Cover up for churches and monasteries",
+          "body": "Orthodox churches expect shoulders and knees covered for both sexes; the painted monasteries of Bucovina and the working monasteries in Moldavia and Maramureș are stricter still and will often hand women a wrap and a headscarf at the gate. Men remove hats, nobody crosses their legs while seated, and you don't turn your back on the altar when leaving — step back first. Photography inside is usually forbidden, and services are not a spectacle.",
+          "severity": "important",
+          "do": "Carry a scarf, cover shoulders and knees, and back away from the altar rather than turning",
+          "dont": "Photograph inside a monastery church or wander through a service in shorts"
+        },
+        {
+          "title": "The ie is a blouse, not a costume",
+          "body": "The ie — the white embroidered blouse worn across Romania, with patterns that vary by region — is a genuine object of national pride, and Romanians take its misuse by fashion labels seriously. Buying a real one and wearing it properly is welcomed and flattering; wearing it as fancy dress with a plastic vampire cape is not. The same goes for Maramureș hats and Moldovan waistcoats.",
+          "severity": "good-to-know",
+          "do": "Buy an authentic ie from a craftsperson and wear it as the good shirt it is",
+          "dont": "Treat traditional dress as a costume or a novelty photo prop"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Romanian business runs on titles, hierarchy and an astonishing quantity of paperwork, with a fast, informal tech sector layered on top in Bucharest and Cluj.",
+      "rules": [
+        {
+          "title": "Be on time — for business only",
+          "body": "Turn up on the hour for meetings, and expect Romanians to do the same in a professional setting, where punctuality from a foreigner is taken as a basic sign of seriousness. Socially, the reverse applies: arriving at a dinner party exactly on time catches your hosts mid-preparation, and fifteen to thirty minutes late is normal. Bucharest traffic is bad enough that everyone builds in a margin anyway.",
+          "severity": "important",
+          "do": "Arrive on the dot for business and fifteen minutes late for a private dinner",
+          "dont": "Apply social flexibility to a scheduled meeting — that reads as disorganised"
+        },
+        {
+          "title": "The signature is at the top",
+          "body": "Decisions concentrate with the most senior person present and are rarely delegated downwards in the room, so identify the director and address the substance to them without bypassing anyone in between. Titles are used in address and in writing — domnule director, doamna inginer, and Dr. or Prof. where they apply. Consensus-style meetings where everyone contributes equally are a Western import that hasn't reached every Romanian organisation.",
+          "severity": "important",
+          "do": "Work out who decides, use their title, and let them speak for the organisation",
+          "dont": "Negotiate hard with a junior manager and expect the agreement to hold"
+        },
+        {
+          "title": "Bring more copies than you think",
+          "body": "Romanian administration still runs on stamps, originals, notarised translations and physical signatures, and processes that should take a morning routinely take three visits. Bring several copies of everything, carry your passport, and treat the first refusal from a counter as an opening position rather than a verdict. On the flip side, the tech and outsourcing sectors are fast, English-speaking and thoroughly modern — the two Romanias coexist.",
+          "severity": "good-to-know",
+          "do": "Carry multiple copies, your passport, and a full day of patience for any official process",
+          "dont": "Assume an official process will finish in one visit because it logically should"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Romania is heavily digital — contactless everywhere, excellent internet — and simultaneously governed by a set of unwritten rules on trams, in queues and about moving air.",
+      "rules": [
+        {
+          "title": "Zero alcohol behind the wheel",
+          "body": "Romania's legal blood alcohol limit for drivers is 0.00, roadside breath tests are routine, and the penalties escalate to criminal prosecution and a lost licence rather than a fine. One glass of wine with lunch means you're not driving afterwards. Romania also has some of the most dangerous roads in the European Union, with heavy overtaking on single-carriageway national routes, so drive defensively and avoid long stretches after dark.",
+          "severity": "essential",
+          "do": "Use Bolt or Uber if you've had anything at all — the limit really is zero",
+          "dont": "Have a single beer at a terrace and then drive back to your accommodation"
+        },
+        {
+          "title": "Validate, and stand up for elders",
+          "body": "On Bucharest buses and trams you validate on board with a contactless card or a travel card, and on the metro you tap through the gates; an unvalidated journey counts as fare evasion and inspectors work in teams. Giving up your seat to an older person, a pregnant woman or someone with a child is not optional here, and if you don't, someone will tell you to. Queues are respected, but you'll be quietly and firmly closed in on if you leave a gap.",
+          "severity": "important",
+          "do": "Validate immediately on boarding and stand up for anyone visibly older than you",
+          "dont": "Sit tight while a grandmother stands — expect to be publicly corrected"
+        },
+        {
+          "title": "Close the window — curentul is real",
+          "body": "Romanians have a widely held conviction that a cross-draught of moving air — curentul — causes illness, from stiff necks to full pneumonia, and it is taken entirely seriously. Open a window on a train, a bus or in someone's living room and it will be closed again, often without discussion, even in serious heat. The polite move is to ask before opening anything and to accept the answer with good humour.",
+          "severity": "good-to-know",
+          "do": "Ask before opening a window on a bus or in a home, and let it be closed again",
+          "dont": "Reopen a window someone has just shut, or argue that a draught can't make you ill"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "Orthodox Christianity sets the calendar even for people who never attend, and two subjects — the Roma minority and the communist years — need care rather than avoidance.",
+      "rules": [
+        {
+          "title": "Easter, and the name day you didn't know about",
+          "body": "Orthodox Easter, which often falls on a different Sunday from the Western one, is the biggest holiday of the year: people greet each other with 'Hristos a înviat' and answer 'Adevărat a înviat' for weeks afterwards. Name days — onomastică — matter as much as birthdays for many people, and because a huge share of the country is named after Saint John or Saint Mary, 7 January and 15 August turn into national celebrations. If a colleague shares that day's saint's name, wish them 'La mulți ani'.",
+          "severity": "good-to-know",
+          "do": "Say 'La mulți ani' on someone's name day, and learn the Easter greeting and its reply",
+          "dont": "Schedule anything important around Orthodox Easter or 15 August"
+        },
+        {
+          "title": "Roma and Romanian are different words",
+          "body": "Roma are Romania's largest minority and are an ethnic group found across Europe, distinct from Romanians as a nationality; conflating the two words annoys everyone involved for different reasons. You will hear casual clichés about Roma in ordinary conversation, and Roma communities face documented discrimination in housing, schooling and employment. Repeating those clichés as a visitor, or using the old slur, marks you badly.",
+          "severity": "important",
+          "do": "Keep the two words straight, and ask questions rather than repeating what you overhear",
+          "dont": "Use 'gypsy' as a synonym for Romanian, or repeat a stereotype you heard at dinner"
+        },
+        {
+          "title": "LGBTQ+ travellers: the legal position",
+          "body": "Same-sex sexual activity has been legal in Romania since 2001 and there is anti-discrimination legislation in employment, but there is no marriage, civil partnership or legal recognition for same-sex couples, and the European Court of Human Rights ruled against Romania on that point in 2023. Bucharest and Cluj have visible scenes and an annual Pride march; small towns and rural areas are considerably more conservative and religiously so. Same-sex couples generally keep public affection discreet outside the big cities.",
+          "severity": "essential",
+          "do": "Expect an open scene in Bucharest and Cluj and much less openness in the countryside",
+          "dont": "Assume a relationship recognised at home carries any legal standing here"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You're introduced to a Romanian professor, Popescu Maria, at a Cluj conference. How do you address her?",
+      "options": [
+        "Maria, since first names are standard in academia",
+        "Doamna Popescu, or doamna profesoară",
+        "Doamna Maria, using her given name with the title",
+        "Miss Popescu, translating into English"
+      ],
+      "answer": 1,
+      "explain": "Romanian keeps a formal register: doamnă plus surname, or the professional title. The switch to first names is offered by the senior person, not taken.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "You're going to dinner at a Romanian family's flat. What flowers do you take?",
+      "options": [
+        "A dozen red roses from the supermarket",
+        "A large bunch of chrysanthemums",
+        "Seven tulips, plus a bottle of wine",
+        "Six carnations, wrapped by the florist"
+      ],
+      "answer": 2,
+      "explain": "Flowers come in odd numbers — even bouquets are for funerals — and chrysanthemums are grave flowers. Wine or good coffee alongside is the standard pairing.",
+      "difficulty": 1,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "Your Transylvanian host hands you a small glass of clear homemade spirit before dinner. What is it likely to be?",
+      "options": [
+        "A light aperitif wine, about 12 percent",
+        "Palincă, often around 50 percent — pace yourself",
+        "Chilled mineral water, a local custom before eating",
+        "A digestif meant for after the meal, served early"
+      ],
+      "answer": 1,
+      "explain": "Țuică and its stronger Transylvanian cousin palincă open the meal, and homemade batches are potent. Say noroc, drink the first one, then slow down visibly.",
+      "difficulty": 2,
+      "category": "dining"
+    },
+    {
+      "q": "You've had one glass of wine with lunch in Sibiu and need to drive to Brașov. What's the legal position?",
+      "options": [
+        "Fine — the EU standard 0.05 limit applies",
+        "Legal on national roads but not on the motorway",
+        "Legal if more than two hours have passed",
+        "Illegal — Romania's limit for drivers is 0.00"
+      ],
+      "answer": 3,
+      "explain": "Romania allows no alcohol at all in a driver's blood and roadside testing is routine. Penalties run to criminal prosecution, not a fixed fine.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "It's a hot day on a Romanian train and you open the window. The man opposite immediately shuts it. Why?",
+      "options": [
+        "He's paid for air conditioning and wants it to work",
+        "Open windows are prohibited on Romanian trains",
+        "Curentul — a cross-draught is widely believed to cause illness",
+        "He thinks you're trying to take his seat by the window"
+      ],
+      "answer": 2,
+      "explain": "The fear of the draught is a genuine and near-universal Romanian conviction. Ask before opening anything, and don't reopen what someone has just closed.",
+      "difficulty": 3,
+      "category": "publicLife"
+    },
+    {
+      "q": "You're visiting a painted monastery in Bucovina in August. What should you have with you?",
+      "options": [
+        "A scarf, and sleeves and a hem below the knee",
+        "Nothing special — monasteries are tourist sites now",
+        "A ticket bought online, since walk-ups are refused",
+        "Cash for the photography permit, which is always sold"
+      ],
+      "answer": 0,
+      "explain": "Working monasteries expect shoulders and knees covered and often hand women a headscarf at the gate. Photography inside the church is usually forbidden entirely.",
+      "difficulty": 2,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "A Romanian colleague spends ten minutes tearing into the country's bureaucracy. What's your best move?",
+      "options": [
+        "Agree enthusiastically and add your own examples",
+        "Defend Romania — he'll appreciate the loyalty",
+        "Change the subject; complaining is impolite here",
+        "Ask questions and let him keep supplying the material"
+      ],
+      "answer": 3,
+      "explain": "Romanians are brilliantly funny about their own country, but the same lines from a foreigner stop being a joke. Curiosity is safe; piling on is not.",
+      "difficulty": 2,
+      "category": "communication"
+    },
+    {
+      "q": "You've agreed terms with a friendly middle manager in a Bucharest company. What should you expect?",
+      "options": [
+        "The deal is done — she has authority over her area",
+        "Nothing is settled until the director signs off",
+        "The contract will be renegotiated by the legal team",
+        "You'll need to re-agree everything in writing in English"
+      ],
+      "answer": 1,
+      "explain": "Authority concentrates at the top in many Romanian organisations. Identify the decision-maker, use their title, and route the substance through them.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "Your bill at a Bucharest restaurant is 180 lei and there's no service charge. What do you leave?",
+      "options": [
+        "Nothing — tipping isn't a Romanian custom",
+        "Round the card payment up to 200 lei on the terminal",
+        "About 18 lei in cash, handed over directly",
+        "A flat 50 lei, as service staff are poorly paid"
+      ],
+      "answer": 2,
+      "explain": "Around 10 percent is standard and cash is far more reliable than the card machine, which often has no tip option and doesn't always reach the server.",
+      "difficulty": 1,
+      "category": "publicLife"
+    },
+    {
+      "q": "A Romanian friend mentions it's her onomastică on 15 August. What's happening?",
+      "options": [
+        "Her name day — say 'La mulți ani' and expect a celebration",
+        "A national holiday marking the 1989 revolution",
+        "The start of the Orthodox fasting period",
+        "A local saint's festival specific to her village"
+      ],
+      "answer": 0,
+      "explain": "Name days often matter as much as birthdays, and because so many Romanians are named for Saint Mary or Saint John, 15 August and 7 January are enormous.",
+      "difficulty": 3,
+      "category": "beliefsTaboos"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Bună ziua",
+      "roman": "Buna ziua",
+      "english": "Good day / hello",
+      "context": "Entering any shop, lift, office or waiting room during the day"
+    },
+    {
+      "native": "Mulțumesc",
+      "roman": "Multumesc",
+      "english": "Thank you",
+      "context": "Constantly — 'mulțumesc frumos' is the warmer version"
+    },
+    {
+      "native": "Vă rog",
+      "roman": "Va rog",
+      "english": "Please",
+      "context": "Ordering, asking directions, or asking anyone for anything"
+    },
+    {
+      "native": "Îmi pare rău",
+      "roman": "Imi pare rau",
+      "english": "I'm sorry",
+      "context": "A real apology; 'scuzați' is the lighter excuse-me version"
+    },
+    {
+      "native": "La revedere",
+      "roman": "La revedere",
+      "english": "Goodbye",
+      "context": "Formal goodbye leaving a shop, office or someone's home"
+    },
+    {
+      "native": "Noroc",
+      "roman": "Noroc",
+      "english": "Cheers / good luck",
+      "context": "The țuică toast, with eye contact — also a casual hi between friends"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Shoes off at the door — slippers will appear within seconds",
+    "Flowers in odd numbers, and never chrysanthemums",
+    "Zero alcohol if you're driving; the limit is 0.00 and checks are routine",
+    "Say bună ziua entering a shop, lift or waiting room",
+    "Ask before opening a window — the draught is taken seriously",
+    "Carry some cash for village markets and guesthouses; cities are card-first"
+  ],
+  "taboos": [
+    {
+      "title": "Nostalgia jokes about Ceaușescu",
+      "why": "The dictatorship ended in a shooting revolution in December 1989 with over a thousand dead, and people at the table lived through rationing, the Securitate informer network and the state orphanages. Curiosity is welcome; jokes are not."
+    },
+    {
+      "title": "Slipping cash to a doctor or official",
+      "why": "The old habit of the șpagă envelope is now prosecuted as bribery, campaigned against by Romanian doctors themselves, and offering it can put both of you in real legal trouble. A gift after treatment is a different matter from money before it."
+    },
+    {
+      "title": "Cannabis, in any quantity",
+      "why": "Romanian law makes no allowance for personal amounts, possession is a criminal offence with prison on the statute book, and there is no tolerated grey zone at festivals or borders."
+    },
+    {
+      "title": "Feeding or stopping for bears",
+      "why": "Romania holds Europe's largest brown bear population outside Russia and drivers on mountain roads like the Transfăgărășan hand food from car windows. It's illegal, it has produced habituated bears, and there have been fatal attacks."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Tapping a finger against your temple",
+      "meaning": "You're out of your mind. Fine as teasing between friends, a genuine insult aimed at a stranger, an official or a driver.",
+      "warning": true
+    },
+    {
+      "gesture": "Thumb pushed between index and middle finger",
+      "meaning": "The 'fig' — a mocking 'you'll get absolutely nothing'. Playground-level between friends, contemptuous otherwise.",
+      "warning": true
+    },
+    {
+      "gesture": "Flicking a finger against the side of the neck",
+      "meaning": "Either an invitation to go for a drink, or a comment that someone has already had several. You'll see both readings.",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "Timișoara was the first city in mainland Europe lit by electric street lamps, in 1884 — and 105 years later it was where the revolution against Ceaușescu began.",
+    "When Nadia Comăneci scored the first perfect 10 in Olympic gymnastics at Montreal in 1976, the scoreboard had only three digits and displayed it as 1.00.",
+    "The Merry Cemetery at Săpânța marks graves with bright blue crosses carved with rhyming, frequently rude epitaphs about how the person actually lived.",
+    "Romania's Carpathians hold the largest brown bear population in Europe outside Russia — several thousand of them, some of which raid mountain-town bins."
+  ],
+  "tipping": {
+    "summary": "Around 10 percent, in cash and handed over — card terminals often have no tip line",
+    "restaurant": "10% in cash; check for a 'taxă de serviciu' first",
+    "taxi": "Round up to the next few lei",
+    "hotel": "5-10 lei a bag, similar per night for housekeeping",
+    "cafeBar": "Leave the coins, or 2-3 lei for table service"
+  },
+  "bestPhrase": "Mulțumesc frumos (Thank you kindly — Romanians notice both when you say it and when you don't)"
+}

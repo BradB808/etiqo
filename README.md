@@ -19,7 +19,12 @@ everything you do stays on the device.
 | Lesson | Quiz | Passport |
 |---|---|---|
 | ![Lesson](docs/screenshots/lesson.png) | ![Quiz](docs/screenshots/quiz.png) | ![Passport](docs/screenshots/passport.png) |
-| One rule per card, with an explicit do and don't | Wrong answers explain themselves | Stamps, seals, rank and 40 badges |
+| One rule per card, with an explicit do and don't | Wrong answers explain themselves | A real book you turn, not a scroll of cards |
+
+| Entries | | |
+|---|---|---|
+| ![Passport entries](docs/screenshots/passport-entries.png) | | |
+| Each country inks its own stamp in its flag's primary colour. Gold means sealed | | |
 
 | Alphabet | Words | Profile |
 |---|---|---|
@@ -38,8 +43,14 @@ while a micro-state gets 24 and 12.
 **Language.** 21 non-Latin writing systems (hiragana, katakana, kanji, hangul, hanzi, Cyrillic,
 Greek, Arabic, Hebrew, Thai, Devanagari, Georgian, Armenian, Amharic, Khmer, Lao, Burmese,
 Sinhala, Tamil, Bengali, Mongolian) plus 32 Latin variants, hand-authored rather than generated,
-because a hallucinated character table is worse than no character table. On top of that, 115
+because a hallucinated character table is worse than no character table. On top of that, 119
 lexicons of 50 essential words each with native script, transliteration and phonetic respelling.
+
+**The passport is an object, not a dashboard.** It is a book: hard cover, data page with a real
+machine-readable zone, endorsements, then one leaf of inked entries per continent. Pages turn
+about the spine with perspective, darken as they lift, and cast a moving shadow on the page
+beneath. Drag to turn, or use the chevrons and the contents menu. Reduce Motion collapses the
+3D turn to a cross-fade.
 
 **Gamification that doesn't insult you.** Mastery is modelled as memory decay
 (`recall = exp(-days / strength)`) with a strength ladder from 10 to 180 days, so a country you
@@ -52,16 +63,16 @@ comes from breadth (stamps across continents), not raw points.
 
 | | |
 |---|---|
-| Destinations bundled | **148 of 200** (research still running) |
-| Cultural rules | 4,248 |
-| Quiz questions | 1,740 |
+| Destinations bundled | **200 of 200** |
+| Cultural rules | 5,520 |
+| Quiz questions | 2,270 |
 | Writing systems | 21 non-Latin + 32 Latin variants |
-| Lexicons | 115 languages, 5,750 words |
+| Lexicons | 119 languages, 5,950 words |
 | Flags | 201 vector PDFs, sharp at any size |
-| Badges | 40 |
+| Badges | 38 |
 | Traveller ranks | 10, Newcomer through Ambassador |
 | Swift | 28 files, ~9,100 lines |
-| Bundle | 4.4 MB of content JSON |
+| Bundle | 5.8 MB of content JSON |
 
 ---
 
@@ -90,7 +101,7 @@ near-black band as fully saturated and would theme Egypt in vivid blue.
 
 **Content validation.** `Tools/validate_and_merge.mjs` enforces eight modules in exact order,
 per-tier rule and question counts, valid answer indices and no duplicate options, before anything
-reaches the bundle. Current state: 148 of 200 present, **148 clean, 0 warnings**.
+reaches the bundle. Current state: **200 of 200 present, 200 clean, 0 warnings, 0 errors**.
 
 ### Build
 
@@ -124,15 +135,26 @@ Full text in [`Etiqo/Resources/acknowledgements.md`](Etiqo/Resources/acknowledge
 
 ## Status
 
-Pre-release. Before submission:
+Content complete, feature complete, building clean with zero warnings.
 
-- [ ] Finish the remaining 52 destinations
-- [ ] Decide the App Store age rating for "Alcohol, Tobacco, or Drug Use or References".
-      There is no 16+ rung, and measured content supports FREQUENT, which means 18+.
-      See `Research/LEGAL.md` §5b.
-- [ ] Fill the placeholders in the privacy policy and terms (entity, contact, governing law)
-- [ ] Host the privacy policy at a public URL for App Store Connect
-- [ ] Have a qualified lawyer review the drafts
+Done:
+
+- [x] All 200 destinations, 200 clean, zero validation warnings
+- [x] Privacy policy, terms and acknowledgements filled in and bundled
+- [x] Age rating decided: **13+**, answers written up in
+      [`Research/SUBMISSION.md`](Research/SUBMISSION.md)
+
+Before submission:
+
+- [ ] Host the privacy policy at a public URL for App Store Connect (Guideline 5.1.1(i))
+- [ ] Have a qualified lawyer review the two legal documents
+- [ ] Choose territory availability
+
+The one judgement call worth knowing about: the "Alcohol, Tobacco, or Drug Use or References"
+descriptor has no 16+ rung, so Infrequent gives 13+ and Frequent gives 18+. Etiqo answers
+Infrequent on the basis that every reference is cautionary and legal rather than a depiction of
+use. `Research/SUBMISSION.md` sets out the measured content, the reasoning, and what to do if a
+reviewer disagrees.
 
 > The legal documents in this repository are drafts prepared with research assistance, not legal
 > advice. The cultural content describes common expectations, not rules that apply to every person

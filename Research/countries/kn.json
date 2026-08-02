@@ -1,0 +1,464 @@
+{
+  "id": "kn",
+  "tagline": "Two islands, two identities — never treat them as one",
+  "overview": "Saint Kitts and Nevis is the smallest sovereign state in the Americas and it is emphatically two islands: Kittitians and Nevisians share a flag, a currency and a firm sense of being distinct from one another. Life runs on greetings, church and the long shadow of sugar — the last commercial cane was cut in 2005, and the estate railway that hauled it now carries tourists. Manners here are more formal than the beach suggests: you greet before you speak, and you dress before you go into town.",
+  "cultureProfile": {
+    "formality": 3,
+    "punctuality": 2,
+    "directness": 3,
+    "personalSpace": 2,
+    "hierarchy": 3,
+    "expressiveness": 4
+  },
+  "greeting": {
+    "native": "Good mornin'",
+    "roman": "Good mornin'",
+    "english": "Good morning",
+    "note": "Said out loud to the whole room, with a handshake for strangers and a fist bump for friends; after dark it becomes 'Good night', which is still a hello."
+  },
+  "modules": [
+    {
+      "category": "greetings",
+      "intro": "In a country of fewer than sixty thousand people, the greeting is how you show you were raised properly. Skipping it is the single fastest way to be quietly written off.",
+      "rules": [
+        {
+          "title": "Greet the whole room, then say what you want",
+          "body": "Walking into a shop, a bank, a government office in Basseterre or a minibus, you say 'Good morning' or 'Good afternoon' to everyone present and wait for it to come back before you ask anything. After dark 'Good night' is a greeting, not a farewell, which trips up visitors nightly. Say goodbye to the room on the way out too.",
+          "severity": "essential",
+          "do": "Greet the room out loud on the way in and on the way out",
+          "dont": "Don't open with your question — you'll be served last and remembered"
+        },
+        {
+          "title": "Kittitian or Nevisian — get it right",
+          "body": "Nevis has its own Premier, its own Island Assembly and its own strong sense of self, and it voted on leaving the federation in 1998, falling just short of the two-thirds needed. Calling a Nevisian a Kittitian, or treating Nevis as an outlying suburb of Saint Kitts, lands badly. Ask which island someone is from and use the answer.",
+          "severity": "essential",
+          "do": "Ask which island someone is from and say Kittitian or Nevisian correctly",
+          "dont": "Don't describe Nevis as a day trip or a small part of Saint Kitts"
+        },
+        {
+          "title": "Mr, Mrs and Miss run long here",
+          "body": "Anyone older than you, and anyone in an official role, stays Mr, Mrs or Miss plus surname until they release you from it. 'Miss' on its own is a perfectly polite way to address a woman whose name you don't know. Pastors, teachers, nurses and police officers are addressed by title, and older neighbours become Auntie and Uncle whether or not they're related to anybody present.",
+          "severity": "important",
+          "do": "Use Mr, Mrs or Miss with anyone older until you're told otherwise",
+          "dont": "Don't first-name an older Kittitian or Nevisian on introduction"
+        }
+      ]
+    },
+    {
+      "category": "dining",
+      "intro": "Food here is salt cod, ground provisions and things grilled slowly; drink is local cane spirit and beer. Both come with more ritual than a beach bar implies.",
+      "rules": [
+        {
+          "title": "Wait for grace before the first forkful",
+          "body": "In most homes someone says grace before anyone eats, and starting early is noticed by everybody at the table. Sunday lunch after church is the meal of the week — stewed saltfish with spicy plantain, coconut dumplings and breadfruit is the national plate, and on Nevis you'll be handed goat water, a thick spiced stew. Take a portion of everything you're offered even if it's a small one.",
+          "severity": "important",
+          "do": "Wait for grace, then take a little of everything you're offered",
+          "dont": "Don't start eating before the household has been called to the table"
+        },
+        {
+          "title": "Order CSR and Ting, not a pina colada",
+          "body": "Cane Spirit Rothschild is distilled on Saint Kitts from local cane and drunk long with Ting grapefruit soda — ask for a 'CSR and Ting' and you've said something local. Carib and Stag are the beers, Brinley Gold the sipping rum, and on Nevis the Killer Bee at Sunshine's on Pinney's Beach has a reputation that is entirely deserved. Buy rounds rather than paying for yourself alone.",
+          "severity": "good-to-know",
+          "do": "Ask for a CSR and Ting and take your turn buying the round",
+          "dont": "Don't line up Killer Bees at Sunshine's like they're beach cocktails"
+        },
+        {
+          "title": "Food arrives when it arrives",
+          "body": "Beach bars along Frigate Bay's Strip and village kitchens cook to order from scratch, so an hour between ordering and eating is normal rather than a failure. Chasing the kitchen or waving at staff resets nothing and marks you out. Order early, order a drink first, and treat the wait as the point of the evening rather than an obstacle to it.",
+          "severity": "good-to-know",
+          "do": "Order early, settle in with a drink, and let the kitchen work",
+          "dont": "Don't chase your order or wave a hand to summon a server"
+        }
+      ]
+    },
+    {
+      "category": "giftsHospitality",
+      "intro": "Hospitality here is generous and slightly formal — you'll be fed, you'll be given a chair, and you're expected to accept both. Bring something, however small.",
+      "rules": [
+        {
+          "title": "Never arrive empty-handed",
+          "body": "A bottle of rum, a cake, fruit or something from where you come from is the right weight of gift; anything expensive puts a host in an awkward position. Whatever you bring gets opened and shared out to everyone in the room rather than put away, so bring enough to go round. Hand it over as you greet rather than leaving it by the door.",
+          "severity": "important",
+          "do": "Bring rum, a cake or fruit, and enough for everyone present",
+          "dont": "Don't turn up to a home with nothing in your hands"
+        },
+        {
+          "title": "Take the plate you're offered",
+          "body": "You will be fed whether you said you were hungry or not, and 'no thank you' is heard as a judgement on the cook rather than a statement about your appetite. Take a small plate, eat some of it, and say who made it when you compliment it. Refusing outright is one of the few things that will genuinely offend a host here.",
+          "severity": "important",
+          "do": "Accept a small plate and compliment the cook by name",
+          "dont": "Don't refuse food outright, however politely you word it"
+        },
+        {
+          "title": "Call before you drop in",
+          "body": "Neighbours and family come and go freely, but a visitor turning up unannounced puts a household on the spot, because they will then feel obliged to feed and entertain you properly. Ring or WhatsApp first, and give an hour rather than a minute. Over the Sugar Mas period between Christmas Eve and 2 January the doors genuinely are open and house-hopping is the whole point.",
+          "severity": "good-to-know",
+          "do": "WhatsApp ahead before visiting, and give your host some notice",
+          "dont": "Don't appear at someone's gate unannounced outside the Christmas season"
+        }
+      ]
+    },
+    {
+      "category": "communication",
+      "intro": "Conversation is warm, loud and full of teasing, and none of it is aggression. The thing to watch is not volume but discretion, because the island is very small.",
+      "rules": [
+        {
+          "title": "Loud is not angry, and teasing is affection",
+          "body": "Overlapping talk, big laughter and a raised voice across a room are ordinary here, and being ribbed — locals call it giving somebody fatigue — means you have been accepted rather than mocked. Take it, give a little back once you know people, and don't go cold or defensive. Actual anger is quieter and much more pointed than the noise.",
+          "severity": "good-to-know",
+          "do": "Laugh along when you're teased and give a little back once you know them",
+          "dont": "Don't read a loud conversation as an argument you should defuse"
+        },
+        {
+          "title": "Kittitian Creole isn't broken English",
+          "body": "People switch between standard English and Kittitian or Nevisian Creole depending on who's in the room, and the Creole is a language with its own grammar rather than a slack version of English. Listening and picking up a phrase is welcome; performing the accent back at someone is not, and it reads as mockery every time.",
+          "severity": "important",
+          "do": "Ask what a phrase means if you didn't catch it — people enjoy explaining",
+          "dont": "Don't imitate the accent or call the way people speak 'bad English'"
+        },
+        {
+          "title": "Everything you say gets back",
+          "body": "With around fifty thousand people across two islands, the taxi driver is the hotel manager's cousin and the waiter's aunt runs the guesthouse. Criticising a business, a person or a politician by name in public will reach them by the afternoon, and complaints work far better delivered quietly and directly to the person concerned. Gossip is currency and you are not exempt from it.",
+          "severity": "important",
+          "do": "Take a complaint privately to the person who can actually fix it",
+          "dont": "Don't criticise a named local business or person within earshot of anyone"
+        }
+      ]
+    },
+    {
+      "category": "dressAppearance",
+      "intro": "Beach clothes are for the beach, and the line between the two is sharper here than visitors expect. Kittitians and Nevisians dress well and notice who doesn't.",
+      "rules": [
+        {
+          "title": "Camouflage clothing is illegal",
+          "body": "Military-pattern clothing is restricted to the defence force, and civilians — visitors very much included — can have it confiscated and face a fine. This covers camo shorts, caps, backpacks and children's clothes, and it applies across the Eastern Caribbean rather than just here. Check your bag before you pack it; this is the single most common way tourists get into trouble in this region.",
+          "severity": "essential",
+          "do": "Leave every camouflage item, including bags and kids' clothes, at home",
+          "dont": "Don't wear camo anywhere in the federation, even to the beach"
+        },
+        {
+          "title": "Swimwear stops at the sand",
+          "body": "Walking into Basseterre or Charlestown, a shop, a bank or a restaurant in a bikini or shirtless is genuinely offensive rather than merely casual, and public nudity and topless sunbathing are against the law throughout the federation. Carry a cover-up or a shirt and put it on as you leave the beach. Cruise passengers wandering into town in swimwear are a standing local complaint.",
+          "severity": "essential",
+          "do": "Throw on a dress, shorts or a shirt the moment you leave the sand",
+          "dont": "Don't shop, eat or bank in swimwear, and don't sunbathe topless"
+        },
+        {
+          "title": "Dress for church, and for the bank",
+          "body": "Sunday best is not an expression here — hats, suits, pressed dresses, the lot — and visitors are welcome at Anglican, Methodist, Moravian and Catholic services if they look the part. Shoulders and knees covered, hats off indoors for men. Government offices and banks may also turn away anyone in a vest, very short shorts or beach sandals, so keep something respectable to hand.",
+          "severity": "important",
+          "do": "Cover shoulders and knees for church, and dress up if you're invited",
+          "dont": "Don't enter a church, bank or government office in a vest and flip-flops"
+        }
+      ]
+    },
+    {
+      "category": "businessWork",
+      "intro": "Business is personal in a country this size — relationships come before agendas, and the introduction you arrive with matters more than the pitch you brought.",
+      "rules": [
+        {
+          "title": "Be on time; expect to wait anyway",
+          "body": "You should arrive punctually, because lateness from a visitor is read as arrogance, but accept that a ten-to-thirty minute drift at the other end is normal and not a slight. Build slack into the day and never stack three meetings back to back. Government offices generally run 8am to 4pm, many close over lunch, and Friday afternoons wind down early.",
+          "severity": "important",
+          "do": "Turn up on time, bring something to read, and keep the day loose",
+          "dont": "Don't schedule three meetings in a row and expect them all to hold"
+        },
+        {
+          "title": "Small talk first, agenda second",
+          "body": "Family, church, cricket and where you're staying come before business, and rushing that section signals that you see the person as a transaction. Who introduced you carries real weight, so get an introduction from someone known rather than cold-calling. Titles matter in meetings — use Mr, Mrs, Doctor or Honourable until told to stop.",
+          "severity": "important",
+          "do": "Spend ten minutes on family and cricket before you open the folder",
+          "dont": "Don't cold-email a decision-maker when a mutual contact could introduce you"
+        },
+        {
+          "title": "Plan around Sugar Mas and Culturama",
+          "body": "The federation effectively closes from Christmas Eve to 2 January for Sugar Mas, the Christmas-season carnival, and Nevis empties into Culturama around Emancipation at the end of July and start of August. Trying to close a deal or get a permit through in those windows is wasted effort. WhatsApp is where follow-ups actually happen, not email.",
+          "severity": "good-to-know",
+          "do": "Avoid late December and late July for anything needing an official signature",
+          "dont": "Don't rely on email replies during Sugar Mas or Culturama week"
+        }
+      ]
+    },
+    {
+      "category": "publicLife",
+      "intro": "Getting around means minibuses, left-hand driving and a lot of waving. The pace is slow, the roads are narrow, and everyone acknowledges everyone.",
+      "rules": [
+        {
+          "title": "Minibuses: flag them down, pay on the way out",
+          "body": "Private minibuses with names painted on the windscreen run Basseterre to the villages and around Nevis; you flag one from the roadside, greet the whole bus as you climb in, and hand the driver your fare as you get off, not when you board. Say 'bus stop, driver' when you want out. They mostly stop running by early evening and are thin on Sundays, so plan your night out around a taxi.",
+          "severity": "important",
+          "do": "Greet the bus as you board and pay the driver as you step off",
+          "dont": "Don't count on catching a minibus back after dark or on a Sunday"
+        },
+        {
+          "title": "Drive on the left, and buy the local permit",
+          "body": "Traffic keeps left, and visitors must buy a local temporary driving permit before renting a car — the rental company arranges it, but budget for the extra cost and the paperwork. Roads are narrow, goats and monkeys wander onto them, and a short toot of the horn is a hello to a passing driver rather than a complaint. Drink-driving enforcement is real and the roads are unlit at night.",
+          "severity": "important",
+          "do": "Buy the local driving permit through the rental firm before you set off",
+          "dont": "Don't assume your home licence alone is enough to drive here"
+        },
+        {
+          "title": "Ask before the camera, and skip the monkey photo",
+          "body": "People expect to be asked before they're photographed, especially older residents and anyone at work, and a small tip is fair if they've posed for you. Green vervet monkeys are everywhere, and handlers on the tourist beaches will press a chained or nappy-wearing monkey into your arms for a photo fee — locals and conservationists both dislike it, so decline politely and photograph the wild ones instead.",
+          "severity": "important",
+          "do": "Ask first, and photograph the wild vervets rather than a handler's monkey",
+          "dont": "Don't pay to pose with a chained monkey on a tourist beach"
+        }
+      ]
+    },
+    {
+      "category": "beliefsTaboos",
+      "intro": "This is a churchgoing country with a very present history of sugar and slavery, and both shape what lands well in conversation and what doesn't.",
+      "rules": [
+        {
+          "title": "Sunday belongs to church",
+          "body": "Anglican, Methodist, Moravian, Catholic and Pentecostal congregations fill on Sunday morning while Seventh-day Adventists keep Saturday, and shops, offices and most minibuses stop for it. Loud music near a church during a service, or a poolside party spilling into a residential street on Sunday morning, will get you spoken to. Visitors are genuinely welcome at services and will be greeted from the pulpit.",
+          "severity": "important",
+          "do": "Keep Sunday mornings quiet, and accept an invitation to a service",
+          "dont": "Don't run music or a loud party near a church on Sunday morning"
+        },
+        {
+          "title": "Sugar and slavery are history, not scenery",
+          "body": "The stone mills and great houses you'll photograph were built and worked by enslaved Africans, and locals talk about that plainly — Brimstone Hill Fortress, a UNESCO site, was constructed with enslaved labour and the guides say so. Emancipation at the start of August is a national occasion. Romanticising the plantation era, or calling the industry's 2005 collapse a shame for the scenery, goes down very badly.",
+          "severity": "important",
+          "do": "Take the guided history at Brimstone Hill and listen to how it's framed",
+          "dont": "Don't describe the plantation era in nostalgic or picturesque terms"
+        },
+        {
+          "title": "Where the law actually stands",
+          "body": "The High Court struck down the country's colonial-era laws against same-sex intimacy in 2022, so it is no longer a crime, though there is no legal recognition of same-sex relationships and society remains conservative — public affection of any kind is low-key here. Possession of small amounts of cannabis was decriminalised in 2020 and Rastafari sacramental use is permitted, but selling it, and importing or exporting any quantity, remains a serious offence.",
+          "severity": "essential",
+          "do": "Keep affection discreet in public, whoever you're travelling with",
+          "dont": "Don't buy cannabis on the street or carry any across a border"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "You step onto a minibus from Basseterre out to Cayon. What's the first thing you do?",
+      "options": [
+        "Hand the driver your fare and sit down quietly",
+        "Say 'Good afternoon' to the whole bus and then take a seat",
+        "Ask the driver to confirm the route before you commit",
+        "Find a window seat and check the fare on your phone"
+      ],
+      "answer": 1,
+      "explain": "You greet the whole bus, not just the driver, and you pay on the way off rather than on the way on.",
+      "difficulty": 1,
+      "category": "greetings"
+    },
+    {
+      "q": "You meet someone at a Charlestown bar and call them a Kittitian. Why does the room go quiet?",
+      "options": [
+        "Charlestown is on Nevis, and Nevisians are firmly not Kittitians",
+        "Kittitian is an outdated word nobody uses any more",
+        "You should have said 'Christopherian' from the official name",
+        "Nationality is a private matter and shouldn't be raised"
+      ],
+      "answer": 0,
+      "explain": "Nevis has its own Premier and Assembly and came close to leaving the federation in 1998. The two identities are separate and locals expect you to know which is which.",
+      "difficulty": 2,
+      "category": "greetings"
+    },
+    {
+      "q": "Which of these will actually get confiscated at customs or by police?",
+      "options": [
+        "A drone with no flight permit filed",
+        "More than two bottles of duty-free rum",
+        "A camouflage-patterned backpack and shorts",
+        "Any fruit or vegetables in your hand luggage"
+      ],
+      "answer": 2,
+      "explain": "Camouflage clothing is reserved for the defence force. Civilians wearing or carrying it risk confiscation and a fine, and it catches out tourists across the Eastern Caribbean.",
+      "difficulty": 1,
+      "category": "dressAppearance"
+    },
+    {
+      "q": "Your host puts a full plate in front of you an hour after you've already eaten. What do you do?",
+      "options": [
+        "Explain honestly that you've just eaten and pass it back",
+        "Ask to take it away with you in a container instead",
+        "Leave it on the table and hope nobody notices",
+        "Take a small portion, eat some, and praise whoever cooked it"
+      ],
+      "answer": 3,
+      "explain": "Refusing food is heard as a verdict on the cook rather than a statement about your appetite. A small plate and a compliment settles it.",
+      "difficulty": 2,
+      "category": "giftsHospitality"
+    },
+    {
+      "q": "You've ordered at a beach bar on the Strip and it's been forty minutes. What now?",
+      "options": [
+        "Nothing — order another drink and let the kitchen cook",
+        "Go to the bar and ask them to hurry the order along",
+        "Catch a server's eye and wave to get their attention",
+        "Ask to cancel and try somewhere with a shorter wait"
+      ],
+      "answer": 0,
+      "explain": "Everything is cooked from scratch to order, so an hour is normal rather than a failure. Chasing the kitchen achieves nothing and marks you as a difficult customer.",
+      "difficulty": 1,
+      "category": "dining"
+    },
+    {
+      "q": "Someone on your work team starts ribbing you hard in front of everyone. What's happening?",
+      "options": [
+        "You've done something wrong and they're signalling it publicly",
+        "This is 'fatigue' — friendly teasing that means you've been accepted",
+        "It's a status test and you need to shut it down firmly",
+        "They're drunk and you should quietly leave the conversation"
+      ],
+      "answer": 1,
+      "explain": "Teasing is a sign of inclusion here, not hostility. Take it well, give a little back once you know people, and don't go cold.",
+      "difficulty": 3,
+      "category": "communication"
+    },
+    {
+      "q": "You want a meeting at a ministry in Basseterre. What gets you furthest?",
+      "options": [
+        "A detailed cold email with your proposal attached",
+        "Turning up at reception on the day and asking to be seen",
+        "An introduction from a mutual contact, then small talk first",
+        "A follow-up call at 4:30pm on a Friday to catch them free"
+      ],
+      "answer": 2,
+      "explain": "In a country this small, who introduced you matters more than your pitch, and relationship talk comes before the agenda.",
+      "difficulty": 2,
+      "category": "businessWork"
+    },
+    {
+      "q": "A handler on the beach offers to put a vervet monkey on your shoulder for a photo fee. Best move?",
+      "options": [
+        "Pay, but ask him to keep the chain out of frame",
+        "Negotiate the fee down before agreeing to the photo",
+        "Decline politely and photograph the wild monkeys instead",
+        "Agree, since the monkeys are an invasive species anyway"
+      ],
+      "answer": 2,
+      "explain": "Chained photo monkeys are disliked by locals and conservationists alike, and wild vervets are all over the island for free.",
+      "difficulty": 2,
+      "category": "publicLife"
+    },
+    {
+      "q": "It's Sunday morning and you're staying near a church in a village. What's expected?",
+      "options": [
+        "Keep the noise down; shops are shut and services are running",
+        "Nothing in particular — Sunday is a normal day here",
+        "Attend the service, since visitors are expected to appear",
+        "Music is fine as long as it stops before midday"
+      ],
+      "answer": 0,
+      "explain": "Sunday morning belongs to church across the federation. Shops and buses stop, and a loud party near a service will get you a visit.",
+      "difficulty": 1,
+      "category": "beliefsTaboos"
+    },
+    {
+      "q": "You're at a bar and want to order something genuinely local. What do you ask for?",
+      "options": [
+        "A rum punch with fresh nutmeg on top",
+        "A CSR and Ting, or a Carib if you want a beer",
+        "A dark and stormy with a wedge of lime",
+        "A frozen daiquiri made with local fruit"
+      ],
+      "answer": 1,
+      "explain": "Cane Spirit Rothschild is distilled on Saint Kitts and traditionally drunk long with Ting grapefruit soda. Carib and Stag are the local beers.",
+      "difficulty": 2,
+      "category": "dining"
+    }
+  ],
+  "phrases": [
+    {
+      "native": "Good mornin'",
+      "roman": "Good mornin'",
+      "english": "Good morning",
+      "context": "Said to the whole room; after dark it becomes 'Good night'"
+    },
+    {
+      "native": "Wha' happenin'?",
+      "roman": "Wha' happenin'?",
+      "english": "What's happening? / How are you?",
+      "context": "The casual hello between people who already know each other"
+    },
+    {
+      "native": "T'ank yuh",
+      "roman": "T'ank yuh",
+      "english": "Thank you",
+      "context": "Everyday thanks; add 'plenty' when someone's really helped"
+    },
+    {
+      "native": "Excuse me, please",
+      "roman": "Excuse me, please",
+      "english": "Excuse me / please",
+      "context": "Getting past someone in a packed minibus or the market"
+    },
+    {
+      "native": "Beg pardon",
+      "roman": "Beg pardon",
+      "english": "Sorry / pardon me",
+      "context": "For a bump, a misheard sentence or a small mistake"
+    },
+    {
+      "native": "See yuh later, eh",
+      "roman": "See yuh later, eh",
+      "english": "Goodbye / see you later",
+      "context": "Said to the whole room as you leave, not just to your host"
+    }
+  ],
+  "etiquetteChecklist": [
+    "Greet the room before you ask for anything — silence reads as rudeness",
+    "Ask which island someone's from; Nevisians are not Kittitians",
+    "Leave camouflage clothing at home — it's illegal for civilians here",
+    "Cover up over swimwear the moment you step off the sand",
+    "Carry small EC notes; US dollars are taken but change comes in EC",
+    "Buy the local driving permit before you rent a car, and keep left"
+  ],
+  "taboos": [
+    {
+      "title": "Calling a Nevisian a Kittitian",
+      "why": "Nevis has its own government and nearly seceded in 1998. Collapsing the two islands into one identity reads as ignorance at best and dismissal at worst."
+    },
+    {
+      "title": "Wearing camouflage clothing",
+      "why": "Camo is reserved for the defence force. Visitors have had clothing seized and been fined, and 'I didn't know' is not treated as an excuse."
+    },
+    {
+      "title": "Loud music near a church on Sunday",
+      "why": "Sunday morning is protected time across both islands. A party audible from a service will bring a neighbour, and possibly a police officer, to your door."
+    },
+    {
+      "title": "Paying to pose with a chained monkey",
+      "why": "Beach handlers keep vervets on chains for tourist photos, and locals and conservationists both object. Your money keeps the practice going."
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": "Fist bump, locally 'knuckles'",
+      "meaning": "The everyday greeting between friends and men of any age; warmer than a handshake",
+      "warning": false
+    },
+    {
+      "gesture": "Sucking the teeth, the long 'steups'",
+      "meaning": "Contempt, dismissal or disgust; aiming it at a person is a real insult",
+      "warning": true
+    },
+    {
+      "gesture": "Pointing with the chin or pursed lips",
+      "meaning": "The normal way to indicate a direction or a person without raising a finger",
+      "warning": false
+    }
+  ],
+  "funFacts": [
+    "The last commercial sugar cane on Saint Kitts was cut in 2005, and the narrow-gauge estate railway that hauled it now runs visitors round the island on a double-decker train.",
+    "Alexander Hamilton was born in Charlestown, Nevis, and Horatio Nelson married a Nevisian widow, Fanny Nisbet, on the island in 1787.",
+    "Carnival here happens at Christmas: Sugar Mas runs from Christmas Eve to 2 January, while Nevis holds its own Culturama around Emancipation in late summer.",
+    "Green vervet monkeys, brought over by French settlers centuries ago, are widely reckoned to outnumber the country's human population."
+  ],
+  "tipping": {
+    "summary": "A 10% service charge is often already on the bill — read it before you add anything on top",
+    "restaurant": "10% if no service charge is listed; 15% for real warmth",
+    "taxi": "10% or round up, and agree the fare before you set off",
+    "hotel": "US$1-2 a bag; a few dollars a day for housekeeping",
+    "cafeBar": "Round up, or a dollar a round at a beach bar"
+  },
+  "bestPhrase": "Good mornin' (the greeting you owe every room you walk into)"
+}
