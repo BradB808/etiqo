@@ -58,10 +58,33 @@ struct LanguageRef: Codable, Hashable, Identifiable {
 
 // MARK: - Vocabulary
 
+/// The display taxonomy a stop shows on its card. It is not the curriculum: an authored course
+/// carries a CEFR unit as a second, orthogonal axis, and this stays the thing the learner reads.
+///
+/// The first eight are the phrasebook's own categories and every word in `lexicons.json` is in one
+/// of them. The rest exist because a closed eight-case enum cannot express an A1 syllabus, and they
+/// are only ever produced by an authored course file's `topic`.
+///
+/// **Why adding cases here is safe**, written down because it looks like the kind of change that
+/// breaks a shipped app and is not: `LexCategory` is decoded from exactly one file, `lexicons.json`,
+/// which never contains the new values, so no decode can start failing. And it is not persisted in
+/// any save file, so no learner's progress is keyed on it and none can be affected. Removing or
+/// renaming one of the original eight would break both of those things, which is why nothing above
+/// the fold is touched: the eight raw values are frozen.
 enum LexCategory: String, Codable, CaseIterable, Identifiable {
     case greetings, survival, numbers, directions, food, shopping, time, emergency
+    case family, people, home, work, travel, health, weather, colours, verbs, describing, smalltalk
 
     var id: String { rawValue }
+
+    /// The eight the phrasebook uses, and the only ones `lexicons.json` can produce.
+    ///
+    /// Anything walking categories to find real words wants this rather than `allCases`. In a
+    /// phrasebook course the eleven course-only cases hold no words at all, so a distractor drawn
+    /// from one of them comes back empty and the exercise that asked for it is silently dropped.
+    static let phrasebook: [LexCategory] = [
+        .greetings, .survival, .numbers, .directions, .food, .shopping, .time, .emergency,
+    ]
 
     var title: String {
         switch self {
@@ -73,6 +96,17 @@ enum LexCategory: String, Codable, CaseIterable, Identifiable {
         case .shopping:   return "Money & shops"
         case .time:       return "Time"
         case .emergency:  return "Emergency"
+        case .family:     return "Family"
+        case .people:     return "People"
+        case .home:       return "At home"
+        case .work:       return "Work & study"
+        case .travel:     return "Travel"
+        case .health:     return "Health"
+        case .weather:    return "Weather"
+        case .colours:    return "Colours"
+        case .verbs:      return "Everyday verbs"
+        case .describing: return "Describing things"
+        case .smalltalk:  return "Small talk"
         }
     }
 
@@ -86,6 +120,17 @@ enum LexCategory: String, Codable, CaseIterable, Identifiable {
         case .shopping:   return "creditcard.fill"
         case .time:       return "clock.fill"
         case .emergency:  return "cross.case.fill"
+        case .family:     return "figure.2.and.child.holdinghands"
+        case .people:     return "person.2.fill"
+        case .home:       return "house.fill"
+        case .work:       return "briefcase.fill"
+        case .travel:     return "airplane"
+        case .health:     return "stethoscope"
+        case .weather:    return "cloud.sun.fill"
+        case .colours:    return "paintpalette.fill"
+        case .verbs:      return "figure.walk"
+        case .describing: return "ruler.fill"
+        case .smalltalk:  return "bubble.left.and.bubble.right.fill"
         }
     }
 

@@ -13,6 +13,7 @@ struct UsableString: Identifiable, Hashable {
     enum Source: Hashable {
         case lexicon(String)     // LexWord.id
         case phrase(String)      // AttributedPhrase.id
+        case authored(String)    // AuthoredSentence.id
     }
 
     /// Already carries its `s:` prefix, and is the memory key as well as the id. The grammar
@@ -40,6 +41,10 @@ struct UsableString: Identifiable, Hashable {
     }
     var phraseId: String? {
         if case .phrase(let id) = source { return id }
+        return nil
+    }
+    var sentenceId: String? {
+        if case .authored(let id) = source { return id }
         return nil
     }
     var itemKey: String { id }
@@ -93,6 +98,39 @@ enum GameStrings {
                                     category: category(for: phrase.intent)))
         }
         return out
+    }
+
+    /// One authored sentence as a `UsableString`, so that everything downstream of `Course` keeps
+    /// working on the single string type it already knows.
+    ///
+    /// Unlike the phrasebook pool this splits nothing. `tokens` is authored, because the seven
+    /// languages that write without spaces would otherwise give up a single tile holding the whole
+    /// sentence, so the tokens map straight across and `tokensAreRomanised` is taken at its word.
+    ///
+    /// Nil only when the file gave nothing to work with: no id is no memory key, and no tokens is
+    /// no exercise. `CourseFile.validate()` reports both, so this is the second net, not the first.
+    static func usable(_ sentence: AuthoredSentence, category: LexCategory? = nil) -> UsableString? {
+        guard !sentence.id.isEmpty, !sentence.tokens.isEmpty else { return nil }
+        let romanised = sentence.tokensAreRomanised
+        // `display` follows the tokens rather than always taking the native form, because every
+        // consumer reads the two as the same string: `blanked` joins the tokens and shows the
+        // result, and `clozeDistractors` rejects a substitution by looking the joined tokens up
+        // among the pool's displays. Native script in `display` beside romanised tokens would
+        // defeat that lookup silently and let a cloze ship with two right answers. The native form
+        // is not lost, it moves to `native` and is shown on the reveal, as the phrasebook does.
+        return UsableString(id: "s:\(sentence.id)",
+                            source: .authored(sentence.id),
+                            tokens: sentence.tokens,
+                            display: romanised ? sentence.roman : sentence.native,
+                            gloss: sentence.english,
+                            isRomanised: romanised,
+                            native: romanised ? sentence.native : nil,
+                            // `literal` is a word by word reading, and `context` is where a
+                            // phrase's note on *when to say it* is shown. Putting one in the
+                            // other's place mislabels it. The source carries the id, so anything
+                            // that wants the literal line can fetch the sentence back.
+                            context: nil,
+                            category: category)
     }
 
     /// Native first, romanisation second. Allowing the romanisation is what rescues the languages

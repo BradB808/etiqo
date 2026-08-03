@@ -1809,8 +1809,12 @@ enum ExerciseFactory {
                           gate: Curriculum = .open) -> Exercise? {
         let home = course.lexicon.words(in: category).filter { gate.teaches(word: $0) }
         guard home.count >= 3 else { return nil }
+        // Only categories this course actually stocks with a taught word. Since the enum widened
+        // to nineteen cases, most of them hold nothing in any given course, and sampling one of
+        // those picks an empty list and drops the exercise on the floor.
         let distant = LexCategory.allCases.filter { other in
             other != category && !confusablePairs.contains(Set([category, other]))
+                && course.lexicon.words(in: other).contains { gate.teaches(word: $0) }
         }
         // The odd one out *is* the answer here. Drawn from a category the route has not reached,
         // it asks the learner to recognise a word they have never seen as not belonging, which is
@@ -1867,6 +1871,17 @@ enum ExerciseFactory {
         case .shopping:   return "Three of these you would say at a market. One you would not."
         case .time:       return "Three of these are about when. One is not."
         case .emergency:  return "Three of these you would say if something went wrong. One you would not."
+        case .family:     return "Three of these are people you are related to. One is not."
+        case .people:     return "Three of these are people. One is not."
+        case .home:       return "Three of these you would find in a house. One you would not."
+        case .work:       return "Three of these belong at work or at school. One does not."
+        case .travel:     return "Three of these you would need on a journey. One you would not."
+        case .health:     return "Three of these are about the body or feeling unwell. One is not."
+        case .weather:    return "Three of these describe the weather. One does not."
+        case .colours:    return "Three of these are colours. One is not."
+        case .verbs:      return "Three of these are things you do. One is not."
+        case .describing: return "Three of these describe what something is like. One does not."
+        case .smalltalk:  return "Three of these you would say making conversation. One you would not."
         }
     }
 
@@ -2519,6 +2534,11 @@ enum ExerciseFactory {
             return ("A station platform in \(city).", "The board has changed and you want to check.")
         case .emergency:
             return ("A pharmacy in \(city), ten minutes before closing.", "You need to be understood quickly.")
+        // Situations are built from Explore's attributed phrases, which only the phrasebook path
+        // has, so the eleven course-only categories never reach here. A neutral scene beats a
+        // crash if a later path ever does.
+        default:
+            return ("A quiet street in \(city).", "Someone has just spoken to you.")
         }
     }
 

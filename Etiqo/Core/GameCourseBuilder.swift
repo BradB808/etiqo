@@ -33,6 +33,76 @@ enum CourseBuilder {
     /// learned in rows of five and the existing character grid already makes that point.
     static let charsPerStop = 6
 
+    /// Grammar points per stop on an authored leg. Two keeps the stop under three minutes, which
+    /// is the same judgement `grammarPlan` makes for the phrasebook path.
+    static let pointsPerStop = 2
+    /// Sentences per stop on an authored leg, matching `sentencePlan`'s three.
+    static let sentencesPerStop = 3
+
+    // MARK: Stop ids
+    //
+    // A stop id is a persistence key. `CourseProgress.stops` is keyed by it and by nothing else,
+    // so an id that moves when content is inserted silently voids a learner's completed ticks.
+    // Both routes mint theirs here and nowhere else: the format used to be interpolated at about
+    // ten sites, which is how `legacyScriptStopIds` came to hold a second, hand kept copy of the
+    // same arithmetic.
+
+    enum StopSlug {
+        case script, sounds, words, borders, sentences, grammar, situation, checkpoint, departure
+
+        /// The phrasebook route's single letter. **Frozen.** These exact strings are the keys in
+        /// every save file already written, so the table may gain rows and may never change one.
+        var letter: String {
+            switch self {
+            case .script:            return "c"
+            case .sounds:            return "x"
+            case .words, .departure: return "s"
+            case .borders:           return "b"
+            case .sentences:         return "t"
+            case .grammar:           return "g"
+            case .situation:         return "r"
+            case .checkpoint:        return "cp"
+            }
+        }
+
+        /// The authored route's word. `spanish.u05.words.2` says what it is in a save file or a
+        /// crash report; `spanish.u05.s2` needs this table to say the same thing.
+        var word: String {
+            switch self {
+            case .script:     return "script"
+            case .sounds:     return "sounds"
+            case .words:      return "words"
+            case .borders:    return "borders"
+            case .sentences:  return "sentences"
+            case .grammar:    return "grammar"
+            case .situation:  return "situation"
+            case .checkpoint: return "checkpoint"
+            case .departure:  return "departure"
+            }
+        }
+
+        /// One per leg, so an ordinal on it could only ever read `1`. The shipped checkpoint id is
+        /// `.cp` with no number, and the authored one keeps that shape for the same reason.
+        var isSingleton: Bool { self == .checkpoint }
+    }
+
+    static let prologueSlug = "l0"
+    static let departureSlug = "departure"
+
+    static func legId(code: String, slug: String) -> String { "\(code).\(slug)" }
+
+    /// The phrasebook route's ids, byte identical to what shipped in build 2.
+    static func stopId(leg legId: String, _ slug: StopSlug, _ n: Int = 1) -> String {
+        slug.isSingleton ? "\(legId).\(slug.letter)" : "\(legId).\(slug.letter)\(n)"
+    }
+
+    /// The authored route's ids, `<code>.<unitId>.<kind>.<n>`, content addressed rather than
+    /// ordinal. `legId` is already `<code>.<unitId>`, so inserting a unit renames nothing: the
+    /// stops of every other unit keep the ids the learner's ticks are filed under.
+    static func authoredStopId(leg legId: String, _ slug: StopSlug, _ n: Int = 1) -> String {
+        slug.isSingleton ? "\(legId).\(slug.word)" : "\(legId).\(slug.word).\(n)"
+    }
+
     // MARK: Entry point
 
     static func build(code: String,
@@ -111,7 +181,7 @@ enum CourseBuilder {
         }
 
         for (legIndex, spec) in spine.enumerated() {
-            let legId = "\(code).\(spec.slug)"
+            let legId = Self.legId(code: code, slug: spec.slug)
             let words = lexicon.words(in: spec.category)
             var stops: [Stop] = []
 
@@ -123,7 +193,8 @@ enum CourseBuilder {
             let mine = Array(trailingRuns[runCursor..<runCursor + scriptBlocks[legIndex]])
             runCursor += scriptBlocks[legIndex]
             for (i, run) in mine.enumerated() {
-                scriptStops.append(scriptStop(id: "\(legId).c\(i + 1)", legId: legId, run: run))
+                scriptStops.append(scriptStop(id: stopId(leg: legId, .script, i + 1),
+                                              legId: legId, run: run))
             }
 
             let sizes = chunkSizes(total: words.count, maxPer: wordsPerStop)
@@ -135,7 +206,7 @@ enum CourseBuilder {
             for (i, size) in sizes.enumerated() {
                 let chunk = Array(words[cursor..<min(cursor + size, words.count)])
                 cursor += size
-                teaching.append(Stop(id: "\(legId).s\(i + 1)",
+                teaching.append(Stop(id: stopId(leg: legId, .words, i + 1),
                                      legId: legId,
                                      kind: .teaching,
                                      title: chunk.first?.english.capitalizedFirst ?? spec.title,
@@ -153,7 +224,7 @@ enum CourseBuilder {
             // One language, many borders. Late in the course, and only where the language
             // actually crosses one.
             if legIndex == 6, capabilities.supports(.borders) {
-                stops.append(Stop(id: "\(legId).b1",
+                stops.append(Stop(id: stopId(leg: legId, .borders),
                                   legId: legId,
                                   kind: .borders,
                                   title: "Many borders",
@@ -166,7 +237,7 @@ enum CourseBuilder {
             // Putting it together. New material rather than a re-drill, so it goes on the path
             // as its own stop where the learner can see it.
             if let assigned = sentencePlan[legIndex], !assigned.isEmpty {
-                stops.append(Stop(id: "\(legId).t1",
+                stops.append(Stop(id: stopId(leg: legId, .sentences),
                                   legId: legId,
                                   kind: .sentences,
                                   title: "Putting it together",
@@ -178,7 +249,7 @@ enum CourseBuilder {
             }
 
             if let points = grammarPlan[legIndex], !points.isEmpty {
-                stops.append(Stop(id: "\(legId).g1",
+                stops.append(Stop(id: stopId(leg: legId, .grammar),
                                   legId: legId,
                                   kind: .grammar,
                                   title: "How it works",
@@ -193,7 +264,7 @@ enum CourseBuilder {
             }
 
             if let assigned = situationPlan[legIndex], !assigned.isEmpty {
-                stops.append(Stop(id: "\(legId).r1",
+                stops.append(Stop(id: stopId(leg: legId, .situation),
                                   legId: legId,
                                   kind: .situation,
                                   title: "Read the room",
@@ -209,7 +280,7 @@ enum CourseBuilder {
             // built: the gap rule allows each word two touches and the stop came out half empty
             // with a subtitle promising twelve. Advertise what the leg can actually hold.
             let checkpointSlots = Self.checkpointSlots(words: words.count)
-            stops.append(Stop(id: "\(legId).cp",
+            stops.append(Stop(id: stopId(leg: legId, .checkpoint),
                               legId: legId,
                               kind: .checkpoint,
                               title: "Checkpoint",
@@ -235,8 +306,8 @@ enum CourseBuilder {
         }
 
         // Departure. The path visibly ends, on purpose.
-        let departureId = "\(code).departure"
-        let departure = Stop(id: "\(departureId).s1",
+        let departureId = Self.legId(code: code, slug: departureSlug)
+        let departure = Stop(id: stopId(leg: departureId, .departure),
                              legId: departureId,
                              kind: .departure,
                              title: "Departure",
@@ -264,6 +335,383 @@ enum CourseBuilder {
                       latinVariant: latinVariant,
                       latinKey: latinKey,
                       phrases: phrases)
+    }
+
+    // MARK: Authored entry point
+    //
+    // The second path. `build` above stays exactly as it was, because 119 courses still come from
+    // the phrasebook and none of them is being reshaped; the two converge on one set of downstream
+    // types, so everything below `Course` is untouched by this.
+    //
+    // The shape, from COURSES.md section 6.1: the alphabet prologue first, then one leg per
+    // authored unit in the authored order. The eight category spine does not survive here. A
+    // twenty four unit A1 to A2 route does not fit inside eight legs, and the units already carry
+    // the ordering the spine was standing in for.
+
+    /// Nil when the file decoded but carries no route: no units to walk, or too little vocabulary
+    /// for a single four way. `LanguageCatalog` falls through to the phrasebook course on nil,
+    /// which is a worse course than the authored one and a far better one than an empty path.
+    ///
+    /// `phrases` and `foreignNotes` default to empty because the authored path does not need
+    /// either: they are Explore's, and Learn stopped sharing. They stay in the signature so that a
+    /// later situation stop, or a note question drawing its distractors from other languages, has
+    /// somewhere to arrive without every caller changing.
+    static func buildAuthored(file: CourseFile,
+                              scripts: [WritingScript],
+                              latinVariant: LatinVariant?,
+                              latinKey: String?,
+                              phrases: [AttributedPhrase] = [],
+                              countryIds: [String],
+                              representativeCountryId: String?,
+                              foreignNotes: [String] = []) -> Course? {
+
+        let code = file.code
+        // One display category per unit, from the unit's own topic. `LexCategory` survives as the
+        // taxonomy a stop prints on its card, never as the curriculum: the CEFR unit is a second,
+        // orthogonal axis and it is the unit list that carries it.
+        var unitCategories: [String: LexCategory] = [:]
+        for unit in file.units { unitCategories[unit.id] = category(forTopic: unit.topic) }
+
+        let lexicon = authoredLexicon(file: file)
+        // Four is the floor for a four way, and a course that cannot build one has no graded
+        // vocabulary question anywhere in it.
+        guard !file.units.isEmpty, lexicon.words.count >= 4 else { return nil }
+
+        let pack = authoredPack(file: file)
+        let strings = authoredStrings(file: file, categories: unitCategories, lexicon: lexicon)
+        let capabilities = capabilities(authored: lexicon,
+                                        strings: strings,
+                                        pack: pack,
+                                        scripts: scripts,
+                                        latinVariant: latinVariant,
+                                        phrases: phrases,
+                                        countryIds: countryIds,
+                                        foreignNotes: foreignNotes)
+
+        let wordById = Dictionary(lexicon.words.map { ($0.id, $0) }, uniquingKeysWith: { a, _ in a })
+        let stringById = Dictionary(strings.map { ($0.id, $0) }, uniquingKeysWith: { a, _ in a })
+
+        // Alphabet first, unchanged, and still driven by `scripts.json` rather than by the course
+        // file. The whole of the primary script leads; a second or third script is dealt into the
+        // units after the first, which is the same balance `build` draws and for the same reason.
+        let runs = scriptRuns(scripts)
+        let primaryScriptId = scripts.first?.id
+        let prologueRuns = runs.filter { $0.script.id == primaryScriptId }
+        let trailingRuns = Array(runs.dropFirst(prologueRuns.count))
+        let scriptBlocks: [Int] = file.units.count > 1
+            ? [0] + blockSizes(total: trailingRuns.count, parts: file.units.count - 1)
+            : [trailingRuns.count]
+        var runCursor = 0
+
+        var index = 0
+        var taught: [String] = []
+        var seenWords = Set<String>()
+        var legs: [Leg] = []
+
+        // The prologue is the phrasebook's, verbatim, and that is deliberate rather than lazy: its
+        // ids are already content addressed against `scripts.json`, which no course file touches,
+        // so a learner who moves from the phrasebook course to the authored one keeps every
+        // alphabet tick for free. An authored file ships no pronunciation tips, so the third
+        // branch returns nil and a course with neither a script nor a Latin variant simply opens
+        // on its first word.
+        if let prologue = prologueLeg(code: code,
+                                      runs: prologueRuns,
+                                      scripts: scripts,
+                                      latinVariant: latinVariant,
+                                      lexicon: lexicon,
+                                      index: &index,
+                                      taught: taught) {
+            legs.append(prologue)
+        }
+
+        for (unitIndex, unit) in file.units.enumerated() {
+            let legId = Self.legId(code: code, slug: unit.id)
+            let category = unitCategories[unit.id] ?? .survival
+            var stops: [Stop] = []
+
+            // Any script this unit still owes, at its head, for the same reason `build` puts it
+            // there: a leg that opens on the alphabet reads as a change of gear.
+            let block = scriptBlocks.indices.contains(unitIndex) ? scriptBlocks[unitIndex] : 0
+            let mine = Array(trailingRuns[runCursor..<min(runCursor + block, trailingRuns.count)])
+            runCursor += mine.count
+            for (i, run) in mine.enumerated() {
+                stops.append(scriptStop(id: authoredStopId(leg: legId, .script, i + 1),
+                                        legId: legId, run: run))
+            }
+
+            // New vocabulary, in the order the unit teaches it. A word listed by two units is
+            // taught by the first: `CourseFile.validate` reports the duplicate, and teaching it
+            // twice would mean two stops both claiming to introduce it.
+            let words = unit.teachesVocab.compactMap { wordById[$0] }
+                .filter { seenWords.insert($0.id).inserted }
+            let sizes = chunkSizes(total: words.count, maxPer: wordsPerStop)
+            var cursor = 0
+            // How much the learner has behind them, counted stop by stop. It decides how long this
+            // stop can honestly be.
+            var known = taught.count
+            for (i, size) in sizes.enumerated() {
+                let chunk = Array(words[cursor..<min(cursor + size, words.count)])
+                cursor += size
+                stops.append(Stop(id: authoredStopId(leg: legId, .words, i + 1),
+                                  legId: legId,
+                                  kind: .teaching,
+                                  title: chunk.first?.english.capitalizedFirst ?? unit.title,
+                                  subtitle: "\(chunk.count) new words",
+                                  index: 0,
+                                  slotCount: teachingSlots(newWords: chunk.count, known: known),
+                                  newWordIds: chunk.map(\.id),
+                                  categories: [category]))
+                known += chunk.count
+            }
+
+            // Grammar before sentences, which is the one place the authored order differs from the
+            // phrasebook's. A unit states the rule and then uses it; the phrasebook has no rule to
+            // state, so its sentence stop had nothing to sit behind.
+            let points = unit.teachesGrammar.compactMap { pack?.point($0) }
+            let pointSizes = chunkSizes(total: points.count, maxPer: pointsPerStop)
+            cursor = 0
+            for (i, size) in pointSizes.enumerated() {
+                let chunk = Array(points[cursor..<min(cursor + size, points.count)])
+                cursor += size
+                stops.append(Stop(id: authoredStopId(leg: legId, .grammar, i + 1),
+                                  legId: legId,
+                                  kind: .grammar,
+                                  title: "How it works",
+                                  subtitle: chunk.first?.title ?? "The small print",
+                                  index: 0,
+                                  // Three per point: a point met twice at a gap of four needs a
+                                  // slot for the gap itself, and the stop fills it with the
+                                  // vocabulary the point is about.
+                                  slotCount: chunk.count * 3 + 3,
+                                  categories: [category],
+                                  pointIds: chunk.map(\.id)))
+            }
+
+            // Only sentences that made it into the pool. One that did not is a sentence no
+            // exercise can be built from, and listing its id here would buy an empty slot.
+            let sentences = unit.sentences.compactMap { stringById[ItemKey.string($0)] }
+            let sentenceSizes = chunkSizes(total: sentences.count, maxPer: sentencesPerStop)
+            cursor = 0
+            for (i, size) in sentenceSizes.enumerated() {
+                let chunk = Array(sentences[cursor..<min(cursor + size, sentences.count)])
+                cursor += size
+                stops.append(Stop(id: authoredStopId(leg: legId, .sentences, i + 1),
+                                  legId: legId,
+                                  kind: .sentences,
+                                  title: "Putting it together",
+                                  subtitle: chunk.count == 1 ? "One sentence" : "\(chunk.count) sentences",
+                                  index: 0,
+                                  slotCount: chunk.count * 2 + 3,
+                                  categories: [category],
+                                  stringIds: chunk.map(\.id)))
+            }
+
+            // Sized to the unit, not to a constant, so a short unit does not advertise twelve
+            // items it cannot honestly fill.
+            let checkpointSlots = Self.checkpointSlots(words: words.count)
+            stops.append(Stop(id: authoredStopId(leg: legId, .checkpoint),
+                              legId: legId,
+                              kind: .checkpoint,
+                              title: "Checkpoint",
+                              subtitle: "\(checkpointSlots) items from \(unit.title.lowercased())",
+                              index: 0,
+                              slotCount: checkpointSlots,
+                              categories: [category]))
+
+            let numbered = stops.map { stop -> Stop in
+                let s = renumber(stop, index: index, review: taught)
+                index += 1
+                taught += stop.newWordIds
+                return s
+            }
+
+            legs.append(Leg(id: legId,
+                            title: unit.title,
+                            subtitle: unit.goal,
+                            symbol: category.symbol,
+                            category: category,
+                            stops: numbered,
+                            isPrologue: false))
+        }
+
+        // Departure, and it keeps the phrasebook's id rather than taking an authored one. There is
+        // exactly one per course and it does not move when a unit is inserted, so it is already
+        // content addressed, and holding the id still carries a migrating learner's last tick.
+        let departureId = Self.legId(code: code, slug: departureSlug)
+        let departure = Stop(id: stopId(leg: departureId, .departure),
+                             legId: departureId,
+                             kind: .departure,
+                             title: "Departure",
+                             subtitle: "20 items across everything",
+                             index: index,
+                             slotCount: 20,
+                             reviewWordIds: taught,
+                             categories: LexCategory.allCases)
+        legs.append(Leg(id: departureId,
+                        title: "Departure",
+                        subtitle: "Everything, one last time",
+                        symbol: "airplane.departure",
+                        category: nil,
+                        stops: [departure],
+                        isPrologue: false))
+
+        return Course(code: code,
+                      language: file.language,
+                      representativeCountryId: representativeCountryId,
+                      countryIds: countryIds,
+                      legs: legs,
+                      capabilities: capabilities,
+                      lexicon: lexicon,
+                      scripts: scripts,
+                      latinVariant: latinVariant,
+                      latinKey: latinKey,
+                      phrases: phrases)
+    }
+
+    // MARK: Authored content, in the engine's own types
+    //
+    // Nothing below invents content. Each function is a rename of what the course file already
+    // states into the type the engine already reads, which is why the whole engine under `Course`
+    // needs no authored branch.
+
+    /// The authored vocabulary as a `Lexicon`, so `Course.lexicon` stays populated and every
+    /// existing call site keeps working.
+    ///
+    /// `LexWord.id` is `native|english`, which is exactly `AuthoredVocab.id`, so a learner's word
+    /// memory carries straight across from the phrasebook course wherever the two teach the same
+    /// pair. That is the whole reason COURSES.md forbids an authored `id` field.
+    ///
+    /// Words come out in teaching order rather than file order, because a checkpoint reads its
+    /// leg's words and `placement` still treats the last word of a category as its hardest.
+    /// Anything no unit teaches is appended rather than dropped, so the count on the course header
+    /// matches the file; `CourseFile.validate` is where an untaught word is reported.
+    static func authoredLexicon(file: CourseFile) -> Lexicon {
+        let byId = file.vocabById
+        var words: [LexWord] = []
+        var seen = Set<String>()
+
+        func add(_ v: AuthoredVocab) {
+            guard !v.native.isEmpty, !v.english.isEmpty, seen.insert(v.id).inserted else { return }
+            words.append(LexWord(native: v.native,
+                                 roman: v.roman,
+                                 english: v.english,
+                                 category: category(forTopic: v.topic)))
+        }
+
+        for unit in file.units {
+            for id in unit.teachesVocab {
+                if let v = byId[id] { add(v) }
+            }
+        }
+        for v in file.vocab { add(v) }
+
+        // No note and no tips, on purpose. `Lexicon.note` is the phrasebook's one line about the
+        // language and it is what the `noteRecall` floor is built from; an authored course states
+        // its rules in real grammar points instead, and claiming the floor as well would ask a
+        // question with nothing behind it. Same for the four pronunciation tips.
+        return Lexicon(code: file.code,
+                       language: file.language,
+                       note: "",
+                       pronunciationTips: [],
+                       words: words)
+    }
+
+    /// An authored topic as a display category.
+    ///
+    /// `LexCategory` is a display taxonomy and nothing else (COURSES.md 6.5): it is decoded only
+    /// from `lexicons.json` and is never persisted, so an unrecognised topic degrades to the
+    /// nearest of the eight rather than failing the course. `rawValue` is tried first, so the
+    /// widening in 6.2 needs no change here once the enum gains its cases.
+    static func category(forTopic topic: String) -> LexCategory {
+        let key = topic.lowercased()
+        if let exact = LexCategory(rawValue: key) { return exact }
+        switch key {
+        case "family", "people", "smalltalk", "small-talk", "introductions": return .greetings
+        case "travel", "transport", "places", "directions": return .directions
+        case "health", "body", "safety": return .emergency
+        case "money", "clothes": return .shopping
+        case "eating", "drink", "drinks", "restaurant": return .food
+        case "days", "dates", "calendar", "weather": return .time
+        case "colours", "colors", "describing", "verbs", "home", "work", "school": return .survival
+        default: return .survival
+        }
+    }
+
+    /// The authored grammar as a `GrammarPack`, which is what `ExerciseFactory.grammar` resolves a
+    /// stop's `pointIds` through. Without one it falls back to a sentence stop and the points are
+    /// never taught at all.
+    ///
+    /// Points only. `forms`, `patterns` and `orderFixed` are deliberately left empty even where the
+    /// file carries a paradigm or a contrast: a `GrammarForm` variant is a claim that *this* form
+    /// is the right one for *this* situation, and the authored `contrasts` row states that for one
+    /// of its variants and not for the others. Filling the pack with rows the exercise would then
+    /// present as interchangeable is the kind of quiet falsehood this project has refused twice.
+    /// The inflect-the-lemma and paradigm drills are their own task.
+    static func authoredPack(file: CourseFile) -> GrammarPack? {
+        let points: [GrammarPoint] = file.grammar.compactMap { g in
+            guard !g.id.isEmpty, !g.teach.isEmpty else { return nil }
+            return GrammarPoint(id: g.id,
+                                dimension: g.dimension,
+                                title: g.title,
+                                teach: g.teach,
+                                source: g.source,
+                                verifiedBy: g.verifiedBy,
+                                // Placement is the unit's job here, so there is no leg to hint at.
+                                legHint: nil)
+        }
+        guard !points.isEmpty else { return nil }
+
+        return GrammarPack(code: file.code,
+                           language: file.language,
+                           version: file.schemaVersion,
+                           // Closed vocabulary, and an authored `dimension` is free text. Nothing
+                           // may be claimed on the course header that the file did not state in
+                           // terms the header can print.
+                           covers: [],
+                           headline: "",
+                           scopeNote: nil,
+                           reviewedBy: file.provenance?.reviewedBy ?? "",
+                           reviewedAt: file.provenance?.reviewedAt ?? "",
+                           points: points,
+                           forms: [],
+                           patterns: [],
+                           orderFixed: [],
+                           particles: [])
+    }
+
+    /// The string pool for an authored course: its own sentences first, then the multi-word entries
+    /// of its own vocabulary.
+    ///
+    /// The vocabulary half is what `CourseCapabilities.ceiling(forWord:)` reads to decide a word
+    /// can reach D3 through a sentence, so leaving it out would quietly cap half the course at D2.
+    /// Explore's phrases are not in it: Learn stopped sharing a content source, which is the whole
+    /// point of the split.
+    ///
+    /// The conversion itself is `GameStrings.usable`, not a second copy of it. What is decided here
+    /// is only which sentences are in and in what order: a one token sentence is dropped because
+    /// `GameStrings.minTokens` is the floor at which there is an order to learn at all, and a
+    /// display that repeats one already in the pool is dropped because two identical strings make
+    /// the cloze answer non unique. No upper bound on token count, unlike the phrasebook pool:
+    /// that cap exists because marking one of several grammatical orderings wrong becomes a lie
+    /// past six tokens, and an authored sentence's order is the reviewed evidence it stood in for.
+    static func authoredStrings(file: CourseFile,
+                                categories: [String: LexCategory],
+                                lexicon: Lexicon) -> [UsableString] {
+        var out: [UsableString] = []
+        var seen = Set<String>()
+
+        for sentence in file.sentences where sentence.tokens.count >= GameStrings.minTokens {
+            guard let s = GameStrings.usable(sentence, category: categories[sentence.unit]),
+                  !s.display.isEmpty,
+                  seen.insert(AnswerChecker.normalise(s.display)).inserted else { continue }
+            out.append(s)
+        }
+
+        for s in GameStrings.pool(lexicon: lexicon, phrases: [])
+        where seen.insert(AnswerChecker.normalise(s.display)).inserted {
+            out.append(s)
+        }
+        return out
     }
 
     // MARK: Capabilities
@@ -371,6 +819,102 @@ enum CourseBuilder {
         return caps
     }
 
+    /// The same gate, re-derived from what an authored course actually ships.
+    ///
+    /// This is the function that decides what the exercise engine is *allowed* to build, and it is
+    /// the one place where being generous is worse than being strict: a kind claimed here that the
+    /// content cannot support does not fail loudly, it plans a slot the factory then refuses and
+    /// the stop comes out short with a subtitle promising more.
+    ///
+    /// So every threshold below counts authored material. The phrasebook floor ("every course has
+    /// 50 words in 8 categories, so these are always available") does not transfer: an authored
+    /// course sets its own size, and unit one of it is four words in one topic.
+    static func capabilities(authored lexicon: Lexicon,
+                             strings: [UsableString],
+                             pack: GrammarPack?,
+                             scripts: [WritingScript],
+                             latinVariant: LatinVariant?,
+                             phrases: [AttributedPhrase],
+                             countryIds: [String],
+                             foreignNotes: [String] = []) -> CourseCapabilities {
+        var caps = CourseCapabilities()
+        caps.scripts = scripts
+        caps.latinVariant = latinVariant
+        caps.phrasePool = phrases
+        caps.countryIds = countryIds
+        caps.foreignNotes = foreignNotes
+        caps.strings = strings
+        caps.tokenInventory = GameStrings.inventory(strings)
+        caps.pack = pack
+        // Both of these are read only by the phrase-cued register question, and the authored route
+        // has no stop that teaches a phrase, so the gate below never lets one be built. Left empty
+        // rather than populated and unusable.
+        caps.registerCuedPhraseIds = []
+        caps.noteStatesRule = false
+
+        caps.tileableWords = Set(lexicon.words.filter { TileSplit.split($0) != nil }.map(\.id))
+        caps.typeableWords = Set(lexicon.words.filter { TileSplit.typeTarget($0).count >= 3 }.map(\.id))
+
+        let words = lexicon.words
+        // Presenting a word needs the word and nothing else.
+        var kinds: Set<ExerciseKind> = [.present]
+        // A four way needs the answer plus three distractors, and under the curriculum gate every
+        // one of them has to be a word this course teaches.
+        if words.count >= 4 { kinds.formUnion([.wordToMeaning, .meaningToWord]) }
+        // Three pairs down each column, drawn from one leg.
+        if words.count >= 6 { kinds.insert(.matchPairs) }
+        // The odd one out is odd because it comes from somewhere else, so it needs a second topic
+        // to draw the outsider from.
+        if words.count >= 8, Set(words.map(\.category)).count >= 2 { kinds.insert(.oddOneOut) }
+
+        if !lexicon.words(in: .numbers).isEmpty {
+            kinds.insert(.numeralDrill)
+            kinds.insert(.numeralRecall)
+        }
+        if !scripts.isEmpty {
+            kinds.formUnion([.scriptRow, .glyphRecognition, .glyphRecall, .spotTheCharacter])
+        }
+        if words.filter(\.showsRoman).count >= 4 { kinds.insert(.transliterationRead) }
+        // Gate per word, not per language, exactly as the phrasebook path does: a course whose
+        // script does not split into syllables loses the budget rather than the stop.
+        if caps.tileableWords.count >= 4 { kinds.insert(.tileWord) }
+        if caps.typeableWords.count >= 6 { kinds.insert(.typedRecall) }
+        if let v = latinVariant, v.chars.count >= 4 {
+            kinds.insert(.letterSound)
+            if !wordsContainingVariantChars(lexicon: lexicon, variant: v).isEmpty {
+                kinds.insert(.spellingChoice)
+            }
+        }
+
+        // No phrase-shaped kinds, and no borders. Every one of them is built from a phrase the
+        // curriculum gate has seen taught, and the authored route has no Read the room stop and no
+        // borders stop to teach one with. `Course.phrases` is still populated, because Explore's
+        // cultural material is what a later situation stop would read.
+
+        // Sentences. Same three thresholds as the phrasebook path, counted over the authored pool.
+        if strings.count >= 3 {
+            kinds.insert(.sentenceBuild)
+            kinds.insert(.grammarNote)
+        }
+        if strings.contains(where: { $0.tokens.count >= 3 }), caps.tokenInventory.count >= 6 {
+            kinds.insert(.clozeToken)
+        }
+
+        // Grammar. `pointRecall` asks a point back against the other points already taught, topped
+        // up from other languages' notes, so a pack of one point on a course with no foreign notes
+        // has no fourth option and the question cannot be built.
+        if let pack, pack.points.count + foreignNotes.count >= 4 {
+            kinds.insert(.noteRecall)
+            kinds.insert(.grammarNote)
+        }
+        // `formChoice`, `orderFix` and `patternSwap` stay out. `authoredPack` ships no forms, no
+        // patterns and no `orderFixed`, and the same three gates the phrasebook path uses would
+        // read empty anyway; naming them here is how the gate and the pack drift apart.
+
+        caps.kinds = kinds
+        return caps
+    }
+
     /// Real lexicon words that carry one of the variant's special letters. These are what the
     /// spelling choice item is built from, so a variant with none simply does not get that kind.
     static func wordsContainingVariantChars(lexicon: Lexicon, variant: LatinVariant) -> [LexWord] {
@@ -390,12 +934,13 @@ enum CourseBuilder {
                                     lexicon: Lexicon,
                                     index: inout Int,
                                     taught: [String]) -> Leg? {
-        let legId = "\(code).l0"
+        let legId = Self.legId(code: code, slug: prologueSlug)
         var stops: [Stop] = []
 
         if !runs.isEmpty {
             for (i, run) in runs.enumerated() {
-                stops.append(scriptStop(id: "\(legId).c\(i + 1)", legId: legId, run: run))
+                stops.append(scriptStop(id: stopId(leg: legId, .script, i + 1),
+                                        legId: legId, run: run))
             }
             let title = scripts.first.map { $0.name } ?? "The writing system"
             return finishPrologue(legId: legId,
@@ -420,7 +965,7 @@ enum CourseBuilder {
             for (i, size) in sizes.enumerated() {
                 let chunk = Array(variant.chars[cursor..<min(cursor + size, variant.chars.count)])
                 cursor += size
-                stops.append(Stop(id: "\(legId).x\(i + 1)",
+                stops.append(Stop(id: stopId(leg: legId, .sounds, i + 1),
                                   legId: legId,
                                   kind: .sounds,
                                   title: "Letters and sounds",
@@ -452,7 +997,7 @@ enum CourseBuilder {
         // goes straight to its first word rather than opening on a stop that fills a slot and
         // teaches nothing. That branch is the reason for the guard.
         guard !lexicon.pronunciationTips.isEmpty else { return nil }
-        stops.append(Stop(id: "\(legId).x1",
+        stops.append(Stop(id: stopId(leg: legId, .sounds, 1),
                           legId: legId,
                           kind: .sounds,
                           title: "How it sounds",
@@ -694,10 +1239,20 @@ enum CourseBuilder {
         case .shopping:   return intent == .money
         case .time:       return intent == .question
         case .emergency:  return intent == .request
+        // The eleven course-only categories can only come from an authored course, and the
+        // authored path teaches no phrases at all, so there is no intent for them to match.
+        default:          return false
         }
     }
 
     // MARK: Placement
+    //
+    // Shared by both paths for now, and deliberately not rewritten yet. It probes the last word of
+    // each spine category and treats it as that category's hardest, which is a pure ordering
+    // convention with no difficulty metadata behind it; an authored course has real CEFR levels and
+    // should be placed against those instead. It stays correct in the meantime because `score`
+    // credits a leg only when the probe it asked was actually asked and passed, so an authored
+    // course whose legs the probes never touched simply credits nothing and unlocks leg one.
 
     enum PlacementDepth: Int, Hashable, CaseIterable {
         case none = 0, few = 8, some = 12
@@ -879,25 +1434,29 @@ enum CourseBuilder {
         let runs = scriptRuns(scripts)
         guard !runs.isEmpty else { return [:] }
 
+        let prologueId = legId(code: code, slug: prologueSlug)
+
         var old = [String](repeating: "", count: runs.count)
-        for i in 0..<min(2, runs.count) { old[i] = "\(code).l0.c\(i + 1)" }
+        for i in 0..<min(2, runs.count) { old[i] = stopId(leg: prologueId, .script, i + 1) }
         if runs.count > 2 {
             var perLeg = [Int](repeating: 0, count: spine.count)
             for (offset, runIndex) in (2..<runs.count).enumerated() {
                 let legIndex = offset % spine.count
                 perLeg[legIndex] += 1
-                old[runIndex] = "\(code).l\(legIndex + 1).c\(perLeg[legIndex])"
+                old[runIndex] = stopId(leg: legId(code: code, slug: spine[legIndex].slug),
+                                       .script, perLeg[legIndex])
             }
         }
 
         var new = [String](repeating: "", count: runs.count)
         let primary = runs.filter { $0.script.id == scripts.first?.id }.count
-        for i in 0..<primary { new[i] = "\(code).l0.c\(i + 1)" }
+        for i in 0..<primary { new[i] = stopId(leg: prologueId, .script, i + 1) }
         var cursor = primary
         let blocks = [0] + blockSizes(total: runs.count - primary, parts: spine.count - 1)
         for (legIndex, size) in blocks.enumerated() {
             for i in 0..<size {
-                new[cursor] = "\(code).l\(legIndex + 1).c\(i + 1)"
+                new[cursor] = stopId(leg: legId(code: code, slug: spine[legIndex].slug),
+                                     .script, i + 1)
                 cursor += 1
             }
         }

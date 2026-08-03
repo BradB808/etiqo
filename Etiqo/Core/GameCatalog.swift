@@ -15,9 +15,22 @@ struct CourseSummary: Identifiable, Hashable {
     let continent: String
     let demonyms: [String]
 
+    /// How far the authored course actually goes, read from `courses-manifest.json`, or nil when
+    /// nobody has written one and the language stays at traveller depth.
+    ///
+    /// This is the honest-labelling rule from the roadmap, and it is the picker's half of it: a
+    /// row that says nothing about depth implies a course behind every flag, and behind most of
+    /// the 119 flags there are fifty words. Nil is the answer to "is this a course", so it has to
+    /// be printable rather than silently absent.
+    let depth: CourseDepth?
+    /// The highest CEFR level the authored course reaches, "A2" rather than "fluent". Nil for the
+    /// same reason and at the same time as `depth`.
+    let cefrCeiling: String?
+
     var id: String { code }
     var countryCount: Int { countryIds.count }
     var usesLatin: Bool { scriptIds.isEmpty }
+    var hasAuthoredCourse: Bool { depth != nil }
 
     /// "opens 61 destinations". The strongest honest reason to choose a course that we can give.
     var reachLine: String {
@@ -99,6 +112,10 @@ enum LanguageCatalog {
                 return a.name < b.name
             }
 
+            // The manifest, not the course file. Reading the file here would decode every authored
+            // course to draw a list, which is the cost the manifest exists to avoid.
+            let entry = content.courseManifest?.entry(code)
+
             var summary = CourseSummary(code: code,
                                         name: lex.language,
                                         scriptNativeName: scriptNativeName,
@@ -107,7 +124,9 @@ enum LanguageCatalog {
                                         countryIds: ordered.map(\.id),
                                         representativeCountryId: rep?.id,
                                         continent: rep?.continent ?? ordered.first?.continent ?? "",
-                                        demonyms: ordered.prefix(6).map(\.demonym))
+                                        demonyms: ordered.prefix(6).map(\.demonym),
+                                        depth: entry?.depth,
+                                        cefrCeiling: entry?.cefrCeiling.nonEmpty)
             summary.searchHaystack = ([lex.language, scriptNativeName ?? ""]
                                       + ordered.prefix(8).map(\.name)
                                       + ordered.prefix(8).map(\.demonym))
@@ -183,11 +202,14 @@ enum LanguageCatalog {
 
     // MARK: Course construction
 
-    /// The one call the UI needs. Builds a full course from bundled content, or nil when the
-    /// language has no lexicon (four codes in the dataset, none of them offered as courses).
+    /// The one call the UI needs. The authored course when one has been written for this language,
+    /// the phrasebook route when one has not, and nil when the language cannot be taught at all.
+    ///
+    /// The country work happens before the branch because both paths need it and both are refused
+    /// without it. Scripts come only from `Country.languageRefs`, so a language no country lists
+    /// has no alphabet prologue and no flag to theme itself with; being authored does not excuse a
+    /// course from that, it is a constraint to respect rather than a change to make.
     static func course(for code: String, content: ContentStore) -> Course? {
-        guard let lexicon = content.lexicon(code) else { return nil }
-
         var ref: LanguageRef?
         var countries: [Country] = []
         var firstListed: [Country] = []
@@ -203,10 +225,6 @@ enum LanguageCatalog {
         let scriptIds = ref?.scriptIds ?? []
         let scripts = scriptIds.compactMap { content.script($0) }
         let latinKey = ref?.latinKey
-        let phrases = PhraseAttribution.pool(for: code,
-                                             countries: countries,
-                                             lexicon: lexicon,
-                                             scriptIds: scriptIds)
         let rep = representative(for: code, firstListed: firstListed, all: countries)
         let ordered = countries.sorted { a, b in
             if a.id == rep?.id { return true }
@@ -214,6 +232,33 @@ enum LanguageCatalog {
             if a.isDeep != b.isDeep { return a.isDeep }
             return a.name < b.name
         }
+
+        // The authored course wins wherever there is one. Learn stops sharing its content source
+        // with Explore here and nowhere else, which is why the phrasebook lexicon, its attributed
+        // phrases and `grammar.json` are not handed to this builder: the file carries its own
+        // vocabulary, its own grammar points and its own sentences, and mixing the two sources is
+        // exactly the drift the split exists to stop.
+        //
+        // A nil from the builder falls through rather than failing the course. It means the file
+        // decoded but could not be turned into a route, and a learner who opens Spanish is better
+        // served by the fifty word route than by an empty screen. The failure is loud in the log
+        // either way: `ContentStore.authoredCourse` reports every problem `validate()` found.
+        if let file = content.authoredCourse(code), teachesSomething(file) {
+            if let authored = CourseBuilder.buildAuthored(file: file,
+                                                          scripts: scripts,
+                                                          latinVariant: content.latinVariant(latinKey),
+                                                          latinKey: latinKey,
+                                                          countryIds: ordered.map(\.id),
+                                                          representativeCountryId: rep?.id) {
+                return authored
+            }
+        }
+
+        guard let lexicon = content.lexicon(code) else { return nil }
+        let phrases = PhraseAttribution.pool(for: code,
+                                             countries: countries,
+                                             lexicon: lexicon,
+                                             scriptIds: scriptIds)
 
         return CourseBuilder.build(code: code,
                                    languageName: lexicon.language,
@@ -226,6 +271,19 @@ enum LanguageCatalog {
                                    representativeCountryId: rep?.id,
                                    rawPack: content.grammarPack(code),
                                    foreignNotes: content.foreignNotes(excluding: code))
+    }
+
+    /// Whether an authored course has anything an English speaker could learn from it.
+    ///
+    /// The picker's refusal, moved onto the authored file. A course whose words are already
+    /// English teaches nothing, and every exercise in it would be "what does *no* mean?" with the
+    /// answer "no"; COURSES.md section 5 carries the same rule forward as the circular rule. An
+    /// empty vocab list fails this too, which is the right answer: a file that decoded to nothing
+    /// should not displace a route that works.
+    private static func teachesSomething(_ file: CourseFile) -> Bool {
+        file.vocab.contains {
+            AnswerChecker.normalise($0.native) != AnswerChecker.normalise($0.english)
+        }
     }
 
     /// Course accent colour: the representative country's palette. A Japanese course is Japan's

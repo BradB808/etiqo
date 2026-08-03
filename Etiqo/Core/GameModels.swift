@@ -1052,7 +1052,14 @@ extension Course {
                 c.phraseIds.insert(key)
             case .grammar:
                 if let id = ItemKey.pointId(from: key) { c.pointIds.insert(id) }
-            case .string, .tip, .unknown:
+            case .string:
+                // A phrasebook string is owned by the word or phrase it came from, so it used to
+                // arrive here for free through `taughtStrings`. An authored sentence has no owner:
+                // it belongs to a unit, not to a single word. Without this it would be graded in a
+                // stop and then be invisible to every warm-up afterwards, which is the one place a
+                // learner meets the whole course at once.
+                c.stringIds.insert(ItemKey.string(key))
+            case .tip, .unknown:
                 break
             }
         }

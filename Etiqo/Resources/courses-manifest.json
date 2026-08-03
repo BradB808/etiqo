@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "courses": [
+    {
+      "code": "spanish",
+      "file": "course-spanish",
+      "language": "Spanish",
+      "depth": "standard",
+      "cefrCeiling": "A1",
+      "unitCount": 12,
+      "vocabCount": 297,
+      "grammarCount": 27,
+      "sentenceCount": 611,
+      "verification": "single-pass"
+    },
+    {
+      "code": "japanese",
+      "file": "course-japanese",
+      "language": "Japanese",
+      "depth": "core",
+      "cefrCeiling": "A1",
+      "unitCount": 3,
+      "vocabCount": 73,
+      "grammarCount": 9,
+      "sentenceCount": 121,
+      "verification": "single-pass"
+    }
+  ]
+}

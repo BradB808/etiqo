@@ -1,0 +1,5564 @@
+{
+ "schemaVersion": 1,
+ "code": "japanese",
+ "language": "Japanese",
+ "nativeName": "日本語",
+ "depth": "core",
+ "cefrCeiling": "A1",
+ "direction": "ltr",
+ "scriptIds": [
+  "hiragana",
+  "katakana",
+  "kanji"
+ ],
+ "latinKey": null,
+ "provenance": {
+  "method": "single-pass",
+  "notes": "Authored August 2026. Vocabulary, grammar and sentences cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3. No native speaker has reviewed it. Kanji spellings appear as prose in note, never in native, because native is the spaced repetition key."
+ },
+ "vocab": [
+  {
+   "native": "こんにちは",
+   "roman": "konnichiwa",
+   "english": "hello",
+   "topic": "greetings",
+   "pos": "interjection",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u01",
+   "forms": null,
+   "note": "Daytime only. The final は is the topic particle frozen into the word, which is why it is read wa and not ha."
+  },
+  {
+   "native": "おはようございます",
+   "roman": "ohayō gozaimasu",
+   "english": "good morning",
+   "topic": "greetings",
+   "pos": "interjection",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u01",
+   "forms": null,
+   "note": "Before about eleven. Drop ございます only with people you know well."
+  },
+  {
+   "native": "こんばんは",
+   "roman": "konbanwa",
+   "english": "good evening",
+   "topic": "greetings",
+   "pos": "interjection",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u01",
+   "forms": null,
+   "note": "Same frozen は as こんにちは, so it is read wa."
+  },
+  {
+   "native": "おやすみなさい",
+   "roman": "oyasuminasai",
+   "english": "good night",
+   "topic": "greetings",
+   "pos": "interjection",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u01",
+   "forms": null,
+   "note": "Said when parting for the night or going to bed, not on arriving in the evening."
+  },
+  {
+   "native": "さようなら",
+   "roman": "sayōnara",
+   "english": "goodbye",
+   "topic": "greetings",
+   "pos": "interjection",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u01",
+   "forms": null,
+   "note": "Heavier than English goodbye. It carries a sense of not meeting again soon, so it is rarer than textbooks imply."
+  },
+  {
+   "native": "ありがとうございます",
+   "roman": "arigatō gozaimasu",
+   "english": "thank you",
+   "topic": "greetings",
+   "pos": "interjection",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u01",
+   "forms": null,
+   "note": "The polite form. ありがとう alone is for friends and juniors."
+  },
+  {
+   "native": "すみません",
+   "roman": "sumimasen",
+   "english": "excuse me",
+   "topic": "greetings",
+   "pos": "interjection",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u01",
+   "forms": null,
+   "note": "Does the work of excuse me, sorry and thank you for the trouble. The single most useful word in the language."
+  },
+  {
+   "native": "おねがいします",
+   "roman": "onegaishimasu",
+   "english": "please",
+   "topic": "greetings",
+   "pos": "interjection",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u01",
+   "forms": null,
+   "note": "Please when you are asking a favour or placing an order. Not the please of please sit down."
+  },
+  {
+   "native": "はじめまして",
+   "roman": "hajimemashite",
+   "english": "nice to meet you",
+   "topic": "greetings",
+   "pos": "interjection",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u01",
+   "forms": null,
+   "note": "Only ever on a first meeting."
+  },
+  {
+   "native": "はい",
+   "roman": "hai",
+   "english": "yes",
+   "topic": "survival",
+   "pos": "interjection",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u01",
+   "forms": null,
+   "note": "Also used as I am listening, so it does not always mean agreement."
+  },
+  {
+   "native": "いいえ",
+   "roman": "iie",
+   "english": "no",
+   "topic": "survival",
+   "pos": "interjection",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u01",
+   "forms": null,
+   "note": "A flat no is avoided in most situations. Learn it, then expect to hear ちょっと instead."
+  },
+  {
+   "native": "わたし",
+   "roman": "watashi",
+   "english": "I",
+   "topic": "people",
+   "pos": "pron",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u01",
+   "forms": null,
+   "note": "Written 私 in adult text. Dropped whenever the context makes it obvious, which is most of the time."
+  },
+  {
+   "native": "あなた",
+   "roman": "anata",
+   "english": "you",
+   "topic": "people",
+   "pos": "pron",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u01",
+   "forms": null,
+   "note": "Use the person's name plus さん instead wherever you can. あなた to a stranger sounds cold, and to a husband it means dear."
+  },
+  {
+   "native": "なまえ",
+   "roman": "namae",
+   "english": "name",
+   "topic": "people",
+   "pos": "noun",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u01",
+   "forms": null,
+   "note": "Written 名前."
+  },
+  {
+   "native": "です",
+   "roman": "desu",
+   "english": "is, am, are",
+   "topic": "survival",
+   "pos": "verb",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u01",
+   "forms": {
+    "polite": "です",
+    "polite-negative": "じゃありません",
+    "polite-past": "でした",
+    "polite-past-negative": "じゃありませんでした",
+    "plain": "だ"
+   },
+   "note": "The polite copula, not a verb. It has no person and no number, and it always ends the sentence."
+  },
+  {
+   "native": "は",
+   "roman": "wa",
+   "english": "topic marker",
+   "topic": "survival",
+   "pos": "particle",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u01",
+   "forms": null,
+   "note": "Written with the kana ha but read wa when it is this particle. This is the one spelling irregularity a beginner meets on day one."
+  },
+  {
+   "native": "か",
+   "roman": "ka",
+   "english": "question marker",
+   "topic": "survival",
+   "pos": "particle",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u01",
+   "forms": null,
+   "note": "Goes last. Japanese normally writes no question mark after it."
+  },
+  {
+   "native": "さん",
+   "roman": "san",
+   "english": "Mr, Ms",
+   "topic": "people",
+   "pos": "noun",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u01",
+   "forms": null,
+   "note": "A suffix attached to someone else's name, never to your own. Neutral for any gender."
+  },
+  {
+   "native": "にほん",
+   "roman": "Nihon",
+   "english": "Japan",
+   "topic": "travel",
+   "pos": "noun",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u01",
+   "forms": null,
+   "note": "Written 日本."
+  },
+  {
+   "native": "にほんご",
+   "roman": "Nihongo",
+   "english": "Japanese language",
+   "topic": "smalltalk",
+   "pos": "noun",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u01",
+   "forms": null,
+   "note": "にほん plus ご, the suffix for a language."
+  },
+  {
+   "native": "えいご",
+   "roman": "Eigo",
+   "english": "English language",
+   "topic": "smalltalk",
+   "pos": "noun",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u01",
+   "forms": null,
+   "note": "Written 英語."
+  },
+  {
+   "native": "ひと",
+   "roman": "hito",
+   "english": "person",
+   "topic": "people",
+   "pos": "noun",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u01",
+   "forms": null,
+   "note": "Written 人."
+  },
+  {
+   "native": "せんせい",
+   "roman": "sensei",
+   "english": "teacher",
+   "topic": "work",
+   "pos": "noun",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u01",
+   "forms": null,
+   "note": "Also the word you use to address a doctor, a lawyer or a politician. Never say せんせい about yourself."
+  },
+  {
+   "native": "がくせい",
+   "roman": "gakusei",
+   "english": "student",
+   "topic": "work",
+   "pos": "noun",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u01",
+   "forms": null,
+   "note": "Written 学生."
+  },
+  {
+   "native": "これ",
+   "roman": "kore",
+   "english": "this",
+   "topic": "survival",
+   "pos": "pron",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u02",
+   "forms": null,
+   "note": "Something near the speaker. Stands alone; it never sits in front of a noun."
+  },
+  {
+   "native": "それ",
+   "roman": "sore",
+   "english": "that",
+   "topic": "survival",
+   "pos": "pron",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u02",
+   "forms": null,
+   "note": "Something near the listener."
+  },
+  {
+   "native": "あれ",
+   "roman": "are",
+   "english": "that over there",
+   "topic": "survival",
+   "pos": "pron",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u02",
+   "forms": null,
+   "note": "Away from both of you."
+  },
+  {
+   "native": "の",
+   "roman": "no",
+   "english": "of, 's",
+   "topic": "survival",
+   "pos": "particle",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u02",
+   "forms": null,
+   "note": "Joins two nouns. The owner or the category is written first."
+  },
+  {
+   "native": "じゃありません",
+   "roman": "ja arimasen",
+   "english": "is not, am not, are not",
+   "topic": "survival",
+   "pos": "verb",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u02",
+   "forms": {
+    "polite": "です",
+    "polite-negative": "じゃありません",
+    "polite-past": "でした",
+    "polite-past-negative": "じゃありませんでした",
+    "plain": "じゃない"
+   },
+   "note": "The polite negative of です. ではありません is the same thing in stiffer, written Japanese."
+  },
+  {
+   "native": "なん",
+   "roman": "nan",
+   "english": "what",
+   "topic": "survival",
+   "pos": "pron",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u02",
+   "forms": null,
+   "note": "なに (nani) when it stands alone or before a pause."
+  },
+  {
+   "native": "だれ",
+   "roman": "dare",
+   "english": "who",
+   "topic": "people",
+   "pos": "pron",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u02",
+   "forms": null,
+   "note": "どなた (donata) is the polite version."
+  },
+  {
+   "native": "ほん",
+   "roman": "hon",
+   "english": "book",
+   "topic": "home",
+   "pos": "noun",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u02",
+   "forms": null,
+   "note": "Written 本."
+  },
+  {
+   "native": "みず",
+   "roman": "mizu",
+   "english": "water",
+   "topic": "food",
+   "pos": "noun",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u02",
+   "forms": null,
+   "note": "Written 水. Means cold water. Hot water is おゆ, a different word."
+  },
+  {
+   "native": "おちゃ",
+   "roman": "ocha",
+   "english": "tea",
+   "topic": "food",
+   "pos": "noun",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u02",
+   "forms": null,
+   "note": "Green tea by default. The お is an honorific that has fused to the word."
+  },
+  {
+   "native": "コーヒー",
+   "roman": "kōhī",
+   "english": "coffee",
+   "topic": "food",
+   "pos": "noun",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u02",
+   "forms": null,
+   "note": "Katakana, because it is a loanword. The bar ー lengthens the vowel before it."
+  },
+  {
+   "native": "パン",
+   "roman": "pan",
+   "english": "bread",
+   "topic": "food",
+   "pos": "noun",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u02",
+   "forms": null,
+   "note": "From Portuguese pao, not from English. Katakana all the same."
+  },
+  {
+   "native": "かばん",
+   "roman": "kaban",
+   "english": "bag",
+   "topic": "shopping",
+   "pos": "noun",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u02",
+   "forms": null,
+   "note": "Any carried bag: handbag, briefcase, school satchel."
+  },
+  {
+   "native": "かさ",
+   "roman": "kasa",
+   "english": "umbrella",
+   "topic": "shopping",
+   "pos": "noun",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u02",
+   "forms": null,
+   "note": "Written 傘."
+  },
+  {
+   "native": "スマホ",
+   "roman": "sumaho",
+   "english": "smartphone",
+   "topic": "shopping",
+   "pos": "noun",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u02",
+   "forms": null,
+   "note": "Clipped from スマートフォン. Katakana."
+  },
+  {
+   "native": "くるま",
+   "roman": "kuruma",
+   "english": "car",
+   "topic": "travel",
+   "pos": "noun",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u02",
+   "forms": null,
+   "note": "Written 車."
+  },
+  {
+   "native": "ともだち",
+   "roman": "tomodachi",
+   "english": "friend",
+   "topic": "people",
+   "pos": "noun",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u02",
+   "forms": null,
+   "note": "Written 友達. Same word for one friend or several."
+  },
+  {
+   "native": "かぞく",
+   "roman": "kazoku",
+   "english": "family",
+   "topic": "family",
+   "pos": "noun",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u02",
+   "forms": null,
+   "note": "Written 家族. Your own family. Someone else's is ごかぞく, with an honorific prefix."
+  },
+  {
+   "native": "いち",
+   "roman": "ichi",
+   "english": "one",
+   "topic": "numbers",
+   "pos": "num",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u02",
+   "forms": null,
+   "note": "Written 一."
+  },
+  {
+   "native": "に",
+   "roman": "ni",
+   "english": "two",
+   "topic": "numbers",
+   "pos": "num",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u02",
+   "forms": null,
+   "note": "Written 二. Identical in sound and spelling to the particle に."
+  },
+  {
+   "native": "さん",
+   "roman": "san",
+   "english": "three",
+   "topic": "numbers",
+   "pos": "num",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u02",
+   "forms": null,
+   "note": "Written 三. Identical in sound and spelling to the title さん."
+  },
+  {
+   "native": "よん",
+   "roman": "yon",
+   "english": "four",
+   "topic": "numbers",
+   "pos": "num",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u02",
+   "forms": null,
+   "note": "Also し, but し is avoided because it sounds like the word for death. Use よん."
+  },
+  {
+   "native": "ご",
+   "roman": "go",
+   "english": "five",
+   "topic": "numbers",
+   "pos": "num",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u02",
+   "forms": null,
+   "note": "Written 五."
+  },
+  {
+   "native": "ろく",
+   "roman": "roku",
+   "english": "six",
+   "topic": "numbers",
+   "pos": "num",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u02",
+   "forms": null,
+   "note": "Written 六."
+  },
+  {
+   "native": "なな",
+   "roman": "nana",
+   "english": "seven",
+   "topic": "numbers",
+   "pos": "num",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u02",
+   "forms": null,
+   "note": "Also しち. なな is safer because しち is easily misheard as いち."
+  },
+  {
+   "native": "はち",
+   "roman": "hachi",
+   "english": "eight",
+   "topic": "numbers",
+   "pos": "num",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u02",
+   "forms": null,
+   "note": "Written 八."
+  },
+  {
+   "native": "きゅう",
+   "roman": "kyū",
+   "english": "nine",
+   "topic": "numbers",
+   "pos": "num",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u02",
+   "forms": null,
+   "note": "Also く. きゅう is the safer default."
+  },
+  {
+   "native": "じゅう",
+   "roman": "jū",
+   "english": "ten",
+   "topic": "numbers",
+   "pos": "num",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u02",
+   "forms": null,
+   "note": "Written 十. Eleven is じゅういち, ten one, and the pattern keeps going."
+  },
+  {
+   "native": "を",
+   "roman": "o",
+   "english": "object marker",
+   "topic": "survival",
+   "pos": "particle",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u03",
+   "forms": null,
+   "note": "Read exactly like お. Its kana is used for nothing else, so seeing it tells you a verb is coming."
+  },
+  {
+   "native": "に",
+   "roman": "ni",
+   "english": "to, at",
+   "topic": "survival",
+   "pos": "particle",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u03",
+   "forms": null,
+   "note": "Marks the destination of a movement verb and a point in time. Identical in sound and spelling to に, two."
+  },
+  {
+   "native": "で",
+   "roman": "de",
+   "english": "at, in",
+   "topic": "survival",
+   "pos": "particle",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u03",
+   "forms": null,
+   "note": "Marks where an action happens, as against に which marks where you are heading."
+  },
+  {
+   "native": "ください",
+   "roman": "kudasai",
+   "english": "please give me",
+   "topic": "shopping",
+   "pos": "verb",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u03",
+   "forms": null,
+   "note": "Follows a noun plus を. A fixed chunk at this level; its full paradigm is not taught yet."
+  },
+  {
+   "native": "いきます",
+   "roman": "ikimasu",
+   "english": "go",
+   "topic": "verbs",
+   "pos": "verb",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u03",
+   "forms": {
+    "dictionary": "いく",
+    "masu": "いきます",
+    "masu-negative": "いきません",
+    "masu-past": "いきました",
+    "te": "いって",
+    "ta": "いった",
+    "nai": "いかない"
+   },
+   "note": "Written 行きます. Godan verb; the te form is irregular."
+  },
+  {
+   "native": "きます",
+   "roman": "kimasu",
+   "english": "come",
+   "topic": "verbs",
+   "pos": "verb",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u03",
+   "forms": {
+    "dictionary": "くる",
+    "masu": "きます",
+    "masu-negative": "きません",
+    "masu-past": "きました",
+    "te": "きて",
+    "ta": "きた",
+    "nai": "こない"
+   },
+   "note": "Written 来ます. One of only two irregular verbs in the language."
+  },
+  {
+   "native": "たべます",
+   "roman": "tabemasu",
+   "english": "eat",
+   "topic": "verbs",
+   "pos": "verb",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u03",
+   "forms": {
+    "dictionary": "たべる",
+    "masu": "たべます",
+    "masu-negative": "たべません",
+    "masu-past": "たべました",
+    "te": "たべて",
+    "ta": "たべた",
+    "nai": "たべない"
+   },
+   "note": "Written 食べます. Ichidan verb, the easy pattern."
+  },
+  {
+   "native": "のみます",
+   "roman": "nomimasu",
+   "english": "drink",
+   "topic": "verbs",
+   "pos": "verb",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u03",
+   "forms": {
+    "dictionary": "のむ",
+    "masu": "のみます",
+    "masu-negative": "のみません",
+    "masu-past": "のみました",
+    "te": "のんで",
+    "ta": "のんだ",
+    "nai": "のまない"
+   },
+   "note": "Written 飲みます. Godan verb. Also means to take medicine."
+  },
+  {
+   "native": "します",
+   "roman": "shimasu",
+   "english": "do",
+   "topic": "verbs",
+   "pos": "verb",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u03",
+   "forms": {
+    "dictionary": "する",
+    "masu": "します",
+    "masu-negative": "しません",
+    "masu-past": "しました",
+    "te": "して",
+    "ta": "した",
+    "nai": "しない"
+   },
+   "note": "The other irregular verb. It also turns hundreds of nouns into verbs, so it is worth more than it looks."
+  },
+  {
+   "native": "みます",
+   "roman": "mimasu",
+   "english": "see, watch",
+   "topic": "verbs",
+   "pos": "verb",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u03",
+   "forms": {
+    "dictionary": "みる",
+    "masu": "みます",
+    "masu-negative": "みません",
+    "masu-past": "みました",
+    "te": "みて",
+    "ta": "みた",
+    "nai": "みない"
+   },
+   "note": "Written 見ます. Ichidan verb."
+  },
+  {
+   "native": "よみます",
+   "roman": "yomimasu",
+   "english": "read",
+   "topic": "verbs",
+   "pos": "verb",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u03",
+   "forms": {
+    "dictionary": "よむ",
+    "masu": "よみます",
+    "masu-negative": "よみません",
+    "masu-past": "よみました",
+    "te": "よんで",
+    "ta": "よんだ",
+    "nai": "よまない"
+   },
+   "note": "Written 読みます. Godan verb."
+  },
+  {
+   "native": "かいます",
+   "roman": "kaimasu",
+   "english": "buy",
+   "topic": "verbs",
+   "pos": "verb",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u03",
+   "forms": {
+    "dictionary": "かう",
+    "masu": "かいます",
+    "masu-negative": "かいません",
+    "masu-past": "かいました",
+    "te": "かって",
+    "ta": "かった",
+    "nai": "かわない"
+   },
+   "note": "Written 買います. Godan verb."
+  },
+  {
+   "native": "わかります",
+   "roman": "wakarimasu",
+   "english": "understand",
+   "topic": "verbs",
+   "pos": "verb",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u03",
+   "forms": {
+    "dictionary": "わかる",
+    "masu": "わかります",
+    "masu-negative": "わかりません",
+    "masu-past": "わかりました",
+    "te": "わかって",
+    "ta": "わかった",
+    "nai": "わからない"
+   },
+   "note": "Takes が, not を, because it means something is clear to me rather than I grasp it. Not taught until A2."
+  },
+  {
+   "native": "えき",
+   "roman": "eki",
+   "english": "station",
+   "topic": "travel",
+   "pos": "noun",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u03",
+   "forms": null,
+   "note": "Written 駅, which the kanji leg already teaches."
+  },
+  {
+   "native": "みせ",
+   "roman": "mise",
+   "english": "shop",
+   "topic": "shopping",
+   "pos": "noun",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u03",
+   "forms": null,
+   "note": "Written 店."
+  },
+  {
+   "native": "うち",
+   "roman": "uchi",
+   "english": "home",
+   "topic": "home",
+   "pos": "noun",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u03",
+   "forms": null,
+   "note": "Your own home, and by extension the group you belong to."
+  },
+  {
+   "native": "どこ",
+   "roman": "doko",
+   "english": "where",
+   "topic": "directions",
+   "pos": "pron",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u03",
+   "forms": null,
+   "note": "Same こ, そ, あ, ど family as これ and それ."
+  },
+  {
+   "native": "きょう",
+   "roman": "kyō",
+   "english": "today",
+   "topic": "time",
+   "pos": "noun",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u03",
+   "forms": null,
+   "note": "Written 今日, an irregular reading you memorise whole."
+  },
+  {
+   "native": "あした",
+   "roman": "ashita",
+   "english": "tomorrow",
+   "topic": "time",
+   "pos": "noun",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u03",
+   "forms": null,
+   "note": "Written 明日."
+  },
+  {
+   "native": "えん",
+   "roman": "en",
+   "english": "yen",
+   "topic": "numbers",
+   "pos": "classifier",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u03",
+   "forms": null,
+   "note": "Written 円, which the kanji leg already teaches. A counter, so it attaches straight to the number: ひゃくえん."
+  },
+  {
+   "native": "いくら",
+   "roman": "ikura",
+   "english": "how much",
+   "topic": "shopping",
+   "pos": "pron",
+   "gender": null,
+   "cefr": "A1",
+   "unit": "u03",
+   "forms": null,
+   "note": "Asks a price, never a quantity."
+  }
+ ],
+ "grammar": [
+  {
+   "id": "ja.g.a1.desu-copula",
+   "title": "です is is, am and are, and it goes last",
+   "cefr": "A1",
+   "unit": "u01",
+   "dimension": "morphology",
+   "teach": "です is the polite way to say is, am or are. It sits at the very end of the sentence and it never changes for I, you or she. がくせいです on its own is I am a student, you are a student or she is a student, and only the situation tells you which, because Japanese leaves out anything the listener can already work out. Learn です before you learn the plain form だ. だ is not ruder in itself, it is what you use with close friends and in writing, but using it with someone you have just met sounds abrupt in a way that is hard to recover from.",
+   "examples": [
+    {
+     "native": "がくせいです",
+     "roman": "gakusei desu",
+     "english": "I am a student.",
+     "note": "No word for I is needed or wanted."
+    },
+    {
+     "native": "せんせいです",
+     "roman": "sensei desu",
+     "english": "She is a teacher.",
+     "note": "The same sentence, a different situation."
+    },
+    {
+     "native": "にほんごです",
+     "roman": "Nihongo desu",
+     "english": "It is Japanese.",
+     "note": null
+    }
+   ],
+   "requiresVocab": [
+    "です|is, am, are",
+    "がくせい|student",
+    "せんせい|teacher",
+    "にほんご|Japanese language"
+   ],
+   "requiresGrammar": [],
+   "forms": {
+    "polite": "です",
+    "polite-negative": "じゃありません",
+    "polite-past": "でした",
+    "polite-past-negative": "じゃありませんでした",
+    "plain": "だ"
+   },
+   "contrasts": null,
+   "source": "Standard A1 descriptions of Japanese, cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.g.a1.wa-topic",
+   "title": "は marks what the sentence is about",
+   "cefr": "A1",
+   "unit": "u01",
+   "dimension": "syntax",
+   "teach": "Japanese puts は straight after the thing the sentence is about. わたしは is roughly as for me, and everything after it is the comment. This is not the same job as an English subject: は announces the topic and then steps out of the way, which is why a Japanese sentence can drop it entirely once the topic is obvious. One spelling trap, and it arrives on day one: this particle is written with the kana ha but read wa.",
+   "examples": [
+    {
+     "native": "わたしは がくせいです",
+     "roman": "watashi wa gakusei desu",
+     "english": "I am a student.",
+     "note": "As for me, student."
+    },
+    {
+     "native": "あなたは せんせいです",
+     "roman": "anata wa sensei desu",
+     "english": "You are a teacher.",
+     "note": null
+    },
+    {
+     "native": "わたしは にほんごです",
+     "roman": "watashi wa Nihongo desu",
+     "english": "For me, Japanese, please.",
+     "note": "は does not mean I am Japanese. It sets a topic, and the rest fills it in."
+    }
+   ],
+   "requiresVocab": [
+    "わたし|I",
+    "は|topic marker",
+    "です|is, am, are",
+    "がくせい|student",
+    "あなた|you",
+    "せんせい|teacher",
+    "にほんご|Japanese language"
+   ],
+   "requiresGrammar": [
+    "ja.g.a1.desu-copula"
+   ],
+   "forms": null,
+   "contrasts": null,
+   "source": "Standard A1 descriptions of Japanese, cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.g.a1.ka-question",
+   "title": "か on the end turns a statement into a question",
+   "cefr": "A1",
+   "unit": "u01",
+   "dimension": "syntax",
+   "teach": "To ask a question, add か to the end of the sentence. Nothing else moves. The word order of the question is exactly the word order of the statement, so there is no inversion to practise and no helper word like do. Written Japanese usually leaves out the question mark, because か has already done that job. Your voice rises a little on か.",
+   "examples": [
+    {
+     "native": "がくせいですか",
+     "roman": "gakusei desu ka",
+     "english": "Are you a student?",
+     "note": null
+    },
+    {
+     "native": "あなたは せんせいですか",
+     "roman": "anata wa sensei desu ka",
+     "english": "Are you a teacher?",
+     "note": null
+    },
+    {
+     "native": "にほんごですか",
+     "roman": "Nihongo desu ka",
+     "english": "Is it Japanese?",
+     "note": null
+    }
+   ],
+   "requiresVocab": [
+    "か|question marker",
+    "です|is, am, are",
+    "がくせい|student",
+    "せんせい|teacher",
+    "あなた|you",
+    "は|topic marker"
+   ],
+   "requiresGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.wa-topic"
+   ],
+   "forms": null,
+   "contrasts": [
+    {
+     "prompt": "telling someone you are a student",
+     "correct": "がくせいです",
+     "wrong": [
+      "がくせいですか"
+     ]
+    },
+    {
+     "prompt": "asking someone whether they are a teacher",
+     "correct": "せんせいですか",
+     "wrong": [
+      "せんせいです"
+     ]
+    }
+   ],
+   "source": "Standard A1 descriptions of Japanese, cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.g.a1.no-linking",
+   "title": "の joins two nouns, owner first",
+   "cefr": "A1",
+   "unit": "u02",
+   "dimension": "syntax",
+   "teach": "の glues one noun to another, and the owner or the wider category always comes first: わたしの ほん is my book. English agrees about possession but not about the rest, because Japanese also uses の where English would say of, from, or nothing at all. にほんごの せんせい is a teacher of Japanese. Nothing in the grammar tells you which of those readings is meant, so の is genuinely vague and context settles it.",
+   "examples": [
+    {
+     "native": "わたしの ほん",
+     "roman": "watashi no hon",
+     "english": "my book",
+     "note": null
+    },
+    {
+     "native": "ともだちの かさ",
+     "roman": "tomodachi no kasa",
+     "english": "my friend's umbrella",
+     "note": null
+    },
+    {
+     "native": "にほんごの せんせい",
+     "roman": "Nihongo no sensei",
+     "english": "a Japanese teacher",
+     "note": "A teacher of Japanese, not a teacher who is Japanese. の does not distinguish them."
+    }
+   ],
+   "requiresVocab": [
+    "の|of, 's",
+    "わたし|I",
+    "ほん|book",
+    "ともだち|friend",
+    "かさ|umbrella",
+    "にほんご|Japanese language",
+    "せんせい|teacher"
+   ],
+   "requiresGrammar": [],
+   "forms": null,
+   "contrasts": null,
+   "source": "Standard A1 descriptions of Japanese, cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.g.a1.kosoado-demonstratives",
+   "title": "これ, それ, あれ: three distances, not two",
+   "cefr": "A1",
+   "unit": "u02",
+   "dimension": "syntax",
+   "teach": "English splits the world into this and that. Japanese splits it three ways, by whose side of the conversation the thing is on. これ is near me, それ is near you, あれ is away from both of us. The same こ, そ, あ front runs through the whole language, so ここ, そこ, あそこ are here, there and over there, and the ど of どこ is the question member of the same set. Learning the pattern once pays off for years.",
+   "examples": [
+    {
+     "native": "これは ほんです",
+     "roman": "kore wa hon desu",
+     "english": "This is a book.",
+     "note": "The book is in my hand."
+    },
+    {
+     "native": "それは かばんですか",
+     "roman": "sore wa kaban desu ka",
+     "english": "Is that a bag?",
+     "note": "The bag is in your hand."
+    },
+    {
+     "native": "あれは くるまです",
+     "roman": "are wa kuruma desu",
+     "english": "That over there is a car.",
+     "note": null
+    }
+   ],
+   "requiresVocab": [
+    "これ|this",
+    "それ|that",
+    "あれ|that over there",
+    "ほん|book",
+    "かばん|bag",
+    "くるま|car",
+    "は|topic marker",
+    "です|is, am, are",
+    "か|question marker"
+   ],
+   "requiresGrammar": [
+    "ja.g.a1.wa-topic",
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.ka-question"
+   ],
+   "forms": null,
+   "contrasts": [
+    {
+     "prompt": "pointing at something in the listener's hand",
+     "correct": "それ",
+     "wrong": [
+      "これ",
+      "あれ"
+     ]
+    },
+    {
+     "prompt": "pointing at a car across the road",
+     "correct": "あれ",
+     "wrong": [
+      "これ",
+      "それ"
+     ]
+    }
+   ],
+   "source": "Standard A1 descriptions of Japanese, cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.g.a1.ja-arimasen",
+   "title": "To say is not, swap です for じゃありません",
+   "cefr": "A1",
+   "unit": "u02",
+   "dimension": "morphology",
+   "teach": "Japanese negates the copula itself rather than adding a separate word like not, so the negative sits at the very end and you do not know a sentence is negative until the speaker finishes it. This is worth noticing early: it is the main reason listening to the end of a Japanese sentence matters more than it does in English. じゃありません is the everyday polite form. ではありません is the same thing in stiffer, written Japanese.",
+   "examples": [
+    {
+     "native": "わたしは せんせいじゃありません",
+     "roman": "watashi wa sensei ja arimasen",
+     "english": "I am not a teacher.",
+     "note": null
+    },
+    {
+     "native": "これは みずじゃありません",
+     "roman": "kore wa mizu ja arimasen",
+     "english": "This is not water.",
+     "note": null
+    },
+    {
+     "native": "にほんじゃありません",
+     "roman": "Nihon ja arimasen",
+     "english": "It is not Japan.",
+     "note": null
+    }
+   ],
+   "requiresVocab": [
+    "じゃありません|is not, am not, are not",
+    "わたし|I",
+    "は|topic marker",
+    "せんせい|teacher",
+    "これ|this",
+    "みず|water",
+    "にほん|Japan"
+   ],
+   "requiresGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.wa-topic"
+   ],
+   "forms": {
+    "polite": "です",
+    "polite-negative": "じゃありません",
+    "polite-past": "でした",
+    "polite-past-negative": "じゃありませんでした"
+   },
+   "contrasts": [
+    {
+     "prompt": "saying you are not a student",
+     "correct": "がくせいじゃありません",
+     "wrong": [
+      "がくせいです"
+     ]
+    }
+   ],
+   "source": "Standard A1 descriptions of Japanese, cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.g.a1.verb-final",
+   "title": "The verb is always last",
+   "cefr": "A1",
+   "unit": "u03",
+   "dimension": "syntax",
+   "teach": "Every Japanese sentence ends with its verb. Everything else, the who, the what, the where and the when, is stacked in front of it, and each part carries a particle that says what job it is doing. Because the particle does the labelling, those parts can be reordered without changing the meaning, which is the opposite of English, where order is the only thing carrying the grammar. The practical consequence is a listening habit: wait for the end, because that is where the verb, the tense and the yes or no are hiding.",
+   "examples": [
+    {
+     "native": "わたしは いきます",
+     "roman": "watashi wa ikimasu",
+     "english": "I go.",
+     "note": "I as-for, go."
+    },
+    {
+     "native": "きょう みせに いきます",
+     "roman": "kyō mise ni ikimasu",
+     "english": "I am going to the shop today.",
+     "note": "Today, shop to, go."
+    },
+    {
+     "native": "みせに きょう いきます",
+     "roman": "mise ni kyō ikimasu",
+     "english": "I am going to the shop today.",
+     "note": "The same sentence. Only the verb is pinned in place."
+    }
+   ],
+   "requiresVocab": [
+    "いきます|go",
+    "きょう|today",
+    "みせ|shop",
+    "に|to, at",
+    "わたし|I",
+    "は|topic marker"
+   ],
+   "requiresGrammar": [
+    "ja.g.a1.wa-topic"
+   ],
+   "forms": null,
+   "contrasts": null,
+   "source": "Standard A1 descriptions of Japanese, cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.g.a1.masu-form",
+   "title": "ます is the polite present, and the future too",
+   "cefr": "A1",
+   "unit": "u03",
+   "dimension": "morphology",
+   "teach": "ます on the end of a verb makes it polite, and it covers both now and later: いきます is I go and I will go, with no separate future tense to learn. Swap ます for ません to make it negative. Learn this form first and use it with everyone. Dictionaries list the plain form いく instead, and you will need it later for joining clauses, but said to a stranger it lands as blunt. Politeness in Japanese is not an optional layer of manners on top of the grammar; it is built into the ending of every verb, so there is no neutral way to speak.",
+   "examples": [
+    {
+     "native": "たべます",
+     "roman": "tabemasu",
+     "english": "I eat. I will eat.",
+     "note": "One form, both meanings."
+    },
+    {
+     "native": "のみません",
+     "roman": "nomimasen",
+     "english": "I do not drink.",
+     "note": null
+    },
+    {
+     "native": "いきますか",
+     "roman": "ikimasu ka",
+     "english": "Are you going?",
+     "note": null
+    }
+   ],
+   "requiresVocab": [
+    "いきます|go",
+    "たべます|eat",
+    "のみます|drink",
+    "か|question marker"
+   ],
+   "requiresGrammar": [
+    "ja.g.a1.ka-question",
+    "ja.g.a1.verb-final"
+   ],
+   "forms": {
+    "masu": "いきます",
+    "masu-negative": "いきません",
+    "masu-past": "いきました",
+    "masu-past-negative": "いきませんでした",
+    "dictionary": "いく"
+   },
+   "contrasts": [
+    {
+     "prompt": "ordering from a waiter you have never met",
+     "correct": "のみます",
+     "wrong": [
+      "のむ"
+     ]
+    }
+   ],
+   "source": "Standard A1 descriptions of Japanese, cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.g.a1.wo-object",
+   "title": "を marks the thing the verb acts on",
+   "cefr": "A1",
+   "unit": "u03",
+   "dimension": "syntax",
+   "teach": "を goes straight after the object and before the verb: みずを のみます, water-object drink. Two oddities are worth knowing at once. It is read exactly like お, and it is used for nothing else in the language, so the moment you see it you know a verb is coming. Because を does the labelling, the object does not have to sit next to the verb the way an English object does, and a long sentence can put several particle-marked pieces in front of one final verb.",
+   "examples": [
+    {
+     "native": "みずを のみます",
+     "roman": "mizu o nomimasu",
+     "english": "I drink water.",
+     "note": "Water-object, drink."
+    },
+    {
+     "native": "パンを たべます",
+     "roman": "pan o tabemasu",
+     "english": "I eat bread.",
+     "note": null
+    },
+    {
+     "native": "コーヒーを ください",
+     "roman": "kōhī o kudasai",
+     "english": "Coffee, please.",
+     "note": "ください behaves like a verb here and takes the same を."
+    }
+   ],
+   "requiresVocab": [
+    "を|object marker",
+    "みず|water",
+    "のみます|drink",
+    "パン|bread",
+    "たべます|eat",
+    "コーヒー|coffee",
+    "ください|please give me"
+   ],
+   "requiresGrammar": [
+    "ja.g.a1.verb-final",
+    "ja.g.a1.masu-form"
+   ],
+   "forms": null,
+   "contrasts": null,
+   "source": "Standard A1 descriptions of Japanese, cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "ja.s.a1.0001",
+   "native": "こんにちは",
+   "roman": "konnichiwa",
+   "tokens": [
+    "こんにちは"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Hello.",
+   "literal": null,
+   "cefr": "A1",
+   "unit": "u01",
+   "usesVocab": [
+    "こんにちは|hello"
+   ],
+   "usesGrammar": [],
+   "register": "polite",
+   "clozeTargets": [],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0002",
+   "native": "おはようございます",
+   "roman": "ohayō gozaimasu",
+   "tokens": [
+    "おはようございます"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Good morning.",
+   "literal": null,
+   "cefr": "A1",
+   "unit": "u01",
+   "usesVocab": [
+    "おはようございます|good morning"
+   ],
+   "usesGrammar": [],
+   "register": "polite",
+   "clozeTargets": [],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0003",
+   "native": "こんばんは",
+   "roman": "konbanwa",
+   "tokens": [
+    "こんばんは"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Good evening.",
+   "literal": null,
+   "cefr": "A1",
+   "unit": "u01",
+   "usesVocab": [
+    "こんばんは|good evening"
+   ],
+   "usesGrammar": [],
+   "register": "polite",
+   "clozeTargets": [],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0004",
+   "native": "おやすみなさい",
+   "roman": "oyasuminasai",
+   "tokens": [
+    "おやすみなさい"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Good night.",
+   "literal": null,
+   "cefr": "A1",
+   "unit": "u01",
+   "usesVocab": [
+    "おやすみなさい|good night"
+   ],
+   "usesGrammar": [],
+   "register": "polite",
+   "clozeTargets": [],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0005",
+   "native": "さようなら",
+   "roman": "sayōnara",
+   "tokens": [
+    "さようなら"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Goodbye.",
+   "literal": null,
+   "cefr": "A1",
+   "unit": "u01",
+   "usesVocab": [
+    "さようなら|goodbye"
+   ],
+   "usesGrammar": [],
+   "register": "polite",
+   "clozeTargets": [],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0006",
+   "native": "ありがとうございます",
+   "roman": "arigatō gozaimasu",
+   "tokens": [
+    "ありがとうございます"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Thank you.",
+   "literal": null,
+   "cefr": "A1",
+   "unit": "u01",
+   "usesVocab": [
+    "ありがとうございます|thank you"
+   ],
+   "usesGrammar": [],
+   "register": "polite",
+   "clozeTargets": [],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0007",
+   "native": "すみません",
+   "roman": "sumimasen",
+   "tokens": [
+    "すみません"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Excuse me.",
+   "literal": null,
+   "cefr": "A1",
+   "unit": "u01",
+   "usesVocab": [
+    "すみません|excuse me"
+   ],
+   "usesGrammar": [],
+   "register": "polite",
+   "clozeTargets": [],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0008",
+   "native": "はじめまして",
+   "roman": "hajimemashite",
+   "tokens": [
+    "はじめまして"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Nice to meet you.",
+   "literal": null,
+   "cefr": "A1",
+   "unit": "u01",
+   "usesVocab": [
+    "はじめまして|nice to meet you"
+   ],
+   "usesGrammar": [],
+   "register": "polite",
+   "clozeTargets": [],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0009",
+   "native": "おねがいします",
+   "roman": "onegaishimasu",
+   "tokens": [
+    "おねがいします"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Please.",
+   "literal": null,
+   "cefr": "A1",
+   "unit": "u01",
+   "usesVocab": [
+    "おねがいします|please"
+   ],
+   "usesGrammar": [],
+   "register": "polite",
+   "clozeTargets": [],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0010",
+   "native": "こんにちは、はじめまして",
+   "roman": "konnichiwa, hajimemashite",
+   "tokens": [
+    "こんにちは、",
+    "はじめまして"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Hello, nice to meet you.",
+   "literal": null,
+   "cefr": "A1",
+   "unit": "u01",
+   "usesVocab": [
+    "こんにちは|hello",
+    "はじめまして|nice to meet you"
+   ],
+   "usesGrammar": [],
+   "register": "polite",
+   "clozeTargets": [
+    "はじめまして"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0011",
+   "native": "おはようございます、せんせい",
+   "roman": "ohayō gozaimasu, sensei",
+   "tokens": [
+    "おはようございます、",
+    "せんせい"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Good morning, teacher.",
+   "literal": null,
+   "cefr": "A1",
+   "unit": "u01",
+   "usesVocab": [
+    "おはようございます|good morning",
+    "せんせい|teacher"
+   ],
+   "usesGrammar": [],
+   "register": "polite",
+   "clozeTargets": [
+    "せんせい"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0012",
+   "native": "ありがとうございます、せんせい",
+   "roman": "arigatō gozaimasu, sensei",
+   "tokens": [
+    "ありがとうございます、",
+    "せんせい"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Thank you, teacher.",
+   "literal": null,
+   "cefr": "A1",
+   "unit": "u01",
+   "usesVocab": [
+    "ありがとうございます|thank you",
+    "せんせい|teacher"
+   ],
+   "usesGrammar": [],
+   "register": "polite",
+   "clozeTargets": [
+    "せんせい"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0013",
+   "native": "さようなら、せんせい",
+   "roman": "sayōnara, sensei",
+   "tokens": [
+    "さようなら、",
+    "せんせい"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Goodbye, teacher.",
+   "literal": null,
+   "cefr": "A1",
+   "unit": "u01",
+   "usesVocab": [
+    "さようなら|goodbye",
+    "せんせい|teacher"
+   ],
+   "usesGrammar": [],
+   "register": "polite",
+   "clozeTargets": [
+    "せんせい"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0014",
+   "native": "わたしはがくせいです",
+   "roman": "watashi wa gakusei desu",
+   "tokens": [
+    "わたし",
+    "は",
+    "がくせい",
+    "です"
+   ],
+   "tokensAreRomanised": false,
+   "english": "I am a student.",
+   "literal": "I as-for student is.",
+   "cefr": "A1",
+   "unit": "u01",
+   "usesVocab": [
+    "わたし|I",
+    "は|topic marker",
+    "がくせい|student",
+    "です|is, am, are"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.wa-topic"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "は"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0015",
+   "native": "がくせいです",
+   "roman": "gakusei desu",
+   "tokens": [
+    "がくせい",
+    "です"
+   ],
+   "tokensAreRomanised": false,
+   "english": "She is a student.",
+   "literal": "Student is.",
+   "cefr": "A1",
+   "unit": "u01",
+   "usesVocab": [
+    "がくせい|student",
+    "です|is, am, are"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "です"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0016",
+   "native": "わたしはせんせいです",
+   "roman": "watashi wa sensei desu",
+   "tokens": [
+    "わたし",
+    "は",
+    "せんせい",
+    "です"
+   ],
+   "tokensAreRomanised": false,
+   "english": "I am a teacher.",
+   "literal": "I as-for teacher is.",
+   "cefr": "A1",
+   "unit": "u01",
+   "usesVocab": [
+    "わたし|I",
+    "は|topic marker",
+    "せんせい|teacher",
+    "です|is, am, are"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.wa-topic"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "せんせい"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0017",
+   "native": "せんせいです",
+   "roman": "sensei desu",
+   "tokens": [
+    "せんせい",
+    "です"
+   ],
+   "tokensAreRomanised": false,
+   "english": "He is the teacher.",
+   "literal": "Teacher is.",
+   "cefr": "A1",
+   "unit": "u01",
+   "usesVocab": [
+    "せんせい|teacher",
+    "です|is, am, are"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "です"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0018",
+   "native": "あなたはがくせいですか",
+   "roman": "anata wa gakusei desu ka",
+   "tokens": [
+    "あなた",
+    "は",
+    "がくせい",
+    "です",
+    "か"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Are you a student?",
+   "literal": "You as-for student is (question).",
+   "cefr": "A1",
+   "unit": "u01",
+   "usesVocab": [
+    "あなた|you",
+    "は|topic marker",
+    "がくせい|student",
+    "です|is, am, are",
+    "か|question marker"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.wa-topic",
+    "ja.g.a1.ka-question"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "か"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0019",
+   "native": "がくせいさんですか",
+   "roman": "gakusei san desu ka",
+   "tokens": [
+    "がくせい",
+    "さん",
+    "です",
+    "か"
+   ],
+   "tokensAreRomanised": false,
+   "english": "So you are a student?",
+   "literal": "Student Mr is (question).",
+   "cefr": "A1",
+   "unit": "u01",
+   "usesVocab": [
+    "がくせい|student",
+    "さん|Mr, Ms",
+    "です|is, am, are",
+    "か|question marker"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.ka-question"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "さん"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0020",
+   "native": "せんせいですか",
+   "roman": "sensei desu ka",
+   "tokens": [
+    "せんせい",
+    "です",
+    "か"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Are you the teacher?",
+   "literal": "Teacher is (question).",
+   "cefr": "A1",
+   "unit": "u01",
+   "usesVocab": [
+    "せんせい|teacher",
+    "です|is, am, are",
+    "か|question marker"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.ka-question"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "か"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0021",
+   "native": "すみません、せんせいですか",
+   "roman": "sumimasen, sensei desu ka",
+   "tokens": [
+    "すみません、",
+    "せんせい",
+    "です",
+    "か"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Excuse me, are you the teacher?",
+   "literal": "Excuse-me, teacher is (question).",
+   "cefr": "A1",
+   "unit": "u01",
+   "usesVocab": [
+    "すみません|excuse me",
+    "せんせい|teacher",
+    "です|is, am, are",
+    "か|question marker"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.ka-question"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "せんせい"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0022",
+   "native": "はい、がくせいです",
+   "roman": "hai, gakusei desu",
+   "tokens": [
+    "はい、",
+    "がくせい",
+    "です"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Yes, I am a student.",
+   "literal": "Yes, student is.",
+   "cefr": "A1",
+   "unit": "u01",
+   "usesVocab": [
+    "はい|yes",
+    "がくせい|student",
+    "です|is, am, are"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "がくせい"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0023",
+   "native": "いいえ、せんせいです",
+   "roman": "iie, sensei desu",
+   "tokens": [
+    "いいえ、",
+    "せんせい",
+    "です"
+   ],
+   "tokensAreRomanised": false,
+   "english": "No, I am a teacher.",
+   "literal": "No, teacher is.",
+   "cefr": "A1",
+   "unit": "u01",
+   "usesVocab": [
+    "いいえ|no",
+    "せんせい|teacher",
+    "です|is, am, are"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "せんせい"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0024",
+   "native": "はい、せんせいです",
+   "roman": "hai, sensei desu",
+   "tokens": [
+    "はい、",
+    "せんせい",
+    "です"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Yes, I am the teacher.",
+   "literal": "Yes, teacher is.",
+   "cefr": "A1",
+   "unit": "u01",
+   "usesVocab": [
+    "はい|yes",
+    "せんせい|teacher",
+    "です|is, am, are"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "です"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0025",
+   "native": "いいえ、がくせいです",
+   "roman": "iie, gakusei desu",
+   "tokens": [
+    "いいえ、",
+    "がくせい",
+    "です"
+   ],
+   "tokensAreRomanised": false,
+   "english": "No, I am a student.",
+   "literal": "No, student is.",
+   "cefr": "A1",
+   "unit": "u01",
+   "usesVocab": [
+    "いいえ|no",
+    "がくせい|student",
+    "です|is, am, are"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "がくせい"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0026",
+   "native": "あなたはせんせいですか",
+   "roman": "anata wa sensei desu ka",
+   "tokens": [
+    "あなた",
+    "は",
+    "せんせい",
+    "です",
+    "か"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Are you a teacher?",
+   "literal": "You as-for teacher is (question).",
+   "cefr": "A1",
+   "unit": "u01",
+   "usesVocab": [
+    "あなた|you",
+    "は|topic marker",
+    "せんせい|teacher",
+    "です|is, am, are",
+    "か|question marker"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.wa-topic",
+    "ja.g.a1.ka-question"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "あなた"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0027",
+   "native": "にほんごです",
+   "roman": "Nihongo desu",
+   "tokens": [
+    "にほんご",
+    "です"
+   ],
+   "tokensAreRomanised": false,
+   "english": "It is Japanese.",
+   "literal": "Japanese-language is.",
+   "cefr": "A1",
+   "unit": "u01",
+   "usesVocab": [
+    "にほんご|Japanese language",
+    "です|is, am, are"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "です"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0028",
+   "native": "にほんごですか",
+   "roman": "Nihongo desu ka",
+   "tokens": [
+    "にほんご",
+    "です",
+    "か"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Is it Japanese?",
+   "literal": "Japanese-language is (question).",
+   "cefr": "A1",
+   "unit": "u01",
+   "usesVocab": [
+    "にほんご|Japanese language",
+    "です|is, am, are",
+    "か|question marker"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.ka-question"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "か"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0029",
+   "native": "えいごです",
+   "roman": "Eigo desu",
+   "tokens": [
+    "えいご",
+    "です"
+   ],
+   "tokensAreRomanised": false,
+   "english": "It is English.",
+   "literal": "English-language is.",
+   "cefr": "A1",
+   "unit": "u01",
+   "usesVocab": [
+    "えいご|English language",
+    "です|is, am, are"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "えいご"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0030",
+   "native": "すみません、えいごですか",
+   "roman": "sumimasen, Eigo desu ka",
+   "tokens": [
+    "すみません、",
+    "えいご",
+    "です",
+    "か"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Excuse me, is this in English?",
+   "literal": "Excuse-me, English-language is (question).",
+   "cefr": "A1",
+   "unit": "u01",
+   "usesVocab": [
+    "すみません|excuse me",
+    "えいご|English language",
+    "です|is, am, are",
+    "か|question marker"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.ka-question"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "えいご"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0031",
+   "native": "わたしはにほんごです",
+   "roman": "watashi wa Nihongo desu",
+   "tokens": [
+    "わたし",
+    "は",
+    "にほんご",
+    "です"
+   ],
+   "tokensAreRomanised": false,
+   "english": "For me, Japanese, please.",
+   "literal": "I as-for Japanese-language is.",
+   "cefr": "A1",
+   "unit": "u01",
+   "usesVocab": [
+    "わたし|I",
+    "は|topic marker",
+    "にほんご|Japanese language",
+    "です|is, am, are"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.wa-topic"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "は"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0032",
+   "native": "はい、わたしです",
+   "roman": "hai, watashi desu",
+   "tokens": [
+    "はい、",
+    "わたし",
+    "です"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Yes, that is me.",
+   "literal": "Yes, I is.",
+   "cefr": "A1",
+   "unit": "u01",
+   "usesVocab": [
+    "はい|yes",
+    "わたし|I",
+    "です|is, am, are"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "わたし"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0033",
+   "native": "これはほんです",
+   "roman": "kore wa hon desu",
+   "tokens": [
+    "これ",
+    "は",
+    "ほん",
+    "です"
+   ],
+   "tokensAreRomanised": false,
+   "english": "This is a book.",
+   "literal": "This as-for book is.",
+   "cefr": "A1",
+   "unit": "u02",
+   "usesVocab": [
+    "これ|this",
+    "は|topic marker",
+    "ほん|book",
+    "です|is, am, are"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.wa-topic",
+    "ja.g.a1.kosoado-demonstratives"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "これ"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0034",
+   "native": "それはなんですか",
+   "roman": "sore wa nan desu ka",
+   "tokens": [
+    "それ",
+    "は",
+    "なん",
+    "です",
+    "か"
+   ],
+   "tokensAreRomanised": false,
+   "english": "What is that?",
+   "literal": "That as-for what is (question).",
+   "cefr": "A1",
+   "unit": "u02",
+   "usesVocab": [
+    "それ|that",
+    "は|topic marker",
+    "なん|what",
+    "です|is, am, are",
+    "か|question marker"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.wa-topic",
+    "ja.g.a1.ka-question",
+    "ja.g.a1.kosoado-demonstratives"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "なん"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0035",
+   "native": "これはなんですか",
+   "roman": "kore wa nan desu ka",
+   "tokens": [
+    "これ",
+    "は",
+    "なん",
+    "です",
+    "か"
+   ],
+   "tokensAreRomanised": false,
+   "english": "What is this?",
+   "literal": "This as-for what is (question).",
+   "cefr": "A1",
+   "unit": "u02",
+   "usesVocab": [
+    "これ|this",
+    "は|topic marker",
+    "なん|what",
+    "です|is, am, are",
+    "か|question marker"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.wa-topic",
+    "ja.g.a1.ka-question",
+    "ja.g.a1.kosoado-demonstratives"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "これ"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0036",
+   "native": "あれはなんですか",
+   "roman": "are wa nan desu ka",
+   "tokens": [
+    "あれ",
+    "は",
+    "なん",
+    "です",
+    "か"
+   ],
+   "tokensAreRomanised": false,
+   "english": "What is that over there?",
+   "literal": "That-over-there as-for what is (question).",
+   "cefr": "A1",
+   "unit": "u02",
+   "usesVocab": [
+    "あれ|that over there",
+    "は|topic marker",
+    "なん|what",
+    "です|is, am, are",
+    "か|question marker"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.wa-topic",
+    "ja.g.a1.ka-question",
+    "ja.g.a1.kosoado-demonstratives"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "あれ"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0037",
+   "native": "あれはくるまです",
+   "roman": "are wa kuruma desu",
+   "tokens": [
+    "あれ",
+    "は",
+    "くるま",
+    "です"
+   ],
+   "tokensAreRomanised": false,
+   "english": "That over there is a car.",
+   "literal": "That-over-there as-for car is.",
+   "cefr": "A1",
+   "unit": "u02",
+   "usesVocab": [
+    "あれ|that over there",
+    "は|topic marker",
+    "くるま|car",
+    "です|is, am, are"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.wa-topic",
+    "ja.g.a1.kosoado-demonstratives"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "くるま"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0038",
+   "native": "これはみずですか",
+   "roman": "kore wa mizu desu ka",
+   "tokens": [
+    "これ",
+    "は",
+    "みず",
+    "です",
+    "か"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Is this water?",
+   "literal": "This as-for water is (question).",
+   "cefr": "A1",
+   "unit": "u02",
+   "usesVocab": [
+    "これ|this",
+    "は|topic marker",
+    "みず|water",
+    "です|is, am, are",
+    "か|question marker"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.wa-topic",
+    "ja.g.a1.ka-question",
+    "ja.g.a1.kosoado-demonstratives"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "みず"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0039",
+   "native": "いいえ、みずじゃありません",
+   "roman": "iie, mizu ja arimasen",
+   "tokens": [
+    "いいえ、",
+    "みず",
+    "じゃありません"
+   ],
+   "tokensAreRomanised": false,
+   "english": "No, it is not water.",
+   "literal": "No, water is-not.",
+   "cefr": "A1",
+   "unit": "u02",
+   "usesVocab": [
+    "いいえ|no",
+    "みず|water",
+    "じゃありません|is not, am not, are not"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.ja-arimasen"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "じゃありません"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0040",
+   "native": "これはおちゃです",
+   "roman": "kore wa ocha desu",
+   "tokens": [
+    "これ",
+    "は",
+    "おちゃ",
+    "です"
+   ],
+   "tokensAreRomanised": false,
+   "english": "This is tea.",
+   "literal": "This as-for tea is.",
+   "cefr": "A1",
+   "unit": "u02",
+   "usesVocab": [
+    "これ|this",
+    "は|topic marker",
+    "おちゃ|tea",
+    "です|is, am, are"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.wa-topic",
+    "ja.g.a1.kosoado-demonstratives"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "おちゃ"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0041",
+   "native": "これはみずです",
+   "roman": "kore wa mizu desu",
+   "tokens": [
+    "これ",
+    "は",
+    "みず",
+    "です"
+   ],
+   "tokensAreRomanised": false,
+   "english": "This is water.",
+   "literal": "This as-for water is.",
+   "cefr": "A1",
+   "unit": "u02",
+   "usesVocab": [
+    "これ|this",
+    "は|topic marker",
+    "みず|water",
+    "です|is, am, are"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.wa-topic",
+    "ja.g.a1.kosoado-demonstratives"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "みず"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0042",
+   "native": "おちゃですか、コーヒーですか",
+   "roman": "ocha desu ka, kōhī desu ka",
+   "tokens": [
+    "おちゃ",
+    "です",
+    "か、",
+    "コーヒー",
+    "です",
+    "か"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Tea, or coffee?",
+   "literal": "Tea is (question), coffee is (question).",
+   "cefr": "A1",
+   "unit": "u02",
+   "usesVocab": [
+    "おちゃ|tea",
+    "です|is, am, are",
+    "か|question marker",
+    "コーヒー|coffee"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.ka-question"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "コーヒー"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0043",
+   "native": "これはコーヒーじゃありません",
+   "roman": "kore wa kōhī ja arimasen",
+   "tokens": [
+    "これ",
+    "は",
+    "コーヒー",
+    "じゃありません"
+   ],
+   "tokensAreRomanised": false,
+   "english": "This is not coffee.",
+   "literal": "This as-for coffee is-not.",
+   "cefr": "A1",
+   "unit": "u02",
+   "usesVocab": [
+    "これ|this",
+    "は|topic marker",
+    "コーヒー|coffee",
+    "じゃありません|is not, am not, are not"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.wa-topic",
+    "ja.g.a1.ja-arimasen",
+    "ja.g.a1.kosoado-demonstratives"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "じゃありません"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0044",
+   "native": "これはわたしのかばんです",
+   "roman": "kore wa watashi no kaban desu",
+   "tokens": [
+    "これ",
+    "は",
+    "わたし",
+    "の",
+    "かばん",
+    "です"
+   ],
+   "tokensAreRomanised": false,
+   "english": "This is my bag.",
+   "literal": "This as-for I of bag is.",
+   "cefr": "A1",
+   "unit": "u02",
+   "usesVocab": [
+    "これ|this",
+    "は|topic marker",
+    "わたし|I",
+    "の|of, 's",
+    "かばん|bag",
+    "です|is, am, are"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.wa-topic",
+    "ja.g.a1.no-linking",
+    "ja.g.a1.kosoado-demonstratives"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "の"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0045",
+   "native": "はい、わたしのかばんです",
+   "roman": "hai, watashi no kaban desu",
+   "tokens": [
+    "はい、",
+    "わたし",
+    "の",
+    "かばん",
+    "です"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Yes, that is my bag.",
+   "literal": "Yes, I of bag is.",
+   "cefr": "A1",
+   "unit": "u02",
+   "usesVocab": [
+    "はい|yes",
+    "わたし|I",
+    "の|of, 's",
+    "かばん|bag",
+    "です|is, am, are"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.no-linking"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "わたし"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0046",
+   "native": "それはあなたのかさですか",
+   "roman": "sore wa anata no kasa desu ka",
+   "tokens": [
+    "それ",
+    "は",
+    "あなた",
+    "の",
+    "かさ",
+    "です",
+    "か"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Is that your umbrella?",
+   "literal": "That as-for you of umbrella is (question).",
+   "cefr": "A1",
+   "unit": "u02",
+   "usesVocab": [
+    "それ|that",
+    "は|topic marker",
+    "あなた|you",
+    "の|of, 's",
+    "かさ|umbrella",
+    "です|is, am, are",
+    "か|question marker"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.wa-topic",
+    "ja.g.a1.ka-question",
+    "ja.g.a1.no-linking",
+    "ja.g.a1.kosoado-demonstratives"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "の"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0047",
+   "native": "あれはだれのくるまですか",
+   "roman": "are wa dare no kuruma desu ka",
+   "tokens": [
+    "あれ",
+    "は",
+    "だれ",
+    "の",
+    "くるま",
+    "です",
+    "か"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Whose car is that over there?",
+   "literal": "That-over-there as-for who of car is (question).",
+   "cefr": "A1",
+   "unit": "u02",
+   "usesVocab": [
+    "あれ|that over there",
+    "は|topic marker",
+    "だれ|who",
+    "の|of, 's",
+    "くるま|car",
+    "です|is, am, are",
+    "か|question marker"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.wa-topic",
+    "ja.g.a1.ka-question",
+    "ja.g.a1.no-linking",
+    "ja.g.a1.kosoado-demonstratives"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "だれ"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0048",
+   "native": "これはだれのかさですか",
+   "roman": "kore wa dare no kasa desu ka",
+   "tokens": [
+    "これ",
+    "は",
+    "だれ",
+    "の",
+    "かさ",
+    "です",
+    "か"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Whose umbrella is this?",
+   "literal": "This as-for who of umbrella is (question).",
+   "cefr": "A1",
+   "unit": "u02",
+   "usesVocab": [
+    "これ|this",
+    "は|topic marker",
+    "だれ|who",
+    "の|of, 's",
+    "かさ|umbrella",
+    "です|is, am, are",
+    "か|question marker"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.wa-topic",
+    "ja.g.a1.ka-question",
+    "ja.g.a1.no-linking",
+    "ja.g.a1.kosoado-demonstratives"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "だれ"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0049",
+   "native": "それはだれのスマホですか",
+   "roman": "sore wa dare no sumaho desu ka",
+   "tokens": [
+    "それ",
+    "は",
+    "だれ",
+    "の",
+    "スマホ",
+    "です",
+    "か"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Whose smartphone is that?",
+   "literal": "That as-for who of smartphone is (question).",
+   "cefr": "A1",
+   "unit": "u02",
+   "usesVocab": [
+    "それ|that",
+    "は|topic marker",
+    "だれ|who",
+    "の|of, 's",
+    "スマホ|smartphone",
+    "です|is, am, are",
+    "か|question marker"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.wa-topic",
+    "ja.g.a1.ka-question",
+    "ja.g.a1.no-linking",
+    "ja.g.a1.kosoado-demonstratives"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "の"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0050",
+   "native": "わたしのスマホじゃありません",
+   "roman": "watashi no sumaho ja arimasen",
+   "tokens": [
+    "わたし",
+    "の",
+    "スマホ",
+    "じゃありません"
+   ],
+   "tokensAreRomanised": false,
+   "english": "It is not my smartphone.",
+   "literal": "I of smartphone is-not.",
+   "cefr": "A1",
+   "unit": "u02",
+   "usesVocab": [
+    "わたし|I",
+    "の|of, 's",
+    "スマホ|smartphone",
+    "じゃありません|is not, am not, are not"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.no-linking",
+    "ja.g.a1.ja-arimasen"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "じゃありません"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0051",
+   "native": "これはともだちのほんです",
+   "roman": "kore wa tomodachi no hon desu",
+   "tokens": [
+    "これ",
+    "は",
+    "ともだち",
+    "の",
+    "ほん",
+    "です"
+   ],
+   "tokensAreRomanised": false,
+   "english": "This is my friend's book.",
+   "literal": "This as-for friend of book is.",
+   "cefr": "A1",
+   "unit": "u02",
+   "usesVocab": [
+    "これ|this",
+    "は|topic marker",
+    "ともだち|friend",
+    "の|of, 's",
+    "ほん|book",
+    "です|is, am, are"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.wa-topic",
+    "ja.g.a1.no-linking",
+    "ja.g.a1.kosoado-demonstratives"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "ともだち"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0052",
+   "native": "ともだちのスマホです",
+   "roman": "tomodachi no sumaho desu",
+   "tokens": [
+    "ともだち",
+    "の",
+    "スマホ",
+    "です"
+   ],
+   "tokensAreRomanised": false,
+   "english": "It is my friend's phone.",
+   "literal": "Friend of smartphone is.",
+   "cefr": "A1",
+   "unit": "u02",
+   "usesVocab": [
+    "ともだち|friend",
+    "の|of, 's",
+    "スマホ|smartphone",
+    "です|is, am, are"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.no-linking"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "の"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0053",
+   "native": "これはわたしのかぞくです",
+   "roman": "kore wa watashi no kazoku desu",
+   "tokens": [
+    "これ",
+    "は",
+    "わたし",
+    "の",
+    "かぞく",
+    "です"
+   ],
+   "tokensAreRomanised": false,
+   "english": "This is my family.",
+   "literal": "This as-for I of family is.",
+   "cefr": "A1",
+   "unit": "u02",
+   "usesVocab": [
+    "これ|this",
+    "は|topic marker",
+    "わたし|I",
+    "の|of, 's",
+    "かぞく|family",
+    "です|is, am, are"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.wa-topic",
+    "ja.g.a1.no-linking",
+    "ja.g.a1.kosoado-demonstratives"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "かぞく"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0054",
+   "native": "なまえはなんですか",
+   "roman": "namae wa nan desu ka",
+   "tokens": [
+    "なまえ",
+    "は",
+    "なん",
+    "です",
+    "か"
+   ],
+   "tokensAreRomanised": false,
+   "english": "What is your name?",
+   "literal": "Name as-for what is (question).",
+   "cefr": "A1",
+   "unit": "u02",
+   "usesVocab": [
+    "なまえ|name",
+    "は|topic marker",
+    "なん|what",
+    "です|is, am, are",
+    "か|question marker"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.wa-topic",
+    "ja.g.a1.ka-question"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "なん"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0055",
+   "native": "だれですか",
+   "roman": "dare desu ka",
+   "tokens": [
+    "だれ",
+    "です",
+    "か"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Who is it?",
+   "literal": "Who is (question).",
+   "cefr": "A1",
+   "unit": "u02",
+   "usesVocab": [
+    "だれ|who",
+    "です|is, am, are",
+    "か|question marker"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.ka-question"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "だれ"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0056",
+   "native": "これはにほんのくるまです",
+   "roman": "kore wa Nihon no kuruma desu",
+   "tokens": [
+    "これ",
+    "は",
+    "にほん",
+    "の",
+    "くるま",
+    "です"
+   ],
+   "tokensAreRomanised": false,
+   "english": "This is a Japanese car.",
+   "literal": "This as-for Japan of car is.",
+   "cefr": "A1",
+   "unit": "u02",
+   "usesVocab": [
+    "これ|this",
+    "は|topic marker",
+    "にほん|Japan",
+    "の|of, 's",
+    "くるま|car",
+    "です|is, am, are"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.wa-topic",
+    "ja.g.a1.no-linking",
+    "ja.g.a1.kosoado-demonstratives"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "の"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0057",
+   "native": "あれはにほんのくるまですか",
+   "roman": "are wa Nihon no kuruma desu ka",
+   "tokens": [
+    "あれ",
+    "は",
+    "にほん",
+    "の",
+    "くるま",
+    "です",
+    "か"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Is that over there a Japanese car?",
+   "literal": "That-over-there as-for Japan of car is (question).",
+   "cefr": "A1",
+   "unit": "u02",
+   "usesVocab": [
+    "あれ|that over there",
+    "は|topic marker",
+    "にほん|Japan",
+    "の|of, 's",
+    "くるま|car",
+    "です|is, am, are",
+    "か|question marker"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.wa-topic",
+    "ja.g.a1.ka-question",
+    "ja.g.a1.no-linking",
+    "ja.g.a1.kosoado-demonstratives"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "あれ"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0058",
+   "native": "にほんごのほんです",
+   "roman": "Nihongo no hon desu",
+   "tokens": [
+    "にほんご",
+    "の",
+    "ほん",
+    "です"
+   ],
+   "tokensAreRomanised": false,
+   "english": "It is a book in Japanese.",
+   "literal": "Japanese-language of book is.",
+   "cefr": "A1",
+   "unit": "u02",
+   "usesVocab": [
+    "にほんご|Japanese language",
+    "の|of, 's",
+    "ほん|book",
+    "です|is, am, are"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.no-linking"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "の"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0059",
+   "native": "わたしはにほんごのがくせいです",
+   "roman": "watashi wa Nihongo no gakusei desu",
+   "tokens": [
+    "わたし",
+    "は",
+    "にほんご",
+    "の",
+    "がくせい",
+    "です"
+   ],
+   "tokensAreRomanised": false,
+   "english": "I am a student of Japanese.",
+   "literal": "I as-for Japanese-language of student is.",
+   "cefr": "A1",
+   "unit": "u02",
+   "usesVocab": [
+    "わたし|I",
+    "は|topic marker",
+    "にほんご|Japanese language",
+    "の|of, 's",
+    "がくせい|student",
+    "です|is, am, are"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.wa-topic",
+    "ja.g.a1.no-linking"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "の"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0060",
+   "native": "あなたはえいごのせんせいですか",
+   "roman": "anata wa Eigo no sensei desu ka",
+   "tokens": [
+    "あなた",
+    "は",
+    "えいご",
+    "の",
+    "せんせい",
+    "です",
+    "か"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Are you an English teacher?",
+   "literal": "You as-for English-language of teacher is (question).",
+   "cefr": "A1",
+   "unit": "u02",
+   "usesVocab": [
+    "あなた|you",
+    "は|topic marker",
+    "えいご|English language",
+    "の|of, 's",
+    "せんせい|teacher",
+    "です|is, am, are",
+    "か|question marker"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.wa-topic",
+    "ja.g.a1.ka-question",
+    "ja.g.a1.no-linking"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "の"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0061",
+   "native": "わたしはがくせいじゃありません",
+   "roman": "watashi wa gakusei ja arimasen",
+   "tokens": [
+    "わたし",
+    "は",
+    "がくせい",
+    "じゃありません"
+   ],
+   "tokensAreRomanised": false,
+   "english": "I am not a student.",
+   "literal": "I as-for student is-not.",
+   "cefr": "A1",
+   "unit": "u02",
+   "usesVocab": [
+    "わたし|I",
+    "は|topic marker",
+    "がくせい|student",
+    "じゃありません|is not, am not, are not"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.wa-topic",
+    "ja.g.a1.ja-arimasen"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "じゃありません"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0062",
+   "native": "せんせいじゃありません",
+   "roman": "sensei ja arimasen",
+   "tokens": [
+    "せんせい",
+    "じゃありません"
+   ],
+   "tokensAreRomanised": false,
+   "english": "I am not a teacher.",
+   "literal": "Teacher is-not.",
+   "cefr": "A1",
+   "unit": "u02",
+   "usesVocab": [
+    "せんせい|teacher",
+    "じゃありません|is not, am not, are not"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.ja-arimasen"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "じゃありません"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0063",
+   "native": "これはにほんごじゃありません",
+   "roman": "kore wa Nihongo ja arimasen",
+   "tokens": [
+    "これ",
+    "は",
+    "にほんご",
+    "じゃありません"
+   ],
+   "tokensAreRomanised": false,
+   "english": "This is not Japanese.",
+   "literal": "This as-for Japanese-language is-not.",
+   "cefr": "A1",
+   "unit": "u02",
+   "usesVocab": [
+    "これ|this",
+    "は|topic marker",
+    "にほんご|Japanese language",
+    "じゃありません|is not, am not, are not"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.wa-topic",
+    "ja.g.a1.ja-arimasen",
+    "ja.g.a1.kosoado-demonstratives"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "にほんご"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0064",
+   "native": "あなたはにほんのひとですか",
+   "roman": "anata wa Nihon no hito desu ka",
+   "tokens": [
+    "あなた",
+    "は",
+    "にほん",
+    "の",
+    "ひと",
+    "です",
+    "か"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Are you Japanese?",
+   "literal": "You as-for Japan of person is (question).",
+   "cefr": "A1",
+   "unit": "u02",
+   "usesVocab": [
+    "あなた|you",
+    "は|topic marker",
+    "にほん|Japan",
+    "の|of, 's",
+    "ひと|person",
+    "です|is, am, are",
+    "か|question marker"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.wa-topic",
+    "ja.g.a1.ka-question",
+    "ja.g.a1.no-linking"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "ひと"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0065",
+   "native": "いいえ、にほんのひとじゃありません",
+   "roman": "iie, Nihon no hito ja arimasen",
+   "tokens": [
+    "いいえ、",
+    "にほん",
+    "の",
+    "ひと",
+    "じゃありません"
+   ],
+   "tokensAreRomanised": false,
+   "english": "No, I am not Japanese.",
+   "literal": "No, Japan of person is-not.",
+   "cefr": "A1",
+   "unit": "u02",
+   "usesVocab": [
+    "いいえ|no",
+    "にほん|Japan",
+    "の|of, 's",
+    "ひと|person",
+    "じゃありません|is not, am not, are not"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.no-linking",
+    "ja.g.a1.ja-arimasen"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "じゃありません"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0066",
+   "native": "わたしのともだちはがくせいです",
+   "roman": "watashi no tomodachi wa gakusei desu",
+   "tokens": [
+    "わたし",
+    "の",
+    "ともだち",
+    "は",
+    "がくせい",
+    "です"
+   ],
+   "tokensAreRomanised": false,
+   "english": "My friend is a student.",
+   "literal": "I of friend as-for student is.",
+   "cefr": "A1",
+   "unit": "u02",
+   "usesVocab": [
+    "わたし|I",
+    "の|of, 's",
+    "ともだち|friend",
+    "は|topic marker",
+    "がくせい|student",
+    "です|is, am, are"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.wa-topic",
+    "ja.g.a1.no-linking"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "ともだち"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0067",
+   "native": "それはパンですか",
+   "roman": "sore wa pan desu ka",
+   "tokens": [
+    "それ",
+    "は",
+    "パン",
+    "です",
+    "か"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Is that bread?",
+   "literal": "That as-for bread is (question).",
+   "cefr": "A1",
+   "unit": "u02",
+   "usesVocab": [
+    "それ|that",
+    "は|topic marker",
+    "パン|bread",
+    "です|is, am, are",
+    "か|question marker"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.wa-topic",
+    "ja.g.a1.ka-question",
+    "ja.g.a1.kosoado-demonstratives"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "それ"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0068",
+   "native": "いいえ、パンじゃありません",
+   "roman": "iie, pan ja arimasen",
+   "tokens": [
+    "いいえ、",
+    "パン",
+    "じゃありません"
+   ],
+   "tokensAreRomanised": false,
+   "english": "No, it is not bread.",
+   "literal": "No, bread is-not.",
+   "cefr": "A1",
+   "unit": "u02",
+   "usesVocab": [
+    "いいえ|no",
+    "パン|bread",
+    "じゃありません|is not, am not, are not"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.ja-arimasen"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "じゃありません"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0069",
+   "native": "あれはあなたのくるまですか",
+   "roman": "are wa anata no kuruma desu ka",
+   "tokens": [
+    "あれ",
+    "は",
+    "あなた",
+    "の",
+    "くるま",
+    "です",
+    "か"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Is that over there your car?",
+   "literal": "That-over-there as-for you of car is (question).",
+   "cefr": "A1",
+   "unit": "u02",
+   "usesVocab": [
+    "あれ|that over there",
+    "は|topic marker",
+    "あなた|you",
+    "の|of, 's",
+    "くるま|car",
+    "です|is, am, are",
+    "か|question marker"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.wa-topic",
+    "ja.g.a1.ka-question",
+    "ja.g.a1.no-linking",
+    "ja.g.a1.kosoado-demonstratives"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "あれ"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0070",
+   "native": "これはわたしのかさです",
+   "roman": "kore wa watashi no kasa desu",
+   "tokens": [
+    "これ",
+    "は",
+    "わたし",
+    "の",
+    "かさ",
+    "です"
+   ],
+   "tokensAreRomanised": false,
+   "english": "This is my umbrella.",
+   "literal": "This as-for I of umbrella is.",
+   "cefr": "A1",
+   "unit": "u02",
+   "usesVocab": [
+    "これ|this",
+    "は|topic marker",
+    "わたし|I",
+    "の|of, 's",
+    "かさ|umbrella",
+    "です|is, am, are"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.wa-topic",
+    "ja.g.a1.no-linking",
+    "ja.g.a1.kosoado-demonstratives"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "わたし"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0071",
+   "native": "せんせいのくるまです",
+   "roman": "sensei no kuruma desu",
+   "tokens": [
+    "せんせい",
+    "の",
+    "くるま",
+    "です"
+   ],
+   "tokensAreRomanised": false,
+   "english": "It is the teacher's car.",
+   "literal": "Teacher of car is.",
+   "cefr": "A1",
+   "unit": "u02",
+   "usesVocab": [
+    "せんせい|teacher",
+    "の|of, 's",
+    "くるま|car",
+    "です|is, am, are"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.no-linking"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "せんせい"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0072",
+   "native": "これはわたしのほんじゃありません",
+   "roman": "kore wa watashi no hon ja arimasen",
+   "tokens": [
+    "これ",
+    "は",
+    "わたし",
+    "の",
+    "ほん",
+    "じゃありません"
+   ],
+   "tokensAreRomanised": false,
+   "english": "This is not my book.",
+   "literal": "This as-for I of book is-not.",
+   "cefr": "A1",
+   "unit": "u02",
+   "usesVocab": [
+    "これ|this",
+    "は|topic marker",
+    "わたし|I",
+    "の|of, 's",
+    "ほん|book",
+    "じゃありません|is not, am not, are not"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.wa-topic",
+    "ja.g.a1.no-linking",
+    "ja.g.a1.ja-arimasen",
+    "ja.g.a1.kosoado-demonstratives"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "じゃありません"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0073",
+   "native": "いち、に、さん、よん、ご",
+   "roman": "ichi, ni, san, yon, go",
+   "tokens": [
+    "いち、",
+    "に、",
+    "さん、",
+    "よん、",
+    "ご"
+   ],
+   "tokensAreRomanised": false,
+   "english": "One, two, three, four, five.",
+   "literal": null,
+   "cefr": "A1",
+   "unit": "u02",
+   "usesVocab": [
+    "いち|one",
+    "に|two",
+    "さん|three",
+    "よん|four",
+    "ご|five"
+   ],
+   "usesGrammar": [],
+   "register": "neutral",
+   "clozeTargets": [
+    "ご"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0074",
+   "native": "ろく、なな、はち、きゅう、じゅう",
+   "roman": "roku, nana, hachi, kyū, jū",
+   "tokens": [
+    "ろく、",
+    "なな、",
+    "はち、",
+    "きゅう、",
+    "じゅう"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Six, seven, eight, nine, ten.",
+   "literal": null,
+   "cefr": "A1",
+   "unit": "u02",
+   "usesVocab": [
+    "ろく|six",
+    "なな|seven",
+    "はち|eight",
+    "きゅう|nine",
+    "じゅう|ten"
+   ],
+   "usesGrammar": [],
+   "register": "neutral",
+   "clozeTargets": [
+    "じゅう"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0075",
+   "native": "みずをのみます",
+   "roman": "mizu o nomimasu",
+   "tokens": [
+    "みず",
+    "を",
+    "のみます"
+   ],
+   "tokensAreRomanised": false,
+   "english": "I drink water.",
+   "literal": "Water (object) drink.",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "みず|water",
+    "を|object marker",
+    "のみます|drink"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.verb-final",
+    "ja.g.a1.masu-form",
+    "ja.g.a1.wo-object"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "を"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0076",
+   "native": "パンをたべます",
+   "roman": "pan o tabemasu",
+   "tokens": [
+    "パン",
+    "を",
+    "たべます"
+   ],
+   "tokensAreRomanised": false,
+   "english": "I eat bread.",
+   "literal": "Bread (object) eat.",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "パン|bread",
+    "を|object marker",
+    "たべます|eat"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.verb-final",
+    "ja.g.a1.masu-form",
+    "ja.g.a1.wo-object"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "たべます"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0077",
+   "native": "コーヒーをのみますか",
+   "roman": "kōhī o nomimasu ka",
+   "tokens": [
+    "コーヒー",
+    "を",
+    "のみます",
+    "か"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Do you drink coffee?",
+   "literal": "Coffee (object) drink (question).",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "コーヒー|coffee",
+    "を|object marker",
+    "のみます|drink",
+    "か|question marker"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.verb-final",
+    "ja.g.a1.masu-form",
+    "ja.g.a1.wo-object",
+    "ja.g.a1.ka-question"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "のみます"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0078",
+   "native": "コーヒーをのみません",
+   "roman": "kōhī o nomimasen",
+   "tokens": [
+    "コーヒー",
+    "を",
+    "のみません"
+   ],
+   "tokensAreRomanised": false,
+   "english": "I do not drink coffee.",
+   "literal": "Coffee (object) do-not-drink.",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "コーヒー|coffee",
+    "を|object marker",
+    "のみます|drink"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.verb-final",
+    "ja.g.a1.masu-form",
+    "ja.g.a1.wo-object"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "のみません"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0079",
+   "native": "パンをたべません",
+   "roman": "pan o tabemasen",
+   "tokens": [
+    "パン",
+    "を",
+    "たべません"
+   ],
+   "tokensAreRomanised": false,
+   "english": "I do not eat bread.",
+   "literal": "Bread (object) do-not-eat.",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "パン|bread",
+    "を|object marker",
+    "たべます|eat"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.verb-final",
+    "ja.g.a1.masu-form",
+    "ja.g.a1.wo-object"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "たべません"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0080",
+   "native": "みずをください",
+   "roman": "mizu o kudasai",
+   "tokens": [
+    "みず",
+    "を",
+    "ください"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Water, please.",
+   "literal": "Water (object) please-give.",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "みず|water",
+    "を|object marker",
+    "ください|please give me"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.verb-final",
+    "ja.g.a1.wo-object"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "ください"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0081",
+   "native": "コーヒーをください",
+   "roman": "kōhī o kudasai",
+   "tokens": [
+    "コーヒー",
+    "を",
+    "ください"
+   ],
+   "tokensAreRomanised": false,
+   "english": "A coffee, please.",
+   "literal": "Coffee (object) please-give.",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "コーヒー|coffee",
+    "を|object marker",
+    "ください|please give me"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.verb-final",
+    "ja.g.a1.wo-object"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "を"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0082",
+   "native": "これをください",
+   "roman": "kore o kudasai",
+   "tokens": [
+    "これ",
+    "を",
+    "ください"
+   ],
+   "tokensAreRomanised": false,
+   "english": "I will take this one.",
+   "literal": "This (object) please-give.",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "これ|this",
+    "を|object marker",
+    "ください|please give me"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.verb-final",
+    "ja.g.a1.wo-object",
+    "ja.g.a1.kosoado-demonstratives"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "これ"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0083",
+   "native": "それをください",
+   "roman": "sore o kudasai",
+   "tokens": [
+    "それ",
+    "を",
+    "ください"
+   ],
+   "tokensAreRomanised": false,
+   "english": "I will take that one.",
+   "literal": "That (object) please-give.",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "それ|that",
+    "を|object marker",
+    "ください|please give me"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.verb-final",
+    "ja.g.a1.wo-object",
+    "ja.g.a1.kosoado-demonstratives"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "それ"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0084",
+   "native": "コーヒーをおねがいします",
+   "roman": "kōhī o onegaishimasu",
+   "tokens": [
+    "コーヒー",
+    "を",
+    "おねがいします"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Could I have a coffee?",
+   "literal": "Coffee (object) please.",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "コーヒー|coffee",
+    "を|object marker",
+    "おねがいします|please"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.verb-final",
+    "ja.g.a1.wo-object"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "おねがいします"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0085",
+   "native": "えきにいきます",
+   "roman": "eki ni ikimasu",
+   "tokens": [
+    "えき",
+    "に",
+    "いきます"
+   ],
+   "tokensAreRomanised": false,
+   "english": "I am going to the station.",
+   "literal": "Station to go.",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "えき|station",
+    "に|to, at",
+    "いきます|go"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.verb-final",
+    "ja.g.a1.masu-form"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "に"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0086",
+   "native": "あしたえきにいきます",
+   "roman": "ashita eki ni ikimasu",
+   "tokens": [
+    "あした",
+    "えき",
+    "に",
+    "いきます"
+   ],
+   "tokensAreRomanised": false,
+   "english": "I am going to the station tomorrow.",
+   "literal": "Tomorrow station to go.",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "あした|tomorrow",
+    "えき|station",
+    "に|to, at",
+    "いきます|go"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.verb-final",
+    "ja.g.a1.masu-form"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "あした"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0087",
+   "native": "きょうみせにいきます",
+   "roman": "kyō mise ni ikimasu",
+   "tokens": [
+    "きょう",
+    "みせ",
+    "に",
+    "いきます"
+   ],
+   "tokensAreRomanised": false,
+   "english": "I am going to the shop today.",
+   "literal": "Today shop to go.",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "きょう|today",
+    "みせ|shop",
+    "に|to, at",
+    "いきます|go"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.verb-final",
+    "ja.g.a1.masu-form"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "きょう"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0088",
+   "native": "どこにいきますか",
+   "roman": "doko ni ikimasu ka",
+   "tokens": [
+    "どこ",
+    "に",
+    "いきます",
+    "か"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Where are you going?",
+   "literal": "Where to go (question).",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "どこ|where",
+    "に|to, at",
+    "いきます|go",
+    "か|question marker"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.verb-final",
+    "ja.g.a1.masu-form",
+    "ja.g.a1.ka-question"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "どこ"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0089",
+   "native": "にほんにいきます",
+   "roman": "Nihon ni ikimasu",
+   "tokens": [
+    "にほん",
+    "に",
+    "いきます"
+   ],
+   "tokensAreRomanised": false,
+   "english": "I am going to Japan.",
+   "literal": "Japan to go.",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "にほん|Japan",
+    "に|to, at",
+    "いきます|go"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.verb-final",
+    "ja.g.a1.masu-form"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "に"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0090",
+   "native": "ともだちはあしたきます",
+   "roman": "tomodachi wa ashita kimasu",
+   "tokens": [
+    "ともだち",
+    "は",
+    "あした",
+    "きます"
+   ],
+   "tokensAreRomanised": false,
+   "english": "My friend is coming tomorrow.",
+   "literal": "Friend as-for tomorrow comes.",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "ともだち|friend",
+    "は|topic marker",
+    "あした|tomorrow",
+    "きます|come"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.verb-final",
+    "ja.g.a1.masu-form",
+    "ja.g.a1.wa-topic"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "きます"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0091",
+   "native": "あしたきますか",
+   "roman": "ashita kimasu ka",
+   "tokens": [
+    "あした",
+    "きます",
+    "か"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Are you coming tomorrow?",
+   "literal": "Tomorrow come (question).",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "あした|tomorrow",
+    "きます|come",
+    "か|question marker"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.verb-final",
+    "ja.g.a1.masu-form",
+    "ja.g.a1.ka-question"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "あした"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0092",
+   "native": "ともだちのうちにいきます",
+   "roman": "tomodachi no uchi ni ikimasu",
+   "tokens": [
+    "ともだち",
+    "の",
+    "うち",
+    "に",
+    "いきます"
+   ],
+   "tokensAreRomanised": false,
+   "english": "I am going to my friend's house.",
+   "literal": "Friend of home to go.",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "ともだち|friend",
+    "の|of, 's",
+    "うち|home",
+    "に|to, at",
+    "いきます|go"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.verb-final",
+    "ja.g.a1.masu-form",
+    "ja.g.a1.no-linking"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "に"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0093",
+   "native": "きょうはうちでたべます",
+   "roman": "kyō wa uchi de tabemasu",
+   "tokens": [
+    "きょう",
+    "は",
+    "うち",
+    "で",
+    "たべます"
+   ],
+   "tokensAreRomanised": false,
+   "english": "I am eating at home today.",
+   "literal": "Today as-for home at eat.",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "きょう|today",
+    "は|topic marker",
+    "うち|home",
+    "で|at, in",
+    "たべます|eat"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.verb-final",
+    "ja.g.a1.masu-form",
+    "ja.g.a1.wa-topic"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "で"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0094",
+   "native": "うちでにほんごのほんをよみます",
+   "roman": "uchi de Nihongo no hon o yomimasu",
+   "tokens": [
+    "うち",
+    "で",
+    "にほんご",
+    "の",
+    "ほん",
+    "を",
+    "よみます"
+   ],
+   "tokensAreRomanised": false,
+   "english": "I read Japanese books at home.",
+   "literal": "Home at Japanese-language of book (object) read.",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "うち|home",
+    "で|at, in",
+    "にほんご|Japanese language",
+    "の|of, 's",
+    "ほん|book",
+    "を|object marker",
+    "よみます|read"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.verb-final",
+    "ja.g.a1.masu-form",
+    "ja.g.a1.wo-object",
+    "ja.g.a1.no-linking"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "で"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0095",
+   "native": "みせでパンをかいます",
+   "roman": "mise de pan o kaimasu",
+   "tokens": [
+    "みせ",
+    "で",
+    "パン",
+    "を",
+    "かいます"
+   ],
+   "tokensAreRomanised": false,
+   "english": "I buy bread at the shop.",
+   "literal": "Shop at bread (object) buy.",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "みせ|shop",
+    "で|at, in",
+    "パン|bread",
+    "を|object marker",
+    "かいます|buy"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.verb-final",
+    "ja.g.a1.masu-form",
+    "ja.g.a1.wo-object"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "で"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0096",
+   "native": "えきでコーヒーをのみます",
+   "roman": "eki de kōhī o nomimasu",
+   "tokens": [
+    "えき",
+    "で",
+    "コーヒー",
+    "を",
+    "のみます"
+   ],
+   "tokensAreRomanised": false,
+   "english": "I drink coffee at the station.",
+   "literal": "Station at coffee (object) drink.",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "えき|station",
+    "で|at, in",
+    "コーヒー|coffee",
+    "を|object marker",
+    "のみます|drink"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.verb-final",
+    "ja.g.a1.masu-form",
+    "ja.g.a1.wo-object"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "のみます"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0097",
+   "native": "どこでかいますか",
+   "roman": "doko de kaimasu ka",
+   "tokens": [
+    "どこ",
+    "で",
+    "かいます",
+    "か"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Where do you buy it?",
+   "literal": "Where at buy (question).",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "どこ|where",
+    "で|at, in",
+    "かいます|buy",
+    "か|question marker"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.verb-final",
+    "ja.g.a1.masu-form",
+    "ja.g.a1.ka-question"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "で"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0098",
+   "native": "どこでたべますか",
+   "roman": "doko de tabemasu ka",
+   "tokens": [
+    "どこ",
+    "で",
+    "たべます",
+    "か"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Where shall we eat?",
+   "literal": "Where at eat (question).",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "どこ|where",
+    "で|at, in",
+    "たべます|eat",
+    "か|question marker"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.verb-final",
+    "ja.g.a1.masu-form",
+    "ja.g.a1.ka-question"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "どこ"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0099",
+   "native": "えきはどこですか",
+   "roman": "eki wa doko desu ka",
+   "tokens": [
+    "えき",
+    "は",
+    "どこ",
+    "です",
+    "か"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Where is the station?",
+   "literal": "Station as-for where is (question).",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "えき|station",
+    "は|topic marker",
+    "どこ|where",
+    "です|is, am, are",
+    "か|question marker"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.wa-topic",
+    "ja.g.a1.ka-question"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "どこ"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0100",
+   "native": "すみません、えきはどこですか",
+   "roman": "sumimasen, eki wa doko desu ka",
+   "tokens": [
+    "すみません、",
+    "えき",
+    "は",
+    "どこ",
+    "です",
+    "か"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Excuse me, where is the station?",
+   "literal": "Excuse-me, station as-for where is (question).",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "すみません|excuse me",
+    "えき|station",
+    "は|topic marker",
+    "どこ|where",
+    "です|is, am, are",
+    "か|question marker"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.wa-topic",
+    "ja.g.a1.ka-question"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "えき"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0101",
+   "native": "みせはどこですか",
+   "roman": "mise wa doko desu ka",
+   "tokens": [
+    "みせ",
+    "は",
+    "どこ",
+    "です",
+    "か"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Where is the shop?",
+   "literal": "Shop as-for where is (question).",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "みせ|shop",
+    "は|topic marker",
+    "どこ|where",
+    "です|is, am, are",
+    "か|question marker"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.wa-topic",
+    "ja.g.a1.ka-question"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "みせ"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0102",
+   "native": "これはいくらですか",
+   "roman": "kore wa ikura desu ka",
+   "tokens": [
+    "これ",
+    "は",
+    "いくら",
+    "です",
+    "か"
+   ],
+   "tokensAreRomanised": false,
+   "english": "How much is this?",
+   "literal": "This as-for how-much is (question).",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "これ|this",
+    "は|topic marker",
+    "いくら|how much",
+    "です|is, am, are",
+    "か|question marker"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.wa-topic",
+    "ja.g.a1.ka-question",
+    "ja.g.a1.kosoado-demonstratives"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "いくら"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0103",
+   "native": "それはいくらですか",
+   "roman": "sore wa ikura desu ka",
+   "tokens": [
+    "それ",
+    "は",
+    "いくら",
+    "です",
+    "か"
+   ],
+   "tokensAreRomanised": false,
+   "english": "How much is that?",
+   "literal": "That as-for how-much is (question).",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "それ|that",
+    "は|topic marker",
+    "いくら|how much",
+    "です|is, am, are",
+    "か|question marker"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.wa-topic",
+    "ja.g.a1.ka-question",
+    "ja.g.a1.kosoado-demonstratives"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "それ"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0104",
+   "native": "じゅうえんです",
+   "roman": "jū en desu",
+   "tokens": [
+    "じゅう",
+    "えん",
+    "です"
+   ],
+   "tokensAreRomanised": false,
+   "english": "It is ten yen.",
+   "literal": "Ten yen is.",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "じゅう|ten",
+    "えん|yen",
+    "です|is, am, are"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "えん"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0105",
+   "native": "ほんをよみます",
+   "roman": "hon o yomimasu",
+   "tokens": [
+    "ほん",
+    "を",
+    "よみます"
+   ],
+   "tokensAreRomanised": false,
+   "english": "I am going to read a book.",
+   "literal": "Book (object) read.",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "ほん|book",
+    "を|object marker",
+    "よみます|read"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.verb-final",
+    "ja.g.a1.masu-form",
+    "ja.g.a1.wo-object"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "よみます"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0106",
+   "native": "にほんごをよみますか",
+   "roman": "Nihongo o yomimasu ka",
+   "tokens": [
+    "にほんご",
+    "を",
+    "よみます",
+    "か"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Do you read Japanese?",
+   "literal": "Japanese-language (object) read (question).",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "にほんご|Japanese language",
+    "を|object marker",
+    "よみます|read",
+    "か|question marker"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.verb-final",
+    "ja.g.a1.masu-form",
+    "ja.g.a1.wo-object",
+    "ja.g.a1.ka-question"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "を"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0107",
+   "native": "えいごのほんをかいます",
+   "roman": "Eigo no hon o kaimasu",
+   "tokens": [
+    "えいご",
+    "の",
+    "ほん",
+    "を",
+    "かいます"
+   ],
+   "tokensAreRomanised": false,
+   "english": "I am going to buy an English book.",
+   "literal": "English-language of book (object) buy.",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "えいご|English language",
+    "の|of, 's",
+    "ほん|book",
+    "を|object marker",
+    "かいます|buy"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.verb-final",
+    "ja.g.a1.masu-form",
+    "ja.g.a1.wo-object",
+    "ja.g.a1.no-linking"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "かいます"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0108",
+   "native": "かさをかいます",
+   "roman": "kasa o kaimasu",
+   "tokens": [
+    "かさ",
+    "を",
+    "かいます"
+   ],
+   "tokensAreRomanised": false,
+   "english": "I am going to buy an umbrella.",
+   "literal": "Umbrella (object) buy.",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "かさ|umbrella",
+    "を|object marker",
+    "かいます|buy"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.verb-final",
+    "ja.g.a1.masu-form",
+    "ja.g.a1.wo-object"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "を"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0109",
+   "native": "かばんをかいますか",
+   "roman": "kaban o kaimasu ka",
+   "tokens": [
+    "かばん",
+    "を",
+    "かいます",
+    "か"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Are you going to buy a bag?",
+   "literal": "Bag (object) buy (question).",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "かばん|bag",
+    "を|object marker",
+    "かいます|buy",
+    "か|question marker"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.verb-final",
+    "ja.g.a1.masu-form",
+    "ja.g.a1.wo-object",
+    "ja.g.a1.ka-question"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "かいます"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0110",
+   "native": "みせでかさをかいます",
+   "roman": "mise de kasa o kaimasu",
+   "tokens": [
+    "みせ",
+    "で",
+    "かさ",
+    "を",
+    "かいます"
+   ],
+   "tokensAreRomanised": false,
+   "english": "I will buy an umbrella at the shop.",
+   "literal": "Shop at umbrella (object) buy.",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "みせ|shop",
+    "で|at, in",
+    "かさ|umbrella",
+    "を|object marker",
+    "かいます|buy"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.verb-final",
+    "ja.g.a1.masu-form",
+    "ja.g.a1.wo-object"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "で"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0111",
+   "native": "うちでみます",
+   "roman": "uchi de mimasu",
+   "tokens": [
+    "うち",
+    "で",
+    "みます"
+   ],
+   "tokensAreRomanised": false,
+   "english": "I will watch it at home.",
+   "literal": "Home at watch.",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "うち|home",
+    "で|at, in",
+    "みます|see, watch"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.verb-final",
+    "ja.g.a1.masu-form"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "みます"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0112",
+   "native": "あしたみます",
+   "roman": "ashita mimasu",
+   "tokens": [
+    "あした",
+    "みます"
+   ],
+   "tokensAreRomanised": false,
+   "english": "I will look at it tomorrow.",
+   "literal": "Tomorrow look.",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "あした|tomorrow",
+    "みます|see, watch"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.verb-final",
+    "ja.g.a1.masu-form"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "みます"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0113",
+   "native": "あしたします",
+   "roman": "ashita shimasu",
+   "tokens": [
+    "あした",
+    "します"
+   ],
+   "tokensAreRomanised": false,
+   "english": "I will do it tomorrow.",
+   "literal": "Tomorrow do.",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "あした|tomorrow",
+    "します|do"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.verb-final",
+    "ja.g.a1.masu-form"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "します"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0114",
+   "native": "きょうはしません",
+   "roman": "kyō wa shimasen",
+   "tokens": [
+    "きょう",
+    "は",
+    "しません"
+   ],
+   "tokensAreRomanised": false,
+   "english": "I am not doing it today.",
+   "literal": "Today as-for do-not.",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "きょう|today",
+    "は|topic marker",
+    "します|do"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.verb-final",
+    "ja.g.a1.masu-form",
+    "ja.g.a1.wa-topic"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "しません"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0115",
+   "native": "うちでします",
+   "roman": "uchi de shimasu",
+   "tokens": [
+    "うち",
+    "で",
+    "します"
+   ],
+   "tokensAreRomanised": false,
+   "english": "I will do it at home.",
+   "literal": "Home at do.",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "うち|home",
+    "で|at, in",
+    "します|do"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.verb-final",
+    "ja.g.a1.masu-form"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "で"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0116",
+   "native": "きょうはいきません",
+   "roman": "kyō wa ikimasen",
+   "tokens": [
+    "きょう",
+    "は",
+    "いきません"
+   ],
+   "tokensAreRomanised": false,
+   "english": "I am not going today.",
+   "literal": "Today as-for do-not-go.",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "きょう|today",
+    "は|topic marker",
+    "いきます|go"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.verb-final",
+    "ja.g.a1.masu-form",
+    "ja.g.a1.wa-topic"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "いきません"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0117",
+   "native": "わかりません",
+   "roman": "wakarimasen",
+   "tokens": [
+    "わかりません"
+   ],
+   "tokensAreRomanised": false,
+   "english": "I do not understand.",
+   "literal": null,
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "わかります|understand"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.verb-final",
+    "ja.g.a1.masu-form"
+   ],
+   "register": "polite",
+   "clozeTargets": [],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0118",
+   "native": "すみません、わかりません",
+   "roman": "sumimasen, wakarimasen",
+   "tokens": [
+    "すみません、",
+    "わかりません"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Sorry, I do not understand.",
+   "literal": null,
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "すみません|excuse me",
+    "わかります|understand"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.verb-final",
+    "ja.g.a1.masu-form"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "わかりません"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0119",
+   "native": "はい、わかります",
+   "roman": "hai, wakarimasu",
+   "tokens": [
+    "はい、",
+    "わかります"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Yes, I understand.",
+   "literal": null,
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "はい|yes",
+    "わかります|understand"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.verb-final",
+    "ja.g.a1.masu-form"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "わかります"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0120",
+   "native": "おちゃをのみますか",
+   "roman": "ocha o nomimasu ka",
+   "tokens": [
+    "おちゃ",
+    "を",
+    "のみます",
+    "か"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Would you like some tea?",
+   "literal": "Tea (object) drink (question).",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "おちゃ|tea",
+    "を|object marker",
+    "のみます|drink",
+    "か|question marker"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.verb-final",
+    "ja.g.a1.masu-form",
+    "ja.g.a1.wo-object",
+    "ja.g.a1.ka-question"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "おちゃ"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  },
+  {
+   "id": "ja.s.a1.0121",
+   "native": "どこですか",
+   "roman": "doko desu ka",
+   "tokens": [
+    "どこ",
+    "です",
+    "か"
+   ],
+   "tokensAreRomanised": false,
+   "english": "Where is it?",
+   "literal": "Where is (question).",
+   "cefr": "A1",
+   "unit": "u03",
+   "usesVocab": [
+    "どこ|where",
+    "です|is, am, are",
+    "か|question marker"
+   ],
+   "usesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.ka-question"
+   ],
+   "register": "polite",
+   "clozeTargets": [
+    "どこ"
+   ],
+   "source": "Authored for this course. Patterns cross-checked against Minna no Nihongo I and Genki I chapters 1 to 3.",
+   "verifiedBy": "single-pass authoring agent, 3 August 2026. Not native-reviewed."
+  }
+ ],
+ "units": [
+  {
+   "id": "u01",
+   "title": "First words",
+   "cefr": "A1",
+   "goal": "Greet someone, thank them, apologise, and say who you are.",
+   "topic": "greetings",
+   "teachesVocab": [
+    "こんにちは|hello",
+    "おはようございます|good morning",
+    "こんばんは|good evening",
+    "おやすみなさい|good night",
+    "さようなら|goodbye",
+    "ありがとうございます|thank you",
+    "すみません|excuse me",
+    "おねがいします|please",
+    "はじめまして|nice to meet you",
+    "はい|yes",
+    "いいえ|no",
+    "わたし|I",
+    "あなた|you",
+    "なまえ|name",
+    "です|is, am, are",
+    "は|topic marker",
+    "か|question marker",
+    "さん|Mr, Ms",
+    "にほん|Japan",
+    "にほんご|Japanese language",
+    "えいご|English language",
+    "ひと|person",
+    "せんせい|teacher",
+    "がくせい|student"
+   ],
+   "teachesGrammar": [
+    "ja.g.a1.desu-copula",
+    "ja.g.a1.wa-topic",
+    "ja.g.a1.ka-question"
+   ],
+   "sentences": [
+    "ja.s.a1.0001",
+    "ja.s.a1.0002",
+    "ja.s.a1.0003",
+    "ja.s.a1.0004",
+    "ja.s.a1.0005",
+    "ja.s.a1.0006",
+    "ja.s.a1.0007",
+    "ja.s.a1.0008",
+    "ja.s.a1.0009",
+    "ja.s.a1.0010",
+    "ja.s.a1.0011",
+    "ja.s.a1.0012",
+    "ja.s.a1.0013",
+    "ja.s.a1.0014",
+    "ja.s.a1.0015",
+    "ja.s.a1.0016",
+    "ja.s.a1.0017",
+    "ja.s.a1.0018",
+    "ja.s.a1.0019",
+    "ja.s.a1.0020",
+    "ja.s.a1.0021",
+    "ja.s.a1.0022",
+    "ja.s.a1.0023",
+    "ja.s.a1.0024",
+    "ja.s.a1.0025",
+    "ja.s.a1.0026",
+    "ja.s.a1.0027",
+    "ja.s.a1.0028",
+    "ja.s.a1.0029",
+    "ja.s.a1.0030",
+    "ja.s.a1.0031",
+    "ja.s.a1.0032"
+   ],
+   "teachesScriptRows": []
+  },
+  {
+   "id": "u02",
+   "title": "This, that, and how many",
+   "cefr": "A1",
+   "goal": "Name the things around you, say what something is not, and count to ten.",
+   "topic": "survival",
+   "teachesVocab": [
+    "これ|this",
+    "それ|that",
+    "あれ|that over there",
+    "の|of, 's",
+    "じゃありません|is not, am not, are not",
+    "なん|what",
+    "だれ|who",
+    "ほん|book",
+    "みず|water",
+    "おちゃ|tea",
+    "コーヒー|coffee",
+    "パン|bread",
+    "かばん|bag",
+    "かさ|umbrella",
+    "スマホ|smartphone",
+    "くるま|car",
+    "ともだち|friend",
+    "かぞく|family",
+    "いち|one",
+    "に|two",
+    "さん|three",
+    "よん|four",
+    "ご|five",
+    "ろく|six",
+    "なな|seven",
+    "はち|eight",
+    "きゅう|nine",
+    "じゅう|ten"
+   ],
+   "teachesGrammar": [
+    "ja.g.a1.no-linking",
+    "ja.g.a1.kosoado-demonstratives",
+    "ja.g.a1.ja-arimasen"
+   ],
+   "sentences": [
+    "ja.s.a1.0033",
+    "ja.s.a1.0034",
+    "ja.s.a1.0035",
+    "ja.s.a1.0036",
+    "ja.s.a1.0037",
+    "ja.s.a1.0038",
+    "ja.s.a1.0039",
+    "ja.s.a1.0040",
+    "ja.s.a1.0041",
+    "ja.s.a1.0042",
+    "ja.s.a1.0043",
+    "ja.s.a1.0044",
+    "ja.s.a1.0045",
+    "ja.s.a1.0046",
+    "ja.s.a1.0047",
+    "ja.s.a1.0048",
+    "ja.s.a1.0049",
+    "ja.s.a1.0050",
+    "ja.s.a1.0051",
+    "ja.s.a1.0052",
+    "ja.s.a1.0053",
+    "ja.s.a1.0054",
+    "ja.s.a1.0055",
+    "ja.s.a1.0056",
+    "ja.s.a1.0057",
+    "ja.s.a1.0058",
+    "ja.s.a1.0059",
+    "ja.s.a1.0060",
+    "ja.s.a1.0061",
+    "ja.s.a1.0062",
+    "ja.s.a1.0063",
+    "ja.s.a1.0064",
+    "ja.s.a1.0065",
+    "ja.s.a1.0066",
+    "ja.s.a1.0067",
+    "ja.s.a1.0068",
+    "ja.s.a1.0069",
+    "ja.s.a1.0070",
+    "ja.s.a1.0071",
+    "ja.s.a1.0072",
+    "ja.s.a1.0073",
+    "ja.s.a1.0074"
+   ],
+   "teachesScriptRows": [
+    "hiragana.yoon",
+    "hiragana.yoon-voiced",
+    "katakana.k",
+    "katakana.s",
+    "katakana.h",
+    "katakana.m",
+    "katakana.w-n",
+    "katakana.handakuten",
+    "katakana.long-vowel"
+   ]
+  },
+  {
+   "id": "u03",
+   "title": "Doing things, politely",
+   "cefr": "A1",
+   "goal": "Say where you are going, what you eat and drink, and ask for something in a shop.",
+   "topic": "verbs",
+   "teachesVocab": [
+    "を|object marker",
+    "に|to, at",
+    "で|at, in",
+    "ください|please give me",
+    "いきます|go",
+    "きます|come",
+    "たべます|eat",
+    "のみます|drink",
+    "します|do",
+    "みます|see, watch",
+    "よみます|read",
+    "かいます|buy",
+    "わかります|understand",
+    "えき|station",
+    "みせ|shop",
+    "うち|home",
+    "どこ|where",
+    "きょう|today",
+    "あした|tomorrow",
+    "えん|yen",
+    "いくら|how much"
+   ],
+   "teachesGrammar": [
+    "ja.g.a1.verb-final",
+    "ja.g.a1.masu-form",
+    "ja.g.a1.wo-object"
+   ],
+   "sentences": [
+    "ja.s.a1.0075",
+    "ja.s.a1.0076",
+    "ja.s.a1.0077",
+    "ja.s.a1.0078",
+    "ja.s.a1.0079",
+    "ja.s.a1.0080",
+    "ja.s.a1.0081",
+    "ja.s.a1.0082",
+    "ja.s.a1.0083",
+    "ja.s.a1.0084",
+    "ja.s.a1.0085",
+    "ja.s.a1.0086",
+    "ja.s.a1.0087",
+    "ja.s.a1.0088",
+    "ja.s.a1.0089",
+    "ja.s.a1.0090",
+    "ja.s.a1.0091",
+    "ja.s.a1.0092",
+    "ja.s.a1.0093",
+    "ja.s.a1.0094",
+    "ja.s.a1.0095",
+    "ja.s.a1.0096",
+    "ja.s.a1.0097",
+    "ja.s.a1.0098",
+    "ja.s.a1.0099",
+    "ja.s.a1.0100",
+    "ja.s.a1.0101",
+    "ja.s.a1.0102",
+    "ja.s.a1.0103",
+    "ja.s.a1.0104",
+    "ja.s.a1.0105",
+    "ja.s.a1.0106",
+    "ja.s.a1.0107",
+    "ja.s.a1.0108",
+    "ja.s.a1.0109",
+    "ja.s.a1.0110",
+    "ja.s.a1.0111",
+    "ja.s.a1.0112",
+    "ja.s.a1.0113",
+    "ja.s.a1.0114",
+    "ja.s.a1.0115",
+    "ja.s.a1.0116",
+    "ja.s.a1.0117",
+    "ja.s.a1.0118",
+    "ja.s.a1.0119",
+    "ja.s.a1.0120",
+    "ja.s.a1.0121"
+   ],
+   "teachesScriptRows": []
+  }
+ ],
+ "prologueScriptRows": [
+  "hiragana.vowels",
+  "hiragana.k",
+  "hiragana.s",
+  "hiragana.t",
+  "hiragana.n",
+  "hiragana.h",
+  "hiragana.m",
+  "hiragana.y",
+  "hiragana.r",
+  "hiragana.w-n",
+  "hiragana.dakuten"
+ ]
+}

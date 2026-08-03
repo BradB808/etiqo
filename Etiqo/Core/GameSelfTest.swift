@@ -668,8 +668,14 @@ enum GameSelfTest {
                     if !gate.teaches(phrase: key) {
                         out.append("\(where_) grades untaught phrase \(key)")
                     }
-                case .tip, .unknown:
+                case .tip:
                     break
+                case .unknown:
+                    // Silence here would be the worst possible failure: an unrecognised prefix
+                    // means this audit cannot vouch for the key, and passing it reads as proof the
+                    // gate holds. Anything added to `ItemKey.Kind` has to be given a rule above
+                    // before it can be graded.
+                    out.append("\(where_) grades a key this audit does not understand: \(key)")
                 }
             }
 
