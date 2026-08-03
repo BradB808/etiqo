@@ -28,16 +28,51 @@ enum CourseBuilder {
 
     /// Words per teaching stop. Chunking is by count, not by hard-coded stops, so a bigger
     /// lexicon in a later phase absorbs into the same structure with no redesign.
+    ///
+    /// Four on the phrasebook route and frozen there. A stop id carries its ordinal, so changing
+    /// this renumbers `l1.s1…` for all 119 courses and voids the ticks of every learner mid-route.
+    /// The authored route sizes itself with `authoredWordsPerStop` instead.
     static let wordsPerStop = 4
     /// Characters per script stop. A row of six or fewer is never split: the Japanese gojuon is
     /// learned in rows of five and the existing character grid already makes that point.
     static let charsPerStop = 6
 
-    /// Grammar points per stop on an authored leg. Two keeps the stop under three minutes, which
-    /// is the same judgement `grammarPlan` makes for the phrasebook path.
-    static let pointsPerStop = 2
-    /// Sentences per stop on an authored leg, matching `sentencePlan`'s three.
-    static let sentencesPerStop = 3
+    // MARK: How big an authored stop is
+    //
+    // These three used to borrow the phrasebook's arithmetic, which was written for a course of
+    // fifty words and about a dozen strings. An authored A1 unit is roughly 25 words, 2 grammar
+    // points and 50 sentences, and at four, two and three that unit came out as 27 stops: seven
+    // word stops, two grammar stops and seventeen sentence stops. Twenty seven stops is not a
+    // unit, it is a course, and each of them was under the length its own template could fill.
+    //
+    // The sizes below are read off `teachingSlots` and the slot formulas rather than picked, so
+    // each one is the largest chunk that still fits in one stop.
+
+    /// Words per teaching stop on an authored leg.
+    ///
+    /// `teachingSlots` caps a stop at 14, and a chunk of six is twelve touches plus the two extras
+    /// the learner has earned, which is exactly that ceiling. Seven fills the same fourteen slots
+    /// with new words alone and evicts the review; four left 25 words as 4,4,4,4,3,3,3 and seven
+    /// stops of 12, 12, 12, 12, 10, 10, 10 slots. Six splits the same 25 as 5,5,5,5,5, five stops
+    /// of a full fourteen, and no word loses either of its two touches.
+    static let authoredWordsPerStop = 6
+
+    /// Grammar points per stop on an authored leg.
+    ///
+    /// A unit teaches one to three points, so three is "the unit's grammar is one lesson". At two
+    /// a three point unit split into a stop of two and a stop of one, and the stop of one
+    /// advertised six slots for a single point: the thinnest stop on the route. Three points is
+    /// twelve slots, which sits beside the fourteen of a teaching stop.
+    static let pointsPerStop = 3
+
+    /// Sentences per stop on an authored leg.
+    ///
+    /// A sentence is worth two slots, a build and a fill-in, and the stop's `count * 2 + 3` is
+    /// sized so the body is exactly the bill. Three of them was a nine slot stop next to fourteen
+    /// slot neighbours, and it turned a unit's fifty sentences into seventeen stops. Six is a
+    /// fifteen slot stop and nine per unit, which is the same lesson length the rest of the route
+    /// runs at. Nothing is dropped: every sentence the pool accepted is still taught.
+    static let sentencesPerStop = 6
 
     // MARK: Stop ids
     //
@@ -444,7 +479,7 @@ enum CourseBuilder {
             // twice would mean two stops both claiming to introduce it.
             let words = unit.teachesVocab.compactMap { wordById[$0] }
                 .filter { seenWords.insert($0.id).inserted }
-            let sizes = chunkSizes(total: words.count, maxPer: wordsPerStop)
+            let sizes = chunkSizes(total: words.count, maxPer: authoredWordsPerStop)
             var cursor = 0
             // How much the learner has behind them, counted stop by stop. It decides how long this
             // stop can honestly be.
@@ -879,12 +914,11 @@ enum CourseBuilder {
         // script does not split into syllables loses the budget rather than the stop.
         if caps.tileableWords.count >= 4 { kinds.insert(.tileWord) }
         if caps.typeableWords.count >= 6 { kinds.insert(.typedRecall) }
-        if let v = latinVariant, v.chars.count >= 4 {
-            kinds.insert(.letterSound)
-            if !wordsContainingVariantChars(lexicon: lexicon, variant: v).isEmpty {
-                kinds.insert(.spellingChoice)
-            }
-        }
+
+        // No `letterSound` and no `spellingChoice`. Both are built only by the sounds stop, and
+        // `prologueLeg` no longer gives an authored course one: the letters cannot fill it and the
+        // authored lexicon carries no pronunciation tips to top it up. Claiming a kind whose only
+        // stop does not exist is exactly the drift this function is written to avoid.
 
         // No phrase-shaped kinds, and no borders. Every one of them is built from a phrase the
         // curriculum gate has seen taught, and the authored route has no Read the room stop and no
@@ -952,13 +986,27 @@ enum CourseBuilder {
                                   taught: taught)
         }
 
-        // No new writing system. Forty odd courses land here, and they do not get an empty
-        // alphabet track: they get the sounds their spelling actually hides.
+        // No new writing system, so what is left is the sounds the spelling hides. Both remaining
+        // branches are built from the pronunciation tips as well as from the letters, and neither
+        // can stand without them, which is why the guard covers both rather than only the last.
         //
-        // All of them, not the first two stops' worth. An a to z drill for an English speaker is
-        // an insult, but ñ, ä, ł and Vietnamese's tone marks are exactly what an English speaker
-        // cannot read, and stopping after eight of Latvian's eleven left three letters the course
-        // then used in words without ever having named them.
+        // The letters alone do not fill a stop, and that is a property of the question rather than
+        // of any one language: `letterSound` only asks a letter whose siblings reduce to three
+        // *different* sounds, and Spanish's Á É Í Ó Ú are one fact five times over, so seven extra
+        // letters yield two honest questions between them. `spellingChoice` cannot cover the rest
+        // here either, because the sounds leg runs before a single word is taught and the
+        // curriculum gate refuses a word nobody has met. The phrasebook route never felt any of
+        // this: all 119 lexicons carry four pronunciation tips and the stop topped itself up from
+        // those. An authored course states its rules as real grammar points and ships none by
+        // design (see `authoredLexicon`), so its sounds stops opened advertising six slots and
+        // asked one question. A stop with nothing to ask is worse than no stop, so an authored
+        // Latin script course now opens on its first word.
+        guard !lexicon.pronunciationTips.isEmpty else { return nil }
+
+        // All of the letters, not the first two stops' worth. An a to z drill for an English
+        // speaker is an insult, but ñ, ä, ł and Vietnamese's tone marks are exactly what an
+        // English speaker cannot read, and stopping after eight of Latvian's eleven left three
+        // letters the course then used in words without ever having named them.
         if let variant = latinVariant, !variant.chars.isEmpty {
             let sizes = chunkSizes(total: variant.chars.count, maxPer: 4)
             var cursor = 0
@@ -992,11 +1040,6 @@ enum CourseBuilder {
         // the letters answer for the other 75: what does this language do that English does not.
         // Zulu's c, q and x are clicks, Irish's bh is a v, English's own spelling is a poor guide
         // to its sound. Real, written, and about this language.
-        //
-        // If a lexicon ever ships without tips there is nothing here worth a stop, and the course
-        // goes straight to its first word rather than opening on a stop that fills a slot and
-        // teaches nothing. That branch is the reason for the guard.
-        guard !lexicon.pronunciationTips.isEmpty else { return nil }
         stops.append(Stop(id: stopId(leg: legId, .sounds, 1),
                           legId: legId,
                           kind: .sounds,
@@ -1430,7 +1473,25 @@ enum CourseBuilder {
     /// Both layouts are pure functions of `scriptRuns`, so the run's index in that array is the
     /// identity that survives the move, and the map is exact rather than a guess at what looks
     /// similar. Empty for the 85 courses with no script, which is most of them.
-    static func legacyScriptStopIds(code: String, scripts: [WritingScript]) -> [String: String] {
+    ///
+    /// `route` is where the run now lives, read off the built legs rather than reconstructed. It
+    /// is the difference between the two routes and the reason this needs to be told rather than
+    /// to work it out: the phrasebook route deals a trailing run onto the eight category spine and
+    /// calls it `japanese.l3.c2`, and the authored route deals it onto a unit leg and calls it
+    /// `japanese.u02.script.2`. Rebuilding the spine layout from `scripts` alone assumed the first
+    /// of those, which on an authored course produced two dozen addresses that are not stops on it
+    /// at all, so a learner carried across the change had those ticks filed under an id nothing
+    /// would ever read again.
+    ///
+    /// Without a route only the prologue half is claimed, and that half is safe on both routes for
+    /// a reason rather than by luck: `buildAuthored` runs the phrasebook's own `prologueLeg`, so
+    /// `<code>.l0.c<n>` means the same run whichever route the learner is on. The runs that landed
+    /// on a word leg are left unmapped instead of guessed, because a missing entry costs a tick and
+    /// a wrong one costs the tick *and* lies about where it went. Hand this the legs and every run
+    /// is mapped exactly.
+    static func legacyScriptStopIds(code: String,
+                                    scripts: [WritingScript],
+                                    route: [Leg] = []) -> [String: String] {
         let runs = scriptRuns(scripts)
         guard !runs.isEmpty else { return [:] }
 
@@ -1449,15 +1510,17 @@ enum CourseBuilder {
         }
 
         var new = [String](repeating: "", count: runs.count)
-        let primary = runs.filter { $0.script.id == scripts.first?.id }.count
-        for i in 0..<primary { new[i] = stopId(leg: prologueId, .script, i + 1) }
-        var cursor = primary
-        let blocks = [0] + blockSizes(total: runs.count - primary, parts: spine.count - 1)
-        for (legIndex, size) in blocks.enumerated() {
-            for i in 0..<size {
-                new[cursor] = stopId(leg: legId(code: code, slug: spine[legIndex].slug),
-                                     .script, i + 1)
-                cursor += 1
+        if route.isEmpty {
+            // The prologue only. Every course puts the whole of its first script there, in run
+            // order, under the ids `prologueLeg` mints, so these resolve whichever route was built.
+            let primary = min(runs.filter { $0.script.id == scripts.first?.id }.count, runs.count)
+            for i in 0..<primary { new[i] = stopId(leg: prologueId, .script, i + 1) }
+        } else {
+            // Both builders emit their script stops in run order, prologue first and then leg by
+            // leg, so walking the route is the same identity the array index already carries.
+            for (i, id) in route.flatMap(\.stops).filter({ $0.kind == .script }).map(\.id).enumerated()
+            where i < new.count {
+                new[i] = id
             }
         }
 

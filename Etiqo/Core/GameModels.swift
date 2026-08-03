@@ -604,6 +604,469 @@ enum AnswerChecker {
     }
 }
 
+// MARK: - Sentence answers
+//
+// A word and a sentence are not the same kind of answer, and one rule cannot grade both.
+//
+// `normalise` above throws every space away, which is right for a word: "por favor" and
+// "porfavor" are the same two-word answer to "how do you say please", and nobody typing on a
+// phone should lose a word to a missing space. Applied to a sentence the same rule accepts
+// "dondeestaelbano" for "Donde esta el bano", and it accepts any run-together mash of the right
+// letters, which is the opposite of what a sentence exercise is for. Word order and word
+// boundaries ARE the lesson here.
+//
+// So sentences get their own policy, and the word policy is untouched: `check(typed:against:)`
+// and `tilesMatch` still behave exactly as they did, because 110 courses grade words through
+// them and they are correct for what they do.
+//
+// The rule, stated once:
+//
+//   A sentence is graded on its words, in order. Each word is compared after its own
+//   normalisation, so how the learner typed a word is forgiving; whether they wrote it, and
+//   where, is not.
+//
+// What is forgiven, and why:
+//
+//   Case and width.        Never carried meaning in any of these courses, and the phone keyboard
+//                          capitalises the first word on its own.
+//   Punctuation.           Dropped from both sides, and a token that is nothing but punctuation
+//                          (the slash in "alstublieft / alsjeblieft") is neither required nor
+//                          penalised. Spanish opens a question with an inverted mark that lives
+//                          behind three taps on an English keyboard, Japanese ends one with 。,
+//                          and no exercise in this app teaches punctuation. Grading it would
+//                          test the keyboard.
+//   Accents.               Folded, so "esta" passes for "está". This is the one that is genuinely
+//                          arguable: the accent is what separates "esta" (this) from "está" (is),
+//                          so the two are different Spanish words. It is forgiven anyway, for
+//                          three reasons. The word checker has folded diacritics since the first
+//                          course and a sentence marked harder than its own words would be
+//                          incoherent. Nothing in the app ever teaches where the accent goes, so
+//                          failing it tests something we never taught. And typing á needs a long
+//                          press, which measures patience rather than Spanish. It is not silently
+//                          forgiven, though: the word is marked `.accentSlip` and `note` carries
+//                          the written form, so the learner is told how it is spelled while still
+//                          being told they were right.
+//   One typo, once.        A single character out on a word of four or more, on at most one word
+//                          of the sentence, is a slip and is credited as `.close`, the same shape
+//                          the word checker already uses. Two of them is a guess, not a slip.
+//                          A word that is itself a word this course teaches is never a typo, the
+//                          same guard `confusables` gives the word checker.
+//
+// What is not forgiven, and why:
+//
+//   A missing word.        Reported at the position it should have been. Leaving out the particle
+//                          is exactly the mistake the sentence track exists to catch.
+//   An extra word.         Reported with the position it was inserted at.
+//   Wrong order.           Falls out of comparing in order: a swapped pair reads as two wrong
+//                          words, which is what the learner needs pointed at.
+//   A missing space.       In a language that writes spaces. This is the whole bug.
+//
+// And the seven languages that write no spaces at all:
+//
+//   Japanese, Thai, Chinese, Khmer, Lao, Burmese and Dzongkha cannot be split on whitespace, which
+//   is why the authored sentence ships its own `tokens` array. Grading happens against those
+//   tokens either way. Where a spaced language requires the learner's spaces to fall on the token
+//   boundaries, an unspaced one cannot: writing 私はパンを食べます with no spaces is not a slip,
+//   it is how Japanese is written, and demanding spaces would teach a falsehood. So for those
+//   sentences a fully run-together answer is read back by consuming the authored tokens off the
+//   front of it in order, and it passes. The same allowance covers a romanised sentence, whose
+//   spaces we invented for the tiles: "korewapandesu" and "kore wa pan desu" are both accepted.
+//   What is still refused there is a wrong or missing token, because consumption stops dead when
+//   the next authored token is not what comes next. The cost of the allowance is stated honestly
+//   in `spacing`: a run-together answer gets no typo credit and no accent note, because with no
+//   boundaries to hold on to there is no way to tell a slipped character from a different word.
+
+extension AnswerChecker {
+
+    /// Whether the learner's spaces have to land on the word boundaries. Derived from the shipped
+    /// string rather than from a list of language codes, because the data already knows: a display
+    /// with no whitespace in it is a language that writes none, and a romanised display's spaces
+    /// are ours rather than the language's.
+    enum SentenceSpacing: Hashable {
+        /// Whitespace marks the word boundaries, so it is part of the answer.
+        case wordsAreSpaced
+        /// The language writes no spaces, or the spaces on screen are a romanisation's. Both a
+        /// spaced and a run-together answer are accepted.
+        case wordsRunTogether
+    }
+
+    /// What the sentence check is graded against. Everything it needs, and nothing that ties it
+    /// to one payload, so a typed sentence and an assembled one go through the same rule.
+    struct SentenceAnswer: Hashable {
+        /// The authored tokens, in the shipped order, verbatim.
+        var tokens: [String]
+        /// The shipped string, for the reveal and for the accent note.
+        var display: String
+        var spacing: SentenceSpacing
+        /// Other words this course teaches. A near miss that is one of them is a different word,
+        /// not a typo, exactly as `confusables` does for a single word.
+        var knownTokens: Set<String>
+
+        init(tokens: [String],
+             display: String,
+             spacing: SentenceSpacing,
+             knownTokens: Set<String> = []) {
+            self.tokens = tokens
+            self.display = display
+            self.spacing = spacing
+            self.knownTokens = knownTokens
+        }
+
+        init(_ detail: SentenceDetail, knownTokens: Set<String> = []) {
+            self.init(tokens: detail.tokens,
+                      display: detail.display,
+                      spacing: SentenceSpacing.of(display: detail.display,
+                                                  isRomanised: detail.isRomanised),
+                      knownTokens: knownTokens)
+        }
+
+        init(_ string: UsableString, knownTokens: Set<String> = []) {
+            self.init(tokens: string.tokens,
+                      display: string.display,
+                      spacing: SentenceSpacing.of(display: string.display,
+                                                  isRomanised: string.isRomanised),
+                      knownTokens: knownTokens)
+        }
+    }
+
+    /// One word of the answer, judged.
+    enum TokenVerdict: Hashable {
+        case correct
+        /// Right word, accents missing or wrong. Credited, and worth saying out loud.
+        case accentSlip
+        /// One character out on a word long enough for that to be a slip.
+        case typo
+        case wrong
+        /// The learner did not write this word at all.
+        case missing
+
+        /// Both of these are passes. The view should not put a mark against them.
+        var isRight: Bool { self == .correct || self == .accentSlip }
+    }
+
+    /// A word of the authored answer with what the learner put in its place. `index` is the
+    /// position in the authored sentence, which is also the slot index in a build exercise.
+    struct TokenMark: Identifiable, Hashable {
+        let index: Int
+        /// The authored token, verbatim, for the reveal.
+        let expected: String
+        /// What the learner wrote there, verbatim. Nil when they wrote nothing.
+        let given: String?
+        let verdict: TokenVerdict
+
+        var id: Int { index }
+        var isRight: Bool { verdict.isRight }
+    }
+
+    /// A word the learner added. `before` is the position in the authored answer it arrived in
+    /// front of, and equals the token count when it was tacked on the end.
+    struct ExtraWord: Identifiable, Hashable {
+        let text: String
+        let before: Int
+
+        var id: String { "\(before):\(text)" }
+    }
+
+    /// The whole judgement. `verdict` is the grade, the rest is what the view needs to point at
+    /// the word that went wrong rather than saying "not quite" about six words at once.
+    struct SentenceMark: Hashable {
+        /// One entry per authored token, in order.
+        var tokens: [TokenMark]
+        var extras: [ExtraWord]
+        /// The same three-way grade the word checker returns, so a caller can switch on one type.
+        var verdict: TypedVerdict
+        /// The shipped string, carried through for the reveal.
+        var display: String
+
+        var isCorrect: Bool { verdict != .wrong }
+
+        /// Where to draw the learner's eye. The first word that is not a pass, or the position of
+        /// the first added word when every authored word was right.
+        var firstProblemIndex: Int? {
+            if let i = tokens.first(where: { !$0.isRight })?.index { return i }
+            return extras.first?.before
+        }
+
+        var hasAccentSlips: Bool { tokens.contains { $0.verdict == .accentSlip } }
+
+        /// One line the player screen can show under a pass. Nil when there is nothing to add,
+        /// because a correct answer with nothing to say should say nothing.
+        var note: String? {
+            guard verdict != .wrong, hasAccentSlips, !display.isEmpty else { return nil }
+            return "Right. It is written \(display)"
+        }
+    }
+
+    // MARK: Token normalisation
+
+    /// A single word, folded for comparison. Case and width go, punctuation and whitespace go,
+    /// accents stay so the caller can tell an accent slip from a match.
+    ///
+    /// Deliberately not `normalise`. That one also strips a leading article, which is right for a
+    /// whole word answer ("the bill" and "bill" are the same knowledge) and wrong inside a
+    /// sentence, where dropping "el" from "el baño" would delete a word the learner has to write.
+    /// The two agree on every token today, because the article list is written with trailing
+    /// spaces and a token has none. This exists so that adding "el" without its space to that list
+    /// cannot quietly change how sentences are graded.
+    static func normaliseToken(_ raw: String) -> String {
+        let folded = raw.folding(options: [.caseInsensitive, .widthInsensitive], locale: nil)
+        var out = String.UnicodeScalarView()
+        for u in folded.unicodeScalars
+        where !CharacterSet.whitespacesAndNewlines.contains(u)
+            && !CharacterSet.punctuationCharacters.contains(u) {
+            out.append(u)
+        }
+        return String(out)
+    }
+
+    /// The accent-blind form of an already normalised token. The comparison that actually decides
+    /// right and wrong; `normaliseToken` on its own only decides whether to mention the accents.
+    static func foldAccents(_ token: String) -> String {
+        token.folding(options: [.diacriticInsensitive], locale: nil)
+    }
+
+    // MARK: The check
+
+    /// Grade a typed sentence.
+    static func check(sentence typed: String, against answer: SentenceAnswer) -> SentenceMark {
+        let expected = pieces(ofAuthored: answer.tokens)
+        // Nothing to grade against means nothing to be wrong about, and refusing the answer would
+        // punish the learner for a content gap. The lint and the self test both catch that upstream.
+        guard !expected.isEmpty else {
+            return SentenceMark(tokens: [], extras: [], verdict: .exact, display: answer.display)
+        }
+        let given = pieces(ofTyped: typed)
+        let known = Set(answer.knownTokens.map { foldAccents(normaliseToken($0)) })
+
+        let spaced = aligned(given: given, expected: expected, known: known, display: answer.display)
+        guard answer.spacing == .wordsRunTogether, spaced.verdict != .exact else { return spaced }
+
+        // Only now, and only for a language whose sentences carry no spaces of their own.
+        let joined = consumed(given: given, expected: expected, display: answer.display)
+        return better(spaced, joined)
+    }
+
+    /// Grade an assembled sentence, for the sake of showing which slot is wrong. `tilesMatch`
+    /// stays the grading rule for a build exercise: two answers to the same question cannot both
+    /// be the truth, and the engine already asks that one.
+    ///
+    /// Always graded as spaced, whatever the language does, because every tile holds a whole
+    /// authored token and the only thing a build can get wrong is which token went where.
+    static func check(placed: [String], tiles: [Tile], against answer: SentenceAnswer) -> SentenceMark {
+        let text = Dictionary(tiles.map { ($0.id, $0.text) }, uniquingKeysWith: { a, _ in a })
+        var spacedAnswer = answer
+        spacedAnswer.spacing = .wordsAreSpaced
+        return check(sentence: placed.map { text[$0] ?? $0 }.joined(separator: " "),
+                     against: spacedAnswer)
+    }
+
+    // MARK: Pieces
+
+    /// A word with both forms kept: the verbatim one to show, the folded one to compare.
+    private struct Piece: Hashable {
+        let raw: String
+        let key: String
+        let bare: String
+    }
+
+    private static func piece(_ raw: String) -> Piece {
+        let key = normaliseToken(raw)
+        return Piece(raw: raw, key: key, bare: foldAccents(key))
+    }
+
+    /// The authored tokens, with pure punctuation dropped and any token that carries its own space
+    /// split at it. An authored "por favor" is two words to anyone typing it, and grading it as
+    /// one would mark a correctly typed answer as a wrong word plus an extra.
+    private static func pieces(ofAuthored tokens: [String]) -> [Piece] {
+        tokens
+            .flatMap { $0.split(whereSeparator: \.isWhitespace).map(String.init) }
+            .map(piece)
+            .filter { !$0.key.isEmpty }
+    }
+
+    private static func pieces(ofTyped raw: String) -> [Piece] {
+        raw.split(whereSeparator: \.isWhitespace)
+            .map { piece(String($0)) }
+            .filter { !$0.key.isEmpty }
+    }
+
+    // MARK: Word by word
+
+    private enum Op {
+        case pair(given: Int, expected: Int)
+        case extra(given: Int)
+        case missing(expected: Int)
+    }
+
+    /// Word by word, in order, with a Levenshtein alignment over the tokens so that one dropped
+    /// word does not report every word after it as wrong.
+    private static func aligned(given: [Piece],
+                                expected: [Piece],
+                                known: Set<String>,
+                                display: String) -> SentenceMark {
+        var marks: [TokenMark] = []
+        var extras: [ExtraWord] = []
+
+        for op in operations(given: given, expected: expected) {
+            switch op {
+            case .pair(let g, let e):
+                marks.append(TokenMark(index: e,
+                                       expected: expected[e].raw,
+                                       given: given[g].raw,
+                                       verdict: judge(given: given[g],
+                                                      expected: expected[e],
+                                                      known: known)))
+            case .missing(let e):
+                marks.append(TokenMark(index: e,
+                                       expected: expected[e].raw,
+                                       given: nil,
+                                       verdict: .missing))
+            case .extra(let g):
+                extras.append(ExtraWord(text: given[g].raw, before: marks.count))
+            }
+        }
+
+        let typos = marks.filter { $0.verdict == .typo }.count
+        let verdict: TypedVerdict
+        if marks.allSatisfy(\.isRight), extras.isEmpty {
+            verdict = .exact
+        } else if typos == 1, extras.isEmpty, marks.allSatisfy({ $0.isRight || $0.verdict == .typo }) {
+            // The same allowance the word checker makes, spent once per sentence. Two slips in one
+            // sentence is a guess wearing a slip's clothes.
+            verdict = .close
+        } else {
+            verdict = .wrong
+        }
+        return SentenceMark(tokens: marks, extras: extras, verdict: verdict, display: display)
+    }
+
+    private static func judge(given: Piece, expected: Piece, known: Set<String>) -> TokenVerdict {
+        if given.key == expected.key { return .correct }
+        if given.bare == expected.bare { return .accentSlip }
+        // Long enough that a single character out is a finger, not a different word, and not
+        // itself something this course teaches.
+        if expected.bare.count >= 4,
+           !known.contains(given.bare),
+           levenshtein(given.bare, expected.bare) <= 1 { return .typo }
+        return .wrong
+    }
+
+    /// Standard edit distance over whole tokens, walked back into a list of operations. Diagonal
+    /// wins a tie so that a mistyped word reads as one wrong word rather than as a missing word
+    /// next to an added one.
+    private static func operations(given: [Piece], expected: [Piece]) -> [Op] {
+        let n = given.count, m = expected.count
+        var cost = Array(repeating: Array(repeating: 0, count: m + 1), count: n + 1)
+        for i in 0...n { cost[i][0] = i }
+        for j in 0...m { cost[0][j] = j }
+        if n > 0 && m > 0 {
+            for i in 1...n {
+                for j in 1...m {
+                    let same = given[i - 1].bare == expected[j - 1].bare ? 0 : 1
+                    cost[i][j] = min(cost[i - 1][j - 1] + same,
+                                     cost[i - 1][j] + 1,
+                                     cost[i][j - 1] + 1)
+                }
+            }
+        }
+
+        var ops: [Op] = []
+        var i = n, j = m
+        while i > 0 || j > 0 {
+            if i > 0, j > 0 {
+                let same = given[i - 1].bare == expected[j - 1].bare ? 0 : 1
+                if cost[i][j] == cost[i - 1][j - 1] + same {
+                    ops.append(.pair(given: i - 1, expected: j - 1))
+                    i -= 1; j -= 1
+                    continue
+                }
+            }
+            if i > 0, cost[i][j] == cost[i - 1][j] + 1 {
+                ops.append(.extra(given: i - 1))
+                i -= 1
+                continue
+            }
+            ops.append(.missing(expected: j - 1))
+            j -= 1
+        }
+        return ops.reversed()
+    }
+
+    // MARK: Written without spaces
+
+    /// Read the authored tokens off the front of a run-together answer, in order.
+    ///
+    /// Every token must be there and be next, so a wrong or dropped word still fails. When a token
+    /// turns up later than expected, whatever sat in front of it is reported as an added word and
+    /// reading carries on, which is the only way to say where the sentence went wrong once the
+    /// boundaries are gone.
+    private static func consumed(given: [Piece], expected: [Piece], display: String) -> SentenceMark {
+        var remainder = given.map(\.bare).joined()[...]
+        var marks: [TokenMark] = []
+        var extras: [ExtraWord] = []
+
+        for (j, want) in expected.enumerated() {
+            if remainder.hasPrefix(want.bare) {
+                remainder = remainder.dropFirst(want.bare.count)
+                marks.append(TokenMark(index: j, expected: want.raw, given: want.raw, verdict: .correct))
+            } else if let found = remainder.range(of: want.bare) {
+                extras.append(ExtraWord(text: String(remainder[remainder.startIndex..<found.lowerBound]),
+                                        before: j))
+                remainder = remainder[found.upperBound...]
+                marks.append(TokenMark(index: j, expected: want.raw, given: want.raw, verdict: .correct))
+            } else {
+                marks.append(TokenMark(index: j, expected: want.raw, given: nil, verdict: .missing))
+            }
+        }
+        if !remainder.isEmpty {
+            extras.append(ExtraWord(text: String(remainder), before: expected.count))
+        }
+
+        // No `.close` here on purpose. Without boundaries a single character out could be a slip or
+        // could be a different word, and there is no honest way to tell which.
+        let verdict: TypedVerdict = marks.allSatisfy(\.isRight) && extras.isEmpty ? .exact : .wrong
+        return SentenceMark(tokens: marks, extras: extras, verdict: verdict, display: display)
+    }
+
+    /// The kinder of two readings of the same answer. A sentence the learner got right should not
+    /// fail because we guessed wrong about how they would space it.
+    private static func better(_ a: SentenceMark, _ b: SentenceMark) -> SentenceMark {
+        func rank(_ v: TypedVerdict) -> Int {
+            switch v {
+            case .exact: return 2
+            case .close: return 1
+            case .wrong: return 0
+            }
+        }
+        if rank(a.verdict) != rank(b.verdict) { return rank(a.verdict) > rank(b.verdict) ? a : b }
+        let faultsA = a.tokens.filter { !$0.isRight }.count + a.extras.count
+        let faultsB = b.tokens.filter { !$0.isRight }.count + b.extras.count
+        return faultsA <= faultsB ? a : b
+    }
+}
+
+extension AnswerChecker.SentenceSpacing {
+
+    /// Read off the shipped string. A display with no whitespace in it is a language that writes
+    /// none, and a romanised display's spaces were put there by the romanisation rather than by
+    /// the language, so neither may be demanded of the learner.
+    static func of(display: String, isRomanised: Bool) -> Self {
+        if isRomanised { return .wordsRunTogether }
+        return display.contains(where: \.isWhitespace) ? .wordsAreSpaced : .wordsRunTogether
+    }
+}
+
+extension SentenceDetail {
+
+    /// What this sentence is graded against. The views already hold the detail, so this is the
+    /// whole path from an exercise on screen to a word by word judgement.
+    ///
+    /// `knownTokens` is empty here because the detail does not carry the course. A caller holding
+    /// one should build the answer itself and pass `course.capabilities.tokenInventory.keys`, which
+    /// is what stops a near miss being credited when it is another word this course teaches.
+    var answer: AnswerChecker.SentenceAnswer { AnswerChecker.SentenceAnswer(self) }
+}
+
 // MARK: - Course structure
 
 enum StopKind: String, Codable, Hashable, CaseIterable {

@@ -236,47 +236,80 @@ struct CourseFlagChip: View {
 
 // MARK: - Path furniture
 
-/// The full-width band that opens a leg. Reads like a station board.
+/// What a band and the route index need about a unit that `Leg` does not carry.
+struct ChapterMark: Hashable {
+    /// The unit's number in the journey. Nil for the alphabet prologue and for Departure: those
+    /// are the covers rather than chapters, and numbering them would put a thirteenth unit on a
+    /// twelve unit course.
+    let ordinal: Int?
+    /// "A1", "A2". Nil for a phrasebook course, which has no CEFR anywhere in it.
+    let level: String?
+
+    /// Named rather than `none`, because `mark ?? .none` on an optional resolves to
+    /// `Optional.none` and Swift only warns about it.
+    static let blank = ChapterMark(ordinal: nil, level: nil)
+}
+
+/// Deterministic per leg. `String.hashValue` is seeded per process, so hashing here would re-tilt
+/// every stamp on each launch and the same route would look different every time. Shared so a
+/// unit's stamp sits at the same angle whether the unit is open or folded.
+extension Leg {
+    var stampTilt: Double {
+        let h = id.unicodeScalars.reduce(0) { ($0 &* 31 &+ Int($1.value)) % 997 }
+        return Double(h % 11) - 5
+    }
+}
+
+/// The CEFR level, set in the same quiet ticket vocabulary as the unit number beside it.
+private struct LevelMark: View {
+    let level: String
+    let ink: LegInk
+
+    var body: some View {
+        Text(level)
+            .font(.system(size: Font.cuMicroSize, weight: .black, design: .monospaced))
+            .tracking(0.5)
+            .foregroundStyle(ink.bandInk.opacity(0.9))
+            .padding(.horizontal, 6)
+            .padding(.vertical, 3)
+            .background(Capsule().strokeBorder(ink.bandInk.opacity(0.45), lineWidth: 1))
+            .fixedSize()
+    }
+}
+
+/// The full-width band that opens a unit. Reads like a station board.
+///
+/// It is also the control that opens and closes the unit under it. At 321 stops the band is the
+/// only thing on the path that knows where one chapter ends and the next begins, so it had to
+/// become the handle as well as the sign.
 struct LegStationHeader: View {
     let leg: Leg
     let ink: LegInk
+    let mark: ChapterMark
     let tier: ExerciseTier?
     let strength: Double?
     let doneCount: Int
+    let isExpanded: Bool
+    let onToggle: () -> Void
+
+    @Environment(\.dynamicTypeSize) private var typeSize
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 6) {
-            HStack(spacing: CU.S.xs) {
-                Image(systemName: leg.symbol)
-                    .font(.system(size: 13, weight: .bold))
-                    .foregroundStyle(ink.bandInk)
-                Text(leg.title)
-                    .font(.cuHeading)
-                    .foregroundStyle(ink.bandInk)
-                    .lineLimit(2)
-                    .minimumScaleFactor(0.7)
-                Spacer(minLength: CU.S.xs)
-                if !leg.isPrologue {
-                    TierPips(tier: tier, accent: ink.bandInk)
-                }
-            }
-            HStack(spacing: CU.S.xs) {
-                Text(leg.subtitle)
-                    .font(.cuCaption)
-                    .foregroundStyle(ink.bandInk.opacity(0.85))
-                    .lineLimit(2)
-                    .fixedSize(horizontal: false, vertical: true)
-                Spacer(minLength: CU.S.xs)
-                // Counters and readouts sit on their own surface rather than on the band. They
-                // land at the far end of the gradient, and the band's ink is chosen against its
-                // near end.
-                readout("\(doneCount)/\(leg.stops.count)", symbol: "mappin.and.ellipse")
-                // Word for word, because an unlabelled bar under a stop counter reads as the same
-                // measure: an untouched leg whose words were refreshed in a warm-up showed 0/7
-                // over a full-width bar, which says the opposite of 0/7.
-                if let strength {
-                    readout("\(Int((strength * 100).rounded()))% held", symbol: "brain.head.profile")
-                }
+        Button(action: onToggle) { band }
+            .cuPressable()
+            .accessibilityElement(children: .ignore)
+            .accessibilityLabel(label)
+            .accessibilityHint(isExpanded ? "Closes this unit" : "Opens this unit")
+    }
+
+    private var band: some View {
+        Group {
+            // At accessibility sizes the title alone can be four lines, so nothing shares a row
+            // with anything. Two crowded rows become one honest column.
+            if typeSize.isAccessibilitySize {
+                stacked
+            } else {
+                compact
             }
         }
         .padding(.horizontal, CU.S.md)
@@ -292,15 +325,118 @@ struct LegStationHeader: View {
             RoundedRectangle(cornerRadius: CU.R.md, style: .continuous)
                 .strokeBorder(CU.C.hairline, lineWidth: 1)
         )
-        .accessibilityElement(children: .combine)
-        .accessibilityLabel("\(leg.title). \(doneCount) of \(leg.stops.count) stops done"
-                            + (strength.map { ". Memory holding at \(Int(($0 * 100).rounded())) percent" } ?? "")
-                            + (tier.map { ". \($0.title)" } ?? ""))
+        .contentShape(RoundedRectangle(cornerRadius: CU.R.md, style: .continuous))
+    }
+
+    private var compact: some View {
+        VStack(alignment: .leading, spacing: 6) {
+            HStack(spacing: CU.S.xs) {
+                ordinalMark
+                title
+                Spacer(minLength: CU.S.xs)
+                if let level = mark.level { LevelMark(level: level, ink: ink) }
+                if !leg.isPrologue {
+                    TierPips(tier: tier, accent: ink.bandInk)
+                }
+                disclosure
+            }
+            HStack(spacing: CU.S.xs) {
+                goal
+                Spacer(minLength: CU.S.xs)
+                readouts
+            }
+        }
+    }
+
+    private var stacked: some View {
+        VStack(alignment: .leading, spacing: CU.S.xs) {
+            HStack(spacing: CU.S.xs) {
+                ordinalMark
+                if let level = mark.level { LevelMark(level: level, ink: ink) }
+                Spacer(minLength: 0)
+                disclosure
+            }
+            title
+            goal
+            VStack(alignment: .leading, spacing: 6) { readouts }
+            if !leg.isPrologue {
+                TierPips(tier: tier, accent: ink.bandInk)
+            }
+        }
+    }
+
+    private var title: some View {
+        Text(leg.title)
+            .font(.cuHeading)
+            .foregroundStyle(ink.bandInk)
+            // Shrinking a title that is already at an accessibility size is undoing the setting,
+            // so past that point it wraps as far as it needs to instead.
+            .lineLimit(typeSize.isAccessibilitySize ? nil : 2)
+            .minimumScaleFactor(typeSize.isAccessibilitySize ? 1 : 0.7)
+            .multilineTextAlignment(.leading)
+            .fixedSize(horizontal: false, vertical: true)
+    }
+
+    /// The unit's one line goal, verbatim from the course file.
+    private var goal: some View {
+        Text(leg.subtitle)
+            .font(.cuCaption)
+            .foregroundStyle(ink.bandInk.opacity(0.85))
+            .lineLimit(typeSize.isAccessibilitySize ? nil : 2)
+            .multilineTextAlignment(.leading)
+            .fixedSize(horizontal: false, vertical: true)
+    }
+
+    /// The unit number, set like a platform number. The prologue and Departure have none and take
+    /// the leg's own symbol in the same box, so the row keeps its shape either way.
+    private var ordinalMark: some View {
+        Group {
+            if let ordinal = mark.ordinal {
+                Text(String(format: "%02d", ordinal))
+                    .font(.system(size: Font.cuMicroSize, weight: .black, design: .monospaced))
+            } else {
+                Image(systemName: leg.symbol)
+                    .font(.system(size: Font.cuMicroSize, weight: .bold))
+            }
+        }
+        .foregroundStyle(ink.bandInk)
+        .padding(.horizontal, 6)
+        .padding(.vertical, 4)
+        // Measured from the size the font is actually rendering at, not from a raw point value:
+        // a box that keeps its width while the number inside it grows loses the number.
+        .frame(minWidth: Font.cuMicroSize * 2.4)
+        .background(RoundedRectangle(cornerRadius: CU.R.xs, style: .continuous)
+            .fill(ink.bandInk.opacity(0.16)))
+        .overlay(RoundedRectangle(cornerRadius: CU.R.xs, style: .continuous)
+            .strokeBorder(ink.bandInk.opacity(0.32), lineWidth: 1))
+        .fixedSize()
+    }
+
+    /// No rotation, no transition. What this chevron controls is up to 27 rows arriving at once,
+    /// and a chevron that turns smoothly in front of an instant reflow reads as a stutter.
+    private var disclosure: some View {
+        Image(systemName: isExpanded ? "chevron.up" : "chevron.down")
+            .font(.system(size: Font.cuMicroSize, weight: .black))
+            .foregroundStyle(ink.bandInk.opacity(0.8))
+            .frame(width: Font.cuMicroSize * 1.7)
+    }
+
+    @ViewBuilder
+    private var readouts: some View {
+        // Counters and readouts sit on their own surface rather than on the band. They land at the
+        // far end of the gradient, and the band's ink is chosen against its near end.
+        readout("\(doneCount)/\(leg.stops.count)", symbol: "mappin.and.ellipse")
+        // Word for word, because an unlabelled bar under a stop counter reads as the same
+        // measure: an untouched leg whose words were refreshed in a warm-up showed 0/7
+        // over a full-width bar, which says the opposite of 0/7.
+        if let strength {
+            readout("\(Int((strength * 100).rounded()))% held", symbol: "brain.head.profile")
+        }
     }
 
     private func readout(_ text: String, symbol: String) -> some View {
         HStack(spacing: 4) {
-            Image(systemName: symbol).font(.system(size: 9, weight: .bold))
+            Image(systemName: symbol).font(.system(size: Font.cuMicroSize * 0.85, weight: .bold))
             Text(text).font(.cuMicro)
         }
         .foregroundStyle(CU.C.text)
@@ -308,6 +444,313 @@ struct LegStationHeader: View {
         .padding(.vertical, 4)
         .background(Capsule().fill(CU.C.surface1.opacity(0.92)))
         .fixedSize()
+    }
+
+    private var label: String {
+        var parts: [String] = []
+        if let ordinal = mark.ordinal { parts.append("Unit \(ordinal)") }
+        parts.append(leg.title)
+        if let level = mark.level { parts.append("level \(level)") }
+        if !leg.subtitle.isEmpty { parts.append(leg.subtitle) }
+        parts.append("\(doneCount) of \(leg.stops.count) stops done")
+        if let strength {
+            parts.append("memory holding at \(Int((strength * 100).rounded())) percent")
+        }
+        if let tier { parts.append(tier.title) }
+        return parts.joined(separator: ". ")
+    }
+}
+
+// MARK: - A unit, folded
+
+/// The weave the path draws down the page, laid on its side and compressed to one length. Same
+/// gesture, a fraction of the height, so a closed unit still reads as route rather than as a row
+/// in a table.
+struct FoldedRoute: Shape {
+    func path(in rect: CGRect) -> Path {
+        var p = Path()
+        let amplitude = Double(min(6, rect.height / 2 - 1))
+        let steps = 60
+        p.move(to: CGPoint(x: rect.minX, y: rect.midY))
+        for step in 1...steps {
+            let t = Double(step) / Double(steps)
+            p.addLine(to: CGPoint(x: rect.minX + rect.width * CGFloat(t),
+                                  y: rect.midY + CGFloat(sin(t * .pi * 2 * 2.5) * amplitude)))
+        }
+        return p
+    }
+}
+
+/// A unit folded to a single line.
+///
+/// A finished unit must not cost 27 stops of scrolling to get past, and a unit three chapters ahead
+/// must not cost 27 either. But hiding either behind a plain disclosure row would turn the route
+/// into a table of contents, which is the thing the route exists instead of. So the route is still
+/// drawn: the same pale bed under the same dark line, filled as far as the learner actually walked
+/// it, with the unit's stamp at the end of it exactly where the open path would put it.
+struct CollapsedLegStrip: View {
+    let leg: Leg
+    let ink: LegInk
+    let doneCount: Int
+    /// When the unit was cleared, if it was.
+    let date: Date?
+    /// Set only when this is the unit the cursor is in, which happens when the learner has closed
+    /// the unit they are on. Without it a folded current unit would be the one place on the path
+    /// with no visible next step.
+    let nextStopTitle: String?
+    let onOpen: () -> Void
+
+    @Environment(\.dynamicTypeSize) private var typeSize
+    @ScaledMetric(relativeTo: .caption2) private var typeScale: CGFloat = 1
+
+    private var total: Int { leg.stops.count }
+    private var isEarned: Bool { total > 0 && doneCount == total }
+    private var walked: CGFloat { total == 0 ? 0 : CGFloat(doneCount) / CGFloat(total) }
+    /// Capped for the same reason `LegMilestone` caps: the stamp is a disc, and text that grows
+    /// without the disc growing with it simply leaves the disc.
+    private var stampSide: CGFloat { 44 * min(typeScale, 1.3) }
+
+    var body: some View {
+        Button(action: onOpen) {
+            content
+                .padding(.horizontal, CU.S.md)
+                .padding(.vertical, CU.S.xs)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .contentShape(Rectangle())
+        }
+        .cuPressable()
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(label)
+        .accessibilityHint("Opens this unit")
+    }
+
+    @ViewBuilder
+    private var content: some View {
+        if typeSize.isAccessibilitySize {
+            VStack(alignment: .leading, spacing: CU.S.xs) {
+                HStack(alignment: .top, spacing: CU.S.sm) {
+                    stamp
+                    caption
+                    Spacer(minLength: 0)
+                }
+                trail
+            }
+        } else {
+            HStack(spacing: CU.S.sm) {
+                VStack(alignment: .leading, spacing: 6) {
+                    trail
+                    caption
+                }
+                stamp
+            }
+        }
+    }
+
+    private var trail: some View {
+        ZStack(alignment: .leading) {
+            FoldedRoute()
+                .stroke(CU.C.surface2, style: StrokeStyle(lineWidth: 11, lineCap: .round))
+            FoldedRoute()
+                .stroke(ink.ahead, style: StrokeStyle(lineWidth: 4, lineCap: .round, dash: [0.5, 9]))
+            if walked > 0 {
+                FoldedRoute()
+                    .trim(from: 0, to: walked)
+                    .stroke(ink.haze, style: StrokeStyle(lineWidth: 11, lineCap: .round))
+                FoldedRoute()
+                    .trim(from: 0, to: walked)
+                    .stroke(ink.line, style: StrokeStyle(lineWidth: 5, lineCap: .round))
+            }
+        }
+        .frame(height: 22)
+        .frame(maxWidth: .infinity)
+        .accessibilityHidden(true)
+    }
+
+    private var caption: some View {
+        Text(captionText)
+            .font(.cuMicro)
+            .foregroundStyle(nextStopTitle == nil ? CU.C.textFaint : CU.C.textSoft)
+            .tracking(0.4)
+            .lineLimit(2)
+            .multilineTextAlignment(.leading)
+            .fixedSize(horizontal: false, vertical: true)
+    }
+
+    private var captionText: String {
+        if let nextStopTitle { return "NEXT UP · \(nextStopTitle.uppercased())" }
+        if isEarned {
+            guard let date else { return "\(total) STOPS · CLEARED" }
+            let stamped = date
+                .formatted(.dateTime.day(.twoDigits).month(.abbreviated).year(.twoDigits))
+                .uppercased()
+            return "\(total) STOPS · CLEARED \(stamped)"
+        }
+        if doneCount > 0 { return "\(doneCount) OF \(total) STOPS" }
+        return "\(total) STOPS AHEAD"
+    }
+
+    private var stamp: some View {
+        ZStack {
+            if isEarned { Circle().fill(CU.C.surface1) }
+            Circle()
+                .strokeBorder(isEarned ? ink.line.opacity(0.7) : CU.C.hairlineStrong,
+                              style: StrokeStyle(lineWidth: 1.8, dash: [4, 3]))
+            if isEarned, !ink.countryId.isEmpty {
+                FlagView(id: ink.countryId, width: stampSide * 0.42, corner: 3)
+                    .opacity(0.9)
+            } else {
+                Image(systemName: leg.symbol)
+                    .font(.system(size: stampSide * 0.3, weight: .bold))
+                    .foregroundStyle(isEarned ? ink.line.opacity(0.8) : CU.C.textFaint.opacity(0.45))
+            }
+        }
+        .frame(width: stampSide, height: stampSide)
+        .rotationEffect(.degrees(leg.stampTilt))
+        // Ink soaks unevenly into paper. A perfectly opaque stamp looks printed, not stamped.
+        .opacity(isEarned ? 0.95 : 1)
+    }
+
+    private var label: String {
+        var parts = [leg.title]
+        if let nextStopTitle { parts.append("next up, \(nextStopTitle)") }
+        parts.append(isEarned
+                     ? "cleared, all \(total) stops"
+                     : "\(doneCount) of \(total) stops done")
+        return parts.joined(separator: ", ")
+    }
+}
+
+// MARK: - The contents page of the route
+
+/// Fourteen units is more than a scroll can hold in your head, and the whole point of folding them
+/// away is to be able to move between them. One ticket stub per unit, the one you are on ringed,
+/// tap to open it and go there.
+///
+/// A stub for a unit that is not open yet is quiet rather than barred. Reading ahead is allowed and
+/// playing ahead is not, and which is which is `ProgressStore.isUnlocked`'s decision, never this
+/// view's: the nodes it scrolls you to are locked by the same rule whether you arrived by index or
+/// by thumb.
+struct RouteIndexRail: View {
+    struct Item: Identifiable, Hashable {
+        let id: String
+        let title: String
+        let symbol: String
+        let mark: ChapterMark
+        let done: Int
+        let total: Int
+        let isFocus: Bool
+        /// Whether the leg's first stop can be played, which is the only sense in which a unit is
+        /// open. Nothing here decides it.
+        let isOpen: Bool
+    }
+
+    let items: [Item]
+    let inks: [String: LegInk]
+    let onJump: (String) -> Void
+
+    @ScaledMetric(relativeTo: .caption) private var typeScale: CGFloat = 1
+
+    /// Capped, like every other measure in this feature that has to hold a word: at AX5 an uncapped
+    /// stub is wider than the phone and the rail becomes one card you cannot see the end of.
+    private var stubWidth: CGFloat { 116 * min(typeScale, 1.5) }
+    private var stubHeight: CGFloat { 64 * min(typeScale, 1.9) }
+    private var barWidth: CGFloat { stubWidth - CU.S.xs * 2 }
+
+    var body: some View {
+        ScrollViewReader { rail in
+            ScrollView(.horizontal, showsIndicators: false) {
+                HStack(spacing: CU.S.xs) {
+                    ForEach(items) { item in
+                        stub(item).id(item.id)
+                    }
+                }
+                .padding(.vertical, 2)
+            }
+            .onAppear { centre(rail, animated: false) }
+            .onChange(of: items.first(where: { $0.isFocus })?.id) { _, _ in
+                centre(rail, animated: true)
+            }
+        }
+    }
+
+    private func centre(_ rail: ScrollViewProxy, animated: Bool) {
+        guard let focus = items.first(where: { $0.isFocus })?.id else { return }
+        if animated {
+            withAnimation(CU.A.smooth) { rail.scrollTo(focus, anchor: .center) }
+        } else {
+            rail.scrollTo(focus, anchor: .center)
+        }
+    }
+
+    private func stub(_ item: Item) -> some View {
+        let ink = inks[item.id] ?? LegInk.neutral
+        let walked: CGFloat = item.total == 0 ? 0 : CGFloat(item.done) / CGFloat(item.total)
+
+        return Button {
+            onJump(item.id)
+        } label: {
+            VStack(alignment: .leading, spacing: 5) {
+                HStack(spacing: 5) {
+                    Group {
+                        if let ordinal = item.mark.ordinal {
+                            Text(String(format: "%02d", ordinal))
+                                .font(.system(size: Font.cuMicroSize, weight: .black, design: .monospaced))
+                        } else {
+                            Image(systemName: item.symbol)
+                                .font(.system(size: Font.cuMicroSize, weight: .bold))
+                        }
+                    }
+                    .foregroundStyle(item.isOpen ? ink.line : CU.C.textFaint)
+                    Spacer(minLength: 0)
+                    if let level = item.mark.level {
+                        Text(level)
+                            .font(.system(size: Font.cuMicroSize * 0.92, weight: .black, design: .monospaced))
+                            .foregroundStyle(CU.C.textFaint)
+                    }
+                }
+                Text(item.title)
+                    .font(.cuMicro)
+                    .foregroundStyle(item.isOpen ? CU.C.text : CU.C.textFaint)
+                    .lineLimit(2)
+                    .multilineTextAlignment(.leading)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .fixedSize(horizontal: false, vertical: true)
+                Capsule()
+                    .fill(CU.C.surface3)
+                    .frame(width: barWidth, height: 3)
+                    .overlay(alignment: .leading) {
+                        if walked > 0 {
+                            Capsule()
+                                .fill(ink.line)
+                                .frame(width: max(3, barWidth * walked), height: 3)
+                        }
+                    }
+            }
+            .padding(CU.S.xs)
+            .frame(width: stubWidth, alignment: .leading)
+            .frame(minHeight: stubHeight, alignment: .top)
+            .background(RoundedRectangle(cornerRadius: CU.R.sm, style: .continuous)
+                .fill(item.isFocus ? ink.line.opacity(0.10) : CU.C.surface1))
+            .overlay(RoundedRectangle(cornerRadius: CU.R.sm, style: .continuous)
+                .strokeBorder(item.isFocus ? ink.line : CU.C.hairline,
+                              lineWidth: item.isFocus ? 2 : 1))
+            .contentShape(RoundedRectangle(cornerRadius: CU.R.sm, style: .continuous))
+        }
+        .cuPressable()
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(label(item))
+        .accessibilityHint("Goes to this unit")
+    }
+
+    private func label(_ item: Item) -> String {
+        var parts: [String] = []
+        if let ordinal = item.mark.ordinal { parts.append("Unit \(ordinal)") }
+        parts.append(item.title)
+        if let level = item.mark.level { parts.append("level \(level)") }
+        parts.append("\(item.done) of \(item.total) stops done")
+        if !item.isOpen { parts.append("not open yet") }
+        if item.isFocus { parts.append("where you are") }
+        return parts.joined(separator: ", ")
     }
 }
 
@@ -506,13 +949,6 @@ struct LegMilestone: View {
     /// without the disc growing with it simply leaves the disc.
     private var side: CGFloat { 104 * min(typeScale, 1.3) }
 
-    /// Deterministic per leg. `String.hashValue` is seeded per process, so hashing here would
-    /// re-tilt every stamp on each launch and the same route would look different every time.
-    private var tilt: Double {
-        let h = leg.id.unicodeScalars.reduce(0) { ($0 &* 31 &+ Int($1.value)) % 997 }
-        return Double(h % 11) - 5
-    }
-
     private var dateText: String {
         guard let date else { return "" }
         return date.formatted(.dateTime.day(.twoDigits).month(.abbreviated).year(.twoDigits)).uppercased()
@@ -554,7 +990,7 @@ struct LegMilestone: View {
             }
         }
         .frame(width: side, height: side)
-        .rotationEffect(.degrees(tilt))
+        .rotationEffect(.degrees(leg.stampTilt))
         // Ink soaks unevenly into paper. A perfectly opaque stamp looks printed, not stamped.
         .opacity(isEarned ? 0.95 : 1)
     }

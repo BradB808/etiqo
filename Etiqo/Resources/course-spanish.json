@@ -649,7 +649,7 @@
     {
       "native": "un",
       "roman": "oon",
-      "english": "a (masculine)",
+      "english": "a/an (masculine)",
       "topic": "smalltalk",
       "pos": "det",
       "gender": null,
@@ -661,7 +661,7 @@
     {
       "native": "una",
       "roman": "OO-nah",
-      "english": "a (feminine)",
+      "english": "a/an (feminine)",
       "topic": "smalltalk",
       "pos": "det",
       "gender": null,
@@ -3060,14 +3060,14 @@
     {
       "native": "baile",
       "roman": "BAY-leh",
-      "english": "dance",
+      "english": "dancing",
       "topic": "smalltalk",
       "pos": "noun",
       "gender": "m",
       "cefr": "A1",
       "unit": "u10",
       "forms": null,
-      "note": null
+      "note": "The activity. Un baile is also a dance, the event."
     },
     {
       "native": "juego",
@@ -3575,7 +3575,7 @@
     {
       "native": "ducharse",
       "roman": "doo-CHAR-seh",
-      "english": "to shower",
+      "english": "to have a shower",
       "topic": "verbs",
       "pos": "verb",
       "gender": null,
@@ -3852,7 +3852,7 @@
     {
       "native": "trabajo",
       "roman": "trah-BAH-hoh",
-      "english": "work",
+      "english": "job",
       "topic": "work",
       "pos": "noun",
       "gender": "m",
@@ -4117,8 +4117,8 @@
       "requiresVocab": [
         "el|the (masculine)",
         "la|the (feminine)",
-        "un|a (masculine)",
-        "una|a (feminine)",
+        "un|a/an (masculine)",
+        "una|a/an (feminine)",
         "libro|book",
         "casa|house",
         "mano|hand",
@@ -4412,8 +4412,8 @@
         "veinte|twenty",
         "treinta|thirty",
         "cien|one hundred",
-        "un|a (masculine)",
-        "una|a (feminine)",
+        "un|a/an (masculine)",
+        "una|a/an (feminine)",
         "y|and",
         "libro|book",
         "casa|house"
@@ -4555,7 +4555,7 @@
       ],
       "requiresVocab": [
         "hay|there is, there are",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "banco|bank",
         "plaza|square",
         "farmacia|pharmacy",
@@ -5231,7 +5231,7 @@
       ],
       "requiresVocab": [
         "levantarse|to get up",
-        "ducharse|to shower",
+        "ducharse|to have a shower",
         "acostarse|to go to bed",
         "vestirse|to get dressed",
         "llamarse|to be called",
@@ -7482,6 +7482,65 @@
       "verifiedBy": "pending native speaker review"
     },
     {
+      "id": "es.s.a1.0218",
+      "native": "Hola, me llamo Ana.",
+      "roman": "OH-lah meh YAH-moh AH-nah",
+      "tokens": [
+        "Hola,",
+        "me",
+        "llamo",
+        "Ana."
+      ],
+      "tokensAreRomanised": false,
+      "english": "Hello, my name is Ana.",
+      "literal": "Hello, myself I-call Ana.",
+      "cefr": "A1",
+      "unit": "u02",
+      "usesVocab": [
+        "hola|hello",
+        "me llamo|my name is"
+      ],
+      "usesGrammar": [],
+      "register": "neutral",
+      "clozeTargets": [
+        "llamo"
+      ],
+      "source": "authored 2026-08-03 for the A1 syllabus, built only from vocabulary and grammar taught in this unit or earlier",
+      "verifiedBy": "pending native speaker review"
+    },
+    {
+      "id": "es.s.a1.0219",
+      "native": "Me llamo Carlos. ¿Y usted?",
+      "roman": "meh YAH-moh KAR-los ee oos-TED",
+      "tokens": [
+        "Me",
+        "llamo",
+        "Carlos.",
+        "¿Y",
+        "usted?"
+      ],
+      "tokensAreRomanised": false,
+      "english": "My name is Carlos. And you?",
+      "literal": "Myself I-call Carlos. And you (polite)?",
+      "cefr": "A1",
+      "unit": "u02",
+      "usesVocab": [
+        "me llamo|my name is",
+        "y|and",
+        "usted|you (polite)"
+      ],
+      "usesGrammar": [
+        "es.g.a1.usted-tu",
+        "es.g.a1.asking-a-question"
+      ],
+      "register": "polite",
+      "clozeTargets": [
+        "llamo"
+      ],
+      "source": "authored 2026-08-03 for the A1 syllabus, built only from vocabulary and grammar taught in this unit or earlier",
+      "verifiedBy": "pending native speaker review"
+    },
+    {
       "id": "es.s.a1.0073",
       "native": "Es un libro.",
       "roman": "es oon LEE-broh",
@@ -7497,7 +7556,7 @@
       "unit": "u03",
       "usesVocab": [
         "ser|to be (permanent)",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "libro|book"
       ],
       "usesGrammar": [
@@ -7527,7 +7586,7 @@
       "unit": "u03",
       "usesVocab": [
         "ser|to be (permanent)",
-        "una|a (feminine)",
+        "una|a/an (feminine)",
         "llave|key"
       ],
       "usesGrammar": [
@@ -7557,7 +7616,7 @@
       "unit": "u03",
       "usesVocab": [
         "ser|to be (permanent)",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "teléfono|phone"
       ],
       "usesGrammar": [
@@ -7590,7 +7649,7 @@
       "usesVocab": [
         "no|not",
         "ser|to be (permanent)",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "libro|book"
       ],
       "usesGrammar": [
@@ -7624,7 +7683,7 @@
       "unit": "u03",
       "usesVocab": [
         "ser|to be (permanent)",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "gato|cat",
         "no|not",
         "perro|dog"
@@ -7657,7 +7716,7 @@
       "unit": "u03",
       "usesVocab": [
         "ser|to be (permanent)",
-        "una|a (feminine)",
+        "una|a/an (feminine)",
         "mesa|table"
       ],
       "usesGrammar": [
@@ -7691,7 +7750,7 @@
       "unit": "u03",
       "usesVocab": [
         "ser|to be (permanent)",
-        "una|a (feminine)",
+        "una|a/an (feminine)",
         "mesa|table",
         "no|not",
         "silla|chair"
@@ -7724,7 +7783,7 @@
       "unit": "u03",
       "usesVocab": [
         "ser|to be (permanent)",
-        "una|a (feminine)",
+        "una|a/an (feminine)",
         "mano|hand"
       ],
       "usesGrammar": [
@@ -7760,7 +7819,7 @@
         "la|the (feminine)",
         "mano|hand",
         "de|from, of",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "hombre|man"
       ],
       "usesGrammar": [
@@ -7830,7 +7889,7 @@
         "casa|house",
         "ser|to be (permanent)",
         "de|from, of",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "amigo|friend (male)"
       ],
       "usesGrammar": [
@@ -7866,7 +7925,7 @@
         "coche|car",
         "ser|to be (permanent)",
         "de|from, of",
-        "una|a (feminine)",
+        "una|a/an (feminine)",
         "amiga|friend (female)"
       ],
       "usesGrammar": [
@@ -7940,7 +7999,7 @@
         "libro|book",
         "ser|to be (permanent)",
         "de|from, of",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "estudiante|student"
       ],
       "usesGrammar": [
@@ -8105,7 +8164,7 @@
       "unit": "u03",
       "usesVocab": [
         "ser|to be (permanent)",
-        "una|a (feminine)",
+        "una|a/an (feminine)",
         "ciudad|city",
         "de|from, of",
         "México|Mexico"
@@ -8140,7 +8199,7 @@
       "unit": "u03",
       "usesVocab": [
         "ser|to be (permanent)",
-        "una|a (feminine)",
+        "una|a/an (feminine)",
         "calle|street",
         "de|from, of",
         "la|the (feminine)",
@@ -9031,7 +9090,7 @@
       "unit": "u03",
       "usesVocab": [
         "ser|to be (permanent)",
-        "una|a (feminine)",
+        "una|a/an (feminine)",
         "ventana|window"
       ],
       "usesGrammar": [
@@ -9092,7 +9151,7 @@
       "unit": "u03",
       "usesVocab": [
         "ser|to be (permanent)",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "bolso|bag",
         "de|from, of",
         "España|Spain"
@@ -9203,7 +9262,7 @@
         "libro|book",
         "ser|to be (permanent)",
         "de|from, of",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "amigo|friend (male)"
       ],
       "usesGrammar": [
@@ -9302,7 +9361,7 @@
       "usesVocab": [
         "México|Mexico",
         "ser|to be (permanent)",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "país|country"
       ],
       "usesGrammar": [
@@ -9336,7 +9395,7 @@
         "España|Spain",
         "también|also",
         "ser|to be (permanent)",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "país|country"
       ],
       "usesGrammar": [
@@ -10013,7 +10072,7 @@
         "ella|she",
         "trabajar|to work",
         "con|with",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "amigo|friend (male)"
       ],
       "usesGrammar": [
@@ -10551,7 +10610,7 @@
       "usesVocab": [
         "ella|she",
         "comprar|to buy",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "bolso|bag"
       ],
       "usesGrammar": [
@@ -10585,7 +10644,7 @@
       "unit": "u04",
       "usesVocab": [
         "comprar|to buy",
-        "una|a (feminine)",
+        "una|a/an (feminine)",
         "mesa|table",
         "y|and",
         "silla|chair"
@@ -10648,7 +10707,7 @@
       "usesVocab": [
         "no|not",
         "comprar|to buy",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "coche|car"
       ],
       "usesGrammar": [
@@ -10679,7 +10738,7 @@
       "unit": "u04",
       "usesVocab": [
         "necesitar|to need",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "teléfono|phone"
       ],
       "usesGrammar": [
@@ -10797,7 +10856,7 @@
       "usesVocab": [
         "ella|she",
         "necesitar|to need",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "papel|paper"
       ],
       "usesGrammar": [
@@ -10830,7 +10889,7 @@
       "unit": "u04",
       "usesVocab": [
         "necesitar|to need",
-        "una|a (feminine)",
+        "una|a/an (feminine)",
         "silla|chair",
         "por favor|please"
       ],
@@ -10922,7 +10981,7 @@
       "unit": "u04",
       "usesVocab": [
         "buscar|to look for",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "libro|book"
       ],
       "usesGrammar": [
@@ -10957,7 +11016,7 @@
       "usesVocab": [
         "ellos|they",
         "buscar|to look for",
-        "una|a (feminine)",
+        "una|a/an (feminine)",
         "casa|house",
         "en|in, on",
         "la|the (feminine)",
@@ -11115,7 +11174,7 @@
       "usesVocab": [
         "llegar|to arrive",
         "con|with",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "amigo|friend (male)"
       ],
       "usesGrammar": [
@@ -11956,7 +12015,7 @@
         "estudiar|to study",
         "español|Spanish",
         "con|with",
-        "una|a (feminine)",
+        "una|a/an (feminine)",
         "amiga|friend (female)"
       ],
       "usesGrammar": [
@@ -12456,7 +12515,7 @@
         "el|the (masculine)",
         "chico|boy",
         "leer|to read",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "libro|book"
       ],
       "usesGrammar": [
@@ -13102,7 +13161,7 @@
       "unit": "u05",
       "usesVocab": [
         "necesitar|to need",
-        "una|a (feminine)",
+        "una|a/an (feminine)",
         "mesa|table"
       ],
       "usesGrammar": [
@@ -13134,7 +13193,7 @@
       "unit": "u05",
       "usesVocab": [
         "tomar|to take",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "café|coffee",
         "por favor|please"
       ],
@@ -13608,7 +13667,7 @@
       "unit": "u05",
       "usesVocab": [
         "comprender|to understand",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "poco|a little",
         "de|from, of",
         "español|Spanish"
@@ -13795,7 +13854,7 @@
       "unit": "u06",
       "usesVocab": [
         "tener|to have",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "hermano|brother"
       ],
       "usesGrammar": [
@@ -14479,7 +14538,7 @@
       "unit": "u06",
       "usesVocab": [
         "tener|to have",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "perro|dog",
         "y|and",
         "dos|two",
@@ -14517,7 +14576,7 @@
       "usesVocab": [
         "ellos|they",
         "tener|to have",
-        "una|a (feminine)",
+        "una|a/an (feminine)",
         "casa|house",
         "en|in, on",
         "la|the (feminine)",
@@ -14581,7 +14640,7 @@
       "usesVocab": [
         "sí|yes",
         "tener|to have",
-        "una|a (feminine)",
+        "una|a/an (feminine)",
         "hermana|sister"
       ],
       "usesGrammar": [
@@ -14854,7 +14913,7 @@
         "cuatro|four",
         "silla|chair",
         "y|and",
-        "una|a (feminine)",
+        "una|a/an (feminine)",
         "mesa|table"
       ],
       "usesGrammar": [
@@ -14965,7 +15024,7 @@
         "la|the (feminine)",
         "chica|girl",
         "tener|to have",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "coche|car"
       ],
       "usesGrammar": [
@@ -15267,7 +15326,7 @@
         "la|the (feminine)",
         "chica|girl",
         "escribir|to write",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "libro|book"
       ],
       "usesGrammar": [
@@ -15299,7 +15358,7 @@
       "unit": "u06",
       "usesVocab": [
         "tener|to have",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "gato|cat",
         "no|not",
         "perro|dog"
@@ -15676,7 +15735,7 @@
       "unit": "u07",
       "usesVocab": [
         "hay|there is, there are",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "banco|bank",
         "en|in, on",
         "la|the (feminine)",
@@ -15741,7 +15800,7 @@
       "unit": "u07",
       "usesVocab": [
         "hay|there is, there are",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "supermercado|supermarket",
         "cerca|near"
       ],
@@ -16113,7 +16172,7 @@
       "unit": "u07",
       "usesVocab": [
         "hay|there is, there are",
-        "una|a (feminine)",
+        "una|a/an (feminine)",
         "iglesia|church",
         "en|in, on",
         "la|the (feminine)",
@@ -16282,7 +16341,7 @@
       "unit": "u07",
       "usesVocab": [
         "hay|there is, there are",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "baño|toilet",
         "aquí|here"
       ],
@@ -16316,7 +16375,7 @@
       "usesVocab": [
         "sí|yes",
         "hay|there is, there are",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "baño|toilet",
         "allí|there"
       ],
@@ -16632,7 +16691,7 @@
       "usesVocab": [
         "no|not",
         "hay|there is, there are",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "banco|bank",
         "aquí|here"
       ],
@@ -16777,7 +16836,7 @@
       "unit": "u07",
       "usesVocab": [
         "hay|there is, there are",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "parque|park",
         "cerca|near",
         "de|from, of",
@@ -17134,7 +17193,7 @@
       "cefr": "A1",
       "unit": "u08",
       "usesVocab": [
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "coche|car",
         "nuevo|new",
         "ser|to be (permanent)",
@@ -17167,7 +17226,7 @@
       "cefr": "A1",
       "unit": "u08",
       "usesVocab": [
-        "una|a (feminine)",
+        "una|a/an (feminine)",
         "casa|house",
         "nuevo|new",
         "ser|to be (permanent)",
@@ -18138,7 +18197,7 @@
       "usesVocab": [
         "hoy|today",
         "ser|to be (permanent)",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "bueno|good",
         "día|day"
       ],
@@ -19004,7 +19063,7 @@
       "unit": "u09",
       "usesVocab": [
         "necesitar|to need",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "mapa|map",
         "de|from, of",
         "la|the (feminine)",
@@ -19730,7 +19789,7 @@
       "unit": "u09",
       "usesVocab": [
         "hay|there is, there are",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "baño|toilet",
         "en|in, on",
         "la|the (feminine)",
@@ -19898,7 +19957,7 @@
       "unit": "u09",
       "usesVocab": [
         "hay|there is, there are",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "mercado|market",
         "grande|big",
         "en|in, on",
@@ -20433,7 +20492,7 @@
       "unit": "u10",
       "usesVocab": [
         "querer|to want",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "café|coffee",
         "por favor|please"
       ],
@@ -21408,7 +21467,7 @@
       "usesVocab": [
         "poder|to be able",
         "tomar|to take",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "café|coffee",
         "aquí|here"
       ],
@@ -21483,7 +21542,7 @@
         "mi|my",
         "madre|mother",
         "querer|to want",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "teléfono|phone",
         "nuevo|new"
       ],
@@ -21588,7 +21647,7 @@
       "unit": "u10",
       "usesVocab": [
         "hacer|to do, to make",
-        "una|a (feminine)",
+        "una|a/an (feminine)",
         "fiesta|party",
         "en|in, on",
         "casa|house"
@@ -21951,6 +22010,37 @@
       "verifiedBy": "pending native speaker review"
     },
     {
+      "id": "es.s.a1.1052",
+      "native": "Me gusta el baile.",
+      "roman": "meh GOOS-tah el BY-leh",
+      "tokens": [
+        "Me",
+        "gusta",
+        "el",
+        "baile."
+      ],
+      "tokensAreRomanised": false,
+      "english": "I like dancing.",
+      "literal": "To-me pleases the dance.",
+      "cefr": "A1",
+      "unit": "u10",
+      "usesVocab": [
+        "me|to me",
+        "gustar|to like",
+        "el|the (masculine)",
+        "baile|dancing"
+      ],
+      "usesGrammar": [
+        "es.g.a1.gustar"
+      ],
+      "register": "neutral",
+      "clozeTargets": [
+        "baile."
+      ],
+      "source": "authored 2026-08-03 for the A1 syllabus, checked against published descriptions of Spanish grammar",
+      "verifiedBy": "pending native speaker review"
+    },
+    {
       "id": "es.s.a1.1053",
       "native": "No puedes esperar aquí.",
       "roman": "noh PWEH-des es-peh-RAR ah-KEE",
@@ -21978,6 +22068,41 @@
       "register": "neutral",
       "clozeTargets": [
         "puedes"
+      ],
+      "source": "authored 2026-08-03 for the A1 syllabus, checked against published descriptions of Spanish grammar",
+      "verifiedBy": "pending native speaker review"
+    },
+    {
+      "id": "es.s.a1.1054",
+      "native": "La fiesta tiene música y baile.",
+      "roman": "lah FYES-tah TYEH-neh MOO-see-kah ee BY-leh",
+      "tokens": [
+        "La",
+        "fiesta",
+        "tiene",
+        "música",
+        "y",
+        "baile."
+      ],
+      "tokensAreRomanised": false,
+      "english": "The party has music and dancing.",
+      "literal": "The party has music and dance.",
+      "cefr": "A1",
+      "unit": "u10",
+      "usesVocab": [
+        "la|the (feminine)",
+        "fiesta|party",
+        "tener|to have",
+        "música|music",
+        "y|and",
+        "baile|dancing"
+      ],
+      "usesGrammar": [
+        "es.g.a1.tener-age"
+      ],
+      "register": "neutral",
+      "clozeTargets": [
+        "baile."
       ],
       "source": "authored 2026-08-03 for the A1 syllabus, checked against published descriptions of Spanish grammar",
       "verifiedBy": "pending native speaker review"
@@ -22696,7 +22821,7 @@
       "unit": "u11",
       "usesVocab": [
         "hay|there is, there are",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "reloj|clock",
         "grande|big",
         "en|in, on",
@@ -23292,7 +23417,7 @@
         "ir|to go",
         "a|to",
         "comprar|to buy",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "coche|car"
       ],
       "usesGrammar": [
@@ -23632,7 +23757,7 @@
         "próximo|next",
         "sábado|Saturday",
         "hay|there is, there are",
-        "una|a (feminine)",
+        "una|a/an (feminine)",
         "fiesta|party"
       ],
       "usesGrammar": [
@@ -23666,7 +23791,7 @@
       "unit": "u11",
       "usesVocab": [
         "en|in, on",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "cuarto|quarter",
         "de|from, of",
         "hora|hour",
@@ -23773,7 +23898,7 @@
         "de|from, of",
         "comer|to eat",
         "beber|to drink",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "café|coffee"
       ],
       "usesGrammar": [
@@ -23809,7 +23934,7 @@
         "el|the (masculine)",
         "sábado|Saturday",
         "hay|there is, there are",
-        "un|a (masculine)",
+        "un|a/an (masculine)",
         "mercado|market",
         "en|in, on",
         "la|the (feminine)",
@@ -23947,7 +24072,7 @@
       "unit": "u12",
       "usesVocab": [
         "me|to me",
-        "ducharse|to shower",
+        "ducharse|to have a shower",
         "antes|before",
         "de|from, of",
         "el|the (masculine)",
@@ -24353,7 +24478,7 @@
         "ir|to go",
         "a|to",
         "el|the (masculine)",
-        "trabajo|work"
+        "trabajo|job"
       ],
       "usesGrammar": [
         "es.g.a1.ir-a-destination"
@@ -24671,7 +24796,7 @@
       "unit": "u12",
       "usesVocab": [
         "te|to you",
-        "ducharse|to shower",
+        "ducharse|to have a shower",
         "todos los días|every day"
       ],
       "usesGrammar": [
@@ -24881,7 +25006,7 @@
       "unit": "u12",
       "usesVocab": [
         "mi|my",
-        "trabajo|work",
+        "trabajo|job",
         "estar|to be (right now)",
         "lejos|far",
         "de|from, of",
@@ -24959,7 +25084,7 @@
         "para|for, in order to",
         "ir|to go",
         "a|to",
-        "trabajo|work"
+        "trabajo|job"
       ],
       "usesGrammar": [
         "es.g.a1.por-para",
@@ -24994,7 +25119,7 @@
       "usesVocab": [
         "me|to me",
         "levantarse|to get up",
-        "ducharse|to shower",
+        "ducharse|to have a shower",
         "y|and",
         "luego|then",
         "desayunar|to have breakfast"
@@ -25738,7 +25863,9 @@
         "es.s.a1.0069",
         "es.s.a1.0070",
         "es.s.a1.0071",
-        "es.s.a1.0072"
+        "es.s.a1.0072",
+        "es.s.a1.0218",
+        "es.s.a1.0219"
       ]
     },
     {
@@ -25750,8 +25877,8 @@
       "teachesVocab": [
         "el|the (masculine)",
         "la|the (feminine)",
-        "un|a (masculine)",
-        "una|a (feminine)",
+        "un|a/an (masculine)",
+        "una|a/an (feminine)",
         "libro|book",
         "mesa|table",
         "silla|chair",
@@ -26422,7 +26549,7 @@
         "deporte|sport",
         "fútbol|football",
         "fiesta|party",
-        "baile|dance",
+        "baile|dancing",
         "juego|game",
         "canción|song",
         "nadar|to swim",
@@ -26493,7 +26620,9 @@
         "es.s.a1.1049",
         "es.s.a1.1050",
         "es.s.a1.1051",
-        "es.s.a1.1053"
+        "es.s.a1.1052",
+        "es.s.a1.1053",
+        "es.s.a1.1054"
       ]
     },
     {
@@ -26599,7 +26728,7 @@
       "teachesVocab": [
         "levantarse|to get up",
         "despertarse|to wake up",
-        "ducharse|to shower",
+        "ducharse|to have a shower",
         "vestirse|to get dressed",
         "acostarse|to go to bed",
         "llamarse|to be called",
@@ -26618,7 +26747,7 @@
         "cocina|kitchen",
         "habitación|room",
         "ducha|shower",
-        "trabajo|work",
+        "trabajo|job",
         "escuela|school",
         "todos los días|every day",
         "luego|then"

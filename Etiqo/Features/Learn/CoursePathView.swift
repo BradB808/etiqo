@@ -6,13 +6,26 @@ import SwiftUI
 // band and close with a stamp, and locked stops are simply quiet: no padlocks shouting about what
 // you have not done.
 //
-// Every leg is inked from a real flag rather than from the brand. A course is up to 58 stops, and
-// one colour down all of them read as a list no matter how it wove. `RouteInks` decides which
-// colour each leg gets and guarantees it can carry text; this file only spends them.
+// Every leg is inked from a real flag rather than from the brand. `RouteInks` decides which colour
+// each leg gets and guarantees it can carry text; this file only spends them.
 //
-// There is deliberately no per-node entrance animation on scroll. A fifty node course is exactly
-// the case the design spec bans that for, and it is exactly why the one draw this file does have
-// happens once per course ever and is recorded in `CourseProgress.routeDrawnAt`.
+// This was built for a 58 stop phrasebook course and drew every one of those stops as one
+// continuous ribbon. An authored course is a different animal. Twelve A1 Spanish units come out as
+// 14 legs and 321 stops, and 321 stops in one ribbon has no top, no bottom and no way to tell where
+// you are: it is the same undifferentiated list the weave was invented to escape, only six times
+// longer. So the route is now read as chapters. One section per unit, the unit you are on open and
+// the rest folded to a single compressed length of trail, an index across the top to move between
+// them, and the scroll landing on your own stop rather than on stop one.
+//
+// Folding changes what is drawn and nothing at all about what can be played. Unlocking lives in
+// `ProgressStore.isUnlocked` and is not touched, restated or second guessed here, and the unit
+// holding the cursor is the one that opens itself, so the next stop is always on screen and always
+// reachable without a single tap.
+//
+// There is deliberately no per-node entrance animation on scroll, and opening a unit is not
+// animated either: 27 rows arriving with a transition is exactly the case the design spec bans that
+// for. The one draw this file does have happens once per course ever and is recorded in
+// `CourseProgress.routeDrawnAt`.
 
 struct CoursePathView: View {
     let course: Course
@@ -38,6 +51,19 @@ struct CoursePathView: View {
     /// derived in the body: a kana course walks several hundred of them to find four.
     @State private var glyphs: [String] = []
 
+    /// Units the learner has opened or closed by hand, laid over the default. Absent means the
+    /// default applies, which is what lets the unit you have just reached open itself without ever
+    /// contradicting a decision you made about some other unit.
+    @State private var overrides: [String: Bool] = [:]
+    /// Which course `overrides` belongs to.
+    @State private var loadedCode: String?
+    /// Leg id to its number in the journey and the level it teaches. Derived once per course, not
+    /// once per body: it reads ids off every stop in the course to get there.
+    @State private var marks: [String: ChapterMark] = [:]
+    /// Leg id to how well its material is holding. Memoised because `legStrength` walks every item
+    /// key in the leg, and twelve units of Spanish is some fifteen hundred of them.
+    @State private var strengths: [String: Double] = [:]
+
     private var record: CourseProgress { progress.courseProgress(course.code) }
     private var memory: [String: ItemMemory] { record.memory }
 
@@ -49,39 +75,111 @@ struct CoursePathView: View {
         }.map(\.id))
     }
 
+    /// The unit the path opens on: the one holding the cursor, and the last one once the course is
+    /// finished and there is no cursor left to hold.
+    private var focusLegId: String? {
+        if let cursorStopId, let leg = course.leg(containing: cursorStopId) { return leg.id }
+        return course.legs.last?.id
+    }
+
+    private var cursorStopTitle: String? {
+        cursorStopId.flatMap { course.stop($0) }?.title
+    }
+
+    /// Changes exactly when a strength reading goes stale, which is when a session ends or a new
+    /// item is first met. Cheap enough to evaluate per body; what it guards is not.
+    private var strengthKey: String {
+        "\(course.code)|\(record.lastPlayed?.timeIntervalSince1970 ?? 0)|\(record.memory.count)"
+    }
+
     var body: some View {
         let inks = RouteInks.plan(for: course, content: content)
+        let focus = focusLegId
+        let openNow = currentlyOpenLegIds
+        let done = Self.doneCounts(course, record: record)
 
         // Zero spacing on purpose: every gap between two rows is a gap in the route line, because
         // each row draws its own segment from its own rect. Breathing room is added to the leg
         // header instead, where the line is already broken.
-        LazyVStack(alignment: .leading, spacing: 0, pinnedViews: []) {
-            ForEach(course.legs) { leg in
-                let ink = inks[leg.id] ?? LegInk(source: palette.primary,
-                                                 countryId: course.representativeCountryId ?? "")
-
-                LegStationHeader(leg: leg,
-                                 ink: ink,
-                                 tier: leg.isPrologue ? nil : legTier(leg),
-                                 strength: WordScheduler.legStrength(leg, memory: memory),
-                                 doneCount: leg.stops.filter { record.isPlayed($0.id) }.count)
-                    .padding(.top, CU.S.md)
-                    .padding(.bottom, CU.S.xs)
-                    // The header fades up behind the line as it passes, not before it.
-                    .opacity(unlockingLegId == leg.id ? Double(legDraw) : 1)
-
-                ForEach(Array(leg.stops.enumerated()), id: \.element.id) { position, stop in
-                    row(stop, at: position, in: leg, ink: ink)
-                        .id(stop.id)
+        ScrollViewReader { proxy in
+            LazyVStack(alignment: .leading, spacing: 0, pinnedViews: []) {
+                // A three leg course is short enough to read by scrolling. An index over it would
+                // be a contents page for a pamphlet.
+                if course.legs.count > 3 {
+                    RouteIndexRail(items: course.legs.map { leg in
+                                       RouteIndexRail.Item(id: leg.id,
+                                                           title: leg.title,
+                                                           symbol: leg.symbol,
+                                                           mark: marks[leg.id] ?? .blank,
+                                                           done: done[leg.id] ?? 0,
+                                                           total: leg.stops.count,
+                                                           isFocus: leg.id == focus,
+                                                           isOpen: openNow.contains(leg.id))
+                                   },
+                                   inks: inks,
+                                   onJump: { jump(to: $0, proxy: proxy) })
+                        .padding(.bottom, CU.S.xs)
                 }
 
-                milestone(leg, ink: ink)
+                ForEach(course.legs) { leg in
+                    let ink = inks[leg.id] ?? LegInk(source: palette.primary,
+                                                     countryId: course.representativeCountryId ?? "")
+                    let expanded = isExpanded(leg.id, focus: focus)
+                    let doneCount = done[leg.id] ?? 0
+
+                    LegStationHeader(leg: leg,
+                                     ink: ink,
+                                     mark: marks[leg.id] ?? .blank,
+                                     tier: leg.isPrologue ? nil : legTier(leg),
+                                     strength: strengths[leg.id],
+                                     doneCount: doneCount,
+                                     isExpanded: expanded,
+                                     onToggle: { toggle(leg.id, focus: focus, proxy: proxy) })
+                        .padding(.top, CU.S.md)
+                        .padding(.bottom, CU.S.xs)
+                        // The header fades up behind the line as it passes, not before it.
+                        .opacity(unlockingLegId == leg.id ? Double(legDraw) : 1)
+                        .id(Self.anchor(leg.id))
+
+                    if expanded {
+                        ForEach(Array(leg.stops.enumerated()), id: \.element.id) { position, stop in
+                            row(stop, at: position, in: leg, ink: ink)
+                                .id(stop.id)
+                        }
+
+                        milestone(leg, ink: ink)
+                    } else {
+                        CollapsedLegStrip(leg: leg,
+                                          ink: ink,
+                                          doneCount: doneCount,
+                                          date: doneCount == leg.stops.count ? clearedAt(leg) : nil,
+                                          nextStopTitle: leg.id == focus ? cursorStopTitle : nil,
+                                          onOpen: { toggle(leg.id, focus: focus, proxy: proxy) })
+                            .padding(.bottom, CU.S.xs)
+                    }
+                }
             }
-        }
-        .onAppear { beginDrawIfOwed() }
-        .task(id: course.code) { glyphs = Self.marginGlyphs(course) }
-        .onChange(of: currentlyOpenLegIds) { old, new in
-            drawNewlyOpened(from: old, to: new)
+            .onAppear { beginDrawIfOwed() }
+            .task(id: course.code) {
+                // Against the code rather than against the task firing, because `task` runs again
+                // every time the tab comes back and a unit the learner opened by hand should still
+                // be open when they return to it. A different course is a different journey, and
+                // that is the only thing that clears them.
+                if loadedCode != course.code {
+                    overrides = [:]
+                    loadedCode = course.code
+                }
+                glyphs = Self.marginGlyphs(course)
+                marks = Self.chapterMarks(course)
+                land(proxy)
+            }
+            .task(id: strengthKey) { strengths = Self.strengths(course, record: record) }
+            .onChange(of: openNow) { old, new in
+                drawNewlyOpened(from: old, to: new)
+            }
+            // The cursor crossing into a new unit folds the one behind it, which pulls a screenful
+            // of content out from above you. Landing again is what stops that reading as a lurch.
+            .onChange(of: focus) { _, _ in land(proxy) }
         }
     }
 
@@ -89,11 +187,84 @@ struct CoursePathView: View {
         record.legTier[leg.id].flatMap { ExerciseTier(rawValue: $0) }
     }
 
+    private func clearedAt(_ leg: Leg) -> Date? {
+        leg.stops.compactMap { record.record($0.id).lastCompleted }.max()
+    }
+
+    // MARK: Chapters
+
+    /// The scroll id of a unit's band. Prefixed so it can never collide with a stop id, which is
+    /// what `LearnHomeView` scrolls to from the outside.
+    private static func anchor(_ legId: String) -> String { "band:\(legId)" }
+
+    private func isExpanded(_ legId: String, focus: String?) -> Bool {
+        overrides[legId] ?? (legId == focus)
+    }
+
+    private func toggle(_ legId: String, focus: String?, proxy: ScrollViewProxy) {
+        Haptics.tap()
+        // Deliberately not inside `withAnimation`. What this controls is up to 27 rows arriving in
+        // or leaving a lazy stack, and animating that is the per-node entrance the design spec
+        // bans, paid all at once.
+        overrides[legId] = !isExpanded(legId, focus: focus)
+        // Both directions land on the band. Opening puts what was just revealed on screen; closing
+        // stops the scroll clamping somewhere arbitrary when the content under you disappears.
+        settle(proxy, on: Self.anchor(legId), anchor: .top, after: 0.03)
+    }
+
+    private func jump(to legId: String, proxy: ScrollViewProxy) {
+        Haptics.select()
+        // One unit open at a time from the index, plus whichever one the cursor is in. Reading
+        // through six units and leaving all six open rebuilds the 321 stop ribbon this exists to
+        // break up, which is the one thing the index must not do.
+        overrides = [legId: true]
+        settle(proxy, on: Self.anchor(legId), anchor: .top, after: 0.03)
+    }
+
+    /// Scrolls, then scrolls again a beat later.
+    ///
+    /// Never animated, so the correction is invisible when the first attempt was already right. A
+    /// lazy stack sizes rows it has not built from an estimate, so a hop of ten folded units lands
+    /// against estimates and then drifts as the real heights arrive. The second call is measured
+    /// against rows that now exist.
+    private func settle(_ proxy: ScrollViewProxy,
+                        on id: String,
+                        anchor: UnitPoint,
+                        after delay: Double) {
+        DispatchQueue.main.asyncAfter(deadline: .now() + delay) {
+            proxy.scrollTo(id, anchor: anchor)
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.2) {
+                proxy.scrollTo(id, anchor: anchor)
+            }
+        }
+    }
+
+    /// Where the learner already is, not where the course starts.
+    ///
+    /// The single most important thing this view does. At 321 stops, opening on stop one and asking
+    /// someone to go and find their place is the whole problem with a ribbon, and it is a problem
+    /// the fold only halves rather than solves.
+    private func land(_ proxy: ScrollViewProxy) {
+        guard let target = landingTarget else { return }
+        // A frame first: the stack is lazy and a row has to exist before it can be reached. It is a
+        // short hop rather than a walk past three hundred nodes, because every unit behind the
+        // cursor is one line tall by the time this runs.
+        settle(proxy, on: target, anchor: .center, after: 0.05)
+    }
+
+    /// The cursor node, or the band above it. A learner who has closed the unit they are on has no
+    /// cursor node on screen to land on, and the band is then the honest target.
+    private var landingTarget: String? {
+        guard let focus = focusLegId else { return cursorStopId }
+        guard let cursorStopId, isExpanded(focus, focus: focus) else { return Self.anchor(focus) }
+        return cursorStopId
+    }
+
     // MARK: Drawing the route
 
-    /// Once per course, ever. The whole path inks in from the top and the nodes fade up as the
-    /// line reaches them. Afterwards the path is simply there, which is why this is recorded in
-    /// the progress file rather than in view state.
+    /// Once per course, ever. The path inks in from the top of the open unit and the nodes fade up
+    /// as the line reaches them. Afterwards the path is simply there, which is why this is recorded
+    /// in the progress file rather than in view state.
     private func beginDrawIfOwed() {
         openLegIds = currentlyOpenLegIds
         guard progress.shouldDrawRoute(course.code) else { return }
@@ -126,12 +297,16 @@ struct CoursePathView: View {
     }
 
     /// How much of this row's segment is inked. Two sources, and they never overlap: the once per
-    /// course draw walks the whole path, a leg opening only touches the leg that just opened.
-    private func drawn(_ stop: Stop) -> CGFloat {
+    /// course draw walks the open unit, a leg opening only touches the leg that just opened.
+    ///
+    /// Measured within the unit rather than across the course, because across 321 stops the ink
+    /// front crossed a node every three milliseconds. That is not a line being drawn, it is a
+    /// flicker, and on a fresh course the two are identical anyway: the cursor is in the first leg.
+    private func drawn(_ stop: Stop, at position: Int, of count: Int) -> CGFloat {
         if unlockingLegId == stop.legId { return legDraw }
         guard routeDrawn < 1 else { return 1 }
-        let reached = routeDrawn * Double(course.stopCount)
-        return CGFloat(min(1, max(0, reached - Double(stop.index))))
+        let reached = routeDrawn * Double(max(1, count))
+        return CGFloat(min(1, max(0, reached - Double(position))))
     }
 
     // MARK: One stop
@@ -144,7 +319,7 @@ struct CoursePathView: View {
         let faded = isDone && WordScheduler.isFaded(stop, memory: memory)
         let offset = RoutePath.offset(for: index)
         let labelLeading = offset <= 0
-        let ink0 = drawn(stop)
+        let ink0 = drawn(stop, at: position, of: leg.stops.count)
 
         // The trail above a node belongs to the stop before it and the trail below to this one,
         // so a finished stop darkens the piece it actually walked. The first stop of a leg has no
@@ -277,14 +452,84 @@ struct CoursePathView: View {
     private func milestone(_ leg: Leg, ink: LegInk) -> some View {
         if let last = leg.stops.last {
             let earned = leg.stops.allSatisfy { record.isPlayed($0.id) }
+            let ink0 = drawn(last, at: leg.stops.count - 1, of: leg.stops.count)
             LegMilestone(leg: leg,
                          ink: ink,
                          isEarned: earned,
                          tier: leg.isPrologue ? nil : legTier(leg),
-                         date: earned ? leg.stops.compactMap { record.record($0.id).lastCompleted }.max() : nil,
+                         date: earned ? clearedAt(leg) : nil,
                          entryOffset: RoutePath.offset(for: last.index),
-                         drawn: drawn(last))
-                .opacity(drawn(last) < 0.5 ? Double(drawn(last) * 2) : 1)
+                         drawn: ink0)
+                .opacity(ink0 < 0.5 ? Double(ink0 * 2) : 1)
         }
+    }
+
+    // MARK: What a leg is, derived once
+
+    /// Done counts for every leg in one pass, because the band, the folded strip and the index all
+    /// want them and 321 lookups is not a thing to do three times over.
+    private static func doneCounts(_ course: Course, record: CourseProgress) -> [String: Int] {
+        var out: [String: Int] = [:]
+        out.reserveCapacity(course.legs.count)
+        for leg in course.legs {
+            out[leg.id] = leg.stops.reduce(into: 0) { $0 += record.isPlayed($1.id) ? 1 : 0 }
+        }
+        return out
+    }
+
+    private static func strengths(_ course: Course, record: CourseProgress) -> [String: Double] {
+        var out: [String: Double] = [:]
+        for leg in course.legs {
+            if let value = WordScheduler.legStrength(leg, memory: record.memory) {
+                out[leg.id] = value
+            }
+        }
+        return out
+    }
+
+    /// Which number each unit is, and which level it teaches.
+    private static func chapterMarks(_ course: Course) -> [String: ChapterMark] {
+        var out: [String: ChapterMark] = [:]
+        var unit = 0
+        for leg in course.legs {
+            let numbered = !leg.isPrologue && !isFinale(leg)
+            if numbered { unit += 1 }
+            out[leg.id] = ChapterMark(ordinal: numbered ? unit : nil, level: level(of: leg))
+        }
+        return out
+    }
+
+    /// Departure: one stop, and that stop is the departure. Recognised from the leg's content
+    /// rather than from its id, because the id is minted by `GameCourseBuilder` and belongs to it.
+    /// The prologue and Departure are the covers of the journey rather than chapters of it, so
+    /// neither takes a unit number.
+    private static func isFinale(_ leg: Leg) -> Bool {
+        leg.stops.count == 1 && leg.stops.first?.kind == .departure
+    }
+
+    /// The CEFR level a leg teaches, read back off the ids its own stops carry.
+    ///
+    /// `Leg` does not have one. COURSES.md 3.4 puts `cefr` on the unit and section 4 maps a unit
+    /// onto a leg without carrying it across. It is not lost, though: an authored sentence id is
+    /// `es.s.a1.0042` and a grammar point id is `es.g.a1.estar-location`, both content addressed
+    /// and both stating the level in the same position. A phrasebook course ships no id in that
+    /// shape and gets no level at all, which is right, because it has no CEFR to state and a
+    /// guessed one would be worse than none.
+    private static func level(of leg: Leg) -> String? {
+        for stop in leg.stops {
+            for raw in stop.stringIds + stop.pointIds {
+                // A `UsableString` id keeps the `s:` prefix `GameStrings` gives it. A grammar
+                // point id is the authored id verbatim, with no prefix at all.
+                let body = raw.hasPrefix("s:") ? String(raw.dropFirst(2)) : raw
+                let parts = body.split(separator: ".")
+                guard parts.count == 4, parts[1] == "s" || parts[1] == "g" else { continue }
+                let text = parts[2].uppercased()
+                guard text.count == 2,
+                      let band = text.first, "ABC".contains(band),
+                      let step = text.last, "123".contains(step) else { continue }
+                return text
+            }
+        }
+        return nil
     }
 }

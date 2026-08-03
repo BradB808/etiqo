@@ -23,7 +23,8 @@ import Foundation
 /// The report is printed and also written to the app's Documents directory as
 /// `game-selftest.txt`, because a simulator run's stdout is not reliably readable from a script.
 /// `SIMCTL_CHILD_ETIQO_GAME_SELFTEST_CODES=japanese,arabic,zulu` narrows it to a subset while
-/// iterating; the codes are the keys of `lexicons.json`, which are language names, not ISO codes.
+/// iterating; the codes are the keys of `lexicons.json` and of `courses-manifest.json`, which are
+/// language names, not ISO codes.
 enum GameSelfTest {
 
     /// Which of the eight required assertions a failure belongs to. Named rather than numbered in
@@ -100,7 +101,13 @@ enum GameSelfTest {
         // one fails the rest of the numbers are beside the point.
         report.globalFailures += persistenceFailures()
 
-        let wanted = codes ?? content.lexicons.keys.sorted()
+        // The corpus was exactly the keys of `lexicons.json`, because every course was built from
+        // one. An authored course is keyed to a code some country lists and needs no lexicon
+        // entry at all, so a course file for a code `lexicons.json` does not carry would have been
+        // audited by nobody and reported as nothing, which is the one outcome a harness must never
+        // produce. Both pilots happen to be in both, so today this union changes no number.
+        let wanted = codes ?? Set(content.lexicons.keys)
+            .union(content.courseManifest?.codes ?? []).sorted()
         for code in wanted {
             guard let course = LanguageCatalog.course(for: code, content: content) else {
                 report.missingCodes.append(code)
@@ -144,11 +151,27 @@ enum GameSelfTest {
             fails.append(Failure(check: check, code: course.code, site: site, detail: detail))
         }
 
+        // Which of the two content sources this route actually came from. Almost every assertion
+        // below is the same either way; the handful that are not are the ones that were written
+        // against fifty words in eight categories and have no meaning for a twelve unit course.
+        let file = authoredFile(for: course, content: content)
+
+        // Where a stop sits, in the words somebody fixing it would search for. A stop id names its
+        // unit on the authored route and its leg ordinal on the phrasebook one, and neither says
+        // which lesson it is, so the leg and the stop kind go in the message rather than being
+        // looked up afterwards.
+        let legTitles = Dictionary(course.legs.map { ($0.id, $0.title) }, uniquingKeysWith: { a, _ in a })
+        func placement(_ stop: Stop) -> String {
+            "\(stop.kind.rawValue) stop in \(stop.legId) \"\(legTitles[stop.legId] ?? stop.legId)\""
+        }
+
         // 1. Structure.
         let legs = course.legs
         let stops = course.stops
-        if legs.count < Limits.minLegs {
-            fail(.structure, course.code, "has \(legs.count) legs, expected at least \(Limits.minLegs)")
+        let minLegs = Limits.legFloor(authoredUnits: file?.units.count)
+        if legs.count < minLegs {
+            fail(.structure, course.code, "has \(legs.count) legs, expected at least \(minLegs)"
+                 + (file == nil ? "" : " (one per authored unit, plus departure)"))
         }
         if stops.count < Limits.minStops {
             fail(.structure, course.code, "has \(stops.count) stops, expected at least \(Limits.minStops)")
@@ -208,21 +231,31 @@ enum GameSelfTest {
 
                 // 2. Coverage.
                 if exercises.isEmpty {
-                    fail(.coverage, site, "produced no exercises at all")
+                    fail(.coverage, site, "produced no exercises at all (\(placement(stop)))")
                     continue
                 }
                 if gradedCount == 0 {
-                    fail(.coverage, site, "produced \(exercises.count) exercises, none of them graded")
+                    fail(.coverage, site, "produced \(exercises.count) exercises,"
+                         + " none of them graded (\(placement(stop)))")
                 }
                 // The planner is allowed to shorten a stop the gap rule cannot schedule, so an
                 // exact slot match is not the assertion. What must hold is that a stop is still
                 // a lesson: enough graded questions to be worth opening, and not a fraction of
                 // what it advertised.
                 r.coverage.append(CoverageSample(site: site, graded: gradedCount, slots: stop.slotCount))
+                //
+                // Both thresholds are deliberately the same for an authored course as for a
+                // phrasebook one. Neither is a statement about where the content came from: a stop
+                // with one graded question is not a lesson whoever wrote it, and `slotCount` is
+                // what the *builder* advertised for this stop, so filling half of it means the
+                // builder promised a length its own templates could not fill. Relaxing either for
+                // authored content would turn a builder bug into a passing number.
                 if gradedCount < Limits.minGraded {
-                    fail(.coverage, site, "only \(gradedCount) graded questions, needs \(Limits.minGraded)")
+                    fail(.coverage, site, "only \(gradedCount) graded questions, needs \(Limits.minGraded)"
+                         + " (\(placement(stop)))")
                 } else if Double(gradedCount) < Double(stop.slotCount) * Limits.minFill {
-                    fail(.coverage, site, "filled \(gradedCount) of \(stop.slotCount) slots, under \(Int(Limits.minFill * 100))%")
+                    fail(.coverage, site, "filled \(gradedCount) of \(stop.slotCount) slots,"
+                         + " under \(Int(Limits.minFill * 100))% (\(placement(stop)))")
                 }
 
                 for ex in exercises {
@@ -276,7 +309,7 @@ enum GameSelfTest {
 
         // 11. The string pool. Per course rather than per stop: it is a property of the bundle,
         // and asserting it once per stop per tier said the same thing four hundred times.
-        for detail in stringPoolFailures(course) { fail(.stringPool, course.code, detail) }
+        for detail in stringPoolFailures(course, authored: file) { fail(.stringPool, course.code, detail) }
 
         r.failures = fails
         return r
@@ -286,6 +319,25 @@ enum GameSelfTest {
         /// Eight word legs plus the sounds and script prologue. A course that lost one lost a
         /// category of vocabulary with it.
         static let minLegs = 8
+
+        /// The same assertion for a route that has no eight category spine to lose.
+        ///
+        /// COURSES.md section 6.1 builds one leg per authored unit plus the departure leg, and the
+        /// prologue in front of them when the language has a script. So the expectation is derived
+        /// from the file rather than fixed: a three unit probe legitimately has five legs and a
+        /// twelve unit course has fourteen, and holding either to eight tests the phrasebook's
+        /// shape instead of this one.
+        ///
+        /// Deriving it rather than lowering it is what keeps this a real check. `units + 1` fails
+        /// the moment the builder drops a unit on the floor, which is the authored equivalent of
+        /// the lost category the constant was written to catch, and it is a tighter net than 8
+        /// ever was. The prologue is not counted: a Latin script course with no `scriptIds` has
+        /// none, and demanding one would fail every course that needs no alphabet.
+        static func legFloor(authoredUnits: Int?) -> Int {
+            guard let authoredUnits else { return minLegs }
+            return authoredUnits + 1
+        }
+
         /// Section 3.4's floor. Below this the path is not a route, it is a list.
         static let minStops = 20
         /// Fewer graded questions than this is not a lesson, whatever the stop advertised.
@@ -823,27 +875,151 @@ enum GameSelfTest {
         return ["an item is touched \(most) times across \(exercises.count) items, which the gap cannot schedule"]
     }
 
+    // MARK: Which content source built this route
+
+    /// The course file this route was actually built from, or nil when it came from the fifty word
+    /// phrasebook.
+    ///
+    /// Asked of the built course rather than of `Resources`. `LanguageCatalog` falls through to the
+    /// phrasebook route when a file decodes but cannot be turned into a path, and a course that
+    /// fell through has to be held to the phrasebook's shape whatever is sitting on disk. One leg
+    /// per unit is what the authored path builds and its leg ids are minted from the unit ids, so a
+    /// leg carrying a unit id is the evidence.
+    ///
+    /// One match is enough on purpose. Requiring all of them would make a builder that dropped a
+    /// unit look like a phrasebook course, and the harness would then report the wrong failure for
+    /// the one bug this is most useful for finding.
+    private static func authoredFile(for course: Course, content: ContentStore) -> CourseFile? {
+        guard let file = content.authoredCourse(course.code), !file.units.isEmpty else { return nil }
+        let legIds = Set(course.legs.map(\.id))
+        let built = file.units.contains { legIds.contains(CourseBuilder.legId(code: course.code, slug: $0.id)) }
+        return built ? file : nil
+    }
+
     // MARK: 11. The string pool
 
-    /// Two to six tokens, no repeat, and the display is text the bundle actually ships. The last
-    /// one is the assertion that matters: the app never constructs native text.
-    private static func stringPoolFailures(_ course: Course) -> [String] {
+    /// Every string this course's own resource files literally contain, split by which of the two
+    /// forms a display is drawn from.
+    ///
+    /// Built once per course. The check compares 627 displays against 297 words on Spanish, and a
+    /// linear scan per display turned a per-course property into a nested loop.
+    private struct ShippedText {
+        var native: Set<String> = []
+        var roman: Set<String> = []
+
+        mutating func add(native n: String, roman r: String) {
+            if !n.isEmpty { native.insert(n) }
+            if !r.isEmpty { roman.insert(r) }
+        }
+
+        /// Verbatim, never normalised. The whole point is that the string on screen is the string
+        /// a human typed into a resource file, and a comparison that folds case, diacritics and
+        /// punctuation away would pass text nobody wrote.
+        func contains(_ display: String, romanised: Bool) -> Bool {
+            romanised ? roman.contains(display) : native.contains(display)
+        }
+    }
+
+    private static func shippedText(_ course: Course, authored: CourseFile?) -> ShippedText {
+        var out = ShippedText()
+        for word in course.lexicon.words { out.add(native: word.native, roman: word.roman) }
+        for phrase in course.phrases { out.add(native: phrase.phrase.native, roman: phrase.phrase.roman) }
+        // The third source, and the reason this check read 885 failures against two courses that
+        // ship almost nothing but authored text: a sentence lives in `course-<code>.json`, which
+        // the phrasebook has no equivalent of, so the pool knew only two of the three places
+        // authored text can come from.
+        //
+        // Read from the file, never from `course.capabilities.strings`. Comparing the built pool
+        // against itself would pass by construction and this check would be proving nothing; the
+        // file's own `native` and `roman` are the reviewed text, and a builder that re-joins its
+        // tokens, drops a character or reaches for the wrong one of the two forms still fails here.
+        for sentence in authored?.sentences ?? [] {
+            out.add(native: sentence.native, roman: sentence.roman)
+        }
+        return out
+    }
+
+    /// Enough tokens to have an order, a tokenisation the pool builder can vouch for, and a display
+    /// that is text the bundle actually ships. The last one is the assertion that matters, and it
+    /// is the same for both content sources: the app never constructs native text.
+    private static func stringPoolFailures(_ course: Course, authored: CourseFile?) -> [String] {
+        let shipped = shippedText(course, authored: authored)
+        var out = course.capabilities.strings.flatMap { stringPoolFailures($0, shipped: shipped) }
+        out += stringPoolControlFailures(course, shipped: shipped)
+        return out
+    }
+
+    /// One string against the bundle. Split out from the loop so the negative control below can
+    /// run the real predicate rather than a second copy of it that could agree with itself.
+    private static func stringPoolFailures(_ s: UsableString, shipped: ShippedText) -> [String] {
         var out: [String] = []
-        for s in course.capabilities.strings {
-            if s.tokens.count < GameStrings.minTokens || s.tokens.count > GameStrings.maxTokens {
+
+        // The floor holds for everyone: below two tokens there is no order to learn, whoever wrote
+        // them, and both pool builders enforce it, so this asserts the builder rather than the
+        // content.
+        if s.tokens.count < GameStrings.minTokens {
+            out.append("\(s.id) has \(s.tokens.count) tokens")
+        }
+
+        // The ceiling and the no-repeat rule are `GameStrings.split()`'s two refusals, and they are
+        // refusals about a tokenisation *the app manufactured*. Past six tokens the app cannot know
+        // which of several grammatical orderings it would be marking wrong, and a token it repeated
+        // makes a tray it cannot vouch for. An authored token list is the reviewed evidence for
+        // both, carries `source` and `verifiedBy`, and `CourseBuilder.authoredStrings` admits it
+        // for exactly that reason, so re-asserting the splitter's caution against it fails the file
+        // for a rule that was never about the file.
+        //
+        // Nothing downstream is left unguarded by dropping them here. `AnswerChecker.tilesMatch`
+        // resolves a placed tile id to its text before comparing, so two tiles reading "de" are
+        // interchangeable and either order grades correct; `GameStrings.clozeDistractors` excludes
+        // every token of the string itself, so the second occurrence can never be offered as a
+        // wrong answer to its own gap. And check 3 asserts answerability on the built exercise, so
+        // an ambiguity that does reach a learner is caught where it happens rather than assumed
+        // away here.
+        if s.sentenceId == nil {
+            if s.tokens.count > GameStrings.maxTokens {
                 out.append("\(s.id) has \(s.tokens.count) tokens")
             }
             if Set(s.tokens.map(AnswerChecker.normalise)).count != s.tokens.count {
                 out.append("\(s.id) repeats a token")
             }
-            let shipped = s.isRomanised
-                ? course.lexicon.words.contains { $0.roman == s.display }
-                    || course.phrases.contains { $0.phrase.roman == s.display }
-                : course.lexicon.words.contains { $0.native == s.display }
-                    || course.phrases.contains { $0.phrase.native == s.display }
-            if !shipped { out.append("\(s.id) display is not verbatim in the bundle") }
+        }
+
+        if !shipped.contains(s.display, romanised: s.isRomanised) {
+            out.append("\(s.id) display is not verbatim in the bundle")
         }
         return out
+    }
+
+    /// The negative control, run once per course.
+    ///
+    /// A safety check that has just been widened is a safety check somebody has to prove still
+    /// fails, and the widening was real: `course-<code>.json` now counts as the bundle. So the
+    /// audit fabricates a string no file contains and asserts the check rejects it. If this ever
+    /// comes back clean the pool check has been loosened into a no-op and the app can ship native
+    /// text a human never wrote, which is the failure the check exists to make impossible.
+    private static func stringPoolControlFailures(_ course: Course, shipped: ShippedText) -> [String] {
+        // A string the check is already happy with, so the mutation is the only thing that can
+        // change the verdict.
+        guard let clean = course.capabilities.strings.first(where: {
+            stringPoolFailures($0, shipped: shipped).isEmpty
+        }) else { return [] }
+
+        // Nearly right rather than nonsense, because a display that is one character off is what a
+        // builder that re-cases or re-joins its tokens actually produces. U+FFFD is the character
+        // no course file can legitimately contain: it is what a decoder emits when the bytes were
+        // not text, so no author can have typed it.
+        let invented = UsableString(id: clean.id,
+                                    source: clean.source,
+                                    tokens: clean.tokens,
+                                    display: clean.display + "\u{FFFD}",
+                                    gloss: clean.gloss,
+                                    isRomanised: clean.isRomanised,
+                                    native: clean.native,
+                                    context: clean.context,
+                                    category: clean.category)
+        guard stringPoolFailures(invented, shipped: shipped).isEmpty else { return [] }
+        return ["the pool check accepted a display no file contains, so it is proving nothing"]
     }
 
     // MARK: 8. Persistence
