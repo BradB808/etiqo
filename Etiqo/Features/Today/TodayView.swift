@@ -22,19 +22,23 @@ struct TodayView: View {
     private var dailyCountry: Country? { content.countryOfTheDay(for: DayIndex.today()) }
 
     var body: some View {
+        // The gutter sits on each section rather than on the column, because the carousel below
+        // has to reach both screen edges. Insetting the column and then cancelling that inset with
+        // negative padding makes the carousel wider than the column it lives in, and a child wider
+        // than the column is what lets the page itself be dragged sideways.
         ScrollView {
             VStack(alignment: .leading, spacing: CU.S.xl) {
-                greetingHeader
-                levelCard
+                greetingHeader.cuGutter()
+                levelCard.cuGutter()
 
                 if !progress.challengeDoneToday {
-                    dailyChallengeCard
+                    dailyChallengeCard.cuGutter()
                 } else {
-                    challengeDoneCard
+                    challengeDoneCard.cuGutter()
                 }
 
                 if let focus = focusCountry {
-                    focusSection(focus)
+                    focusSection(focus).cuGutter()
                 }
 
                 if !recentCountries.isEmpty {
@@ -42,15 +46,14 @@ struct TodayView: View {
                 }
 
                 if let daily = dailyCountry, daily.id != focusCountry?.id {
-                    countryOfTheDaySection(daily)
+                    countryOfTheDaySection(daily).cuGutter()
                 }
 
                 essentialsSection
-                exploreNudge
+                exploreNudge.cuGutter()
 
                 Color.clear.frame(height: 12)
             }
-            .cuGutter()
             .padding(.top, CU.S.xs)
         }
         .background(CU.C.surface0)
@@ -220,9 +223,11 @@ struct TodayView: View {
 
     // MARK: Continue
 
+    /// The one section that runs to both screen edges, so it is laid out at full width and the
+    /// gutter is carried by its header and by the row of cards instead.
     private var continueSection: some View {
         VStack(alignment: .leading, spacing: CU.S.sm) {
-            SectionHeader(title: "Pick up where you left off")
+            SectionHeader(title: "Pick up where you left off").cuGutter()
             ScrollView(.horizontal, showsIndicators: false) {
                 HStack(spacing: CU.S.sm) {
                     ForEach(recentCountries) { c in
@@ -235,7 +240,6 @@ struct TodayView: View {
                 .padding(.horizontal, CU.S.gutter)
                 .padding(.vertical, 4)
             }
-            .padding(.horizontal, -CU.S.gutter)
         }
     }
 
@@ -260,6 +264,8 @@ struct TodayView: View {
             return source.essentialRules.prefix(3).map { (source, $0) }
         }()
 
+        // The gutter goes inside the condition so an absent section stays truly empty and the
+        // column does not space around it.
         return Group {
             if let source, !rules.isEmpty {
                 VStack(alignment: .leading, spacing: CU.S.sm) {
@@ -270,6 +276,7 @@ struct TodayView: View {
                         }
                     }
                 }
+                .cuGutter()
             }
         }
     }

@@ -5,10 +5,31 @@ import Observation
 //
 // Each module carries a review interval. Mastery is modelled recall, not a checkbox,
 // so "I read it three months ago" and "I read it today" are honestly different.
+//
+// Every persisted struct below hand writes `init(from:)` with `decodeIfPresent` and a default
+// for every key, for the reason already written down in `GameProgress.swift`: Swift's synthesized
+// decoder calls `decode(_:forKey:)` for non-optional properties and never consults the property's
+// default, so a file written by an older build throws `.keyNotFound`, `ProgressStore.init` falls
+// back to a blank `UserProgress`, and somebody's two hundred destinations are gone. The rule was
+// stated there and not applied here, and a save file from before `modulesOpened` existed really
+// did reset on launch. Never let these be synthesized.
 
 struct ModuleMemory: Codable, Hashable {
     var strength: Double = 10          // days
     var lastReviewed: Date = Date()
+
+    init(strength: Double = 10, lastReviewed: Date = Date()) {
+        self.strength = strength
+        self.lastReviewed = lastReviewed
+    }
+
+    enum CodingKeys: String, CodingKey { case strength, lastReviewed }
+
+    init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        strength = try c.decodeIfPresent(Double.self, forKey: .strength) ?? 10
+        lastReviewed = try c.decodeIfPresent(Date.self, forKey: .lastReviewed) ?? Date()
+    }
 
     static let ladder: [Double] = [10, 20, 45, 90, 180]
 
@@ -32,6 +53,25 @@ struct ReviewCard: Codable, Hashable, Identifiable {
     var questionId: String
     var box: Int = 1                   // 1 → +1 day, 2 → +3 days, 3 → +7 days
     var dueDay: Int
+
+    init(countryId: String, questionId: String, box: Int = 1, dueDay: Int) {
+        self.countryId = countryId
+        self.questionId = questionId
+        self.box = box
+        self.dueDay = dueDay
+    }
+
+    enum CodingKeys: String, CodingKey { case countryId, questionId, box, dueDay }
+
+    /// The two ids and the due day identify the card, so those stay required: a card missing one
+    /// of them is not a card. Only `box` carries a default here.
+    init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        countryId = try c.decode(String.self, forKey: .countryId)
+        questionId = try c.decode(String.self, forKey: .questionId)
+        box = try c.decodeIfPresent(Int.self, forKey: .box) ?? 1
+        dueDay = try c.decode(Int.self, forKey: .dueDay)
+    }
 
     var id: String { "\(countryId)|\(questionId)" }
     static let intervals = [1, 1, 3, 7]
@@ -99,6 +139,30 @@ struct CountryProgress: Codable, Hashable {
     var lastStudied: Date? = nil
     var isFavourite: Bool = false
 
+    init() {}
+
+    enum CodingKeys: String, CodingKey {
+        case rulesRead, modulesOpened, memory, phrasesLearned
+        case bestQuizPercent, lastQuizPercent, quizAttempts
+        case stampedAt, sealedAt, sealCheckPassedAt, lastStudied, isFavourite
+    }
+
+    init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        rulesRead = try c.decodeIfPresent(Set<String>.self, forKey: .rulesRead) ?? []
+        modulesOpened = try c.decodeIfPresent(Set<String>.self, forKey: .modulesOpened) ?? []
+        memory = try c.decodeIfPresent([String: ModuleMemory].self, forKey: .memory) ?? [:]
+        phrasesLearned = try c.decodeIfPresent(Set<String>.self, forKey: .phrasesLearned) ?? []
+        bestQuizPercent = try c.decodeIfPresent(Int.self, forKey: .bestQuizPercent) ?? 0
+        lastQuizPercent = try c.decodeIfPresent(Int.self, forKey: .lastQuizPercent) ?? 0
+        quizAttempts = try c.decodeIfPresent(Int.self, forKey: .quizAttempts) ?? 0
+        stampedAt = try c.decodeIfPresent(Date.self, forKey: .stampedAt)
+        sealedAt = try c.decodeIfPresent(Date.self, forKey: .sealedAt)
+        sealCheckPassedAt = try c.decodeIfPresent(Date.self, forKey: .sealCheckPassedAt)
+        lastStudied = try c.decodeIfPresent(Date.self, forKey: .lastStudied)
+        isFavourite = try c.decodeIfPresent(Bool.self, forKey: .isFavourite) ?? false
+    }
+
     /// Mean modelled recall across all 8 modules. Modules never completed count as zero.
     func mastery(at now: Date = Date()) -> Double {
         let total = ModuleCategory.allCases.count
@@ -114,6 +178,21 @@ struct CountryProgress: Codable, Hashable {
 
     var allModulesCompleted: Bool { memory.count >= ModuleCategory.allCases.count }
     var allModulesOpened: Bool { modulesOpened.count >= ModuleCategory.allCases.count }
+
+    /// Modules still to finish. Opening one does not count, only reading every rule in it does,
+    /// which is the same bar `allModulesCompleted` and the stamp already use.
+    var modulesRemaining: Int { max(0, ModuleCategory.allCases.count - memory.count) }
+
+    /// The country quiz is the route to a stamp, so it opens only once the whole brief is read.
+    /// The seal check is deliberately not this: it is a delayed recall test for a country that
+    /// has already been stamped, and stamping proves the modules were finished.
+    var quizUnlocked: Bool { allModulesCompleted }
+
+    /// One sentence, shared by every screen that offers the quiz, so the lock never explains
+    /// itself two different ways.
+    var quizLockReason: String {
+        "Finish all \(ModuleCategory.allCases.count) modules to unlock the quiz. \(modulesRemaining) to go."
+    }
 
     /// A stamp, once earned, is permanent: it records "I learned this", not "I'd pass right now".
     func state(at now: Date = Date()) -> CountryState {
@@ -170,6 +249,43 @@ struct UserProgress: Codable {
     /// existed still decodes, and nobody's country progress is wiped on the update. Everything
     /// else nests inside `LanguageProgress`, which hand-writes its decoder for the same reason.
     var language: LanguageProgress? = nil
+
+    init() {}
+
+    enum CodingKeys: String, CodingKey {
+        case miles, countries, badges, reviewQueue
+        case currentStreak, longestStreak, lastActiveDay, streakFreezes
+        case history, lastChallengeDay
+        case totalCorrect, totalAnswered, perfectQuizzes, bestCombo
+        case homeCountryId, focusCountryId, hasOnboarded, hasSeenIntro
+        case soundEnabled, hapticsEnabled, reduceCelebration, language
+    }
+
+    init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        miles = try c.decodeIfPresent(Int.self, forKey: .miles) ?? 0
+        countries = try c.decodeIfPresent([String: CountryProgress].self, forKey: .countries) ?? [:]
+        badges = try c.decodeIfPresent([String: Date].self, forKey: .badges) ?? [:]
+        reviewQueue = try c.decodeIfPresent([ReviewCard].self, forKey: .reviewQueue) ?? []
+        currentStreak = try c.decodeIfPresent(Int.self, forKey: .currentStreak) ?? 0
+        longestStreak = try c.decodeIfPresent(Int.self, forKey: .longestStreak) ?? 0
+        lastActiveDay = try c.decodeIfPresent(Int.self, forKey: .lastActiveDay)
+        streakFreezes = try c.decodeIfPresent(Int.self, forKey: .streakFreezes) ?? 2
+        history = try c.decodeIfPresent([DailyRecord].self, forKey: .history) ?? []
+        lastChallengeDay = try c.decodeIfPresent(Int.self, forKey: .lastChallengeDay)
+        totalCorrect = try c.decodeIfPresent(Int.self, forKey: .totalCorrect) ?? 0
+        totalAnswered = try c.decodeIfPresent(Int.self, forKey: .totalAnswered) ?? 0
+        perfectQuizzes = try c.decodeIfPresent(Int.self, forKey: .perfectQuizzes) ?? 0
+        bestCombo = try c.decodeIfPresent(Int.self, forKey: .bestCombo) ?? 0
+        homeCountryId = try c.decodeIfPresent(String.self, forKey: .homeCountryId)
+        focusCountryId = try c.decodeIfPresent(String.self, forKey: .focusCountryId)
+        hasOnboarded = try c.decodeIfPresent(Bool.self, forKey: .hasOnboarded) ?? false
+        hasSeenIntro = try c.decodeIfPresent(Bool.self, forKey: .hasSeenIntro) ?? false
+        soundEnabled = try c.decodeIfPresent(Bool.self, forKey: .soundEnabled) ?? true
+        hapticsEnabled = try c.decodeIfPresent(Bool.self, forKey: .hapticsEnabled) ?? true
+        reduceCelebration = try c.decodeIfPresent(Bool.self, forKey: .reduceCelebration) ?? false
+        language = try c.decodeIfPresent(LanguageProgress.self, forKey: .language)
+    }
 
     var accuracy: Double { totalAnswered == 0 ? 0 : Double(totalCorrect) / Double(totalAnswered) }
 }

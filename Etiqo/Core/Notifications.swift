@@ -19,7 +19,8 @@ import UserNotifications
 //   4. The send time is the user's own habit, not a hardcoded evening slot.
 //   5. Ignore three in a row of one kind and that kind goes quiet for ten days.
 //
-// Permission is asked at an earned moment, never at launch: see `askIfEarned`.
+// Permission is asked once, inside onboarding, and only after a step that has already said all of
+// the above in the app's own voice: see `askDuringOnboarding`.
 
 // MARK: - Kinds
 
@@ -289,21 +290,26 @@ final class NotificationScheduler {
         authorization = await UNUserNotificationCenter.current().notificationSettings().authorizationStatus
     }
 
-    /// Asked once, and only from a moment that has earned it: the user has just finished
-    /// something and there is now a real reason to come back. A cold prompt at launch is how an
-    /// app gets denied permanently, and there is no second chance to ask.
-    func askIfEarned(snapshot: NotificationSnapshot) async {
+    /// Asked once, from the reminders step of onboarding, and never before it. The iOS dialog is
+    /// a one-shot question that says nothing but the app's name, and a denial is permanent, so
+    /// the priming step ahead of it does the explaining and this only carries the answer.
+    ///
+    /// `hasAsked` is the guard that survives reinstall of the view tree and upgrade from the
+    /// build that asked at an earned moment: somebody who has already answered is never asked a
+    /// second time, whatever they answered.
+    ///
+    /// Nothing is scheduled afterwards on purpose. A user this new has no streak, no review queue
+    /// and nothing finished, so the planner has nothing honest to say yet; the first real queue is
+    /// built when the app is backgrounded.
+    func askDuringOnboarding() async {
         await refreshAuthorization()
         guard !state.hasAsked, authorization == .notDetermined else { return }
-        // Written before the await so a second earned moment arriving while the system sheet is
-        // up cannot queue a second request.
+        // Written before the await so a second tap arriving while the system sheet is up cannot
+        // queue a second request.
         state.hasAsked = true
         save()
         _ = try? await UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .sound])
         await refreshAuthorization()
-        // Granted at a moment worth scheduling from, so schedule now rather than waiting for the
-        // app to be backgrounded.
-        await apply(plan(snapshot))
     }
 
     /// The user turned the master switch on from Settings while iOS had never been asked. That is
@@ -740,22 +746,6 @@ extension NotificationSnapshot {
         let cal = Calendar.current
         // Newest first, capped: a habit from two years ago is not this person's habit.
         return dates.sorted(by: >).prefix(60).map { cal.component(.hour, from: $0) }
-    }
-}
-
-extension ProgressStore {
-
-    /// A count of things finished that give a real reason to come back. Used only as a change
-    /// signal for when to ask for notification permission, never as a level: an existing user
-    /// whose count is already high must not be prompted at launch, only after their next one.
-    var earnedMomentCount: Int {
-        var n = data.countries.values.reduce(0) { $0 + $1.memory.count }
-        n += data.badges.count
-        n += data.history.filter(\.challengeDone).count
-        n += language.courses.values.reduce(0) { total, course in
-            total + course.stops.values.reduce(0) { $0 + $1.completions }
-        }
-        return n
     }
 }
 

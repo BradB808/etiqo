@@ -68,6 +68,10 @@ struct SettingsView: View {
                     // the setting that matters is one screen away in iOS.
                     deniedNotice
                 } else {
+                    // The ask now happens once, during setup. Somebody who said not now there has
+                    // never seen the iOS dialog, and the master switch below is already on, so
+                    // flicking it is not the way back. This is.
+                    if notifications.isUndecided { undecidedNotice }
                     Toggle(isOn: Binding(
                         get: { notifications.state.enabled },
                         set: { notifications.setEnabled($0, snapshot: notificationSnapshot) }
@@ -256,13 +260,24 @@ struct SettingsView: View {
         .padding(.vertical, CU.S.xxs)
     }
 
+    private var undecidedNotice: some View {
+        VStack(alignment: .leading, spacing: CU.S.sm) {
+            settingLabel("bell.badge", "iOS hasn't been asked yet",
+                         "Your choices below are ready to go, but nothing can be delivered until iOS allows it.")
+            SecondaryButton(title: "Allow reminders", symbol: "bell.fill") {
+                Task { await notifications.requestFromSettings(snapshot: notificationSnapshot) }
+            }
+        }
+        .padding(.vertical, CU.S.xxs)
+    }
+
     private var reminderFooter: String {
         let rules = "At most one a day, never between 10pm and 8am, and never on a day you have already opened Etiqo. The time comes from when you usually learn, not a fixed evening slot. Ignore three of one kind in a row and that kind goes quiet for ten days."
         if notifications.isDenied {
             return "Your choices are remembered for when notifications are allowed again. \(rules)"
         }
         if notifications.isUndecided {
-            return "iOS will ask for permission the first time you finish something worth coming back for, not at launch. \(rules)"
+            return "Nothing is scheduled until iOS has been asked to allow it. \(rules)"
         }
         return "\(rules) Every one is worked out and scheduled on this iPhone. Nothing is sent to a server, because there isn't one."
     }

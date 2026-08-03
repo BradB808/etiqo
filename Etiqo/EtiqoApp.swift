@@ -92,18 +92,6 @@ struct RootView: View {
                 break
             }
         }
-        .onChange(of: progress.earnedMomentCount) { old, new in
-            // Asked only when something has just been finished, so there is a real reason to come
-            // back. A user who already had progress when this shipped is caught by the same edge,
-            // on their next completion, rather than being cold prompted at launch.
-            guard new > old else { return }
-            Task {
-                // Long enough for the celebration to land and be read first. A permission sheet
-                // on top of confetti gets dismissed without being looked at.
-                try? await Task.sleep(for: .seconds(1.6))
-                await notifications.askIfEarned(snapshot: notificationSnapshot)
-            }
-        }
     }
 }
 

@@ -217,7 +217,14 @@ extension Font {
     static var cuCallout: Font { .system(size: scaled(15, .callout, 1.6), weight: .regular) }
     static var cuLabel: Font { .system(size: scaled(14, .subheadline, 1.6), weight: .semibold, design: .rounded) }
     static var cuCaption: Font { .system(size: scaled(12.5, .caption1, 1.7), weight: .medium, design: .rounded) }
-    static var cuMicro: Font { .system(size: scaled(11, .caption2, 1.7), weight: .bold, design: .rounded) }
+    static var cuMicro: Font { .system(size: cuMicroSize, weight: .bold, design: .rounded) }
+
+    /// The point size `.cuMicro` is rendering at right now.
+    ///
+    /// Shapes that have to hold a word rather than merely sit next to one need the number the
+    /// font is actually using. A circle measured in raw points keeps its 88pt while the word
+    /// inside it grows to 1.7 times its size, and the word wins.
+    static var cuMicroSize: CGFloat { scaled(11, .caption2, 1.7) }
     static func cuStat(_ size: CGFloat) -> Font {
         .system(size: scaled(size, .title2, 1.3), weight: .heavy, design: .rounded).monospacedDigit()
     }

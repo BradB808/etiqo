@@ -3,17 +3,38 @@ import SwiftUI
 struct OnboardingView: View {
     @Environment(ContentStore.self) private var content
     @Environment(ProgressStore.self) private var progress
+    @Environment(NotificationScheduler.self) private var notifications
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+    /// The acknowledgement is a compliance requirement and is always the last thing before the
+    /// arrival, so anything new goes in front of it.
+    private enum Step: Hashable {
+        case explainer, home, destinations, reminders, acknowledgement
+    }
 
     @State private var step = 0
     @State private var home: String?
     @State private var destinations: [String] = []
     @State private var arriving = false
+    /// Decided once and then frozen. Asking iOS sets `hasAsked`, and a page list recomputed from
+    /// it mid-flow would pull a step out from under the index the flow is standing on.
+    @State private var includesReminders: Bool?
+    @State private var askingForReminders = false
 
-    private let totalSteps = 4
     /// The picker is a plural question, so one answer is not an answer.
     private let minimumDestinations = 2
 
+    private var steps: [Step] {
+        // Somebody who has already answered iOS, on this build or the one that asked after a
+        // finished lesson, is never asked again and never sees the step that leads to the ask.
+        let asks = includesReminders ?? !notifications.state.hasAsked
+        return asks
+            ? [.explainer, .home, .destinations, .reminders, .acknowledgement]
+            : [.explainer, .home, .destinations, .acknowledgement]
+    }
+
+    private var totalSteps: Int { steps.count }
+    private var current: Step { steps[min(step, steps.count - 1)] }
     private var chosenCountries: [Country] { destinations.compactMap { content.byId[$0] } }
     private var isLastStep: Bool { step == totalSteps - 1 }
 
@@ -43,6 +64,13 @@ struct OnboardingView: View {
             }
         }
         .animation(CU.A.smooth, value: arriving)
+        .task {
+            guard includesReminders == nil else { return }
+            // iOS is the authority on whether the question is still open. `hasAsked` alone would
+            // put the step in front of somebody who granted or denied it outside the app.
+            await notifications.refreshAuthorization()
+            includesReminders = !notifications.state.hasAsked && notifications.isUndecided
+        }
     }
 
     // MARK: Chrome
@@ -98,11 +126,12 @@ struct OnboardingView: View {
     private var pages: some View {
         ZStack(alignment: .top) {
             Group {
-                switch step {
-                case 0:  OnboardingExplainer()
-                case 1:  homePage
-                case 2:  OnboardingDestinations(chosen: $destinations, minimum: minimumDestinations)
-                default: disclaimerPage
+                switch current {
+                case .explainer:       OnboardingExplainer()
+                case .home:            homePage
+                case .destinations:    OnboardingDestinations(chosen: $destinations, minimum: minimumDestinations)
+                case .reminders:       OnboardingReminders(destination: chosenCountries.first)
+                case .acknowledgement: disclaimerPage
                 }
             }
             .id(step)
@@ -113,12 +142,21 @@ struct OnboardingView: View {
 
     private var footer: some View {
         VStack(spacing: CU.S.xs) {
-            PrimaryButton(title: isLastStep ? "I understand, let's go" : "Continue",
-                          symbol: isLastStep ? "checkmark" : nil,
-                          enabled: canAdvance) {
-                if isLastStep { commit() } else { withAnimation(CU.A.smooth) { step += 1 } }
+            PrimaryButton(title: primaryTitle, symbol: primarySymbol, enabled: canAdvance) {
+                advance()
             }
-            if step == 1 && home == nil {
+            if current == .reminders && !reminderAnswered {
+                // The decline has to be as easy to reach as the accept, and it must not look like
+                // the end of the flow. Nothing here is allowed to be a wall.
+                Button("Not now") {
+                    Haptics.tap()
+                    goToNextStep()
+                }
+                .font(.cuLabel)
+                .foregroundStyle(CU.C.textFaint)
+                .disabled(askingForReminders)
+                .accessibilityHint("Continues without reminders. You can turn them on later in Settings.")
+            } else if current == .home && home == nil {
                 Text("Optional, you can set this later")
                     .font(.cuCaption).foregroundStyle(CU.C.textFaint)
             }
@@ -128,8 +166,57 @@ struct OnboardingView: View {
         .padding(.bottom, CU.S.lg)
     }
 
+    /// Whether iOS has already been put in front of the user and is done. Coming back with the
+    /// back button must not offer to ask a second time, because the answer is already given and
+    /// permanent. `hasAsked` is written before the system sheet is shown rather than after, so
+    /// the in-flight case is excluded here to stop the footer rearranging itself underneath it.
+    private var reminderAnswered: Bool { notifications.state.hasAsked && !askingForReminders }
+
+    private var primaryTitle: String {
+        switch current {
+        case .reminders:       return reminderAnswered ? "Continue" : "Allow reminders"
+        case .acknowledgement: return "I understand, let's go"
+        default:               return "Continue"
+        }
+    }
+
+    private var primarySymbol: String? {
+        switch current {
+        case .reminders:       return reminderAnswered ? nil : "bell.fill"
+        case .acknowledgement: return "checkmark"
+        default:               return nil
+        }
+    }
+
     private var canAdvance: Bool {
-        step != 2 || destinations.count >= minimumDestinations
+        switch current {
+        case .destinations: return destinations.count >= minimumDestinations
+        case .reminders:    return !askingForReminders
+        default:            return true
+        }
+    }
+
+    private func advance() {
+        switch current {
+        case .reminders:
+            guard !askingForReminders else { return }
+            askingForReminders = true
+            Task {
+                // The iOS dialog is modal, so this waits for an answer and then moves on
+                // regardless of which one it was.
+                await notifications.askDuringOnboarding()
+                askingForReminders = false
+                goToNextStep()
+            }
+        case .acknowledgement:
+            commit()
+        default:
+            goToNextStep()
+        }
+    }
+
+    private func goToNextStep() {
+        withAnimation(CU.A.smooth) { step = min(step + 1, totalSteps - 1) }
     }
 
     /// Applied before the celebration rather than after it, so the tabs behind the arrival screen

@@ -15,19 +15,22 @@ struct ProfileView: View {
     @State private var showFocusPicker = false
 
     var body: some View {
+        // The gutter sits on each section rather than on the column, because the badge carousel
+        // below has to reach both screen edges. Insetting the column and then cancelling that
+        // inset with negative padding makes the carousel wider than the column it lives in, and a
+        // child wider than the column is what lets the page itself be dragged sideways.
         ScrollView {
             VStack(alignment: .leading, spacing: CU.S.xl) {
-                identityCard
-                statsSection
-                weekSection
-                activitySection
+                identityCard.cuGutter()
+                statsSection.cuGutter()
+                weekSection.cuGutter()
+                activitySection.cuGutter()
                 badgesSection
-                passportRow
-                destinationsCard
+                passportRow.cuGutter()
+                destinationsCard.cuGutter()
 
                 Color.clear.frame(height: 8)
             }
-            .cuGutter()
             .padding(.top, CU.S.sm)
         }
         .background(CU.C.surface0)
@@ -276,6 +279,8 @@ struct ProfileView: View {
 
     // MARK: Badges
 
+    /// The one section that runs to both screen edges, so it is laid out at full width and the
+    /// gutter is carried by its header and by the row of medallions instead.
     private var badgesSection: some View {
         VStack(alignment: .leading, spacing: CU.S.sm) {
             HStack(alignment: .firstTextBaseline) {
@@ -290,6 +295,7 @@ struct ProfileView: View {
                 }
                 .accessibilityLabel("See all badges")
             }
+            .cuGutter()
 
             if earnedBadges.isEmpty {
                 EmptyStateView(
@@ -298,6 +304,7 @@ struct ProfileView: View {
                     message: "Badges turn up on their own while you read, quiz and collect stamps. Have a look at what's out there."
                 )
                 .cuCard()
+                .cuGutter()
             } else {
                 ScrollView(.horizontal, showsIndicators: false) {
                     HStack(alignment: .top, spacing: CU.S.sm) {
@@ -308,7 +315,6 @@ struct ProfileView: View {
                     .padding(.horizontal, CU.S.gutter)
                     .padding(.vertical, 4)
                 }
-                .padding(.horizontal, -CU.S.gutter)
             }
         }
         .cuScrollReveal()

@@ -38,9 +38,9 @@ struct OnboardingExplainer: View {
                     }
                     // Room left under the pile so the stamp lands on the corner rather than on
                     // the rule it is meant to be endorsing.
-                    .padding(.bottom, Self.stampSize - 12)
+                    .padding(.bottom, stampSize - unit)
 
-                    stamp.offset(x: 12, y: 6)
+                    stamp.offset(x: unit, y: unit * 0.5)
                 }
                 .padding(.top, CU.S.xxs)
 
@@ -125,24 +125,41 @@ struct OnboardingExplainer: View {
         return [-1.1, 0.8, -0.5][index % 3]
     }
 
-    private static let stampSize: CGFloat = 88
+    /// The stamp is measured in `unit`, the size its own smallest type is rendering at, rather
+    /// than in fixed points. The word is what has to fit, and the word grows with the text size
+    /// setting, so the circle has to grow with it or one notch of Dynamic Type breaks the word
+    /// in half.
+    private var unit: CGFloat { Font.cuMicroSize }
+
+    /// Ten units across. "DESTINATIONS" is 7.7 units wide, it sits below the centre where the
+    /// circle has already started closing in, and the inner ring takes half a unit back, which
+    /// needs 9.3 before the word touches anything and ten to look deliberate. The old stamp was a
+    /// fixed 88pt, eight units at the default text size and fewer at every size above it, which is
+    /// why the last S was already on the rim before anyone touched the text size setting.
+    private var stampSize: CGFloat { unit * 10 }
 
     private var stamp: some View {
         let shown = beat >= stampBeat
         return ZStack {
             Circle().fill(CU.C.surface1)
-            Circle().strokeBorder(CU.C.brand.opacity(0.8), style: StrokeStyle(lineWidth: 2.5, dash: [5, 4]))
-            Circle().strokeBorder(CU.C.brand.opacity(0.3), lineWidth: 1).padding(6)
+            Circle().strokeBorder(CU.C.brand.opacity(0.8),
+                                  style: StrokeStyle(lineWidth: unit * 0.23, dash: [unit * 0.45, unit * 0.36]))
+            Circle().strokeBorder(CU.C.brand.opacity(0.3), lineWidth: 1).padding(unit * 0.5)
             VStack(spacing: -1) {
                 Text("\(max(content.countries.count, 1))")
                     .font(.cuStat(23)).foregroundStyle(CU.C.brand)
                 Text("DESTINATIONS")
                     .font(.cuMicro).foregroundStyle(CU.C.brand.opacity(0.85))
+                    // The circle is drawn to fit this word, so neither of these should ever fire.
+                    // They are here because a wrap is the one failure this element cannot survive:
+                    // it put "ONS" on a second line, outside the rim.
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.8)
             }
         }
-        .frame(width: Self.stampSize, height: Self.stampSize)
+        .frame(width: stampSize, height: stampSize)
         .rotationEffect(.degrees(reduceMotion ? 0 : -9))
-        .shadow(color: CU.C.brand.opacity(shown ? 0.28 : 0), radius: 14, y: 6)
+        .shadow(color: CU.C.brand.opacity(shown ? 0.28 : 0), radius: unit * 1.3, y: unit * 0.55)
         .cuPress(shown, angle: -14, from: 1.5, lift: 10)
         .opacity(shown ? 1 : 0)
         .accessibilityElement(children: .ignore)

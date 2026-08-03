@@ -12,6 +12,7 @@ struct LessonPlayerView: View {
     @State private var showQuiz = false
 
     private var palette: CountryPalette { country.palette }
+    private var cp: CountryProgress { progress.progress(for: country.id) }
     /// One page per rule, plus a closing summary page.
     private var pageCount: Int { module.rules.count + 1 }
     private var isSummary: Bool { index >= module.rules.count }
@@ -187,27 +188,55 @@ struct LessonPlayerView: View {
                     .overlay(RoundedRectangle(cornerRadius: CU.R.lg, style: .continuous).strokeBorder(.white.opacity(0.2), lineWidth: 1))
                 }
 
-                Button {
-                    Haptics.tap()
-                    showQuiz = true
-                } label: {
-                    HStack(spacing: 8) {
-                        Image(systemName: "checklist").font(.system(size: 15, weight: .bold))
-                        Text("Test yourself on \(country.name)").font(.cuSubhead)
+                // The same gate as the country screen. This button opens the country quiz, not a
+                // module one, so leaving it live here would have made the lock decorative.
+                if cp.quizUnlocked {
+                    Button {
+                        Haptics.tap()
+                        showQuiz = true
+                    } label: {
+                        HStack(spacing: 8) {
+                            Image(systemName: "checklist").font(.system(size: 15, weight: .bold))
+                            Text("Test yourself on \(country.name)").font(.cuSubhead)
+                        }
+                        .foregroundStyle(.white)
+                        .frame(maxWidth: .infinity)
+                        .padding(.vertical, 15)
+                        .background(RoundedRectangle(cornerRadius: CU.R.md, style: .continuous).fill(.white.opacity(0.18)))
+                        .overlay(RoundedRectangle(cornerRadius: CU.R.md, style: .continuous).strokeBorder(.white.opacity(0.28), lineWidth: 1))
                     }
-                    .foregroundStyle(.white)
-                    .frame(maxWidth: .infinity)
-                    .padding(.vertical, 15)
-                    .background(RoundedRectangle(cornerRadius: CU.R.md, style: .continuous).fill(.white.opacity(0.18)))
-                    .overlay(RoundedRectangle(cornerRadius: CU.R.md, style: .continuous).strokeBorder(.white.opacity(0.28), lineWidth: 1))
+                    .cuPressable()
+                } else {
+                    quizLockedNote
                 }
-                .cuPressable()
 
                 Spacer(minLength: 20)
             }
             .cuGutter()
         }
         .scrollBounceBehavior(.basedOnSize)
+    }
+
+    /// Sits where the quiz button would be, so finishing a module still ends on the next step
+    /// rather than on a gap where a button used to be.
+    private var quizLockedNote: some View {
+        HStack(spacing: CU.S.sm) {
+            Image(systemName: "lock.fill")
+                .font(.system(size: 14, weight: .bold))
+                .foregroundStyle(.white.opacity(0.75))
+            Text(cp.quizLockReason)
+                .font(.cuCallout)
+                .foregroundStyle(.white.opacity(0.85))
+                .fixedSize(horizontal: false, vertical: true)
+                .multilineTextAlignment(.leading)
+            Spacer(minLength: 0)
+        }
+        .padding(CU.S.md)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(RoundedRectangle(cornerRadius: CU.R.md, style: .continuous).fill(.white.opacity(0.10)))
+        .overlay(RoundedRectangle(cornerRadius: CU.R.md, style: .continuous).strokeBorder(.white.opacity(0.18), lineWidth: 1))
+        .accessibilityElement(children: .combine)
+        .accessibilityLabel("Quiz locked. \(cp.quizLockReason)")
     }
 }
 

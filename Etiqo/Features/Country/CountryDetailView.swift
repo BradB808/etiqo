@@ -168,7 +168,11 @@ struct CountryDetailView: View {
             return "\(cp.modulesOpened.count) of 8 modules opened. Finish all eight to unlock your stamp."
         case .briefed:
             let done = cp.memory.count
-            return "\(done) of 8 modules finished. Score 70% on the quiz to earn your stamp."
+            // Pointing at a locked quiz would send people to a card they cannot tap, so until
+            // it opens this line names the module count instead.
+            return cp.quizUnlocked
+                ? "All 8 modules finished. Score 70% on the quiz to earn your stamp."
+                : "\(done) of 8 modules finished. The quiz unlocks at 8."
         case .stamped:
             return cp.sealEligible()
                 ? "Stamped. You're ready for the seal check."
@@ -258,33 +262,83 @@ struct CountryDetailView: View {
             Haptics.tap()
             showQuiz = true
         } label: {
-            HStack(spacing: CU.S.md) {
-                ZStack {
-                    Circle().fill(palette.primary.opacity(0.14)).frame(width: 46, height: 46)
-                    Image(systemName: "checklist")
-                        .font(.system(size: 19, weight: .bold))
-                        .foregroundStyle(palette.primary)
-                }
-                VStack(alignment: .leading, spacing: 2) {
-                    Text(cp.quizAttempts == 0 ? "Take the quiz" : "Retake the quiz")
-                        .font(.cuSubhead).foregroundStyle(CU.C.text)
-                    Text(cp.quizAttempts == 0
-                         ? "\(country.validQuiz.count) scenario questions"
-                         : "Best score \(cp.bestQuizPercent)% · \(cp.quizAttempts) \(cp.quizAttempts == 1 ? "attempt" : "attempts")")
-                        .font(.cuCaption).foregroundStyle(CU.C.textSoft)
-                }
-                Spacer(minLength: 0)
-                if cp.bestQuizPercent > 0 {
-                    Text("\(cp.bestQuizPercent)%")
-                        .font(.cuStat(18))
-                        .foregroundStyle(cp.bestQuizPercent >= 70 ? CU.C.jade : CU.C.textSoft)
-                }
-                Image(systemName: "chevron.right").font(.system(size: 13, weight: .bold)).foregroundStyle(CU.C.textFaint)
-            }
-            .padding(CU.S.md)
-            .cuCard()
+            if cp.quizUnlocked { quizCardOpen } else { quizCardLocked }
         }
         .cuPressable()
+        .disabled(!cp.quizUnlocked)
+    }
+
+    private var quizCardOpen: some View {
+        HStack(spacing: CU.S.md) {
+            ZStack {
+                Circle().fill(palette.primary.opacity(0.14)).frame(width: 46, height: 46)
+                Image(systemName: "checklist")
+                    .font(.system(size: 19, weight: .bold))
+                    .foregroundStyle(palette.primary)
+            }
+            VStack(alignment: .leading, spacing: 2) {
+                Text(cp.quizAttempts == 0 ? "Take the quiz" : "Retake the quiz")
+                    .font(.cuSubhead).foregroundStyle(CU.C.text)
+                Text(cp.quizAttempts == 0
+                     ? "\(country.validQuiz.count) scenario questions"
+                     : "Best score \(cp.bestQuizPercent)% · \(cp.quizAttempts) \(cp.quizAttempts == 1 ? "attempt" : "attempts")")
+                    .font(.cuCaption).foregroundStyle(CU.C.textSoft)
+            }
+            Spacer(minLength: 0)
+            if cp.bestQuizPercent > 0 {
+                Text("\(cp.bestQuizPercent)%")
+                    .font(.cuStat(18))
+                    .foregroundStyle(cp.bestQuizPercent >= 70 ? CU.C.jade : CU.C.textSoft)
+            }
+            Image(systemName: "chevron.right").font(.system(size: 13, weight: .bold)).foregroundStyle(CU.C.textFaint)
+        }
+        .padding(CU.S.md)
+        .cuCard()
+    }
+
+    /// A disabled control that does not say why is just a dead end, so the lock carries the
+    /// reason and the exact distance left, and repeats the count as a bar you can see at a glance.
+    private var quizCardLocked: some View {
+        let done = ModuleCategory.allCases.count - cp.modulesRemaining
+        return VStack(alignment: .leading, spacing: CU.S.sm) {
+            HStack(spacing: CU.S.md) {
+                ZStack {
+                    Circle().fill(CU.C.surface3).frame(width: 46, height: 46)
+                    Image(systemName: "lock.fill")
+                        .font(.system(size: 18, weight: .bold))
+                        .foregroundStyle(CU.C.textSoft)
+                }
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("Take the quiz")
+                        .font(.cuSubhead).foregroundStyle(CU.C.textSoft)
+                    Text(cp.quizLockReason)
+                        .font(.cuCaption).foregroundStyle(CU.C.textSoft)
+                        .fixedSize(horizontal: false, vertical: true)
+                        .multilineTextAlignment(.leading)
+                }
+                Spacer(minLength: 0)
+            }
+            HStack(spacing: CU.S.sm) {
+                // Drawn here rather than with XPBar: its track is surface2, which is this card's
+                // own fill, so the unfinished part of the bar would vanish into the card.
+                GeometryReader { geo in
+                    ZStack(alignment: .leading) {
+                        Capsule().fill(CU.C.surface4)
+                        Capsule()
+                            .fill(palette.primary.opacity(0.75))
+                            .frame(width: max(6, geo.size.width * Double(done) / Double(ModuleCategory.allCases.count)))
+                    }
+                }
+                .frame(height: 6)
+                Text("\(done)/\(ModuleCategory.allCases.count)")
+                    .font(.cuMicro).foregroundStyle(CU.C.textFaint)
+            }
+        }
+        .padding(CU.S.md)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .cuCard(fill: CU.C.surface2)
+        .accessibilityElement(children: .combine)
+        .accessibilityLabel("Take the quiz, locked. \(cp.quizLockReason)")
     }
 
     // MARK: Culture profile
