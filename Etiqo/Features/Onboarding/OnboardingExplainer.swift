@@ -68,7 +68,7 @@ struct OnboardingExplainer: View {
                 .background(Circle().fill(CU.C.brandSoft))
             Text("The things nobody tells you")
                 .font(.cuTitle).foregroundStyle(CU.C.text)
-            Text("Three of them, from three countries, right now.")
+            Text("Three of them, from three destinations, right now.")
                 .font(.cuCallout).foregroundStyle(CU.C.textSoft)
                 .fixedSize(horizontal: false, vertical: true)
         }
@@ -83,6 +83,10 @@ struct OnboardingExplainer: View {
                     .font(.cuMicro)
                     .foregroundStyle(CU.C.textFaint)
                     .lineLimit(2)
+                    // The column is a fixed width, so at accessibility sizes a name like Morocco
+                    // breaks mid-word rather than wrapping. Shrinking reads as a caption, hyphen
+                    // free, which a broken word does not.
+                    .minimumScaleFactor(0.6)
                     .multilineTextAlignment(.center)
             }
             .frame(width: 60)
@@ -132,7 +136,7 @@ struct OnboardingExplainer: View {
             VStack(spacing: -1) {
                 Text("\(max(content.countries.count, 1))")
                     .font(.cuStat(23)).foregroundStyle(CU.C.brand)
-                Text("COUNTRIES")
+                Text("DESTINATIONS")
                     .font(.cuMicro).foregroundStyle(CU.C.brand.opacity(0.85))
             }
         }
@@ -142,7 +146,7 @@ struct OnboardingExplainer: View {
         .cuPress(shown, angle: -14, from: 1.5, lift: 10)
         .opacity(shown ? 1 : 0)
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel("\(content.countries.count) countries")
+        .accessibilityLabel("\(content.countries.count) destinations")
     }
 
     private var closing: some View {

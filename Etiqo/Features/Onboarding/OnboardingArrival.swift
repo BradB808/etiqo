@@ -13,13 +13,18 @@ struct OnboardingArrival: View {
     @State private var lines = false
     @State private var done = false
 
+    /// Where they are going, not what the app filed away. "Two destinations saved, Japan is your
+    /// first brief" describes plumbing, and the user should never have to think about it.
     private var summary: String {
         guard let first = countries.first else {
             return "Your passport is open. Pick a destination whenever you're ready."
         }
-        let n = countries.count
-        let noun = n == 1 ? "destination" : "destinations"
-        return "\(Self.spelled(n)) \(noun) saved. \(first.name) is your first brief."
+        guard countries.count > 1 else { return "\(first.name) is waiting for you." }
+        let rest = countries.dropFirst().map(\.name)
+        let others = rest.count == 1
+            ? rest[0]
+            : rest.dropLast().joined(separator: ", ") + " and " + (rest.last ?? "")
+        return "\(first.name) first, then \(others)."
     }
 
     var body: some View {
@@ -134,10 +139,5 @@ struct OnboardingArrival: View {
         guard !done else { return }
         done = true
         onDone()
-    }
-
-    private static func spelled(_ n: Int) -> String {
-        let words = ["No", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten"]
-        return n >= 0 && n < words.count ? words[n] : "\(n)"
     }
 }
