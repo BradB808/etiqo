@@ -4,12 +4,18 @@ import SwiftUI
 struct EtiqoApp: App {
     @State private var content = ContentStore()
     @State private var progress = ProgressStore()
+    // Built here so its `UNUserNotificationCenter` delegate is installed while the app is still
+    // launching, which is the only way a tap that opened the app cold is heard at all.
+    @State private var notifications = NotificationScheduler()
+    @State private var router = NotificationRouter()
 
     var body: some Scene {
         WindowGroup {
             RootView()
                 .environment(content)
                 .environment(progress)
+                .environment(notifications)
+                .environment(router)
                 .tint(CU.C.brand)
         }
     }
@@ -18,6 +24,13 @@ struct EtiqoApp: App {
 struct RootView: View {
     @Environment(ContentStore.self) private var content
     @Environment(ProgressStore.self) private var progress
+    @Environment(NotificationScheduler.self) private var notifications
+    @Environment(NotificationRouter.self) private var router
+    @Environment(\.scenePhase) private var scenePhase
+
+    private var notificationSnapshot: NotificationSnapshot {
+        NotificationSnapshot.make(progress: progress, content: content)
+    }
 
     var body: some View {
         ZStack {
@@ -57,6 +70,39 @@ struct RootView: View {
             guard new == .ready else { return }
             // Rank requires region breadth, so the store needs the country → region map.
             ProgressStore.regionIndex = Dictionary(uniqueKeysWithValues: content.countries.map { ($0.id, $0.continent) })
+        }
+        .task {
+            notifications.start { destination in router.pending = destination }
+            // `scenePhase` starts at active and never reports that first transition, so the
+            // foreground tear-down has to happen here as well as in `onChange`.
+            await notifications.appDidBecomeActive(snapshot: notificationSnapshot)
+            #if DEBUG
+            if ProcessInfo.processInfo.environment["ETIQO_NOTIF_SELFTEST"] == "1" {
+                await notifications.runSelfTest()
+            }
+            #endif
+        }
+        .onChange(of: scenePhase) { _, phase in
+            switch phase {
+            case .active:
+                Task { await notifications.appDidBecomeActive(snapshot: notificationSnapshot) }
+            case .background:
+                Task { await notifications.appDidEnterBackground(snapshot: notificationSnapshot) }
+            default:
+                break
+            }
+        }
+        .onChange(of: progress.earnedMomentCount) { old, new in
+            // Asked only when something has just been finished, so there is a real reason to come
+            // back. A user who already had progress when this shipped is caught by the same edge,
+            // on their next completion, rather than being cold prompted at launch.
+            guard new > old else { return }
+            Task {
+                // Long enough for the celebration to land and be read first. A permission sheet
+                // on top of confetti gets dismissed without being looked at.
+                try? await Task.sleep(for: .seconds(1.6))
+                await notifications.askIfEarned(snapshot: notificationSnapshot)
+            }
         }
     }
 }
@@ -100,6 +146,7 @@ enum EtiqoTab: Hashable {
 }
 
 struct MainTabView: View {
+    @Environment(NotificationRouter.self) private var router
     @State private var selection: EtiqoTab = .today
 
     var body: some View {
@@ -130,5 +177,23 @@ struct MainTabView: View {
         }
         .cuMinimizingTabBar()
         .onChange(of: selection) { _, _ in Haptics.select() }
+        .onAppear { follow(router.pending) }
+        .onChange(of: router.pending) { _, destination in follow(destination) }
+    }
+
+    /// Where a tapped notification lands. The challenge is a cover presented from Today, so this
+    /// only gets the tab right and leaves `TodayView` to clear the route when it opens the sheet.
+    private func follow(_ destination: NotificationDestination?) {
+        guard let destination else { return }
+        switch destination {
+        case .today:
+            selection = .today
+            router.pending = nil
+        case .learn:
+            selection = .learn
+            router.pending = nil
+        case .challenge:
+            selection = .today
+        }
     }
 }

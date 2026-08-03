@@ -391,7 +391,7 @@ struct ProfileView: View {
                         rowIcon("gearshape.fill")
                         VStack(alignment: .leading, spacing: 1) {
                             Text("Settings").font(.cuSubhead).foregroundStyle(CU.C.text)
-                            Text("Haptics, sound and your data")
+                            Text("Reminders, haptics, sound and your data")
                                 .font(.cuCaption).foregroundStyle(CU.C.textFaint)
                         }
                         Spacer(minLength: 0)

@@ -14,51 +14,15 @@ struct ChoiceExerciseView: View {
     let speechCode: String?
     let onSelect: (Int) -> Void
 
-    @Environment(\.dynamicTypeSize) private var typeSize
-
-    /// Four single characters do not want four full-width rows. Anything short goes in a grid.
-    private var usesGrid: Bool {
-        guard typeSize < .accessibility1 else { return false }
-        return choice.options.allSatisfy { $0.text.count <= 12 && ($0.secondary?.count ?? 0) <= 14 }
-    }
-
     var body: some View {
         VStack(alignment: .leading, spacing: CU.S.lg) {
             prompt
-
-            if usesGrid {
-                LazyVGrid(columns: [GridItem(.flexible(), spacing: CU.S.xs),
-                                    GridItem(.flexible(), spacing: CU.S.xs)],
-                          spacing: CU.S.xs) {
-                    ForEach(Array(choice.options.enumerated()), id: \.element.id) { i, option in
-                        optionRow(i, option, centred: true)
-                    }
-                }
-            } else {
-                VStack(spacing: CU.S.xs) {
-                    ForEach(Array(choice.options.enumerated()), id: \.element.id) { i, option in
-                        optionRow(i, option, centred: false)
-                    }
-                }
-            }
+            ChoiceOptionsGrid(choice: choice,
+                              palette: palette,
+                              selected: selected,
+                              revealed: revealed,
+                              onSelect: onSelect)
         }
-    }
-
-    private func optionRow(_ i: Int, _ option: ChoiceOption, centred: Bool) -> some View {
-        ChoiceOptionRow(option: option,
-                        state: state(of: i),
-                        accent: palette.primary,
-                        centred: centred,
-                        rightToLeft: choice.isRightToLeft && option.isNative,
-                        onTap: { onSelect(i) })
-        .disabled(revealed)
-    }
-
-    private func state(of i: Int) -> ChoiceOptionRow.State {
-        guard revealed else { return selected == i ? .selected : .idle }
-        if i == choice.correctIndex { return .correct }
-        if i == selected { return .incorrect }
-        return .dimmed
     }
 
     // MARK: Prompt
@@ -129,6 +93,69 @@ struct ChoiceExerciseView: View {
     }
 }
 
+// MARK: - Option set
+//
+// Split out from the prompt so the sentence and grammar kinds can put their own thing above four
+// options and still be answered by exactly the same rows the rest of the game uses.
+
+struct ChoiceOptionsGrid: View {
+    let choice: ChoiceExercise
+    let palette: CountryPalette
+    let selected: Int?
+    let revealed: Bool
+    let onSelect: (Int) -> Void
+
+    @Environment(\.dynamicTypeSize) private var typeSize
+
+    /// Four single characters do not want four full-width rows. Anything short goes in a grid.
+    private var usesGrid: Bool {
+        guard typeSize < .accessibility1 else { return false }
+        return choice.options.allSatisfy { $0.text.count <= 12 && ($0.secondary?.count ?? 0) <= 14 }
+    }
+
+    /// The correction mark is drawn under the right answer only when the learner picked another
+    /// one. Nothing is marked when they were right: the ink is the whole feedback.
+    private var missed: Bool {
+        revealed && selected != nil && selected != choice.correctIndex
+    }
+
+    var body: some View {
+        if usesGrid {
+            LazyVGrid(columns: [GridItem(.flexible(), spacing: CU.S.xs),
+                                GridItem(.flexible(), spacing: CU.S.xs)],
+                      spacing: CU.S.xs) {
+                ForEach(Array(choice.options.enumerated()), id: \.element.id) { i, option in
+                    optionRow(i, option, centred: true)
+                }
+            }
+        } else {
+            VStack(spacing: CU.S.xs) {
+                ForEach(Array(choice.options.enumerated()), id: \.element.id) { i, option in
+                    optionRow(i, option, centred: false)
+                }
+            }
+        }
+    }
+
+    private func optionRow(_ i: Int, _ option: ChoiceOption, centred: Bool) -> some View {
+        ChoiceOptionRow(option: option,
+                        state: state(of: i),
+                        accent: palette.primary,
+                        centred: centred,
+                        rightToLeft: choice.isRightToLeft && option.isNative,
+                        correction: missed && i == choice.correctIndex,
+                        onTap: { onSelect(i) })
+        .disabled(revealed)
+    }
+
+    private func state(of i: Int) -> ChoiceOptionRow.State {
+        guard revealed else { return selected == i ? .selected : .idle }
+        if i == choice.correctIndex { return .correct }
+        if i == selected { return .incorrect }
+        return .dimmed
+    }
+}
+
 // MARK: - Option row
 
 struct ChoiceOptionRow: View {
@@ -139,9 +166,18 @@ struct ChoiceOptionRow: View {
     var accent: Color = CU.C.brand
     var centred: Bool = false
     var rightToLeft: Bool = false
+    /// Draw a correction mark under this row. Set on the right answer when another was chosen.
+    var correction: Bool = false
     let onTap: () -> Void
 
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+    /// Where the finger landed, so the ink has a source. Centre until something is tapped, which
+    /// is also the right answer for the row the learner never touched.
+    ///
+    /// Fully qualified because this view already has a nested `State` enum, and an unqualified
+    /// `@State` here resolves to that enum rather than to the property wrapper.
+    @SwiftUI.State private var touch: UnitPoint = .center
 
     private var tint: Color {
         switch state {
@@ -152,9 +188,10 @@ struct ChoiceOptionRow: View {
         }
     }
 
+    /// The correct row's fill arrives as ink rather than as a colour swap, so this stays neutral
+    /// underneath it. Everything else keeps the plain crossfade it always had.
     private var background: Color {
         switch state {
-        case .correct:   return CU.C.successTint
         case .incorrect: return CU.C.warningTint
         default:         return CU.C.surface1
         }
@@ -197,21 +234,40 @@ struct ChoiceOptionRow: View {
                     Image(systemName: symbol)
                         .font(.system(size: 19, weight: .bold))
                         .foregroundStyle(state == .correct ? CU.C.success : CU.C.warning)
+                        // The one bouncy thing in the interaction, and it is a glyph rather than
+                        // the whole row: a row that springs pushes the options under it around.
+                        .transition(.scale(scale: 0.4).combined(with: .opacity))
                 }
             }
             .padding(.horizontal, CU.S.md)
             .padding(.vertical, 15)
             .frame(maxWidth: .infinity, minHeight: centred ? 74 : 0, alignment: centred ? .center : .leading)
-            .background(RoundedRectangle(cornerRadius: CU.R.md, style: .continuous).fill(background))
+            .cuInk(state == .correct, origin: touch, color: CU.C.successTint,
+                   base: background, cornerRadius: CU.R.md)
+            // The ink layer does not take touches, and the row's fill now lives inside it, so
+            // without this the only tappable part of a four option row is the glyphs themselves.
+            .contentShape(RoundedRectangle(cornerRadius: CU.R.md, style: .continuous))
             .overlay(
                 RoundedRectangle(cornerRadius: CU.R.md, style: .continuous)
                     .strokeBorder(tint, lineWidth: state == .idle || state == .dimmed ? 1 : 1.8)
             )
+            .overlay(alignment: .bottom) {
+                if correction {
+                    CorrectionMark(isActive: true)
+                        .padding(.horizontal, CU.S.sm)
+                        .offset(y: 5)
+                }
+            }
             .opacity(state == .dimmed ? 0.5 : 1)
-            .scaleEffect(reduceMotion ? 1 : (state == .correct ? 1.03 : 1))
+            // No shake and no wobble. A wrong answer lifts a little and dims, which is a page
+            // being set aside rather than a telling off.
+            .offset(y: reduceMotion ? 0 : (state == .incorrect ? -2 : 0))
+            .opacity(state == .incorrect ? 0.88 : 1)
         }
         .cuPressable()
+        .cuTouchPoint($touch)
         .cuAnimation(CU.A.bouncy, value: state == .correct)
+        .cuAnimation(CU.A.quick, value: state == .incorrect)
         .accessibilityLabel(option.secondary.map { "\(option.text), \($0)" } ?? option.text)
         .accessibilityHint(state == .correct ? "Correct answer"
                            : state == .incorrect ? "Your answer, not correct" : "")

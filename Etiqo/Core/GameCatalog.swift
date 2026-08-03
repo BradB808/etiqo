@@ -212,7 +212,9 @@ enum LanguageCatalog {
                                    latinKey: latinKey,
                                    phrases: phrases,
                                    countryIds: ordered.map(\.id),
-                                   representativeCountryId: rep?.id)
+                                   representativeCountryId: rep?.id,
+                                   rawPack: content.grammarPack(code),
+                                   foreignNotes: content.foreignNotes(excluding: code))
     }
 
     /// Course accent colour: the representative country's palette. A Japanese course is Japan's

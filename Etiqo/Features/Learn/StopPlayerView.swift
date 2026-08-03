@@ -49,6 +49,11 @@ struct StopPlayerView: View {
     @State private var correctIds: Set<String> = []
     @State private var lastMiles = 0
 
+    /// Streak marks. Three in a row presses a stamp into the step bar, five takes one gold pass.
+    /// Nothing at four, six or seven: the moments are rare so that they mean something.
+    @State private var streakStamp: Int?
+    @State private var sheening = false
+
     /// The height of the scrolling region itself, measured. The exercise is centred in exactly
     /// this, so a four option question is composed rather than stacked against the top with the
     /// feedback bar a screen away. Deriving it from the footer's height instead double counted
@@ -149,6 +154,10 @@ struct StopPlayerView: View {
                     .cuGutter()
                     .padding(.vertical, CU.S.md)
                     .frame(minHeight: stageHeight, alignment: .center)
+                    // The page turn. Identity per exercise, so the card that is leaving and the
+                    // card arriving are two views rather than one view changing its mind.
+                    .id(exercise.id)
+                    .transition(.cuPage(reduceMotion: reduceMotion))
             }
             .scrollDismissesKeyboard(.interactively)
             .frame(maxHeight: .infinity)
@@ -206,6 +215,15 @@ struct StopPlayerView: View {
                 }
             }
             StepBar(total: max(1, engine.gradedTotal), current: engine.gradedDone - 1, tint: palette.primary)
+                .cuSheen(sheening)
+                .overlay(alignment: .trailing) {
+                    if let streakStamp {
+                        StreakStamp(count: streakStamp)
+                            .cuPress(true, angle: -4, from: 0.7, lift: 4)
+                            .offset(y: -13)
+                            .transition(.opacity)
+                    }
+                }
         }
         .cuGutter()
         .padding(.top, CU.S.xs)
@@ -230,43 +248,41 @@ struct StopPlayerView: View {
         case .present(let card):
             // Sized to its content and centred by the container. Stretching it to fill turned a
             // two line Latin letter card into a mostly empty sheet of white.
-            PresentCardView(card: card, palette: palette, speechCode: speechCode)
-                .id(exercise.id)
+            if exercise.kind == .grammarNote {
+                GrammarNoteCardView(card: card,
+                                    sentence: exercise.sentence,
+                                    palette: palette,
+                                    speechCode: speechCode,
+                                    pack: course.pack)
+            } else {
+                PresentCardView(card: card, palette: palette, speechCode: speechCode)
+            }
 
         case .scriptRow(let card):
             ScriptRowCardView(card: card, palette: palette, speechCode: speechCode)
-                .id(exercise.id)
 
         case .choice(let choice):
-            if let scene = exercise.scene {
-                SituationExerciseView(exercise: exercise,
-                                      scene: scene,
-                                      choice: choice,
-                                      palette: palette,
-                                      briefed: briefed(scene.countryId),
-                                      selected: selected,
-                                      revealed: revealed,
-                                      speechCode: speechCode,
-                                      onSelect: { choose($0, engine) })
-                .id(exercise.id)
-            } else {
-                ChoiceExerciseView(exercise: exercise,
-                                   choice: choice,
-                                   palette: palette,
-                                   selected: selected,
-                                   revealed: revealed,
-                                   speechCode: speechCode,
-                                   onSelect: { choose($0, engine) })
-                .id(exercise.id)
-            }
+            choiceBody(engine, exercise, choice)
 
         case .tiles(let tile):
-            TileAssemblyView(tile: tile,
-                             palette: palette,
-                             placed: $placed,
-                             revealed: revealed,
-                             wasWrong: revealed && engine.lastFeedback?.isCorrect == false)
-                .id(exercise.id)
+            // Keyed on the kind rather than on `.word` mode: the phrase builder shares the mode
+            // but not the copy, and only these two are allowed to say "here it is the way it is
+            // written" instead of "actually".
+            if exercise.kind == .sentenceBuild || exercise.kind == .patternSwap {
+                SentenceBuildView(exercise: exercise,
+                                  tile: tile,
+                                  palette: palette,
+                                  placed: $placed,
+                                  revealed: revealed,
+                                  wasCorrect: engine.lastFeedback?.isCorrect == true,
+                                  speechCode: speechCode)
+            } else {
+                TileAssemblyView(tile: tile,
+                                 palette: palette,
+                                 placed: $placed,
+                                 revealed: revealed,
+                                 wasWrong: revealed && engine.lastFeedback?.isCorrect == false)
+            }
 
         case .match(let match):
             MatchGridView(match: match,
@@ -279,7 +295,6 @@ struct StopPlayerView: View {
                               if misTaps == 0 { correctIds.insert(exercise.id) }
                               revealed = true
                           })
-                .id(exercise.id)
 
         case .typed(let typed):
             TypedRecallView(typed: typed,
@@ -290,7 +305,53 @@ struct StopPlayerView: View {
                             hintUsed: engine.hintUsed,
                             onHint: { engine.useHint() },
                             onSubmit: { submitTyped(engine) })
-                .id(exercise.id)
+        }
+    }
+
+    /// Four options, with whatever the kind wants above them. Every branch here ends in the same
+    /// `ChoiceOptionsGrid`, so the ink, the correction mark and the reveal are identical.
+    @ViewBuilder
+    private func choiceBody(_ engine: SessionEngine, _ exercise: Exercise, _ choice: ChoiceExercise) -> some View {
+        if let scene = exercise.scene {
+            // Register choice shares the scene card with Read the room on purpose: the game has
+            // one idiom for "you are standing somewhere, what do you say", not two.
+            SituationExerciseView(exercise: exercise,
+                                  scene: scene,
+                                  choice: choice,
+                                  palette: palette,
+                                  briefed: briefed(scene.countryId),
+                                  selected: selected,
+                                  revealed: revealed,
+                                  speechCode: speechCode,
+                                  onSelect: { choose($0, engine) })
+        } else if exercise.kind == .clozeToken, let cloze = exercise.cloze {
+            ClozeExerciseView(choice: choice,
+                              cloze: cloze,
+                              palette: palette,
+                              selected: selected,
+                              revealed: revealed,
+                              onSelect: { choose($0, engine) })
+        } else if exercise.kind == .orderFix, let fix = exercise.orderFix {
+            OrderFixView(choice: choice,
+                         fix: fix,
+                         palette: palette,
+                         selected: selected,
+                         revealed: revealed,
+                         onSelect: { choose($0, engine) })
+        } else if exercise.kind == .formChoice {
+            FormChoiceView(choice: choice,
+                           palette: palette,
+                           selected: selected,
+                           revealed: revealed,
+                           onSelect: { choose($0, engine) })
+        } else {
+            ChoiceExerciseView(exercise: exercise,
+                               choice: choice,
+                               palette: palette,
+                               selected: selected,
+                               revealed: revealed,
+                               speechCode: speechCode,
+                               onSelect: { choose($0, engine) })
         }
     }
 
@@ -326,15 +387,33 @@ struct StopPlayerView: View {
         if feedback.outcome == .correctFirstTry { correctIds.insert(exercise.id) }
         if feedback.isCorrect { Haptics.success() } else { Haptics.warning() }
         withAnimation(reduceMotion ? .easeInOut(duration: 0.15) : CU.A.snappy) { revealed = true }
+        markStreak(feedback)
+    }
+
+    /// One motion per event. A stop that completes on a five run gets the stop press and no
+    /// sheen, which is why nothing fires on the last graded question of a session.
+    private func markStreak(_ feedback: AnswerFeedback) {
+        guard feedback.isCorrect, let engine, engine.gradedDone < engine.gradedTotal else { return }
+        switch engine.combo {
+        case 3:
+            withAnimation(CU.A.quick) { streakStamp = 3 }
+            DispatchQueue.main.asyncAfter(deadline: .now() + 1.5) {
+                withAnimation(CU.A.smooth) { streakStamp = nil }
+            }
+        case 5:
+            sheening = true
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.8) { sheening = false }
+        default:
+            break
+        }
     }
 
     private func advance(_ engine: SessionEngine) {
-        engine.advance()
-        if engine.isFinished {
-            finish(engine)
-        } else {
-            resetExerciseState()
+        withAnimation(reduceMotion ? .easeInOut(duration: 0.15) : CU.A.snappy) {
+            engine.advance()
+            if !engine.isFinished { resetExerciseState() }
         }
+        if engine.isFinished { finish(engine) }
     }
 
     // MARK: Footer

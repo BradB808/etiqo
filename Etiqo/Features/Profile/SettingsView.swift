@@ -3,6 +3,8 @@ import SwiftUI
 struct SettingsView: View {
     @Environment(ContentStore.self) private var content
     @Environment(ProgressStore.self) private var progress
+    @Environment(NotificationScheduler.self) private var notifications
+    @Environment(\.openURL) private var openURL
 
     @State private var pickingHome = false
     @State private var pickingFocus = false
@@ -15,6 +17,10 @@ struct SettingsView: View {
     private var startedCourses: [CourseSummary] {
         let started = Set(progress.startedCourseCodes)
         return LanguageCatalog.summaries(content).filter { started.contains($0.code) }
+    }
+
+    private var notificationSnapshot: NotificationSnapshot {
+        NotificationSnapshot.make(progress: progress, content: content)
     }
 
     private var appVersion: String {
@@ -54,6 +60,36 @@ struct SettingsView: View {
                 Text("Feel")
             } footer: {
                 Text("Pronunciation uses the voices built into iOS, on your device and offline. Some of Etiqo's 119 languages have no voice on iOS, and those simply show no speaker.")
+            }
+
+            Section {
+                if notifications.isDenied {
+                    // Dead switches are worse than no switches: they read as a bug in Etiqo when
+                    // the setting that matters is one screen away in iOS.
+                    deniedNotice
+                } else {
+                    Toggle(isOn: Binding(
+                        get: { notifications.state.enabled },
+                        set: { notifications.setEnabled($0, snapshot: notificationSnapshot) }
+                    )) {
+                        settingLabel("bell.fill", "Send reminders",
+                                     "One a day at the very most, and only when there is a reason to send one.")
+                    }
+                    if notifications.state.enabled {
+                        ForEach(NotificationKind.allCases) { kind in
+                            Toggle(isOn: Binding(
+                                get: { notifications.isOn(kind) },
+                                set: { notifications.setKind(kind, on: $0, snapshot: notificationSnapshot) }
+                            )) {
+                                settingLabel(kind.symbol, kind.settingsTitle, kind.settingsDetail)
+                            }
+                        }
+                    }
+                }
+            } header: {
+                Text("Reminders")
+            } footer: {
+                Text(reminderFooter)
             }
 
             Section("Learning") {
@@ -127,6 +163,25 @@ struct SettingsView: View {
                 }
             }
 
+            #if DEBUG
+            // Debug builds only. A reminder cannot be waited for, so the thing worth looking at
+            // is the queue it would produce.
+            Section("Debug") {
+                Button {
+                    Task { await notifications.dumpPending("live queue") }
+                } label: {
+                    settingLabel("list.bullet.rectangle", "Print the scheduled reminders",
+                                 "Writes the pending queue to the console.")
+                }
+                Button {
+                    Task { await notifications.runSelfTest() }
+                } label: {
+                    settingLabel("ladybug.fill", "Run the reminder self test",
+                                 "Schedules a set of fabricated states and prints what each one produced.")
+                }
+            }
+            #endif
+
             Section {
                 Button(role: .destructive) {
                     confirmReset = true
@@ -145,6 +200,9 @@ struct SettingsView: View {
         .background(CU.C.surface0)
         .navigationTitle("Settings")
         .navigationBarTitleDisplayMode(.inline)
+        // Permission can be changed in iOS while Etiqo is backgrounded, so the section is only
+        // honest if it re-reads the status every time it is opened.
+        .task { await notifications.refreshAuthorization() }
         .sheet(isPresented: $pickingHome) {
             countryPicker(title: "Home country") { progress.setHome($0) }
         }
@@ -155,6 +213,9 @@ struct SettingsView: View {
             Button("Delete everything", role: .destructive) {
                 Haptics.warning()
                 progress.resetEverything()
+                // Reminders are derived from progress. Leaving them queued would have the app
+                // telling somebody about a streak that no longer exists.
+                notifications.forgetEverything()
                 deleted = true
             }
             Button("Keep my data", role: .cancel) {}
@@ -180,6 +241,30 @@ struct SettingsView: View {
         } message: {
             Text("Everything Etiqo had stored on this iPhone is gone. You're starting fresh.")
         }
+    }
+
+    // MARK: Reminders
+
+    private var deniedNotice: some View {
+        VStack(alignment: .leading, spacing: CU.S.sm) {
+            settingLabel("bell.slash.fill", "Notifications are off for Etiqo",
+                         "iOS is blocking them, so nothing can be scheduled. Turn them back on for Etiqo and these settings come back.")
+            SecondaryButton(title: "Open iOS Settings", symbol: "arrow.up.forward.app") {
+                if let url = NotificationScheduler.systemSettingsURL { openURL(url) }
+            }
+        }
+        .padding(.vertical, CU.S.xxs)
+    }
+
+    private var reminderFooter: String {
+        let rules = "At most one a day, never between 10pm and 8am, and never on a day you have already opened Etiqo. The time comes from when you usually learn, not a fixed evening slot. Ignore three of one kind in a row and that kind goes quiet for ten days."
+        if notifications.isDenied {
+            return "Your choices are remembered for when notifications are allowed again. \(rules)"
+        }
+        if notifications.isUndecided {
+            return "iOS will ask for permission the first time you finish something worth coming back for, not at launch. \(rules)"
+        }
+        return "\(rules) Every one is worked out and scheduled on this iPhone. Nothing is sent to a server, because there isn't one."
     }
 
     // MARK: Pieces

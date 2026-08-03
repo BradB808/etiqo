@@ -18,6 +18,11 @@ enum Haptics {
         guard enabled else { return }
         UIImpactFeedbackGenerator(style: .soft).impactOccurred()
     }
+    /// The press frame of a stamp. Heavier than `tap`, lighter than `celebrate`.
+    static func medium() {
+        guard enabled else { return }
+        UIImpactFeedbackGenerator(style: .medium).impactOccurred()
+    }
     static func success() {
         guard enabled else { return }
         UINotificationFeedbackGenerator().notificationOccurred(.success)

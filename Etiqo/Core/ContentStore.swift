@@ -23,6 +23,10 @@ final class ContentStore {
     /// Writing systems and word lists are bundled once and shared across countries.
     private(set) var scriptBundle: ScriptBundle?
     private(set) var lexicons: [String: Lexicon] = [:]
+    /// Hand authored, human reviewed grammar for a handful of languages. Absent for most of
+    /// them, and a missing file, a missing language or a missing section all degrade to the
+    /// sentence work every course gets. Nothing here is required for a course to build.
+    private(set) var grammarPacks: [String: RawGrammarPack] = [:]
 
     /// Pre-lowercased search index. Built once at load rather than lowercasing ~6,000 rules
     /// on every keystroke, which is what a naive scan over 200 countries costs.
@@ -65,6 +69,10 @@ final class ContentStore {
                 let lex: [String: Lexicon] = Bundle.main.url(forResource: "lexicons", withExtension: "json")
                     .flatMap { try? Data(contentsOf: $0) }
                     .flatMap { try? JSONDecoder().decode([String: Lexicon].self, from: $0) } ?? [:]
+                let packs: [String: RawGrammarPack] = Bundle.main.url(forResource: "grammar", withExtension: "json")
+                    .flatMap { try? Data(contentsOf: $0) }
+                    .flatMap { try? JSONDecoder().decode(GrammarBundle.self, from: $0) }?
+                    .packs ?? [:]
 
                 // Built as a let so it crosses the actor boundary without a mutable capture.
                 let entries: [RuleEntry] = sorted.enumerated().flatMap { country in
@@ -82,12 +90,49 @@ final class ContentStore {
                     self.ruleIndex = entries
                     self.scriptBundle = bundle
                     self.lexicons = lex
+                    self.grammarPacks = packs
                     self.countries = sorted
                     self.byId = index
                     self.byContinent = grouped
                     self.continents = order
                     self.state = .ready
                 }
+                #if DEBUG
+                // Opt in only. Either harness builds every course three times over, which is
+                // seconds of work, so neither may run on a normal launch:
+                //   SIMCTL_CHILD_ETIQO_GAME_SELFTEST=1 xcrun simctl launch --console-pty ...
+                if ProcessInfo.processInfo.environment["ETIQO_GAME_SELFTEST"] == "1" {
+                    let codes = ProcessInfo.processInfo.environment["ETIQO_GAME_SELFTEST_CODES"]?
+                        .split(separator: ",").map(String.init)
+                    let report = await MainActor.run { GameSelfTest.run(content: self, codes: codes) }
+                    let text = GameSelfTest.summary(report)
+                    print(text)
+                    // Also to disk: a simulator run's stdout is not reliably readable from a
+                    // script, and the per language pass/fail list is the whole point.
+                    if let dir = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask).first {
+                        try? text.write(to: dir.appendingPathComponent("game-selftest.txt"),
+                                        atomically: true, encoding: .utf8)
+                    }
+                }
+                if ProcessInfo.processInfo.environment["ETIQO_GAME_SELFCHECK"] == "1" {
+                    let codes = ProcessInfo.processInfo.environment["ETIQO_GAME_SELFCHECK_CODES"]?
+                        .split(separator: ",").map(String.init)
+                    let report = await MainActor.run { GameSelfCheck.run(content: self, codes: codes, verbose: false) }
+                    var text = "=== GAME SELF CHECK ===\n" + GameSelfCheck.summary(report)
+                    if let dumpId = ProcessInfo.processInfo.environment["ETIQO_GAME_SELFCHECK_DUMP"] {
+                        for stopId in dumpId.split(separator: ",").map(String.init) {
+                            text += "\n\n" + (await MainActor.run { GameSelfCheck.dump(stopId: stopId, content: self) })
+                        }
+                    }
+                    print(text)
+                    // Also to disk, because a simulator run's stdout is not reliably readable
+                    // from a script and the numbers are the whole point of running this.
+                    if let dir = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask).first {
+                        try? text.write(to: dir.appendingPathComponent("game-selfcheck.txt"),
+                                        atomically: true, encoding: .utf8)
+                    }
+                }
+                #endif
             } catch {
                 await MainActor.run { self.state = .failed("Couldn't read the culture library: \(error.localizedDescription)") }
             }
@@ -105,6 +150,16 @@ final class ContentStore {
     }
     var latinBase: [ScriptChar] { scriptBundle?.latinBase ?? [] }
     func lexicon(_ code: String) -> Lexicon? { lexicons[code] }
+    func grammarPack(_ code: String) -> RawGrammarPack? { grammarPacks[code] }
+
+    /// Notes from other languages, for the "which of these is true of X" question. They have to
+    /// come from elsewhere: two notes about the same language are both true.
+    func foreignNotes(excluding code: String, limit: Int = 8) -> [String] {
+        var rng = GameRandom("\(code)|notes")
+        return lexicons.keys.filter { $0 != code }.sorted()
+            .sampled(limit, using: &rng)
+            .compactMap { lexicons[$0]?.note.nonEmpty }
+    }
 
     /// True when we have something worth showing on the Language screen for this country.
     func hasLanguageData(_ country: Country) -> Bool {

@@ -43,13 +43,17 @@ enum CourseBuilder {
                       latinKey: String?,
                       phrases: [AttributedPhrase],
                       countryIds: [String],
-                      representativeCountryId: String?) -> Course {
+                      representativeCountryId: String?,
+                      rawPack: RawGrammarPack? = nil,
+                      foreignNotes: [String] = []) -> Course {
 
         let capabilities = capabilities(lexicon: lexicon,
                                         scripts: scripts,
                                         latinVariant: latinVariant,
                                         phrases: phrases,
-                                        countryIds: countryIds)
+                                        countryIds: countryIds,
+                                        rawPack: rawPack,
+                                        foreignNotes: foreignNotes)
 
         let runs = scriptRuns(scripts)
         // The first two script stops sit before leg one, so the user meets the writing system
@@ -59,6 +63,9 @@ enum CourseBuilder {
         let remainingRuns = Array(runs.dropFirst(2))
 
         let situationPlan = situationPlan(phrases: phrases)
+        let sentencePlan = sentencePlan(strings: capabilities.strings,
+                                        supported: capabilities.supports(.sentenceBuild))
+        let grammarPlan = grammarPlan(pack: capabilities.pack)
         var index = 0
         var taught: [String] = []
         var legs: [Leg] = []
@@ -128,6 +135,35 @@ enum CourseBuilder {
                                   categories: [spec.category]))
             }
 
+            // Putting it together. New material rather than a re-drill, so it goes on the path
+            // as its own stop where the learner can see it.
+            if let assigned = sentencePlan[legIndex], !assigned.isEmpty {
+                stops.append(Stop(id: "\(legId).t1",
+                                  legId: legId,
+                                  kind: .sentences,
+                                  title: "Putting it together",
+                                  subtitle: assigned.count == 1 ? "One sentence" : "\(assigned.count) sentences",
+                                  index: 0,
+                                  slotCount: assigned.count * 2 + 3,
+                                  categories: [spec.category],
+                                  stringIds: assigned.map(\.id)))
+            }
+
+            if let points = grammarPlan[legIndex], !points.isEmpty {
+                stops.append(Stop(id: "\(legId).g1",
+                                  legId: legId,
+                                  kind: .grammar,
+                                  title: "How it works",
+                                  subtitle: points.first?.title ?? "The small print",
+                                  index: 0,
+                                  // Three per point, not two: a point met twice at a gap of four
+                                  // needs a slot for the gap itself, and the stop fills it with
+                                  // the vocabulary the point is about.
+                                  slotCount: points.count * 3 + 3,
+                                  categories: [spec.category],
+                                  pointIds: points.map(\.id)))
+            }
+
             if let assigned = situationPlan[legIndex], !assigned.isEmpty {
                 stops.append(Stop(id: "\(legId).r1",
                                   legId: legId,
@@ -140,13 +176,18 @@ enum CourseBuilder {
                                   categories: [spec.category]))
             }
 
+            // Sized to the leg, not to a constant. Every lexicon carries exactly three emergency
+            // words and four time words, and a twelve item checkpoint over three words cannot be
+            // built: the gap rule allows each word two touches and the stop came out half empty
+            // with a subtitle promising twelve. Advertise what the leg can actually hold.
+            let checkpointSlots = Self.checkpointSlots(words: words.count)
             stops.append(Stop(id: "\(legId).cp",
                               legId: legId,
                               kind: .checkpoint,
                               title: "Checkpoint",
-                              subtitle: "12 items from \(spec.title.lowercased())",
+                              subtitle: "\(checkpointSlots) items from \(spec.title.lowercased())",
                               index: 0,
-                              slotCount: 12,
+                              slotCount: checkpointSlots,
                               categories: [spec.category]))
 
             let numbered = stops.map { stop -> Stop in
@@ -203,12 +244,32 @@ enum CourseBuilder {
                              scripts: [WritingScript],
                              latinVariant: LatinVariant?,
                              phrases: [AttributedPhrase],
-                             countryIds: [String]) -> CourseCapabilities {
+                             countryIds: [String],
+                             rawPack: RawGrammarPack? = nil,
+                             foreignNotes: [String] = [],
+                             packReport: ((GrammarPack.LoadReport) -> Void)? = nil) -> CourseCapabilities {
         var caps = CourseCapabilities()
         caps.scripts = scripts
         caps.latinVariant = latinVariant
         caps.phrasePool = phrases
         caps.countryIds = countryIds
+        caps.foreignNotes = foreignNotes
+
+        caps.strings = GameStrings.pool(lexicon: lexicon, phrases: phrases)
+        caps.tokenInventory = GameStrings.inventory(caps.strings)
+        caps.registerCuedPhraseIds = phrases
+            .filter { ExerciseFactory.statesRegister($0.phrase.context) }
+            .map(\.id)
+        caps.noteStatesRule = ExerciseFactory.statesRegister(lexicon.note)
+
+        // A pack that fails any of its own rules is treated as absent, which is exactly the same
+        // path 105 of the 119 courses take. There is no half loaded pack.
+        if let rawPack {
+            var report = GrammarPack.LoadReport()
+            caps.pack = GrammarPack.validated(rawPack, lexicon: lexicon,
+                                              strings: caps.strings, report: &report)
+            packReport?(report)
+        }
 
         caps.tileableWords = Set(lexicon.words.filter { TileSplit.split($0) != nil }.map(\.id))
         caps.typeableWords = Set(lexicon.words.filter { TileSplit.typeTarget($0).count >= 3 }.map(\.id))
@@ -245,6 +306,38 @@ enum CourseBuilder {
             kinds.insert(.situationDo)
         }
         if countryIds.count >= 2 { kinds.insert(.borders) }
+
+        // Sentences, Tier A. 118 of the 119 courses clear the three string bar; Comorian, with
+        // two, does not, and its path simply has no sentence stops. No empty state, no "coming
+        // soon", no greyed leg. The path is a function of the data and the data is allowed to be
+        // thin.
+        if caps.strings.count >= 3 {
+            kinds.insert(.sentenceBuild)
+            kinds.insert(.grammarNote)
+        }
+        if caps.strings.contains(where: { $0.tokens.count >= 3 }), caps.tokenInventory.count >= 6 {
+            kinds.insert(.clozeToken)
+        }
+        // Only where a shipped context line names a register, or the note states one. 74 of 119
+        // languages land here; the other 45 run their sentence stops on build and cloze alone.
+        if !caps.registerCuedPhraseIds.isEmpty || caps.noteStatesRule {
+            kinds.insert(.registerChoice)
+        }
+        // The floor of the grammar track, the way word to meaning is the floor of vocabulary.
+        if !lexicon.note.isEmpty && !foreignNotes.isEmpty {
+            kinds.insert(.noteRecall)
+            kinds.insert(.grammarNote)
+        }
+
+        // Grammar, Tier B. Every gate reads the loaded pack, so a language with no pack simply
+        // never sees these kinds and nothing in the UI implies it is missing them.
+        if let pack = caps.pack {
+            if pack.forms.contains(where: { $0.variants.count >= 2 }) { kinds.insert(.formChoice) }
+            if !pack.orderFixed.isEmpty { kinds.insert(.orderFix) }
+            if !pack.patterns.isEmpty { kinds.insert(.patternSwap) }
+            kinds.insert(.noteRecall)
+            kinds.insert(.grammarNote)
+        }
 
         caps.kinds = kinds
         return caps
@@ -419,6 +512,69 @@ enum CourseBuilder {
         return plan
     }
 
+    // MARK: Sentences and grammar
+
+    /// How many sentence stops a course gets, and which strings go on which leg.
+    ///
+    /// `min(6, usableStrings / 3)`, so the median course (13 strings) gets 4 and the richest are
+    /// capped at 6. A course below three strings gets none, and nothing announces their absence.
+    static func sentencePlan(strings: [UsableString], supported: Bool) -> [Int: [UsableString]] {
+        guard supported, strings.count >= 3 else { return [:] }
+        let stopCount = min(6, strings.count / 3)
+        guard stopCount > 0 else { return [:] }
+
+        // Legs 2, 4 and 6 first, because a sentence stop wants words behind it. The odd legs
+        // fill in only once the pool is rich enough to reach them.
+        let order = [1, 3, 5, 0, 2, 4, 6, 7]
+        var plan: [Int: [UsableString]] = [:]
+        var pool = strings
+        for i in 0..<stopCount {
+            let legIndex = order[i % order.count]
+            let category = spine[legIndex].category
+            var picked: [UsableString] = []
+            for _ in 0..<3 {
+                guard !pool.isEmpty else { break }
+                // The leg's own theme first, then anything. An unassignable string still gets
+                // taught rather than being dropped for not matching a category.
+                let j = pool.firstIndex { $0.category == category } ?? 0
+                picked.append(pool.remove(at: j))
+            }
+            if !picked.isEmpty { plan[legIndex] = picked }
+        }
+        return plan
+    }
+
+    /// Grammar stops, pack courses only. Points go on the leg their own `legHint` names, and
+    /// anything unhinted is dealt round robin over the legs that have room.
+    static func grammarPlan(pack: GrammarPack?) -> [Int: [GrammarPoint]] {
+        guard let pack, !pack.points.isEmpty else { return [:] }
+        var byLeg: [Int: [GrammarPoint]] = [:]
+        var unhinted: [GrammarPoint] = []
+        for point in pack.points {
+            if let hint = point.legHint, let i = spine.firstIndex(where: { $0.category == hint }) {
+                byLeg[i, default: []].append(point)
+            } else {
+                unhinted.append(point)
+            }
+        }
+        // Legs 1, 3, 5 and 7 are where a grammar stop reads as a change of pace rather than a
+        // third quiz in a row.
+        let spread = [0, 2, 4, 6, 1]
+        for (i, point) in unhinted.enumerated() {
+            byLeg[spread[i % spread.count], default: []].append(point)
+        }
+        // Two points per stop keeps the stop under three minutes, and a fifth stop is the
+        // realistic ceiling for a pack of eight or nine points.
+        var out: [Int: [GrammarPoint]] = [:]
+        var stops = 0
+        for legIndex in byLeg.keys.sorted() {
+            guard stops < 5, let points = byLeg[legIndex] else { continue }
+            out[legIndex] = Array(points.prefix(2))
+            stops += 1
+        }
+        return out
+    }
+
     private static func matches(_ intent: PhraseIntent, _ category: LexCategory) -> Bool {
         switch category {
         case .greetings:  return intent == .greeting || intent == .farewell
@@ -559,7 +715,16 @@ enum CourseBuilder {
         return (0..<n).map { base + ($0 < rem ? 1 : 0) }
     }
 
-    static func teachingSlots(newWords: Int) -> Int { min(14, 3 + 2 * newWords) }
+    /// `2n + 4`: two touches of each new word, one match up, one odd one out or cloze, and two
+    /// closers. Twelve for the usual four word stop, and it is the exact number the planner's
+    /// feasibility test needs to fit three touches of a word at a gap of four.
+    static func teachingSlots(newWords: Int) -> Int { min(14, 4 + 2 * newWords) }
+
+    /// Two slots a word, floored at six so a checkpoint is still a checkpoint and capped at twelve
+    /// so the ten word numbers leg does not run twenty items long. The floor is reached by the
+    /// emergency leg, which carries exactly three words in all 119 lexicons; `mixed` covers the
+    /// shortfall by asking a small leg's words twice rather than by padding the stop.
+    static func checkpointSlots(words: Int) -> Int { min(12, max(6, words * 2)) }
 
     private static func renumber(_ stop: Stop, index: Int, review: [String]) -> Stop {
         Stop(id: stop.id,
@@ -576,7 +741,9 @@ enum CourseBuilder {
              characters: stop.characters,
              isFirstScriptStop: stop.isFirstScriptStop,
              phraseIds: stop.phraseIds,
-             categories: stop.categories)
+             categories: stop.categories,
+             stringIds: stop.stringIds,
+             pointIds: stop.pointIds)
     }
 }
 

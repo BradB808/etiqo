@@ -1,0 +1,4532 @@
+{
+  "version": 1,
+  "packs": {
+    "arabic": {
+      "code": "arabic",
+      "language": "Arabic",
+      "covers": [
+        "address",
+        "gender",
+        "particle",
+        "wordOrder",
+        "negation"
+      ],
+      "headline": "Who you are speaking to, who is speaking, and where the words go.",
+      "version": 1,
+      "reviewedBy": "pending native speaker review, drafted from the cited published grammars",
+      "reviewedAt": "2026-08-02",
+      "points": [
+        {
+          "id": "ar.address.ending",
+          "dimension": "register",
+          "title": "The ending changes with who you are talking to",
+          "teach": "A word said to one person carries an ending that marks that person's gender. min fadlak and law samaht go to a man. min fadlik and law samahti go to a woman. Say the wrong one and you are still understood, but everyone in the room hears it. Formal Modern Standard Arabic adds a final vowel to both, min fadlika and min fadliki, and everyday speech across the region drops it.",
+          "source": "Wiktionary, min fadlak; Learning Arabic With Angela, law samahta and law samahti; lexicons.json:arabic.note",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review",
+          "legHint": "greetings"
+        },
+        {
+          "id": "ar.gender.speaker",
+          "dimension": "gender",
+          "title": "aasif or aasifa, depending on you",
+          "teach": "Sorry is aasif if you are a man and aasifa if you are a woman. That round ending, taa marbuta, is the feminine mark on any describing word, and here it agrees with the person speaking rather than the person listening. It is the mirror image of min fadlak.",
+          "source": "Humanities LibreTexts, Introduction to Arabic 8.1, Adjectives masculine and feminine; countries.json phrase notes for Egypt, Qatar, Oman and Kuwait",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review",
+          "legHint": "greetings"
+        },
+        {
+          "id": "ar.particle.al",
+          "dimension": "particle",
+          "title": "al is always written and not always heard",
+          "teach": "The is al, fused onto the front of a word and always written the same way. Before half the alphabet the l disappears into the letter after it. al-hisaab keeps it, but al-ta'aam comes out at-ta'aam and al-salaama comes out as-salaama. Those are the sun letters, and the spelling never changes to show it.",
+          "source": "Wikipedia, Sun and moon letters; the four forms are attested in lexicons.json:arabic as al-hisaab, al-yawm, qaa'imat at-ta'aam and ma'a as-salaama",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review",
+          "legHint": "food"
+        },
+        {
+          "id": "ar.order.nocopula",
+          "dimension": "wordOrder",
+          "title": "There is no word for is",
+          "teach": "Arabic joins a thing and its description with nothing in between. ayna al-hammaam is literally where the-toilet, and that is a whole question. Do not hunt for a word to put in the gap, because there is not one.",
+          "source": "Madinah Arabic, Nominal Sentence, lesson L004_009; Kalimah, Nominal sentences in Arabic",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review",
+          "legHint": "directions"
+        },
+        {
+          "id": "ar.order.hal",
+          "dimension": "wordOrder",
+          "title": "hal turns a statement into a question",
+          "teach": "Put hal at the front and change nothing else, and a statement becomes a yes or no question. hal tatakallam al-ingliiziyya is do you speak English, with the words sitting in the same order as the English.",
+          "source": "Alsager, The Syntax of Yes/No Questions in Modern Standard Arabic, International Journal of English Linguistics; UC Davis, Arabic Without Walls, Alif Baa unit 5",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review",
+          "legHint": "survival"
+        },
+        {
+          "id": "ar.negation.laa",
+          "dimension": "negation",
+          "title": "laa is both no and not",
+          "teach": "laa on its own is no. Put it straight in front of a present tense verb and that verb turns negative with nothing else changing. afham is I understand, laa afham is I do not understand.",
+          "source": "Wikipedia, Negation in Arabic; Kalimah, Arabic negation guide. Both forms attested in lexicons.json:arabic",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review",
+          "legHint": "survival"
+        }
+      ],
+      "forms": [
+        {
+          "id": "ar.form.please",
+          "pointId": "ar.address.ending",
+          "dimension": "register",
+          "gloss": "please",
+          "variants": [
+            {
+              "native": "مِن فَضْلَك",
+              "roman": "min fadlak",
+              "label": "to a man",
+              "correctWhen": [
+                "man"
+              ]
+            },
+            {
+              "native": "مِن فَضْلِك",
+              "roman": "min fadlik",
+              "label": "to a woman",
+              "correctWhen": [
+                "woman"
+              ]
+            }
+          ],
+          "source": "unvowelled form attested in lexicons.json:arabic and in the phrases for Egypt, Jordan, the UAE, Qatar, Lebanon, Palestine and Bahrain. Vowels added per Wiktionary min fadlak",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review"
+        },
+        {
+          "id": "ar.form.excuseme",
+          "pointId": "ar.address.ending",
+          "dimension": "register",
+          "gloss": "excuse me, if you please",
+          "variants": [
+            {
+              "native": "لَو سَمَحْت",
+              "roman": "law samaht",
+              "label": "to a man",
+              "correctWhen": [
+                "man"
+              ]
+            },
+            {
+              "native": "لَو سَمَحْتِ",
+              "roman": "law samahti",
+              "label": "to a woman",
+              "correctWhen": [
+                "woman"
+              ]
+            }
+          ],
+          "source": "masculine attested in countries.json phrases for Egypt, Saudi Arabia, Oman, Kuwait, Syria, Yemen and Iraq. Feminine stated in the Kuwait context line and confirmed by Learning Arabic With Angela",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review"
+        },
+        {
+          "id": "ar.form.sorry",
+          "pointId": "ar.gender.speaker",
+          "dimension": "gender",
+          "gloss": "sorry",
+          "variants": [
+            {
+              "native": "آسِف",
+              "roman": "aasif",
+              "label": "a man speaking",
+              "correctWhen": [
+                "speakerMan"
+              ]
+            },
+            {
+              "native": "آسِفة",
+              "roman": "aasifa",
+              "label": "a woman speaking",
+              "correctWhen": [
+                "speakerWoman"
+              ]
+            }
+          ],
+          "source": "masculine attested in countries.json phrases for Egypt, Saudi Arabia, the UAE, Qatar, Oman, Kuwait, Bahrain, Syria, Yemen and Iraq. Feminine stated in those same context lines",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review"
+        }
+      ],
+      "patterns": [
+        {
+          "id": "ar.pattern.pleaseafter",
+          "pointId": "ar.address.ending",
+          "frame": "{slot} مِن فَضْلَك",
+          "gloss": "{slot}, please",
+          "roman": "{slot} min fadlak",
+          "slot": {
+            "label": "what you want",
+            "wordIds": [
+              "شاي|tea",
+              "ماء|water",
+              "الحساب|bill",
+              "قائمة الطعام|menu"
+            ]
+          },
+          "source": "naming the thing and adding min fadlak needs no case ending and no agreement, so every filler is safe. Say min fadlik to a woman",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review"
+        },
+        {
+          "id": "ar.pattern.halyuujad",
+          "pointId": "ar.order.hal",
+          "frame": "هل يوجَد {slot}؟",
+          "gloss": "Is there any {slot}?",
+          "roman": "hal yuujad {slot}?",
+          "slot": {
+            "label": "what you are looking for",
+            "wordIds": [
+              "ماء|water",
+              "شاي|tea",
+              "طعام|food"
+            ]
+          },
+          "source": "yuujad per Wiktionary and Latinum Institute Arabic lesson 38. Fillers deliberately limited to masculine nouns so the verb form stays correct, since a feminine noun would take tuujad. Countable fillers are left out because the English reads wrong without an article",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review"
+        }
+      ],
+      "orderFixed": [
+        "s:هل تتكلم الإنجليزية؟|do you speak English",
+        "s:لا أفهم|I don't understand",
+        "s:مع السلامة|goodbye",
+        "s:من فضلك|please",
+        "s:بدون لحم|no meat",
+        "s:قائمة الطعام|menu",
+        "s:كم الساعة؟|what time",
+        "s:أنا تائه|I'm lost"
+      ],
+      "particles": [
+        {
+          "id": "ar.particle.al",
+          "token": "ال",
+          "job": "the, fused onto the front of the word",
+          "seenIn": [
+            "s:الحساب|bill",
+            "s:اليوم|today",
+            "s:الآن|now"
+          ],
+          "source": "attested in bundle",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review"
+        },
+        {
+          "id": "ar.particle.hal",
+          "token": "هل",
+          "job": "makes a yes or no question, and only ever sits at the front",
+          "seenIn": [
+            "s:هل تتكلم الإنجليزية؟|do you speak English"
+          ],
+          "source": "attested in bundle",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review"
+        },
+        {
+          "id": "ar.particle.laa",
+          "token": "لا",
+          "job": "no on its own, and not when it stands in front of a present tense verb",
+          "seenIn": [
+            "s:لا|no",
+            "s:لا أفهم|I don't understand"
+          ],
+          "source": "attested in bundle",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review"
+        },
+        {
+          "id": "ar.particle.ma3a",
+          "token": "مع",
+          "job": "with, standing in front of the thing you are with",
+          "seenIn": [
+            "s:مع السلامة|goodbye"
+          ],
+          "source": "attested in bundle",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review"
+        }
+      ]
+    },
+    "chinese": {
+      "code": "chinese",
+      "language": "Chinese",
+      "covers": [
+        "address",
+        "politeness",
+        "wordOrder",
+        "particle",
+        "negation",
+        "classifier"
+      ],
+      "headline": "Nothing changes shape. Where the words go, and who you are talking to, is the whole game.",
+      "scopeNote": "Mandarin in simplified characters. Aspect and the many uses of 了 are out of scope, and so is the full measure word system beyond 个. Everything here is a fixed frame or a present tense statement.",
+      "reviewedBy": "Etiqo authoring pass, drafted from bundle text plus cited references, native speaker sign off pending",
+      "reviewedAt": "2026-08-02",
+      "points": [
+        {
+          "id": "zh.address.ninni",
+          "dimension": "address",
+          "title": "你 and 您",
+          "teach": "您 (nín) is the respectful you. Use it with someone much older than you, or with an official. 你 (nǐ) is the everyday one and is perfectly polite to a shopkeeper or a taxi driver. Where you are matters: Beijing and the north use 您 constantly, the south much less, so if you never reach for it you will still be fine.",
+          "source": "countries.json:cn.phrases, context line for 你好 (您好 for elders); AllSet Chinese Grammar Wiki, pronouns",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "greetings"
+        },
+        {
+          "id": "zh.order.svo",
+          "dimension": "wordOrder",
+          "title": "Nothing changes shape",
+          "teach": "Chinese words never change form. No past tense ending, no plural, no agreement with the speaker. 我吃素 is I eat vegetarian, and every word in it stays exactly as you learned it. Order carries the meaning instead: who, then what they do, then what they do it to.",
+          "source": "lexicons.json:chinese.words (我吃素, 我听不懂); StudyCLI, Chinese sentence structure; StoryLearning, Chinese tenses",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "food"
+        },
+        {
+          "id": "zh.particle.ma",
+          "dimension": "particle",
+          "title": "吗 turns a statement into a question",
+          "teach": "Put 吗 (ma) on the end of a statement and it becomes a yes or no question. Nothing else moves, which is the opposite of English. 你会说英语 is you speak English. 你会说英语吗？is do you speak English?",
+          "source": "lexicons.json:chinese.words (你会说英语吗？); AllSet Chinese Grammar Wiki, Yes-no questions with ma",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "survival"
+        },
+        {
+          "id": "zh.order.questionword",
+          "dimension": "wordOrder",
+          "title": "The question word stays where the answer goes",
+          "teach": "Chinese never drags the question word to the front. 厕所在哪里？is literally toilet at where, and the answer drops into that same slot. Same with money: 水多少钱？is water how-much-money?",
+          "source": "lexicons.json:chinese.words (在哪里, 多少钱); AllSet Chinese Grammar Wiki, Placement of question words",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "directions"
+        },
+        {
+          "id": "zh.negation.bu",
+          "dimension": "negation",
+          "title": "不 goes in front",
+          "teach": "不 (bù) cancels the word immediately after it, and it always comes first. 不要 is do not want, so 不要肉 is no meat. Before a falling tone it is said bú, which is why 不要 comes out bú yào.",
+          "source": "lexicons.json:chinese.words (不, 不要肉) and chinese.pronunciationTips; AllSet Chinese Grammar Wiki, Standard negation with bu",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "food"
+        },
+        {
+          "id": "zh.classifier.ge",
+          "dimension": "classifier",
+          "title": "A number cannot touch a noun",
+          "teach": "You never put a number straight onto a noun. A measure word goes between them, and 个 (gè) is the one that covers most things. Two is the odd one: it is 二 when you count out loud or read a price, but 两 in front of a measure word, as in 两个.",
+          "source": "lexicons.json:chinese.words (一 to 十); AllSet Chinese Grammar Wiki, Measure word; Mango Languages, how measure words work in Mandarin",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "numbers"
+        },
+        {
+          "id": "zh.politeness.qing",
+          "dimension": "politeness",
+          "title": "请 opens a request, it does not close one",
+          "teach": "请 (qǐng) goes in front of the verb, never on the end: 请给我菜单 is please give me the menu. Chinese leans on 请 far less than English leans on please, and it sounds formal, so it fits asking a stranger for help better than buying a bottle of water.",
+          "source": "lexicons.json:chinese.words (请); countries.json:tw.phrases (請給我這個); AllSet Chinese Grammar Wiki, Polite requests with qing",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "shopping"
+        },
+        {
+          "id": "zh.order.tai",
+          "dimension": "wordOrder",
+          "title": "太 and 了 wrap around it",
+          "teach": "太 (tài) goes in front and 了 (le) goes behind, with the word you mean in the middle. 太贵了 is too expensive, 太好吃了 is really delicious. The 了 is not optional here. Without it the sentence sounds cut off.",
+          "source": "countries.json:cn.phrases (太好吃了); AllSet Chinese Grammar Wiki, Expressing excessively with tai",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "food"
+        },
+        {
+          "id": "zh.order.yao",
+          "dimension": "wordOrder",
+          "title": "要 for ordering and buying",
+          "teach": "要 (yào) followed by a thing is how you order and how you buy. 我要茶 is I will have tea. It is direct rather than rude, and the tone of your voice does the softening. Put 请 in front when you are asking a favour rather than paying for something.",
+          "source": "lexicons.json:chinese.words (不要肉); AllSet Chinese Grammar Wiki, Auxiliary verb yao and its multiple meanings",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "food"
+        }
+      ],
+      "forms": [
+        {
+          "id": "zh.form.you",
+          "pointId": "zh.address.ninni",
+          "dimension": "address",
+          "gloss": "you",
+          "variants": [
+            {
+              "native": "您",
+              "roman": "nín",
+              "label": "someone much older, or an official",
+              "correctWhen": [
+                "older",
+                "official",
+                "formal"
+              ]
+            },
+            {
+              "native": "你",
+              "roman": "nǐ",
+              "label": "everyday, with a shopkeeper or someone your own age",
+              "correctWhen": [
+                "stranger",
+                "peer",
+                "shop",
+                "friend"
+              ]
+            }
+          ],
+          "source": "attested in bundle, lexicons.json:chinese.words (你好) and countries.json:cn.phrases context line",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "zh.form.excuseme",
+          "pointId": "zh.politeness.qing",
+          "dimension": "politeness",
+          "gloss": "excuse me, sorry",
+          "variants": [
+            {
+              "native": "对不起",
+              "roman": "duì bu qǐ",
+              "label": "a real apology, when you have actually done something",
+              "correctWhen": [
+                "apology",
+                "fault"
+              ]
+            },
+            {
+              "native": "请问",
+              "roman": "qǐng wèn",
+              "label": "opening a question to a stranger",
+              "correctWhen": [
+                "askingStranger",
+                "question"
+              ]
+            },
+            {
+              "native": "不好意思",
+              "roman": "bù hǎo yì si",
+              "label": "the light everyday one, getting past someone or calling a waiter",
+              "correctWhen": [
+                "gettingPast",
+                "waiter",
+                "minor"
+              ]
+            }
+          ],
+          "source": "attested in bundle, countries.json:cn.phrases (对不起, 请问, and the 不好意思 context line) and countries.json:tw.phrases (不好意思)",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "zh.form.two",
+          "pointId": "zh.classifier.ge",
+          "dimension": "classifier",
+          "gloss": "two",
+          "variants": [
+            {
+              "native": "二",
+              "roman": "èr",
+              "label": "counting out loud, and reading prices and numbers",
+              "correctWhen": [
+                "counting",
+                "price",
+                "number"
+              ]
+            },
+            {
+              "native": "两",
+              "roman": "liǎng",
+              "label": "in front of a measure word, as in 两个",
+              "correctWhen": [
+                "beforeMeasureWord",
+                "countingThings"
+              ]
+            }
+          ],
+          "source": "lexicons.json:chinese.words (二); AllSet Chinese Grammar Wiki, Measure word",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        }
+      ],
+      "patterns": [
+        {
+          "id": "zh.pattern.zainali",
+          "pointId": "zh.order.questionword",
+          "frame": "{slot}在哪里？",
+          "gloss": "Where is the {slot}?",
+          "roman": "{slot} zài nǎ lǐ",
+          "slot": {
+            "label": "place",
+            "wordIds": [
+              "厕所|toilet",
+              "车站|station, bus stop",
+              "机场|airport",
+              "医院|hospital"
+            ]
+          },
+          "source": "frame authored from lexicons.json:chinese.words (在哪里); AllSet Chinese Grammar Wiki, Placement of question words",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "zh.pattern.duoshaoqian",
+          "pointId": "zh.order.questionword",
+          "frame": "{slot}多少钱？",
+          "gloss": "How much is the {slot}?",
+          "roman": "{slot} duō shao qián",
+          "slot": {
+            "label": "thing",
+            "wordIds": [
+              "茶|tea",
+              "水|water"
+            ]
+          },
+          "source": "frame authored from lexicons.json:chinese.words (多少钱) and countries.json:cn.phrases (多少钱)",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "zh.pattern.woyao",
+          "pointId": "zh.order.yao",
+          "frame": "我要{slot}",
+          "gloss": "I would like the {slot}",
+          "roman": "wǒ yào {slot}",
+          "slot": {
+            "label": "thing",
+            "wordIds": [
+              "水|water",
+              "茶|tea",
+              "菜单|menu",
+              "发票|receipt"
+            ]
+          },
+          "source": "frame authored from lexicons.json:chinese.words (不要肉 for 要); AllSet Chinese Grammar Wiki, Auxiliary verb yao",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "zh.pattern.qinggeiwo",
+          "pointId": "zh.politeness.qing",
+          "frame": "请给我{slot}",
+          "gloss": "Please give me the {slot}",
+          "roman": "qǐng gěi wǒ {slot}",
+          "slot": {
+            "label": "thing",
+            "wordIds": [
+              "菜单|menu",
+              "发票|receipt"
+            ]
+          },
+          "source": "frame attested in countries.json:tw.phrases (請給我這個, the same frame in traditional characters); AllSet Chinese Grammar Wiki, Polite requests with qing",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "zh.pattern.tai",
+          "pointId": "zh.order.tai",
+          "frame": "太{slot}了",
+          "gloss": "That is really {slot}",
+          "roman": "tài {slot} le",
+          "slot": {
+            "label": "how it is",
+            "wordIds": [
+              "贵|expensive",
+              "好吃|delicious"
+            ]
+          },
+          "source": "frame attested in countries.json:cn.phrases (太好吃了); AllSet Chinese Grammar Wiki, Expressing excessively with tai",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        }
+      ],
+      "orderFixed": [
+        "s:你好|hello",
+        "s:再见|goodbye",
+        "s:对不起|sorry, excuse me",
+        "s:我听不懂|I don't understand",
+        "s:你会说英语吗？|do you speak English",
+        "s:多少钱|how much is it",
+        "s:在哪里|where is it",
+        "s:一直走|straight on",
+        "s:我吃素|I'm vegetarian",
+        "s:不要肉|no meat",
+        "s:我迷路了|I'm lost"
+      ],
+      "particles": [
+        {
+          "id": "zh.particle.token.ma",
+          "token": "吗",
+          "job": "marks the whole sentence as a yes or no question, and only ever sits at the very end",
+          "seenIn": [
+            "s:你会说英语吗？|do you speak English"
+          ],
+          "source": "attested in bundle, lexicons.json:chinese.words",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "zh.particle.bu",
+          "token": "不",
+          "job": "not; it cancels the word straight after it",
+          "seenIn": [
+            "s:不要肉|no meat"
+          ],
+          "source": "attested in bundle, lexicons.json:chinese.words",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "zh.particle.zai",
+          "token": "在",
+          "job": "at, in, on; it introduces a place and comes before it",
+          "seenIn": [
+            "s:在哪里|where is it"
+          ],
+          "source": "attested in bundle, lexicons.json:chinese.words",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        }
+      ]
+    },
+    "dutch": {
+      "code": "dutch",
+      "language": "Dutch",
+      "covers": [
+        "address",
+        "gender",
+        "wordOrder",
+        "negation",
+        "particle"
+      ],
+      "headline": "u or je, de or het, and where the verb goes when you ask.",
+      "scopeNote": "Past tenses and separable verbs are out of scope. Everything here is present tense or a fixed phrase.",
+      "reviewedBy": "Etiqo authoring pass, drafted from bundle text plus cited references, native speaker sign off pending",
+      "reviewedAt": "2026-08-02",
+      "points": [
+        {
+          "id": "nl.address.uje",
+          "dimension": "address",
+          "title": "u and je",
+          "teach": "u is the polite you and it is what to use with anyone you have just met, in a shop, or at a counter. je and jij are for friends and children. The polite pair is alstublieft and dank u wel; the friendly pair is alsjeblieft and dank je wel. Nobody is ever offended by u.",
+          "source": "lexicons.json:dutch.note; countries.json:nl.phrases and be.phrases",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "greetings"
+        },
+        {
+          "id": "nl.gender.dehet",
+          "dimension": "gender",
+          "title": "de words and het words",
+          "teach": "Dutch has two words for the. Most nouns take de, and a smaller group takes het: het station, het toilet, het ziekenhuis, against de rekening, de menukaart, de luchthaven. No rule predicts it, so learn the word with its article. Every plural takes de, whatever the singular did.",
+          "source": "lexicons.json:dutch.words; Wiktionary gender entries for station, toilet, ziekenhuis, menukaart, luchthaven, kassabon, checked 2026-08-02",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "directions"
+        },
+        {
+          "id": "nl.order.verbsecond",
+          "dimension": "wordOrder",
+          "title": "The verb takes second place",
+          "teach": "In a plain Dutch statement the verb is the second element: Ik begrijp het niet. Put something else at the front and the verb keeps second place, with the person doing it moving in behind the verb.",
+          "source": "lexicons.json:dutch.words; The Dutch Learner's Grammar, University of Sheffield, word order and inversion, checked 2026-08-02",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "survival"
+        },
+        {
+          "id": "nl.order.question",
+          "dimension": "wordOrder",
+          "title": "Asking moves the verb to the front",
+          "teach": "For a yes or no question, start with the verb: Spreekt u Engels? For anything else, start with the question word: Waar is, Hoeveel kost het?, Hoe laat is het? One trap worth knowing: when je follows the verb the verb loses its final t, so it is Spreek je Engels? but Spreekt u Engels?",
+          "source": "lexicons.json:dutch.words; The Dutch Learner's Grammar, University of Sheffield, inversion, checked 2026-08-02",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "survival"
+        },
+        {
+          "id": "nl.negation.nietgeen",
+          "dimension": "negation",
+          "title": "niet and geen",
+          "teach": "geen goes in front of a noun that has een or no article at all: geen vlees. niet negates everything else, including nouns that already carry de or het, and in a short sentence it goes at the end: Ik begrijp het niet.",
+          "source": "lexicons.json:dutch.words geen vlees and Ik begrijp het niet; The Dutch Learner's Grammar, University of Sheffield, negation, checked 2026-08-02",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "food"
+        },
+        {
+          "id": "nl.particle.alstublieft",
+          "dimension": "particle",
+          "title": "alstublieft is please and here you are",
+          "teach": "alstublieft ends a polite request, and it is also what a Dutch person says when handing you your change, your coffee or your card back. The je version is alsjeblieft.",
+          "source": "countries.json:be.phrases Alstublieft context, which states the double duty; countries.json:nl.phrases Alsjeblieft",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "shopping"
+        },
+        {
+          "id": "nl.address.region",
+          "dimension": "address",
+          "title": "The Netherlands, Flanders and Suriname",
+          "teach": "The same written Dutch works in all three. In Flanders the g is softer and merci is used as often as dank u wel. In Suriname alstublieft and tot ziens are everyday Dutch, alongside Sranan Tongo greetings.",
+          "source": "lexicons.json:dutch.note; countries.json:be.phrases and sr.phrases",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "greetings"
+        }
+      ],
+      "forms": [
+        {
+          "id": "nl.form.please",
+          "pointId": "nl.address.uje",
+          "dimension": "address",
+          "gloss": "please",
+          "variants": [
+            {
+              "native": "Alstublieft",
+              "roman": "ahl-stoo-BLEEFT",
+              "label": "with a stranger",
+              "correctWhen": [
+                "stranger",
+                "official",
+                "shop"
+              ]
+            },
+            {
+              "native": "Alsjeblieft",
+              "roman": "AHLS-yuh-bleeft",
+              "label": "with a friend",
+              "correctWhen": [
+                "friend",
+                "child"
+              ]
+            }
+          ],
+          "source": "attested in bundle, lexicons.json:dutch.words and countries.json:nl.phrases",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "nl.form.thankyou",
+          "pointId": "nl.address.uje",
+          "dimension": "address",
+          "gloss": "thank you",
+          "variants": [
+            {
+              "native": "Dank u wel",
+              "roman": "dahnk oo VEL",
+              "label": "with a stranger",
+              "correctWhen": [
+                "stranger",
+                "official",
+                "shop"
+              ]
+            },
+            {
+              "native": "Dank je wel",
+              "roman": "dahnk yuh VEL",
+              "label": "with a friend",
+              "correctWhen": [
+                "friend",
+                "child"
+              ]
+            }
+          ],
+          "source": "attested in bundle, lexicons.json:dutch.words and countries.json:nl.phrases",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "nl.form.goodbye",
+          "pointId": "nl.address.uje",
+          "dimension": "address",
+          "gloss": "goodbye",
+          "variants": [
+            {
+              "native": "Tot ziens",
+              "roman": "tot ZEENS",
+              "label": "polite, and always safe",
+              "correctWhen": [
+                "stranger",
+                "official",
+                "shop"
+              ]
+            },
+            {
+              "native": "Doei",
+              "roman": "DOO-ee",
+              "label": "casual",
+              "correctWhen": [
+                "friend"
+              ]
+            }
+          ],
+          "source": "attested in bundle, lexicons.json:dutch.words and countries.json:nl.phrases Doei",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "nl.form.speakenglish",
+          "pointId": "nl.order.question",
+          "dimension": "address",
+          "gloss": "do you speak English",
+          "variants": [
+            {
+              "native": "Spreekt u Engels?",
+              "roman": "spraykt oo ENG-els",
+              "label": "with a stranger, and the t stays",
+              "correctWhen": [
+                "stranger",
+                "official"
+              ]
+            },
+            {
+              "native": "Spreek je Engels?",
+              "roman": "sprayk yuh ENG-els",
+              "label": "with a friend, and the t drops",
+              "correctWhen": [
+                "friend",
+                "child"
+              ]
+            }
+          ],
+          "source": "lexicons.json:dutch.words for the u form; t deletion before je per The Dutch Learner's Grammar, University of Sheffield, inversion, checked 2026-08-02",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        }
+      ],
+      "patterns": [
+        {
+          "id": "nl.pattern.waar.het",
+          "pointId": "nl.gender.dehet",
+          "frame": "Waar is het {slot}?",
+          "gloss": "Where is the {slot}?",
+          "roman": "vahr is het {slot}",
+          "slot": {
+            "label": "a het place",
+            "wordIds": [
+              "station|station",
+              "toilet|toilet",
+              "ziekenhuis|hospital"
+            ]
+          },
+          "source": "frame authored from lexicons.json:dutch.words Waar is; genders per Wiktionary, checked 2026-08-02",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "nl.pattern.waar.de",
+          "pointId": "nl.gender.dehet",
+          "frame": "Waar is de {slot}?",
+          "gloss": "Where is the {slot}?",
+          "roman": "vahr is duh {slot}",
+          "slot": {
+            "label": "a de place",
+            "wordIds": [
+              "luchthaven|airport"
+            ]
+          },
+          "source": "frame authored from lexicons.json:dutch.words Waar is; gender per Wiktionary, checked 2026-08-02",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "nl.pattern.magik",
+          "pointId": "nl.address.uje",
+          "frame": "Mag ik {slot}, alstublieft?",
+          "gloss": "May I have {slot}, please?",
+          "roman": "makh ik {slot}, ahl-stoo-BLEEFT",
+          "slot": {
+            "label": "what you want",
+            "wordIds": [
+              "water|water",
+              "de rekening|the bill"
+            ]
+          },
+          "source": "frame authored; fillers are lexicons.json:dutch.words and already carry their article where they need one, checked 2026-08-02",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "nl.pattern.magik.de",
+          "pointId": "nl.gender.dehet",
+          "frame": "Mag ik de {slot}, alstublieft?",
+          "gloss": "May I have the {slot}, please?",
+          "roman": "makh ik duh {slot}, ahl-stoo-BLEEFT",
+          "slot": {
+            "label": "a de thing",
+            "wordIds": [
+              "menukaart|menu",
+              "kassabon|receipt"
+            ]
+          },
+          "source": "frame authored; genders per Wiktionary entries for menukaart and kassabon, checked 2026-08-02",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        }
+      ],
+      "orderFixed": [
+        "s:Waar is|where is",
+        "s:Tot ziens|goodbye",
+        "s:Dank u wel|thank you",
+        "s:Ik begrijp het niet|I don't understand",
+        "s:Spreekt u Engels?|do you speak English?",
+        "s:Hoeveel kost het?|how much is it?",
+        "s:Hoe laat is het?|what time is it?",
+        "s:Ik ben verdwaald|I'm lost",
+        "s:de rekening|the bill",
+        "s:geen vlees|no meat",
+        "s:p:nl:Dank je wel",
+        "s:p:nl:De rekening, alsjeblieft"
+      ],
+      "particles": [
+        {
+          "id": "nl.particle.niet",
+          "token": "niet",
+          "job": "not; in a short sentence it goes at the end",
+          "seenIn": [
+            "s:Ik begrijp het niet|I don't understand"
+          ],
+          "source": "attested in bundle, lexicons.json:dutch.words",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "nl.particle.geen",
+          "token": "geen",
+          "job": "not any, in front of a noun that has een or no article",
+          "seenIn": [
+            "s:geen vlees|no meat"
+          ],
+          "source": "attested in bundle, lexicons.json:dutch.words",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "nl.particle.u",
+          "token": "u",
+          "job": "you, polite, and the form to default to with strangers",
+          "seenIn": [
+            "s:Dank u wel|thank you",
+            "s:Spreekt u Engels?|do you speak English?"
+          ],
+          "source": "attested in bundle, lexicons.json:dutch.words and dutch.note",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "nl.particle.de",
+          "token": "de",
+          "job": "the, in front of a de noun and in front of every plural",
+          "seenIn": [
+            "s:de rekening|the bill"
+          ],
+          "source": "attested in bundle, lexicons.json:dutch.words",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "nl.particle.het",
+          "token": "het",
+          "job": "it, the object pronoun, and also the word for the in front of a het noun",
+          "seenIn": [
+            "s:Ik begrijp het niet|I don't understand"
+          ],
+          "source": "attested in bundle, lexicons.json:dutch.words",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        }
+      ]
+    },
+    "french": {
+      "code": "french",
+      "language": "French",
+      "version": 1,
+      "covers": [
+        "address",
+        "gender",
+        "wordOrder",
+        "negation"
+      ],
+      "headline": "Bonjour first, vous by default, and the two halves of a no.",
+      "reviewedBy": "pending native speaker review",
+      "reviewedAt": "2026-08-02",
+      "points": [
+        {
+          "id": "fr.address.voustu",
+          "dimension": "register",
+          "title": "vous and tu",
+          "teach": "Use vous with everyone until you are invited to do otherwise: shopkeepers, waiters, drivers, officials, anyone older. tu is for children, close friends and family. Reaching for tu first is the mistake visitors make.",
+          "source": "lexicons.json:french.note",
+          "verifiedBy": "pending native speaker review",
+          "legHint": "greetings"
+        },
+        {
+          "id": "fr.address.bonjour",
+          "dimension": "register",
+          "title": "bonjour comes first",
+          "teach": "Say bonjour before you say anything else, in every shop, taxi and lift. Opening with a question and no bonjour reads as rude in a way no amount of correct grammar repairs.",
+          "source": "lexicons.json:french.note, countries.json:fr.phrases",
+          "verifiedBy": "pending native speaker review",
+          "legHint": "greetings"
+        },
+        {
+          "id": "fr.address.silvousplait",
+          "dimension": "register",
+          "title": "vous is hiding inside please",
+          "teach": "s'il vous plaît is literally if it pleases you, and the vous in the middle is the polite one. With a friend the whole phrase changes to s'il te plaît.",
+          "source": "lexicons.json:french.words, plus published descriptions of French address forms",
+          "verifiedBy": "pending native speaker review",
+          "legHint": "greetings"
+        },
+        {
+          "id": "fr.address.jevoudrais",
+          "dimension": "register",
+          "title": "je voudrais, not je veux",
+          "teach": "je veux means I want and lands as blunt. je voudrais, I would like, is the ordinary way to ask for anything at a counter or a table.",
+          "source": "authored 2026-08-02, checked against published descriptions of the French politeness conditional",
+          "verifiedBy": "pending native speaker review",
+          "legHint": "food"
+        },
+        {
+          "id": "fr.gender.article",
+          "dimension": "gender",
+          "title": "le, la, and the disappearing article",
+          "teach": "Every noun is masculine or feminine: le café, la gare. In front of a vowel both shrink to l', which is why it is l'addition and l'eau, and why in those words the article stops telling you the gender.",
+          "source": "lexicons.json:french.words, plus published grammars on French elision",
+          "verifiedBy": "pending native speaker review",
+          "legHint": "directions"
+        },
+        {
+          "id": "fr.gender.speaker",
+          "dimension": "gender",
+          "title": "words that change with you",
+          "teach": "A word describing you takes your own gender. A man says je suis perdu and je suis végétarien. A woman says je suis perdue and je suis végétarienne. The extra e in perdue is silent, but the one in végétarienne is not.",
+          "source": "lexicons.json:french.words, plus published grammars on French adjective agreement",
+          "verifiedBy": "pending native speaker review",
+          "legHint": "emergency"
+        },
+        {
+          "id": "fr.negation.nepas",
+          "dimension": "negation",
+          "title": "ne and pas, one on each side",
+          "teach": "French wraps the verb to make it negative: ne in front, pas behind. je ne comprends pas is I not understand not. In fast speech people drop the ne, so you will hear je comprends pas, but say both.",
+          "source": "lexicons.json:french.words, plus published grammars on French negation",
+          "verifiedBy": "pending native speaker review",
+          "legHint": "survival"
+        },
+        {
+          "id": "fr.order.question",
+          "dimension": "wordOrder",
+          "title": "three ways to ask",
+          "teach": "Parlez-vous anglais ? puts the verb first and is the polite one to use with a stranger. Vous parlez anglais ? with a rising voice is the everyday one. Est-ce que vous parlez anglais ? works in both. French also prints a space before the question mark.",
+          "source": "lexicons.json:french.words, plus published descriptions of French question formation",
+          "verifiedBy": "pending native speaker review",
+          "legHint": "survival"
+        },
+        {
+          "id": "fr.order.adjective",
+          "dimension": "wordOrder",
+          "title": "the describing word comes second",
+          "teach": "Most French adjectives follow the noun instead of leading it, so a bank card is carte bancaire, card banking, in that order.",
+          "source": "lexicons.json:french.words, plus published grammars on French adjective placement",
+          "verifiedBy": "pending native speaker review",
+          "legHint": "shopping"
+        }
+      ],
+      "forms": [
+        {
+          "id": "fr.form.howareyou",
+          "pointId": "fr.address.voustu",
+          "dimension": "register",
+          "gloss": "how are you",
+          "variants": [
+            {
+              "native": "Comment allez-vous ?",
+              "roman": "ko-MON ta-lay VOO",
+              "label": "with a stranger",
+              "correctWhen": [
+                "stranger",
+                "older",
+                "official"
+              ]
+            },
+            {
+              "native": "Comment vas-tu ?",
+              "roman": "ko-MON va TEW",
+              "label": "with a friend",
+              "correctWhen": [
+                "friend",
+                "child"
+              ]
+            }
+          ],
+          "source": "authored 2026-08-02, checked against published descriptions of French address forms",
+          "verifiedBy": "pending native speaker review"
+        },
+        {
+          "id": "fr.form.please",
+          "pointId": "fr.address.silvousplait",
+          "dimension": "register",
+          "gloss": "please",
+          "variants": [
+            {
+              "native": "s'il vous plaît",
+              "roman": "seel voo PLEH",
+              "label": "with a stranger",
+              "correctWhen": [
+                "stranger",
+                "older",
+                "official"
+              ]
+            },
+            {
+              "native": "s'il te plaît",
+              "roman": "seel tuh PLEH",
+              "label": "with a friend",
+              "correctWhen": [
+                "friend",
+                "child"
+              ]
+            }
+          ],
+          "source": "lexicons.json:french.words, plus published descriptions of French address forms",
+          "verifiedBy": "pending native speaker review"
+        },
+        {
+          "id": "fr.form.excuseme",
+          "pointId": "fr.address.voustu",
+          "dimension": "register",
+          "gloss": "excuse me",
+          "variants": [
+            {
+              "native": "Excusez-moi",
+              "roman": "ex-kew-zay MWAH",
+              "label": "with a stranger",
+              "correctWhen": [
+                "stranger",
+                "older",
+                "official"
+              ]
+            },
+            {
+              "native": "Excuse-moi",
+              "roman": "ex-kewz MWAH",
+              "label": "with a friend",
+              "correctWhen": [
+                "friend",
+                "child"
+              ]
+            }
+          ],
+          "source": "lexicons.json:french.words, countries.json:fr.phrases",
+          "verifiedBy": "pending native speaker review"
+        },
+        {
+          "id": "fr.form.speakenglish",
+          "pointId": "fr.order.question",
+          "dimension": "register",
+          "gloss": "do you speak English?",
+          "variants": [
+            {
+              "native": "Parlez-vous anglais ?",
+              "roman": "par-lay VOO on-GLEH",
+              "label": "with a stranger",
+              "correctWhen": [
+                "stranger",
+                "older",
+                "official"
+              ]
+            },
+            {
+              "native": "Tu parles anglais ?",
+              "roman": "tew parl on-GLEH",
+              "label": "with a friend",
+              "correctWhen": [
+                "friend",
+                "child"
+              ]
+            }
+          ],
+          "source": "lexicons.json:french.words, countries.json:fr.phrases",
+          "verifiedBy": "pending native speaker review"
+        },
+        {
+          "id": "fr.form.imlost",
+          "pointId": "fr.gender.speaker",
+          "dimension": "gender",
+          "gloss": "I'm lost",
+          "variants": [
+            {
+              "native": "je suis perdu",
+              "roman": "zhuh swee pair-DEW",
+              "label": "if you are a man",
+              "correctWhen": [
+                "man"
+              ]
+            },
+            {
+              "native": "je suis perdue",
+              "roman": "zhuh swee pair-DEW",
+              "label": "if you are a woman",
+              "correctWhen": [
+                "woman"
+              ]
+            }
+          ],
+          "source": "lexicons.json:french.words, plus published grammars on French adjective agreement",
+          "verifiedBy": "pending native speaker review"
+        },
+        {
+          "id": "fr.form.vegetarian",
+          "pointId": "fr.gender.speaker",
+          "dimension": "gender",
+          "gloss": "I'm vegetarian",
+          "variants": [
+            {
+              "native": "Je suis végétarien",
+              "roman": "zhuh swee vay-zhay-ta-RYEN",
+              "label": "if you are a man",
+              "correctWhen": [
+                "man"
+              ]
+            },
+            {
+              "native": "Je suis végétarienne",
+              "roman": "zhuh swee vay-zhay-ta-RYENN",
+              "label": "if you are a woman",
+              "correctWhen": [
+                "woman"
+              ]
+            }
+          ],
+          "source": "lexicons.json:french.words, plus published grammars on French adjective agreement",
+          "verifiedBy": "pending native speaker review"
+        }
+      ],
+      "patterns": [
+        {
+          "id": "fr.pattern.ouestla",
+          "pointId": "fr.gender.article",
+          "frame": "Où est la {slot} ?",
+          "gloss": "Where is the {slot}?",
+          "roman": "oo EH lah {slot}",
+          "slot": {
+            "label": "a feminine thing",
+            "wordIds": [
+              "gare|station",
+              "police|police"
+            ]
+          },
+          "source": "authored 2026-08-02, fillers are lexicons.json:french.words, both feminine and consonant initial",
+          "verifiedBy": "pending native speaker review"
+        },
+        {
+          "id": "fr.pattern.jevoudrais",
+          "pointId": "fr.address.jevoudrais",
+          "frame": "Je voudrais {slot}, s'il vous plaît.",
+          "gloss": "I would like {slot}, please.",
+          "roman": "zhuh voo-DREH {slot}, seel voo PLEH",
+          "slot": {
+            "label": "what you are asking for",
+            "wordIds": [
+              "l'addition|the bill",
+              "la carte|menu"
+            ]
+          },
+          "source": "authored 2026-08-02, fillers carry their own article in lexicons.json:french.words",
+          "verifiedBy": "pending native speaker review"
+        },
+        {
+          "id": "fr.pattern.jevoudraisun",
+          "pointId": "fr.gender.article",
+          "frame": "Je voudrais un {slot}, s'il vous plaît.",
+          "gloss": "I would like a {slot}, please.",
+          "roman": "zhuh voo-DREH uhn {slot}, seel voo PLEH",
+          "slot": {
+            "label": "a masculine thing",
+            "wordIds": [
+              "café|coffee",
+              "reçu|receipt"
+            ]
+          },
+          "source": "authored 2026-08-02, fillers are lexicons.json:french.words, both masculine",
+          "verifiedBy": "pending native speaker review"
+        }
+      ],
+      "orderFixed": [
+        "s:s'il vous plaît|please",
+        "s:je ne comprends pas|I don't understand",
+        "s:je suis perdu|I'm lost",
+        "s:au revoir|goodbye",
+        "s:au secours|help",
+        "s:où est|where is",
+        "s:à gauche|left",
+        "s:à droite|right",
+        "s:tout droit|straight ahead",
+        "s:sans viande|no meat",
+        "s:la carte|menu",
+        "s:carte bancaire|card"
+      ],
+      "particles": [
+        {
+          "id": "fr.particle.ne",
+          "token": "ne",
+          "job": "opens a negative, and sits right in front of the verb",
+          "seenIn": [
+            "s:je ne comprends pas|I don't understand"
+          ],
+          "source": "attested in bundle",
+          "verifiedBy": "pending native speaker review"
+        },
+        {
+          "id": "fr.particle.pas",
+          "token": "pas",
+          "job": "closes the negative, and sits right after the verb",
+          "seenIn": [
+            "s:je ne comprends pas|I don't understand"
+          ],
+          "source": "attested in bundle",
+          "verifiedBy": "pending native speaker review"
+        },
+        {
+          "id": "fr.particle.vous",
+          "token": "vous",
+          "job": "you, the polite one, and it is buried inside please",
+          "seenIn": [
+            "s:s'il vous plaît|please"
+          ],
+          "source": "attested in bundle",
+          "verifiedBy": "pending native speaker review"
+        },
+        {
+          "id": "fr.particle.a",
+          "token": "à",
+          "job": "to or at, and it is what turns gauche into to the left",
+          "seenIn": [
+            "s:à gauche|left",
+            "s:à droite|right"
+          ],
+          "source": "attested in bundle",
+          "verifiedBy": "pending native speaker review"
+        },
+        {
+          "id": "fr.particle.la",
+          "token": "la",
+          "job": "the, in front of a feminine noun",
+          "seenIn": [
+            "s:la carte|menu"
+          ],
+          "source": "attested in bundle",
+          "verifiedBy": "pending native speaker review"
+        },
+        {
+          "id": "fr.particle.sans",
+          "token": "sans",
+          "job": "without",
+          "seenIn": [
+            "s:sans viande|no meat"
+          ],
+          "source": "attested in bundle",
+          "verifiedBy": "pending native speaker review"
+        }
+      ]
+    },
+    "german": {
+      "code": "german",
+      "language": "German",
+      "covers": [
+        "address",
+        "gender",
+        "wordOrder",
+        "negation",
+        "particle"
+      ],
+      "headline": "Who you are talking to, where the verb goes, and the three words for the.",
+      "scopeNote": "Cases are deliberately out of scope. A partial case table is worse than none, so this pack never asks you to pick an ending.",
+      "reviewedBy": "Etiqo authoring pass, drafted from bundle text plus cited references, native speaker sign off pending",
+      "reviewedAt": "2026-08-02",
+      "points": [
+        {
+          "id": "de.address.siedu",
+          "dimension": "address",
+          "title": "Sie and du",
+          "teach": "Use Sie with anyone you have not been introduced to, and keep using it until they offer du. Sie is written with a capital S wherever it lands in the sentence, and the verb after it looks exactly like the dictionary form, which is why Sprechen Sie Englisch? uses sprechen unchanged.",
+          "source": "lexicons.json:german.note; Duden entries for Sie and du, checked 2026-08-02",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "greetings"
+        },
+        {
+          "id": "de.address.greeting",
+          "dimension": "address",
+          "title": "Hello changes with the border",
+          "teach": "Guten Tag works everywhere. In Bavaria and Austria you will hear Grüß Gott, in Switzerland Grüezi, and along the north coast Moin at any hour of the day. Any of them can be answered with the same word back.",
+          "source": "lexicons.json:german.note; countries.json:de.phrases Guten Tag context; countries.json:li.phrases",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "greetings"
+        },
+        {
+          "id": "de.gender.derdiedas",
+          "dimension": "gender",
+          "title": "der, die and das",
+          "teach": "Every German noun carries one of three words for the: der, die or das. Nothing in the meaning tells you which, so learn the article as part of the word: der Bahnhof, die Toilette, das Krankenhaus. Getting it wrong never stops you being understood.",
+          "source": "Duden entries for Bahnhof, Flughafen, Toilette, Krankenhaus, Rechnung, Speisekarte, Quittung, checked 2026-08-02",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "directions"
+        },
+        {
+          "id": "de.order.verbsecond",
+          "dimension": "wordOrder",
+          "title": "The verb sits second",
+          "teach": "In a plain German statement the verb is the second element, whatever comes first. Ich verstehe nicht puts verstehe in slot two. If you open with something else, a time word for instance, the verb still holds slot two and the person doing it moves in behind it.",
+          "source": "lexicons.json:german.words; standard V2 description, Oxford German Grammar and Duden Grammatik, checked 2026-08-02",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "survival"
+        },
+        {
+          "id": "de.order.question",
+          "dimension": "wordOrder",
+          "title": "Two ways to ask",
+          "teach": "For a yes or no question, move the verb to the very front: Sprechen Sie Englisch? For anything else, start with the question word and the verb comes straight after it: Wo ist, Wie viel kostet das?, Wie spät ist es?",
+          "source": "lexicons.json:german.words; countries.json:de.phrases Sprechen Sie Englisch?",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "survival"
+        },
+        {
+          "id": "de.negation.nichtkein",
+          "dimension": "negation",
+          "title": "nicht and kein",
+          "teach": "kein goes in front of a noun that would otherwise have ein, or no article at all. nicht negates everything else, including a noun that already has der, die or das. Ich verstehe nicht takes nicht because it is the verb being denied, and with a plain verb like that nicht lands at the end.",
+          "source": "lexicons.json:german.words; Duden Grammatik on kein and nicht, checked 2026-08-02",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "survival"
+        },
+        {
+          "id": "de.particle.bitte",
+          "dimension": "particle",
+          "title": "bitte does three jobs",
+          "teach": "bitte is please when you ask for something, you are welcome when someone thanks you, and here you are when you hand something over. Put it on the end of any request and the request becomes polite: Zahlen, bitte.",
+          "source": "countries.json:de.phrases Bitte context, which states the triple duty",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "food"
+        }
+      ],
+      "forms": [
+        {
+          "id": "de.form.howareyou",
+          "pointId": "de.address.siedu",
+          "dimension": "address",
+          "gloss": "how are you",
+          "variants": [
+            {
+              "native": "Wie geht es Ihnen?",
+              "roman": "vee gayt es EE-nen",
+              "label": "with a stranger",
+              "correctWhen": [
+                "stranger",
+                "older",
+                "official"
+              ]
+            },
+            {
+              "native": "Wie geht es dir?",
+              "roman": "vee gayt es deer",
+              "label": "with a friend",
+              "correctWhen": [
+                "friend",
+                "child"
+              ]
+            }
+          ],
+          "source": "Duden entry gehen, wie geht es Ihnen and wie geht es dir, checked 2026-08-02",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "de.form.speakenglish",
+          "pointId": "de.address.siedu",
+          "dimension": "address",
+          "gloss": "do you speak English",
+          "variants": [
+            {
+              "native": "Sprechen Sie Englisch?",
+              "roman": "SHPREH-khen zee ENG-lish",
+              "label": "with a stranger",
+              "correctWhen": [
+                "stranger",
+                "official"
+              ]
+            },
+            {
+              "native": "Sprichst du Englisch?",
+              "roman": "SHPRIKHST doo ENG-lish",
+              "label": "with a friend",
+              "correctWhen": [
+                "friend",
+                "child"
+              ]
+            }
+          ],
+          "source": "lexicons.json:german.words for the Sie form; Duden conjugation of sprechen for du sprichst, checked 2026-08-02",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "de.form.goodbye",
+          "pointId": "de.address.siedu",
+          "dimension": "address",
+          "gloss": "goodbye",
+          "variants": [
+            {
+              "native": "Auf Wiedersehen",
+              "roman": "owf VEE-der-zayn",
+              "label": "formal, and always safe",
+              "correctWhen": [
+                "stranger",
+                "official",
+                "shop"
+              ]
+            },
+            {
+              "native": "Tschüss",
+              "roman": "chuess, lips rounded on the ü",
+              "label": "relaxed",
+              "correctWhen": [
+                "friend"
+              ]
+            }
+          ],
+          "source": "lexicons.json:german.words; countries.json:de.phrases Auf Wiedersehen context names Tschüss",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "de.form.hello",
+          "pointId": "de.address.greeting",
+          "dimension": "address",
+          "gloss": "hello",
+          "variants": [
+            {
+              "native": "Guten Tag",
+              "roman": "GOO-ten tahk",
+              "label": "anywhere in Germany",
+              "correctWhen": [
+                "germany",
+                "anywhere"
+              ]
+            },
+            {
+              "native": "Grüß Gott",
+              "roman": "grooss got, lips rounded on the ü",
+              "label": "Bavaria and Austria",
+              "correctWhen": [
+                "bavaria",
+                "austria"
+              ]
+            },
+            {
+              "native": "Grüezi",
+              "roman": "GRUE-tsee",
+              "label": "Switzerland",
+              "correctWhen": [
+                "switzerland"
+              ]
+            },
+            {
+              "native": "Moin",
+              "roman": "moyn",
+              "label": "the north coast, at any hour",
+              "correctWhen": [
+                "northGermany"
+              ]
+            }
+          ],
+          "source": "lexicons.json:german.note names Grüß Gott and Grüezi; countries.json:de.phrases Guten Tag context names Moin",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        }
+      ],
+      "patterns": [
+        {
+          "id": "de.pattern.wo.der",
+          "pointId": "de.gender.derdiedas",
+          "frame": "Wo ist der {slot}?",
+          "gloss": "Where is the {slot}?",
+          "roman": "voh ist dair {slot}",
+          "slot": {
+            "label": "a der place",
+            "wordIds": [
+              "Bahnhof|station",
+              "Flughafen|airport"
+            ]
+          },
+          "source": "frame authored from lexicons.json:german.words Wo ist; genders from Duden, checked 2026-08-02",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "de.pattern.wo.die",
+          "pointId": "de.gender.derdiedas",
+          "frame": "Wo ist die {slot}?",
+          "gloss": "Where is the {slot}?",
+          "roman": "voh ist dee {slot}",
+          "slot": {
+            "label": "a die place",
+            "wordIds": [
+              "Toilette|toilet"
+            ]
+          },
+          "source": "frame authored from lexicons.json:german.words Wo ist; gender from Duden, checked 2026-08-02",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "de.pattern.wo.das",
+          "pointId": "de.gender.derdiedas",
+          "frame": "Wo ist das {slot}?",
+          "gloss": "Where is the {slot}?",
+          "roman": "voh ist dahs {slot}",
+          "slot": {
+            "label": "a das place",
+            "wordIds": [
+              "Krankenhaus|hospital"
+            ]
+          },
+          "source": "frame authored from lexicons.json:german.words Wo ist; gender from Duden, checked 2026-08-02",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "de.pattern.ichmoechte",
+          "pointId": "de.order.verbsecond",
+          "frame": "Ich möchte {slot}, bitte.",
+          "gloss": "I would like {slot}, please.",
+          "roman": "ikh MOEKH-tuh {slot}, BIT-uh",
+          "slot": {
+            "label": "what you want",
+            "wordIds": [
+              "Wasser|water",
+              "die Rechnung|bill",
+              "die Speisekarte|menu"
+            ]
+          },
+          "source": "frame authored; fillers are lexicons.json:german.words and are unchanged after möchte, checked 2026-08-02",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "de.pattern.ichbrauche",
+          "pointId": "de.order.verbsecond",
+          "frame": "Ich brauche {slot}.",
+          "gloss": "I need {slot}.",
+          "roman": "ikh BROW-khuh {slot}",
+          "slot": {
+            "label": "what you need",
+            "wordIds": [
+              "Hilfe|help",
+              "Wasser|water",
+              "Geld|money"
+            ]
+          },
+          "source": "frame authored; fillers are lexicons.json:german.words and are unchanged after brauche, checked 2026-08-02",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        }
+      ],
+      "orderFixed": [
+        "s:Wo ist|where is",
+        "s:Ich verstehe nicht|I don't understand",
+        "s:Sprechen Sie Englisch?|do you speak English",
+        "s:Wie viel kostet das?|how much",
+        "s:Wie spät ist es?|what time is it",
+        "s:Ich habe mich verlaufen|I'm lost",
+        "s:Auf Wiedersehen|goodbye",
+        "s:die Rechnung|bill",
+        "s:die Speisekarte|menu",
+        "s:ohne Fleisch|no meat",
+        "s:p:de:Guten Tag",
+        "s:p:de:Es tut mir leid",
+        "s:p:de:Zahlen, bitte"
+      ],
+      "particles": [
+        {
+          "id": "de.particle.bitte.token",
+          "token": "bitte",
+          "job": "please, you are welcome, or here you are, depending on where it lands",
+          "seenIn": [
+            "s:p:de:Zahlen, bitte"
+          ],
+          "source": "attested in bundle, countries.json:de.phrases",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "de.particle.nicht",
+          "token": "nicht",
+          "job": "not; with a plain verb it goes at the end of the sentence",
+          "seenIn": [
+            "s:Ich verstehe nicht|I don't understand"
+          ],
+          "source": "attested in bundle, lexicons.json:german.words",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "de.particle.sie",
+          "token": "Sie",
+          "job": "you, polite, always with a capital S",
+          "seenIn": [
+            "s:Sprechen Sie Englisch?|do you speak English"
+          ],
+          "source": "attested in bundle, lexicons.json:german.words and german.note",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "de.particle.die",
+          "token": "die",
+          "job": "the, in front of a die noun",
+          "seenIn": [
+            "s:die Rechnung|bill",
+            "s:die Speisekarte|menu"
+          ],
+          "source": "attested in bundle, lexicons.json:german.words",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "de.particle.ohne",
+          "token": "ohne",
+          "job": "without, in front of the thing you do not want",
+          "seenIn": [
+            "s:ohne Fleisch|no meat"
+          ],
+          "source": "attested in bundle, lexicons.json:german.words",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        }
+      ]
+    },
+    "indonesian": {
+      "code": "indonesian",
+      "language": "Indonesian",
+      "covers": [
+        "number",
+        "wordOrder",
+        "negation",
+        "address",
+        "particle"
+      ],
+      "headline": "Nothing changes shape. The order and a few small words do all the work.",
+      "version": 1,
+      "reviewedBy": "pending native speaker review, drafted from the cited published grammars",
+      "reviewedAt": "2026-08-02",
+      "points": [
+        {
+          "id": "id.order.modifierAfter",
+          "dimension": "wordOrder",
+          "title": "The describing word comes second",
+          "teach": "Indonesian names the thing first and puts everything that describes it after. makanan enak is food delicious. rumah saya is house mine, which is my house. Say it in English order and people will work it out, but nobody says it that way.",
+          "source": "Apertium, English and Indonesian contrastive grammar; ExploreBahasaID, Understanding Indonesian possessive nouns",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review",
+          "legHint": "food"
+        },
+        {
+          "id": "id.number.noPlural",
+          "dimension": "number",
+          "title": "Words do not change for plural",
+          "teach": "A word looks the same whether there is one or twenty. When you really need to be clear, say it twice: buku is book and buku-buku is books. After a number never say it twice. dua kartu, two card, is right, and dua kartu-kartu is wrong.",
+          "source": "Indonesian-online.com, The plural in Indonesian; ExpatDen, Indonesian nouns, number and modification",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review",
+          "legHint": "numbers"
+        },
+        {
+          "id": "id.negation.tidakbukan",
+          "dimension": "negation",
+          "title": "tidak, bukan and belum",
+          "teach": "Three different noes. tidak is for actions and descriptions, so tidak enak is not tasty. bukan is for things and people, so bukan kopi is not coffee. belum is not yet, and it is the softer no an Indonesian reaches for when a flat tidak would sound blunt.",
+          "source": "Bahasakita.com, Bukan and Tidak; belum attested in the Indonesia phrase list in countries.json",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review",
+          "legHint": "survival"
+        },
+        {
+          "id": "id.order.question",
+          "dimension": "wordOrder",
+          "title": "A question keeps the same order",
+          "teach": "Nothing moves to make a question. Say the sentence and let your voice rise at the end, or put apakah at the front. A question word simply sits where the answer would sit, which is why toilet di mana, toilet where, is the everyday way to ask. You will also hear di mana toilet, which is the more formal order, and both are correct.",
+          "source": "MasteringBahasa, Indonesian question word order; Polyglot Club, Indonesian grammar questions",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review",
+          "legHint": "directions"
+        },
+        {
+          "id": "id.order.request",
+          "dimension": "wordOrder",
+          "title": "Ask with minta, soften with tolong",
+          "teach": "To ask for a thing, say minta and then the thing: minta air, minta bon. To ask someone to do something, open with tolong. Neither word changes shape and neither needs a subject, which is why Indonesian requests are so short. Adding ya on the end makes it friendlier.",
+          "source": "Bahasakita.com, Request; Transparent Language Indonesian blog, Imperatives. minta attested in lexicons.json:indonesian as minta bon",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review",
+          "legHint": "food"
+        },
+        {
+          "id": "id.address.pakbu",
+          "dimension": "register",
+          "title": "Call him Pak, call her Bu",
+          "teach": "Indonesians rarely use a word for you with a stranger. They use Pak for an adult man and Bu for an adult woman, standing in place of you and going in front of a name. Permisi, Pak. Anda exists and is safe in writing or in a shop, but it sounds stiff face to face, and kamu is for friends and children only.",
+          "source": "Wikipedia, Indonesian honorifics; ielanguages.com, Indonesian forms of address",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review",
+          "legHint": "greetings"
+        },
+        {
+          "id": "id.particle.nya",
+          "dimension": "particle",
+          "title": "-nya points at the one you both mean",
+          "teach": "Stick -nya on the end and the word means its, or the one we are both thinking of. harga is price, and berapa harganya is how much is its price, meaning the price of this thing here. It is the nearest Indonesian gets to the word the.",
+          "source": "Gerland, Why third person singular possessive suffixes are suitable as definite markers, ISMIL 19. Attested in lexicons.json:indonesian as berapa harganya",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review",
+          "legHint": "shopping"
+        }
+      ],
+      "forms": [
+        {
+          "id": "id.form.no",
+          "pointId": "id.negation.tidakbukan",
+          "dimension": "negation",
+          "gloss": "no, not",
+          "variants": [
+            {
+              "native": "tidak",
+              "roman": "TEE-da",
+              "label": "not doing it, not tasty",
+              "correctWhen": [
+                "verb",
+                "adjective"
+              ]
+            },
+            {
+              "native": "bukan",
+              "roman": "BOO-kan",
+              "label": "not that thing",
+              "correctWhen": [
+                "noun"
+              ]
+            },
+            {
+              "native": "belum",
+              "roman": "beh-LOOM",
+              "label": "not yet",
+              "correctWhen": [
+                "notYet",
+                "softNo"
+              ]
+            }
+          ],
+          "source": "tidak attested in lexicons.json:indonesian and belum in the Indonesia phrase list. bukan per Bahasakita.com, Bukan and Tidak",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review"
+        },
+        {
+          "id": "id.form.address",
+          "pointId": "id.address.pakbu",
+          "dimension": "register",
+          "gloss": "excuse me, getting someone's attention",
+          "variants": [
+            {
+              "native": "permisi, Pak",
+              "roman": "per-MEE-see, pak",
+              "label": "to a man",
+              "correctWhen": [
+                "man"
+              ]
+            },
+            {
+              "native": "permisi, Bu",
+              "roman": "per-MEE-see, boo",
+              "label": "to a woman",
+              "correctWhen": [
+                "woman"
+              ]
+            }
+          ],
+          "source": "permisi attested in lexicons.json:indonesian and in the Indonesia phrase list. Pak and Bu per Wikipedia, Indonesian honorifics",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review"
+        }
+      ],
+      "patterns": [
+        {
+          "id": "id.pattern.dimana",
+          "pointId": "id.order.question",
+          "frame": "{slot} di mana?",
+          "gloss": "Where is the {slot}?",
+          "roman": "{slot} dee MA-na?",
+          "slot": {
+            "label": "place",
+            "wordIds": [
+              "toilet|toilet",
+              "stasiun|station",
+              "bandara|airport",
+              "rumah sakit|hospital"
+            ]
+          },
+          "source": "Indonesian has no article and no ending on the noun, so every filler is safe. di mana attested in lexicons.json:indonesian",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review"
+        },
+        {
+          "id": "id.pattern.ada",
+          "pointId": "id.order.question",
+          "frame": "Ada {slot}?",
+          "gloss": "Is there any {slot}?",
+          "roman": "A-da {slot}?",
+          "slot": {
+            "label": "what you want",
+            "wordIds": [
+              "kopi|coffee",
+              "air|water",
+              "makanan|food"
+            ]
+          },
+          "source": "ada covers there is, there are and they have, per Bahasakita.com, Ada. Rising intonation alone makes it a question. Countable fillers are left out because the English reads wrong without an article",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review"
+        },
+        {
+          "id": "id.pattern.minta",
+          "pointId": "id.order.request",
+          "frame": "Minta {slot}.",
+          "gloss": "{slot}, please.",
+          "roman": "MEEN-ta {slot}.",
+          "slot": {
+            "label": "what you want",
+            "wordIds": [
+              "air|water",
+              "kopi|coffee",
+              "menu|menu",
+              "struk|receipt"
+            ]
+          },
+          "source": "minta plus a bare noun, per Bahasakita.com, Request. The bundle already ships minta bon",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review"
+        }
+      ],
+      "orderFixed": [
+        "s:terima kasih|thank you",
+        "s:sampai jumpa|goodbye",
+        "s:saya tidak mengerti|I don't understand",
+        "s:bisa bahasa Inggris?|do you speak English",
+        "s:berapa harganya?|how much",
+        "s:minta bon|the bill",
+        "s:tanpa daging|no meat",
+        "s:rumah sakit|hospital"
+      ],
+      "particles": [
+        {
+          "id": "id.particle.di",
+          "token": "di",
+          "job": "at or in, standing in front of the place",
+          "seenIn": [
+            "s:di mana|where is",
+            "s:di sini|here"
+          ],
+          "source": "attested in bundle",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review"
+        },
+        {
+          "id": "id.particle.nya",
+          "token": "-nya",
+          "job": "its, or the one we are both thinking of, glued on the end",
+          "seenIn": [
+            "s:berapa harganya?|how much"
+          ],
+          "source": "attested in bundle as harganya. Gerland, ISMIL 19",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review"
+        },
+        {
+          "id": "id.particle.tidak",
+          "token": "tidak",
+          "job": "not, standing in front of an action or a description",
+          "seenIn": [
+            "s:saya tidak mengerti|I don't understand",
+            "s:tidak|no"
+          ],
+          "source": "attested in bundle",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review"
+        },
+        {
+          "id": "id.particle.saya",
+          "token": "saya",
+          "job": "I or me, and after a noun it means my",
+          "seenIn": [
+            "s:saya tidak mengerti|I don't understand",
+            "s:saya tersesat|I'm lost"
+          ],
+          "source": "attested in bundle",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review"
+        }
+      ]
+    },
+    "italian": {
+      "code": "italian",
+      "language": "Italian",
+      "version": 1,
+      "covers": [
+        "address",
+        "gender",
+        "wordOrder"
+      ],
+      "headline": "Lei with strangers, and the little word in front of every noun.",
+      "reviewedBy": "pending native speaker review",
+      "reviewedAt": "2026-08-02",
+      "points": [
+        {
+          "id": "it.address.leitu",
+          "dimension": "register",
+          "title": "Lei and tu",
+          "teach": "Use Lei with anyone you have just met. It is grammatically she, so the verb takes the he and she form even when you are speaking to a man: Come sta? and Parla inglese? tu is for friends, family and children.",
+          "source": "lexicons.json:italian.note, plus published descriptions of Italian formal address",
+          "verifiedBy": "pending native speaker review",
+          "legHint": "greetings"
+        },
+        {
+          "id": "it.address.buongiorno",
+          "dimension": "register",
+          "title": "buongiorno and scusi, not ciao",
+          "teach": "buongiorno and scusi are the forms for strangers. ciao is only for people you already know, and using it with a shopkeeper is a small but noticeable misstep.",
+          "source": "lexicons.json:italian.note, countries.json:it.phrases",
+          "verifiedBy": "pending native speaker review",
+          "legHint": "greetings"
+        },
+        {
+          "id": "it.address.vorrei",
+          "dimension": "register",
+          "title": "vorrei, not voglio",
+          "teach": "voglio means I want and lands as blunt. vorrei, I would like, is what you say to order or ask for anything.",
+          "source": "authored 2026-08-02, checked against published descriptions of the Italian conditional in requests",
+          "verifiedBy": "pending native speaker review",
+          "legHint": "food"
+        },
+        {
+          "id": "it.gender.article",
+          "dimension": "gender",
+          "title": "il, la, l' and lo",
+          "teach": "Nouns are masculine or feminine and the word for the follows: il conto, la stazione. Before a vowel both become l', as in l'acqua and l'aeroporto. A masculine word starting with s plus another consonant takes lo, which is why it is lo scontrino.",
+          "source": "lexicons.json:italian.words, plus published grammars on Italian definite articles",
+          "verifiedBy": "pending native speaker review",
+          "legHint": "directions"
+        },
+        {
+          "id": "it.gender.speaker",
+          "dimension": "gender",
+          "title": "words that change with you",
+          "teach": "A word describing you takes your own gender. A man says mi sono perso and sono vegetariano. A woman says mi sono persa and sono vegetariana.",
+          "source": "lexicons.json:italian.note, plus published grammars on Italian agreement",
+          "verifiedBy": "pending native speaker review",
+          "legHint": "emergency"
+        },
+        {
+          "id": "it.order.question",
+          "dimension": "wordOrder",
+          "title": "a question is a statement said upwards",
+          "teach": "Italian asks with the same word order as a statement and a rising voice. Quanto costa? and Parla inglese? are ordinary sentences turned into questions by tone alone. There is no extra word for do.",
+          "source": "lexicons.json:italian.words, plus published descriptions of Italian question formation",
+          "verifiedBy": "pending native speaker review",
+          "legHint": "survival"
+        },
+        {
+          "id": "it.order.dropsubject",
+          "dimension": "wordOrder",
+          "title": "the missing I",
+          "teach": "Italian leaves out io and tu. The verb ending says who, so Vorrei un caffè is I would like a coffee with no word for I in it.",
+          "source": "authored 2026-08-02, checked against published descriptions of Italian subject pronoun omission",
+          "verifiedBy": "pending native speaker review",
+          "legHint": "food"
+        },
+        {
+          "id": "it.order.dove",
+          "dimension": "wordOrder",
+          "title": "dov'è is two words squeezed together",
+          "teach": "dov'è is dove, where, plus è, is. The e of dove drops in front of the vowel and an apostrophe stands in its place.",
+          "source": "lexicons.json:italian.words, plus published grammars on Italian elision",
+          "verifiedBy": "pending native speaker review",
+          "legHint": "directions"
+        }
+      ],
+      "forms": [
+        {
+          "id": "it.form.howareyou",
+          "pointId": "it.address.leitu",
+          "dimension": "register",
+          "gloss": "how are you",
+          "variants": [
+            {
+              "native": "Come sta?",
+              "roman": "KOH-meh stah",
+              "label": "with a stranger",
+              "correctWhen": [
+                "stranger",
+                "older",
+                "official"
+              ]
+            },
+            {
+              "native": "Come stai?",
+              "roman": "KOH-meh sty",
+              "label": "with a friend",
+              "correctWhen": [
+                "friend",
+                "child"
+              ]
+            }
+          ],
+          "source": "authored 2026-08-02, checked against published descriptions of Italian formal address",
+          "verifiedBy": "pending native speaker review"
+        },
+        {
+          "id": "it.form.excuseme",
+          "pointId": "it.address.buongiorno",
+          "dimension": "register",
+          "gloss": "excuse me",
+          "variants": [
+            {
+              "native": "Scusi",
+              "roman": "SKOO-zee",
+              "label": "with a stranger",
+              "correctWhen": [
+                "stranger",
+                "older",
+                "official"
+              ]
+            },
+            {
+              "native": "Scusa",
+              "roman": "SKOO-zah",
+              "label": "with a friend",
+              "correctWhen": [
+                "friend",
+                "child"
+              ]
+            }
+          ],
+          "source": "lexicons.json:italian.words, countries.json:it.phrases",
+          "verifiedBy": "pending native speaker review"
+        },
+        {
+          "id": "it.form.hello",
+          "pointId": "it.address.buongiorno",
+          "dimension": "register",
+          "gloss": "hello",
+          "variants": [
+            {
+              "native": "Buongiorno",
+              "roman": "bwon-JOR-no",
+              "label": "with anyone, any stranger",
+              "correctWhen": [
+                "stranger",
+                "older",
+                "official"
+              ]
+            },
+            {
+              "native": "Ciao",
+              "roman": "chow",
+              "label": "with a friend",
+              "correctWhen": [
+                "friend",
+                "child"
+              ]
+            }
+          ],
+          "source": "lexicons.json:italian.note, countries.json:it.phrases",
+          "verifiedBy": "pending native speaker review"
+        },
+        {
+          "id": "it.form.speakenglish",
+          "pointId": "it.address.leitu",
+          "dimension": "register",
+          "gloss": "do you speak English?",
+          "variants": [
+            {
+              "native": "Parla inglese?",
+              "roman": "PAR-la een-GLEH-zeh",
+              "label": "with a stranger",
+              "correctWhen": [
+                "stranger",
+                "older",
+                "official"
+              ]
+            },
+            {
+              "native": "Parli inglese?",
+              "roman": "PAR-lee een-GLEH-zeh",
+              "label": "with a friend",
+              "correctWhen": [
+                "friend",
+                "child"
+              ]
+            }
+          ],
+          "source": "lexicons.json:italian.words, plus published descriptions of Italian formal address",
+          "verifiedBy": "pending native speaker review"
+        },
+        {
+          "id": "it.form.imlost",
+          "pointId": "it.gender.speaker",
+          "dimension": "gender",
+          "gloss": "I'm lost",
+          "variants": [
+            {
+              "native": "Mi sono perso",
+              "roman": "mee SOH-no PER-so",
+              "label": "if you are a man",
+              "correctWhen": [
+                "man"
+              ]
+            },
+            {
+              "native": "Mi sono persa",
+              "roman": "mee SOH-no PER-sa",
+              "label": "if you are a woman",
+              "correctWhen": [
+                "woman"
+              ]
+            }
+          ],
+          "source": "lexicons.json:italian.note, which states the feminine form",
+          "verifiedBy": "pending native speaker review"
+        },
+        {
+          "id": "it.form.vegetarian",
+          "pointId": "it.gender.speaker",
+          "dimension": "gender",
+          "gloss": "I'm vegetarian",
+          "variants": [
+            {
+              "native": "Sono vegetariano",
+              "roman": "SOH-no veh-jeh-ta-RYAH-no",
+              "label": "if you are a man",
+              "correctWhen": [
+                "man"
+              ]
+            },
+            {
+              "native": "Sono vegetariana",
+              "roman": "SOH-no veh-jeh-ta-RYAH-na",
+              "label": "if you are a woman",
+              "correctWhen": [
+                "woman"
+              ]
+            }
+          ],
+          "source": "lexicons.json:italian.words, plus published grammars on Italian agreement",
+          "verifiedBy": "pending native speaker review"
+        }
+      ],
+      "patterns": [
+        {
+          "id": "it.pattern.doveil",
+          "pointId": "it.gender.article",
+          "frame": "Dov'è il {slot}?",
+          "gloss": "Where is the {slot}?",
+          "roman": "do-VEH eel {slot}",
+          "slot": {
+            "label": "a masculine thing",
+            "wordIds": [
+              "bagno|toilet",
+              "menù|menu"
+            ]
+          },
+          "source": "authored 2026-08-02, fillers are lexicons.json:italian.words, both masculine and neither takes lo",
+          "verifiedBy": "pending native speaker review"
+        },
+        {
+          "id": "it.pattern.dovela",
+          "pointId": "it.gender.article",
+          "frame": "Dov'è la {slot}?",
+          "gloss": "Where is the {slot}?",
+          "roman": "do-VEH lah {slot}",
+          "slot": {
+            "label": "a feminine thing",
+            "wordIds": [
+              "stazione|station",
+              "polizia|police"
+            ]
+          },
+          "source": "authored 2026-08-02, fillers are lexicons.json:italian.words, both feminine and consonant initial",
+          "verifiedBy": "pending native speaker review"
+        },
+        {
+          "id": "it.pattern.vorreiun",
+          "pointId": "it.address.vorrei",
+          "frame": "Vorrei un {slot}, per favore.",
+          "gloss": "I would like a {slot}, please.",
+          "roman": "vor-RAY oon {slot}, per fa-VOH-reh",
+          "slot": {
+            "label": "a masculine thing",
+            "wordIds": [
+              "caffè|coffee",
+              "menù|menu"
+            ]
+          },
+          "source": "authored 2026-08-02, fillers are lexicons.json:italian.words, both masculine and take un",
+          "verifiedBy": "pending native speaker review"
+        }
+      ],
+      "orderFixed": [
+        "s:per favore|please",
+        "s:non capisco|I don't understand",
+        "s:parla inglese?|do you speak English",
+        "s:quanto costa?|how much",
+        "s:che ore sono?|what time is it",
+        "s:mi sono perso|I'm lost",
+        "s:il conto|the bill",
+        "s:senza carne|no meat",
+        "s:sempre dritto|straight ahead"
+      ],
+      "particles": [
+        {
+          "id": "it.particle.il",
+          "token": "il",
+          "job": "the, in front of most masculine nouns",
+          "seenIn": [
+            "s:il conto|the bill"
+          ],
+          "source": "attested in bundle",
+          "verifiedBy": "pending native speaker review"
+        },
+        {
+          "id": "it.particle.non",
+          "token": "non",
+          "job": "not, and it goes straight in front of the verb",
+          "seenIn": [
+            "s:non capisco|I don't understand"
+          ],
+          "source": "attested in bundle",
+          "verifiedBy": "pending native speaker review"
+        },
+        {
+          "id": "it.particle.senza",
+          "token": "senza",
+          "job": "without",
+          "seenIn": [
+            "s:senza carne|no meat"
+          ],
+          "source": "attested in bundle",
+          "verifiedBy": "pending native speaker review"
+        }
+      ]
+    },
+    "japanese": {
+      "code": "japanese",
+      "language": "Japanese",
+      "version": 1,
+      "covers": [
+        "politeness",
+        "particle",
+        "wordOrder",
+        "negation"
+      ],
+      "headline": "Stay polite, watch the little words, and wait for the verb.",
+      "reviewedBy": "pending-native-review",
+      "reviewedAt": "2026-08-02",
+      "points": [
+        {
+          "id": "ja.politeness.desumasu",
+          "dimension": "politeness",
+          "title": "desu and masu",
+          "teach": "Endings in desu and masu are the polite forms, and they are what a visitor should default to with everyone. The plain forms you hear in films sound blunt to anyone you have just met.",
+          "source": "lexicons.json:japanese.note; teineigo is the register taught first to all beginning learners of Japanese",
+          "verifiedBy": "pending-native-review",
+          "legHint": "greetings"
+        },
+        {
+          "id": "ja.politeness.onegai",
+          "dimension": "politeness",
+          "title": "onegaishimasu makes it a request",
+          "teach": "Name the thing you want, add o onegaishimasu, and you have asked politely without knowing a single verb. Mizu o onegaishimasu is water, please.",
+          "source": "countries.json:jp phrase context, 'Tack onto any request: kore, onegaishimasu, this one, please'; lexicons.json:japanese お願いします",
+          "verifiedBy": "pending-native-review",
+          "legHint": "food"
+        },
+        {
+          "id": "ja.politeness.timeofday",
+          "dimension": "politeness",
+          "title": "The greeting moves with the clock",
+          "teach": "Konnichiwa is the daytime hello. Before roughly ten in the morning say ohayou gozaimasu, and once it has gone dark say konbanwa. Getting this right is noticed.",
+          "source": "countries.json:jp phrase context, 'Daytime greeting; use ohayou gozaimasu before mid-morning'; こんばんは as the after dark greeting per standard dictionaries",
+          "verifiedBy": "pending-native-review",
+          "legHint": "greetings"
+        },
+        {
+          "id": "ja.order.verblast",
+          "dimension": "wordOrder",
+          "title": "The verb goes last",
+          "teach": "Japanese finishes with the verb. In michi ni mayoimashita, I got lost, the verb mayoimashita is the last word. Do not decide what a sentence means until you have heard the end of it.",
+          "source": "attested in bundle: lexicons.json:japanese 道に迷いました, 英語を話せますか",
+          "verifiedBy": "pending-native-review",
+          "legHint": "survival"
+        },
+        {
+          "id": "ja.order.ka",
+          "dimension": "wordOrder",
+          "title": "ka turns it into a question",
+          "teach": "Put ka on the end of a polite sentence and it becomes a question. Nothing else moves and no word changes place. Eigo o hanasemasu is you can speak English, eigo o hanasemasu ka asks it.",
+          "source": "attested in bundle: いくらですか, どこですか, 英語を話せますか; sentence final か marks a question with no word order change",
+          "verifiedBy": "pending-native-review",
+          "legHint": "survival"
+        },
+        {
+          "id": "ja.particle.wa",
+          "dimension": "particle",
+          "title": "wa marks what you are talking about",
+          "teach": "wa flags the topic, roughly as for. Toire wa doko desu ka is as for the toilet, where is it. It is written with the character ha, but when it does this job you say wa.",
+          "source": "https://web.mit.edu/taikawa/japmaterial/ch4grammarparticle.html, topic marker -wa, roughly corresponds to English 'as for'",
+          "verifiedBy": "pending-native-review",
+          "legHint": "directions"
+        },
+        {
+          "id": "ja.particle.o",
+          "dimension": "particle",
+          "title": "o marks the thing acted on",
+          "teach": "o goes straight after the thing the verb acts on. In eigo o hanasemasu ka, English is the thing being spoken. It has a character of its own but you just say o.",
+          "source": "https://web.mit.edu/taikawa/japmaterial/ch4grammarparticle.html, object marker -o attaches right after the object noun; attested in bundle: 英語を話せますか",
+          "verifiedBy": "pending-native-review",
+          "legHint": "survival"
+        },
+        {
+          "id": "ja.particle.ni",
+          "dimension": "particle",
+          "title": "ni points at where you are going",
+          "teach": "ni after a place means to that place. Eki ni ikitai desu is I want to go to the station. It is the same ni that sits in michi ni mayoimashita.",
+          "source": "https://web.mit.edu/taikawa/japmaterial/ch4grammarparticle.html and standard reference grammars, に marks direction and destination; attested in bundle: 道に迷いました",
+          "verifiedBy": "pending-native-review",
+          "legHint": "directions"
+        },
+        {
+          "id": "ja.negation.masen",
+          "dimension": "negation",
+          "title": "masen is the polite no",
+          "teach": "Swap masu for masen and the polite verb turns negative. Wakarimasu is I understand, wakarimasen is I do not understand. It is the most useful single word a visitor carries.",
+          "source": "attested in bundle: lexicons.json:japanese わかりません; -masen is the polite negative of -masu",
+          "verifiedBy": "pending-native-review",
+          "legHint": "survival"
+        }
+      ],
+      "forms": [
+        {
+          "id": "ja.form.thanks",
+          "pointId": "ja.politeness.desumasu",
+          "dimension": "politeness",
+          "gloss": "thank you",
+          "variants": [
+            {
+              "native": "ありがとうございます",
+              "roman": "a-ri-ga-toh go-zai-mass",
+              "label": "with staff and strangers",
+              "correctWhen": [
+                "stranger",
+                "official",
+                "older",
+                "staff"
+              ]
+            },
+            {
+              "native": "ありがとう",
+              "roman": "a-ri-ga-toh",
+              "label": "with a friend",
+              "correctWhen": [
+                "friend",
+                "child"
+              ]
+            }
+          ],
+          "source": "countries.json:jp phrase context, 'The full polite form, use it with staff and strangers'; ありがとう is the plain form per standard reference grammars",
+          "verifiedBy": "pending-native-review"
+        },
+        {
+          "id": "ja.form.sorry",
+          "pointId": "ja.politeness.desumasu",
+          "dimension": "politeness",
+          "gloss": "sorry",
+          "variants": [
+            {
+              "native": "すみません",
+              "roman": "su-mi-ma-sen",
+              "label": "squeezing past, or a light apology",
+              "correctWhen": [
+                "passing",
+                "attention",
+                "minor"
+              ]
+            },
+            {
+              "native": "ごめんなさい",
+              "roman": "go-men na-sai",
+              "label": "when you were actually in the wrong",
+              "correctWhen": [
+                "fault",
+                "apology"
+              ]
+            }
+          ],
+          "source": "countries.json:jp phrase contexts, 'Getting attention, squeezing past, or a light apology' and 'A real apology when you've actually done something wrong'",
+          "verifiedBy": "pending-native-review"
+        },
+        {
+          "id": "ja.form.greeting",
+          "pointId": "ja.politeness.timeofday",
+          "dimension": "timeOfDay",
+          "gloss": "hello",
+          "variants": [
+            {
+              "native": "おはようございます",
+              "roman": "o-ha-yoh go-zai-mass",
+              "label": "early in the morning",
+              "correctWhen": [
+                "morning"
+              ]
+            },
+            {
+              "native": "こんにちは",
+              "roman": "kon-nichi-wa",
+              "label": "the middle of the day",
+              "correctWhen": [
+                "daytime",
+                "afternoon"
+              ]
+            },
+            {
+              "native": "こんばんは",
+              "roman": "kon-ban-wa",
+              "label": "once it is dark",
+              "correctWhen": [
+                "evening",
+                "night"
+              ]
+            }
+          ],
+          "source": "countries.json:jp phrase context, 'Daytime greeting; use ohayou gozaimasu before mid-morning'; おはようございます before roughly ten, こんばんは after dark, per standard dictionaries",
+          "verifiedBy": "pending-native-review"
+        },
+        {
+          "id": "ja.form.goodbye",
+          "pointId": "ja.politeness.desumasu",
+          "dimension": "politeness",
+          "gloss": "goodbye",
+          "variants": [
+            {
+              "native": "さようなら",
+              "roman": "sa-yoo-na-ra",
+              "label": "a weighty parting",
+              "correctWhen": [
+                "formal",
+                "longAbsence"
+              ]
+            },
+            {
+              "native": "じゃあまた",
+              "roman": "jaa ma-ta",
+              "label": "see you, with a friend",
+              "correctWhen": [
+                "friend",
+                "peer"
+              ]
+            }
+          ],
+          "source": "countries.json:jp phrase context, 'A weighty goodbye; friends say ja mata or bai bai instead'; script form じゃあまた per standard dictionaries",
+          "verifiedBy": "pending-native-review"
+        }
+      ],
+      "patterns": [
+        {
+          "id": "ja.pattern.wadokodesuka",
+          "pointId": "ja.particle.wa",
+          "frame": "{slot}はどこですか",
+          "gloss": "Where is the {slot}?",
+          "roman": "{slot} wa do-ko dess ka",
+          "slot": {
+            "label": "place",
+            "wordIds": [
+              "トイレ|toilet",
+              "駅|station",
+              "空港|airport",
+              "病院|hospital"
+            ]
+          },
+          "source": "X wa doko desu ka is the standard beginner frame for asking where something is; every filler is a lexicons.json:japanese word",
+          "verifiedBy": "pending-native-review"
+        },
+        {
+          "id": "ja.pattern.oonegaishimasu",
+          "pointId": "ja.politeness.onegai",
+          "frame": "{slot}をお願いします",
+          "gloss": "{slot}, please.",
+          "roman": "{slot} o o-ne-gai-shi-mass",
+          "slot": {
+            "label": "what you want",
+            "wordIds": [
+              "水|water",
+              "お茶|tea",
+              "メニュー|menu",
+              "お会計|the bill",
+              "レシート|receipt"
+            ]
+          },
+          "source": "noun + を + お願いします is the standard polite request, for example お会計をお願いします in a restaurant; every filler is a lexicons.json:japanese word",
+          "verifiedBy": "pending-native-review"
+        },
+        {
+          "id": "ja.pattern.niikitaidesu",
+          "pointId": "ja.particle.ni",
+          "frame": "{slot}に行きたいです",
+          "gloss": "I want to go to the {slot}.",
+          "roman": "{slot} ni i-ki-tai dess",
+          "slot": {
+            "label": "destination",
+            "wordIds": [
+              "駅|station",
+              "空港|airport",
+              "病院|hospital"
+            ]
+          },
+          "source": "place + に + 行きたいです is the standard way to say where you want to go; every filler is a lexicons.json:japanese word",
+          "verifiedBy": "pending-native-review"
+        }
+      ],
+      "orderFixed": [
+        "s:ありがとうございます|thank you",
+        "s:英語を話せますか|do you speak English",
+        "s:いくらですか|how much is it",
+        "s:どこですか|where is it",
+        "s:肉抜き|no meat",
+        "s:道に迷いました|I'm lost",
+        "p:jp:ごめんなさい",
+        "p:jp:大丈夫です"
+      ],
+      "particles": [
+        {
+          "id": "ja.particle.token.o",
+          "token": "を",
+          "job": "marks the thing the verb acts on, and is said o",
+          "seenIn": [
+            "s:英語を話せますか|do you speak English"
+          ],
+          "source": "attested in bundle",
+          "verifiedBy": "pending-native-review"
+        },
+        {
+          "id": "ja.particle.token.ka",
+          "token": "か",
+          "job": "on the end, it makes the sentence a question",
+          "seenIn": [
+            "s:英語を話せますか|do you speak English",
+            "s:いくらですか|how much is it",
+            "s:どこですか|where is it"
+          ],
+          "source": "attested in bundle",
+          "verifiedBy": "pending-native-review"
+        },
+        {
+          "id": "ja.particle.token.ni",
+          "token": "に",
+          "job": "after a place, it means to or at that place",
+          "seenIn": [
+            "s:道に迷いました|I'm lost"
+          ],
+          "source": "attested in bundle",
+          "verifiedBy": "pending-native-review"
+        }
+      ]
+    },
+    "korean": {
+      "code": "korean",
+      "language": "Korean",
+      "version": 1,
+      "covers": [
+        "politeness",
+        "particle",
+        "wordOrder",
+        "number"
+      ],
+      "headline": "The -yo ending keeps you polite, and the verb waits until the end.",
+      "reviewedBy": "pending-native-review",
+      "reviewedAt": "2026-08-02",
+      "points": [
+        {
+          "id": "ko.politeness.yo",
+          "dimension": "politeness",
+          "title": "Almost everything ends in -yo",
+          "teach": "The polite -yo ending is what a visitor should default to. It is warm rather than stiff and it is right with strangers, shopkeepers and anyone older than you. Juseyo, eolmayeyo and masisseoyo all carry it.",
+          "source": "lexicons.json:korean.note, 'Default to the polite -yo endings'; haeyoche is the level recommended to learners when unsure",
+          "verifiedBy": "pending-native-review",
+          "legHint": "greetings"
+        },
+        {
+          "id": "ko.politeness.hamnida",
+          "dimension": "politeness",
+          "title": "-mnida is the formal step up",
+          "teach": "Endings in -mnida are the formal register. Gamsahamnida for thank you and joesonghamnida for sorry belong to it. Use them for a real apology or with anyone clearly senior. Gomawoyo, with -yo, is for friends your own age.",
+          "source": "countries.json:kr phrase contexts, 'The safe formal thank you; gomawoyo is for friends your age' and 'For real apologies; mianhaeyo covers bumping into someone'",
+          "verifiedBy": "pending-native-review",
+          "legHint": "greetings"
+        },
+        {
+          "id": "ko.politeness.juseyo",
+          "dimension": "politeness",
+          "title": "juseyo asks for anything",
+          "teach": "Juseyo means please give me. Name what you want, put juseyo after it, and you have made a polite request without conjugating anything. Mul juseyo is water, please.",
+          "source": "lexicons.json:korean 주세요; countries.json:kr phrase 이거 주세요; 주세요 is the request form of 주다, to give",
+          "verifiedBy": "pending-native-review",
+          "legHint": "food"
+        },
+        {
+          "id": "ko.politeness.goodbye",
+          "dimension": "leaving",
+          "title": "Two goodbyes, and it depends who walks away",
+          "teach": "Annyeonghi gyeseyo means stay well and is said by the person leaving. Annyeonghi gaseyo means go well and is said by the person staying. Choose by what the other person is about to do.",
+          "source": "countries.json:kr phrase context, 'Say it as you go; the one staying says annyeonghi gaseyo'",
+          "verifiedBy": "pending-native-review",
+          "legHint": "greetings"
+        },
+        {
+          "id": "ko.order.verblast",
+          "dimension": "wordOrder",
+          "title": "The verb comes last",
+          "teach": "Korean puts the verb, or the to-be ending, at the very end. Igeo juseyo is this-one give-please. Gireul ireosseoyo is way lost. Nothing is settled until the final word.",
+          "source": "attested in bundle: countries.json:kr 이거 주세요, lexicons.json:korean 길을 잃었어요; Korean is verb final",
+          "verifiedBy": "pending-native-review",
+          "legHint": "survival"
+        },
+        {
+          "id": "ko.order.question",
+          "dimension": "wordOrder",
+          "title": "A question is the same sentence, said upward",
+          "teach": "In the -yo register a statement and a yes or no question are the same words in the same order. Only your voice rises at the end. Eolmayeyo and yeongeo haseyo are questions with nothing added to make them one.",
+          "source": "attested in bundle: 얼마예요, 영어 하세요, countries.json:kr 얼마예요?; in haeyoche a yes or no question is identical to the statement and is marked by rising intonation",
+          "verifiedBy": "pending-native-review",
+          "legHint": "shopping"
+        },
+        {
+          "id": "ko.particle.eul",
+          "dimension": "particle",
+          "title": "eul and reul mark the thing acted on",
+          "teach": "This particle sticks onto the end of the thing the verb acts on. Use eul after a consonant and reul after a vowel. Gil, meaning way, becomes gireul in gireul ireosseoyo, I lost my way.",
+          "source": "attested in bundle: lexicons.json:korean 길을 잃었어요; 을 follows a consonant, 를 follows a vowel",
+          "verifiedBy": "pending-native-review",
+          "legHint": "emergency"
+        },
+        {
+          "id": "ko.particle.i",
+          "dimension": "particle",
+          "title": "i and ga mark the subject",
+          "teach": "When you ask where something is, the thing you are asking about takes i after a consonant or ga after a vowel. Hwajangsiri eodiyeyo is where is the toilet.",
+          "source": "이 follows a consonant and 가 follows a vowel; noun + 이 or 가 + 어디예요 is the standard beginner question",
+          "verifiedBy": "pending-native-review",
+          "legHint": "directions"
+        },
+        {
+          "id": "ko.number.twosets",
+          "dimension": "number",
+          "title": "Two sets of numbers, two jobs",
+          "teach": "The set taught here, il i sam sa o, is Sino-Korean and it is for money, dates, phone numbers and minutes. A second native set, hana dul set net daseot, is for counting things, telling the hour and giving your age. Hana shortens to han directly before a counter word.",
+          "source": "lexicons.json:korean.note, 'Korean has two number sets, and these Sino-Korean ones are the ones for money and dates'; native set counts objects, hours and age, Sino set covers dates, money, minutes and phone numbers",
+          "verifiedBy": "pending-native-review",
+          "legHint": "numbers"
+        }
+      ],
+      "forms": [
+        {
+          "id": "ko.form.thanks",
+          "pointId": "ko.politeness.hamnida",
+          "dimension": "politeness",
+          "gloss": "thank you",
+          "variants": [
+            {
+              "native": "감사합니다",
+              "roman": "kam-sa-ham-ni-da",
+              "label": "the safe one, with anybody",
+              "correctWhen": [
+                "stranger",
+                "official",
+                "older",
+                "staff"
+              ]
+            },
+            {
+              "native": "고마워요",
+              "roman": "go-ma-wo-yo",
+              "label": "with a friend your own age",
+              "correctWhen": [
+                "friend",
+                "peer"
+              ]
+            }
+          ],
+          "source": "countries.json:kr phrase context, 'The safe formal thank you; gomawoyo is for friends your age'",
+          "verifiedBy": "pending-native-review"
+        },
+        {
+          "id": "ko.form.sorry",
+          "pointId": "ko.politeness.hamnida",
+          "dimension": "politeness",
+          "gloss": "sorry",
+          "variants": [
+            {
+              "native": "죄송합니다",
+              "roman": "chway-song-ham-ni-da",
+              "label": "a real apology",
+              "correctWhen": [
+                "fault",
+                "apology",
+                "official"
+              ]
+            },
+            {
+              "native": "미안해요",
+              "roman": "mi-an-hae-yo",
+              "label": "bumping into someone",
+              "correctWhen": [
+                "minor",
+                "passing",
+                "friend"
+              ]
+            }
+          ],
+          "source": "countries.json:kr phrase context, 'For real apologies; mianhaeyo covers bumping into someone'",
+          "verifiedBy": "pending-native-review"
+        },
+        {
+          "id": "ko.form.goodbye",
+          "pointId": "ko.politeness.goodbye",
+          "dimension": "leaving",
+          "gloss": "goodbye",
+          "variants": [
+            {
+              "native": "안녕히 계세요",
+              "roman": "an-nyong-hi gye-se-yo",
+              "label": "you are the one leaving",
+              "correctWhen": [
+                "youLeave"
+              ]
+            },
+            {
+              "native": "안녕히 가세요",
+              "roman": "an-nyong-hi ga-se-yo",
+              "label": "you are the one staying",
+              "correctWhen": [
+                "youStay"
+              ]
+            }
+          ],
+          "source": "countries.json:kr phrase context, 'Say it as you go; the one staying says annyeonghi gaseyo'",
+          "verifiedBy": "pending-native-review"
+        },
+        {
+          "id": "ko.form.one",
+          "pointId": "ko.number.twosets",
+          "dimension": "number",
+          "gloss": "one",
+          "variants": [
+            {
+              "native": "일",
+              "roman": "il",
+              "label": "in a price, a date or a phone number",
+              "correctWhen": [
+                "money",
+                "date",
+                "minutes",
+                "phone"
+              ]
+            },
+            {
+              "native": "하나",
+              "roman": "ha-na",
+              "label": "counting things, hours, or your age",
+              "correctWhen": [
+                "counting",
+                "hours",
+                "age"
+              ]
+            }
+          ],
+          "source": "lexicons.json:korean 일; native 하나 counts objects, hours and age while Sino 일 covers money, dates, minutes and phone numbers",
+          "verifiedBy": "pending-native-review"
+        }
+      ],
+      "patterns": [
+        {
+          "id": "ko.pattern.juseyo",
+          "pointId": "ko.politeness.juseyo",
+          "frame": "{slot} 주세요",
+          "gloss": "{slot}, please.",
+          "roman": "{slot} ju-se-yo",
+          "slot": {
+            "label": "what you want",
+            "wordIds": [
+              "물|water",
+              "커피|coffee",
+              "계산서|the bill",
+              "메뉴|menu",
+              "영수증|receipt"
+            ]
+          },
+          "source": "noun + 주세요 is the standard polite request, as in countries.json:kr 이거 주세요; every filler is a lexicons.json:korean word",
+          "verifiedBy": "pending-native-review"
+        },
+        {
+          "id": "ko.pattern.eodiyeyo",
+          "pointId": "ko.particle.i",
+          "frame": "{slot}이 어디예요?",
+          "gloss": "Where is the {slot}?",
+          "roman": "{slot}-i o-di-ye-yo",
+          "slot": {
+            "label": "place",
+            "wordIds": [
+              "화장실|toilet",
+              "역|station",
+              "공항|airport",
+              "병원|hospital"
+            ]
+          },
+          "source": "noun + 이 + 어디예요 is the standard beginner question, for example 화장실이 어디예요; all four fillers end in a consonant so 이 is the correct particle for each, and every filler is a lexicons.json:korean word",
+          "verifiedBy": "pending-native-review"
+        }
+      ],
+      "orderFixed": [
+        "s:안녕히 계세요|goodbye, said as you leave",
+        "s:영어 하세요|do you speak English",
+        "s:고기 빼고|no meat",
+        "s:몇 시|what time is it",
+        "s:길을 잃었어요|I'm lost",
+        "p:kr:이거 주세요",
+        "p:kr:잘 먹겠습니다",
+        "p:kp:안녕히 계십시오"
+      ],
+      "particles": [
+        {
+          "id": "ko.particle.token.yo",
+          "token": "요",
+          "job": "the polite ending, on the end of almost every sentence a visitor says",
+          "seenIn": [
+            "s:안녕히 계세요|goodbye, said as you leave",
+            "s:영어 하세요|do you speak English"
+          ],
+          "source": "attested in bundle",
+          "verifiedBy": "pending-native-review"
+        },
+        {
+          "id": "ko.particle.token.eul",
+          "token": "을",
+          "job": "glued to the end of the thing the verb acts on, after a consonant",
+          "seenIn": [
+            "s:길을 잃었어요|I'm lost"
+          ],
+          "source": "attested in bundle",
+          "verifiedBy": "pending-native-review"
+        }
+      ]
+    },
+    "portuguese": {
+      "code": "portuguese",
+      "language": "Portuguese",
+      "covers": [
+        "gender",
+        "address",
+        "wordOrder",
+        "negation",
+        "number"
+      ],
+      "headline": "The endings that follow your own gender, and how to say you without sounding cold.",
+      "scopeNote": "Verb tenses are out of scope. Everything here is present tense or a fixed phrase, and every string is marked where Portugal and Brazil differ.",
+      "reviewedBy": "Etiqo authoring pass, drafted from bundle text plus cited references, native speaker sign off pending",
+      "reviewedAt": "2026-08-02",
+      "points": [
+        {
+          "id": "pt.gender.obrigado",
+          "dimension": "gender",
+          "title": "obrigado or obrigada",
+          "teach": "Thank you follows your own gender, not the gender of the person you are thanking. A man says obrigado every time, to everyone. A woman says obrigada every time, to everyone.",
+          "source": "lexicons.json:portuguese.note; countries.json:pt, br, mz, st, cv, ao phrase contexts all state it",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "greetings"
+        },
+        {
+          "id": "pt.gender.selfdescription",
+          "dimension": "gender",
+          "title": "Words about you end in o or a",
+          "teach": "Anything you say about yourself takes the ending that matches you. A man says Estou perdido, a woman says Estou perdida. The same swap runs through vegetariano and vegetariana, and through obrigado and obrigada.",
+          "source": "lexicons.json:portuguese.words Estou perdido and Vegetariano; Practice Portuguese learning notes on adjective agreement, checked 2026-08-02",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "emergency"
+        },
+        {
+          "id": "pt.gender.article",
+          "dimension": "gender",
+          "title": "o and a, the two words for the",
+          "teach": "Every noun is either an o noun or an a noun: o café, o aeroporto, a conta, a estação. Nouns ending in o are nearly always o nouns, nouns ending in a are nearly always a nouns, and anything ending in ção is an a noun.",
+          "source": "lexicons.json:portuguese.words; Wiktionary gender entries for conta, ementa, estação, cartão, checked 2026-08-02",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "food"
+        },
+        {
+          "id": "pt.address.you",
+          "dimension": "address",
+          "title": "How to say you without getting it wrong",
+          "teach": "The safest move in Portugal is to leave the word for you out and let the verb carry it: Fala inglês? Quanto custa? If you have to name the person, it is o senhor for a man and a senhora for a woman. você is normal and neutral in Brazil, but in Portugal it can sound cold to a stranger, so leave it alone there.",
+          "source": "lexicons.json:portuguese.words Fala inglês? and Quanto custa?; Practice Portuguese learning note on formal and informal treatment, checked 2026-08-02",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "greetings"
+        },
+        {
+          "id": "pt.order.question",
+          "dimension": "wordOrder",
+          "title": "A question is a statement said upward",
+          "teach": "Portuguese moves nothing to make a yes or no question. Quanto custa? and Fala inglês? sit in exactly the order the statement would. Let your voice rise at the end and that is the entire change.",
+          "source": "lexicons.json:portuguese.words; Portuguesepedia on yes or no questions, checked 2026-08-02",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "shopping"
+        },
+        {
+          "id": "pt.negation.nao",
+          "dimension": "negation",
+          "title": "não sits in front of the verb",
+          "teach": "To say you do not do something, put não directly before the verb: Não entendo, Não falo português. It is the same word as no on its own.",
+          "source": "lexicons.json:portuguese.words Não entendo; countries.json:pt.phrases Não falo português",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "survival"
+        },
+        {
+          "id": "pt.number.doisduas",
+          "dimension": "number",
+          "title": "One and two change shape",
+          "teach": "um and dois are the only numbers that change with gender. Use um and dois in front of an o noun, uma and duas in front of an a noun. Three and everything above it never changes.",
+          "source": "lexicons.json:portuguese.words Um and Dois; Elon Portuguese cardinal numbers reference, checked 2026-08-02",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "numbers"
+        },
+        {
+          "id": "pt.address.region",
+          "dimension": "address",
+          "title": "Portugal and Brazil part ways",
+          "teach": "The words in this course are the Portugal versions. In Brazil the toilet is banheiro rather than casa de banho, the everyday goodbye is tchau, and você is the ordinary word for you. Please is se faz favor in Portugal and por favor everywhere, including Brazil.",
+          "source": "lexicons.json:portuguese.note; countries.json:br.phrases and pt.phrases",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "greetings"
+        }
+      ],
+      "forms": [
+        {
+          "id": "pt.form.thankyou",
+          "pointId": "pt.gender.obrigado",
+          "dimension": "gender",
+          "gloss": "thank you",
+          "variants": [
+            {
+              "native": "Obrigado",
+              "roman": "oh-bree-GAH-doo",
+              "label": "said by a man",
+              "correctWhen": [
+                "maleSpeaker"
+              ]
+            },
+            {
+              "native": "Obrigada",
+              "roman": "oh-bree-GAH-dah",
+              "label": "said by a woman",
+              "correctWhen": [
+                "femaleSpeaker"
+              ]
+            }
+          ],
+          "source": "attested in bundle, lexicons.json:portuguese.words and countries.json:pt.phrases",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "pt.form.lost",
+          "pointId": "pt.gender.selfdescription",
+          "dimension": "gender",
+          "gloss": "I'm lost",
+          "variants": [
+            {
+              "native": "Estou perdido",
+              "roman": "shtoh per-DEE-doo",
+              "label": "said by a man",
+              "correctWhen": [
+                "maleSpeaker"
+              ]
+            },
+            {
+              "native": "Estou perdida",
+              "roman": "shtoh per-DEE-dah",
+              "label": "said by a woman",
+              "correctWhen": [
+                "femaleSpeaker"
+              ]
+            }
+          ],
+          "source": "lexicons.json:portuguese.words for the masculine; feminine agreement per Practice Portuguese learning notes, checked 2026-08-02",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "pt.form.please",
+          "pointId": "pt.address.region",
+          "dimension": "address",
+          "gloss": "please",
+          "variants": [
+            {
+              "native": "Se faz favor",
+              "roman": "seh fash fah-VOR",
+              "label": "Portugal, and how you flag a waiter",
+              "correctWhen": [
+                "portugal"
+              ]
+            },
+            {
+              "native": "Por favor",
+              "roman": "poor fah-VOR",
+              "label": "understood everywhere",
+              "correctWhen": [
+                "anywhere",
+                "brazil"
+              ]
+            }
+          ],
+          "source": "attested in bundle, countries.json:pt.phrases Se faz favor and lexicons.json:portuguese.words Por favor",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "pt.form.goodbye",
+          "pointId": "pt.address.region",
+          "dimension": "address",
+          "gloss": "goodbye",
+          "variants": [
+            {
+              "native": "Adeus",
+              "roman": "ah-DEH-oosh",
+              "label": "final, you are not seeing them again today",
+              "correctWhen": [
+                "final"
+              ]
+            },
+            {
+              "native": "Até logo",
+              "roman": "ah-TEH LOH-goo",
+              "label": "see you later today",
+              "correctWhen": [
+                "sameDay"
+              ]
+            },
+            {
+              "native": "Tchau",
+              "roman": "chow",
+              "label": "casual, Brazil",
+              "correctWhen": [
+                "brazil",
+                "friend"
+              ]
+            }
+          ],
+          "source": "attested in bundle, lexicons.json:portuguese.words Adeus, countries.json:pt, ao, mz, st phrases Até logo, countries.json:br.phrases Tchau",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "pt.form.toilet",
+          "pointId": "pt.address.region",
+          "dimension": "address",
+          "gloss": "toilet",
+          "variants": [
+            {
+              "native": "Casa de banho",
+              "roman": "KAH-zah deh BAH-nyoo",
+              "label": "Portugal and lusophone Africa",
+              "correctWhen": [
+                "portugal"
+              ]
+            },
+            {
+              "native": "Banheiro",
+              "roman": "bah-NYAY-roo",
+              "label": "Brazil",
+              "correctWhen": [
+                "brazil"
+              ]
+            }
+          ],
+          "source": "attested in bundle, lexicons.json:portuguese.words and lexicons.json:portuguese.note",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        }
+      ],
+      "patterns": [
+        {
+          "id": "pt.pattern.porfavor",
+          "pointId": "pt.address.you",
+          "frame": "{slot}, por favor.",
+          "gloss": "{slot}, please.",
+          "roman": "{slot}, poor fah-VOR",
+          "slot": {
+            "label": "what you want",
+            "wordIds": [
+              "A conta|the bill",
+              "Água|water"
+            ]
+          },
+          "source": "frame attested verbatim as A conta, por favor in countries.json:br.phrases",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "pt.pattern.sefazfavor",
+          "pointId": "pt.address.region",
+          "frame": "{slot}, se faz favor.",
+          "gloss": "{slot}, please. (Portugal)",
+          "roman": "{slot}, seh fash fah-VOR",
+          "slot": {
+            "label": "what you want",
+            "wordIds": [
+              "A conta|the bill",
+              "Água|water"
+            ]
+          },
+          "source": "frame attested verbatim as A conta, se faz favor in countries.json:pt.phrases",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "pt.pattern.cafes",
+          "pointId": "pt.number.doisduas",
+          "frame": "{slot} cafés, por favor.",
+          "gloss": "{slot} coffees, please.",
+          "roman": "{slot} kah-FESH, poor fah-VOR",
+          "slot": {
+            "label": "how many",
+            "wordIds": [
+              "Dois|two",
+              "Três|three",
+              "Quatro|four",
+              "Cinco|five"
+            ]
+          },
+          "source": "frame authored from countries.json:pt.phrases Um café, se faz favor; plural cafés and the masculine dois per Elon Portuguese numbers reference, checked 2026-08-02",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        }
+      ],
+      "orderFixed": [
+        "s:Por favor|please",
+        "s:Casa de banho|toilet",
+        "s:Não entendo|I don't understand",
+        "s:Fala inglês?|do you speak English",
+        "s:Quanto custa?|how much is it",
+        "s:Onde fica?|where is it",
+        "s:Em frente|straight on",
+        "s:A conta|the bill",
+        "s:Sem carne|no meat",
+        "s:Em dinheiro|in cash",
+        "s:Que horas são?|what time is it",
+        "s:Estou perdido|I'm lost",
+        "s:p:pt:Não falo português",
+        "s:p:pt:Se faz favor",
+        "s:p:pt:A conta, se faz favor",
+        "s:p:pt:Um café, se faz favor",
+        "s:p:br:A conta, por favor",
+        "s:p:br:Com licença",
+        "s:p:ao:Até logo"
+      ],
+      "particles": [
+        {
+          "id": "pt.particle.nao",
+          "token": "Não",
+          "job": "not, straight in front of the verb",
+          "seenIn": [
+            "s:Não entendo|I don't understand",
+            "s:p:pt:Não falo português"
+          ],
+          "source": "attested in bundle, lexicons.json:portuguese.words and countries.json:pt.phrases",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "pt.particle.a",
+          "token": "A",
+          "job": "the, in front of an a noun",
+          "seenIn": [
+            "s:A conta|the bill"
+          ],
+          "source": "attested in bundle, lexicons.json:portuguese.words",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "pt.particle.sem",
+          "token": "Sem",
+          "job": "without, in front of what you do not want",
+          "seenIn": [
+            "s:Sem carne|no meat"
+          ],
+          "source": "attested in bundle, lexicons.json:portuguese.words",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "pt.particle.em",
+          "token": "Em",
+          "job": "in or on; Em frente is straight ahead and Em dinheiro is in cash",
+          "seenIn": [
+            "s:Em frente|straight on",
+            "s:Em dinheiro|in cash"
+          ],
+          "source": "attested in bundle, lexicons.json:portuguese.words",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        }
+      ]
+    },
+    "spanish": {
+      "code": "spanish",
+      "language": "Spanish",
+      "version": 1,
+      "covers": [
+        "address",
+        "gender",
+        "wordOrder"
+      ],
+      "headline": "Who you are speaking to, and which words carry a gender.",
+      "reviewedBy": "pending native speaker review",
+      "reviewedAt": "2026-08-02",
+      "points": [
+        {
+          "id": "es.address.ustedtu",
+          "dimension": "register",
+          "title": "usted and tu",
+          "teach": "Use usted with anyone you have just met, anyone older, and anyone behind a counter or in uniform. tú is for friends, children and people your own age once they use it with you first. usted is never wrong.",
+          "source": "lexicons.json:spanish.note",
+          "verifiedBy": "pending native speaker review",
+          "legHint": "greetings"
+        },
+        {
+          "id": "es.address.verbending",
+          "dimension": "register",
+          "title": "usted borrows the he and she ending",
+          "teach": "usted takes the same verb form as he or she, so there is no extra word to learn. ¿Cómo está? is what you say to a stranger. Add an s and it becomes tú: ¿Cómo estás?",
+          "source": "authored 2026-08-02, checked against published descriptions of Spanish forms of address",
+          "verifiedBy": "pending native speaker review",
+          "legHint": "greetings"
+        },
+        {
+          "id": "es.address.vos",
+          "dimension": "register",
+          "title": "vos, and where you will meet it",
+          "teach": "In Argentina, Uruguay, Paraguay and much of Central America the friendly form is vos rather than tú, and the verb shifts with it, which is why Argentines say ¿Cómo andás? usted is the polite form in every one of those countries, so it still works everywhere.",
+          "source": "countries.json:ar.phrases, plus published descriptions of voseo distribution",
+          "verifiedBy": "pending native speaker review",
+          "legHint": "greetings"
+        },
+        {
+          "id": "es.address.plural",
+          "dimension": "register",
+          "title": "talking to more than one person",
+          "teach": "Latin America says ustedes to any group, friends included. Spain keeps vosotros for friends and ustedes for everyone else.",
+          "source": "authored 2026-08-02, checked against published descriptions of Spanish forms of address",
+          "verifiedBy": "pending native speaker review",
+          "legHint": "greetings"
+        },
+        {
+          "id": "es.gender.article",
+          "dimension": "gender",
+          "title": "el and la",
+          "teach": "Every noun is masculine or feminine, and the word for the changes with it: el baño, la estación. Nouns ending in o are usually masculine and nouns ending in a are usually feminine, which covers most of what you will need.",
+          "source": "authored 2026-08-02, forms attested in lexicons.json:spanish.words",
+          "verifiedBy": "pending native speaker review",
+          "legHint": "directions"
+        },
+        {
+          "id": "es.gender.elagua",
+          "dimension": "gender",
+          "title": "el agua, which is still feminine",
+          "teach": "agua is feminine but takes el, because la agua is awkward to say. It is a sound rule, not an exception to gender, and it only bites on a handful of words.",
+          "source": "authored 2026-08-02, checked against published grammars on feminine nouns with stressed initial a",
+          "verifiedBy": "pending native speaker review",
+          "legHint": "survival"
+        },
+        {
+          "id": "es.gender.speaker",
+          "dimension": "gender",
+          "title": "words that change with you",
+          "teach": "A word describing you takes your own gender. A man says estoy perdido and soy vegetariano. A woman says estoy perdida and soy vegetariana.",
+          "source": "lexicons.json:spanish.words, plus published grammars on adjective agreement",
+          "verifiedBy": "pending native speaker review",
+          "legHint": "emergency"
+        },
+        {
+          "id": "es.order.question",
+          "dimension": "wordOrder",
+          "title": "asking a question",
+          "teach": "A written question opens with an upside down mark and closes with a normal one. There is no extra word for do: ¿Habla inglés? is literally speaks English?",
+          "source": "lexicons.json:spanish.words, plus published descriptions of Spanish question formation",
+          "verifiedBy": "pending native speaker review",
+          "legHint": "survival"
+        },
+        {
+          "id": "es.order.dropsubject",
+          "dimension": "wordOrder",
+          "title": "the missing I",
+          "teach": "Spanish leaves out yo and tú. The verb ending already says who is doing it, so Necesito ayuda is I need help with no word for I anywhere in it.",
+          "source": "authored 2026-08-02, checked against published descriptions of Spanish subject pronoun omission",
+          "verifiedBy": "pending native speaker review",
+          "legHint": "emergency"
+        },
+        {
+          "id": "es.order.porfavor",
+          "dimension": "wordOrder",
+          "title": "por favor goes last",
+          "teach": "Name the thing, then add por favor on the end. La cuenta, por favor. It is the whole recipe for a polite request.",
+          "source": "countries.json:ar.phrases, countries.json:es.phrases",
+          "verifiedBy": "pending native speaker review",
+          "legHint": "food"
+        }
+      ],
+      "forms": [
+        {
+          "id": "es.form.howareyou",
+          "pointId": "es.address.ustedtu",
+          "dimension": "register",
+          "gloss": "how are you",
+          "variants": [
+            {
+              "native": "¿Cómo está?",
+              "roman": "KOH-moh es-TAH",
+              "label": "with a stranger",
+              "correctWhen": [
+                "stranger",
+                "older",
+                "official"
+              ]
+            },
+            {
+              "native": "¿Cómo estás?",
+              "roman": "KOH-moh es-TAHS",
+              "label": "with a friend",
+              "correctWhen": [
+                "friend",
+                "child"
+              ]
+            }
+          ],
+          "source": "authored 2026-08-02, checked against published descriptions of Spanish forms of address",
+          "verifiedBy": "pending native speaker review"
+        },
+        {
+          "id": "es.form.excuseme",
+          "pointId": "es.address.ustedtu",
+          "dimension": "register",
+          "gloss": "excuse me, getting someone's attention",
+          "variants": [
+            {
+              "native": "Disculpe",
+              "roman": "dees-KOOL-peh",
+              "label": "with a stranger",
+              "correctWhen": [
+                "stranger",
+                "older",
+                "official"
+              ]
+            },
+            {
+              "native": "Disculpa",
+              "roman": "dees-KOOL-pah",
+              "label": "with a friend",
+              "correctWhen": [
+                "friend",
+                "child"
+              ]
+            }
+          ],
+          "source": "countries.json:mx.phrases, countries.json:cl.phrases, countries.json:pe.phrases",
+          "verifiedBy": "pending native speaker review"
+        },
+        {
+          "id": "es.form.speakenglish",
+          "pointId": "es.address.verbending",
+          "dimension": "register",
+          "gloss": "do you speak English?",
+          "variants": [
+            {
+              "native": "¿Habla inglés?",
+              "roman": "AH-blah een-GLES",
+              "label": "with a stranger",
+              "correctWhen": [
+                "stranger",
+                "older",
+                "official"
+              ]
+            },
+            {
+              "native": "¿Hablas inglés?",
+              "roman": "AH-blahs een-GLES",
+              "label": "with a friend",
+              "correctWhen": [
+                "friend",
+                "child"
+              ]
+            }
+          ],
+          "source": "lexicons.json:spanish.words, plus published descriptions of Spanish forms of address",
+          "verifiedBy": "pending native speaker review"
+        },
+        {
+          "id": "es.form.imlost",
+          "pointId": "es.gender.speaker",
+          "dimension": "gender",
+          "gloss": "I'm lost",
+          "variants": [
+            {
+              "native": "Estoy perdido",
+              "roman": "es-TOY per-DEE-doh",
+              "label": "if you are a man",
+              "correctWhen": [
+                "man"
+              ]
+            },
+            {
+              "native": "Estoy perdida",
+              "roman": "es-TOY per-DEE-dah",
+              "label": "if you are a woman",
+              "correctWhen": [
+                "woman"
+              ]
+            }
+          ],
+          "source": "lexicons.json:spanish.words, plus published grammars on adjective agreement",
+          "verifiedBy": "pending native speaker review"
+        },
+        {
+          "id": "es.form.vegetarian",
+          "pointId": "es.gender.speaker",
+          "dimension": "gender",
+          "gloss": "I'm vegetarian",
+          "variants": [
+            {
+              "native": "Soy vegetariano",
+              "roman": "soy veh-heh-tah-RYAH-noh",
+              "label": "if you are a man",
+              "correctWhen": [
+                "man"
+              ]
+            },
+            {
+              "native": "Soy vegetariana",
+              "roman": "soy veh-heh-tah-RYAH-nah",
+              "label": "if you are a woman",
+              "correctWhen": [
+                "woman"
+              ]
+            }
+          ],
+          "source": "lexicons.json:spanish.words, plus published grammars on adjective agreement",
+          "verifiedBy": "pending native speaker review"
+        }
+      ],
+      "patterns": [
+        {
+          "id": "es.pattern.dondeestael",
+          "pointId": "es.gender.article",
+          "frame": "¿Dónde está el {slot}?",
+          "gloss": "Where is the {slot}?",
+          "roman": "DON-deh es-TAH el {slot}",
+          "slot": {
+            "label": "a masculine place",
+            "wordIds": [
+              "baño|toilet",
+              "aeropuerto|airport",
+              "hospital|hospital"
+            ]
+          },
+          "source": "authored 2026-08-02, fillers are lexicons.json:spanish.words, all masculine",
+          "verifiedBy": "pending native speaker review"
+        },
+        {
+          "id": "es.pattern.dondeestala",
+          "pointId": "es.gender.article",
+          "frame": "¿Dónde está la {slot}?",
+          "gloss": "Where is the {slot}?",
+          "roman": "DON-deh es-TAH lah {slot}",
+          "slot": {
+            "label": "a feminine place",
+            "wordIds": [
+              "estación|station, stop",
+              "policía|police"
+            ]
+          },
+          "source": "authored 2026-08-02, fillers are lexicons.json:spanish.words, all feminine",
+          "verifiedBy": "pending native speaker review"
+        },
+        {
+          "id": "es.pattern.porfavor",
+          "pointId": "es.order.porfavor",
+          "frame": "{slot}, por favor.",
+          "gloss": "{slot}, please.",
+          "roman": "{slot}, por fah-VOR",
+          "slot": {
+            "label": "what you are asking for",
+            "wordIds": [
+              "la cuenta|the bill",
+              "la carta|menu",
+              "agua|water",
+              "ayuda|help"
+            ]
+          },
+          "source": "countries.json:ar.phrases 'La cuenta, por favor', fillers are lexicons.json:spanish.words",
+          "verifiedBy": "pending native speaker review"
+        },
+        {
+          "id": "es.pattern.necesito",
+          "pointId": "es.order.dropsubject",
+          "frame": "Necesito {slot}.",
+          "gloss": "I need {slot}.",
+          "roman": "neh-seh-SEE-toh {slot}",
+          "slot": {
+            "label": "what you need",
+            "wordIds": [
+              "ayuda|help",
+              "agua|water",
+              "dinero|money"
+            ]
+          },
+          "source": "authored 2026-08-02, fillers are lexicons.json:spanish.words and take no article here",
+          "verifiedBy": "pending native speaker review"
+        },
+        {
+          "id": "es.pattern.tiene",
+          "pointId": "es.address.verbending",
+          "frame": "¿Tiene {slot}?",
+          "gloss": "Do you have {slot}?",
+          "roman": "TYEH-neh {slot}",
+          "slot": {
+            "label": "what you are after",
+            "wordIds": [
+              "agua|water",
+              "comida|food",
+              "cerveza|beer"
+            ]
+          },
+          "source": "authored 2026-08-02, usted form of tener, fillers are lexicons.json:spanish.words",
+          "verifiedBy": "pending native speaker review"
+        }
+      ],
+      "orderFixed": [
+        "s:Por favor|please",
+        "s:No entiendo|I don't understand",
+        "s:¿Habla inglés?|do you speak English?",
+        "s:¿Cuánto cuesta?|how much is it?",
+        "s:¿Dónde está?|where is it?",
+        "s:¿Qué hora es?|what time is it?",
+        "s:todo recto|straight on",
+        "s:la cuenta|the bill",
+        "s:la carta|menu",
+        "s:sin carne|no meat"
+      ],
+      "particles": [
+        {
+          "id": "es.particle.la",
+          "token": "la",
+          "job": "the, in front of a feminine noun",
+          "seenIn": [
+            "s:la cuenta|the bill",
+            "s:la carta|menu"
+          ],
+          "source": "attested in bundle",
+          "verifiedBy": "pending native speaker review"
+        },
+        {
+          "id": "es.particle.no",
+          "token": "No",
+          "job": "not, and it sits directly in front of the verb",
+          "seenIn": [
+            "s:No entiendo|I don't understand"
+          ],
+          "source": "attested in bundle",
+          "verifiedBy": "pending native speaker review"
+        },
+        {
+          "id": "es.particle.sin",
+          "token": "sin",
+          "job": "without",
+          "seenIn": [
+            "s:sin carne|no meat"
+          ],
+          "source": "attested in bundle",
+          "verifiedBy": "pending native speaker review"
+        }
+      ]
+    },
+    "thai": {
+      "code": "thai",
+      "language": "Thai",
+      "covers": [
+        "politeness",
+        "address",
+        "particle",
+        "negation",
+        "wordOrder"
+      ],
+      "headline": "One word at the end makes everything polite, and which one depends on you, not on them.",
+      "scopeNote": "Classifiers and the tense markers are out of scope. Everything here is a fixed frame or a plain present tense statement, and every example carries the polite ending a visitor should default to.",
+      "reviewedBy": "Etiqo authoring pass, drafted from bundle text plus cited references, native speaker sign off pending",
+      "reviewedAt": "2026-08-02",
+      "points": [
+        {
+          "id": "th.politeness.krapka",
+          "dimension": "politeness",
+          "title": "ครับ and ค่ะ",
+          "teach": "End anything you say with ครับ (kráp) if you are a man and ค่ะ (kâ) if you are a woman. This is not decoration. It is what makes the sentence polite at all, and leaving it off sounds curt. It follows the speaker, so a man says ครับ even when he is talking to a woman.",
+          "source": "lexicons.json:thai.note; countries.json:th.phrases (สวัสดีครับ) and its context line",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "greetings"
+        },
+        {
+          "id": "th.politeness.kakha",
+          "dimension": "politeness",
+          "title": "The women's ending changes for a question",
+          "teach": "A woman's particle has two shapes. ค่ะ, with the falling tone, ends a statement or an answer. คะ, with the high tone, ends a question. Men use ครับ for both. This is the one place where the polite ending itself tells the listener what kind of sentence they just heard.",
+          "source": "lexicons.json:thai.note; thai-language.com, codaphrases; StudyThai, polite particles",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "greetings"
+        },
+        {
+          "id": "th.address.phomchan",
+          "dimension": "address",
+          "title": "ผม and ฉัน for I",
+          "teach": "A man says ผม (pǒm) for I. A woman says ฉัน (chǎn). Both are polite and safe with a stranger, and neither is stiff. Thai also drops the word for I altogether once it is obvious who is speaking, and that is normal rather than rude.",
+          "source": "ExpatDen, a list of all common Thai pronouns; Thai with Grace, first person personal pronouns in Thai",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "greetings"
+        },
+        {
+          "id": "th.particle.mai",
+          "dimension": "particle",
+          "title": "ไหม turns it into a question",
+          "teach": "Add ไหม (mǎi) to the end of a statement and it becomes a yes or no question, with nothing else moved. That is the ไหม on the end of พูดภาษาอังกฤษได้ไหม. Let the pitch climb, because ไม่ said flat and falling is the word for no. In everyday speech many Thais say it with a high tone instead, and it is the same word.",
+          "source": "lexicons.json:thai.words (พูดภาษาอังกฤษได้ไหม); Complete Thai, asking questions with mai; SubLearn, the Thai question particle",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "survival"
+        },
+        {
+          "id": "th.negation.mai",
+          "dimension": "negation",
+          "title": "ไม่ in front of the word it cancels",
+          "teach": "ไม่ (mâi) goes directly in front of the verb or the description it cancels, and nothing else in the sentence changes. ไม่เข้าใจ is do not understand. ไม่เผ็ด is not spicy. There is no tense to adjust and no ending to add.",
+          "source": "lexicons.json:thai.words (ไม่, ไม่เข้าใจ, ไม่ใส่เนื้อสัตว์); countries.json:th.phrases (ไม่เผ็ด); Complete Thai, negation with mai",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "food"
+        },
+        {
+          "id": "th.order.yuutiinai",
+          "dimension": "wordOrder",
+          "title": "Where goes last",
+          "teach": "Thai puts the question word where the answer belongs, and for a place that is the end. ห้องน้ำอยู่ที่ไหน is toilet is-located at-where. The ที่ is often dropped in speech, so อยู่ไหน is the same question.",
+          "source": "lexicons.json:thai.words (อยู่ที่ไหน, ห้องน้ำ); Complete Thai, expressing to be located with yòo",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "directions"
+        },
+        {
+          "id": "th.politeness.kor",
+          "dimension": "politeness",
+          "title": "ขอ ... หน่อย is how you ask for something",
+          "teach": "Open with ขอ (kǒr), name the thing, then close with หน่อย (nòi) and your polite ending. ขอน้ำหน่อยครับ is may I have some water. หน่อย literally means a little, and it is what turns a demand into a favour.",
+          "source": "lexicons.json:thai.words (ขอโทษ shares the ขอ); ThaiLanguageHut, polite requests; Thai with Nariss, how to say may I in Thai",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "food"
+        },
+        {
+          "id": "th.order.nochange",
+          "dimension": "wordOrder",
+          "title": "Nothing changes shape",
+          "teach": "Thai verbs never change. No past ending, no agreement, no plural on the noun. Time is carried by a separate word such as วันนี้ or พรุ่งนี้, and everything else stays exactly as you learned it.",
+          "source": "lexicons.json:thai.words (วันนี้, พรุ่งนี้, ตอนนี้); Complete Thai, negation with mai; Talkpal, verb negation in Thai grammar",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "time"
+        }
+      ],
+      "forms": [
+        {
+          "id": "th.form.hello",
+          "pointId": "th.politeness.krapka",
+          "dimension": "politeness",
+          "gloss": "hello",
+          "variants": [
+            {
+              "native": "สวัสดีครับ",
+              "roman": "sà-wàt-dee kráp",
+              "label": "a man speaking",
+              "correctWhen": [
+                "maleSpeaker"
+              ]
+            },
+            {
+              "native": "สวัสดีค่ะ",
+              "roman": "sà-wàt-dee kâ",
+              "label": "a woman speaking",
+              "correctWhen": [
+                "femaleSpeaker"
+              ]
+            }
+          ],
+          "source": "attested in bundle, countries.json:th.phrases (สวัสดีครับ) and lexicons.json:thai.note for the ค่ะ form",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "th.form.thankyou",
+          "pointId": "th.politeness.krapka",
+          "dimension": "politeness",
+          "gloss": "thank you",
+          "variants": [
+            {
+              "native": "ขอบคุณครับ",
+              "roman": "kòrp-kun kráp",
+              "label": "a man speaking",
+              "correctWhen": [
+                "maleSpeaker"
+              ]
+            },
+            {
+              "native": "ขอบคุณค่ะ",
+              "roman": "kòrp-kun kâ",
+              "label": "a woman speaking",
+              "correctWhen": [
+                "femaleSpeaker"
+              ]
+            }
+          ],
+          "source": "attested in bundle, countries.json:th.phrases (ขอบคุณครับ) and lexicons.json:thai.note for the ค่ะ form",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "th.form.womansending",
+          "pointId": "th.politeness.kakha",
+          "dimension": "politeness",
+          "gloss": "the polite ending, spoken by a woman",
+          "variants": [
+            {
+              "native": "ค่ะ",
+              "roman": "kâ",
+              "label": "answering, or making a statement",
+              "correctWhen": [
+                "femaleSpeaker",
+                "statement",
+                "answer"
+              ]
+            },
+            {
+              "native": "คะ",
+              "roman": "ká",
+              "label": "asking a question",
+              "correctWhen": [
+                "femaleSpeaker",
+                "question"
+              ]
+            }
+          ],
+          "source": "lexicons.json:thai.note; thai-language.com, codaphrases; StudyThai, polite particles",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "th.form.i",
+          "pointId": "th.address.phomchan",
+          "dimension": "address",
+          "gloss": "I",
+          "variants": [
+            {
+              "native": "ผม",
+              "roman": "pǒm",
+              "label": "a man speaking",
+              "correctWhen": [
+                "maleSpeaker"
+              ]
+            },
+            {
+              "native": "ฉัน",
+              "roman": "chǎn",
+              "label": "a woman speaking",
+              "correctWhen": [
+                "femaleSpeaker"
+              ]
+            },
+            {
+              "native": "ดิฉัน",
+              "roman": "dì-chǎn",
+              "label": "a woman speaking, formal or at work",
+              "correctWhen": [
+                "femaleSpeaker",
+                "formal"
+              ]
+            }
+          ],
+          "source": "ExpatDen, a list of all common Thai pronouns; Thai with Grace, first person personal pronouns in Thai",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        }
+      ],
+      "patterns": [
+        {
+          "id": "th.pattern.yuutiinai",
+          "pointId": "th.order.yuutiinai",
+          "frame": "{slot}อยู่ที่ไหนครับ",
+          "gloss": "Where is the {slot}? (a woman ends with คะ)",
+          "roman": "{slot} yùu tîi nǎi kráp",
+          "slot": {
+            "label": "place",
+            "wordIds": [
+              "ห้องน้ำ|toilet",
+              "สถานี|station",
+              "สนามบิน|airport",
+              "โรงพยาบาล|hospital"
+            ]
+          },
+          "source": "frame authored from lexicons.json:thai.words (อยู่ที่ไหน); Complete Thai, expressing to be located with yòo",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "th.pattern.kornoi",
+          "pointId": "th.politeness.kor",
+          "frame": "ขอ{slot}หน่อยครับ",
+          "gloss": "May I have the {slot}, please (a woman ends with ค่ะ)",
+          "roman": "kǒr {slot} nòi kráp",
+          "slot": {
+            "label": "thing",
+            "wordIds": [
+              "น้ำ|water",
+              "ชา|tea",
+              "เมนู|menu",
+              "ใบเสร็จ|receipt",
+              "เช็คบิล|the bill"
+            ]
+          },
+          "source": "ThaiLanguageHut, polite requests; Thai with Nariss, how to say may I in Thai, which gives ขอน้ำหน่อย and ขอเช็คหน่อย verbatim",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "th.pattern.miimai",
+          "pointId": "th.particle.mai",
+          "frame": "มี{slot}ไหมครับ",
+          "gloss": "Do you have {slot}? (a woman ends with คะ)",
+          "roman": "mii {slot} mǎi kráp",
+          "slot": {
+            "label": "thing",
+            "wordIds": [
+              "น้ำ|water",
+              "ชา|tea",
+              "เมนู|menu",
+              "ห้องน้ำ|toilet"
+            ]
+          },
+          "source": "Complete Thai, asking questions with mai; Talkpal, using mai as a question particle, which gives มีน้ำไหม verbatim",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        }
+      ],
+      "orderFixed": [
+        "s:ลาก่อน|goodbye",
+        "s:ห้องน้ำ|toilet",
+        "s:ช่วยด้วย|help",
+        "s:ไม่เข้าใจ|I don't understand",
+        "s:พูดภาษาอังกฤษได้ไหม|do you speak English",
+        "s:อยู่ที่ไหน|where is it",
+        "s:ตรงไป|straight on",
+        "s:สนามบิน|airport",
+        "s:ไม่ใส่เนื้อสัตว์|no meat",
+        "s:แพ้อาหาร|food allergy",
+        "s:เงินสด|cash",
+        "s:หลงทาง|I'm lost"
+      ],
+      "particles": [
+        {
+          "id": "th.particle.krap",
+          "token": "ครับ",
+          "job": "the men's polite ending; it goes last, after absolutely everything else",
+          "seenIn": [
+            "p:th:สวัสดีครับ",
+            "p:th:ขอบคุณครับ",
+            "p:th:ขอโทษครับ"
+          ],
+          "source": "attested in bundle, countries.json:th.phrases and lexicons.json:thai.note",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "th.particle.mai.not",
+          "token": "ไม่",
+          "job": "not; it sits in front of the word it cancels",
+          "seenIn": [
+            "s:ไม่เข้าใจ|I don't understand",
+            "s:ไม่ใส่เนื้อสัตว์|no meat"
+          ],
+          "source": "attested in bundle, lexicons.json:thai.words",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "th.particle.mai.question",
+          "token": "ไหม",
+          "job": "makes the sentence a yes or no question; it goes last, ahead of the polite ending only",
+          "seenIn": [
+            "s:พูดภาษาอังกฤษได้ไหม|do you speak English"
+          ],
+          "source": "attested inside lexicons.json:thai.words (พูดภาษาอังกฤษได้ไหม); Complete Thai, asking questions with mai",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "th.particle.yuu",
+          "token": "อยู่",
+          "job": "is located at; it comes before the place, never after",
+          "seenIn": [
+            "s:อยู่ที่ไหน|where is it"
+          ],
+          "source": "attested inside lexicons.json:thai.words (อยู่ที่ไหน); Complete Thai, expressing to be located with yòo",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        }
+      ]
+    },
+    "turkish": {
+      "code": "turkish",
+      "language": "Turkish",
+      "covers": [
+        "address",
+        "particle",
+        "wordOrder",
+        "number",
+        "negation"
+      ],
+      "headline": "siz, not sen. Everything else gets glued on the end.",
+      "version": 1,
+      "reviewedBy": "pending native speaker review, drafted from the cited published grammars",
+      "reviewedAt": "2026-08-02",
+      "points": [
+        {
+          "id": "tr.address.siz",
+          "dimension": "register",
+          "title": "siz with anyone you have just met",
+          "teach": "Turkish has two words for you. siz is the one for every adult stranger, and it puts the ending -siniz on the verb, which is why you already know Affedersiniz and Hosca kalin. sen takes -sin and belongs to friends, family and children. siz is never rude, at worst a little formal.",
+          "source": "Elon.io Turkish Grammar, sen vs siz; Dem Turkish Center, Formal vs Informal Turkish; lexicons.json:turkish.note",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review",
+          "legHint": "greetings"
+        },
+        {
+          "id": "tr.order.verbLast",
+          "dimension": "wordOrder",
+          "title": "The verb goes at the end",
+          "teach": "Turkish puts the doing word last. Ingilizce biliyor musunuz is literally English knowing are-you. Whatever you want to stress goes immediately before the verb. The order can shift for emphasis, because the endings and not the positions carry the grammar, but verb last is the shape to copy.",
+          "source": "FluenTurk, Basic SOV order; Wikibooks, Turkish word order",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review",
+          "legHint": "survival"
+        },
+        {
+          "id": "tr.particle.mi",
+          "dimension": "particle",
+          "title": "mi is its own word, and it copies your last vowel",
+          "teach": "For a yes or no question, add mi at the end and write it apart from the word before it. Its vowel copies the last vowel you actually said: mi after a or i without the dot, mi after e or i, mu after o or u, mu with dots after o or u with dots. Cay var mi. Never join it on.",
+          "source": "Elon.io, The particle mI in depth; Turkish Textbook, Yes or no questions",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review",
+          "legHint": "food"
+        },
+        {
+          "id": "tr.particle.varyok",
+          "dimension": "particle",
+          "title": "var and yok do the work of have",
+          "teach": "There is no Turkish verb for to have. var means there is, yok means there is not, and both go at the end. Cay var mi is is there tea. Alerjim var is literally my-allergy exists, which is how you say I have an allergy. When the answer is no you will hear yok rather than hayir.",
+          "source": "FluenTurk, Var vs Yok; Turkish Textbook, Existence var and yok",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review",
+          "legHint": "food"
+        },
+        {
+          "id": "tr.negation.ma",
+          "dimension": "negation",
+          "title": "The not lives inside the verb",
+          "teach": "Turkish does not put a separate word for not in front of the verb. It slides -ma or -me in right after the stem, before every other ending. anliyorum is I understand and anlamiyorum is I do not understand: the same word with two letters added in the middle.",
+          "source": "Learn Turkish with Seda, Negation -ma and -me; ielanguages.com, Turkish negatives",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review",
+          "legHint": "survival"
+        },
+        {
+          "id": "tr.number.singular",
+          "dimension": "number",
+          "title": "After a number the word stays single",
+          "teach": "Say iki cay, two tea, never iki caylar. The number has already said there is more than one, so Turkish refuses to add the plural ending on top. You will use this rule every time you order anything.",
+          "source": "Wikipedia, Turkish grammar; Sag, The semantics of Turkish numeral constructions",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review",
+          "legHint": "numbers"
+        },
+        {
+          "id": "tr.particle.de",
+          "dimension": "particle",
+          "title": "at and in are glued on the end",
+          "teach": "Where English puts at or in in front of a place, Turkish sticks -de on the end of it. Nerede is where-at and burada is here-at. The ending changes shape to match the word, giving -de, -da, -te or -ta, and you will meet it on every sign you read.",
+          "source": "Turkish Textbook, the locative case; TurkishFluent, The locative case in Turkish",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review",
+          "legHint": "directions"
+        }
+      ],
+      "forms": [
+        {
+          "id": "tr.form.howareyou",
+          "pointId": "tr.address.siz",
+          "dimension": "register",
+          "gloss": "how are you",
+          "variants": [
+            {
+              "native": "Nasılsınız?",
+              "roman": "na-suhl-suh-NUHZ",
+              "label": "with a stranger",
+              "correctWhen": [
+                "stranger",
+                "older",
+                "official"
+              ]
+            },
+            {
+              "native": "Nasılsın?",
+              "roman": "na-suhl-SUHN",
+              "label": "with a friend",
+              "correctWhen": [
+                "friend",
+                "child"
+              ]
+            }
+          ],
+          "source": "Elon.io Turkish Grammar, sen vs siz, which gives both forms",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review"
+        },
+        {
+          "id": "tr.form.goodbye",
+          "pointId": "tr.address.siz",
+          "dimension": "register",
+          "gloss": "goodbye, said by the one leaving",
+          "variants": [
+            {
+              "native": "Hoşça kalın",
+              "roman": "HOSH-cha ka-LUHN",
+              "label": "with a stranger, or to a group",
+              "correctWhen": [
+                "stranger",
+                "older",
+                "official",
+                "group"
+              ]
+            },
+            {
+              "native": "Hoşça kal",
+              "roman": "HOSH-cha KAL",
+              "label": "with a friend",
+              "correctWhen": [
+                "friend",
+                "child"
+              ]
+            }
+          ],
+          "source": "polite form attested in lexicons.json:turkish. Informal form per TurkishFluent, 12 ways to say goodbye in Turkish",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review"
+        },
+        {
+          "id": "tr.form.excuseme",
+          "pointId": "tr.address.siz",
+          "dimension": "register",
+          "gloss": "excuse me",
+          "variants": [
+            {
+              "native": "Affedersiniz",
+              "roman": "af-fe-DER-see-neez",
+              "label": "with a stranger",
+              "correctWhen": [
+                "stranger",
+                "older",
+                "official"
+              ]
+            },
+            {
+              "native": "Affedersin",
+              "roman": "af-fe-DER-seen",
+              "label": "with a friend",
+              "correctWhen": [
+                "friend",
+                "child"
+              ]
+            }
+          ],
+          "source": "polite form attested in lexicons.json:turkish and in the phrases for Turkiye. Informal form is the same verb with the sen ending -sin, per Elon.io sen vs siz",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review"
+        }
+      ],
+      "patterns": [
+        {
+          "id": "tr.pattern.nerede",
+          "pointId": "tr.particle.de",
+          "frame": "{slot} nerede?",
+          "gloss": "Where is the {slot}?",
+          "roman": "{slot} NE-re-de?",
+          "slot": {
+            "label": "place",
+            "wordIds": [
+              "Tuvalet|toilet",
+              "İstasyon|station",
+              "Havalimanı|airport",
+              "Hastane|hospital"
+            ]
+          },
+          "source": "Turkish has no article and the noun needs no ending here, so every filler is safe",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review"
+        },
+        {
+          "id": "tr.pattern.varmi",
+          "pointId": "tr.particle.varyok",
+          "frame": "{slot} var mı?",
+          "gloss": "Is there any {slot}?",
+          "roman": "{slot} var MUH?",
+          "slot": {
+            "label": "what you want",
+            "wordIds": [
+              "Çay|tea",
+              "Su|water",
+              "Yemek|food"
+            ]
+          },
+          "source": "the question particle follows var, whose vowel is always a, so the form is always mi without the dot no matter which word fills the slot. Countable fillers are left out because the English reads wrong without an article",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review"
+        },
+        {
+          "id": "tr.pattern.lutfen",
+          "pointId": "tr.number.singular",
+          "frame": "{slot}, lütfen.",
+          "gloss": "{slot}, please.",
+          "roman": "{slot}, LUET-fen",
+          "slot": {
+            "label": "what you want",
+            "wordIds": [
+              "Çay|tea",
+              "Su|water",
+              "Menü|menu",
+              "Hesap|the bill"
+            ]
+          },
+          "source": "lutfen attaches to a bare noun with no ending. Put bir in front for one of something, and the noun still stays singular",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review"
+        }
+      ],
+      "orderFixed": [
+        "s:Hoşça kalın|goodbye",
+        "s:Teşekkür ederim|thank you",
+        "s:Yardım edin|help me",
+        "s:İngilizce biliyor musunuz|do you speak English",
+        "s:Ne kadar|how much is it",
+        "s:Düz git|straight on",
+        "s:Alerjim var|I have an allergy",
+        "s:Saat kaç|what time is it"
+      ],
+      "particles": [
+        {
+          "id": "tr.particle.mi",
+          "token": "mı",
+          "job": "makes a yes or no question, written as its own word at the end",
+          "seenIn": [
+            "s:İngilizce biliyor musunuz|do you speak English"
+          ],
+          "source": "Elon.io, The particle mI in depth. Written apart, with four way vowel harmony. The bundle shows it already harmonised and attached in musunuz",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review"
+        },
+        {
+          "id": "tr.particle.var",
+          "token": "var",
+          "job": "there is, and the only way Turkish says someone has something",
+          "seenIn": [
+            "s:Alerjim var|I have an allergy"
+          ],
+          "source": "attested in bundle",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review"
+        },
+        {
+          "id": "tr.particle.de",
+          "token": "-de",
+          "job": "at or in, glued to the end of a place word",
+          "seenIn": [
+            "s:Nerede|where is it",
+            "s:Burada|here"
+          ],
+          "source": "attested in bundle as nerede and burada. Turkish Textbook, the locative case",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review"
+        },
+        {
+          "id": "tr.particle.lutfen",
+          "token": "Lütfen",
+          "job": "please, and it can open a request or close it",
+          "seenIn": [
+            "s:Lütfen|please"
+          ],
+          "source": "attested in bundle, and in the Turkiye phrase context line",
+          "verifiedBy": "authored 2026-08-02 from the cited references; pending native speaker review"
+        }
+      ]
+    },
+    "vietnamese": {
+      "code": "vietnamese",
+      "language": "Vietnamese",
+      "covers": [
+        "address",
+        "politeness",
+        "particle",
+        "negation",
+        "wordOrder"
+      ],
+      "headline": "There is no neutral word for you. Pick the one that fits the person in front of you.",
+      "scopeNote": "The full pronoun system beyond anh, chị and em is out of scope, and so are the tense markers. Where the north and the south differ, the pack says so rather than choosing for you.",
+      "reviewedBy": "Etiqo authoring pass, drafted from bundle text plus cited references, native speaker sign off pending",
+      "reviewedAt": "2026-08-02",
+      "points": [
+        {
+          "id": "vi.address.pronouns",
+          "dimension": "address",
+          "title": "anh, chị, em",
+          "teach": "Vietnamese has no neutral you. You pick a family word based on how old the person looks next to you: anh for a man a little older, chị for a woman a little older, em for anyone clearly younger, ông and bà for anyone of grandparent age. Use it every time English would say you, and hang it on the end of greetings and thanks: Chào anh, Cảm ơn chị.",
+          "source": "countries.json:vn.phrases (Chào anh / Chào chị) and its context line; VietLingo, Vietnamese pronouns guide; Talkpal, saying I and you by age",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "greetings"
+        },
+        {
+          "id": "vi.address.toi",
+          "dimension": "address",
+          "title": "tôi for I",
+          "teach": "tôi is the neutral I and it is always safe with a stranger, which is why the course teaches Tôi không hiểu rather than anything warmer. Vietnamese speakers switch to em for themselves when the other person is clearly older, giving the matched pair em and anh, but nobody will take offence if you stay with tôi.",
+          "source": "lexicons.json:vietnamese.words (Tôi không hiểu, Tôi bị lạc); Talkpal, saying I and you by age; Migaku, Vietnamese personal pronouns",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "survival"
+        },
+        {
+          "id": "vi.negation.khong",
+          "dimension": "negation",
+          "title": "không in front means not, không at the end asks",
+          "teach": "One word, two jobs, and its position decides which. In front of a verb it cancels it: Tôi không hiểu is I do not understand. At the very end of a sentence it turns the sentence into a yes or no question. Nothing else moves either way.",
+          "source": "lexicons.json:vietnamese.words (Không, Tôi không hiểu, Không thịt, Bạn có nói tiếng Anh không); SVFF Vietnamese grammar essentials, không",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "survival"
+        },
+        {
+          "id": "vi.particle.cokhong",
+          "dimension": "particle",
+          "title": "có ... không wraps the question",
+          "teach": "The standard yes or no question puts có in front of the verb and không at the very end, with the sentence untouched in between. Bạn có nói tiếng Anh không is do you speak English. The answers are the two halves of the frame: có for yes, không for no.",
+          "source": "lexicons.json:vietnamese.words (Bạn có nói tiếng Anh không); SVFF Vietnamese grammar essentials, có ... không",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "survival"
+        },
+        {
+          "id": "vi.order.odau",
+          "dimension": "wordOrder",
+          "title": "Where goes last",
+          "teach": "Vietnamese leaves the question word exactly where the answer belongs, so where lands at the end. Nhà vệ sinh ở đâu is toilet at where. Most Vietnamese questions do not start with a question word at all, which takes some unlearning.",
+          "source": "lexicons.json:vietnamese.words (Ở đâu, Nhà vệ sinh); Talkpal, interrogative sentences in Vietnamese grammar; Migaku, Vietnamese question words",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "directions"
+        },
+        {
+          "id": "vi.order.adjafter",
+          "dimension": "wordOrder",
+          "title": "The describing word comes second",
+          "teach": "A word that describes a noun follows it, the reverse of English. And Vietnamese needs no word for is in front of a description: Cà phê ngon is two words and means the coffee is delicious.",
+          "source": "lexicons.json:vietnamese.words (Cà phê, Ngon, Đắt); Wikipedia, Vietnamese grammar; Preply, Vietnamese adjectives",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "food"
+        },
+        {
+          "id": "vi.order.qua",
+          "dimension": "wordOrder",
+          "title": "quá goes after",
+          "teach": "quá means too or so, and it follows the word it stretches rather than leading it. Đắt quá is that is too expensive, and it is the phrase for a market. rất also means very but goes in front instead, and it is the flat, unexcited one.",
+          "source": "lexicons.json:vietnamese.words (Đắt, Ngon); SVFF Vietnamese grammar essentials, quá; Flexi Classes, expressing very in Vietnamese",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "shopping"
+        },
+        {
+          "id": "vi.politeness.a",
+          "dimension": "politeness",
+          "title": "ạ at the end, dạ at the start",
+          "teach": "Adding ạ to the end of a sentence is the nearest Vietnamese comes to sir or ma'am: Cảm ơn anh ạ. Dạ opens a reply politely and is the respectful yes to anyone older than you. Which yes you hear depends on where you are: vâng is the everyday one in the north, dạ in the south.",
+          "source": "lexicons.json:vietnamese.note (northern vâng is dạ in the south); Vietnamese Lab, modal particles ạ, ơi, vâng, nhé",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending",
+          "legHint": "greetings"
+        }
+      ],
+      "forms": [
+        {
+          "id": "vi.form.hello",
+          "pointId": "vi.address.pronouns",
+          "dimension": "address",
+          "gloss": "hello",
+          "variants": [
+            {
+              "native": "Xin chào",
+              "roman": "sin chow",
+              "label": "safe when you cannot judge someone's age",
+              "correctWhen": [
+                "unknownAge",
+                "stranger",
+                "group"
+              ]
+            },
+            {
+              "native": "Chào anh",
+              "roman": "chow ang",
+              "label": "to a man a little older than you",
+              "correctWhen": [
+                "olderMan"
+              ]
+            },
+            {
+              "native": "Chào chị",
+              "roman": "chow chee",
+              "label": "to a woman a little older than you",
+              "correctWhen": [
+                "olderWoman"
+              ]
+            },
+            {
+              "native": "Chào em",
+              "roman": "chow em",
+              "label": "to someone clearly younger than you",
+              "correctWhen": [
+                "younger"
+              ]
+            }
+          ],
+          "source": "attested in bundle, lexicons.json:vietnamese.words (Xin chào) and countries.json:vn.phrases (Chào anh / Chào chị); VietLingo, Vietnamese pronouns guide, for Chào em",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "vi.form.thankyou",
+          "pointId": "vi.address.pronouns",
+          "dimension": "address",
+          "gloss": "thank you",
+          "variants": [
+            {
+              "native": "Cảm ơn",
+              "roman": "kahm uhn",
+              "label": "neutral, when you cannot tell",
+              "correctWhen": [
+                "unknownAge"
+              ]
+            },
+            {
+              "native": "Cảm ơn anh",
+              "roman": "kahm uhn ang",
+              "label": "to a man a little older than you",
+              "correctWhen": [
+                "olderMan"
+              ]
+            },
+            {
+              "native": "Cảm ơn chị",
+              "roman": "kahm uhn chee",
+              "label": "to a woman a little older than you",
+              "correctWhen": [
+                "olderWoman"
+              ]
+            }
+          ],
+          "source": "attested in bundle, lexicons.json:vietnamese.words (Cảm ơn) and countries.json:vn.phrases; VietLingo, Vietnamese pronouns guide",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "vi.form.yes",
+          "pointId": "vi.politeness.a",
+          "dimension": "politeness",
+          "gloss": "yes",
+          "variants": [
+            {
+              "native": "Vâng",
+              "roman": "vuhng",
+              "label": "the everyday yes in the north",
+              "correctWhen": [
+                "north"
+              ]
+            },
+            {
+              "native": "Dạ",
+              "roman": "ya",
+              "label": "the everyday yes in the south, and the respectful yes anywhere",
+              "correctWhen": [
+                "south",
+                "respectful",
+                "older"
+              ]
+            }
+          ],
+          "source": "attested in bundle, lexicons.json:vietnamese.words (Vâng) and vietnamese.note; Migaku, how to say yes in Vietnamese",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        }
+      ],
+      "patterns": [
+        {
+          "id": "vi.pattern.odau",
+          "pointId": "vi.order.odau",
+          "frame": "{slot} ở đâu?",
+          "gloss": "Where is the {slot}?",
+          "roman": "{slot} uh doh",
+          "slot": {
+            "label": "place",
+            "wordIds": [
+              "Nhà vệ sinh|toilet",
+              "Bến xe|bus station",
+              "Sân bay|airport",
+              "Bệnh viện|hospital"
+            ]
+          },
+          "source": "frame authored from lexicons.json:vietnamese.words (Ở đâu); Talkpal, interrogative sentences in Vietnamese grammar",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "vi.pattern.baonhieutien",
+          "pointId": "vi.order.odau",
+          "frame": "{slot} bao nhiêu tiền?",
+          "gloss": "How much is the {slot}?",
+          "roman": "{slot} bao nyew tyen",
+          "slot": {
+            "label": "thing",
+            "wordIds": [
+              "Cà phê|coffee",
+              "Nước|water"
+            ]
+          },
+          "source": "frame attested in countries.json:vn.phrases (Bao nhiêu tiền?) and lexicons.json:vietnamese.words",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "vi.pattern.qua",
+          "pointId": "vi.order.qua",
+          "frame": "{slot} quá!",
+          "gloss": "That is so {slot}!",
+          "roman": "{slot} kwa",
+          "slot": {
+            "label": "how it is",
+            "wordIds": [
+              "Đắt|expensive",
+              "Ngon|delicious"
+            ]
+          },
+          "source": "frame authored from lexicons.json:vietnamese.words (Đắt, Ngon); SVFF Vietnamese grammar essentials, quá",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "vi.pattern.odaycokhong",
+          "pointId": "vi.particle.cokhong",
+          "frame": "Ở đây có {slot} không?",
+          "gloss": "Is there {slot} here?",
+          "roman": "uh day kaw {slot} khohng",
+          "slot": {
+            "label": "thing",
+            "wordIds": [
+              "Nhà vệ sinh|toilet",
+              "Cà phê|coffee",
+              "Nước|water"
+            ]
+          },
+          "source": "frame authored from lexicons.json:vietnamese.words (Ở đây); SVFF Vietnamese grammar essentials, có ... không; VietnamesePod101 travel phrases, which gives Ở đây có Wi-Fi miễn phí không? verbatim",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        }
+      ],
+      "orderFixed": [
+        "s:Xin chào|hello",
+        "s:Tạm biệt|goodbye",
+        "s:Cảm ơn|thank you",
+        "s:Xin lỗi|sorry, excuse me",
+        "s:Nhà vệ sinh|toilet",
+        "s:Tôi không hiểu|I don't understand",
+        "s:Bạn có nói tiếng Anh không|do you speak English",
+        "s:Bao nhiêu tiền|how much is it",
+        "s:Ở đâu|where is it",
+        "s:Bên trái|left",
+        "s:Bên phải|right",
+        "s:Đi thẳng|straight on",
+        "s:Sân bay|airport",
+        "s:Tiền mặt|cash",
+        "s:Tôi bị lạc|I'm lost"
+      ],
+      "particles": [
+        {
+          "id": "vi.particle.khong",
+          "token": "không",
+          "job": "not, in front of a verb; a question mark, at the end of a sentence",
+          "seenIn": [
+            "s:Tôi không hiểu|I don't understand",
+            "s:Không thịt|no meat",
+            "s:Bạn có nói tiếng Anh không|do you speak English"
+          ],
+          "source": "attested in bundle, lexicons.json:vietnamese.words",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "vi.particle.co",
+          "token": "có",
+          "job": "there is, or do you have; it also opens the question that không closes",
+          "seenIn": [
+            "s:Bạn có nói tiếng Anh không|do you speak English"
+          ],
+          "source": "attested inside lexicons.json:vietnamese.words (Bạn có nói tiếng Anh không); SVFF Vietnamese grammar essentials, có ... không",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "vi.particle.o",
+          "token": "ở",
+          "job": "at, in; it marks a place and comes before it",
+          "seenIn": [
+            "s:Ở đâu|where is it",
+            "s:Ở đây|here"
+          ],
+          "source": "attested in bundle, lexicons.json:vietnamese.words",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        },
+        {
+          "id": "vi.particle.xin",
+          "token": "xin",
+          "job": "a polite opener that belongs to a set phrase, not a word you can add freely",
+          "seenIn": [
+            "s:Xin chào|hello",
+            "s:Xin lỗi|sorry, excuse me"
+          ],
+          "source": "attested in bundle, lexicons.json:vietnamese.words",
+          "verifiedBy": "etiqo-draft-2026-08-02, native review pending"
+        }
+      ]
+    }
+  }
+}

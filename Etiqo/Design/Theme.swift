@@ -164,6 +164,15 @@ enum CU {
         static let bouncy = Animation.bouncy(duration: 0.5, extraBounce: 0.18)
         static let hero = Animation.spring(response: 0.55, dampingFraction: 0.78)
         static let quick = Animation.easeOut(duration: 0.18)
+
+        /// The Learn game's four motion primitives. `bouncy` above is the only springy one and it
+        /// stays rationed at three per session, so these three are all flat curves on purpose.
+        /// Ink: colour running out from a point.
+        static let ink = Animation.easeOut(duration: 0.22)
+        /// Draw: a line revealing along its own length.
+        static let draw = Animation.easeOut(duration: 0.26)
+        /// Settle: a short travel into place, critically damped so nothing overshoots its slot.
+        static let settle = Animation.spring(response: 0.26, dampingFraction: 1.0)
     }
 }
 

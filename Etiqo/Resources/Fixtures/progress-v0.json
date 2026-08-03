@@ -1,0 +1,68 @@
+{
+  "miles": 4820,
+  "countries": {
+    "japan": {
+      "rulesRead": ["greeting-bow", "dining-chopsticks", "gifts-wrapping"],
+      "modulesOpened": ["greetings", "dining", "gifts", "dress", "conversation", "gestures", "taboos", "transport"],
+      "memory": {
+        "greetings": { "strength": 45, "lastReviewed": 743000000 },
+        "dining": { "strength": 20, "lastReviewed": 742800000 },
+        "gifts": { "strength": 90, "lastReviewed": 741500000 }
+      },
+      "phrasesLearned": ["konnichiwa", "arigatou"],
+      "bestQuizPercent": 92,
+      "lastQuizPercent": 88,
+      "quizAttempts": 4,
+      "stampedAt": 742000000,
+      "sealedAt": null,
+      "sealCheckPassedAt": null,
+      "lastStudied": 743000000,
+      "isFavourite": true
+    },
+    "portugal": {
+      "rulesRead": ["greeting-kisses"],
+      "modulesOpened": ["greetings", "dining"],
+      "memory": {
+        "greetings": { "strength": 10, "lastReviewed": 740000000 }
+      },
+      "phrasesLearned": [],
+      "bestQuizPercent": 60,
+      "lastQuizPercent": 60,
+      "quizAttempts": 1,
+      "stampedAt": null,
+      "sealedAt": null,
+      "sealCheckPassedAt": null,
+      "lastStudied": 740000000,
+      "isFavourite": false
+    }
+  },
+  "badges": {
+    "first-stamp": 742000000,
+    "three-continents": 742600000
+  },
+  "reviewQueue": [
+    { "countryId": "japan", "questionId": "dining-3", "box": 2, "dueDay": 20140 },
+    { "countryId": "portugal", "questionId": "greetings-1", "box": 1, "dueDay": 20139 }
+  ],
+  "currentStreak": 6,
+  "longestStreak": 11,
+  "lastActiveDay": 20138,
+  "streakFreezes": 1,
+  "history": [
+    { "day": 20136, "miles": 120, "challengeDone": true },
+    { "day": 20137, "miles": 80, "challengeDone": false },
+    { "day": 20138, "miles": 200, "challengeDone": true }
+  ],
+  "lastChallengeDay": 20138,
+  "totalCorrect": 314,
+  "totalAnswered": 402,
+  "perfectQuizzes": 7,
+  "bestCombo": 19,
+  "homeCountryId": "united-kingdom",
+  "focusCountryId": "japan",
+  "hasOnboarded": true,
+  "hasSeenIntro": true,
+  "soundEnabled": true,
+  "hapticsEnabled": false,
+  "reduceCelebration": false
+}

@@ -9,6 +9,13 @@ struct FlowLayout: Layout {
     var lineSpacing: CGFloat = CU.S.xs
     var alignment: HorizontalAlignment = .center
 
+    /// Spacing is animatable so the assembled sentence can close its own gaps: the tiles slide
+    /// together into one line rather than the line being swapped for a Text.
+    var animatableData: CGFloat {
+        get { spacing }
+        set { spacing = newValue }
+    }
+
     func sizeThatFits(proposal: ProposedViewSize, subviews: Subviews, cache: inout Void) -> CGSize {
         let width = proposal.replacingUnspecifiedDimensions(by: CGSize(width: 320, height: 0)).width
         let rows = layout(subviews: subviews, width: width)

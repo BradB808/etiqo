@@ -85,7 +85,13 @@ struct TierPips: View {
     var accent: Color = CU.C.brand
     var size: CGFloat = 6
 
-    private func filled(_ i: Int) -> Bool { (tier?.rawValue ?? -1) >= i }
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+    /// What is on screen, which trails `tier` by a beat when a tier has just been claimed so the
+    /// pips can fill left to right rather than all at once.
+    @State private var shown: Int = -1
+
+    private func filled(_ i: Int) -> Bool { shown >= i }
 
     var body: some View {
         HStack(spacing: 3) {
@@ -96,6 +102,23 @@ struct TierPips: View {
             }
         }
         .accessibilityLabel(tier.map { "\($0.title)" } ?? "Not finished")
+        .onAppear { shown = tier?.rawValue ?? -1 }
+        .onChange(of: tier) { old, new in
+            claim(from: old?.rawValue ?? -1, to: new?.rawValue ?? -1)
+        }
+    }
+
+    /// 120ms apart, and only on the way up. Reduce Motion fills them together.
+    private func claim(from old: Int, to new: Int) {
+        guard new > old, !reduceMotion else {
+            shown = new
+            return
+        }
+        for step in (old + 1)...new {
+            DispatchQueue.main.asyncAfter(deadline: .now() + Double(step - old - 1) * 0.12) {
+                withAnimation(CU.A.quick) { shown = step }
+            }
+        }
     }
 }
 

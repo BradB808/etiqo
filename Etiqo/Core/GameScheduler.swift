@@ -204,6 +204,29 @@ enum WordScheduler {
             else { return nil }
             return ExerciseFactory.glyph(char: char, script: script, course: course,
                                          reverse: false, tier: tier, idPrefix: idPrefix, rng: &rng)
+        case .string:
+            // Without these two cases a decayed sentence or grammar point would be silently
+            // unreviewable: it would sit in `dueKeys`, fall through to nil here, and never come
+            // back in a warm-up.
+            guard let s = course.capabilities.string(key) else { return nil }
+            if course.capabilities.supports(.clozeToken),
+               let ex = ExerciseFactory.clozeToken(s, course: course, tier: tier,
+                                                   idPrefix: idPrefix, rng: &rng) {
+                return ex
+            }
+            guard course.capabilities.supports(.sentenceBuild) else { return nil }
+            return ExerciseFactory.sentenceBuild(s, course: course, tier: tier,
+                                                 idPrefix: idPrefix, rng: &rng)
+        case .grammar:
+            guard let pointId = ItemKey.pointId(from: key),
+                  let point = course.pack?.point(pointId) else { return nil }
+            if course.capabilities.supports(.formChoice),
+               let ex = ExerciseFactory.formChoice(pointId: pointId, course: course, tier: tier,
+                                                   idPrefix: idPrefix, rng: &rng) {
+                return ex
+            }
+            return ExerciseFactory.pointRecall(point, course: course, tier: tier,
+                                               idPrefix: idPrefix, rng: &rng)
         case .phrase, .tip, .unknown:
             return nil
         }

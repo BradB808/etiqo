@@ -78,10 +78,13 @@ struct SituationExerciseView: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: CU.S.lg) {
+            // Register choice reveals the same way Read the room does: the phrase's own context
+            // line, verbatim. A register rule is never paraphrased in this app.
             SituationSceneCard(scene: scene,
                                palette: palette,
                                briefed: briefed,
-                               showsReveal: revealed && exercise.kind == .situationSay)
+                               showsReveal: revealed
+                                   && (exercise.kind == .situationSay || exercise.kind == .registerChoice))
 
             ChoiceExerciseView(exercise: exercise,
                                choice: choice,

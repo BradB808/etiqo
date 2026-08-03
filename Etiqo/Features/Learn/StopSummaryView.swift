@@ -22,6 +22,8 @@ struct StopSummaryView: View {
     @State private var ringProgress: Double = 0
     @State private var milesShown: Double = 0
     @State private var showingVisa = false
+    /// The stop press. Half the country stamp's gesture, because a stop is not a country.
+    @State private var pressed = false
 
     private var result: SessionResult { payload.result }
     private var award: SessionAward { payload.award }
@@ -54,6 +56,8 @@ struct StopSummaryView: View {
         }
         .background(CU.C.surface0)
         .onAppear {
+            pressed = true
+            Haptics.medium()
             withAnimation(reduceMotion ? .easeInOut(duration: 0.3) : CU.A.bouncy) {
                 ringProgress = Double(result.firstTryPercent) / 100
             }
@@ -76,6 +80,18 @@ struct StopSummaryView: View {
                 Text("\(result.firstTryPercent)").font(.cuStat(44)).foregroundStyle(CU.C.text)
                 Text("FIRST TRY").font(.cuMicro).foregroundStyle(CU.C.textFaint)
             }
+        }
+        // Press, then the ink bleeding out from under it. Reduce Motion keeps the ink and the
+        // haptic and drops the lift, the tilt and the scale.
+        .cuPress(pressed, angle: -3, from: 0.86, lift: 6)
+        .background {
+            Circle()
+                .fill(result.firstTryPercent >= 70 ? CU.C.successTint : CU.C.warningTint)
+                .frame(width: 168, height: 168)
+                .opacity(pressed ? 1 : 0)
+                .scaleEffect(reduceMotion || pressed ? 1 : 0.8)
+                .animation(reduceMotion ? .easeInOut(duration: 0.2) : .easeOut(duration: 0.14).delay(0.1),
+                           value: pressed)
         }
         .accessibilityElement(children: .ignore)
         .accessibilityLabel("\(result.firstTryPercent) percent right first time")

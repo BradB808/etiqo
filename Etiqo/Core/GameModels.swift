@@ -58,8 +58,17 @@ enum ItemKey {
     static func character(script: String, char: String) -> String { "c:\(script):\(char)" }
     static func phrase(country: String, native: String) -> String { "p:\(country):\(native)" }
     static func tip(code: String, index: Int) -> String { "t:\(code):\(index)" }
+    /// `UsableString.id` already carries its own `s:` prefix, so the string's id *is* its memory
+    /// key. Prefixing again would give `s:s:por favor|please`, and the grammar packs already
+    /// reference strings in the single-prefix form, so the two have to agree.
+    static func string(_ id: String) -> String { id.hasPrefix("s:") ? id : "s:\(id)" }
+    static func grammar(_ pointId: String) -> String { "g:\(pointId)" }
+    static func grammar(_ pointId: String, filler: String) -> String { "g:\(pointId):\(filler)" }
 
-    enum Kind: String { case word = "w", character = "c", phrase = "p", tip = "t", unknown = "?" }
+    enum Kind: String {
+        case word = "w", character = "c", phrase = "p", tip = "t"
+        case string = "s", grammar = "g", unknown = "?"
+    }
 
     static func kind(of key: String) -> Kind {
         guard let head = key.split(separator: ":", maxSplits: 1).first else { return .unknown }
@@ -69,6 +78,43 @@ enum ItemKey {
     /// The `LexWord.id` inside a word key, for looking the word back up in the lexicon.
     static func wordId(from key: String) -> String? {
         key.hasPrefix("w:") ? String(key.dropFirst(2)) : nil
+    }
+
+    /// The grammar point behind a `g:` key, with any pattern filler stripped back off.
+    static func pointId(from key: String) -> String? {
+        guard key.hasPrefix("g:") else { return nil }
+        let body = key.dropFirst(2)
+        // Point ids are dotted, never colon separated, so the first colon can only be the filler.
+        return body.split(separator: ":", maxSplits: 1).first.map(String.init)
+    }
+}
+
+// MARK: - Demand
+//
+// One ordered scale for how hard a question is, used by the session planner for three separate
+// rules: an item's second touch in a session must sit above its first, the level an item enters
+// at comes from its mastery rather than from its position in a template, and a closer is asked
+// at the level a person who knows the word can answer rather than at the beginner level.
+
+enum Demand: Int, Hashable, Comparable, CaseIterable {
+    /// Meet it. Present cards and script rows, ungraded.
+    case d0 = 0
+    /// Recognise it. Four options, the answer is on screen.
+    case d1
+    /// Recall it. The answer is not on screen in the prompt's own language.
+    case d2
+    /// Produce it. Tiles, typing, building a sentence.
+    case d3
+    /// Apply it. Use it in a situation, or choose the right register.
+    case d4
+
+    static func < (a: Demand, b: Demand) -> Bool { a.rawValue < b.rawValue }
+
+    var next: Demand { Demand(rawValue: rawValue + 1) ?? .d4 }
+
+    /// Where an item enters a session, from its current mastery.
+    static func floor(mastery m: Double) -> Demand {
+        m < 0.35 ? .d1 : (m < 0.70 ? .d2 : .d3)
     }
 }
 
@@ -137,7 +183,44 @@ enum ExerciseKind: String, Codable, Hashable, CaseIterable {
     case situationDo
     case borders
 
-    var isGraded: Bool { self != .present && self != .scriptRow }
+    // Sentences and grammar. Every one of these either rearranges, removes a token from, or
+    // chooses between strings the bundle already ships, or reads a grammar pack entry verbatim.
+    // No code path here builds a native string that was not authored.
+    case grammarNote             // ungraded card: the lexicon note, or a pack's teach line
+    case noteRecall              // that note, asked back against other languages' notes
+    case sentenceBuild           // tiles of a shipped multi-word string, in the shipped order
+    case clozeToken              // one token removed, four real tokens offered
+    case registerChoice          // who are you talking to, from a shipped context line
+    case formChoice              // which form, from a grammar pack's variants
+    case orderFix                // which adjacent pair is the wrong way round
+    case patternSwap             // same authored frame, a different filler from the lexicon
+
+    var isGraded: Bool { self != .present && self != .scriptRow && self != .grammarNote }
+
+    /// The rung this kind sits on. Exactly one per kind: the planner reads it both ways, to pick
+    /// a kind for a demand and to check that a second touch really is harder than the first.
+    var demand: Demand {
+        switch self {
+        case .present, .scriptRow, .grammarNote:
+            return .d0
+        case .wordToMeaning, .glyphRecognition, .numeralRecall, .spotTheCharacter,
+             .matchPairs, .tipRecall, .letterSound, .noteRecall:
+            return .d1
+        case .meaningToWord, .glyphRecall, .numeralDrill, .transliterationRead,
+             .oddOneOut, .spellingChoice, .clozeToken:
+            return .d2
+        case .tileWord, .tilePhrase, .typedRecall, .sentenceBuild, .formChoice, .orderFix:
+            return .d3
+        case .situationSay, .situationDo, .borders, .registerChoice, .patternSwap:
+            return .d4
+        }
+    }
+
+    /// `matchPairs` and `oddOneOut` grade several keys at once. They hold the gap ledger for
+    /// every key they carry, but they never count as an escalation step: a match up does not
+    /// test a word harder than the drill before it, and odd one out tests the category rather
+    /// than the word (which is also why the engine promotes nothing for it).
+    var isSetItem: Bool { self == .matchPairs || self == .oddOneOut }
 
     /// Some prompts are the very thing being asked about. A speaker on か in "how is it read?"
     /// reads the four options out loud for you, and the same goes for picking a romanisation, so
@@ -145,6 +228,9 @@ enum ExerciseKind: String, Codable, Hashable, CaseIterable {
     var promptCanBeSpoken: Bool {
         switch self {
         case .glyphRecognition, .transliterationRead, .letterSound, .spellingChoice: return false
+        // The cloze prompt has a hole in it, and reading the hole aloud either says nothing or
+        // gives the answer away depending on how the synthesiser handles the blank.
+        case .clozeToken, .orderFix: return false
         default: return true
         }
     }
@@ -152,6 +238,14 @@ enum ExerciseKind: String, Codable, Hashable, CaseIterable {
     var label: String {
         switch self {
         case .present, .scriptRow:  return "New"
+        case .grammarNote:          return "Worth knowing"
+        case .noteRecall:           return "How it works"
+        case .sentenceBuild:        return "Put it together"
+        case .clozeToken:           return "Fill the gap"
+        case .registerChoice:       return "Who are you talking to"
+        case .formChoice:           return "Which form"
+        case .orderFix:             return "Out of place"
+        case .patternSwap:          return "Say it about something else"
         case .glyphRecognition:     return "Read the character"
         case .glyphRecall:          return "Find the character"
         case .spotTheCharacter:     return "Spot it"
@@ -326,6 +420,50 @@ enum ExerciseContent: Hashable {
     case scriptRow(ScriptRowCard)
 }
 
+// MARK: - Sentence and grammar side-car
+//
+// The new kinds all answer through one of the six payloads above, so every one of them is
+// playable on the views that already exist. A seventh `ExerciseContent` case would break the
+// exhaustive switch in the player and leave the game unrunnable until the UI caught up, which is
+// the wrong order to land an engine change in. `detail` carries the extra structure a dedicated
+// view will want (which token is blank, which pair is swapped, the native script under a
+// romanised sentence) and is nil for everything else, so nothing has to read it.
+
+/// Where the blank is, so a view can draw a ruled gap in place rather than four dashes.
+struct ClozeDetail: Hashable {
+    var tokens: [String]
+    var blankIndex: Int
+    var answer: String
+    var display: String
+    /// Native script beneath a romanised assembly, for the languages that do not use spaces.
+    var nativeReveal: String?
+    var isRomanised: Bool
+}
+
+/// The pair that is the wrong way round, by index into `tokens`.
+struct OrderFixDetail: Hashable {
+    var tokens: [String]
+    var swappedIndex: Int
+    var correctTokens: [String]
+    var display: String
+}
+
+/// A built sentence, for the "slots close into one line" reveal.
+struct SentenceDetail: Hashable {
+    var tokens: [String]
+    var display: String
+    var gloss: String
+    var nativeReveal: String?
+    var isRomanised: Bool
+    var context: String?
+}
+
+enum ExerciseDetail: Hashable {
+    case cloze(ClozeDetail)
+    case orderFix(OrderFixDetail)
+    case sentence(SentenceDetail)
+}
+
 struct Exercise: Identifiable, Hashable {
     let id: String
     let kind: ExerciseKind
@@ -334,19 +472,23 @@ struct Exercise: Identifiable, Hashable {
     let itemKeys: [String]
     let content: ExerciseContent
     let scene: SituationScene?
+    /// Extra structure for the sentence and grammar kinds. Nil everywhere else.
+    let detail: ExerciseDetail?
 
     init(id: String,
          kind: ExerciseKind,
          tier: ExerciseTier,
          itemKeys: [String],
          content: ExerciseContent,
-         scene: SituationScene? = nil) {
+         scene: SituationScene? = nil,
+         detail: ExerciseDetail? = nil) {
         self.id = id
         self.kind = kind
         self.tier = tier
         self.itemKeys = itemKeys
         self.content = content
         self.scene = scene
+        self.detail = detail
     }
 
     var isGraded: Bool { kind.isGraded }
@@ -357,6 +499,10 @@ struct Exercise: Identifiable, Hashable {
     var typed: TypedExercise? { if case .typed(let t) = content { return t }; return nil }
     var presentCard: PresentCard? { if case .present(let p) = content { return p }; return nil }
     var rowCard: ScriptRowCard? { if case .scriptRow(let r) = content { return r }; return nil }
+
+    var cloze: ClozeDetail? { if case .cloze(let c)? = detail { return c }; return nil }
+    var orderFix: OrderFixDetail? { if case .orderFix(let o)? = detail { return o }; return nil }
+    var sentence: SentenceDetail? { if case .sentence(let s)? = detail { return s }; return nil }
 }
 
 // MARK: - Outcomes
@@ -462,6 +608,7 @@ enum AnswerChecker {
 
 enum StopKind: String, Codable, Hashable, CaseIterable {
     case teaching, script, sounds, situation, borders, checkpoint, departure
+    case sentences, grammar
 
     var symbol: String {
         switch self {
@@ -472,6 +619,8 @@ enum StopKind: String, Codable, Hashable, CaseIterable {
         case .borders:    return "map.fill"
         case .checkpoint: return "flag.checkered"
         case .departure:  return "airplane.departure"
+        case .sentences:  return "text.alignleft"
+        case .grammar:    return "puzzlepiece.fill"
         }
     }
 
@@ -484,6 +633,8 @@ enum StopKind: String, Codable, Hashable, CaseIterable {
         case .borders:    return "Many borders"
         case .checkpoint: return "Checkpoint"
         case .departure:  return "Departure"
+        case .sentences:  return "Putting it together"
+        case .grammar:    return "How it works"
         }
     }
 
@@ -514,6 +665,12 @@ struct Stop: Identifiable, Hashable {
     let phraseIds: [String]
     let categories: [LexCategory]
 
+    /// Sentence stops carry `UsableString.id`s, grammar stops carry `GrammarPoint.id`s. Both
+    /// default to empty, so every existing call site still compiles and every existing stop
+    /// behaves exactly as it did.
+    let stringIds: [String]
+    let pointIds: [String]
+
     init(id: String,
          legId: String,
          kind: StopKind,
@@ -528,7 +685,9 @@ struct Stop: Identifiable, Hashable {
          characters: [ScriptChar] = [],
          isFirstScriptStop: Bool = false,
          phraseIds: [String] = [],
-         categories: [LexCategory] = []) {
+         categories: [LexCategory] = [],
+         stringIds: [String] = [],
+         pointIds: [String] = []) {
         self.id = id
         self.legId = legId
         self.kind = kind
@@ -544,6 +703,8 @@ struct Stop: Identifiable, Hashable {
         self.isFirstScriptStop = isFirstScriptStop
         self.phraseIds = phraseIds
         self.categories = categories
+        self.stringIds = stringIds
+        self.pointIds = pointIds
     }
 
     /// Every memory key this stop touches. Drives the faded dot and the leg strength arc.
@@ -553,6 +714,8 @@ struct Stop: Identifiable, Hashable {
             keys += characters.map { ItemKey.character(script: scriptId, char: $0.c) }
         }
         keys += phraseIds
+        keys += stringIds.map { ItemKey.string($0) }
+        keys += pointIds.map { ItemKey.grammar($0) }
         return keys
     }
 }
@@ -583,9 +746,41 @@ struct CourseCapabilities: Hashable {
     var countryIds: [String] = []
     var kinds: Set<ExerciseKind> = []
 
+    /// Multi-word strings the bundle already ships, in the order it ships them. Tier A runs on
+    /// these and on nothing else.
+    var strings: [UsableString] = []
+    /// Every distinct token across `strings`, with how many strings it appears in. The cloze
+    /// distractor pool, and the reason a token that is rare in the language is not offered.
+    var tokenInventory: [String: Int] = [:]
+    /// Nil for 105 of the 119 courses, and that is the normal case rather than a gap.
+    var pack: GrammarPack? = nil
+    /// Phrases whose shipped `context` line names a register, which is the only evidence we have
+    /// for a register question in a language with no pack.
+    var registerCuedPhraseIds: [String] = []
+    /// True when the lexicon note itself states a register or agreement rule. 73 of 119 do.
+    var noteStatesRule: Bool = false
+    /// Other languages' notes, for the note question's distractors. They have to come from
+    /// elsewhere: two statements about the same language are both true, so a four way built
+    /// from one language's own notes has no wrong answer.
+    var foreignNotes: [String] = []
+
     var hasScript: Bool { !scripts.isEmpty }
     var isRightToLeft: Bool { scripts.first?.isRightToLeft ?? false }
     func supports(_ kind: ExerciseKind) -> Bool { kinds.contains(kind) }
+
+    func string(_ id: String) -> UsableString? { strings.first { $0.id == id } }
+
+    /// The hardest question this course can build for a word, which is per item and never per
+    /// language: a Chinese word with no tile split and a two syllable romanisation tops out at
+    /// D2 while the word beside it reaches D3 through a sentence.
+    func ceiling(forWord id: String, tier: ExerciseTier) -> Demand {
+        if strings.contains(where: { $0.wordId == id }), supports(.sentenceBuild) { return .d3 }
+        if tileableWords.contains(id), supports(.tileWord) { return .d3 }
+        // Typing is a Polished tier tool, never a first meeting, so at Learned it does not count
+        // toward the ceiling. Claiming a D3 a stop cannot build would cost the slot entirely.
+        if typeableWords.contains(id), supports(.typedRecall), tier != .learned { return .d3 }
+        return .d2
+    }
 }
 
 struct Course: Identifiable, Hashable {
@@ -615,9 +810,22 @@ struct Course: Identifiable, Hashable {
     var wordCount: Int { lexicon.words.count }
     var isRightToLeft: Bool { capabilities.isRightToLeft }
 
-    /// "50 words, 8 legs, the essentials". Never a promise of fluency.
+    var sentenceCount: Int { capabilities.strings.count }
+    var pack: GrammarPack? { capabilities.pack }
+    /// What the pack claims to cover, verbatim from the pack. Empty when there is no pack, and
+    /// the header must not imply grammar without one behind it.
+    var packCovers: [String] { capabilities.pack?.covers.map(\.title) ?? [] }
+
+    /// "50 words · 13 sentences · 8 legs". Never a promise of fluency, and never the word
+    /// grammar unless a reviewed pack is actually loaded.
     var headline: String {
-        "\(lexicon.words.count) words · \(legs.filter { !$0.isPrologue }.count) legs · the essentials"
+        let legCount = legs.filter { !$0.isPrologue }.count
+        var parts = ["\(lexicon.words.count) words"]
+        if sentenceCount >= 3 { parts.append("\(sentenceCount) sentences") }
+        if capabilities.pack != nil { parts.append("grammar pack") }
+        parts.append("\(legCount) legs")
+        if sentenceCount < 3 && capabilities.pack == nil { parts.append("the essentials") }
+        return parts.joined(separator: " · ")
     }
 
     func stop(_ id: String) -> Stop? { stops.first { $0.id == id } }
@@ -716,4 +924,47 @@ extension Course {
                       latinKey: nil,
                       phrases: [])
     }()
+}
+
+// MARK: - The curriculum gate
+//
+// Nothing may be asked about before the course has taught it. `Stop` already carried the ledger,
+// `reviewWordIds` for everything taught earlier plus `newWordIds` for what this stop teaches, and
+// nothing ever read it. That is how a learner four words into Japanese was asked which particle
+// was missing from a sentence, with three decoys drawn from the forty-six words they had not met.
+//
+// These two live on `Course` rather than inside the exercise factory because the engine needs the
+// same answer when it regenerates a missed question, and two copies of this rule would drift.
+
+extension Course {
+
+    /// Every word the learner has met by the time this stop runs, its own new words included.
+    func taughtWordIds(at stop: Stop) -> Set<String> {
+        Set(stop.reviewWordIds).union(stop.newWordIds)
+    }
+
+    /// Strings the course may draw on here. A word's own string counts once that word is taught;
+    /// a multi-word phrase counts only once every word in it is taught, because teaching a
+    /// sentence does not teach the pieces it is built from.
+    func taughtStrings(at stop: Stop) -> [UsableString] {
+        let taught = taughtWordIds(at: stop)
+        return capabilities.strings.filter { s in
+            guard let wordId = s.wordId else { return false }
+            return taught.contains(wordId)
+        }
+    }
+
+    /// The individual tokens the learner has met, normalised for comparison. A cloze removes one
+    /// token and asks for it back, so that token has to be taught in its own right rather than
+    /// merely appearing inside a sentence that was shown once.
+    func taughtTokens(at stop: Stop) -> Set<String> {
+        var out: Set<String> = []
+        for s in taughtStrings(at: stop) {
+            for token in s.tokens {
+                let key = AnswerChecker.normalise(token)
+                if !key.isEmpty { out.insert(key) }
+            }
+        }
+        return out
+    }
 }

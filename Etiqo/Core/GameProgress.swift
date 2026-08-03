@@ -50,6 +50,14 @@ struct CourseProgress: Codable, Hashable {
     var totalCorrect: Int = 0
     var bestCombo: Int = 0
     var bestMatchSeconds: Double? = nil
+    /// The once per course route draw. Nil means it has not happened yet, which is exactly what
+    /// every existing save file will decode to, and that is the right answer for them: a course
+    /// already in progress draws its path once more and then never again.
+    var routeDrawnAt: Date? = nil
+    /// Which grammar pack version this progress was played against, so a later correction can
+    /// invalidate the affected memory keys rather than silently contradicting what was taught.
+    /// Nil on every file written before packs existed, and on every course that has no pack.
+    var packVersion: Int? = nil
 
     init() {}
     init(code: String) { self.code = code }
@@ -57,6 +65,7 @@ struct CourseProgress: Codable, Hashable {
     enum CodingKeys: String, CodingKey {
         case code, startedAt, lastPlayed, memory, stops, legTier, unlockedLegs, customsCardIds
         case departureAt, fluentAt, placementDone, totalAnswered, totalCorrect, bestCombo, bestMatchSeconds
+        case routeDrawnAt, packVersion
     }
 
     init(from decoder: Decoder) throws {
@@ -76,6 +85,13 @@ struct CourseProgress: Codable, Hashable {
         totalCorrect = try c.decodeIfPresent(Int.self, forKey: .totalCorrect) ?? 0
         bestCombo = try c.decodeIfPresent(Int.self, forKey: .bestCombo) ?? 0
         bestMatchSeconds = try c.decodeIfPresent(Double.self, forKey: .bestMatchSeconds)
+        // Both new in v2. `decodeIfPresent` rather than `decode` for the reason stated at the top
+        // of this file: the synthesized decoder does not consult a property's default value, so a
+        // file written by any earlier build would throw `.keyNotFound` here and `ProgressStore`
+        // would fall back to a blank `UserProgress`. That is a silent wipe of someone's whole
+        // language history, and it is one missing question mark away at all times.
+        routeDrawnAt = try c.decodeIfPresent(Date.self, forKey: .routeDrawnAt)
+        packVersion = try c.decodeIfPresent(Int.self, forKey: .packVersion)
     }
 
     func record(_ stopId: String) -> StopRecord { stops[stopId] ?? StopRecord() }
@@ -443,6 +459,36 @@ extension ProgressStore {
         let record = stopRecord(stop.id, in: course)
         guard record.completions > 0 else { return .learned }
         return ExerciseTier(rawValue: min(2, record.tierPlayed + 1)) ?? .fluent
+    }
+
+    /// The route draws itself once per course, ever. After that the path is simply there.
+    func markRouteDrawn(_ code: String, at now: Date = Date()) {
+        guard courseProgress(code).routeDrawnAt == nil else { return }
+        updateLanguage { lang in
+            var c = lang.courses[code] ?? CourseProgress(code: code)
+            c.routeDrawnAt = now
+            lang.courses[code] = c
+        }
+    }
+
+    func shouldDrawRoute(_ code: String) -> Bool { courseProgress(code).routeDrawnAt == nil }
+
+    /// Records which pack version the learner has been taught against. A later correction can
+    /// then invalidate exactly the grammar keys it affects rather than the whole course.
+    func recordPackVersion(_ course: Course) {
+        guard let version = course.pack?.version,
+              courseProgress(course.code).packVersion != version else { return }
+        updateLanguage { lang in
+            var c = lang.courses[course.code] ?? CourseProgress(code: course.code)
+            if let old = c.packVersion, old != version {
+                // The pack changed under a learner who has already answered against it. Those
+                // answers are no longer evidence, so the grammar keys go and the vocabulary
+                // stays: the words were never in question.
+                c.memory = c.memory.filter { ItemKey.kind(of: $0.key) != .grammar }
+            }
+            c.packVersion = version
+            lang.courses[course.code] = c
+        }
     }
 
     func customsCards(for course: Course) -> [CustomsCard] {

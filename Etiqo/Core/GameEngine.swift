@@ -26,13 +26,23 @@ final class SessionEngine {
     /// No session ever exceeds this many graded items, requeues included. A stop that will not
     /// end is worse than a stop you did not ace.
     static let hardCap = 24
-    /// How far ahead a missed item comes back. Never at the very end.
-    static let requeueGap = 3
+    /// How far ahead a missed item comes back, and it is the same minimum gap the planner uses.
+    /// Three was short enough that the learner was still holding the answer text the feedback
+    /// banner had just shown them.
+    static let requeueGap = SessionPlanner.minGap
 
     let course: Course
     let stop: Stop?
     let tier: ExerciseTier
     let kind: SessionKind
+
+    /// The curriculum gate for regenerated questions. A retry is a fresh question over an item the
+    /// learner has already met, but its decoys are drawn anew, so they have to respect the same
+    /// rule the original did. Nil for a review session, where everything in the queue is by
+    /// definition already taught and the whole language is fair game.
+    private var gateTokens: Set<String>? {
+        stop.map { course.taughtTokens(at: $0) }
+    }
 
     private(set) var queue: [Exercise]
     private(set) var index: Int = 0
@@ -65,6 +75,15 @@ final class SessionEngine {
     /// How many graded slots at the tail are the end on a high reservation.
     private let reservedTail: Int
 
+    /// What a requeue and a closer are rebuilt from. Both used to copy an `Exercise` value the
+    /// learner had already answered, which handed back the same four options in the same order
+    /// and taught position rather than language.
+    private let memory: [String: ItemMemory]
+    private let startedAt: Date
+    /// Which kinds each item key has already been asked with in this session, so the second time
+    /// round is a different question about the same word.
+    private var kindsAsked: [String: Set<ExerciseKind>] = [:]
+
     // MARK: Init
 
     init(course: Course,
@@ -80,6 +99,8 @@ final class SessionEngine {
         self.kind = kind
         self.queue = exercises
         self.reservedTail = stop?.kind == .departure ? 5 : (kind == .stop ? 2 : 0)
+        self.memory = memory
+        self.startedAt = now
 
         // The quarter rate is for replaying a stop that is already at mastery. The daily warm-up
         // falls back to settled items precisely when nothing has decayed, which is the case it
@@ -87,6 +108,10 @@ final class SessionEngine {
         let keys = exercises.filter(\.isGraded).flatMap(\.itemKeys)
         let mastered = !keys.isEmpty && keys.allSatisfy { (memory[$0]?.mastery(at: now) ?? 0) >= 0.8 }
         self.milesFactor = (mastered && kind == .stop) ? 0.25 : 1.0
+
+        for ex in exercises where ex.isGraded {
+            for key in ex.itemKeys { kindsAsked[key, default: []].insert(ex.kind) }
+        }
     }
 
     /// The normal way in. Builds the queue from the factory for a stop on the path.
@@ -260,8 +285,13 @@ final class SessionEngine {
             }
         }
         let requeued = requeue(ex)
+        // "Actually..." claims the learner was wrong. On a sentence we cannot know that: we know
+        // the order we ship, and unless a reviewed pack lists the string as order fixed we have
+        // no grounds to call another ordering ungrammatical. This is the only place in the game
+        // where the incorrect copy softens, and the inconsistency is deliberate.
+        let cannotClaimWrong = ex.kind == .sentenceBuild || ex.kind == .patternSwap
         let feedback = AnswerFeedback(outcome: .incorrect,
-                                      headline: "Actually...",
+                                      headline: cannotClaimWrong ? "Here it is the way it is written" : "Actually...",
                                       detail: detail,
                                       correctText: correctText,
                                       miles: 0,
@@ -285,17 +315,43 @@ final class SessionEngine {
         milesFactor >= 1 ? amount : Int((Double(amount) * milesFactor).rounded())
     }
 
-    /// A requeue lands three positions ahead, or immediately before the reserved closers.
+    /// A requeue lands `requeueGap` positions ahead, or immediately before the reserved closers.
     /// It is never last: you always leave on a correct answer.
+    ///
+    /// The item comes back as a *different question about the same word*. Re-inserting the same
+    /// `Exercise` value put the identical prompt, options and shuffle back on screen a few items
+    /// after the feedback banner had spelled out the answer, so the second attempt tested nothing
+    /// but short term memory of a tap position.
     @discardableResult
     private func requeue(_ ex: Exercise) -> Bool {
         guard queue.count < Self.hardCap else { return false }
         guard (requeueCounts[ex.id] ?? 0) < 2 else { return false }
         requeueCounts[ex.id, default: 0] += 1
-        requeuedIds.insert(ex.id)
+
+        let avoiding = ex.itemKeys.first.flatMap { kindsAsked[$0] } ?? [ex.kind]
+        let fresh = ExerciseFactory.regenerate(ex,
+                                               course: course,
+                                               tier: tier,
+                                               memory: memory,
+                                               now: startedAt,
+                                               avoiding: avoiding,
+                                               far: false,
+                                               salt: "requeue.\(ex.id).\(requeueCounts[ex.id] ?? 1)",
+                                               taughtTokens: gateTokens)
+            ?? ExerciseFactory.reshuffled(ex, salt: "requeue\(requeueCounts[ex.id] ?? 1)")
+        requeuedIds.insert(fresh.id)
+        requeueCounts[fresh.id] = requeueCounts[ex.id] ?? 1
+        for key in fresh.itemKeys { kindsAsked[key, default: []].insert(fresh.kind) }
+
+        // Never inside the gap, and never on top of another touch of the same item.
         let tailStart = max(index + 1, queue.count - reservedTail)
-        let target = min(index + Self.requeueGap, tailStart)
-        queue.insert(ex, at: min(max(target, index + 1), queue.count))
+        var target = min(index + Self.requeueGap, tailStart)
+        let keys = Set(fresh.itemKeys)
+        while target < tailStart, queue.indices.contains(target),
+              !keys.isDisjoint(with: queue[target].itemKeys) {
+            target += 1
+        }
+        queue.insert(fresh, at: min(max(target, index + 1), queue.count))
         return true
     }
 
@@ -311,6 +367,11 @@ final class SessionEngine {
     /// The last graded slots come from items answered correctly earlier in this session, when
     /// there are any. The factory already seeded them from high mastery items, so this only
     /// improves on that.
+    ///
+    /// End on a high means high probability, not low demand. The closer is regenerated at the
+    /// level the item's own mastery earns, with a kind it has not carried yet this session and
+    /// far distractors. Copying `source.content` verbatim, which is what this used to do, made
+    /// the tail a memory test of the last two minutes rather than of the word.
     private func prepareClosersIfNeeded() {
         guard !closersPrepared, reservedTail > 0, !correctBank.isEmpty else { return }
         guard index + 1 >= queue.count - reservedTail else { return }
@@ -333,12 +394,19 @@ final class SessionEngine {
         for (offset, source) in sources.enumerated() {
             let slot = start + offset
             guard queue.indices.contains(slot), queue[slot].isGraded else { continue }
-            queue[slot] = Exercise(id: "\(source.id).closer\(offset)",
-                                   kind: source.kind,
-                                   tier: source.tier,
-                                   itemKeys: source.itemKeys,
-                                   content: source.content,
-                                   scene: source.scene)
+            let avoiding = source.itemKeys.first.flatMap { kindsAsked[$0] } ?? [source.kind]
+            guard let fresh = ExerciseFactory.regenerate(source,
+                                                         course: course,
+                                                         tier: tier,
+                                                         memory: memory,
+                                                         now: startedAt,
+                                                         avoiding: avoiding,
+                                                         far: true,
+                                                         salt: "\(stop?.id ?? kind.rawValue)|closer|\(offset)",
+                                                         taughtTokens: gateTokens)
+            else { continue }
+            for key in fresh.itemKeys { kindsAsked[key, default: []].insert(fresh.kind) }
+            queue[slot] = fresh
         }
     }
 

@@ -3,6 +3,7 @@ import SwiftUI
 struct TodayView: View {
     @Environment(ContentStore.self) private var content
     @Environment(ProgressStore.self) private var progress
+    @Environment(NotificationRouter.self) private var router
 
     @State private var showDailyChallenge = false
 
@@ -72,6 +73,17 @@ struct TodayView: View {
         .fullScreenCover(isPresented: $showDailyChallenge) {
             DailyChallengeView()
         }
+        .onAppear { followNotification() }
+        .onChange(of: router.pending) { _, _ in followNotification() }
+    }
+
+    /// A tapped challenge notification opens the challenge itself, not the screen it lives on.
+    /// If it has already been played the route is still consumed and the user simply lands here.
+    private func followNotification() {
+        guard router.pending == .challenge else { return }
+        router.pending = nil
+        guard !progress.challengeDoneToday else { return }
+        showDailyChallenge = true
     }
 
     // MARK: Header
