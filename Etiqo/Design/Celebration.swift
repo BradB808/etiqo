@@ -186,7 +186,7 @@ struct CelebrationLayer: View {
 
 // MARK: - Count-up number
 
-/// Animates an integer upward — used for XP totals and scores.
+/// Animates an integer upward, used for XP totals and scores.
 struct CountingNumber: View, Animatable {
     var value: Double
     var font: Font = .cuStat(28)

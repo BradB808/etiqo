@@ -70,7 +70,7 @@ struct DailyChallengeView: View {
     @Environment(ProgressStore.self) private var progress
     @Environment(\.dismiss) private var dismiss
 
-    /// Three from the review queue (what's actually fading), two fresh — so decay is
+    /// Three from the review queue (what's actually fading), two fresh, so decay is
     /// something you act on rather than something that just nags at you.
     private var items: [QuizItem] {
         var out: [QuizItem] = []
@@ -84,7 +84,7 @@ struct DailyChallengeView: View {
         }
 
         // Fill the rest from countries the user has touched first, then widen to featured
-        // destinations and finally the whole library — a user one country in still gets five.
+        // destinations and finally the whole library. A user one destination in still gets five.
         let studied = progress.startedCountryIds.compactMap { content.country($0) }
         var pool = studied.shuffled()
         pool += content.featured.shuffled().filter { c in !pool.contains(where: { $0.id == c.id }) }
@@ -262,7 +262,7 @@ struct QuizRunner: View {
                 }
                 Spacer(minLength: 0)
 
-                // The combo chip simply fades when broken — nothing shatters, nothing turns red.
+                // The combo chip simply fades when broken. Nothing shatters, nothing turns red.
                 if combo >= 3 {
                     Chip(text: "×\(String(format: "%.2g", Miles.comboMultiplier(combo)))", symbol: "flame.fill",
                          tint: .white, background: .white.opacity(0.22))

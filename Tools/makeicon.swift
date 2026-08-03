@@ -1,4 +1,4 @@
-// makeicon.swift — draws the Etiqo app icon with Core Graphics and writes a 1024pt PNG.
+// makeicon.swift draws the Etiqo app icon with Core Graphics and writes a 1024pt PNG.
 // Usage: swift Tools/makeicon.swift <out.png>
 import AppKit
 import CoreGraphics

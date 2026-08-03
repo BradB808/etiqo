@@ -148,7 +148,7 @@ struct SettingsView: View {
                 settingLabel("wifi.slash", "Works offline",
                              "All \(content.countries.count) destinations are bundled inside the app. Nothing is fetched, so it works on the plane and in the queue at passport control.")
                 settingLabel("person.2.fill", "About the content",
-                             "Cultural norms vary within every country, by region, generation, city and family. Etiqo describes common expectations to help you arrive respectful and prepared. It never describes what any individual will do, and it is not legal or safety advice.")
+                             "Cultural norms vary within every destination, by region, generation, city and family. Etiqo describes common expectations to help you arrive respectful and prepared. It never describes what any individual will do, and it is not legal or safety advice.")
             } header: {
                 Text("Privacy")
             } footer: {
@@ -187,7 +187,7 @@ struct SettingsView: View {
                     confirmReset = true
                 } label: {
                     settingLabel("trash.fill", "Delete all my data",
-                                 "Removes your miles, level, streak, stamps, badges, saved phrases, language courses and country choices from this iPhone.")
+                                 "Removes your miles, level, streak, stamps, badges, saved phrases, language courses and destination choices from this iPhone.")
                     .foregroundStyle(CU.C.danger)
                 }
             } header: {
@@ -220,7 +220,7 @@ struct SettingsView: View {
             }
             Button("Keep my data", role: .cancel) {}
         } message: {
-            Text("Your miles, level, streak, stamps, badges, saved phrases, language courses and country choices will be erased from this iPhone. This can't be undone.")
+            Text("Your miles, level, streak, stamps, badges, saved phrases, language courses and destination choices will be erased from this iPhone. This can't be undone.")
         }
         .confirmationDialog("Start \(resetting?.name ?? "this course") over?",
                             isPresented: Binding(get: { resetting != nil },

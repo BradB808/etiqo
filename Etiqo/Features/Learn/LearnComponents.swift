@@ -239,7 +239,7 @@ struct CourseFlagChip: View {
 /// The full-width band that opens a leg. Reads like a station board.
 struct LegStationHeader: View {
     let leg: Leg
-    let palette: CountryPalette
+    let ink: LegInk
     let tier: ExerciseTier?
     let strength: Double?
     let doneCount: Int
@@ -249,27 +249,27 @@ struct LegStationHeader: View {
             HStack(spacing: CU.S.xs) {
                 Image(systemName: leg.symbol)
                     .font(.system(size: 13, weight: .bold))
-                    .foregroundStyle(palette.onPrimary)
+                    .foregroundStyle(ink.bandInk)
                 Text(leg.title)
                     .font(.cuHeading)
-                    .foregroundStyle(palette.onPrimary)
+                    .foregroundStyle(ink.bandInk)
                     .lineLimit(2)
                     .minimumScaleFactor(0.7)
                 Spacer(minLength: CU.S.xs)
                 if !leg.isPrologue {
-                    TierPips(tier: tier, accent: palette.onPrimary)
+                    TierPips(tier: tier, accent: ink.bandInk)
                 }
             }
             HStack(spacing: CU.S.xs) {
                 Text(leg.subtitle)
                     .font(.cuCaption)
-                    .foregroundStyle(palette.onPrimary.opacity(0.85))
+                    .foregroundStyle(ink.bandInk.opacity(0.85))
                     .lineLimit(2)
                     .fixedSize(horizontal: false, vertical: true)
                 Spacer(minLength: CU.S.xs)
-                // Counters and readouts sit on their own surface. They land at the far end of
-                // `heroRich`, which is the flag's `secondary` and can be a pale yellow, and
-                // `onPrimary` is white in most of the 200 palettes.
+                // Counters and readouts sit on their own surface rather than on the band. They
+                // land at the far end of the gradient, and the band's ink is chosen against its
+                // near end.
                 readout("\(doneCount)/\(leg.stops.count)", symbol: "mappin.and.ellipse")
                 // Word for word, because an unlabelled bar under a stop counter reads as the same
                 // measure: an untouched leg whose words were refreshed in a warm-up showed 0/7
@@ -284,7 +284,13 @@ struct LegStationHeader: View {
         .frame(maxWidth: .infinity, alignment: .leading)
         .background(
             RoundedRectangle(cornerRadius: CU.R.md, style: .continuous)
-                .fill(palette.heroRich)
+                .fill(ink.gradient)
+        )
+        // A pale flag colour keeps its paleness, so a band can land close to the light canvas.
+        // The hairline is what stops it dissolving into the page.
+        .overlay(
+            RoundedRectangle(cornerRadius: CU.R.md, style: .continuous)
+                .strokeBorder(CU.C.hairline, lineWidth: 1)
         )
         .accessibilityElement(children: .combine)
         .accessibilityLabel("\(leg.title). \(doneCount) of \(leg.stops.count) stops done"
@@ -313,7 +319,7 @@ struct StopNode: View {
     let isDone: Bool
     let isCursor: Bool
     let isFaded: Bool
-    let palette: CountryPalette
+    let ink: LegInk
     let action: () -> Void
 
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
@@ -321,15 +327,15 @@ struct StopNode: View {
     private var side: CGFloat { isCursor ? 72 : 56 }
 
     private var fill: some ShapeStyle {
-        if isDone { return AnyShapeStyle(palette.hero) }
+        if isDone { return AnyShapeStyle(ink.gradient) }
         if !isUnlocked { return AnyShapeStyle(CU.C.surface3) }
         return AnyShapeStyle(CU.C.surface1)
     }
 
     private var symbolTint: Color {
-        if isDone { return palette.onPrimary }
+        if isDone { return ink.bandInk }
         if !isUnlocked { return CU.C.textFaint.opacity(0.7) }
-        return palette.primary
+        return ink.line
     }
 
     var body: some View {
@@ -344,20 +350,20 @@ struct StopNode: View {
                     .frame(width: side, height: side)
                     .overlay {
                         Circle().strokeBorder(
-                            isDone ? .clear : (isUnlocked ? palette.primary.opacity(0.55) : CU.C.hairlineStrong),
-                            lineWidth: isUnlocked && !isDone ? 2 : 1
+                            isDone ? .clear : (isUnlocked ? ink.line.opacity(0.8) : CU.C.hairlineStrong),
+                            lineWidth: isUnlocked && !isDone ? 2.5 : 1
                         )
                     }
                     // Gates carry a second ring, so a checkpoint reads as heavier than a stop.
                     .overlay {
                         if stop.kind.isGate {
                             Circle()
-                                .strokeBorder(isDone ? palette.onPrimary.opacity(0.55) : palette.primary.opacity(0.35),
+                                .strokeBorder(isDone ? ink.bandInk.opacity(0.55) : ink.line.opacity(0.4),
                                               style: StrokeStyle(lineWidth: 1.5, dash: [4, 3]))
                                 .padding(5)
                         }
                     }
-                    .shadow(color: isCursor ? palette.primary.opacity(0.45) : .clear, radius: 14, y: 6)
+                    .shadow(color: isCursor ? ink.line.opacity(0.45) : .clear, radius: 14, y: 6)
 
                 Image(systemName: stop.kind.symbol)
                     .font(.system(size: side * 0.34, weight: .bold))
@@ -365,7 +371,7 @@ struct StopNode: View {
 
                 if isCursor {
                     Circle()
-                        .strokeBorder(palette.primary, lineWidth: 3)
+                        .strokeBorder(ink.line, lineWidth: 3)
                         .frame(width: side + 10, height: side + 10)
                 }
             }
@@ -416,25 +422,59 @@ private struct NodeButtonStyle: ButtonStyle {
 
 /// The route line behind one row. Drawn per row rather than as one long Path so the path scroll
 /// can stay lazy: a fifty node course is exactly the case a single giant shape would choke on.
+///
+/// Split into halves because the two halves belong to different stops: the piece above a node is
+/// travelled once the stop before it is done, the piece below once the stop itself is. Drawn as
+/// one shape, a whole row of trail flipped state a stop too early.
 struct RouteSegment: Shape {
-    let previousOffset: CGFloat?
+    enum Half { case inbound, outbound }
+
+    let half: Half
+    /// Where the trail enters from above, and where it leaves to below.
+    let neighbourOffset: CGFloat
     let offset: CGFloat
-    let nextOffset: CGFloat?
 
     func path(in rect: CGRect) -> Path {
         var p = Path()
         let mid = CGPoint(x: rect.midX + offset, y: rect.midY)
-        if let previousOffset {
-            let start = CGPoint(x: rect.midX + previousOffset, y: rect.minY)
-            p.move(to: start)
+        switch half {
+        case .inbound:
+            p.move(to: CGPoint(x: rect.midX + neighbourOffset, y: rect.minY))
             p.addQuadCurve(to: mid, control: CGPoint(x: rect.midX + offset, y: rect.minY + rect.height * 0.28))
-        }
-        if let nextOffset {
-            let end = CGPoint(x: rect.midX + nextOffset, y: rect.maxY)
+        case .outbound:
             p.move(to: mid)
-            p.addQuadCurve(to: end, control: CGPoint(x: rect.midX + offset, y: rect.maxY - rect.height * 0.28))
+            p.addQuadCurve(to: CGPoint(x: rect.midX + neighbourOffset, y: rect.maxY),
+                           control: CGPoint(x: rect.midX + offset, y: rect.maxY - rect.height * 0.28))
         }
         return p
+    }
+}
+
+/// One half of one row's trail. A route on a map is drawn twice, a wide pale bed under a narrow
+/// dark line, and that is the whole difference between an inked route and a wire. Travelled is
+/// solid and heavy, ahead is a dotted plan at the same width as the bed.
+struct TrailStroke: View {
+    let shape: RouteSegment
+    let ink: LegInk
+    let travelled: Bool
+    let drawn: CGFloat
+
+    private var reveal: CGFloat { max(0.0001, drawn) }
+
+    var body: some View {
+        ZStack {
+            shape
+                .trim(from: 0, to: reveal)
+                .stroke(travelled ? ink.haze : CU.C.surface2,
+                        style: StrokeStyle(lineWidth: 13, lineCap: .round))
+            shape
+                .trim(from: 0, to: reveal)
+                .stroke(travelled ? ink.line : ink.ahead,
+                        style: StrokeStyle(lineWidth: travelled ? 6 : 4,
+                                           lineCap: .round,
+                                           dash: travelled ? [] : [0.5, 9]))
+        }
+        .accessibilityHidden(true)
     }
 }
 
@@ -442,5 +482,168 @@ struct RouteSegment: Shape {
 enum RoutePath {
     static func offset(for index: Int) -> CGFloat {
         CGFloat(sin(Double(index) * .pi * 2 / 5)) * 28
+    }
+}
+
+// MARK: - The beat at the end of a leg
+
+/// Node, node, node with nothing between them is a list with curves. A leg ends in a stamp, in the
+/// passport's own vocabulary and in the leg's own flag colour, so finishing one is an event and
+/// the next one starts against a different colour.
+struct LegMilestone: View {
+    let leg: Leg
+    let ink: LegInk
+    let isEarned: Bool
+    let tier: ExerciseTier?
+    let date: Date?
+    /// Where the trail comes down from, so the stamp is on the route rather than beside it.
+    let entryOffset: CGFloat
+    let drawn: CGFloat
+
+    @ScaledMetric(relativeTo: .caption2) private var typeScale: CGFloat = 1
+
+    /// Capped for the same reason `NativeText` caps: the stamp is a disc, and text that grows
+    /// without the disc growing with it simply leaves the disc.
+    private var side: CGFloat { 104 * min(typeScale, 1.3) }
+
+    /// Deterministic per leg. `String.hashValue` is seeded per process, so hashing here would
+    /// re-tilt every stamp on each launch and the same route would look different every time.
+    private var tilt: Double {
+        let h = leg.id.unicodeScalars.reduce(0) { ($0 &* 31 &+ Int($1.value)) % 997 }
+        return Double(h % 11) - 5
+    }
+
+    private var dateText: String {
+        guard let date else { return "" }
+        return date.formatted(.dateTime.day(.twoDigits).month(.abbreviated).year(.twoDigits)).uppercased()
+    }
+
+    var body: some View {
+        VStack(spacing: 0) {
+            TrailStroke(shape: RouteSegment(half: .inbound, neighbourOffset: entryOffset, offset: 0),
+                        ink: ink,
+                        travelled: isEarned,
+                        drawn: drawn)
+                .frame(height: 34)
+            stamp
+        }
+        .frame(maxWidth: .infinity)
+        .padding(.bottom, CU.S.sm)
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(label)
+    }
+
+    private var stamp: some View {
+        ZStack {
+            if isEarned {
+                Circle().fill(CU.C.surface1)
+            }
+            Circle()
+                .strokeBorder(isEarned ? ink.line.opacity(0.7) : CU.C.hairlineStrong,
+                              style: StrokeStyle(lineWidth: 2.4, dash: [5, 4]))
+            Circle()
+                .strokeBorder(isEarned ? ink.line.opacity(0.32) : CU.C.hairline, lineWidth: 1)
+                .padding(6)
+
+            if isEarned {
+                earnedFace
+            } else {
+                Image(systemName: leg.symbol)
+                    .font(.system(size: side * 0.22, weight: .bold))
+                    .foregroundStyle(CU.C.textFaint.opacity(0.45))
+            }
+        }
+        .frame(width: side, height: side)
+        .rotationEffect(.degrees(tilt))
+        // Ink soaks unevenly into paper. A perfectly opaque stamp looks printed, not stamped.
+        .opacity(isEarned ? 0.95 : 1)
+    }
+
+    private var earnedFace: some View {
+        VStack(spacing: 2) {
+            Text(leg.title.uppercased())
+                .font(.system(size: side * 0.082, weight: .black, design: .rounded))
+                .tracking(0.4)
+                .foregroundStyle(ink.line)
+                .lineLimit(2)
+                .multilineTextAlignment(.center)
+                .minimumScaleFactor(0.5)
+                .padding(.horizontal, side * 0.16)
+
+            if ink.countryId.isEmpty {
+                Image(systemName: leg.symbol)
+                    .font(.system(size: side * 0.2, weight: .bold))
+                    .foregroundStyle(ink.line.opacity(0.8))
+            } else {
+                FlagView(id: ink.countryId, width: side * 0.28, corner: 3)
+                    .opacity(0.92)
+            }
+
+            Text(dateText)
+                .font(.system(size: side * 0.065, weight: .bold, design: .monospaced))
+                .foregroundStyle(ink.line.opacity(0.75))
+                .lineLimit(1)
+
+            Text((tier?.title ?? "Cleared").uppercased())
+                .font(.system(size: side * 0.062, weight: .black, design: .rounded))
+                .tracking(1.0)
+                .foregroundStyle(ink.line.opacity(0.7))
+                .lineLimit(1)
+        }
+    }
+
+    private var label: String {
+        guard isEarned else { return "\(leg.title), leg stamp not earned yet" }
+        var parts = ["\(leg.title), leg cleared"]
+        if let tier { parts.append(tier.title) }
+        if !dateText.isEmpty { parts.append("stamped \(dateText)") }
+        return parts.joined(separator: ", ")
+    }
+}
+
+// MARK: - The column the path does not use
+
+/// Quiet, not blank. One mark every few stops in the free column: a contour, the flag the leg is
+/// inked from, a stamp impression, or a glyph of the script being learned. No mascot, on purpose.
+struct RouteMargin: View {
+    let mark: RouteMark
+    let ink: LegInk
+    let glyph: String?
+    let symbol: String
+    let seed: Int
+
+    private var side: CGFloat { 68 }
+
+    var body: some View {
+        content
+            .frame(width: side, height: side)
+            .rotationEffect(.degrees(Double(seed % 7) - 3))
+            .accessibilityHidden(true)
+    }
+
+    @ViewBuilder
+    private var content: some View {
+        switch mark {
+        case .contour:
+            ContourLines(seed: seed)
+                .stroke(ink.line.opacity(0.22), lineWidth: 1.2)
+        case .flag:
+            FlagView(id: ink.countryId, width: side * 0.72, corner: 4, showsEdge: false)
+                .opacity(0.3)
+        case .stamp:
+            ZStack {
+                Circle().strokeBorder(ink.line.opacity(0.26), style: StrokeStyle(lineWidth: 1.6, dash: [4, 4]))
+                Image(systemName: symbol)
+                    .font(.system(size: side * 0.26, weight: .bold))
+                    .foregroundStyle(ink.line.opacity(0.22))
+            }
+            .padding(6)
+        case .glyph:
+            Text(glyph ?? "")
+                .font(.nativeText(side * 0.62, .semibold))
+                .foregroundStyle(ink.line.opacity(0.2))
+                .lineLimit(1)
+                .minimumScaleFactor(0.4)
+        }
     }
 }

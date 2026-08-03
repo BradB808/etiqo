@@ -3,7 +3,7 @@ import SwiftUI
 // MARK: - Profile
 //
 // The identity page. Pushed from Today's nav bar, so it is a normal stack screen.
-// Everything here is derived from what the stores already know — nothing is stored twice.
+// Everything here is derived from what the stores already know, nothing is stored twice.
 
 struct ProfileView: View {
     @Environment(ContentStore.self) private var content
@@ -44,7 +44,7 @@ struct ProfileView: View {
         }
         .sheet(isPresented: $showFocusPicker) {
             ProfileCountryChoiceSheet(
-                title: "Focus country",
+                title: "Focus destination",
                 hint: "The destination Today keeps front and centre. Change it whenever your plans do.",
                 selection: $focusDraft
             ) {
@@ -169,7 +169,7 @@ struct ProfileView: View {
         var parts: [String] = []
         if stampsToGo > 0 { parts.append("\(stampsToGo) more stamp\(stampsToGo == 1 ? "" : "s")") }
         if regionsToGo > 0 { parts.append("\(regionsToGo) more continent\(regionsToGo == 1 ? "" : "s")") }
-        guard !parts.isEmpty else { return "\(next.title) is within reach, finish a country to claim it." }
+        guard !parts.isEmpty else { return "\(next.title) is within reach, finish a destination to claim it." }
         return "\(parts.joined(separator: " and ")) to reach \(next.title)."
     }
 
@@ -201,7 +201,7 @@ struct ProfileView: View {
                          hint: "Share of quiz questions you got right.")
                 StatTile(value: rulesReadCount.formatted(), label: "Rules read",
                          symbol: "text.book.closed.fill", tint: CU.C.brand,
-                         hint: "Customs you've worked through, across all countries.")
+                         hint: "Customs you've worked through, across all destinations.")
                 StatTile(value: phrasesLearnedCount.formatted(), label: "Phrases saved",
                          symbol: "text.bubble.fill", tint: CU.C.brand,
                          hint: "Phrases you've marked as learned in a Brief.")
@@ -375,7 +375,7 @@ struct ProfileView: View {
                 rowDivider
 
                 countryRow(
-                    title: "Focus country",
+                    title: "Focus destination",
                     subtitle: focusCountry?.name ?? "Not set",
                     symbol: "airplane.departure",
                     country: focusCountry
@@ -435,7 +435,7 @@ struct ProfileView: View {
         .cuPressable()
         .accessibilityElement(children: .ignore)
         .accessibilityLabel("\(title): \(subtitle)")
-        .accessibilityHint("Opens the country picker")
+        .accessibilityHint("Opens the \(title.lowercased()) picker")
         .accessibilityAddTraits(.isButton)
     }
 

@@ -17,7 +17,7 @@ struct ModuleMemory: Codable, Hashable {
         return min(1, exp(-days / max(1, strength)))
     }
 
-    /// A pass climbs one rung, a miss drops exactly one rung — never to zero.
+    /// A pass climbs one rung, a miss drops exactly one rung, never to zero.
     mutating func review(passed: Bool, at now: Date = Date()) {
         let i = Self.ladder.firstIndex { $0 >= strength } ?? 0
         strength = passed ? Self.ladder[min(i + 1, Self.ladder.count - 1)] : Self.ladder[max(i - 1, 0)]
@@ -115,7 +115,7 @@ struct CountryProgress: Codable, Hashable {
     var allModulesCompleted: Bool { memory.count >= ModuleCategory.allCases.count }
     var allModulesOpened: Bool { modulesOpened.count >= ModuleCategory.allCases.count }
 
-    /// A stamp, once earned, is permanent — it records "I learned this", not "I'd pass right now".
+    /// A stamp, once earned, is permanent: it records "I learned this", not "I'd pass right now".
     func state(at now: Date = Date()) -> CountryState {
         if sealedAt != nil { return .sealed }
         if stampedAt != nil { return .stamped }
@@ -143,7 +143,7 @@ struct UserProgress: Codable {
     var badges: [String: Date] = [:]
     var reviewQueue: [ReviewCard] = []
 
-    // Streak — kept, but deliberately de-fanged.
+    // Streak, kept but deliberately de-fanged.
     var currentStreak: Int = 0
     var longestStreak: Int = 0
     var lastActiveDay: Int? = nil
@@ -367,7 +367,7 @@ final class ProgressStore {
     var todayMiles: Int { data.history.first { $0.day == DayIndex.today() }?.miles ?? 0 }
     var challengeDoneToday: Bool { data.lastChallengeDay == DayIndex.today() }
 
-    /// Active days in the current 7-day window — the weekly ring.
+    /// Active days in the current 7-day window, the weekly ring.
     var activeDaysThisWeek: Int {
         let today = DayIndex.today()
         return data.history.filter { $0.day > today - 7 && $0.day <= today && $0.miles > 0 }.count
@@ -408,7 +408,7 @@ final class ProgressStore {
         if after > before { pendingCelebrations.append(.init(kind: .levelUp(after))) }
     }
 
-    /// Content already mastered pays nothing — the grind exploit is removed rather than policed.
+    /// Content already mastered pays nothing, the grind exploit is removed rather than policed.
     private func milesAreFree(country: Country, category: ModuleCategory) -> Bool {
         progress(for: country.id).moduleMastery(category) >= 0.8
     }

@@ -5,7 +5,7 @@ import SwiftUI
 
 // MARK: - Glass
 
-/// Floating controls above content — the only place Liquid Glass belongs.
+/// Floating controls above content, the only place Liquid Glass belongs.
 /// Degrades to a material with a specular stroke on older systems.
 struct GlassSurface: ViewModifier {
     var cornerRadius: CGFloat = CU.R.pill
@@ -88,7 +88,7 @@ private struct MotionAwareAnimation<V: Equatable>: ViewModifier {
 
 // MARK: - Scroll-driven card entrance
 
-/// Cards ease in as they scroll into view. Subtle by design — this should be felt, not noticed.
+/// Cards ease in as they scroll into view. Subtle by design: this should be felt, not noticed.
 struct ScrollRevealModifier: ViewModifier {
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 

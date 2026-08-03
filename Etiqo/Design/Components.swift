@@ -3,7 +3,7 @@ import SwiftUI
 // MARK: - Flags
 
 /// A bundled vector flag. The asset is a PDF with vector data preserved, so it stays
-/// crisp at any size — from a 22pt list glyph to a full-bleed header.
+/// crisp at any size, from a 22pt list glyph to a full-bleed header.
 struct FlagView: View {
     let id: String
     var width: CGFloat = 44
@@ -139,7 +139,7 @@ struct Chip: View {
 struct SeverityChip: View {
     let severity: Severity
     var body: some View {
-        // Always icon + word + colour — never colour alone.
+        // Always icon + word + colour, never colour alone.
         Chip(text: severity.label.uppercased(), symbol: severity.displaySymbol,
              tint: CU.C.severity(severity), background: CU.C.severityTint(severity))
     }
@@ -163,7 +163,7 @@ struct StateChip: View {
     }
 }
 
-/// Eight arcs, one per module — the country's memory at a glance.
+/// Eight arcs, one per module: the destination's memory at a glance.
 struct MasteryRing: View {
     /// 0…1 per module, in ModuleCategory.allCases order.
     let segments: [Double]
@@ -250,7 +250,7 @@ struct EmptyStampSlot: View {
     }
 }
 
-/// The weekly ring — 7 segments, one per day. Coral is reserved for exactly this.
+/// The weekly ring: 7 segments, one per day. Coral is reserved for exactly this.
 struct WeeklyRing: View {
     let activeDays: Int
     let target: Int

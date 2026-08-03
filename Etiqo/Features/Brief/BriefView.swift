@@ -471,7 +471,7 @@ struct BriefView: View {
     // MARK: Gestures
 
     private func gesturesSection(_ country: Country) -> some View {
-        // Warnings first — if you only read one line, read the one that gets you in trouble.
+        // Warnings first: if you only read one line, read the one that gets you in trouble.
         let items = country.gestures.sorted { a, b in
             a.warning == b.warning ? a.gesture < b.gesture : a.warning && !b.warning
         }

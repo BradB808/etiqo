@@ -41,7 +41,7 @@ struct StampsGridView: View {
                         title: scope == .sealed ? "No seals yet" : "Your passport is blank",
                         message: scope == .sealed
                             ? "Seals come two weeks after a stamp, when you prove it stuck. Worth the wait."
-                            : "Read all 8 modules for a country and score 70% on its quiz to earn your first stamp."
+                            : "Read all 8 modules for a destination and score 70% on its quiz to earn your first stamp."
                     )
                     .cuGutter()
                 } else {

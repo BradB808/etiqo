@@ -16,7 +16,7 @@ struct LanguageVisaCard: View {
 
     private var reach: String {
         let n = course.countryIds.count
-        return n == 1 ? "Good in one country" : "Good in \(n) countries"
+        return n == 1 ? "Good in one destination" : "Good in \(n) destinations"
     }
 
     var body: some View {

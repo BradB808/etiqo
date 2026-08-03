@@ -330,7 +330,7 @@ private struct PassportCoverLeaf: View {
                     .font(.system(size: 12, weight: .bold, design: .rounded))
                     .tracking(2.4)
                     .foregroundStyle(PassportInk.coverText.opacity(0.82))
-                Text(stamps == 0 ? "No entries yet" : "\(stamps) of \(total) countries")
+                Text(stamps == 0 ? "No entries yet" : "\(stamps) of \(total) destinations")
                     .font(.system(size: 11, weight: .medium, design: .rounded))
                     .foregroundStyle(PassportInk.coverText.opacity(0.42))
             }
@@ -365,7 +365,7 @@ private struct PassportCoverLeaf: View {
         )
         .shadow(color: .black.opacity(0.42), radius: 22, x: 4, y: 14)
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel("Passport cover. Class \(rank.title). \(stamps) of \(total) countries stamped. Swipe left to open.")
+        .accessibilityLabel("Passport cover. Class \(rank.title). \(stamps) of \(total) destinations stamped. Swipe left to open.")
     }
 
     private var crest: some View {
@@ -626,8 +626,8 @@ private struct EndorsementLeaf: View {
         case (0, 0):  return "Everything is in place. \(next.title) lands with your next stamp."
         case (let s, 0): return "\(s) more \(word) and the \(next.title) insignia is yours."
         case (0, let r): return r == 1
-            ? "Stamp a country on one new continent and you are a \(next.title)."
-            : "Stamp countries on \(r) more continents and you are a \(next.title)."
+            ? "Stamp a destination on one new continent and you are a \(next.title)."
+            : "Stamp destinations on \(r) more continents and you are a \(next.title)."
         default: return regionsShort == 1
             ? "\(stampsShort) more \(word), one on a new continent, and you are a \(next.title)."
             : "\(stampsShort) more \(word) across \(regionsShort) new continents, and you are a \(next.title)."
@@ -952,7 +952,7 @@ private struct UnstampedLeaf: View {
                 }
                 .padding(.top, 4)
 
-                Text("Work through a country's eight modules, then score 70% or better on its quiz. That is a stamp, and once it is in the book it stays.")
+                Text("Work through a destination's eight modules, then score 70% or better on its quiz. That is a stamp, and once it is in the book it stays.")
                     .font(.system(size: 12.5, weight: .medium, design: .rounded))
                     .foregroundStyle(PassportInk.inkSoft)
                     .fixedSize(horizontal: false, vertical: true)

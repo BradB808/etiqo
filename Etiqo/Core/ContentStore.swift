@@ -161,7 +161,7 @@ final class ContentStore {
 
     var featured: [Country] { countries.filter(\.isDeep) }
 
-    /// Deterministic "destination of the day" — same for the whole day, different each day.
+    /// Deterministic "destination of the day": same for the whole day, different each day.
     func countryOfTheDay(for day: Int) -> Country? {
         guard !countries.isEmpty else { return nil }
         let pool = featured.isEmpty ? countries : featured
@@ -201,7 +201,7 @@ final class ContentStore {
         return out
     }
 
-    /// Countries whose culture profile is most different from the given one —
+    /// Countries whose culture profile is most different from the given one,
     /// used for the "biggest adjustment" suggestions.
     func mostContrasting(to country: Country, limit: Int = 6) -> [Country] {
         let a = country.cultureProfile

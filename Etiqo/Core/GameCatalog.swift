@@ -19,9 +19,9 @@ struct CourseSummary: Identifiable, Hashable {
     var countryCount: Int { countryIds.count }
     var usesLatin: Bool { scriptIds.isEmpty }
 
-    /// "opens 61 countries". The strongest honest reason to choose a course that we can give.
+    /// "opens 61 destinations". The strongest honest reason to choose a course that we can give.
     var reachLine: String {
-        countryCount == 1 ? "1 country" : "opens \(countryCount) countries"
+        countryCount == 1 ? "1 destination" : "opens \(countryCount) destinations"
     }
 
     /// ARABIC SCRIPT, NEW ALPHABET, LATIN. Short enough for a `Chip`.

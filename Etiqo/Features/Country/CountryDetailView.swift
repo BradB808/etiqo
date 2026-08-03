@@ -15,7 +15,7 @@ struct CountryDetailView: View {
         ModuleCategory.allCases.map { cp.moduleMastery($0) }
     }
 
-    /// The next module worth opening — first one not yet finished, else the weakest.
+    /// The next module worth opening: first one not yet finished, else the weakest.
     private var nextModule: Module? {
         country.modules.first { cp.memory[$0.category.rawValue] == nil }
             ?? country.modules.min { cp.moduleMastery($0.category) < cp.moduleMastery($1.category) }
@@ -54,7 +54,7 @@ struct CountryDetailView: View {
                     Image(systemName: progress.isFavourite(country.id) ? "heart.fill" : "heart")
                         .foregroundStyle(progress.isFavourite(country.id) ? CU.C.coral : CU.C.text)
                 }
-                .accessibilityLabel(progress.isFavourite(country.id) ? "Remove from saved" : "Save country")
+                .accessibilityLabel(progress.isFavourite(country.id) ? "Remove from saved" : "Save destination")
             }
         }
         .fullScreenCover(isPresented: $showQuiz) {
@@ -310,7 +310,7 @@ struct CountryDetailView: View {
             .padding(CU.S.md)
             .cuCard()
 
-            Text("These are broad tendencies, not rules about individuals. Every country contains every kind of person.")
+            Text("These are broad tendencies, not rules about individuals. Every destination contains every kind of person.")
                 .font(.cuCaption).foregroundStyle(CU.C.textFaint)
                 .fixedSize(horizontal: false, vertical: true)
         }

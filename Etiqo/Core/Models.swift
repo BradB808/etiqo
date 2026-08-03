@@ -78,7 +78,7 @@ enum Severity: String, Codable, Hashable {
         }
     }
 
-    /// Sorting weight — essentials surface first.
+    /// Sorting weight, essentials surface first.
     var rank: Int {
         switch self {
         case .essential:  return 0

@@ -1,4 +1,4 @@
-// svg2pdf.swift — renders flag SVGs to vector PDFs and extracts each flag's real color palette.
+// svg2pdf.swift renders flag SVGs to vector PDFs and extracts each flag's real color palette.
 // Usage: swift Tools/svg2pdf.swift <svgDir> <pdfOutDir> <paletteOutJSON> <id1,id2,...>
 import AppKit
 import WebKit

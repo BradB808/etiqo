@@ -65,7 +65,7 @@ struct ExploreView: View {
 
     private var controls: some View {
         VStack(spacing: CU.S.xs) {
-            SearchField(text: $query, placeholder: "Search countries, capitals, languages")
+            SearchField(text: $query, placeholder: "Search destinations, capitals, languages")
                 .cuGutter()
             filterRail
         }
@@ -128,7 +128,7 @@ struct ExploreView: View {
                 .font(.system(size: 17, weight: .semibold))
                 .foregroundStyle(CU.C.text)
         }
-        .accessibilityLabel("Sort countries. Currently \(sort.label)")
+        .accessibilityLabel("Sort destinations. Currently \(sort.label)")
     }
 
     // MARK: Content
@@ -144,7 +144,7 @@ struct ExploreView: View {
             ForEach(model.groups) { group in
                 VStack(alignment: .leading, spacing: CU.S.sm) {
                     SectionHeader(title: group.id,
-                                  subtitle: "\(group.items.count) \(group.items.count == 1 ? "country" : "countries")")
+                                  subtitle: "\(group.items.count) \(group.items.count == 1 ? "destination" : "destinations")")
                         .cuGutter()
                     grid(group.items).cuGutter()
                 }
@@ -167,7 +167,7 @@ struct ExploreView: View {
             bits.append("for “\(trimmedQuery)”")
             if filter != .all { bits.append("in \(filter.title.lowercased())") }
         } else {
-            bits.append(count == 1 ? "1 country" : "\(count) countries")
+            bits.append(count == 1 ? "1 destination" : "\(count) destinations")
         }
         bits.append(sort.caption)
 
@@ -182,7 +182,7 @@ struct ExploreView: View {
         }
     }
 
-    /// The heart lives as a sibling above the link rather than inside it — nesting a button
+    /// The heart lives as a sibling above the link rather than inside it. Nesting a button
     /// inside a NavigationLink label swallows one of the two taps.
     private func cell(_ item: ExploreCountryItem) -> some View {
         ZStack(alignment: .topTrailing) {
@@ -264,7 +264,7 @@ struct ExploreView: View {
             EmptyStateView(
                 symbol: "magnifyingglass",
                 title: "Nothing matches “\(trimmedQuery)”",
-                message: "Try a country, a capital, a language or a region, “Japan”, “Lisbon”, “Swahili”, “Caribbean”.",
+                message: "Try a destination, a capital, a language or a region, “Japan”, “Lisbon”, “Swahili”, “Caribbean”.",
                 actionTitle: "Clear search",
                 action: {
                     Haptics.tap()
@@ -276,17 +276,17 @@ struct ExploreView: View {
             case .saved:
                 EmptyStateView(
                     symbol: "heart",
-                    title: "No saved countries yet",
-                    message: "Tap the heart on any country and it lands here. Handy for the shortlist of places you're actually going.",
-                    actionTitle: "Browse all countries",
+                    title: "No saved destinations yet",
+                    message: "Tap the heart on any destination and it lands here. Handy for the shortlist of places you're actually going.",
+                    actionTitle: "Browse all destinations",
                     action: { withAnimation(CU.A.quick) { filter = .all } }
                 )
             case .inProgress:
                 EmptyStateView(
                     symbol: "book.pages",
                     title: "Nothing on the go",
-                    message: "Open any country and the first module takes about two minutes. Start wherever you're curious.",
-                    actionTitle: "Browse all countries",
+                    message: "Open any destination and the first module takes about two minutes. Start wherever you're curious.",
+                    actionTitle: "Browse all destinations",
                     action: { withAnimation(CU.A.quick) { filter = .all } }
                 )
             case .continent(let region):
@@ -294,13 +294,13 @@ struct ExploreView: View {
                     symbol: "map",
                     title: "Nothing in \(region) yet",
                     message: "This continent hasn't been packed into the library. The rest of the world is waiting.",
-                    actionTitle: "Browse all countries",
+                    actionTitle: "Browse all destinations",
                     action: { withAnimation(CU.A.quick) { filter = .all } }
                 )
             case .all:
                 EmptyStateView(
                     symbol: "globe.badge.chevron.backward",
-                    title: "No countries to show",
+                    title: "No destinations to show",
                     message: "The library came up empty. Reopening Etiqo usually sorts it out."
                 )
             }
@@ -316,10 +316,10 @@ private enum ExploreFilter: Hashable {
     case inProgress
     case saved
 
-    /// Used in the results header — reads as a heading.
+    /// Used in the results header, so it reads as a heading.
     var title: String {
         switch self {
-        case .all:              return "All countries"
+        case .all:              return "All destinations"
         case .continent(let r): return r
         case .inProgress:       return "In progress"
         case .saved:            return "Saved"
@@ -434,7 +434,7 @@ private struct ExploreModel {
         isBrowsing = !isSearching && filter == .all
 
         // content.search already ranks name-prefix > name-contains > metadata, and sorts
-        // alphabetically inside each tier — so "A–Z" needs no extra pass in either mode.
+        // alphabetically inside each tier, so "A–Z" needs no extra pass in either mode.
         let base = isSearching ? content.search(query) : content.countries
 
         var out: [ExploreCountryItem] = []

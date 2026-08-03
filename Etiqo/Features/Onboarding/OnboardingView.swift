@@ -211,7 +211,7 @@ struct OnboardingView: View {
                     symbol: "person.2.fill",
                     tint: CU.C.brand,
                     title: "These are patterns, not people",
-                    body: "Etiqo describes what is commonly expected in a country. Cultures vary by region, city, generation, family and faith, and they change over time. Nothing here tells you what any individual will do or believe."
+                    body: "Etiqo describes what is commonly expected in a destination. Cultures vary by region, city, generation, family and faith, and they change over time. Nothing here tells you what any individual will do or believe."
                 )
 
                 disclaimerCard(
@@ -265,7 +265,7 @@ struct CountryPickerList: View {
     var body: some View {
         VStack(spacing: CU.S.xs) {
             if showsSearch {
-                SearchField(text: $query, placeholder: "Search countries")
+                SearchField(text: $query, placeholder: "Search destinations")
                     .cuGutter()
             }
             ScrollView {

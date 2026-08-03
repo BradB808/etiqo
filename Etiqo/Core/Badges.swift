@@ -62,21 +62,21 @@ struct Badge: Identifiable, Equatable {
 
     static let all: [Badge] = [
 
-        // — Journey —
+        // Journey
         count("first-rule", "First Steps", "Read your first cultural rule.", "shoeprints.fill", .common, .journey, 1,
               { $0.data.countries.values.reduce(0) { $0 + $1.rulesRead.count } }),
         count("first-module", "Briefing Complete", "Finish your first module.", "checkmark.rectangle.stack.fill", .common, .journey, 1,
               { $0.data.countries.values.reduce(0) { $0 + $1.memory.count } }),
         count("first-quiz", "Pop Quiz", "Complete your first quiz.", "questionmark.circle.fill", .common, .journey, 1,
               { $0.data.countries.values.reduce(0) { $0 + $1.quizAttempts } }),
-        count("briefed-5", "Well Briefed", "Open every module in 5 countries.", "book.pages.fill", .rare, .journey, 5,
+        count("briefed-5", "Well Briefed", "Open every module in 5 destinations.", "book.pages.fill", .rare, .journey, 5,
               { $0.data.countries.values.filter(\.allModulesOpened).count }),
-        count("started-15", "Itchy Feet", "Start learning 15 countries.", "figure.walk.motion", .rare, .journey, 15,
+        count("started-15", "Itchy Feet", "Start learning 15 destinations.", "figure.walk.motion", .rare, .journey, 15,
               { $0.startedCountryIds.count }),
-        count("started-40", "Perpetual Departure", "Start learning 40 countries.", "airplane.departure", .epic, .journey, 40,
+        count("started-40", "Perpetual Departure", "Start learning 40 destinations.", "airplane.departure", .epic, .journey, 40,
               { $0.startedCountryIds.count }),
 
-        // — Collection —
+        // Collection
         count("stamp-1", "Stamped", "Earn your first passport stamp.", "checkmark.seal.fill", .common, .collection, 1, stamps),
         count("stamp-5", "Filling Up", "Earn 5 passport stamps.", "book.closed.fill", .rare, .collection, 5, stamps),
         count("stamp-20", "Seasoned", "Earn 20 passport stamps.", "books.vertical.fill", .epic, .collection, 20, stamps),
@@ -84,14 +84,14 @@ struct Badge: Identifiable, Equatable {
         count("stamp-100", "Century Club", "Earn 100 passport stamps.", "trophy.fill", .legendary, .collection, 100, stamps),
         count("stamp-200", "The Whole World", "Stamp every destination in Etiqo.", "globe", .legendary, .collection, 200, stamps),
 
-        count("region-2", "Crossing Over", "Stamp countries on 2 continents.", "arrow.left.arrow.right.circle.fill", .common, .collection, 2, regions),
-        count("region-3", "Three Continents", "Stamp countries on 3 continents.", "globe.americas.fill", .rare, .collection, 3, regions),
-        count("region-5", "Every Corner", "Stamp countries on all 5 continents.", "globe.central.south.asia.fill", .legendary, .collection, 5, regions),
+        count("region-2", "Crossing Over", "Stamp destinations on 2 continents.", "arrow.left.arrow.right.circle.fill", .common, .collection, 2, regions),
+        count("region-3", "Three Continents", "Stamp destinations on 3 continents.", "globe.americas.fill", .rare, .collection, 3, regions),
+        count("region-5", "Every Corner", "Stamp destinations on all 5 continents.", "globe.central.south.asia.fill", .legendary, .collection, 5, regions),
 
-        // — Mastery —
-        count("seal-1", "Sealed", "Seal your first country, proof it stuck two weeks later.", "seal.fill", .rare, .mastery, 1, seals),
-        count("seal-5", "It Stuck", "Seal 5 countries.", "rosette", .epic, .mastery, 5, seals),
-        count("seal-25", "Deep Knowledge", "Seal 25 countries.", "medal.fill", .legendary, .mastery, 25, seals),
+        // Mastery
+        count("seal-1", "Sealed", "Seal your first destination, proof it stuck two weeks later.", "seal.fill", .rare, .mastery, 1, seals),
+        count("seal-5", "It Stuck", "Seal 5 destinations.", "rosette", .epic, .mastery, 5, seals),
+        count("seal-25", "Deep Knowledge", "Seal 25 destinations.", "medal.fill", .legendary, .mastery, 25, seals),
         count("perfect-1", "Flawless", "Score 100% on a quiz.", "star.circle.fill", .rare, .mastery, 1, { $0.data.perfectQuizzes }),
         count("perfect-10", "Perfectionist", "Score 100% on ten quizzes.", "sparkles", .epic, .mastery, 10, { $0.data.perfectQuizzes }),
         count("combo-8", "On a Roll", "Answer 8 in a row correctly.", "flame.circle.fill", .rare, .mastery, 8, { $0.data.bestCombo }),
@@ -103,7 +103,7 @@ struct Badge: Identifiable, Equatable {
               isEarned: { $0.data.totalAnswered >= 100 && $0.data.accuracy >= 0.9 },
               progress: { min(1, Double($0.data.totalAnswered) / 100) }),
 
-        // — Curiosity —
+        // Curiosity
         count("phrases-25", "Phrasebook", "Learn 25 phrases.", "text.bubble.fill", .rare, .curiosity, 25,
               { $0.data.countries.values.reduce(0) { $0 + $1.phrasesLearned.count } }),
         count("phrases-100", "Polyglot", "Learn 100 phrases.", "character.bubble.fill", .epic, .curiosity, 100,
@@ -112,10 +112,10 @@ struct Badge: Identifiable, Equatable {
               { $0.data.countries.values.reduce(0) { $0 + $1.rulesRead.count } }),
         count("rules-1000", "Scholar", "Read 1,000 rules.", "graduationcap.fill", .legendary, .curiosity, 1000,
               { $0.data.countries.values.reduce(0) { $0 + $1.rulesRead.count } }),
-        count("favourites-10", "Shortlist", "Save 10 countries to your list.", "heart.fill", .common, .curiosity, 10,
+        count("favourites-10", "Shortlist", "Save 10 destinations to your list.", "heart.fill", .common, .curiosity, 10,
               { $0.data.countries.values.filter(\.isFavourite).count }),
 
-        // — Consistency —
+        // Consistency
         count("daily-1", "Daily Habit", "Complete your first Today's Five.", "sun.max.fill", .common, .consistency, 1,
               { $0.data.history.filter(\.challengeDone).count }),
         count("daily-25", "Ritual", "Complete 25 daily challenges.", "checklist", .epic, .consistency, 25,

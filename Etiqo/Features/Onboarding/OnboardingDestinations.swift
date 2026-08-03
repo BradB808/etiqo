@@ -39,7 +39,7 @@ struct OnboardingDestinations: View {
         VStack(alignment: .leading, spacing: CU.S.sm) {
             header
             if !chosenCountries.isEmpty { chosenStrip }
-            SearchField(text: $query, placeholder: "Search every country")
+            SearchField(text: $query, placeholder: "Search every destination")
                 .cuGutter()
             grid
         }
@@ -129,7 +129,7 @@ struct OnboardingDestinations: View {
                 EmptyStateView(
                     symbol: "magnifyingglass",
                     title: "Nothing matched",
-                    message: "Try a country, a capital or a language."
+                    message: "Try a destination, a capital or a language."
                 )
             }
         }

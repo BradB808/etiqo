@@ -33,7 +33,7 @@ struct RuleSearchView: View {
                     EmptyStateView(
                         symbol: "text.magnifyingglass",
                         title: "No matches",
-                        message: "Try a broader word, “shoes”, “tipping”, “greeting”, or a country name.",
+                        message: "Try a broader word, “shoes”, “tipping”, “greeting”, or a destination name.",
                         actionTitle: "Clear", action: { query = "" }
                     )
                     .cuGutter()
@@ -87,7 +87,7 @@ struct RuleSearchView: View {
         .scrollDismissesKeyboard(.immediately)
         .etiqoDestinations()
         .task(id: query) {
-            // Cheap debounce — searching 200 countries synchronously on every keystroke stutters.
+            // Cheap debounce: searching 200 destinations synchronously on every keystroke stutters.
             try? await Task.sleep(nanoseconds: 220_000_000)
             guard !Task.isCancelled else { return }
             debounced = query.trimmingCharacters(in: .whitespacesAndNewlines)
@@ -96,7 +96,7 @@ struct RuleSearchView: View {
 
     private var idleState: some View {
         VStack(alignment: .leading, spacing: CU.S.md) {
-            Text("Search every rule in every destination, \(content.countries.count) countries, all offline.")
+            Text("Search every rule in all \(content.countries.count) destinations, all offline.")
                 .font(.cuCallout).foregroundStyle(CU.C.textSoft)
                 .fixedSize(horizontal: false, vertical: true)
 

@@ -34,7 +34,7 @@ struct CoursePickerView: View {
                         if results.isEmpty {
                             EmptyStateView(symbol: "magnifyingglass",
                                            title: "No match",
-                                           message: "Nothing matches that language, country or demonym.",
+                                           message: "Nothing matches that language, destination or demonym.",
                                            actionTitle: "Clear", action: { query = "" })
                         }
                     } else {
@@ -122,20 +122,15 @@ struct CourseRow: View {
                         .font(.cuSubhead)
                         .foregroundStyle(CU.C.text)
                         .lineLimit(1)
-                    HStack(spacing: 5) {
-                        Chip(text: summary.scriptChip, tint: CU.C.textSoft, background: CU.C.surface2)
-                        // Sits inside the script row, not beside the language name: it is the
-                        // writing system's name for itself, not the language's endonym.
-                        if let script = summary.scriptNativeName {
-                            Text(script)
-                                .font(.nativeText(13, .regular))
-                                .foregroundStyle(CU.C.textFaint)
-                                .lineLimit(1)
-                        }
-                        Text(summary.reachLine)
-                            .font(.cuCaption)
-                            .foregroundStyle(CU.C.textFaint)
-                            .lineLimit(1)
+                    // The reach line is the reason to pick a course and it has to survive whole:
+                    // "opens 25 destinations" is long enough that a shared row clipped it to
+                    // "opens 25" and lost the noun. So the script's own name is what gives way,
+                    // dropped outright rather than truncated, because half of an Arabic or kana
+                    // word is a stray mark rather than a shorter word.
+                    ViewThatFits(in: .horizontal) {
+                        scriptRow(showsNativeName: true, rigid: true)
+                        scriptRow(showsNativeName: false, rigid: true)
+                        scriptRow(showsNativeName: false, rigid: false)
                     }
                     if let progress {
                         XPBar(progress: progress, height: 4,
@@ -160,6 +155,29 @@ struct CourseRow: View {
         }
         .cuPressable()
         .accessibilityLabel("\(summary.name), \(summary.reachLine)\(started ? ", in progress" : "")")
+    }
+
+    /// The script's own name sits in this row rather than beside the language name: it is the
+    /// writing system's name for itself, not the language's endonym.
+    /// `rigid` is what makes `ViewThatFits` able to reject a candidate: a Text that is allowed to
+    /// truncate always "fits". The last candidate is the one that gives up and truncates, which is
+    /// the only thing left to do at the largest accessibility sizes.
+    private func scriptRow(showsNativeName: Bool, rigid: Bool) -> some View {
+        HStack(spacing: 5) {
+            Chip(text: summary.scriptChip, tint: CU.C.textSoft, background: CU.C.surface2)
+            if showsNativeName, let script = summary.scriptNativeName {
+                Text(script)
+                    .font(.nativeText(13, .regular))
+                    .foregroundStyle(CU.C.textFaint)
+                    .lineLimit(1)
+                    .fixedSize(horizontal: rigid, vertical: false)
+            }
+            Text(summary.reachLine)
+                .font(.cuCaption)
+                .foregroundStyle(CU.C.textFaint)
+                .lineLimit(1)
+                .fixedSize(horizontal: rigid, vertical: false)
+        }
     }
 }
 

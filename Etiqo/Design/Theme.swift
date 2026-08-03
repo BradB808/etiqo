@@ -179,7 +179,7 @@ enum CU {
 // MARK: - Severity presentation
 
 extension Severity {
-    /// Spec symbols — distinct from the quiz feedback set on purpose.
+    /// Spec symbols, distinct from the quiz feedback set on purpose.
     var displaySymbol: String {
         switch self {
         case .essential:  return "exclamationmark.triangle.fill"
@@ -264,7 +264,7 @@ extension Country {
 
 // MARK: - Card treatment
 //
-// In dark mode elevation is expressed by climbing the surface ramp, not by shadow —
+// In dark mode elevation is expressed by climbing the surface ramp, not by shadow:
 // shadows on a near-black canvas read as smudges.
 
 struct CardBackground: ViewModifier {

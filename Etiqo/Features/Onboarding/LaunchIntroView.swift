@@ -18,6 +18,8 @@ struct LaunchIntroView: View {
     @State private var tagline = false
     @State private var sweep: CGFloat = -1
     @State private var finished = false
+    /// Ignore taps until the intro has actually drawn something worth looking at.
+    @State private var skippable = false
 
     private let ringRadius: CGFloat = 138
 
@@ -53,7 +55,10 @@ struct LaunchIntroView: View {
             }
         }
         .contentShape(Rectangle())
-        .onTapGesture { finish() }
+        // Skippable, but not for the first moment. You arrive here straight off a tap: the
+        // TestFlight Open button, the Home Screen icon, the notification. A finger still on the
+        // glass when the first frame lands would dismiss the intro before it drew anything.
+        .onTapGesture { if skippable { finish() } }
         .accessibilityElement(children: .ignore)
         .accessibilityLabel("Etiqo. Travel like you belong there.")
         .accessibilityAddTraits(.isButton)
@@ -73,6 +78,7 @@ struct LaunchIntroView: View {
         }
 
         withAnimation(.easeOut(duration: 0.7)) { glow = true }
+        Task { try? await Task.sleep(nanoseconds: 600_000_000); skippable = true }
 
         try? await Task.sleep(nanoseconds: 180_000_000)
         withAnimation(.spring(response: 0.7, dampingFraction: 0.62)) { globeIn = true }
