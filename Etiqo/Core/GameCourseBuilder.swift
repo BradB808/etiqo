@@ -56,11 +56,35 @@ enum CourseBuilder {
                                         foreignNotes: foreignNotes)
 
         let runs = scriptRuns(scripts)
-        // The first two script stops sit before leg one, so the user meets the writing system
-        // immediately. The rest are dealt round robin between the word legs: twenty hiragana
-        // stops before the word "hello" would kill the course.
-        let prologueRuns = Array(runs.prefix(2))
-        let remainingRuns = Array(runs.dropFirst(2))
+        // The alphabet leads. Where the reading is done in a script an English speaker cannot
+        // read, the whole of that script comes before the first word, because until it is behind
+        // them the learner is memorising shapes rather than reading a language.
+        //
+        // Why the whole of the *first* script and not the whole of every script, which is the
+        // question the next person will ask. Japanese ships three: hiragana, katakana and kanji,
+        // which is 24 runs between the learner and the word "hello", and the balance is drawn
+        // where reading stops depending on it. Hiragana is the load bearing one: every word in
+        // the Japanese lexicon is written with it and its own row card says "learn hiragana
+        // first, it unlocks pronunciation of everything else", so all ten of its runs sit in the
+        // prologue. Katakana and kanji do not gate reading the course, so they still lead their
+        // legs, one or two stops at a time, in the order the script table lists them. Every other
+        // course has a single script, so for the other 33 of the 34 "the whole script first" is
+        // simply what happens. The old arrangement put two runs up front and dealt the remaining
+        // 22 round robin, which left the last hiragana row on leg eight: a Japanese learner met
+        // all fifty words, written in hiragana, before the row that reads a third of them.
+        let primaryScriptId = scripts.first?.id
+        let prologueRuns = runs.filter { $0.script.id == primaryScriptId }
+        let trailingRuns = Array(runs.dropFirst(prologueRuns.count))
+        // Contiguous blocks rather than round robin. Dealt one at a time, katakana row nine would
+        // land on leg one and row two on leg two, which teaches a syllabary in the wrong order for
+        // no gain. Blocks keep the script table's own order down the route.
+        //
+        // Leg one is kept clear of them on purpose. The prologue is already ten stops of hiragana
+        // for a Japanese learner, and the reward for finishing it is the word "hello", not two
+        // more alphabet stops. Everything after leg one has vocabulary behind it and can carry a
+        // second script without the course reading as an alphabet course.
+        let scriptBlocks = [0] + blockSizes(total: trailingRuns.count, parts: spine.count - 1)
+        var runCursor = 0
 
         let situationPlan = situationPlan(phrases: phrases)
         var phraseLegs: [String: Int] = [:]
@@ -91,6 +115,17 @@ enum CourseBuilder {
             let words = lexicon.words(in: spec.category)
             var stops: [Stop] = []
 
+            // The script this leg still owes, at its head. A leg that opens on the alphabet reads
+            // as a change of gear; the same stops buried between two vocabulary stops read as an
+            // interruption, and the learner meets the words before the characters they are
+            // written in either way.
+            var scriptStops: [Stop] = []
+            let mine = Array(trailingRuns[runCursor..<runCursor + scriptBlocks[legIndex]])
+            runCursor += scriptBlocks[legIndex]
+            for (i, run) in mine.enumerated() {
+                scriptStops.append(scriptStop(id: "\(legId).c\(i + 1)", legId: legId, run: run))
+            }
+
             let sizes = chunkSizes(total: words.count, maxPer: wordsPerStop)
             var cursor = 0
             var teaching: [Stop] = []
@@ -112,24 +147,8 @@ enum CourseBuilder {
                 known += chunk.count
             }
 
-            // Script stops for this leg, dealt round robin so no leg is all alphabet.
-            let mine = remainingRuns.enumerated()
-                .filter { $0.offset % spine.count == legIndex }
-                .map(\.element)
-            var scriptStops: [Stop] = []
-            for (i, run) in mine.enumerated() {
-                scriptStops.append(scriptStop(id: "\(legId).c\(i + 1)",
-                                              legId: legId,
-                                              run: run,
-                                              isFirst: false))
-            }
-
-            // Interleave so the path alternates rather than front loading either kind.
-            var a = 0, b = 0
-            while a < teaching.count || b < scriptStops.count {
-                if a < teaching.count { stops.append(teaching[a]); a += 1 }
-                if b < scriptStops.count { stops.append(scriptStops[b]); b += 1 }
-            }
+            stops += scriptStops
+            stops += teaching
 
             // One language, many borders. Late in the course, and only where the language
             // actually crosses one.
@@ -376,7 +395,7 @@ enum CourseBuilder {
 
         if !runs.isEmpty {
             for (i, run) in runs.enumerated() {
-                stops.append(scriptStop(id: "\(legId).c\(i + 1)", legId: legId, run: run, isFirst: i == 0))
+                stops.append(scriptStop(id: "\(legId).c\(i + 1)", legId: legId, run: run))
             }
             let title = scripts.first.map { $0.name } ?? "The writing system"
             return finishPrologue(legId: legId,
@@ -390,10 +409,15 @@ enum CourseBuilder {
 
         // No new writing system. Forty odd courses land here, and they do not get an empty
         // alphabet track: they get the sounds their spelling actually hides.
+        //
+        // All of them, not the first two stops' worth. An a to z drill for an English speaker is
+        // an insult, but ñ, ä, ł and Vietnamese's tone marks are exactly what an English speaker
+        // cannot read, and stopping after eight of Latvian's eleven left three letters the course
+        // then used in words without ever having named them.
         if let variant = latinVariant, !variant.chars.isEmpty {
             let sizes = chunkSizes(total: variant.chars.count, maxPer: 4)
             var cursor = 0
-            for (i, size) in sizes.prefix(2).enumerated() {
+            for (i, size) in sizes.enumerated() {
                 let chunk = Array(variant.chars[cursor..<min(cursor + size, variant.chars.count)])
                 cursor += size
                 stops.append(Stop(id: "\(legId).x\(i + 1)",
@@ -414,8 +438,19 @@ enum CourseBuilder {
                                   taught: taught)
         }
 
-        // Neither a script nor extra letters. All 119 lexicons have four pronunciation tips,
-        // so this is short and honest rather than absent, but the code still handles absent.
+        // Neither a script nor extra letters, which is 44 of the 119: Zulu, Swahili, Irish,
+        // Indonesian, English and the rest that write with the plain 26.
+        //
+        // These get one stop, and it is deliberately not an alphabet stop. Drilling a to z at an
+        // English speaker teaches nothing and reads as an insult, so what leads here instead is
+        // the four authored pronunciation facts every lexicon carries, which is the same question
+        // the letters answer for the other 75: what does this language do that English does not.
+        // Zulu's c, q and x are clicks, Irish's bh is a v, English's own spelling is a poor guide
+        // to its sound. Real, written, and about this language.
+        //
+        // If a lexicon ever ships without tips there is nothing here worth a stop, and the course
+        // goes straight to its first word rather than opening on a stop that fills a slot and
+        // teaches nothing. That branch is the reason for the guard.
         guard !lexicon.pronunciationTips.isEmpty else { return nil }
         stops.append(Stop(id: "\(legId).x1",
                           legId: legId,
@@ -457,6 +492,16 @@ enum CourseBuilder {
         let rowLabel: String
         let rowNote: String
         let chars: [ScriptChar]
+        /// How many stops the row this run came from was split across. Devanagari's consonants
+        /// make three stops from one row, and with the whole script now in the prologue that put
+        /// "Consonants 3" on the path three times over. A split row shows its own characters
+        /// instead, which is both distinct and the more useful of the two labels.
+        var partCount = 1
+        /// True on the first run of each script rather than only on the first of the course.
+        /// Katakana opens leg one for a Japanese learner and its own line, "worth learning second,
+        /// most of what a visitor needs to read is a borrowed English word", is the whole reason
+        /// that stop is there. Shown once per script, on the stop that opens it.
+        var opensScript = false
     }
 
     /// A four way needs the answer plus three characters the learner has already met, so a run of
@@ -501,25 +546,33 @@ enum CourseBuilder {
                     out.append(ScriptRun(script: script,
                                          rowLabel: label,
                                          rowNote: note,
-                                         chars: chunk))
+                                         chars: chunk,
+                                         partCount: sizes.count))
                 }
             }
         }
-        return out
+        var seen = Set<String>()
+        return out.map { run in
+            var flagged = run
+            flagged.opensScript = seen.insert(run.script.id).inserted
+            return flagged
+        }
     }
 
-    private static func scriptStop(id: String, legId: String, run: ScriptRun, isFirst: Bool) -> Stop {
+    private static func scriptStop(id: String, legId: String, run: ScriptRun) -> Stop {
         Stop(id: id,
              legId: legId,
              kind: .script,
              title: run.script.name,
-             subtitle: run.rowLabel.isEmpty ? run.chars.map(\.c).joined(separator: " ") : run.rowLabel,
+             subtitle: run.rowLabel.isEmpty || run.partCount > 1
+                 ? run.chars.map(\.c).joined(separator: " ")
+                 : run.rowLabel,
              index: 0,
              slotCount: min(11, max(6, run.chars.count + 5)),
              scriptId: run.script.id,
              rowLabel: run.rowLabel,
              characters: run.chars,
-             isFirstScriptStop: isFirst)
+             isFirstScriptStop: run.opensScript)
     }
 
     // MARK: Situations
@@ -771,6 +824,18 @@ enum CourseBuilder {
         return (0..<n).map { base + ($0 < rem ? 1 : 0) }
     }
 
+    /// The same even split, but into a fixed number of parts rather than a fixed part size, and
+    /// empty parts are allowed. Japanese's fourteen katakana and kanji runs over the seven legs
+    /// that may carry one gives 2,2,2,2,2,2,2; a course with a single script asks for zero and
+    /// gets seven zeroes, so no leg carries an alphabet stop at all.
+    static func blockSizes(total: Int, parts: Int) -> [Int] {
+        guard parts > 0 else { return [] }
+        guard total > 0 else { return Array(repeating: 0, count: parts) }
+        let base = total / parts
+        let rem = total % parts
+        return (0..<parts).map { base + ($0 < rem ? 1 : 0) }
+    }
+
     /// `2n` for two touches of each new word, plus the extras a stop can only build when the
     /// learner has something behind them.
     ///
@@ -794,6 +859,53 @@ enum CourseBuilder {
     /// emergency leg, which carries exactly three words in all 119 lexicons; `mixed` covers the
     /// shortfall by asking a small leg's words twice rather than by padding the stop.
     static func checkpointSlots(words: Int) -> Int { min(12, max(6, words * 2)) }
+
+    // MARK: Route migration
+
+    /// Where every script stop used to live, mapped onto where it lives now.
+    ///
+    /// Stop ids are the keys of `CourseProgress.stops`, so moving the alphabet to the front moved
+    /// somebody's ticks with it. Before this change the prologue held runs one and two and the
+    /// rest were dealt round robin over the eight word legs, which put hiragana row three at
+    /// `japanese.l1.c1`; it is now `japanese.l0.c3`, and without this map that cleared stop reads
+    /// as never played while `japanese.l1.c1` reads as cleared and is actually katakana.
+    ///
+    /// Both layouts are pure functions of `scriptRuns`, so the run's index in that array is the
+    /// identity that survives the move, and the map is exact rather than a guess at what looks
+    /// similar. Empty for the 85 courses with no script, which is most of them.
+    static func legacyScriptStopIds(code: String, scripts: [WritingScript]) -> [String: String] {
+        let runs = scriptRuns(scripts)
+        guard !runs.isEmpty else { return [:] }
+
+        var old = [String](repeating: "", count: runs.count)
+        for i in 0..<min(2, runs.count) { old[i] = "\(code).l0.c\(i + 1)" }
+        if runs.count > 2 {
+            var perLeg = [Int](repeating: 0, count: spine.count)
+            for (offset, runIndex) in (2..<runs.count).enumerated() {
+                let legIndex = offset % spine.count
+                perLeg[legIndex] += 1
+                old[runIndex] = "\(code).l\(legIndex + 1).c\(perLeg[legIndex])"
+            }
+        }
+
+        var new = [String](repeating: "", count: runs.count)
+        let primary = runs.filter { $0.script.id == scripts.first?.id }.count
+        for i in 0..<primary { new[i] = "\(code).l0.c\(i + 1)" }
+        var cursor = primary
+        let blocks = [0] + blockSizes(total: runs.count - primary, parts: spine.count - 1)
+        for (legIndex, size) in blocks.enumerated() {
+            for i in 0..<size {
+                new[cursor] = "\(code).l\(legIndex + 1).c\(i + 1)"
+                cursor += 1
+            }
+        }
+
+        var map: [String: String] = [:]
+        for i in runs.indices where !old[i].isEmpty && !new[i].isEmpty && old[i] != new[i] {
+            map[old[i]] = new[i]
+        }
+        return map
+    }
 
     private static func renumber(_ stop: Stop, index: Int, review: [String]) -> Stop {
         Stop(id: stop.id,

@@ -369,6 +369,10 @@ struct LearnHomeView: View {
 
     private func refreshDerived() {
         let built = progress.startedCourseCodes.compactMap { courses.course($0, content) }
+        // Before anything reads a stop record. The alphabet moved to the front of every course,
+        // which moved the ids of its stops, and this is where a save written by the old route is
+        // carried across.
+        progress.migrateRoutes(built)
         warmUp = progress.warmUpAvailable
             ? WordScheduler.warmUp(courses: built, progress: progress.language)
             : nil

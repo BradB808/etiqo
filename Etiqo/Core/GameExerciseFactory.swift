@@ -672,10 +672,40 @@ enum ExerciseFactory {
             }
         }
 
-        let plan = SessionPlanner.plan(bill: bill, slotCount: body) { preferences($0, $1, ctx) }
+        let plan = SessionPlanner.plan(bill: bill,
+                                       slotCount: body,
+                                       filler: characterFiller(ctx)) { preferences($0, $1, ctx) }
         out += realise(plan, &ctx)
         out += closers(&ctx, count: ctx.stop.slotCount - out.filter(\.isGraded).count, pool: reviewPool)
         return out
+    }
+
+    /// Characters this course has already taught, for the slots a script stop's own row cannot
+    /// legally fill.
+    ///
+    /// A row of three has six touches to declare and eight slots to fill, and the gap rule can
+    /// only place a handful of them, so the tail of the stop used to come from `closers` over the
+    /// words behind it. With the alphabet in front of the vocabulary there are no words behind it,
+    /// and the last rows of Arabic and Chinese were shipping as a row card and a single match up.
+    ///
+    /// The honest filler for an alphabet stop is the rest of the alphabet, which is also what the
+    /// stop is for: row six of Arabic is the right moment to be asked about row two again.
+    /// Weakest first, and drawn from `gate` rather than from the script table, so nothing here can
+    /// reach a character the route has not taught.
+    private static func characterFiller(_ ctx: Context) -> [DemandBillEntry] {
+        let own = Set(ctx.stop.characters.map(\.c))
+        var out: [DemandBillEntry] = []
+        for script in ctx.course.scripts {
+            for char in script.rows.flatMap(\.chars)
+            where !own.contains(char.c) && ctx.gate.teaches(char: char) {
+                out.append(DemandBillEntry(target: .character(scriptId: script.id, char: char.c),
+                                           touches: 1,
+                                           mastery: ctx.mastery(ItemKey.character(script: script.id,
+                                                                                  char: char.c)),
+                                           ceiling: .d2))
+            }
+        }
+        return out.sorted { $0.mastery < $1.mastery }
     }
 
     /// The sounds prologue keeps its shape: its items carry no word keys, so there is nothing for

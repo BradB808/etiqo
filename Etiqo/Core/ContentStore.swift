@@ -98,6 +98,23 @@ final class ContentStore {
                     self.state = .ready
                 }
                 #if DEBUG
+                // The route on its own, without the three tier walk. Answers "what order does this
+                // course teach in" in a second rather than in minutes:
+                //   SIMCTL_CHILD_ETIQO_ROUTE_DUMP=japanese,greek xcrun simctl launch --console-pty ...
+                let routes = ProcessInfo.processInfo.environment["ETIQO_ROUTE_DUMP"]?
+                    .split(separator: ",").map(String.init) ?? []
+                if !routes.isEmpty {
+                    var text = ""
+                    for code in routes {
+                        text += (await MainActor.run { GameSelfTest.route(code: code, content: self) }) + "\n\n"
+                    }
+                    print(text)
+                    if let dir = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask).first {
+                        try? text.write(to: dir.appendingPathComponent("game-routes.txt"),
+                                        atomically: true, encoding: .utf8)
+                    }
+                }
+
                 // Opt in only. The harness builds every course three times over, which is minutes
                 // of work, so it may never run on a normal launch:
                 //   SIMCTL_CHILD_ETIQO_GAME_SELFTEST=1 xcrun simctl launch --console-pty ...

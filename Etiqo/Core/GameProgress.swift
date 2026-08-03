@@ -214,6 +214,41 @@ extension ProgressStore {
         updateLanguage { $0.hideTimers = on }
     }
 
+    // MARK: Route migration
+
+    /// Bumped when the shape of the route changes in a way that moves stop ids. 2 is the alphabet
+    /// moving to the front of every course.
+    static let routeSchemaVersion = 2
+
+    /// Carry a mid-course learner across a route change, once per install.
+    ///
+    /// `CourseProgress.stops` is keyed by stop id and the ids of the script stops moved, so
+    /// without this a Japanese learner eleven stops in would have opened the app to nine untouched
+    /// hiragana stops they had already cleared. Legs, tiers, memory and Miles are all keyed by
+    /// something else and are untouched: only the ticks move, and they move to the same run they
+    /// were earned on.
+    ///
+    /// Called from the Learn tab, which is the only screen that reads a stop record, and which
+    /// builds every started course before it draws anything.
+    func migrateRoutes(_ courses: [Course]) {
+        guard data.language != nil, language.schemaVersion < Self.routeSchemaVersion else { return }
+        updateLanguage { lang in
+            for course in courses {
+                guard var c = lang.courses[course.code] else { continue }
+                let map = CourseBuilder.legacyScriptStopIds(code: course.code, scripts: course.scripts)
+                guard !map.isEmpty else { continue }
+                // Rebuilt rather than edited in place: two ids swap addresses whenever a run moves
+                // into a slot another run has just left, and moving them one at a time deletes the
+                // record that had already arrived.
+                var moved: [String: StopRecord] = [:]
+                for (id, record) in c.stops { moved[map[id] ?? id] = record }
+                c.stops = moved
+                lang.courses[course.code] = c
+            }
+            lang.schemaVersion = Self.routeSchemaVersion
+        }
+    }
+
     func resetCourse(_ code: String) {
         updateLanguage { lang in
             lang.courses[code] = nil

@@ -170,6 +170,19 @@ enum GameSelfTest {
         if !stops.contains(where: { $0.kind == .departure }) {
             fail(.structure, course.code, "no departure stop")
         }
+        // The route migration, which is the other half of "a saved stop id still resolves". Every
+        // address the alphabet-first remap points at has to be a stop that exists on this route,
+        // and no two old stops may land on the same one, or a learner carried across it loses a
+        // tick to an overwrite rather than to a move.
+        let live = Set(ids)
+        let remap = CourseBuilder.legacyScriptStopIds(code: course.code, scripts: course.scripts)
+        for (old, new) in remap.sorted(by: { $0.key < $1.key }) where !live.contains(new) {
+            fail(.structure, course.code, "route migration sends \(old) to \(new), which is not a stop")
+        }
+        if Set(remap.values).count != remap.count {
+            fail(.structure, course.code, "route migration sends two old stops to the same id")
+        }
+
         // Determinism, because a course that reshuffles between two builds means a saved stop id
         // can stop resolving. Cheap enough to do on every course rather than a sampled few.
         if let again = LanguageCatalog.course(for: course.code, content: content),
@@ -979,6 +992,36 @@ enum GameSelfTest {
         if total > 0 {
             let pcts = report.indexHistogram.map { String(format: "%.1f%%", Double($0) / Double(total) * 100) }
             lines.append("correct answer position: \(pcts.joined(separator: " / ")) over \(total) four-way questions")
+        }
+        return lines.joined(separator: "\n")
+    }
+
+    /// The route as a list: every leg, every stop, in path order, with how many alphabet stops
+    /// stand before the first word. Cheap enough to run on its own, which is the point: checking
+    /// the shape of a course should not cost a three tier walk of every exercise in it.
+    ///
+    ///     SIMCTL_CHILD_ETIQO_ROUTE_DUMP=japanese,greek xcrun simctl launch --console-pty ...
+    static func route(code: String, content: ContentStore) -> String {
+        guard let course = LanguageCatalog.course(for: code, content: content) else {
+            return "no such course: \(code)"
+        }
+        let stops = course.stops
+        let firstWord = stops.firstIndex { $0.kind == .teaching }
+        let leading = firstWord.map { stops.prefix($0).filter { $0.kind == .script || $0.kind == .sounds }.count } ?? 0
+        var lines = ["=== \(course.language) (\(course.code)) ===",
+                     "\(course.legs.count) legs, \(stops.count) stops, "
+                     + "\(leading) alphabet stop(s) before the first word stop, "
+                     + "scripts: \(course.scripts.map(\.name).joined(separator: " + ").nonEmpty ?? "none")"]
+        for leg in course.legs {
+            lines.append("  \(leg.id)  \(leg.title)\(leg.isPrologue ? "  [prologue]" : "")")
+            for stop in leg.stops {
+                lines.append(String(format: "    %3d %-10@ %-26@ %-34@ %2d slots",
+                                    stop.index,
+                                    stop.kind.rawValue as NSString,
+                                    stop.id as NSString,
+                                    "\(stop.title) / \(stop.subtitle)" as NSString,
+                                    stop.slotCount))
+            }
         }
         return lines.joined(separator: "\n")
     }
