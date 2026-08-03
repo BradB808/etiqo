@@ -76,6 +76,17 @@ enum LanguageCatalog {
             let all = countriesByCode[code] ?? []
             guard !all.isEmpty else { return nil }
 
+            // A course whose words are already English teaches an English speaker nothing, and
+            // every exercise in it would be "what does *no* mean?" with the answer "no". English
+            // is 50 of 50; the circular guard would strip the course to nothing anyway, so it is
+            // cleaner never to offer it than to offer an empty one. Partly circular languages,
+            // Jamaican Patois at 26 of 50 and the other English creoles, stay: the words that do
+            // differ are worth teaching, and the guard drops the rest question by question.
+            let identical = lex.words.filter {
+                AnswerChecker.normalise($0.native) == AnswerChecker.normalise($0.english)
+            }.count
+            guard identical < lex.words.count else { return nil }
+
             let rep = representative(for: code,
                                      firstListed: firstListedByCode[code] ?? [],
                                      all: all)

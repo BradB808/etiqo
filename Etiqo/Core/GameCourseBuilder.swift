@@ -776,7 +776,9 @@ enum CourseBuilder {
             }
         }
 
-        return Array(out.prefix(depth.rawValue))
+        // Same guard as the stop builder: a placement question that shows its own answer is the
+        // first thing a new learner meets, so it is the worst possible place to leak one.
+        return Array(ExerciseFactory.dropCircular(out).prefix(depth.rawValue))
     }
 
     /// Credited legs are unlocked, not completed, and never more than five of the eight. Even a

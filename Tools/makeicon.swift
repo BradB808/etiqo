@@ -26,8 +26,11 @@ ctx.setAllowsAntialiasing(true)
 ctx.interpolationQuality = .high
 
 // ---- background gradient --------------------------------------------------
+// Warm off black rather than pure black: the app's own dark surface is #0D0B0A, and a true
+// #000000 icon reads as a hole on a dark home screen and shows every compression artefact.
+// The gradient is kept so the tile still has some depth under the globe.
 let bg = CGGradient(colorsSpace: space,
-                    colors: [rgb(0xFFAE72), rgb(0xD9601F), rgb(0x6E2909)] as CFArray,
+                    colors: [rgb(0x2A211C), rgb(0x171210), rgb(0x0B0908)] as CFArray,
                     locations: [0, 0.45, 1])!
 ctx.saveGState()
 ctx.addRect(CGRect(x: 0, y: 0, width: S, height: S))
@@ -36,8 +39,11 @@ ctx.drawLinearGradient(bg, start: .zero, end: CGPoint(x: S, y: S), options: [])
 ctx.restoreGState()
 
 // ---- top-left sheen -------------------------------------------------------
+// A white sheen at 0.32 was tuned against orange. On off black it turns the corner grey and
+// muddy, so the highlight is now the brand colour at low alpha: it warms the tile without
+// lifting it off black.
 let sheen = CGGradient(colorsSpace: space,
-                       colors: [rgb(0xFFFFFF, 0.32), rgb(0xFFFFFF, 0)] as CFArray,
+                       colors: [rgb(0xE5763A, 0.20), rgb(0xE5763A, 0)] as CFArray,
                        locations: [0, 1])!
 ctx.saveGState()
 ctx.addRect(CGRect(x: 0, y: 0, width: S, height: S))

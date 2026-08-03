@@ -103,7 +103,17 @@ enum ExerciseFactory {
         case .sentences:  built = sentences(&ctx)
         case .grammar:    built = grammar(&ctx)
         }
-        return enforceGap(built)
+        return enforceGap(dropCircular(built))
+    }
+
+    /// An exercise whose prompt already contains its own answer teaches nothing. "What does *no*
+    /// mean?" with the answer "no" is the shape, and it is not hypothetical: every one of the 50
+    /// English lexicon words has `native` identical to `english`, and Jamaican Patois has 26.
+    ///
+    /// Filtered here, at the one boundary every exercise passes through, rather than in each of the
+    /// twenty-odd builders, so a builder added later cannot reintroduce it.
+    static func dropCircular(_ exercises: [Exercise]) -> [Exercise] {
+        exercises.filter { !$0.isCircular }
     }
 
     /// A checkpoint draws from its own leg only, with the words already met as the fallback.

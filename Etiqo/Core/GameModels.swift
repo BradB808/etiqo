@@ -1066,3 +1066,45 @@ extension Course {
         return c
     }
 }
+
+// MARK: - Circular exercises
+//
+// A question that shows the answer in its own prompt. It is not a hard question or an easy one, it
+// is a non-question, and it looks broken to anyone who meets it: "What does *no* mean?" with the
+// options goodbye, one, no, please.
+//
+// The cause is data, not logic. The English lexicon has all 50 words with `native` identical to
+// `english`, so every prompt in that course already contains its answer. Jamaican Patois has 26
+// such words, Belizean Creole 7 and Bislama 6, because they are English-lexified creoles where
+// some words genuinely are the English word.
+
+extension Exercise {
+
+    /// True when the learner can read the answer straight off the prompt.
+    var isCircular: Bool {
+        let promptTexts: [String]
+        if let c = choice {
+            promptTexts = [c.prompt.display, c.prompt.displaySecondary].compactMap { $0 }
+        } else if let t = typed {
+            promptTexts = [t.gloss]
+        } else if let t = tiles {
+            promptTexts = [t.gloss]
+        } else {
+            return false
+        }
+
+        let prompt = Set(promptTexts.map(AnswerChecker.normalise).filter { !$0.isEmpty })
+        guard !prompt.isEmpty else { return false }
+
+        if let c = choice {
+            return prompt.contains(AnswerChecker.normalise(c.correct.text))
+        }
+        if let t = typed {
+            return prompt.contains(AnswerChecker.normalise(t.answer))
+        }
+        if let t = tiles {
+            return prompt.contains(AnswerChecker.normalise(t.answer))
+        }
+        return false
+    }
+}

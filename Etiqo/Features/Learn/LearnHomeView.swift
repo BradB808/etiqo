@@ -112,7 +112,10 @@ struct LearnHomeView: View {
                 Text("Fifty words, cold")
                     .font(.cuTitle)
                     .foregroundStyle(CU.C.text)
-                Text("Not fluency. The greetings, numbers, directions and please-and-thank-you you will actually use, in any of 119 languages, learned in stops of three minutes.")
+                // Counted from the catalog rather than written down. It read 119 until English was
+                // dropped for being entirely circular, and a hardcoded number goes stale silently
+                // every time the catalog gains or loses a language.
+                Text("Not fluency. The greetings, numbers, directions and please-and-thank-you you will actually use, in any of \(LanguageCatalog.summaries(content).count) languages, learned in stops of three minutes.")
                     .font(.cuCallout)
                     .foregroundStyle(CU.C.textSoft)
                     .fixedSize(horizontal: false, vertical: true)
