@@ -3,12 +3,19 @@ import SwiftUI
 struct OnboardingView: View {
     @Environment(ContentStore.self) private var content
     @Environment(ProgressStore.self) private var progress
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     @State private var step = 0
     @State private var home: String?
-    @State private var focus: String?
+    @State private var destinations: [String] = []
+    @State private var arriving = false
 
     private let totalSteps = 4
+    /// The picker is a plural question, so one answer is not an answer.
+    private let minimumDestinations = 2
+
+    private var chosenCountries: [Country] { destinations.compactMap { content.byId[$0] } }
+    private var isLastStep: Bool { step == totalSteps - 1 }
 
     var body: some View {
         ZStack {
@@ -21,63 +28,95 @@ struct OnboardingView: View {
 
             VStack(spacing: 0) {
                 header
-
-                TabView(selection: $step) {
-                    welcomePage.tag(0)
-                    pickerPage(
-                        title: "Where are you from?",
-                        subtitle: "We'll show you how each destination differs from home.",
-                        symbol: "house.fill",
-                        selection: $home
-                    ).tag(1)
-                    pickerPage(
-                        title: "Where are you headed?",
-                        subtitle: "Pick a destination to focus on. You can change this any time.",
-                        symbol: "airplane.departure",
-                        selection: $focus
-                    ).tag(2)
-                    disclaimerPage.tag(3)
-                }
-                .tabViewStyle(.page(indexDisplayMode: .never))
-                .animation(CU.A.smooth, value: step)
-
+                pages
                 footer
             }
+
+            if arriving {
+                OnboardingArrival(
+                    countries: chosenCountries,
+                    celebrate: !progress.data.reduceCelebration && !reduceMotion,
+                    onDone: finish
+                )
+                .transition(.opacity)
+                .zIndex(2)
+            }
         }
+        .animation(CU.A.smooth, value: arriving)
     }
 
     // MARK: Chrome
 
     private var header: some View {
-        HStack(spacing: 6) {
-            ForEach(0..<totalSteps, id: \.self) { i in
-                Capsule()
-                    .fill(i <= step ? CU.C.brand : CU.C.strokeStrong.opacity(0.6))
-                    .frame(width: i == step ? 26 : 8, height: 8)
-                    .animation(CU.A.snappy, value: step)
+        HStack(spacing: CU.S.sm) {
+            Button {
+                Haptics.tap()
+                withAnimation(CU.A.smooth) { step = max(0, step - 1) }
+            } label: {
+                Image(systemName: "chevron.left")
+                    .font(.system(size: 14, weight: .bold))
+                    .foregroundStyle(CU.C.textSoft)
+                    .frame(width: 32, height: 32)
+                    .background(Circle().fill(CU.C.surface1.opacity(0.75)))
+                    .overlay(Circle().strokeBorder(CU.C.hairline, lineWidth: 1))
+                    .contentShape(Circle())
             }
-            Spacer()
-            if step > 0 && step < totalSteps - 1 {
+            .cuPressable()
+            .opacity(step > 0 ? 1 : 0)
+            .disabled(step == 0)
+            .accessibilityLabel("Back")
+
+            HStack(spacing: 6) {
+                ForEach(0..<totalSteps, id: \.self) { i in
+                    Capsule()
+                        .fill(i <= step ? CU.C.brand : CU.C.strokeStrong.opacity(0.6))
+                        .frame(width: i == step ? 26 : 8, height: 8)
+                        .cuAnimation(CU.A.snappy, value: step)
+                }
+            }
+            .accessibilityElement(children: .ignore)
+            .accessibilityLabel("Step \(step + 1) of \(totalSteps)")
+
+            Spacer(minLength: 0)
+
+            if !isLastStep {
+                // Skip lands *on* the acknowledgement, never past it.
                 Button("Skip") {
+                    Haptics.tap()
                     withAnimation(CU.A.smooth) { step = totalSteps - 1 }
                 }
                 .font(.cuLabel)
                 .foregroundStyle(CU.C.textFaint)
+                .accessibilityHint("Jumps to the last step")
             }
         }
         .cuGutter()
         .padding(.top, CU.S.md)
+        .padding(.bottom, CU.S.xs)
+    }
+
+    private var pages: some View {
+        ZStack(alignment: .top) {
+            Group {
+                switch step {
+                case 0:  OnboardingExplainer()
+                case 1:  homePage
+                case 2:  OnboardingDestinations(chosen: $destinations, minimum: minimumDestinations)
+                default: disclaimerPage
+                }
+            }
+            .id(step)
+            .transition(.cuPage(reduceMotion: reduceMotion))
+        }
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
     }
 
     private var footer: some View {
-        VStack(spacing: CU.S.sm) {
-            PrimaryButton(title: step == totalSteps - 1 ? "I understand, let's go" : "Continue",
-                          symbol: step == totalSteps - 1 ? "checkmark" : nil) {
-                if step < totalSteps - 1 {
-                    withAnimation(CU.A.smooth) { step += 1 }
-                } else {
-                    finish()
-                }
+        VStack(spacing: CU.S.xs) {
+            PrimaryButton(title: isLastStep ? "I understand, let's go" : "Continue",
+                          symbol: isLastStep ? "checkmark" : nil,
+                          enabled: canAdvance) {
+                if isLastStep { commit() } else { withAnimation(CU.A.smooth) { step += 1 } }
             }
             if step == 1 && home == nil {
                 Text("Optional, you can set this later")
@@ -85,51 +124,71 @@ struct OnboardingView: View {
             }
         }
         .cuGutter()
+        .padding(.top, CU.S.xs)
         .padding(.bottom, CU.S.lg)
     }
 
+    private var canAdvance: Bool {
+        step != 2 || destinations.count >= minimumDestinations
+    }
+
+    /// Applied before the celebration rather than after it, so the tabs behind the arrival screen
+    /// are already populated by the time it fades.
+    private func commit() {
+        for id in destinations where !progress.isFavourite(id) {
+            progress.toggleFavourite(id)
+        }
+        withAnimation(CU.A.smooth) { arriving = true }
+    }
+
     private func finish() {
-        Haptics.success()
-        progress.completeOnboarding(home: home, focus: focus)
+        progress.completeOnboarding(home: home, focus: destinations.first)
     }
 
     // MARK: Pages
 
-    private var welcomePage: some View {
-        ScrollView {
-            VStack(spacing: CU.S.lg) {
-                Spacer(minLength: 20)
-
-                FlagFan()
-                    .frame(height: 150)
-                    .padding(.bottom, CU.S.xs)
-
-                VStack(spacing: CU.S.xs) {
-                    Text("Etiqo")
-                        .font(.system(size: 44, weight: .heavy, design: .rounded))
-                        .foregroundStyle(
-                            LinearGradient(colors: [CU.C.text, CU.C.brand], startPoint: .top, endPoint: .bottom)
-                        )
-                    Text("Travel like you belong there")
-                        .font(.cuSubhead)
-                        .foregroundStyle(CU.C.textSoft)
-                }
-
-                VStack(spacing: CU.S.sm) {
-                    valueRow("book.pages.fill", "\(content.countries.count) destinations",
-                             "Real cultural rules, greetings, dining, dress, taboos and the things that quietly cause offence.")
-                    valueRow("gamecontroller.fill", "Learn by playing",
-                             "Bite-size lesson cards and scenario quizzes. Earn miles, keep a streak, collect passport stamps.")
-                    valueRow("wifi.slash", "Works on the plane",
-                             "Everything is bundled in the app. No signal required, anywhere in the world.")
-                }
-                .padding(.top, CU.S.xs)
-
-                Spacer(minLength: 20)
+    private var homePage: some View {
+        VStack(alignment: .leading, spacing: CU.S.md) {
+            VStack(alignment: .leading, spacing: 6) {
+                Image(systemName: "house.fill")
+                    .font(.system(size: 18, weight: .bold))
+                    .foregroundStyle(CU.C.brand)
+                    .frame(width: 42, height: 42)
+                    .background(Circle().fill(CU.C.brandSoft))
+                Text("Where do you call home?")
+                    .font(.cuTitle).foregroundStyle(CU.C.text)
+                Text("Etiqo holds every destination up against home, so what you read is the difference rather than a list of facts.")
+                    .font(.cuCallout).foregroundStyle(CU.C.textSoft)
+                    .fixedSize(horizontal: false, vertical: true)
             }
+            .padding(.top, CU.S.xs)
             .cuGutter()
+
+            if let id = home, let c = content.byId[id] {
+                homeBanner(c)
+                    .cuGutter()
+                    .transition(.opacity.combined(with: .scale(scale: 0.97, anchor: .top)))
+            }
+
+            CountryPickerList(selection: $home)
         }
-        .scrollBounceBehavior(.basedOnSize)
+        .cuAnimation(CU.A.snappy, value: home)
+    }
+
+    private func homeBanner(_ c: Country) -> some View {
+        HStack(spacing: CU.S.sm) {
+            FlagCircle(id: c.id, size: 42, ringColor: CU.C.brand.opacity(0.45))
+            VStack(alignment: .leading, spacing: 1) {
+                Text("Home").font(.cuMicro).foregroundStyle(CU.C.textFaint)
+                Text(c.name).font(.cuSubhead).foregroundStyle(CU.C.text).lineLimit(1)
+            }
+            Spacer(minLength: 0)
+            Chip(text: "YOUR BASELINE", symbol: "checkmark", tint: CU.C.jade, background: CU.C.jadeTint)
+        }
+        .padding(CU.S.sm)
+        .cuCard(radius: CU.R.md)
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel("Home is \(c.name), your baseline")
     }
 
     /// An explicit acknowledgement, not an "accept by using" footnote. This is the single
@@ -162,18 +221,6 @@ struct OnboardingView: View {
                     body: "Etiqo mentions laws, fines and legal status because travellers genuinely need to know. That information is educational, may be out of date, and may not apply to your nationality or situation. Always check official government guidance for your destination before you travel."
                 )
 
-                HStack(alignment: .top, spacing: CU.S.sm) {
-                    Image(systemName: "iphone")
-                        .font(.system(size: 13, weight: .bold))
-                        .foregroundStyle(CU.C.textFaint)
-                        .padding(.top, 2)
-                    Text("Everything you do stays on this iPhone. Etiqo has no account and no server, and nothing is ever transmitted.")
-                        .font(.cuCallout).foregroundStyle(CU.C.textSoft)
-                        .fixedSize(horizontal: false, vertical: true)
-                    Spacer(minLength: 0)
-                }
-                .padding(.top, CU.S.xs)
-
                 Spacer(minLength: 20)
             }
             .cuGutter()
@@ -200,73 +247,6 @@ struct OnboardingView: View {
         .overlay(RoundedRectangle(cornerRadius: CU.R.md, style: .continuous).strokeBorder(tint.opacity(0.22), lineWidth: 1))
     }
 
-    private func valueRow(_ symbol: String, _ title: String, _ body: String) -> some View {
-        HStack(alignment: .top, spacing: CU.S.sm) {
-            Image(systemName: symbol)
-                .font(.system(size: 16, weight: .bold))
-                .foregroundStyle(CU.C.brand)
-                .frame(width: 38, height: 38)
-                .background(Circle().fill(CU.C.brandSoft))
-            VStack(alignment: .leading, spacing: 3) {
-                Text(title).font(.cuSubhead).foregroundStyle(CU.C.text)
-                Text(body).font(.cuCallout).foregroundStyle(CU.C.textSoft)
-                    .fixedSize(horizontal: false, vertical: true)
-            }
-            Spacer(minLength: 0)
-        }
-        .padding(CU.S.md)
-        .cuCard(radius: CU.R.md, fill: CU.C.surface.opacity(0.85))
-    }
-
-    private func pickerPage(title: String, subtitle: String, symbol: String, selection: Binding<String?>) -> some View {
-        VStack(alignment: .leading, spacing: CU.S.md) {
-            VStack(alignment: .leading, spacing: 6) {
-                Image(systemName: symbol)
-                    .font(.system(size: 18, weight: .bold))
-                    .foregroundStyle(CU.C.brand)
-                    .frame(width: 42, height: 42)
-                    .background(Circle().fill(CU.C.brandSoft))
-                Text(title).font(.cuTitle).foregroundStyle(CU.C.text)
-                Text(subtitle).font(.cuCallout).foregroundStyle(CU.C.textSoft)
-                    .fixedSize(horizontal: false, vertical: true)
-            }
-            .padding(.top, CU.S.md)
-            .cuGutter()
-
-            CountryPickerList(selection: selection)
-        }
-    }
-}
-
-// MARK: - Decorative fan of flags on the welcome screen
-
-private struct FlagFan: View {
-    @Environment(ContentStore.self) private var content
-    @State private var appeared = false
-
-    private var ids: [String] {
-        let wanted = ["jp", "br", "fr", "ma", "in", "it", "mx"]
-        let available = wanted.filter { content.byId[$0] != nil }
-        if available.count >= 5 { return available }
-        return Array(content.countries.prefix(7).map(\.id))
-    }
-
-    var body: some View {
-        ZStack {
-            ForEach(Array(ids.enumerated()), id: \.element) { i, id in
-                let mid = Double(ids.count - 1) / 2
-                let offset = Double(i) - mid
-                FlagView(id: id, width: 92, corner: 14, shadow: true)
-                    .rotationEffect(.degrees(appeared ? offset * 9 : 0))
-                    .offset(x: appeared ? offset * 46 : 0, y: appeared ? abs(offset) * 9 : 0)
-                    .zIndex(-abs(offset))
-                    .opacity(appeared ? 1 : 0)
-                    .animation(CU.A.hero.delay(Double(i) * 0.06), value: appeared)
-            }
-        }
-        .onAppear { appeared = true }
-        .accessibilityHidden(true)
-    }
 }
 
 // MARK: - Reusable country picker

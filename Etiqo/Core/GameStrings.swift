@@ -148,9 +148,15 @@ enum GameStrings {
     /// Which token to take out. Shortest first, because function words are short in most of these
     /// languages and are the ones worth drilling; then the token that occurs in the most other
     /// strings; then the first. Deterministic, so a replayed stop asks the same gap.
+    ///
+    /// A token with no letters in it is never the gap. Nine of the 119 languages write a two form
+    /// word as "this / that", and since the ranking is shortest first the slash won every time:
+    /// "alstublieft ____ alsjeblieft" with four punctuation marks to choose between.
     static func clozeIndex(for string: UsableString, inventory: [String: Int]) -> Int? {
         guard string.tokens.count >= 3 else { return nil }
-        let ranked = string.tokens.enumerated().sorted { a, b in
+        let ranked = string.tokens.enumerated()
+            .filter { !AnswerChecker.normalise($0.element).isEmpty }
+            .sorted { a, b in
             if a.element.count != b.element.count { return a.element.count < b.element.count }
             let ca = inventory[a.element] ?? 0, cb = inventory[b.element] ?? 0
             if ca != cb { return ca > cb }

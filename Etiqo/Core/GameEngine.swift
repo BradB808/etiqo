@@ -38,11 +38,9 @@ final class SessionEngine {
 
     /// The curriculum gate for regenerated questions. A retry is a fresh question over an item the
     /// learner has already met, but its decoys are drawn anew, so they have to respect the same
-    /// rule the original did. Nil for a review session, where everything in the queue is by
-    /// definition already taught and the whole language is fair game.
-    private var gateTokens: Set<String>? {
-        stop.map { course.taughtTokens(at: $0) }
-    }
+    /// rule the original did. A session with no stop behind it is a warm-up or a refresh, and
+    /// there the ledger comes from the learner's own memory instead of from the route.
+    private let gate: Curriculum
 
     private(set) var queue: [Exercise]
     private(set) var index: Int = 0
@@ -95,6 +93,7 @@ final class SessionEngine {
          now: Date = Date()) {
         self.course = course
         self.stop = stop
+        self.gate = stop.map { course.curriculum(at: $0) } ?? course.curriculum(reviewed: memory)
         self.tier = tier
         self.kind = kind
         self.queue = exercises
@@ -337,7 +336,7 @@ final class SessionEngine {
                                                avoiding: avoiding,
                                                far: false,
                                                salt: "requeue.\(ex.id).\(requeueCounts[ex.id] ?? 1)",
-                                               taughtTokens: gateTokens)
+                                               gate: gate)
             ?? ExerciseFactory.reshuffled(ex, salt: "requeue\(requeueCounts[ex.id] ?? 1)")
         requeuedIds.insert(fresh.id)
         requeueCounts[fresh.id] = requeueCounts[ex.id] ?? 1
@@ -403,7 +402,7 @@ final class SessionEngine {
                                                          avoiding: avoiding,
                                                          far: true,
                                                          salt: "\(stop?.id ?? kind.rawValue)|closer|\(offset)",
-                                                         taughtTokens: gateTokens)
+                                                         gate: gate)
             else { continue }
             for key in fresh.itemKeys { kindsAsked[key, default: []].insert(fresh.kind) }
             queue[slot] = fresh

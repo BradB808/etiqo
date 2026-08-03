@@ -928,43 +928,141 @@ extension Course {
 
 // MARK: - The curriculum gate
 //
-// Nothing may be asked about before the course has taught it. `Stop` already carried the ledger,
-// `reviewWordIds` for everything taught earlier plus `newWordIds` for what this stop teaches, and
-// nothing ever read it. That is how a learner four words into Japanese was asked which particle
-// was missing from a sentence, with three decoys drawn from the forty-six words they had not met.
+// Nothing may be asked about before the course has taught it. `Stop` already carried half the
+// ledger, `reviewWordIds` for everything taught earlier plus `newWordIds` for what this stop
+// teaches, and nothing ever read it. That is how a learner four words into Japanese was asked
+// which particle was missing from a sentence, with three decoys drawn from the forty-six words
+// they had not met.
 //
-// These two live on `Course` rather than inside the exercise factory because the engine needs the
-// same answer when it regenerates a missed question, and two copies of this rule would drift.
+// The ledger lives on `Course` rather than inside the exercise factory because three callers need
+// the same answer: the factory when it fills a stop, the engine when it regenerates a missed item,
+// and the self test when it proves the rule held. A second copy would drift, and the copy that
+// drifted would be the one saying the bug was fixed.
+
+/// Everything a course has taught by the time a given stop runs, its own new material included.
+///
+/// A stop teaches before it tests: the planner emits the card, and `ExerciseFactory.cardGap` keeps
+/// the question away from it. So a stop's own words, characters, strings and grammar points count
+/// as taught inside that stop, and nothing from any later stop ever does.
+struct Curriculum: Hashable {
+    var wordIds: Set<String> = []
+    /// Characters taught *as characters*, by a script row or a sounds card. Deliberately not the
+    /// same as every character the learner has seen inside a word: a glyph question asks for a
+    /// reading, and only the row that states the reading teaches it.
+    var chars: Set<String> = []
+    var phraseIds: Set<String> = []
+    var stringIds: Set<String> = []
+    /// Normalised, because that is the form every comparison against learner input uses.
+    var tokens: Set<String> = []
+    var pointIds: Set<String> = []
+    /// A review or warm-up session ranges over the whole course, where everything in the queue is
+    /// by definition already met. Spelled as a flag rather than an optional so no builder has to
+    /// carry `Set<String>?` and no call site can forget to unwrap it.
+    var isOpen = false
+
+    static let open = Curriculum(isOpen: true)
+
+    func teaches(word id: String) -> Bool { isOpen || wordIds.contains(id) }
+    func teaches(word w: LexWord) -> Bool { teaches(word: w.id) }
+    func teaches(char c: String) -> Bool { isOpen || chars.contains(c) }
+    func teaches(char c: ScriptChar) -> Bool { teaches(char: c.c) }
+    func teaches(phrase id: String) -> Bool { isOpen || phraseIds.contains(id) }
+    func teaches(string id: String) -> Bool { isOpen || stringIds.contains(id) }
+    func teaches(point id: String) -> Bool { isOpen || pointIds.contains(id) }
+
+    /// A token with no letters in it is punctuation the shipped string carries verbatim, not a
+    /// word anybody has to learn: nine languages write "please" as two forms separated by a
+    /// slash, and Dutch alstublieft / alsjeblieft is one string with three tokens.
+    func teaches(token t: String) -> Bool {
+        let key = AnswerChecker.normalise(t)
+        return isOpen || key.isEmpty || tokens.contains(key)
+    }
+
+    /// Every token of this string has been met. What a tray or an option list may hold.
+    func teachesEveryToken(of s: UsableString) -> Bool {
+        isOpen || s.tokens.allSatisfy { teaches(token: $0) }
+    }
+}
 
 extension Course {
 
-    /// Every word the learner has met by the time this stop runs, its own new words included.
-    func taughtWordIds(at stop: Stop) -> Set<String> {
-        Set(stop.reviewWordIds).union(stop.newWordIds)
-    }
-
-    /// Strings the course may draw on here. A word's own string counts once that word is taught;
-    /// a multi-word phrase counts only once every word in it is taught, because teaching a
-    /// sentence does not teach the pieces it is built from.
-    func taughtStrings(at stop: Stop) -> [UsableString] {
-        let taught = taughtWordIds(at: stop)
-        return capabilities.strings.filter { s in
-            guard let wordId = s.wordId else { return false }
-            return taught.contains(wordId)
-        }
-    }
-
-    /// The individual tokens the learner has met, normalised for comparison. A cloze removes one
-    /// token and asks for it back, so that token has to be taught in its own right rather than
-    /// merely appearing inside a sentence that was shown once.
-    func taughtTokens(at stop: Stop) -> Set<String> {
-        var out: Set<String> = []
-        for s in taughtStrings(at: stop) {
-            for token in s.tokens {
-                let key = AnswerChecker.normalise(token)
-                if !key.isEmpty { out.insert(key) }
+    /// The ledger at a given stop. Walks the route in stop order and stops at this one inclusive,
+    /// which is why it reads `index` rather than trusting any single stop's own fields.
+    func curriculum(at stop: Stop) -> Curriculum {
+        var c = Curriculum()
+        c.wordIds = Set(stop.reviewWordIds)
+        for s in stops where s.index <= stop.index {
+            c.wordIds.formUnion(s.newWordIds)
+            c.phraseIds.formUnion(s.phraseIds)
+            c.stringIds.formUnion(s.stringIds)
+            c.pointIds.formUnion(s.pointIds)
+            // Script rows and sounds cards are the only places a character is taught with its
+            // reading attached. A character glimpsed inside a word is not one the learner can be
+            // asked to read back.
+            if s.kind == .script || s.kind == .sounds {
+                for ch in s.characters { c.chars.insert(ch.c) }
             }
         }
-        return out
+        for s in taughtStrings(curriculum: c) {
+            c.stringIds.insert(s.id)
+            for token in s.tokens {
+                let key = AnswerChecker.normalise(token)
+                if !key.isEmpty { c.tokens.insert(key) }
+            }
+        }
+        return c
+    }
+
+    /// Strings the course may draw on. A lexicon word's own string counts once that word is
+    /// taught, a phrase's string once the Read the room stop carrying it has run, and a sentence
+    /// stop's own strings once that stop has shown their cards. Nothing else: teaching a sentence
+    /// does not teach a different sentence.
+    func taughtStrings(curriculum c: Curriculum) -> [UsableString] {
+        guard !c.isOpen else { return capabilities.strings }
+        return capabilities.strings.filter { s in
+            if c.stringIds.contains(s.id) { return true }
+            if let wordId = s.wordId { return c.wordIds.contains(wordId) }
+            if let phraseId = s.phraseId { return c.phraseIds.contains(phraseId) }
+            return false
+        }
+    }
+
+    func taughtStrings(at stop: Stop) -> [UsableString] {
+        taughtStrings(curriculum: curriculum(at: stop))
+    }
+
+    /// The ledger for a session that is not standing on a stop: the daily warm-up, the course
+    /// header's Refresh, and any regeneration inside them.
+    ///
+    /// Derived from the learner's own memory rather than from the route, because a warm-up is
+    /// composed across courses and has no position on any of them. A key only enters memory by
+    /// being graded, so its presence is proof the item was met. Treating a review session as
+    /// unrestricted was the last hole in the rule: the item asked about was always one the learner
+    /// had met, and its three distractors were drawn from the whole language.
+    func curriculum(reviewed memory: [String: ItemMemory]) -> Curriculum {
+        var c = Curriculum()
+        for key in memory.keys {
+            switch ItemKey.kind(of: key) {
+            case .word:
+                if let id = ItemKey.wordId(from: key) { c.wordIds.insert(id) }
+            case .character:
+                let parts = key.split(separator: ":", maxSplits: 2, omittingEmptySubsequences: false)
+                if parts.count == 3 { c.chars.insert(String(parts[2])) }
+            case .phrase:
+                c.phraseIds.insert(key)
+            case .grammar:
+                if let id = ItemKey.pointId(from: key) { c.pointIds.insert(id) }
+            case .string, .tip, .unknown:
+                break
+            }
+        }
+        for s in taughtStrings(curriculum: c) {
+            c.stringIds.insert(s.id)
+            for token in s.tokens {
+                let key = AnswerChecker.normalise(token)
+                if !key.isEmpty { c.tokens.insert(key) }
+            }
+        }
+        return c
     }
 }

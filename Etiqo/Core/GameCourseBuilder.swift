@@ -63,8 +63,13 @@ enum CourseBuilder {
         let remainingRuns = Array(runs.dropFirst(2))
 
         let situationPlan = situationPlan(phrases: phrases)
+        var phraseLegs: [String: Int] = [:]
+        for (legIndex, assigned) in situationPlan {
+            for phrase in assigned { phraseLegs[phrase.id] = legIndex }
+        }
         let sentencePlan = sentencePlan(strings: capabilities.strings,
-                                        supported: capabilities.supports(.sentenceBuild))
+                                        supported: capabilities.supports(.sentenceBuild),
+                                        phraseLegs: phraseLegs)
         let grammarPlan = grammarPlan(pack: capabilities.pack)
         var index = 0
         var taught: [String] = []
@@ -89,6 +94,9 @@ enum CourseBuilder {
             let sizes = chunkSizes(total: words.count, maxPer: wordsPerStop)
             var cursor = 0
             var teaching: [Stop] = []
+            // How much the learner already has behind them, counted stop by stop rather than leg
+            // by leg. It decides how long this stop can honestly be.
+            var known = taught.count
             for (i, size) in sizes.enumerated() {
                 let chunk = Array(words[cursor..<min(cursor + size, words.count)])
                 cursor += size
@@ -98,9 +106,10 @@ enum CourseBuilder {
                                      title: chunk.first?.english.capitalizedFirst ?? spec.title,
                                      subtitle: "\(chunk.count) new words",
                                      index: 0,
-                                     slotCount: teachingSlots(newWords: chunk.count),
+                                     slotCount: teachingSlots(newWords: chunk.count, known: known),
                                      newWordIds: chunk.map(\.id),
                                      categories: [spec.category]))
+                known += chunk.count
             }
 
             // Script stops for this leg, dealt round robin so no leg is all alphabet.
@@ -450,22 +459,48 @@ enum CourseBuilder {
         let chars: [ScriptChar]
     }
 
+    /// A four way needs the answer plus three characters the learner has already met, so a run of
+    /// fewer than four cannot carry a single honest question of its own.
+    static let minCharsPerRun = 4
+
     /// Rows of six or fewer stay whole. A row of 23 (Khmer, Lao, Burmese) splits 6/6/6/5.
     /// Scripts are consumed in `scriptIds` order, so Japanese does all of hiragana, then
     /// katakana, then kanji, rather than mixing three systems in one stop.
+    ///
+    /// A row too short to fill a four way is folded into the next one. Mongolian Cyrillic opens
+    /// with a two character row, "Extra letters", and under the curriculum gate that stop shipped
+    /// as a row card and nothing else: one of its two characters is the answer, the other is the
+    /// only legal distractor, and the rest of the alphabet has not been taught yet.
     static func scriptRuns(_ scripts: [WritingScript]) -> [ScriptRun] {
         var out: [ScriptRun] = []
         for script in scripts {
-            for row in script.rows {
-                let sizes = chunkSizes(total: row.chars.count, maxPer: charsPerStop)
+            var heldChars: [ScriptChar] = []
+            var heldLabels: [String] = []
+            var heldNote = ""
+            for (i, row) in script.rows.enumerated() {
+                let chars = heldChars + row.chars
+                let labels = heldLabels + [row.label]
+                let note = heldNote.isEmpty ? row.note : heldNote
+                let isLast = i == script.rows.count - 1
+                if chars.count < minCharsPerRun, !isLast {
+                    heldChars = chars
+                    heldLabels = labels
+                    heldNote = note
+                    continue
+                }
+                heldChars = []
+                heldLabels = []
+                heldNote = ""
+                let label = labels.filter { !$0.isEmpty }.joined(separator: " and ")
+                let sizes = chunkSizes(total: chars.count, maxPer: charsPerStop)
                 var cursor = 0
                 for size in sizes {
-                    let chunk = Array(row.chars[cursor..<min(cursor + size, row.chars.count)])
+                    let chunk = Array(chars[cursor..<min(cursor + size, chars.count)])
                     cursor += size
                     guard !chunk.isEmpty else { continue }
                     out.append(ScriptRun(script: script,
-                                         rowLabel: row.label,
-                                         rowNote: row.note,
+                                         rowLabel: label,
+                                         rowNote: note,
                                          chars: chunk))
                 }
             }
@@ -518,7 +553,15 @@ enum CourseBuilder {
     ///
     /// `min(6, usableStrings / 3)`, so the median course (13 strings) gets 4 and the richest are
     /// capped at 6. A course below three strings gets none, and nothing announces their absence.
-    static func sentencePlan(strings: [UsableString], supported: Bool) -> [Int: [UsableString]] {
+    ///
+    /// A string may only land on a leg that has already taught what it is made of. The old version
+    /// fell back to "anything left in the pool" when the leg's own theme was exhausted, which put
+    /// the Japanese for "I'm lost" on the directions leg while the word itself is taught on the
+    /// emergency leg six stops later: the card showed it, the build then graded a word the learner
+    /// had not met, and the route had no way of knowing.
+    static func sentencePlan(strings: [UsableString],
+                             supported: Bool,
+                             phraseLegs: [String: Int] = [:]) -> [Int: [UsableString]] {
         guard supported, strings.count >= 3 else { return [:] }
         let stopCount = min(6, strings.count / 3)
         guard stopCount > 0 else { return [:] }
@@ -533,15 +576,28 @@ enum CourseBuilder {
             let category = spine[legIndex].category
             var picked: [UsableString] = []
             for _ in 0..<3 {
-                guard !pool.isEmpty else { break }
-                // The leg's own theme first, then anything. An unassignable string still gets
-                // taught rather than being dropped for not matching a category.
-                let j = pool.firstIndex { $0.category == category } ?? 0
+                let eligible = pool.indices.filter { taughtBy(pool[$0], phraseLegs) <= legIndex }
+                guard !eligible.isEmpty else { break }
+                // The leg's own theme first, then anything else already behind the learner.
+                let j = eligible.first { pool[$0].category == category } ?? eligible[0]
                 picked.append(pool.remove(at: j))
             }
             if !picked.isEmpty { plan[legIndex] = picked }
         }
         return plan
+    }
+
+    /// The first leg whose sentence stop may use this string. A lexicon word is taught by the
+    /// teaching stops of the leg carrying its category, and those run before that leg's sentence
+    /// stop, so the same leg qualifies. A phrase is taught by Read the room, which is appended
+    /// *after* the sentence stop, so its leg does not: the next one does. `spine.count` means
+    /// never, which keeps an unassignable string off every sentence stop rather than on the wrong
+    /// one.
+    private static func taughtBy(_ s: UsableString, _ phraseLegs: [String: Int]) -> Int {
+        if let phraseId = s.phraseId { return phraseLegs[phraseId].map { $0 + 1 } ?? spine.count }
+        guard let category = s.category,
+              let i = spine.firstIndex(where: { $0.category == category }) else { return spine.count }
+        return i
     }
 
     /// Grammar stops, pack courses only. Points go on the leg their own `legHint` names, and
@@ -715,10 +771,23 @@ enum CourseBuilder {
         return (0..<n).map { base + ($0 < rem ? 1 : 0) }
     }
 
-    /// `2n + 4`: two touches of each new word, one match up, one odd one out or cloze, and two
-    /// closers. Twelve for the usual four word stop, and it is the exact number the planner's
-    /// feasibility test needs to fit three touches of a word at a gap of four.
-    static func teachingSlots(newWords: Int) -> Int { min(14, 4 + 2 * newWords) }
+    /// `2n` for two touches of each new word, plus the extras a stop can only build when the
+    /// learner has something behind them.
+    ///
+    /// The old flat `2n + 4` assumed a match up, an odd one out or a cloze, and two closers were
+    /// always available. Under the curriculum gate none of them are on the first teaching stop of
+    /// a course: the match up wants three pairs and there are only four words in the world, the
+    /// odd one out wants a word from a theme the route has not reached, and a closer wants a word
+    /// whose ladder still has a rung left. Twelve slots there described a lesson the curriculum
+    /// cannot honestly fill, and the stop reported itself two thirds empty for doing the right
+    /// thing.
+    static func teachingSlots(newWords: Int, known: Int) -> Int {
+        var extras = 0
+        if known >= 2 { extras += 1 }   // a match up: one new word and two already known
+        if known >= 4 { extras += 2 }   // two closers, at the level the learner has earned
+        if known >= 8 { extras += 1 }   // an odd one out, once a second theme exists to draw on
+        return min(14, 2 * newWords + extras)
+    }
 
     /// Two slots a word, floored at six so a checkpoint is still a checkpoint and capped at twelve
     /// so the ten word numbers leg does not run twenty items long. The floor is reached by the

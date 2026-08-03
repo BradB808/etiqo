@@ -5,12 +5,15 @@ import Foundation
 ///
 /// Three of the 119 courses had ever been driven by hand. The other 116 were an assumption, and
 /// this is what turns that assumption into a number. It answers one question per language: does
-/// this course build, and is every exercise it can produce actually answerable?
+/// this course build, is every exercise it can produce actually answerable, and does it only ever
+/// ask about material the route has already taught?
 ///
-/// It sits beside `GameSelfCheck`, which reports corpus wide statistics (position bias, escalation
-/// ladders, string pool sanity) as one aggregate. This one reports a verdict per language, which
-/// is the thing nobody had: an aggregate that says "0 failures" hides which of the 119 courses was
-/// actually walked, and an aggregate that says "40 failures" does not say whose.
+/// It used to sit beside `GameSelfCheck`, which walked the same 119 courses over the same three
+/// tiers and reported a corpus wide aggregate instead of a per language verdict. Two harnesses
+/// meant two definitions of a pass, and the four checks that were genuinely only in that one
+/// (escalation ladders, string pool sanity, verbatim repeats, position bias) now live here. An
+/// aggregate that says "0 failures" hides which of the 119 courses was actually walked; a list
+/// that says PASS 119 times does not.
 ///
 /// DEBUG only, and never on a normal launch: it builds 119 courses across three tiers and drives
 /// a real `SessionEngine` over every stop, which is minutes of work.
@@ -34,6 +37,12 @@ enum GameSelfTest {
         case grading        // 6. the checker accepts the right answer and rejects a wrong one
         case grammarPack    // 7. grammar exercises only where a pack was actually loaded
         case persistence    // 8. a pre-game save file still decodes
+        case curriculum     // 9. nothing is asked about before the route has taught it
+        case escalation     // 10. an item's second touch in a stop sits above its first
+        case stringPool     // 11. every shipped string is text the bundle actually contains
+        case verbatim       // 12. no identical prompt with an identical option ordering
+        case feasibility    // 13. the touches a stop asks for can legally fit in its length
+        case positionBias   // 14. the correct answer is not biased toward one tap position
     }
 
     struct Failure {
@@ -60,6 +69,7 @@ enum GameSelfTest {
         var hasPack = false
         var coverage: [CoverageSample] = []
         var failures: [Failure] = []
+        var indexHistogram = [0, 0, 0, 0]
         var passed: Bool { failures.isEmpty }
     }
 
@@ -69,6 +79,9 @@ enum GameSelfTest {
         /// makes sense across the whole corpus.
         var globalFailures: [Failure] = []
         var missingCodes: [String] = []
+        /// Correct answer index over every four option question built, corpus wide. Position bias
+        /// is only visible in aggregate, which is why it cannot be a per language check.
+        var indexHistogram = [0, 0, 0, 0]
 
         var checked: Int { results.count }
         var passing: Int { results.filter(\.passed).count }
@@ -95,7 +108,27 @@ enum GameSelfTest {
             }
             report.results.append(audit(course, content: content, tiers: tiers))
         }
+        for r in report.results {
+            for (i, n) in r.indexHistogram.enumerated() { report.indexHistogram[i] += n }
+        }
+        report.globalFailures += positionBiasFailures(report.indexHistogram)
         return report
+    }
+
+    /// 14. Position bias. A learner who notices that the answer is rarely in slot four starts
+    /// playing the layout rather than the language, so this is asserted over the whole corpus
+    /// rather than sampled. Ten percent off uniform is the line: below that a run of 119 courses
+    /// is just noise, above it there is a builder putting the answer somewhere.
+    private static func positionBiasFailures(_ histogram: [Int]) -> [Failure] {
+        let total = histogram.reduce(0, +)
+        guard total > 0 else { return [] }
+        let expected = Double(total) / 4
+        return histogram.enumerated().compactMap { i, count in
+            let drift = abs(Double(count) - expected) / expected
+            guard drift > 0.10 else { return nil }
+            return Failure(check: .positionBias, code: "-", site: "all courses",
+                           detail: "index \(i) holds \(count) of \(total), \(Int(drift * 100))% off uniform")
+        }
     }
 
     // MARK: One course
@@ -207,8 +240,30 @@ enum GameSelfTest {
                                               exercises: exercises, memory: memory) {
                     fail(.grading, site, detail)
                 }
+
+                // 9. The curriculum gate. The one the owner found by playing.
+                let gate = course.curriculum(at: stop)
+                for detail in curriculumFailures(exercises, course: course, gate: gate) {
+                    fail(.curriculum, site, detail)
+                }
+
+                // 10, 12, 13. Escalation, verbatim repeats and feasibility, folded in from the
+                // harness this one replaced.
+                for detail in escalationFailures(exercises) { fail(.escalation, site, detail) }
+                for detail in verbatimFailures(exercises) { fail(.verbatim, site, detail) }
+                for detail in feasibilityFailures(exercises) { fail(.feasibility, site, detail) }
+
+                for ex in exercises {
+                    guard let c = ex.choice, c.options.count == 4,
+                          c.options.indices.contains(c.correctIndex) else { continue }
+                    r.indexHistogram[c.correctIndex] += 1
+                }
             }
         }
+
+        // 11. The string pool. Per course rather than per stop: it is a property of the bundle,
+        // and asserting it once per stop per tier said the same thing four hundred times.
+        for detail in stringPoolFailures(course) { fail(.stringPool, course.code, detail) }
 
         r.failures = fails
         return r
@@ -482,6 +537,296 @@ enum GameSelfTest {
         return nil
     }
 
+    // MARK: 9. The curriculum gate
+
+    /// Everything the learner is legitimately able to read at this point on the route, indexed the
+    /// way the checks below need it.
+    ///
+    /// Built once per stop rather than per exercise: a course with fifty words, a hundred strings
+    /// and a script produces a few thousand entries, and rebuilding that for every option of every
+    /// question turned a two minute run into a twenty minute one.
+    private struct Legible {
+        var displays: Set<String> = []
+        var tilePieces: Set<String> = []
+    }
+
+    private static func legible(_ course: Course, _ gate: Curriculum) -> Legible {
+        var out = Legible()
+
+        func display(_ s: String) {
+            let key = AnswerChecker.normalise(s)
+            if !key.isEmpty { out.displays.insert(key) }
+        }
+        func piece(_ s: String) {
+            let key = AnswerChecker.normalise(s)
+            if !key.isEmpty { out.tilePieces.insert(key) }
+        }
+
+        for word in course.lexicon.words where gate.teaches(word: word) {
+            display(word.native)
+            display(word.roman)
+            piece(word.native)
+            piece(word.roman)
+            for part in TileSplit.split(word)?.parts ?? [] { piece(part) }
+        }
+        for phrase in course.phrases where gate.teaches(phrase: phrase.id) {
+            display(phrase.phrase.native)
+            display(phrase.phrase.roman)
+            for token in phrase.phrase.native.split(separator: " ") { piece(String(token)) }
+        }
+        for s in course.capabilities.strings where gate.teaches(string: s.id) {
+            display(s.display)
+            display(s.native ?? "")
+            for token in s.tokens { piece(token) }
+        }
+        for c in gate.chars {
+            display(c)
+            piece(c)
+        }
+        // A pack's own frames and forms are reviewed text attached to a grammar point, and the
+        // point's card is what teaches them. Only the points already reached count.
+        if let pack = course.pack {
+            for point in pack.points where gate.teaches(point: point.id) {
+                for pattern in pack.patterns(for: point.id) {
+                    for token in pattern.frameTokens where !token.contains(GrammarPattern.slotToken) {
+                        piece(token)
+                    }
+                }
+                for form in pack.forms(for: point.id) {
+                    for variant in form.variants { display(variant.native); piece(variant.native) }
+                }
+            }
+        }
+        return out
+    }
+
+    /// What a graded exercise puts in front of the learner, resolved back to the items the course
+    /// either has or has not taught yet.
+    ///
+    /// Resolved by option id, never by reading the text on screen. Every builder stamps its options
+    /// with the id of the thing they came from (`LexWord.id`, `ScriptChar.id`, `tok:<token>`, the
+    /// phrase key), so the mapping is exact. Matching on text would be a guess, and a guess inside
+    /// a harness is worse than no harness: it reports green for the wrong reason.
+    ///
+    /// What deliberately does *not* count as a violation, decided rather than overlooked:
+    ///
+    ///   * Ungraded cards. A present card, a script row and a grammar note are how teaching
+    ///     happens; a stop's own card for a word is what makes that word taught inside that stop.
+    ///   * English on screen. A gloss, a pronunciation tip, a lexicon note, a country's greeting
+    ///     custom and a pack's teach line are not items in the learner's target language, and the
+    ///     owner's rule names words, tokens, characters and grammar points.
+    ///   * A misspelling manufactured as a distractor by `spellingChoice`. It is not a word the
+    ///     course could ever teach; what is checked there is that the *right* spelling belongs to
+    ///     a word already taught.
+    private static func curriculumFailures(_ exercises: [Exercise],
+                                           course: Course,
+                                           gate: Curriculum) -> [String] {
+        var out: [String] = []
+        let readable = legible(course, gate)
+        let chars = Dictionary(
+            (course.scripts.flatMap { $0.rows.flatMap(\.chars) }
+             + (course.latinVariant?.chars ?? [])).map { ($0.id, $0) },
+            uniquingKeysWith: { a, _ in a })
+
+        for ex in exercises where ex.isGraded {
+            let where_ = ex.kind.rawValue
+
+            // The keys the exercise says it grades.
+            for key in ex.itemKeys {
+                switch ItemKey.kind(of: key) {
+                case .word:
+                    if let id = ItemKey.wordId(from: key), !gate.teaches(word: id) {
+                        out.append("\(where_) grades untaught word \(id)")
+                    }
+                case .character:
+                    let parts = key.split(separator: ":", maxSplits: 2, omittingEmptySubsequences: false)
+                    if parts.count == 3, !gate.teaches(char: String(parts[2])) {
+                        out.append("\(where_) grades untaught character \(parts[2])")
+                    }
+                case .string:
+                    if !gate.teaches(string: key) {
+                        out.append("\(where_) grades untaught string \(key)")
+                    }
+                case .grammar:
+                    if let id = ItemKey.pointId(from: key), !gate.teaches(point: id) {
+                        out.append("\(where_) grades untaught grammar point \(id)")
+                    }
+                case .phrase:
+                    if !gate.teaches(phrase: key) {
+                        out.append("\(where_) grades untaught phrase \(key)")
+                    }
+                case .tip, .unknown:
+                    break
+                }
+            }
+
+            // Every token of a sentence, cloze or order fix, correct answer and prompt alike.
+            switch ex.detail {
+            case .cloze(let d):
+                for token in d.tokens where !gate.teaches(token: token) {
+                    out.append("\(where_) prompt holds untaught token \"\(token)\"")
+                }
+            case .orderFix(let d):
+                for token in d.correctTokens where !gate.teaches(token: token) {
+                    out.append("\(where_) prompt holds untaught token \"\(token)\"")
+                }
+            case .sentence(let d):
+                for token in d.tokens where !gate.teaches(token: token) {
+                    out.append("\(where_) prompt holds untaught token \"\(token)\"")
+                }
+            case nil:
+                break
+            }
+
+            switch ex.content {
+            case .choice(let c):
+                for option in c.options {
+                    if let word = course.word(option.id) {
+                        if !gate.teaches(word: word) {
+                            out.append("\(where_) offers untaught word \(word.native) (\(word.english))")
+                        }
+                    } else if option.id.hasPrefix("tok:") {
+                        let token = String(option.id.dropFirst(4))
+                        if !gate.teaches(token: token) {
+                            out.append("\(where_) offers untaught token \"\(token)\"")
+                        }
+                    } else if let phrase = course.phrase(option.id) {
+                        if !gate.teaches(phrase: phrase.id) {
+                            out.append("\(where_) offers untaught phrase \(phrase.phrase.native)")
+                        }
+                    } else if let char = chars[option.id] {
+                        if !gate.teaches(char: char) {
+                            out.append("\(where_) offers untaught character \(char.c)")
+                        }
+                    }
+                }
+                // Native text the learner has to parse before they can answer at all. A prompt is
+                // not a card: nothing on this screen teaches what it says.
+                if c.prompt.isNativeDisplay, ex.detail == nil,
+                   !readable.displays.contains(AnswerChecker.normalise(c.prompt.display)) {
+                    out.append("\(where_) prompt shows untaught native text \"\(c.prompt.display)\"")
+                }
+                // Spelling choice carries no item key and its distractors are misspellings that
+                // resolve to nothing, so the one thing worth asserting is asserted by hand: the
+                // right answer has to be a word the route has already put on screen.
+                if ex.kind == .spellingChoice,
+                   !readable.displays.contains(AnswerChecker.normalise(c.correct.text)) {
+                    out.append("spellingChoice asks how to spell \"\(c.correct.text)\", which is untaught")
+                }
+
+            case .tiles(let t):
+                // A tile with no letters in it is punctuation carried verbatim from the shipped
+                // string, the same exemption `Curriculum.teaches(token:)` makes.
+                for tile in t.tiles {
+                    let key = AnswerChecker.normalise(tile.text)
+                    if !key.isEmpty, !readable.tilePieces.contains(key) {
+                        out.append("\(where_) tray holds untaught tile \"\(tile.text)\"")
+                    }
+                }
+
+            case .match(let m):
+                for pair in m.pairs {
+                    switch ItemKey.kind(of: pair.itemKey) {
+                    case .word:
+                        if let id = ItemKey.wordId(from: pair.itemKey), !gate.teaches(word: id) {
+                            out.append("matchPairs holds untaught word \(id)")
+                        }
+                    case .character:
+                        if !gate.teaches(char: pair.native) {
+                            out.append("matchPairs holds untaught character \(pair.native)")
+                        }
+                    default:
+                        break
+                    }
+                }
+
+            case .typed, .present, .scriptRow:
+                break
+            }
+        }
+        // One line per distinct violation. A stop that repeats the same untaught word in four
+        // questions is one bug, and printing it four times buries the next one.
+        var seen = Set<String>()
+        return out.filter { seen.insert($0).inserted }
+    }
+
+    // MARK: 10. Escalation
+
+    /// An item's second touch in a stop has to sit above its first. Set items hold the gap ledger
+    /// for every key they carry but are not a rung on anybody's ladder, so they are excluded.
+    private static func escalationFailures(_ exercises: [Exercise]) -> [String] {
+        var byKey: [String: [Demand]] = [:]
+        for ex in exercises where ex.isGraded && !ex.kind.isSetItem {
+            for key in ex.itemKeys { byKey[key, default: []].append(ex.kind.demand) }
+        }
+        var out: [String] = []
+        for (key, demands) in byKey.sorted(by: { $0.key < $1.key }) where demands.count > 1 {
+            for i in 1..<demands.count where demands[i] <= demands[i - 1] {
+                out.append("\(key) went D\(demands[i - 1].rawValue) then D\(demands[i].rawValue)")
+            }
+        }
+        return out
+    }
+
+    // MARK: 12. Verbatim repeats
+
+    /// The identical prompt with the identical option ordering, twice in one stop. That is what
+    /// made a requeue teach a tap position rather than a word. Two questions about different
+    /// letters may legitimately offer the same four descriptions, so the signature includes the
+    /// prompt and the items as well as the options.
+    private static func verbatimFailures(_ exercises: [Exercise]) -> [String] {
+        var seen = Set<String>()
+        var out: [String] = []
+        for (i, ex) in exercises.enumerated() {
+            guard ex.isGraded, !ex.itemKeys.isEmpty, let c = ex.choice else { continue }
+            let signature = "\(ex.kind.rawValue)|\(c.prompt.display)|"
+                + ex.itemKeys.sorted().joined(separator: ",") + "|"
+                + c.options.map(\.id).joined(separator: ">")
+            if !seen.insert(signature).inserted {
+                out.append("identical \(ex.kind.rawValue) prompt and option ordering repeated at \(i)")
+            }
+        }
+        return out
+    }
+
+    // MARK: 13. Feasibility
+
+    /// A stop that cannot be scheduled should have been shortened, not silently degraded, so the
+    /// arithmetic is asserted rather than trusted. The length the gap has to fit into is every
+    /// item, cards included, because a card is a slot.
+    private static func feasibilityFailures(_ exercises: [Exercise]) -> [String] {
+        var counts: [String: Int] = [:]
+        for ex in exercises where ex.isGraded {
+            for key in ex.itemKeys { counts[key, default: 0] += 1 }
+        }
+        guard let most = counts.values.max(), most > 1,
+              (most - 1) * SessionPlanner.minGap + 1 > exercises.count else { return [] }
+        return ["an item is touched \(most) times across \(exercises.count) items, which the gap cannot schedule"]
+    }
+
+    // MARK: 11. The string pool
+
+    /// Two to six tokens, no repeat, and the display is text the bundle actually ships. The last
+    /// one is the assertion that matters: the app never constructs native text.
+    private static func stringPoolFailures(_ course: Course) -> [String] {
+        var out: [String] = []
+        for s in course.capabilities.strings {
+            if s.tokens.count < GameStrings.minTokens || s.tokens.count > GameStrings.maxTokens {
+                out.append("\(s.id) has \(s.tokens.count) tokens")
+            }
+            if Set(s.tokens.map(AnswerChecker.normalise)).count != s.tokens.count {
+                out.append("\(s.id) repeats a token")
+            }
+            let shipped = s.isRomanised
+                ? course.lexicon.words.contains { $0.roman == s.display }
+                    || course.phrases.contains { $0.phrase.roman == s.display }
+                : course.lexicon.words.contains { $0.native == s.display }
+                    || course.phrases.contains { $0.phrase.native == s.display }
+            if !shipped { out.append("\(s.id) display is not verbatim in the bundle") }
+        }
+        return out
+    }
+
     // MARK: 8. Persistence
 
     /// `progress-v0.json` is a real pre-game save: countries, badges, streak, review queue and
@@ -569,7 +914,7 @@ enum GameSelfTest {
     static func summary(_ report: Report) -> String {
         var lines: [String] = []
         lines.append("=== GAME SELF TEST ===")
-        lines.append("\(report.passing) of \(report.checked) courses pass all eight checks"
+        lines.append("\(report.passing) of \(report.checked) courses pass every check"
                      + (report.globalFailures.isEmpty ? "" : ", plus \(report.globalFailures.count) global failure(s)"))
 
         // Per check, how many courses are clean. A single check failing on a handful of stops
@@ -629,7 +974,52 @@ enum GameSelfTest {
                 + report.globalFailures.filter { $0.check == check }.count
             return n == 0 ? nil : "\(check.rawValue) \(n)"
         }
-        lines.append(byCheck.isEmpty ? "all eight checks clean" : "failures by check: " + byCheck.joined(separator: ", "))
+        lines.append(byCheck.isEmpty ? "every check clean" : "failures by check: " + byCheck.joined(separator: ", "))
+        let total = report.indexHistogram.reduce(0, +)
+        if total > 0 {
+            let pcts = report.indexHistogram.map { String(format: "%.1f%%", Double($0) / Double(total) * 100) }
+            lines.append("correct answer position: \(pcts.joined(separator: " / ")) over \(total) four-way questions")
+        }
+        return lines.joined(separator: "\n")
+    }
+
+    /// One stop, item by item, so the running order can be read rather than trusted. This is how
+    /// the owner's own two examples get checked: the Japanese Hello stop and the Sorry stop.
+    static func dump(stopId: String, content: ContentStore, tier: ExerciseTier = .learned) -> String {
+        guard let code = stopId.split(separator: ".").first.map(String.init),
+              let course = LanguageCatalog.course(for: code, content: content),
+              let stop = course.stop(stopId) else { return "no such stop: \(stopId)" }
+        let exercises = ExerciseFactory.exercises(for: stop, in: course, tier: tier,
+                                                  countries: ExerciseFactory.countryLookup(course, content),
+                                                  foreignTips: ExerciseFactory.foreignTips(course, content))
+        let gate = course.curriculum(at: stop)
+        var lines = ["\(stopId) \"\(stop.title)\" at \(tier.title): \(exercises.count) items, "
+                     + "\(exercises.filter(\.isGraded).count) graded, slotCount \(stop.slotCount)"]
+        lines.append("taught here: \(gate.wordIds.count) words, \(gate.chars.count) characters, "
+                     + "\(gate.stringIds.count) strings, \(gate.tokens.count) tokens, "
+                     + "\(gate.phraseIds.count) phrases, \(gate.pointIds.count) grammar points")
+        for (i, ex) in exercises.enumerated() {
+            let head: String
+            switch ex.content {
+            case .present(let c):   head = "card: \(c.native.isEmpty ? c.english : c.native) / \(c.roman ?? "-") / \(c.english)"
+            case .choice(let c):    head = "\(c.prompt.instruction) [\(c.prompt.display)]"
+                + (c.prompt.displaySecondary.map { " (\($0))" } ?? "")
+                + " -> " + c.options.enumerated()
+                    .map { $0.offset == c.correctIndex ? "*\($0.element.text)" : $0.element.text }
+                    .joined(separator: " | ")
+            case .tiles(let t):     head = "\(t.instruction) [\(t.gloss)] -> \(t.answer) from "
+                + t.tiles.map(\.text).joined(separator: " ")
+            case .match(let m):     head = "\(m.instruction) over \(m.pairs.map(\.native).joined(separator: " "))"
+            case .typed(let t):     head = "\(t.instruction) [\(t.gloss)] -> \(t.answer)"
+            case .scriptRow(let r): head = "row: \(r.label) \(r.chars.map(\.c).joined(separator: " "))"
+            }
+            lines.append(String(format: "%2d  D%d  %-18@  %@",
+                                i, ex.kind.demand.rawValue,
+                                ex.kind.rawValue as NSString, head as NSString))
+        }
+        let problems = curriculumFailures(exercises, course: course, gate: gate)
+        lines.append(problems.isEmpty ? "curriculum: clean"
+                     : "curriculum: " + problems.joined(separator: "; "))
         return lines.joined(separator: "\n")
     }
 }

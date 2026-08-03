@@ -98,37 +98,28 @@ final class ContentStore {
                     self.state = .ready
                 }
                 #if DEBUG
-                // Opt in only. Either harness builds every course three times over, which is
-                // seconds of work, so neither may run on a normal launch:
+                // Opt in only. The harness builds every course three times over, which is minutes
+                // of work, so it may never run on a normal launch:
                 //   SIMCTL_CHILD_ETIQO_GAME_SELFTEST=1 xcrun simctl launch --console-pty ...
+                // ETIQO_GAME_SELFTEST_CODES narrows it to a subset, ETIQO_GAME_SELFTEST_DUMP
+                // appends one stop's running order item by item.
                 if ProcessInfo.processInfo.environment["ETIQO_GAME_SELFTEST"] == "1" {
-                    let codes = ProcessInfo.processInfo.environment["ETIQO_GAME_SELFTEST_CODES"]?
-                        .split(separator: ",").map(String.init)
+                    let env = ProcessInfo.processInfo.environment
+                    let codes = env["ETIQO_GAME_SELFTEST_CODES"]?.split(separator: ",").map(String.init)
                     let report = await MainActor.run { GameSelfTest.run(content: self, codes: codes) }
-                    let text = GameSelfTest.summary(report)
+                    var text = GameSelfTest.summary(report)
+                    for stopId in (env["ETIQO_GAME_SELFTEST_DUMP"]?.split(separator: ",").map(String.init) ?? []) {
+                        for tier in ExerciseTier.allCases {
+                            text += "\n\n" + (await MainActor.run {
+                                GameSelfTest.dump(stopId: stopId, content: self, tier: tier)
+                            })
+                        }
+                    }
                     print(text)
                     // Also to disk: a simulator run's stdout is not reliably readable from a
                     // script, and the per language pass/fail list is the whole point.
                     if let dir = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask).first {
                         try? text.write(to: dir.appendingPathComponent("game-selftest.txt"),
-                                        atomically: true, encoding: .utf8)
-                    }
-                }
-                if ProcessInfo.processInfo.environment["ETIQO_GAME_SELFCHECK"] == "1" {
-                    let codes = ProcessInfo.processInfo.environment["ETIQO_GAME_SELFCHECK_CODES"]?
-                        .split(separator: ",").map(String.init)
-                    let report = await MainActor.run { GameSelfCheck.run(content: self, codes: codes, verbose: false) }
-                    var text = "=== GAME SELF CHECK ===\n" + GameSelfCheck.summary(report)
-                    if let dumpId = ProcessInfo.processInfo.environment["ETIQO_GAME_SELFCHECK_DUMP"] {
-                        for stopId in dumpId.split(separator: ",").map(String.init) {
-                            text += "\n\n" + (await MainActor.run { GameSelfCheck.dump(stopId: stopId, content: self) })
-                        }
-                    }
-                    print(text)
-                    // Also to disk, because a simulator run's stdout is not reliably readable
-                    // from a script and the numbers are the whole point of running this.
-                    if let dir = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask).first {
-                        try? text.write(to: dir.appendingPathComponent("game-selfcheck.txt"),
                                         atomically: true, encoding: .utf8)
                     }
                 }

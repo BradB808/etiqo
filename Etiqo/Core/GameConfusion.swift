@@ -91,15 +91,23 @@ enum Confusion {
         return Array(half).sampled(count, using: &rng)
     }
 
+    /// Recency is a preference, not a constraint. A word that was the correct answer two questions
+    /// ago goes to the back of the ranking rather than out of the pool, which is what `assemble`
+    /// already does with the same set. Dropping it costs the question outright, and under the
+    /// curriculum gate the first teaching stop of a course has exactly three other words in it:
+    /// excluding two of them left one distractor and the stop lost half its questions.
     private static func rank(_ word: LexWord,
                              in pool: [LexWord],
                              scoring: (LexWord, LexWord) -> Int,
                              excluding excluded: Set<String>) -> [LexWord] {
-        pool.filter { $0.id != word.id && !excluded.contains($0.id) }
-            .map { (word: $0, score: scoring(word, $0)) }
+        let scored = pool.filter { $0.id != word.id }
+            .map { (word: $0, score: scoring(word, $0), recent: excluded.contains($0.id)) }
             // Deterministic tie break on id, so the ranking is stable between launches.
-            .sorted { $0.score != $1.score ? $0.score > $1.score : $0.word.id < $1.word.id }
-            .map(\.word)
+            .sorted {
+                if $0.recent != $1.recent { return !$0.recent }
+                return $0.score != $1.score ? $0.score > $1.score : $0.word.id < $1.word.id
+            }
+        return scored.map(\.word)
     }
 
     // MARK: Characters

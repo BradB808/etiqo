@@ -88,7 +88,8 @@ enum ExerciseFactory {
         // Seeded per stop, so a replay reshuffles rather than becoming a different lesson.
         let rng = GameRandom("\(course.code)|\(stop.id)|\(tier.rawValue)|\(salt)")
         var ctx = Context(course: course, stop: stop, tier: tier, memory: memory,
-                          countries: countries, foreignTips: foreignTips, now: now, rng: rng)
+                          countries: countries, foreignTips: foreignTips, now: now, rng: rng,
+                          gate: course.curriculum(at: stop))
 
         let built: [Exercise]
         switch stop.kind {
@@ -162,6 +163,10 @@ enum ExerciseFactory {
         let foreignTips: [String]
         let now: Date
         var rng: GameRandom
+        /// The curriculum gate for this stop, computed once. Every builder that draws from a pool
+        /// takes it, which is what makes the rule checkable at one place per pool rather than at
+        /// every call site.
+        let gate: Curriculum
         var counter = 0
 
         /// Slot index of the last graded touch of each item key, so nothing is asked twice
@@ -199,15 +204,16 @@ enum ExerciseFactory {
 
         // MARK: The curriculum gate
         //
-        // Nothing may be asked about before this course has taught it. `Stop` already carries the
-        // ledger: `reviewWordIds` is everything taught in earlier stops, `newWordIds` is what this
-        // stop teaches. Nothing consulted it, which is how a learner four words into Japanese was
-        // asked which particle was missing from a sentence, with three decoys pulled from the
-        // other forty-six words they had never seen.
+        // Nothing may be asked about before this course has taught it. `Course.curriculum(at:)`
+        // holds the ledger; these are the pools drawn from it. Before they existed, a learner four
+        // words into Japanese was asked which particle was missing from a sentence, with three
+        // decoys pulled from the other forty-six words they had never seen.
 
-        var strings: [UsableString] { course.taughtStrings(at: stop) }
-        var taughtTokens: Set<String> { course.taughtTokens(at: stop) }
+        var strings: [UsableString] { course.taughtStrings(curriculum: gate) }
         var pack: GrammarPack? { course.capabilities.pack }
+
+        /// Every word met so far, in lexicon order. The distractor pool for every word question.
+        var taughtWords: [LexWord] { course.lexicon.words.filter { gate.teaches(word: $0) } }
 
         /// The face rule window. Six slots is long enough to cover the pair block plus the two
         /// first touches, and short enough that a word met again later still shows its faces.
@@ -422,28 +428,29 @@ enum ExerciseFactory {
             switch kind {
             case .wordToMeaning:
                 return wordToMeaning(word: word, course: ctx.course, tier: ctx.tier,
-                                     idPrefix: id, rng: &ctx.rng, options: opts)
+                                     idPrefix: id, rng: &ctx.rng, gate: ctx.gate, options: opts)
             case .meaningToWord:
                 return meaningToWord(word: word, course: ctx.course, tier: ctx.tier,
-                                     idPrefix: id, rng: &ctx.rng, options: opts)
+                                     idPrefix: id, rng: &ctx.rng, gate: ctx.gate, options: opts)
             case .transliterationRead:
                 return transliteration(word: word, course: ctx.course, tier: ctx.tier,
-                                       idPrefix: id, rng: &ctx.rng)
+                                       idPrefix: id, rng: &ctx.rng, gate: ctx.gate)
             case .tileWord:
                 return tiles(word: word, course: ctx.course, tier: ctx.tier,
-                             idPrefix: id, rng: &ctx.rng)
+                             idPrefix: id, rng: &ctx.rng, gate: ctx.gate)
             case .typedRecall:
                 // Typing is a Polished tier tool, never a first meeting.
                 guard ctx.tier != .learned else { return nil }
                 return typed(word: word, course: ctx.course, tier: ctx.tier,
-                             idPrefix: id, rng: &ctx.rng)
+                             idPrefix: id, rng: &ctx.rng, gate: ctx.gate)
             case .numeralDrill, .numeralRecall:
                 return numeral(word: word, course: ctx.course, tier: ctx.tier,
                                reverse: kind == .numeralRecall, idPrefix: id,
-                               rng: &ctx.rng, options: opts)
+                               rng: &ctx.rng, gate: ctx.gate, options: opts)
             case .sentenceBuild:
                 guard let s = ctx.strings.first(where: { $0.wordId == wid }) else { return nil }
-                return sentenceBuild(s, course: ctx.course, tier: ctx.tier, idPrefix: id, rng: &ctx.rng, taughtTokens: ctx.taughtTokens)
+                return sentenceBuild(s, course: ctx.course, tier: ctx.tier, idPrefix: id,
+                                     rng: &ctx.rng, gate: ctx.gate)
             default:
                 return nil
             }
@@ -455,49 +462,50 @@ enum ExerciseFactory {
                   let sc = script.rows.flatMap(\.chars).first(where: { $0.c == char }) else { return nil }
             if kind == .spotTheCharacter {
                 return spotTheCharacter(chars: [sc], script: script, course: ctx.course,
-                                        tier: ctx.tier, idPrefix: id, rng: &ctx.rng)
+                                        tier: ctx.tier, idPrefix: id, rng: &ctx.rng, gate: ctx.gate)
             }
             return glyph(char: sc, script: script, course: ctx.course,
                          reverse: kind == .glyphRecall, tier: ctx.tier,
-                         idPrefix: id, rng: &ctx.rng, options: opts)
+                         idPrefix: id, rng: &ctx.rng, gate: ctx.gate, options: opts)
 
         case (.sentenceBuild, .string(let sid)):
             guard let s = ctx.course.capabilities.string(sid) else { return nil }
-            return sentenceBuild(s, course: ctx.course, tier: ctx.tier, idPrefix: id, rng: &ctx.rng, taughtTokens: ctx.taughtTokens)
+            return sentenceBuild(s, course: ctx.course, tier: ctx.tier, idPrefix: id,
+                                 rng: &ctx.rng, gate: ctx.gate)
 
         case (.clozeToken, .string(let sid)):
             guard let s = ctx.course.capabilities.string(sid) else { return nil }
             return clozeToken(s, course: ctx.course, tier: ctx.tier, idPrefix: id,
-                              rng: &ctx.rng, taughtTokens: ctx.taughtTokens, options: opts)
+                              rng: &ctx.rng, gate: ctx.gate, options: opts)
 
         case (.orderFix, .string(let sid)):
             guard let s = ctx.course.capabilities.string(sid) else { return nil }
             return orderFix(s, pointId: nil, course: ctx.course, tier: ctx.tier,
-                            idPrefix: id, rng: &ctx.rng, options: opts)
+                            idPrefix: id, rng: &ctx.rng, gate: ctx.gate, options: opts)
 
         case (.noteRecall, .grammarPoint(let pid)):
             guard let point = ctx.pack?.point(pid) else { return nil }
             return pointRecall(point, course: ctx.course, tier: ctx.tier, idPrefix: id,
-                               rng: &ctx.rng, options: opts)
+                               rng: &ctx.rng, gate: ctx.gate, options: opts)
 
         case (.formChoice, .grammarPoint(let pid)):
             return formChoice(pointId: pid, course: ctx.course, tier: ctx.tier, idPrefix: id,
-                              rng: &ctx.rng, options: opts)
+                              rng: &ctx.rng, gate: ctx.gate, options: opts)
 
         case (.orderFix, .grammarPoint(let pid)):
             guard let pack = ctx.pack,
                   let sid = pack.orderFixed.sampled(1, using: &ctx.rng).first,
                   let s = ctx.course.capabilities.string(sid) else { return nil }
             return orderFix(s, pointId: pid, course: ctx.course, tier: ctx.tier,
-                            idPrefix: id, rng: &ctx.rng, options: opts)
+                            idPrefix: id, rng: &ctx.rng, gate: ctx.gate, options: opts)
 
         case (.patternSwap, .grammarPoint(let pid)):
             return patternSwap(pointId: pid, course: ctx.course, tier: ctx.tier, idPrefix: id,
-                               rng: &ctx.rng)
+                               rng: &ctx.rng, gate: ctx.gate)
 
         case (.registerChoice, .grammarPoint), (.registerChoice, .phrase), (.registerChoice, .note):
             return registerChoice(course: ctx.course, tier: ctx.tier, countries: ctx.countries,
-                                  idPrefix: id, rng: &ctx.rng, options: opts)
+                                  idPrefix: id, rng: &ctx.rng, gate: ctx.gate, options: opts)
 
         case (.noteRecall, .note):
             return noteRecall(course: ctx.course, tier: ctx.tier, idPrefix: id,
@@ -511,7 +519,7 @@ enum ExerciseFactory {
             let words = members.compactMap { $0.wordId }.compactMap { ctx.course.word($0) }
             if !words.isEmpty {
                 return matchPairs(words: words, course: ctx.course, tier: ctx.tier,
-                                  idPrefix: id, rng: &ctx.rng)
+                                  idPrefix: id, rng: &ctx.rng, gate: ctx.gate)
             }
             // A character match up. The planner declares every character it carries, which is
             // what keeps it clear of the glyph drills over those same characters.
@@ -527,20 +535,22 @@ enum ExerciseFactory {
             }
             guard let sid = scriptId, let script = ctx.course.script(sid), chars.count >= 3 else { return nil }
             return matchChars(chars: chars, script: script, course: ctx.course, tier: ctx.tier,
-                              idPrefix: id, rng: &ctx.rng)
+                              idPrefix: id, rng: &ctx.rng, gate: ctx.gate)
 
         case (.oddOneOut, .set(let members)):
             let words = members.compactMap { $0.wordId }.compactMap { ctx.course.word($0) }
             guard words.count == 4, let category = ctx.stop.categories.first else { return nil }
             return oddOneOut(words: Array(words.prefix(3)), odd: words[3], category: category,
-                             course: ctx.course, tier: ctx.tier, idPrefix: id, rng: &ctx.rng)
+                             course: ctx.course, tier: ctx.tier, idPrefix: id, rng: &ctx.rng,
+                             gate: ctx.gate)
 
         case (.situationSay, .phrase(let pid)):
             guard let attributed = ctx.course.phrase(pid) else { return nil }
             let category = ctx.stop.categories.first ?? .greetings
             let scene = makeScene(attributed, country: ctx.countries[attributed.countryId], category: category)
             return situationSay(scene: scene, phrase: attributed, course: ctx.course,
-                                tier: ctx.tier, idPrefix: id, rng: &ctx.rng, options: opts)
+                                tier: ctx.tier, idPrefix: id, rng: &ctx.rng, gate: ctx.gate,
+                                options: opts)
 
         default:
             return nil
@@ -694,7 +704,7 @@ enum ExerciseFactory {
             for char in ctx.stop.characters where graded < target {
                 if let ex = letterSound(char: char, variant: variant, course: ctx.course,
                                         tier: ctx.tier, idPrefix: ctx.id(.letterSound),
-                                        rng: &ctx.rng, options: ctx.options()) {
+                                        rng: &ctx.rng, gate: ctx.gate, options: ctx.options()) {
                     out.append(ex)
                     ctx.note(ex)
                     graded += 1
@@ -709,7 +719,7 @@ enum ExerciseFactory {
                 for word in candidates where graded < target {
                     if let ex = spellingChoice(word: word, variant: variant, course: ctx.course,
                                                tier: ctx.tier, idPrefix: ctx.id(.spellingChoice),
-                                               rng: &ctx.rng) {
+                                               rng: &ctx.rng, gate: ctx.gate) {
                         out.append(ex)
                         ctx.note(ex)
                         graded += 1
@@ -778,7 +788,7 @@ enum ExerciseFactory {
 
             if let say = situationSay(scene: scene, phrase: attributed, course: ctx.course,
                                       tier: ctx.tier, idPrefix: ctx.id(.situationSay),
-                                      rng: &ctx.rng, options: ctx.options()) {
+                                      rng: &ctx.rng, gate: ctx.gate, options: ctx.options()) {
                 out.append(say)
                 ctx.note(say)
                 graded += 1
@@ -799,7 +809,7 @@ enum ExerciseFactory {
         if graded < target - 2, ctx.supports(.registerChoice),
            let ex = registerChoice(course: ctx.course, tier: ctx.tier, countries: ctx.countries,
                                    idPrefix: ctx.id(.registerChoice), rng: &ctx.rng,
-                                   options: ctx.options()) {
+                                   gate: ctx.gate, options: ctx.options()) {
             out.append(ex)
             ctx.note(ex)
             graded += 1
@@ -812,7 +822,7 @@ enum ExerciseFactory {
                 .filter { $0.phrase.native.split(separator: " ").count >= 3 }
             if let phrase = candidates.sampled(1, using: &ctx.rng).first,
                let ex = phraseTiles(phrase: phrase, course: ctx.course, tier: ctx.tier,
-                                    idPrefix: ctx.id(.tilePhrase), rng: &ctx.rng) {
+                                    idPrefix: ctx.id(.tilePhrase), rng: &ctx.rng, gate: ctx.gate) {
                 out.append(ex)
                 ctx.note(ex)
                 graded += 1
@@ -944,11 +954,11 @@ enum ExerciseFactory {
 
         let plan = SessionPlanner.plan(bill: bill,
                                        slotCount: body,
-                                       filler: wordFiller(ctx, pool: ctx.course.lexicon.words)) {
+                                       filler: wordFiller(ctx, pool: ctx.taughtWords)) {
             preferences($0, $1, ctx)
         }
         var out = realise(plan, &ctx)
-        let strongest = ctx.course.lexicon.words.sorted { ctx.mastery(of: $0) > ctx.mastery(of: $1) }
+        let strongest = ctx.taughtWords.sorted { ctx.mastery(of: $0) > ctx.mastery(of: $1) }
         out += closers(&ctx, count: ctx.stop.slotCount - out.filter(\.isGraded).count, pool: strongest)
         return out
     }
@@ -1072,8 +1082,8 @@ enum ExerciseFactory {
     /// Four words for an odd one out, chosen up front so the planner knows which keys it holds.
     private static func oddSet(_ ctx: Context, home: [LexWord]) -> PlanTarget? {
         guard ctx.supports(.oddOneOut), let category = ctx.stop.categories.first else { return nil }
-        let pool = ctx.course.lexicon.words(in: category)
-        let three = home.filter { $0.category == category }.prefix(3)
+        let pool = ctx.course.lexicon.words(in: category).filter { ctx.gate.teaches(word: $0) }
+        let three = home.filter { ctx.gate.teaches(word: $0) && $0.category == category }.prefix(3)
         let backfill = pool.filter { w in !three.contains { $0.id == w.id } }.prefix(3 - three.count)
         let chosen = Array(three) + Array(backfill)
         guard chosen.count == 3 else { return nil }
@@ -1081,9 +1091,12 @@ enum ExerciseFactory {
             other != category && !confusablePairs.contains(Set([category, other]))
         }
         var rng = GameRandom("\(ctx.stop.id)|odd")
-        guard let awayCategory = distant.sampled(1, using: &rng).first,
-              let odd = ctx.course.lexicon.words(in: awayCategory).sampled(1, using: &rng).first
-        else { return nil }
+        // The odd one is the answer. It has to be a word the learner can recognise as not
+        // belonging, which means one they have met.
+        let away = distant.flatMap { c in
+            ctx.course.lexicon.words(in: c).filter { ctx.gate.teaches(word: $0) }
+        }
+        guard let odd = away.sampled(1, using: &rng).first else { return nil }
         return .set((chosen + [odd]).map { .word($0.id) })
     }
 
@@ -1096,7 +1109,8 @@ enum ExerciseFactory {
 
     private static func closers(_ ctx: inout Context, count: Int, pool: [LexWord]) -> [Exercise] {
         guard count > 0, !pool.isEmpty else { return [] }
-        var candidates = pool
+        var candidates = pool.filter { ctx.gate.teaches(word: $0) }
+        guard !candidates.isEmpty else { return [] }
         candidates.sort { ctx.mastery(of: $0) > ctx.mastery(of: $1) }
         // Items the player actually knows. The engine tops this up with anything answered
         // correctly earlier in the session, which only improves on it.
@@ -1190,7 +1204,7 @@ enum ExerciseFactory {
                            avoiding: Set<ExerciseKind>,
                            far: Bool,
                            salt: String,
-                           taughtTokens: Set<String>? = nil) -> Exercise? {
+                           gate: Curriculum = .open) -> Exercise? {
         guard let key = exercise.itemKeys.first else { return nil }
         var rng = GameRandom("\(course.code)|\(salt)|\(key)")
         let mastery = memory[key]?.mastery(at: now) ?? 0
@@ -1212,19 +1226,23 @@ enum ExerciseFactory {
                 let made: Exercise?
                 switch kind {
                 case .tileWord:
-                    made = tiles(word: word, course: course, tier: tier, idPrefix: "\(salt).\(kind.rawValue)", rng: &rng)
+                    made = tiles(word: word, course: course, tier: tier,
+                                 idPrefix: "\(salt).\(kind.rawValue)", rng: &rng, gate: gate)
                 case .typedRecall:
                     made = tier == .learned ? nil
-                        : typed(word: word, course: course, tier: tier, idPrefix: "\(salt).\(kind.rawValue)", rng: &rng)
+                        : typed(word: word, course: course, tier: tier,
+                                idPrefix: "\(salt).\(kind.rawValue)", rng: &rng, gate: gate)
                 case .meaningToWord:
                     made = meaningToWord(word: word, course: course, tier: tier,
-                                         idPrefix: "\(salt).\(kind.rawValue)", rng: &rng, options: options)
+                                         idPrefix: "\(salt).\(kind.rawValue)", rng: &rng,
+                                         gate: gate, options: options)
                 case .transliterationRead:
                     made = transliteration(word: word, course: course, tier: tier,
-                                           idPrefix: "\(salt).\(kind.rawValue)", rng: &rng)
+                                           idPrefix: "\(salt).\(kind.rawValue)", rng: &rng, gate: gate)
                 default:
                     made = wordToMeaning(word: word, course: course, tier: tier,
-                                         idPrefix: "\(salt).\(kind.rawValue)", rng: &rng, options: options)
+                                         idPrefix: "\(salt).\(kind.rawValue)", rng: &rng,
+                                         gate: gate, options: options)
                 }
                 if let made { return made }
             }
@@ -1238,29 +1256,30 @@ enum ExerciseFactory {
             else { return nil }
             let reverse = !avoiding.contains(.glyphRecall)
             return glyph(char: char, script: script, course: course, reverse: reverse,
-                         tier: tier, idPrefix: "\(salt).glyph", rng: &rng, options: options)
+                         tier: tier, idPrefix: "\(salt).glyph", rng: &rng,
+                         gate: gate, options: options)
 
         case .string:
             guard let s = course.capabilities.string(key) else { return nil }
             if !avoiding.contains(.clozeToken), course.capabilities.supports(.clozeToken),
                let ex = clozeToken(s, course: course, tier: tier, idPrefix: "\(salt).cloze",
-                                   rng: &rng, taughtTokens: taughtTokens, options: options) {
+                                   rng: &rng, gate: gate, options: options) {
                 return ex
             }
             guard course.capabilities.supports(.sentenceBuild) else { return nil }
             return sentenceBuild(s, course: course, tier: tier, idPrefix: "\(salt).build",
-                                 rng: &rng, taughtTokens: taughtTokens)
+                                 rng: &rng, gate: gate)
 
         case .grammar:
             guard let pointId = ItemKey.pointId(from: key), let pack = course.pack,
-                  let point = pack.point(pointId) else { return nil }
+                  gate.teaches(point: pointId), let point = pack.point(pointId) else { return nil }
             if !avoiding.contains(.formChoice), course.capabilities.supports(.formChoice),
                let ex = formChoice(pointId: pointId, course: course, tier: tier,
-                                   idPrefix: "\(salt).form", rng: &rng, options: options) {
+                                   idPrefix: "\(salt).form", rng: &rng, gate: gate, options: options) {
                 return ex
             }
             return pointRecall(point, course: course, tier: tier, idPrefix: "\(salt).note",
-                               rng: &rng, options: options)
+                               rng: &rng, gate: gate, options: options)
 
         case .phrase, .tip, .unknown:
             return nil
@@ -1311,10 +1330,11 @@ enum ExerciseFactory {
                               tier: ExerciseTier,
                               idPrefix: String,
                               rng: inout GameRandom,
+                              gate: Curriculum = .open,
                               options: BuildOptions = .standard) -> Exercise? {
         // Score on the gloss, not on the native form: these options are glosses, and "left /
         // water / seven / sorry" is not a question however similar the native words look.
-        var pool = course.lexicon.words
+        var pool = course.lexicon.words.filter { gate.teaches(word: $0) }
         if let forced = options.forcedDistractor { pool = pool.filter { $0.id != forced.id } }
         var picked = options.far
             ? Confusion.far(word, in: pool, scoring: Confusion.glossScore,
@@ -1348,8 +1368,9 @@ enum ExerciseFactory {
                               tier: ExerciseTier,
                               idPrefix: String,
                               rng: inout GameRandom,
+                              gate: Curriculum = .open,
                               options: BuildOptions = .standard) -> Exercise? {
-        var pool = course.lexicon.words
+        var pool = course.lexicon.words.filter { gate.teaches(word: $0) }
         if let forced = options.forcedDistractor { pool = pool.filter { $0.id != forced.id } }
         var picked = options.far
             ? Confusion.far(word, in: pool, excluding: options.excludedIds, count: 3, rng: &rng)
@@ -1389,9 +1410,11 @@ enum ExerciseFactory {
                                 course: Course,
                                 tier: ExerciseTier,
                                 idPrefix: String,
-                                rng: inout GameRandom) -> Exercise? {
-        guard word.showsRoman else { return nil }
+                                rng: inout GameRandom,
+                                gate: Curriculum = .open) -> Exercise? {
+        guard word.showsRoman, gate.teaches(word: word) else { return nil }
         let neighbours = course.lexicon.words
+            .filter { gate.teaches(word: $0) }
             .filter { $0.id != word.id && $0.showsRoman && $0.roman != word.roman }
             .sorted {
                 let da = AnswerChecker.levenshtein($0.roman, word.roman)
@@ -1423,17 +1446,24 @@ enum ExerciseFactory {
                       tier: ExerciseTier,
                       idPrefix: String,
                       rng: inout GameRandom,
+                      gate: Curriculum = .open,
                       options: BuildOptions = .standard) -> Exercise? {
         // Same row first: visually and phonetically confusable is the point. The duplicate
         // reading guard stays, because in the recall direction two letters both romanised "hä"
         // give the question two right answers, and nineteen rows across ten scripts have such a
         // pair.
+        //
+        // Both pools are gated. A row the learner has not reached yet is three free eliminations
+        // in the reading direction and three unreadable options in the recall direction, and a
+        // script taught progressively across the route has plenty of those.
+        guard gate.teaches(char: char) else { return nil }
         let row = script.rows.first { $0.chars.contains(char) }
         let picked = Confusion.nearChars(char,
-                                         rowChars: row?.chars ?? [],
-                                         allChars: script.rows.flatMap(\.chars),
+                                         rowChars: (row?.chars ?? []).filter { gate.teaches(char: $0) },
+                                         allChars: script.rows.flatMap(\.chars).filter { gate.teaches(char: $0) },
                                          count: 3,
                                          rng: &rng)
+        guard picked.count >= 3 else { return nil }
         let distractors = picked.map {
             reverse ? ChoiceOption(id: $0.id, text: $0.c, isNative: true)
                     : ChoiceOption(id: $0.id, text: $0.r)
@@ -1463,16 +1493,23 @@ enum ExerciseFactory {
                                  course: Course,
                                  tier: ExerciseTier,
                                  idPrefix: String,
-                                 rng: inout GameRandom) -> Exercise? {
-        let candidates = chars.compactMap { char -> (ScriptChar, LexWord)? in
-            guard let word = course.lexicon.words.first(where: { $0.native.contains(char.c) }) else { return nil }
+                                 rng: inout GameRandom,
+                                 gate: Curriculum = .open) -> Exercise? {
+        // The word on the prompt has to be one the learner has met: the question is which
+        // character is inside it, and a word never taught is native text they cannot read at all.
+        let candidates = chars.filter { gate.teaches(char: $0) }.compactMap { char -> (ScriptChar, LexWord)? in
+            guard let word = course.lexicon.words.first(where: {
+                gate.teaches(word: $0) && $0.native.contains(char.c)
+            }) else { return nil }
             return (char, word)
         }
         guard let (char, word) = candidates.sampled(1, using: &rng).first else { return nil }
         let others = script.rows.flatMap(\.chars)
+            .filter { gate.teaches(char: $0) }
             .filter { !word.native.contains($0.c) && $0.c != char.c }
             .sampled(3, using: &rng)
             .map { ChoiceOption(id: $0.id, text: $0.c, isNative: true) }
+        guard others.count >= 3 else { return nil }
         guard let built = assemble(correct: ChoiceOption(id: char.id, text: char.c, isNative: true),
                                    distractors: others, rng: &rng) else { return nil }
         let prompt = ChoicePrompt(instruction: "Which of these is in the word?",
@@ -1511,14 +1548,16 @@ enum ExerciseFactory {
                             tier: ExerciseTier,
                             idPrefix: String,
                             rng: inout GameRandom,
+                            gate: Curriculum = .open,
                             options: BuildOptions = .standard) -> Exercise? {
         // Spanish offers Á É Í Ó Ú, all of them "stressed <that vowel>". Put four of them in one
         // question and the answer is whichever option ends in the letter on screen, which is
         // solvable with no Spanish at all. A sibling that reduces to the same skeleton is the
         // same fact, so it cannot be a distractor, and a letter left with fewer than three honest
         // distractors gets no question rather than a free one.
+        guard gate.teaches(char: char) else { return nil }
         let skeleton = soundSkeleton(char)
-        let siblings = variant.chars.filter {
+        let siblings = variant.chars.filter { gate.teaches(char: $0) }.filter {
             $0.c != char.c
                 && $0.r.caseInsensitiveCompare(char.r) != .orderedSame
                 && soundSkeleton($0) != skeleton
@@ -1545,7 +1584,12 @@ enum ExerciseFactory {
                                course: Course,
                                tier: ExerciseTier,
                                idPrefix: String,
-                               rng: inout GameRandom) -> Exercise? {
+                               rng: inout GameRandom,
+                               gate: Curriculum = .open) -> Exercise? {
+        // Where the mark goes in a word nobody has shown you is a coin toss, not a question. The
+        // sounds prologue runs before any word is taught, so under the gate this kind simply does
+        // not appear there and the stop asks a pronunciation tip instead.
+        guard gate.teaches(word: word) else { return nil }
         let stripped = word.native.folding(options: .diacriticInsensitive, locale: nil)
         var wrong: [String] = []
         if stripped != word.native { wrong.append(stripped) }
@@ -1583,12 +1627,13 @@ enum ExerciseFactory {
                       course: Course,
                       tier: ExerciseTier,
                       idPrefix: String,
-                      rng: inout GameRandom) -> Exercise? {
+                      rng: inout GameRandom,
+                      gate: Curriculum = .open) -> Exercise? {
         guard let split = TileSplit.split(word), split.parts.count >= 3 else { return nil }
         var tiles = split.parts.enumerated().map { Tile(id: "t\($0.offset)", text: $0.element, isDecoy: false) }
         let solution = tiles.map(\.id)
 
-        let others = course.lexicon.words.filter { $0.id != word.id }
+        let others = course.lexicon.words.filter { gate.teaches(word: $0) && $0.id != word.id }
             .compactMap { TileSplit.split($0)?.parts }
             .flatMap { $0 }
             .filter { part in !split.parts.contains(part) }
@@ -1618,13 +1663,14 @@ enum ExerciseFactory {
                             course: Course,
                             tier: ExerciseTier,
                             idPrefix: String,
-                            rng: inout GameRandom) -> Exercise? {
+                            rng: inout GameRandom,
+                            gate: Curriculum = .open) -> Exercise? {
         let tokens = phrase.phrase.native.split(separator: " ").map(String.init)
-        guard tokens.count >= 3 else { return nil }
+        guard tokens.count >= 3, gate.teaches(phrase: phrase.id) else { return nil }
         var tiles = tokens.enumerated().map { Tile(id: "t\($0.offset)", text: $0.element, isDecoy: false) }
         let solution = tiles.map(\.id)
         let decoys = course.phrases
-            .filter { $0.id != phrase.id }
+            .filter { gate.teaches(phrase: $0.id) && $0.id != phrase.id }
             .flatMap { $0.phrase.native.split(separator: " ").map(String.init) }
             .filter { !tokens.contains($0) }
         for (i, decoy) in decoys.sampled(2, using: &rng).enumerated() {
@@ -1650,9 +1696,12 @@ enum ExerciseFactory {
                            course: Course,
                            tier: ExerciseTier,
                            idPrefix: String,
-                           rng: inout GameRandom) -> Exercise? {
+                           rng: inout GameRandom,
+                           gate: Curriculum = .open) -> Exercise? {
         var unique: [LexWord] = []
-        for w in words where !unique.contains(where: { $0.id == w.id }) { unique.append(w) }
+        for w in words where gate.teaches(word: w) && !unique.contains(where: { $0.id == w.id }) {
+            unique.append(w)
+        }
         guard unique.count >= 3 else { return nil }
         let picked = unique.sampled(min(5, unique.count), using: &rng)
         guard picked.count >= 3 else { return nil }
@@ -1679,12 +1728,14 @@ enum ExerciseFactory {
                            course: Course,
                            tier: ExerciseTier,
                            idPrefix: String,
-                           rng: inout GameRandom) -> Exercise? {
+                           rng: inout GameRandom,
+                           gate: Curriculum = .open) -> Exercise? {
         // One character per reading. A grid whose English column reads "rä | lä | hä | hä | mä"
         // has no right answer for either of the two, and MatchGridView counts the inevitable
         // mis-tap against the character the learner read correctly.
         var seenReadings: Set<String> = []
-        let distinct = chars.filter { seenReadings.insert($0.r.lowercased()).inserted }
+        let distinct = chars.filter { gate.teaches(char: $0) }
+            .filter { seenReadings.insert($0.r.lowercased()).inserted }
         let picked = distinct.sampled(min(5, distinct.count), using: &rng)
         guard picked.count >= 3 else { return nil }
         let pairs = picked.map {
@@ -1714,19 +1765,24 @@ enum ExerciseFactory {
                           course: Course,
                           tier: ExerciseTier,
                           idPrefix: String,
-                          rng: inout GameRandom) -> Exercise? {
-        let home = course.lexicon.words(in: category)
+                          rng: inout GameRandom,
+                          gate: Curriculum = .open) -> Exercise? {
+        let home = course.lexicon.words(in: category).filter { gate.teaches(word: $0) }
         guard home.count >= 3 else { return nil }
         let distant = LexCategory.allCases.filter { other in
             other != category && !confusablePairs.contains(Set([category, other]))
         }
+        // The odd one out *is* the answer here. Drawn from a category the route has not reached,
+        // it asks the learner to recognise a word they have never seen as not belonging, which is
+        // the purest version of the bug this gate exists to stop.
         guard let awayCategory = distant.sampled(1, using: &rng).first,
-              let odd = course.lexicon.words(in: awayCategory).sampled(1, using: &rng).first
+              let odd = course.lexicon.words(in: awayCategory)
+                  .filter({ gate.teaches(word: $0) }).sampled(1, using: &rng).first
         else { return nil }
         let three = home.sampled(3, using: &rng)
         guard three.count == 3 else { return nil }
         return oddOneOut(words: three, odd: odd, category: category, course: course,
-                         tier: tier, idPrefix: idPrefix, rng: &rng)
+                         tier: tier, idPrefix: idPrefix, rng: &rng, gate: gate)
     }
 
     /// The explicit form. The planner picks the four words up front, because a slot that grades
@@ -1737,8 +1793,9 @@ enum ExerciseFactory {
                           course: Course,
                           tier: ExerciseTier,
                           idPrefix: String,
-                          rng: inout GameRandom) -> Exercise? {
-        guard words.count == 3 else { return nil }
+                          rng: inout GameRandom,
+                          gate: Curriculum = .open) -> Exercise? {
+        guard words.count == 3, (words + [odd]).allSatisfy({ gate.teaches(word: $0) }) else { return nil }
         var options = (words + [odd]).map {
             ChoiceOption(id: $0.id,
                          text: $0.native,
@@ -1777,10 +1834,11 @@ enum ExerciseFactory {
                       course: Course,
                       tier: ExerciseTier,
                       idPrefix: String,
-                      rng: inout GameRandom) -> Exercise? {
+                      rng: inout GameRandom,
+                      gate: Curriculum = .open) -> Exercise? {
         let target = TileSplit.typeTarget(word)
         // Typing "go" proves nothing.
-        guard target.count >= 3 else { return nil }
+        guard target.count >= 3, gate.teaches(word: word) else { return nil }
         // Everything else this course teaches, so the near-miss credit cannot hand a pass to a
         // learner who typed a different word. 183 such pairs exist across 69 courses: Bulgarian
         // deset and devet, Afrikaans vier and hier, Aymara maya and paya.
@@ -1810,9 +1868,12 @@ enum ExerciseFactory {
                         reverse: Bool,
                         idPrefix: String,
                         rng: inout GameRandom,
+                        gate: Curriculum = .open,
                         options: BuildOptions = .standard) -> Exercise? {
-        guard word.category == .numbers, let value = digit(for: word.english) else { return nil }
-        let others = course.lexicon.words(in: .numbers).filter { $0.id != word.id }
+        guard word.category == .numbers, gate.teaches(word: word),
+              let value = digit(for: word.english) else { return nil }
+        let others = course.lexicon.words(in: .numbers)
+            .filter { gate.teaches(word: $0) && $0.id != word.id }
         let picked = others.sampled(3, using: &rng)
         guard picked.count == 3 else { return nil }
         let showsRoman = options.showsSecondary && tier.showsRoman
@@ -1963,8 +2024,9 @@ enum ExerciseFactory {
                               tier: ExerciseTier,
                               idPrefix: String,
                               rng: inout GameRandom,
-                              taughtTokens: Set<String>? = nil) -> Exercise? {
-        guard s.tokens.count >= 2, s.tokens.count <= GameStrings.maxTokens else { return nil }
+                              gate: Curriculum = .open) -> Exercise? {
+        guard s.tokens.count >= 2, s.tokens.count <= GameStrings.maxTokens,
+              gate.teaches(string: s.id) else { return nil }
         var tiles = s.tokens.enumerated().map { Tile(id: "t\($0.offset)", text: $0.element, isDecoy: false) }
         let solution = tiles.map(\.id)
 
@@ -1974,10 +2036,10 @@ enum ExerciseFactory {
         // and nothing when they get it wrong.
         let own = Set(s.tokens.map(AnswerChecker.normalise))
         let decoys = course.capabilities.strings
-            .filter { $0.id != s.id }
+            .filter { $0.id != s.id && gate.teaches(string: $0.id) }
             .flatMap(\.tokens)
             .filter { !own.contains(AnswerChecker.normalise($0)) }
-            .filter { taughtTokens?.contains(AnswerChecker.normalise($0)) ?? true }
+            .filter { gate.teaches(token: $0) }
         for (i, decoy) in decoys.sampled(2, using: &rng).enumerated() {
             tiles.append(Tile(id: "d\(i)", text: decoy, isDecoy: true))
         }
@@ -2018,10 +2080,10 @@ enum ExerciseFactory {
                            tier: ExerciseTier,
                            idPrefix: String,
                            rng: inout GameRandom,
-                           taughtTokens: Set<String>? = nil,
+                           gate: Curriculum = .open,
                            options: BuildOptions = .standard) -> Exercise? {
         // Removing one of two tokens leaves nothing to read around.
-        guard s.tokens.count >= 3,
+        guard s.tokens.count >= 3, gate.teaches(string: s.id),
               let index = GameStrings.clozeIndex(for: s, inventory: course.capabilities.tokenInventory)
         else { return nil }
         let answer = s.tokens[index]
@@ -2029,17 +2091,11 @@ enum ExerciseFactory {
         // The token being asked for must itself have been taught. Teaching the sentence is not
         // teaching the particle inside it, and asking for an untaught particle is not a hard
         // question, it is an unanswerable one.
-        if let taught = taughtTokens {
-            guard taught.contains(AnswerChecker.normalise(answer)) else { return nil }
-        }
+        guard gate.teaches(token: answer) else { return nil }
 
         // Decoys have to be taught too. An unseen wrong option is either eliminated for free or
         // picked in good faith and punished for something never covered.
-        let pool = taughtTokens.map { taught in
-            course.capabilities.strings.filter { candidate in
-                candidate.tokens.allSatisfy { taught.contains(AnswerChecker.normalise($0)) }
-            }
-        } ?? course.capabilities.strings
+        let pool = course.capabilities.strings.filter { gate.teachesEveryToken(of: $0) }
 
         let decoys = GameStrings.clozeDistractors(for: s, at: index,
                                                   pool: pool,
@@ -2081,12 +2137,15 @@ enum ExerciseFactory {
                                countries: [String: Country],
                                idPrefix: String,
                                rng: inout GameRandom,
+                               gate: Curriculum = .open,
                                options: BuildOptions = .standard) -> Exercise? {
-        let cued = course.capabilities.registerCuedPhraseIds.compactMap { course.phrase($0) }
+        let cued = course.capabilities.registerCuedPhraseIds
+            .filter { gate.teaches(phrase: $0) }.compactMap { course.phrase($0) }
         guard let phrase = cued.sampled(1, using: &rng).first else { return nil }
         // The other real phrases, exactly as Read the room does it, so the game has one idiom
         // rather than two.
         let distractors = course.phrases
+            .filter { gate.teaches(phrase: $0.id) }
             .filter { $0.id != phrase.id && $0.phrase.native != phrase.phrase.native }
             .filter { $0.intent != phrase.intent }
             .sampled(3, using: &rng)
@@ -2176,9 +2235,13 @@ enum ExerciseFactory {
                             tier: ExerciseTier,
                             idPrefix: String,
                             rng: inout GameRandom,
+                            gate: Curriculum = .open,
                             options: BuildOptions = .standard) -> Exercise? {
-        guard let pack = course.pack else { return nil }
-        var pool = pack.points.filter { $0.id != point.id }.map { trimmed($0.teach, 160) }
+        guard let pack = course.pack, gate.teaches(point: point.id) else { return nil }
+        // Only points already reached. A point from later in the pack is a statement the learner
+        // has never seen, and every other language's note backfills the pool anyway.
+        var pool = pack.points.filter { $0.id != point.id && gate.teaches(point: $0.id) }
+            .map { trimmed($0.teach, 160) }
         pool += course.capabilities.foreignNotes.map { trimmed($0, 160) }
         let distractors = pool.sampled(3, using: &rng).enumerated()
             .map { ChoiceOption(id: "gp:\($0.offset):\($0.element.prefix(20))", text: $0.element) }
@@ -2205,8 +2268,10 @@ enum ExerciseFactory {
                            tier: ExerciseTier,
                            idPrefix: String,
                            rng: inout GameRandom,
+                           gate: Curriculum = .open,
                            options: BuildOptions = .standard) -> Exercise? {
         guard let pack = course.pack,
+              gate.teaches(point: pointId),
               let point = pack.point(pointId),
               let form = pack.forms(for: pointId).sampled(1, using: &rng).first,
               let correctVariant = form.variants.sampled(1, using: &rng).first
@@ -2275,7 +2340,9 @@ enum ExerciseFactory {
                          tier: ExerciseTier,
                          idPrefix: String,
                          rng: inout GameRandom,
+                         gate: Curriculum = .open,
                          options: BuildOptions = .standard) -> Exercise? {
+        guard gate.teachesEveryToken(of: s) else { return nil }
         // Without a pack behind it, only a string the pack lists as order fixed may be asked.
         if pointId == nil {
             guard course.pack?.orderFixed.contains(s.id) == true else { return nil }
@@ -2329,12 +2396,16 @@ enum ExerciseFactory {
                             course: Course,
                             tier: ExerciseTier,
                             idPrefix: String,
-                            rng: inout GameRandom) -> Exercise? {
+                            rng: inout GameRandom,
+                            gate: Curriculum = .open) -> Exercise? {
         guard let pack = course.pack,
+              gate.teaches(point: pointId),
               let point = pack.point(pointId),
               let pattern = pack.patterns(for: pointId).sampled(1, using: &rng).first,
               pattern.wordIds.count >= 2 else { return nil }
-        let fillers = pattern.wordIds.compactMap { course.word($0) }
+        // The frame comes from the pack, but the words dropped into it are lexicon words, and a
+        // filler from a leg the learner has not reached is a tile they cannot place.
+        let fillers = pattern.wordIds.compactMap { course.word($0) }.filter { gate.teaches(word: $0) }
         guard fillers.count >= 2 else { return nil }
         let shown = fillers[0]
         guard let asked = Array(fillers.dropFirst()).sampled(1, using: &rng).first else { return nil }
@@ -2417,10 +2488,12 @@ enum ExerciseFactory {
                                      tier: ExerciseTier,
                                      idPrefix: String,
                                      rng: inout GameRandom,
+                                     gate: Curriculum = .open,
                                      options: BuildOptions = .standard) -> Exercise? {
         // Distractors are real phrases that are right in a different moment, so every wrong
         // answer still teaches something. Topped up from the lexicon when the pool is thin.
         var distractors = course.phrases
+            .filter { gate.teaches(phrase: $0.id) }
             .filter { $0.id != phrase.id && $0.phrase.native != phrase.phrase.native }
             .filter { $0.intent != phrase.intent }
             .sampled(3, using: &rng)
@@ -2429,6 +2502,7 @@ enum ExerciseFactory {
                                 isNative: true) }
         if distractors.count < 3 {
             let filler = course.lexicon.words
+                .filter { gate.teaches(word: $0) }
                 .filter { $0.category == .greetings || $0.category == .survival }
                 .filter { $0.native != phrase.phrase.native }
                 .sampled(3 - distractors.count, using: &rng)

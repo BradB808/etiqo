@@ -134,13 +134,20 @@ enum WordScheduler {
         guard !chosen.isEmpty else { return replayPlan(courses: courses, progress: progress) }
 
         let code = chosen[0].course.code
+        // One ledger per course, built once: a warm-up is composed across every course the player
+        // has, and each one has its own idea of what has been met.
+        var gates: [String: Curriculum] = [:]
+        for course in courses {
+            gates[course.code] = course.curriculum(reviewed: progress.courses[course.code]?.memory ?? [:])
+        }
         var exercises: [Exercise] = []
         for (i, item) in chosen.prefix(size).enumerated() {
             if let ex = exercise(for: item.key,
                                  in: item.course,
                                  tier: .learned,
                                  idPrefix: "warmup.\(DayIndex.today(now)).\(i)",
-                                 rng: &rng) {
+                                 rng: &rng,
+                                 gate: gates[item.course.code] ?? .open) {
                 exercises.append(ex)
             }
         }
@@ -174,9 +181,11 @@ enum WordScheduler {
                         at now: Date = Date(),
                         size: Int = 10) -> [Exercise] {
         var rng = GameRandom("refresh|\(course.code)|\(DayIndex.today(now))")
+        let gate = course.curriculum(reviewed: memory)
         let keys = dueKeys(in: course, memory: memory, at: now).prefix(size)
         return keys.enumerated().compactMap { i, key in
-            exercise(for: key, in: course, tier: .learned, idPrefix: "refresh.\(i)", rng: &rng)
+            exercise(for: key, in: course, tier: .learned, idPrefix: "refresh.\(i)",
+                     rng: &rng, gate: gate)
         }
     }
 
@@ -186,16 +195,17 @@ enum WordScheduler {
                          in course: Course,
                          tier: ExerciseTier,
                          idPrefix: String,
-                         rng: inout GameRandom) -> Exercise? {
+                         rng: inout GameRandom,
+                         gate: Curriculum = .open) -> Exercise? {
         switch ItemKey.kind(of: key) {
         case .word:
             guard let id = ItemKey.wordId(from: key), let word = course.word(id) else { return nil }
             let reverse = rng.next() % 2 == 0
             return reverse
                 ? ExerciseFactory.meaningToWord(word: word, course: course, tier: tier,
-                                                idPrefix: idPrefix, rng: &rng)
+                                                idPrefix: idPrefix, rng: &rng, gate: gate)
                 : ExerciseFactory.wordToMeaning(word: word, course: course, tier: tier,
-                                                idPrefix: idPrefix, rng: &rng)
+                                                idPrefix: idPrefix, rng: &rng, gate: gate)
         case .character:
             let parts = key.split(separator: ":", maxSplits: 2, omittingEmptySubsequences: false)
             guard parts.count == 3,
@@ -203,7 +213,8 @@ enum WordScheduler {
                   let char = script.rows.flatMap(\.chars).first(where: { $0.c == String(parts[2]) })
             else { return nil }
             return ExerciseFactory.glyph(char: char, script: script, course: course,
-                                         reverse: false, tier: tier, idPrefix: idPrefix, rng: &rng)
+                                         reverse: false, tier: tier, idPrefix: idPrefix,
+                                         rng: &rng, gate: gate)
         case .string:
             // Without these two cases a decayed sentence or grammar point would be silently
             // unreviewable: it would sit in `dueKeys`, fall through to nil here, and never come
@@ -211,22 +222,22 @@ enum WordScheduler {
             guard let s = course.capabilities.string(key) else { return nil }
             if course.capabilities.supports(.clozeToken),
                let ex = ExerciseFactory.clozeToken(s, course: course, tier: tier,
-                                                   idPrefix: idPrefix, rng: &rng) {
+                                                   idPrefix: idPrefix, rng: &rng, gate: gate) {
                 return ex
             }
             guard course.capabilities.supports(.sentenceBuild) else { return nil }
             return ExerciseFactory.sentenceBuild(s, course: course, tier: tier,
-                                                 idPrefix: idPrefix, rng: &rng)
+                                                 idPrefix: idPrefix, rng: &rng, gate: gate)
         case .grammar:
             guard let pointId = ItemKey.pointId(from: key),
                   let point = course.pack?.point(pointId) else { return nil }
             if course.capabilities.supports(.formChoice),
                let ex = ExerciseFactory.formChoice(pointId: pointId, course: course, tier: tier,
-                                                   idPrefix: idPrefix, rng: &rng) {
+                                                   idPrefix: idPrefix, rng: &rng, gate: gate) {
                 return ex
             }
             return ExerciseFactory.pointRecall(point, course: course, tier: tier,
-                                               idPrefix: idPrefix, rng: &rng)
+                                               idPrefix: idPrefix, rng: &rng, gate: gate)
         case .phrase, .tip, .unknown:
             return nil
         }
