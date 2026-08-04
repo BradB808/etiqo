@@ -138,7 +138,11 @@ struct LanguageVisaView: View {
                     .shadow(color: .black.opacity(0.4), radius: 26, y: 14)
 
                     VStack(spacing: 6) {
-                        Text("You land knowing your fifty words cold")
+                        // Counted, because "fifty" stopped being true. It was written when every
+                        // course was the fifty word phrasebook, and telling somebody who has just
+                        // finished 357 words of English that they know fifty reads as the app not
+                        // having noticed what they did.
+                        Text("You land knowing your \(course.lexicon.words.count) words cold")
                             .font(.cuHeading)
                             .foregroundStyle(.white)
                             .multilineTextAlignment(.center)
