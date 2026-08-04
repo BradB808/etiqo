@@ -14,9 +14,15 @@ func rgb(_ hex: UInt32, _ a: CGFloat = 1) -> CGColor {
 }
 
 let space = CGColorSpace(name: CGColorSpace.sRGB)!
+// No alpha channel, deliberately. Apple rejects an App Store icon that merely *has* one:
+// "ERROR ITMS-90717: Invalid App Store Icon. The App Store Icon in the asset catalog can't be
+// transparent nor contain an alpha channel." Every pixel here is opaque anyway, since the
+// background gradient covers the full tile, so the channel was carrying nothing but a rejection
+// risk. noneSkipLast writes RGB and leaves the fourth byte unread, which is what makes the PNG
+// come out as colour type 2 rather than 6.
 guard let ctx = CGContext(data: nil, width: Int(S), height: Int(S), bitsPerComponent: 8,
                           bytesPerRow: 0, space: space,
-                          bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue) else {
+                          bitmapInfo: CGImageAlphaInfo.noneSkipLast.rawValue) else {
     fatalError("no context")
 }
 // Work in a top-left origin coordinate system to match the SVG mental model.
