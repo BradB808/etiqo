@@ -1684,11 +1684,25 @@ enum CourseBuilder {
     static func teachingSlots(newWords: [LexWord], known: Int, capabilities: CourseCapabilities) -> Int {
         // One rung per word, which is the only touch the route can promise at every tier.
         var rungs = newWords.count
-        // A second rung for the words that have one to spare: reachable at D3 through a sentence
-        // this course ships or a tile split it can make, both of which exist on every pass.
-        let laddered = newWords.filter {
-            capabilities.ceiling(forWord: $0.id, tier: .learned) == .d3
+        // A second rung for the words that have one to spare, at D3.
+        //
+        // The two ways up are not equally available, and treating them as though they were is what
+        // made the first stop of every course advertise a length it could not fill. A tile split
+        // needs nothing but the word itself, so it is there from the first stop. A sentence needs
+        // every one of its other tokens already taught, and on stop one nothing else is, so a
+        // course wide "this word appears in a sentence" is a promise about later rather than now.
+        // Eight is the same threshold the odd one out earns its slot at, and for the same reason:
+        // it is roughly where enough vocabulary exists for a shipped line to resolve.
+        let tileable = newWords.filter { word in
+            capabilities.tileableWords.contains(word.id) && capabilities.supports(.tileWord)
         }.count
+        let viaSentence = known >= 8
+            ? newWords.filter { word in
+                  !capabilities.tileableWords.contains(word.id)
+                      && capabilities.ceiling(forWord: word.id, tier: .learned) == .d3
+              }.count
+            : 0
+        let laddered = tileable + viaSentence
         rungs += laddered
         // A third of those second rungs are already climbed on a replay. The review pool covers
         // them where there is one; what it cannot cover comes off the advertisement rather than
