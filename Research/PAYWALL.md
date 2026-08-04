@@ -867,9 +867,13 @@ Therefore, do not:
 - **Base currency, USD or CAD.** 10.99 sits exactly on a price point rung above 9.99, but only the
   base storefront sees exactly 10.99 and Apple derives the other 174. USD is the recommendation.
   Nothing in the app changes either way, because the price is never hardcoded.
-- **Family Sharing on the product.** A one way door: it can be turned on later but never off. The
-  code above reads `product.isFamilyShareable` and never filters on `ownershipType`, so it is
-  already correct whichever way this lands, with no change required.
+- **Family Sharing on the product: DECIDED, OFF.** Chosen by the owner on 4 August 2026. It stays a
+  one way door, so it can be switched on later if that turns out to be wrong, and never off again.
+  `EtiqoProducts.storekit` already says `"familyShareable": false`, and App Store Connect must be
+  set to match when the product is created. The code needs no change either way: it reads
+  `product.isFamilyShareable` rather than assuming, and never filters entitlements on
+  `ownershipType`, which is the mistake that would lock out four of five family members if sharing
+  were ever turned on.
 - **Tax category** on the product. A required field, and the label is unconfirmed. Read the dropdown.
 - **The EU DSA trader declaration.** Route A, "not a trader", rested on Etiqo being free with no
   revenue and dies the moment it sells. It is now Route B (declare trader, publish a P.O. Box, clear
@@ -907,3 +911,15 @@ Therefore, do not:
    launch on an entitled device does not wall the customer. With no account and no server, restore is
    the only recovery path, so these are the two behaviours that must be verified in sandbox before
    release rather than assumed.
+
+## The product id, in one line for the person typing it in
+
+`com.etiqo.app.unlock.all`
+
+Copy it, do not retype it. The app asks the App Store for this exact string, the customer never
+sees it, and a single wrong character means the paywall shows no price and a dead button with no
+error anywhere saying why, which looks identical to being offline. It can never be renamed and can
+never be reused even after deletion, because every purchase Apple has ever recorded points at it.
+The Reference Name beside it is a label for reports only and can be changed freely: "Full course
+unlock" is fine.
+
