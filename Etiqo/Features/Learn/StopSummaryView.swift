@@ -14,6 +14,9 @@ struct StopSummaryView: View {
     /// Offered when the run left something on the table and replaying is the way to claim it,
     /// which today means a Departure that came in under the visa bar.
     var onReplay: (() -> Void)? = nil
+    /// Set only when there IS a next stop and the boundary is the only thing in its way. Nil at the
+    /// genuine end of a course, which must keep reading as an ending rather than as a sales pitch.
+    var onUnlock: (() -> Void)? = nil
     let onDone: () -> Void
 
     @Environment(ProgressStore.self) private var progress
@@ -47,7 +50,11 @@ struct StopSummaryView: View {
                 if !award.newCards.isEmpty { customs }
                 if let line = result.worthRemembering, !line.isEmpty { worthRemembering(line) }
                 if !missedWords.isEmpty { missed }
-                if let next = payload.nextStop { nextPreview(next) }
+                if let next = payload.nextStop {
+                    nextPreview(next)
+                } else if onUnlock != nil {
+                    wallCard
+                }
 
                 buttons
                 Spacer(minLength: CU.S.lg)
@@ -126,11 +133,15 @@ struct StopSummaryView: View {
         switch payload.mode {
         case .placement:
             let opened = payload.placementUnlocked - 1
-            switch opened {
-            case 1:     return "We've opened the first leg. The rest is yours to play."
-            case 2...:  return "We've opened the first \(opened) legs. The rest is yours to play."
-            default:    return "Starting from hello. Nothing to prove."
+            guard opened >= 1 else { return "Starting from hello. Nothing to prove." }
+            let legs = opened == 1 ? "the first leg" : "the first \(opened) legs"
+            // The credit is never clamped, so a strong run can open more legs than a non payer may
+            // play. "The rest is yours to play" would then be a promise the next tap refuses, which
+            // is the one thing a paywall must never do. The credit is real and waiting either way.
+            guard progress.paidUnlocked else {
+                return "We've opened \(legs). The first \(Paywall.freeUnitCount) units are yours to play now."
             }
+            return "We've opened \(legs). The rest is yours to play."
         case .warmUp:
             return "\(result.firstTry) of \(result.graded) straight back."
         case .refresh:
@@ -320,6 +331,32 @@ struct StopSummaryView: View {
         .accessibilityElement(children: .combine)
     }
 
+    /// The edge of the free units, said once and without a number. The price belongs on the paywall,
+    /// where it comes from StoreKit already formatted for the customer's own storefront.
+    private var wallCard: some View {
+        HStack(spacing: CU.S.sm) {
+            Image(systemName: "signpost.right.fill")
+                .font(.system(size: 15, weight: .bold))
+                .foregroundStyle(palette.primary)
+                .frame(width: 34, height: 34)
+                .background(Circle().fill(palette.primary.opacity(0.14)))
+            VStack(alignment: .leading, spacing: 1) {
+                Text("THE ROAD GOES ON").font(.cuMicro).foregroundStyle(CU.C.textFaint)
+                // No reassurance underneath. "Everything you've played stays yours" answers a fear
+                // nobody had until it was raised, and raising it here, at the exact moment the app
+                // starts asking for money, plants the idea that progress could have been taken away.
+                Text("That's the first \(Paywall.freeUnitCount) units")
+                    .font(.cuSubhead).foregroundStyle(CU.C.text)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            Spacer(minLength: 0)
+        }
+        .padding(CU.S.sm)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .cuCard(radius: CU.R.md)
+        .accessibilityElement(children: .combine)
+    }
+
     private var buttons: some View {
         VStack(spacing: CU.S.xs) {
             if let onContinue {
@@ -328,6 +365,12 @@ struct StopSummaryView: View {
                               tint: palette.primary,
                               foreground: palette.onPrimary,
                               action: onContinue)
+            } else if let onUnlock {
+                PrimaryButton(title: "See the full course",
+                              symbol: "arrow.right",
+                              tint: palette.primary,
+                              foreground: palette.onPrimary,
+                              action: onUnlock)
             } else if let onReplay {
                 PrimaryButton(title: "Take Departure again",
                               symbol: "arrow.clockwise",
@@ -335,7 +378,7 @@ struct StopSummaryView: View {
                               foreground: palette.onPrimary,
                               action: onReplay)
             }
-            SecondaryButton(title: onContinue == nil ? "Done" : "That's enough for now",
+            SecondaryButton(title: onContinue == nil && onUnlock == nil ? "Done" : "That's enough for now",
                             tint: palette.primary,
                             action: onDone)
         }

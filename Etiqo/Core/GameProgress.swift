@@ -482,9 +482,15 @@ extension ProgressStore {
     /// Where the cursor sits: the first stop that has never been played. Nil once the course is
     /// finished, so a completed Departure node is not left wearing a cursor ring and a START pill
     /// for the rest of the course's life.
+    ///
+    /// `canPlay` rather than `isUnlocked`, because the cursor is a promise: it wears a ring and a
+    /// START pill and it is what the path scrolls to. Parking it on the first stop of unit 4 would
+    /// point a non payer at a tap that opens a paywall instead of a session, which reads as the app
+    /// being broken rather than as an offer. Nil now has a second meaning, "walled rather than
+    /// finished", and `landingStop(in:)` below is what tells the two apart.
     func cursorStop(in course: Course) -> Stop? {
         let c = courseProgress(course.code)
-        return course.stops.first { !c.isPlayed($0.id) && isUnlocked($0, in: course) }
+        return course.stops.first { !c.isPlayed($0.id) && canPlay($0, in: course) }
     }
 
     func stopRecord(_ stopId: String, in course: Course) -> StopRecord {
@@ -531,5 +537,240 @@ extension ProgressStore {
     func customsCards(for course: Course) -> [CustomsCard] {
         let ids = Set(courseProgress(course.code).customsCardIds)
         return course.phrases.filter { ids.contains($0.id) }.map(\.card)
+    }
+}
+
+// MARK: - The paid boundary
+//
+// Everything below is presentation layered over progress, never progress itself. It reads a built
+// `Course` and the StoreKit entitlement and it writes nothing at all: no key joins the save file,
+// `isUnlocked` keeps its meaning and every one of its callers, and `finishSession` and
+// `applyPlacement` are untouched. That is what makes the purchase moment honest. A learner who pays
+// finds their history exactly as they left it, because the lock was never written into it, and a
+// learner who is refunded loses no stop they actually played.
+//
+// The lock is a question asked ABOUT a stop, never a filter OVER the route. `course.legs` and
+// `course.stops` are never trimmed. Trimming would renumber every stop after the cut, change what
+// each checkpoint believes has been taught, make `Course.stopAfter` lie, break the curriculum gate
+// and fail the structure check on all 119 courses.
+
+enum Paywall {
+
+    /// Permanent, and byte identical in three places: here, `EtiqoProducts.storekit`, and the App
+    /// Store Connect product. Drift does not throw. `Product.products(for:)` silently EXCLUDES an
+    /// identifier the App Store does not recognise, so the symptom of a typo is a paywall with no
+    /// price rather than an error anybody would notice in a log.
+    static let productID = "com.etiqo.app.unlock.all"
+
+    /// Free units per language, forever, with no clock and no account. One constant, so the
+    /// boundary is one edit rather than a literal 3 scattered across a predicate, a view and a
+    /// sentence, and so nothing bakes the number into a permanent string.
+    static let freeUnitCount = 3
+
+    /// The whole app's answer to "has the full course been paid for?".
+    ///
+    /// A closure rather than a mirrored `Bool`, and the reason is SwiftUI rather than taste: called
+    /// from inside a view body it reads `EntitlementStore.isUnlocked` at the point of use, so
+    /// Observation registers the entitlement store as a dependency of every screen that asks, and
+    /// the path repaints itself in the same pass the purchase lands in. A plain stored mirror is
+    /// invisible to Observation, and the most important frame in the app would sit stale until
+    /// something unrelated invalidated it.
+    ///
+    /// Wired exactly once, in `EtiqoApp`, and nowhere else:
+    ///
+    ///     Paywall.entitlement = { entitlement.isUnlocked }
+    ///
+    /// Defaults to permissive because the entitlement is genuinely unknown until StoreKit's first
+    /// pass completes, which is the same call `EntitlementStore.isUnlocked` makes and for the same
+    /// reason: a few milliseconds of openness costs a tap a non payer has already earned, while a
+    /// wall flashed over a paying customer's own content costs a one star review on every cold
+    /// launch.
+    nonisolated(unsafe) static var entitlement: () -> Bool = { true }
+
+    // Course content is immutable for a given code within a process, and `freeLegIds` is asked once
+    // per node while a 321 stop path scrolls, so the answer is computed once per course. The leg
+    // count joins the key because a rebuilt course is the only way the answer could change, and a
+    // stale entry here would be a silently wrong boundary rather than a visible bug.
+    private nonisolated(unsafe) static var freeLegCache: [String: Set<String>] = [:]
+    private static let freeLegCacheLock = NSLock()
+
+    static func freeLegIds(for course: Course) -> Set<String> {
+        let key = "\(course.code)|\(course.legs.count)"
+        freeLegCacheLock.lock()
+        defer { freeLegCacheLock.unlock() }
+        if let hit = freeLegCache[key] { return hit }
+        let ids = computeFreeLegIds(for: course)
+        freeLegCache[key] = ids
+        return ids
+    }
+
+    private static func computeFreeLegIds(for course: Course) -> Set<String> {
+        let units = course.units
+        // The degenerate case is stated rather than left to `prefix` to decide silently: a course
+        // with three units or fewer has nothing to sell, so Departure is free too instead of being
+        // a paid one stop stub. No shipping course is in that state today.
+        guard units.count > freeUnitCount else { return Set(course.legs.map(\.id)) }
+        var ids = Set(course.legs.filter(\.isPrologue).map(\.id))
+        ids.formUnion(units.prefix(freeUnitCount).map(\.id))
+        return ids
+    }
+}
+
+extension Leg {
+
+    /// The single stop finale. The same test as `CoursePathView.isFinale`, hoisted here so the
+    /// numbering the learner reads on the band and the boundary they are sold agree by
+    /// construction rather than by two copies that drift.
+    var isDeparture: Bool { stops.count == 1 && stops.first?.kind == .departure }
+}
+
+extension Course {
+
+    /// The legs the learner reads as 01, 02, 03: neither the prologue nor Departure. Twelve of them
+    /// on an authored course, eight on a phrasebook course whose spine legs simply are its units.
+    /// One rule serves both kinds and there must not be a special case.
+    var units: [Leg] { legs.filter { !$0.isPrologue && !$0.isDeparture } }
+
+    /// The number printed on the band, or nil for the prologue and for Departure, which have none.
+    func unitNumber(ofLeg legId: String) -> Int? {
+        units.firstIndex { $0.id == legId }.map { $0 + 1 }
+    }
+
+    /// Free forever, in every language, with no clock and no account: the prologue where one
+    /// exists, plus the first three units.
+    ///
+    /// Derived from leg IDENTITY and never from leg index. `prologueLeg` returns nil on the twelve
+    /// Latin script authored courses by design, so `legs[3]` is unit 3 on the nine script courses
+    /// and unit 4 on the rest: `legs.prefix(4)` would give a fourth unit away on every Spanish
+    /// sized course while looking perfectly correct on Japanese.
+    ///
+    /// The prologue is in here unconditionally. It is the only place the alphabet is taught, and
+    /// selling unit 4 of Japanese to somebody who has not been allowed to read hiragana is not a
+    /// business model. The script rows staged into later units stay paid, because they are those
+    /// units' content.
+    var freeLegIds: Set<String> { Paywall.freeLegIds(for: self) }
+}
+
+/// Three states rather than a Bool, because "not reached yet" and "paid" are opposite messages.
+/// The first says you may not yet and the way through is to play; the second says you may right
+/// now and the way through is to buy. Drawing the second as the first tells a willing customer
+/// their money is not wanted and makes the app look broken to everyone else.
+enum StopLockState: Equatable {
+    case open
+    case notReached
+    case paid
+}
+
+extension ProgressStore {
+
+    /// Mirrors `EntitlementStore.isUnlocked`.
+    ///
+    /// Computed rather than stored, and deliberately absent from `UserProgress`: `resetEverything`
+    /// blanks that struct, and a customer who taps "delete my data" must not also lose the thing
+    /// they paid for. Assignment works, so the plain mirror in `EtiqoApp` compiles, but installing
+    /// `Paywall.entitlement` once is the wiring to prefer. See the note on that property.
+    var paidUnlocked: Bool {
+        get { Paywall.entitlement() }
+        set { Paywall.entitlement = { newValue } }
+    }
+
+    /// Beyond the free boundary and not paid for. Pure: no I/O, no StoreKit, no writes.
+    func isPaidLocked(_ stop: Stop, in course: Course) -> Bool {
+        if paidUnlocked { return false }
+        // A played stop is free forever, whatever the entitlement says a year from now. Without
+        // this, one failed entitlement read would re-lock work the learner has already finished,
+        // which is the most corrosive thing a paywall can do, and a refund would confiscate stops
+        // they genuinely played rather than just closing the ones they never opened.
+        if courseProgress(course.code).isPlayed(stop.id) { return false }
+        return !course.freeLegIds.contains(stop.legId)
+    }
+
+    /// The band's lock, and the folded strip's caption. A unit is locked only when nothing in it
+    /// may be played: a unit the learner has already walked partway into keeps its ordinary
+    /// treatment, so a refund never puts a lock glyph over stops that are still theirs.
+    func isPaidLocked(_ leg: Leg, in course: Course) -> Bool {
+        guard !leg.stops.isEmpty else { return false }
+        return leg.stops.allSatisfy { isPaidLocked($0, in: course) }
+    }
+
+    /// What every path that can START a session must ask, in the model and not only in a
+    /// `.disabled` modifier. `isUnlocked` keeps meaning progression and keeps all of its callers.
+    func canPlay(_ stop: Stop, in course: Course) -> Bool {
+        isUnlocked(stop, in: course) && !isPaidLocked(stop, in: course)
+    }
+
+    /// What the path draws with. Paid outranks not reached: for a non payer a unit 7 stop is both,
+    /// and "buy" is the true and useful thing to say about it.
+    func lockState(_ stop: Stop, in course: Course) -> StopLockState {
+        if isPaidLocked(stop, in: course) { return .paid }
+        return isUnlocked(stop, in: course) ? .open : .notReached
+    }
+
+    /// The next stop, but only when it may actually be played. This is the one real hole a paywall
+    /// opens, and it is invisible in every screenshot because the path draws correctly and the path
+    /// is not what is being tapped.
+    ///
+    /// `Course.stopAfter` is pure route arithmetic and asks progress nothing. That is harmless
+    /// today, since finishing stop n is exactly what unlocks stop n plus one, and it becomes the
+    /// bypass the moment there is a boundary: finish the unit 3 checkpoint, tap Keep going, and be
+    /// inside unit 4 with no node tap and no path interaction at all. `finishSession` would then
+    /// record that stop and raise `unlockedLegs`, so the bypass would persist in the save file and
+    /// repeat, one tap at a time, through all 321 stops of Spanish.
+    func playableStopAfter(_ stopId: String, in course: Course) -> Stop? {
+        guard let next = course.stopAfter(stopId) else { return nil }
+        return canPlay(next, in: course) ? next : nil
+    }
+
+    /// True when there IS a next stop and the boundary is the only thing in its way. Tells the
+    /// summary's wall state apart from the end of the course, which has no next stop at all and
+    /// must keep saying so.
+    func isWalled(after stopId: String, in course: Course) -> Bool {
+        guard let next = course.stopAfter(stopId) else { return false }
+        return isPaidLocked(next, in: course)
+    }
+
+    /// The leg the path should open on when there is no cursor because the learner is walled.
+    ///
+    /// Nil means the cursor is either present or genuinely absent because the course is finished,
+    /// and the caller keeps its existing behaviour. Without this, "no cursor" keeps meaning
+    /// "finished" and a walled learner opens folded on Departure, which is both wrong and the least
+    /// encouraging screen in the app.
+    func walledLegId(in course: Course) -> String? {
+        guard cursorStop(in: course) == nil else { return nil }
+        guard course.stops.contains(where: { isPaidLocked($0, in: course) }) else { return nil }
+        return course.legs.last { course.freeLegIds.contains($0.id) && !$0.stops.isEmpty }?.id
+    }
+
+    /// Where the path should land and scroll to: the cursor when there is one, otherwise the edge
+    /// of the free units when the reason there is no cursor is the wall. Nil keeps the existing
+    /// "give up quietly" behaviour for a finished course.
+    func landingStop(in course: Course) -> Stop? {
+        if let cursor = cursorStop(in: course) { return cursor }
+        guard let legId = walledLegId(in: course) else { return nil }
+        return course.leg(legId)?.stops.last
+    }
+
+    /// The deepest unit the frontier has opened in full, as the number printed on the band, for the
+    /// sentence placement prints. Nil when nothing is open in full yet, and nil when the frontier
+    /// has reached Departure, which carries no unit number.
+    ///
+    /// Placement is not clamped and `applyPlacement` is not touched: it is a measurement rather
+    /// than a sale, it runs once per course, and cutting the credit to three would destroy
+    /// something the learner earned and can never re-earn. The paid predicate composes on top of
+    /// the frontier instead, so a learner placed into unit 7 without paying plays the prologue and
+    /// units 1 to 3 like everybody else while units 4 to 7 read as paid rather than as unreached,
+    /// and the whole credit is live the instant a purchase lands, with no re-run and no "take the
+    /// test again". What has to change is the sentence: "the rest is yours to play" is false for a
+    /// non payer, and a paywall must never sell what it then refuses to deliver.
+    ///
+    /// `unlockedLegs` counts over `legs.filter { !$0.isPrologue }`, and that list ENDS WITH
+    /// Departure, so it is not unit numbering and arithmetic on it alone inherits an off by
+    /// Departure error. `isUnlocked` opens a leg in full one rung BEHIND the frontier, hence the
+    /// minus two. Index into that space, then translate through leg identity.
+    func openedUnitNumber(in course: Course) -> Int? {
+        let wordLegs = course.legs.filter { !$0.isPrologue }
+        let index = courseProgress(course.code).unlockedLegs - 2
+        guard index >= 0, index < wordLegs.count else { return nil }
+        return course.unitNumber(ofLeg: wordLegs[index].id)
     }
 }

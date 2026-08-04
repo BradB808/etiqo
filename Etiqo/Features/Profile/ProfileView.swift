@@ -180,7 +180,7 @@ struct ProfileView: View {
 
     private var statsSection: some View {
         VStack(alignment: .leading, spacing: CU.S.sm) {
-            SectionHeader(title: "The numbers", subtitle: "What you've picked up so far, and what each one means")
+            SectionHeader(title: "The numbers", subtitle: nil)
             LazyVGrid(columns: [GridItem(.flexible(), spacing: CU.S.sm),
                                 GridItem(.flexible(), spacing: CU.S.sm)],
                       spacing: CU.S.sm) {
@@ -254,8 +254,11 @@ struct ProfileView: View {
         let target = ProgressStore.weeklyTarget
         let best = progress.data.longestStreak
         if days >= target {
+            // The number on its own. It used to add "is still yours", which reassured against a
+            // loss nobody had imagined, and a record you have to be told you still hold reads as
+            // one somebody was thinking about taking.
             return best > 0
-                ? "Anything else this week is a bonus. Your \(best)-day best is still yours."
+                ? "Anything else this week is a bonus. Your best is \(best) days."
                 : "Anything else this week is a bonus."
         }
         if days == 0 {

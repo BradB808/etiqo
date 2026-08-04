@@ -370,7 +370,7 @@ struct BriefView: View {
         let rules = country.essentialRules
         return VStack(alignment: .leading, spacing: CU.S.sm) {
             SectionHeader(title: "Never do this",
-                          subtitle: rules.isEmpty ? nil : "\(rules.count) essential\(rules.count == 1 ? "" : "s"), the ones that actually cause offence")
+                          subtitle: rules.isEmpty ? nil : "\(rules.count) essential\(rules.count == 1 ? "" : "s")")
 
             if rules.isEmpty {
                 quietNote("Nothing here is flagged essential for \(country.name). Skim the full rule list when you have a minute.")

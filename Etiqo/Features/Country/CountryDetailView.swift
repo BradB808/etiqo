@@ -395,7 +395,7 @@ struct CountryDetailView: View {
         return Group {
             if !essentials.isEmpty {
                 VStack(alignment: .leading, spacing: CU.S.sm) {
-                    SectionHeader(title: "Never do this", subtitle: "\(essentials.count) things that genuinely matter")
+                    SectionHeader(title: "Never do this", subtitle: nil)
                     VStack(spacing: CU.S.xs) {
                         ForEach(essentials.prefix(4)) { rule in
                             HStack(alignment: .top, spacing: CU.S.sm) {

@@ -40,6 +40,7 @@ struct StopPlayerView: View {
     @State private var active: SessionRequest?
     @State private var summary: SummaryPayload?
     @State private var askingToLeave = false
+    @State private var showingPaywall = false
 
     // Per-exercise state, reset whenever the current exercise changes.
     @State private var selected: Int?
@@ -77,6 +78,7 @@ struct StopPlayerView: View {
                                 palette: palette,
                                 onContinue: summary.nextStop == nil ? nil : { startNextStop() },
                                 onReplay: summary.replayStop == nil ? nil : { replayStop() },
+                                onUnlock: summary.walled ? { showingPaywall = true } : nil,
                                 onDone: { dismiss() })
                 .transition(.opacity)
             } else if let engine, let exercise = engine.current {
@@ -95,6 +97,7 @@ struct StopPlayerView: View {
         } message: {
             Text("Your answers here are not saved until the stop is finished.")
         }
+        .sheet(isPresented: $showingPaywall) { PaywallView() }
     }
 
     // MARK: Session lifecycle
@@ -567,7 +570,14 @@ struct StopPlayerView: View {
         }
 
         Haptics.success()
-        let next = mode == .stop ? (result.stopId.isEmpty ? nil : course.stopAfter(result.stopId)) : nil
+        // `playableStopAfter` rather than `course.stopAfter`. Route arithmetic alone was correct
+        // while finishing stop n was the only thing that opened stop n plus one; with a boundary in
+        // the course it is a bypass that needs no path interaction at all, and `finishSession` would
+        // write each stolen stop into the save file and raise the frontier behind it.
+        let walled = mode == .stop && !result.stopId.isEmpty && progress.isWalled(after: result.stopId, in: course)
+        let next = mode == .stop && !result.stopId.isEmpty
+            ? progress.playableStopAfter(result.stopId, in: course)
+            : nil
         withAnimation(CU.A.smooth) {
             summary = SummaryPayload(id: UUID().uuidString,
                                      mode: mode,
@@ -575,7 +585,8 @@ struct StopPlayerView: View {
                                      award: award,
                                      nextStop: next,
                                      replayStop: award.visaShortfall == nil ? nil : course.stop(result.stopId),
-                                     placementUnlocked: placementUnlocked)
+                                     placementUnlocked: placementUnlocked,
+                                     walled: walled)
         }
     }
 
@@ -611,4 +622,7 @@ struct SummaryPayload: Identifiable, Hashable {
     var replayStop: Stop? = nil
     /// Placement only: how far up the path the run moved the cursor.
     var placementUnlocked: Int = 1
+    /// There IS a next stop and the only thing in its way is the boundary. Distinct from
+    /// `nextStop == nil`, which also means the end of the course and must keep saying so.
+    var walled: Bool = false
 }

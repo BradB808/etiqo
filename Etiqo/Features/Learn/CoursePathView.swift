@@ -17,10 +17,21 @@ import SwiftUI
 // the rest folded to a single compressed length of trail, an index across the top to move between
 // them, and the scroll landing on your own stop rather than on stop one.
 //
-// Folding changes what is drawn and nothing at all about what can be played. Unlocking lives in
-// `ProgressStore.isUnlocked` and is not touched, restated or second guessed here, and the unit
+// Folding changes what is drawn and nothing at all about what can be played. Whether a stop can be
+// played lives in `ProgressStore` and is not touched, restated or second guessed here, and the unit
 // holding the cursor is the one that opens itself, so the next stop is always on screen and always
 // reachable without a single tap.
+//
+// There are now two reasons a stop cannot be played and they are opposite messages, so the path
+// asks `lockState` rather than `isUnlocked` and draws three states instead of two. "You have not
+// reached this yet" stays exactly as quiet as it has always been. "This one is in the full course"
+// is drawn as present rather than absent, is never disabled, and never implies the learner has
+// done something wrong: it is an invitation, and a tap on it opens the offer. The lock glyph
+// itself appears once per unit on the band, never once per node, because the purchase is per unit
+// and beyond and because a column of padlocks is the thing this whole path exists instead of.
+//
+// Nothing here decides entitlement. `lockState` does, out of StoreKit, and this file only spends
+// its answer.
 //
 // There is deliberately no per-node entrance animation on scroll, and opening a unit is not
 // animated either: 27 rows arriving with a transition is exactly the case the design spec bans that
@@ -66,19 +77,35 @@ struct CoursePathView: View {
     private var record: CourseProgress { progress.courseProgress(course.code) }
     private var memory: [String: ItemMemory] { record.memory }
 
-    /// A leg is open once its first stop can be played.
+    /// A leg is open once its first stop can be played, which now means reached AND paid for.
+    /// A unit the learner has walked up to but not bought is not open, and must not be drawn as
+    /// though the next tap would start it.
     private var currentlyOpenLegIds: Set<String> {
         Set(course.legs.filter { leg in
             guard let first = leg.stops.first else { return false }
-            return progress.isUnlocked(first, in: course)
+            return progress.canPlay(first, in: course)
         }.map(\.id))
     }
 
-    /// The unit the path opens on: the one holding the cursor, and the last one once the course is
-    /// finished and there is no cursor left to hold.
+    /// Units beyond the free boundary that have not been bought.
+    ///
+    /// The question is asked of `ProgressStore` rather than answered here, so the band's lock and
+    /// the node's state cannot drift apart: a unit is locked only when nothing in it may be played,
+    /// which is what keeps a lock glyph off a unit the learner has already walked partway into.
+    private var paidLegIds: Set<String> {
+        Set(course.legs.filter { progress.isPaidLocked($0, in: course) }.map(\.id))
+    }
+
+    /// The unit the path opens on: the one holding the cursor, and something sensible once there is
+    /// no cursor left to hold.
+    ///
+    /// No cursor used to mean exactly one thing, finished, and the last leg was the right answer to
+    /// it. It now means two, and for the second the last leg is Departure at the far end of a course
+    /// the learner cannot reach. `walledLegId` is nil for the finished case and names the last free
+    /// unit for the walled one, which is where somebody who has run out of free units actually is.
     private var focusLegId: String? {
         if let cursorStopId, let leg = course.leg(containing: cursorStopId) { return leg.id }
-        return course.legs.last?.id
+        return progress.walledLegId(in: course) ?? course.legs.last?.id
     }
 
     private var cursorStopTitle: String? {
@@ -95,6 +122,7 @@ struct CoursePathView: View {
         let inks = RouteInks.plan(for: course, content: content)
         let focus = focusLegId
         let openNow = currentlyOpenLegIds
+        let paid = paidLegIds
         let done = Self.doneCounts(course, record: record)
 
         // Zero spacing on purpose: every gap between two rows is a gap in the route line, because
@@ -113,7 +141,8 @@ struct CoursePathView: View {
                                                            done: done[leg.id] ?? 0,
                                                            total: leg.stops.count,
                                                            isFocus: leg.id == focus,
-                                                           isOpen: openNow.contains(leg.id))
+                                                           isOpen: openNow.contains(leg.id),
+                                                           isPaid: paid.contains(leg.id))
                                    },
                                    inks: inks,
                                    onJump: { jump(to: $0, proxy: proxy) })
@@ -125,6 +154,7 @@ struct CoursePathView: View {
                                                      countryId: course.representativeCountryId ?? "")
                     let expanded = isExpanded(leg.id, focus: focus)
                     let doneCount = done[leg.id] ?? 0
+                    let isPaid = paid.contains(leg.id)
 
                     LegStationHeader(leg: leg,
                                      ink: ink,
@@ -133,7 +163,14 @@ struct CoursePathView: View {
                                      strength: strengths[leg.id],
                                      doneCount: doneCount,
                                      isExpanded: expanded,
-                                     onToggle: { toggle(leg.id, focus: focus, proxy: proxy) })
+                                     isPaid: isPaid,
+                                     onToggle: {
+                                         if isPaid {
+                                             invite(leg)
+                                         } else {
+                                             toggle(leg.id, focus: focus, proxy: proxy)
+                                         }
+                                     })
                         .padding(.top, CU.S.md)
                         .padding(.bottom, CU.S.xs)
                         // The header fades up behind the line as it passes, not before it.
@@ -153,7 +190,14 @@ struct CoursePathView: View {
                                           doneCount: doneCount,
                                           date: doneCount == leg.stops.count ? clearedAt(leg) : nil,
                                           nextStopTitle: leg.id == focus ? cursorStopTitle : nil,
-                                          onOpen: { toggle(leg.id, focus: focus, proxy: proxy) })
+                                          isPaid: isPaid,
+                                          onOpen: {
+                                              if isPaid {
+                                                  invite(leg)
+                                              } else {
+                                                  toggle(leg.id, focus: focus, proxy: proxy)
+                                              }
+                                          })
                             .padding(.bottom, CU.S.xs)
                     }
                 }
@@ -211,6 +255,22 @@ struct CoursePathView: View {
         settle(proxy, on: Self.anchor(legId), anchor: .top, after: 0.03)
     }
 
+    /// The band and the folded strip of a paid unit lead to the offer instead of opening the unit.
+    ///
+    /// Routed through `onSelect`, deliberately, rather than through a second closure of its own.
+    /// The screen that owns the paywall sheet is the same screen that owns the guard in `play`, so
+    /// one channel means one decision: whatever that guard does with a stop it will not start is
+    /// what a tap here gets, and there is no second path for the two to drift apart on.
+    ///
+    /// The index rail is untouched by this. Reading ahead stays allowed, and jumping to a unit is
+    /// how a paid one still gets opened and looked at.
+    private func invite(_ leg: Leg) {
+        let target = leg.stops.first { progress.lockState($0, in: course) == .paid } ?? leg.stops.first
+        guard let target else { return }
+        Haptics.tap()
+        onSelect(target)
+    }
+
     private func jump(to legId: String, proxy: ScrollViewProxy) {
         Haptics.select()
         // One unit open at a time from the index, plus whichever one the cursor is in. Reading
@@ -253,10 +313,15 @@ struct CoursePathView: View {
 
     /// The cursor node, or the band above it. A learner who has closed the unit they are on has no
     /// cursor node on screen to land on, and the band is then the honest target.
+    ///
+    /// `landingStop` rather than the cursor alone: with a boundary in the course, no cursor means
+    /// finished OR walled, and a walled learner belongs at the edge of what is theirs rather than
+    /// at stop one of a 321 stop course.
     private var landingTarget: String? {
         guard let focus = focusLegId else { return cursorStopId }
-        guard let cursorStopId, isExpanded(focus, focus: focus) else { return Self.anchor(focus) }
-        return cursorStopId
+        guard let target = progress.landingStop(in: course)?.id,
+              isExpanded(focus, focus: focus) else { return Self.anchor(focus) }
+        return target
     }
 
     // MARK: Drawing the route
@@ -285,6 +350,11 @@ struct CoursePathView: View {
     private func drawNewlyOpened(from old: Set<String>, to new: Set<String>) {
         let opened = new.subtracting(old)
         openLegIds = new
+        // More than one unit opening in a single change is a purchase, not progression: nine units
+        // arrive at once and `opened.first` on a Set would ink an arbitrary one of them while the
+        // other eight simply appear. That is the most important frame in the app and it must not
+        // look like a glitch, so it is drawn without the single leg animation.
+        guard opened.count == 1 else { return }
         guard let legId = opened.first, !reduceMotion else { return }
         unlockingLegId = legId
         legDraw = 0
@@ -314,7 +384,7 @@ struct CoursePathView: View {
         let index = stop.index
         let isCursor = stop.id == cursorStopId
         let isDone = record.isPlayed(stop.id)
-        let unlocked = progress.isUnlocked(stop, in: course)
+        let lock = progress.lockState(stop, in: course)
         let faded = isDone && WordScheduler.isFaded(stop, memory: memory)
         let offset = RoutePath.offset(for: index)
         let labelLeading = offset <= 0
@@ -344,7 +414,7 @@ struct CoursePathView: View {
 
             HStack(spacing: 0) {
                 if labelLeading {
-                    label(stop, isCursor: isCursor, unlocked: unlocked, ink: ink, alignment: .trailing)
+                    label(stop, isCursor: isCursor, lock: lock, ink: ink, alignment: .trailing)
                         .frame(maxWidth: .infinity, alignment: .trailing)
                         // The node slides along the weave but its column does not, so the label
                         // has to give way by the same amount or the cursor ring sits on top of it.
@@ -354,7 +424,7 @@ struct CoursePathView: View {
                 }
 
                 StopNode(stop: stop,
-                         isUnlocked: unlocked,
+                         lock: lock,
                          isDone: isDone,
                          isCursor: isCursor,
                          isFaded: faded,
@@ -366,7 +436,7 @@ struct CoursePathView: View {
                 if labelLeading {
                     margin(stop, ink: ink, alignment: .trailing)
                 } else {
-                    label(stop, isCursor: isCursor, unlocked: unlocked, ink: ink, alignment: .leading)
+                    label(stop, isCursor: isCursor, lock: lock, ink: ink, alignment: .leading)
                         .frame(maxWidth: .infinity, alignment: .leading)
                         .padding(.leading, CU.S.xs + max(0, offset))
                 }
@@ -381,10 +451,22 @@ struct CoursePathView: View {
 
     private func label(_ stop: Stop,
                        isCursor: Bool,
-                       unlocked: Bool,
+                       lock: StopLockState,
                        ink: LegInk,
                        alignment: HorizontalAlignment) -> some View {
-        VStack(alignment: alignment, spacing: 3) {
+        // Three greys for three states. A stop you have reached is full contrast, one that is in
+        // the full course is readable, and one you have not walked to yet is faint. The paid stop
+        // sits between them on purpose: it is content you can see the shape of, not content that
+        // has been taken away.
+        let titleInk: Color = {
+            switch lock {
+            case .open:       return CU.C.text
+            case .paid:       return CU.C.textSoft
+            case .notReached: return CU.C.textFaint
+            }
+        }()
+
+        return VStack(alignment: alignment, spacing: 3) {
             if isCursor {
                 Text("START")
                     .font(.cuMicro)
@@ -395,7 +477,7 @@ struct CoursePathView: View {
             }
             Text(stop.title)
                 .font(.cuLabel)
-                .foregroundStyle(unlocked ? CU.C.text : CU.C.textFaint)
+                .foregroundStyle(titleInk)
                 .lineLimit(2)
                 .multilineTextAlignment(alignment == .leading ? .leading : .trailing)
             Text(stop.subtitle)

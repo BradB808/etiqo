@@ -23,6 +23,7 @@ struct LearnHomeView: View {
     @State private var placing: CodeBox?
     @State private var playing: SessionRequest?
     @State private var showingCustoms = false
+    @State private var showingPaywall = false
     @State private var warmUp: WordScheduler.WarmUpPlan?
     @State private var decayLine: String?
     @State private var fadedCount = 0
@@ -111,6 +112,7 @@ struct LearnHomeView: View {
         .sheet(isPresented: $showingCustoms) {
             if let course { CustomsDeckView(course: course, palette: palette) }
         }
+        .sheet(isPresented: $showingPaywall) { PaywallView() }
         .fullScreenCover(item: $playing) { request in
             if let course = courses.course(request.courseCode, content) {
                 StopPlayerView(request: request,
@@ -368,7 +370,20 @@ struct LearnHomeView: View {
                                  exercises: exercises)
     }
 
+    /// The one door into a stop session from this screen, and therefore where the boundary is
+    /// decided rather than merely drawn. The path deliberately leaves a paid node tappable so the
+    /// tap can open the offer, so the guard has to live in the model here: a `.disabled` modifier
+    /// on a node that is meant to stay live would be no guard at all.
     private func play(_ stop: Stop, in course: Course) {
+        guard progress.canPlay(stop, in: course) else {
+            // Only the priced refusal has somewhere to send them. A stop merely ahead of the
+            // frontier says nothing, exactly as it always has.
+            if progress.isPaidLocked(stop, in: course) {
+                Haptics.tap()
+                showingPaywall = true
+            }
+            return
+        }
         playing = SessionRequest.stop(stop, in: course, tier: progress.nextTier(for: stop, in: course))
     }
 

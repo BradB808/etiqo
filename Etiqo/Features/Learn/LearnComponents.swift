@@ -271,6 +271,10 @@ struct LegStationHeader: View {
     let strength: Double?
     let doneCount: Int
     let isExpanded: Bool
+    /// Beyond the free boundary and not paid for. The purchase is per unit and beyond, so the one
+    /// lock in this feature lives here, on the band, which is already the handle for a unit as a
+    /// whole. Never one per node: a column of padlocks is the thing this path exists instead of.
+    var isPaid: Bool = false
     let onToggle: () -> Void
 
     @Environment(\.dynamicTypeSize) private var typeSize
@@ -280,7 +284,9 @@ struct LegStationHeader: View {
             .cuPressable()
             .accessibilityElement(children: .ignore)
             .accessibilityLabel(label)
-            .accessibilityHint(isExpanded ? "Closes this unit" : "Opens this unit")
+            .accessibilityHint(isPaid
+                               ? "Opens the full course"
+                               : (isExpanded ? "Closes this unit" : "Opens this unit"))
     }
 
     private var band: some View {
@@ -313,9 +319,12 @@ struct LegStationHeader: View {
         VStack(alignment: .leading, spacing: 6) {
             HStack(spacing: CU.S.xs) {
                 ordinalMark
+                lockMark
                 title
                 Spacer(minLength: CU.S.xs)
-                if !leg.isPrologue {
+                // Three empty pips on a unit that cannot be played yet reads as a score of nought
+                // rather than as a unit that is simply not yours yet.
+                if !leg.isPrologue && !isPaid {
                     TierPips(tier: tier, accent: ink.bandInk)
                 }
                 disclosure
@@ -332,15 +341,30 @@ struct LegStationHeader: View {
         VStack(alignment: .leading, spacing: CU.S.xs) {
             HStack(spacing: CU.S.xs) {
                 ordinalMark
+                lockMark
                 Spacer(minLength: 0)
                 disclosure
             }
             title
             goal
             VStack(alignment: .leading, spacing: 6) { readouts }
-            if !leg.isPrologue {
+            if !leg.isPrologue && !isPaid {
                 TierPips(tier: tier, accent: ink.bandInk)
             }
+        }
+    }
+
+    /// One glyph, in the leg's own ink rather than in gold. Gold is the app's one scarcity colour
+    /// and it is already spent on Fluent: a paid unit wearing it would read as an achievement.
+    @ViewBuilder
+    private var lockMark: some View {
+        if isPaid {
+            Image(systemName: "lock.fill")
+                // Sized off the size `.cuMicro` is actually rendering at, so the glyph grows with
+                // the ordinal chip beside it instead of shrinking away from it.
+                .font(.system(size: Font.cuMicroSize, weight: .bold))
+                .foregroundStyle(ink.bandInk)
+                .accessibilityHidden(true)
         }
     }
 
@@ -393,8 +417,12 @@ struct LegStationHeader: View {
 
     /// No rotation, no transition. What this chevron controls is up to 27 rows arriving at once,
     /// and a chevron that turns smoothly in front of an instant reflow reads as a stutter.
+    ///
+    /// A paid unit's band opens the offer rather than the unit, so it takes the "goes somewhere"
+    /// chevron instead of the "expands here" one. A disclosure arrow over a sheet is a small lie
+    /// and this is the screen where small lies cost the most.
     private var disclosure: some View {
-        Image(systemName: isExpanded ? "chevron.up" : "chevron.down")
+        Image(systemName: isPaid ? "chevron.right" : (isExpanded ? "chevron.up" : "chevron.down"))
             .font(.system(size: Font.cuMicroSize, weight: .black))
             .foregroundStyle(ink.bandInk.opacity(0.8))
             .frame(width: Font.cuMicroSize * 1.7)
@@ -431,10 +459,11 @@ struct LegStationHeader: View {
         parts.append(leg.title)
         if !leg.subtitle.isEmpty { parts.append(leg.subtitle) }
         parts.append("\(doneCount) of \(leg.stops.count) stops done")
+        if isPaid { parts.append("included with the full course") }
         if let strength {
             parts.append("memory holding at \(Int((strength * 100).rounded())) percent")
         }
-        if let tier { parts.append(tier.title) }
+        if let tier, !isPaid { parts.append(tier.title) }
         return parts.joined(separator: ". ")
     }
 }
@@ -476,6 +505,9 @@ struct CollapsedLegStrip: View {
     /// the unit they are on. Without it a folded current unit would be the one place on the path
     /// with no visible next step.
     let nextStopTitle: String?
+    /// Beyond the free boundary. The trail and the dashed stamp are unchanged: a route nobody has
+    /// walked yet already draws correctly, and the only thing that needs saying is why.
+    var isPaid: Bool = false
     let onOpen: () -> Void
 
     @Environment(\.dynamicTypeSize) private var typeSize
@@ -499,7 +531,7 @@ struct CollapsedLegStrip: View {
         .cuPressable()
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(label)
-        .accessibilityHint("Opens this unit")
+        .accessibilityHint(isPaid ? "Opens the full course" : "Opens this unit")
     }
 
     @ViewBuilder
@@ -547,7 +579,9 @@ struct CollapsedLegStrip: View {
     private var caption: some View {
         Text(captionText)
             .font(.cuMicro)
-            .foregroundStyle(nextStopTitle == nil ? CU.C.textFaint : CU.C.textSoft)
+            // A paid unit takes the readable grey rather than the faint one. It is content that is
+            // there, not content that is missing.
+            .foregroundStyle(nextStopTitle == nil && !isPaid ? CU.C.textFaint : CU.C.textSoft)
             .tracking(0.4)
             .lineLimit(2)
             .multilineTextAlignment(.leading)
@@ -564,7 +598,9 @@ struct CollapsedLegStrip: View {
             return "\(total) STOPS · CLEARED \(stamped)"
         }
         if doneCount > 0 { return "\(doneCount) OF \(total) STOPS" }
-        return "\(total) STOPS AHEAD"
+        // "AHEAD" is a promise about progression and would be false here: this unit is not waiting
+        // on the learner, it is part of what the full course includes.
+        return isPaid ? "\(total) STOPS · IN THE FULL COURSE" : "\(total) STOPS AHEAD"
     }
 
     private var stamp: some View {
@@ -594,6 +630,7 @@ struct CollapsedLegStrip: View {
         parts.append(isEarned
                      ? "cleared, all \(total) stops"
                      : "\(doneCount) of \(total) stops done")
+        if isPaid { parts.append("included with the full course") }
         return parts.joined(separator: ", ")
     }
 }
@@ -605,9 +642,9 @@ struct CollapsedLegStrip: View {
 /// tap to open it and go there.
 ///
 /// A stub for a unit that is not open yet is quiet rather than barred. Reading ahead is allowed and
-/// playing ahead is not, and which is which is `ProgressStore.isUnlocked`'s decision, never this
-/// view's: the nodes it scrolls you to are locked by the same rule whether you arrived by index or
-/// by thumb.
+/// playing ahead is not, and which is which is `ProgressStore.lockState`'s decision, never this
+/// view's: the nodes it scrolls you to carry the same state whether you arrived by index or by
+/// thumb. Jumping is also how a paid unit gets opened and read, since its band leads to the offer.
 struct RouteIndexRail: View {
     struct Item: Identifiable, Hashable {
         let id: String
@@ -620,6 +657,10 @@ struct RouteIndexRail: View {
         /// Whether the leg's first stop can be played, which is the only sense in which a unit is
         /// open. Nothing here decides it.
         let isOpen: Bool
+        /// Closed because it is beyond the free boundary rather than because it is ahead of the
+        /// learner. The two look different here for the same reason they look different on the
+        /// path: one is a fact about progress and the other is not.
+        var isPaid: Bool = false
     }
 
     let items: [Item]
@@ -664,6 +705,11 @@ struct RouteIndexRail: View {
         let ink = inks[item.id] ?? LegInk.neutral
         let walked: CGFloat = item.total == 0 ? 0 : CGFloat(item.done) / CGFloat(item.total)
 
+        // A stub for a unit that is not open yet is faint. A paid one is a step up from that, in
+        // the readable grey, carrying the same small lock the band does: present, priced, not
+        // absent.
+        let quiet: Color = item.isPaid ? CU.C.textSoft : CU.C.textFaint
+
         return Button {
             onJump(item.id)
         } label: {
@@ -678,12 +724,17 @@ struct RouteIndexRail: View {
                                 .font(.system(size: Font.cuMicroSize, weight: .bold))
                         }
                     }
-                    .foregroundStyle(item.isOpen ? ink.line : CU.C.textFaint)
+                    .foregroundStyle(item.isOpen ? ink.line : quiet)
                     Spacer(minLength: 0)
+                    if item.isPaid {
+                        Image(systemName: "lock.fill")
+                            .font(.system(size: Font.cuMicroSize * 0.85, weight: .bold))
+                            .foregroundStyle(CU.C.textSoft)
+                    }
                 }
                 Text(item.title)
                     .font(.cuMicro)
-                    .foregroundStyle(item.isOpen ? CU.C.text : CU.C.textFaint)
+                    .foregroundStyle(item.isOpen ? CU.C.text : quiet)
                     .lineLimit(2)
                     .multilineTextAlignment(.leading)
                     .frame(maxWidth: .infinity, alignment: .leading)
@@ -720,7 +771,11 @@ struct RouteIndexRail: View {
         if let ordinal = item.mark.ordinal { parts.append("Unit \(ordinal)") }
         parts.append(item.title)
         parts.append("\(item.done) of \(item.total) stops done")
-        if !item.isOpen { parts.append("not open yet") }
+        if item.isPaid {
+            parts.append("included with the full course")
+        } else if !item.isOpen {
+            parts.append("not open yet")
+        }
         if item.isFocus { parts.append("where you are") }
         return parts.joined(separator: ", ")
     }
@@ -728,9 +783,16 @@ struct RouteIndexRail: View {
 
 /// One node on the route. Locked stops are quiet rather than padlocked: nothing here is shouting
 /// at you about what you have not done yet.
+///
+/// Three states rather than two, because "you have not got here yet" and "this one is in the full
+/// course" are opposite messages and drawing them identically tells a learner they are behind when
+/// they are not. A stop that is merely ahead of the frontier is drawn as absent, in the app's grey
+/// hairline. A paid one is drawn as present: it keeps the leg's own ink, at a weight that reads as
+/// an invitation rather than a wall, and it stays tappable, because opening the offer is the one
+/// useful thing a tap there can do.
 struct StopNode: View {
     let stop: Stop
-    let isUnlocked: Bool
+    let lock: StopLockState
     let isDone: Bool
     let isCursor: Bool
     let isFaded: Bool
@@ -740,22 +802,35 @@ struct StopNode: View {
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     private var side: CGFloat { isCursor ? 72 : 56 }
+    private var isOpen: Bool { lock == .open }
+    private var isPaid: Bool { lock == .paid }
 
     private var fill: some ShapeStyle {
         if isDone { return AnyShapeStyle(ink.gradient) }
-        if !isUnlocked { return AnyShapeStyle(CU.C.surface3) }
-        return AnyShapeStyle(CU.C.surface1)
+        if isOpen { return AnyShapeStyle(CU.C.surface1) }
+        // Paid and not-yet-reached share the recessed fill. What separates them is the ring and
+        // the ink, which is a quieter difference than a padlock and a truer one.
+        return AnyShapeStyle(CU.C.surface3)
     }
 
     private var symbolTint: Color {
         if isDone { return ink.bandInk }
-        if !isUnlocked { return CU.C.textFaint.opacity(0.7) }
-        return ink.line
+        if isOpen { return ink.line }
+        return isPaid ? ink.line.opacity(0.55) : CU.C.textFaint.opacity(0.7)
+    }
+
+    /// The leg's ink at reduced weight for a paid stop, the app's grey for one not reached. The
+    /// ring is where the two states are told apart at a glance.
+    private var ringColor: Color {
+        if isOpen { return ink.line.opacity(0.8) }
+        return isPaid ? ink.line.opacity(0.35) : CU.C.hairlineStrong
     }
 
     var body: some View {
         Button {
-            guard isUnlocked else { return }
+            // Not disabled when paid: the tap is what opens the offer. Only a stop the learner
+            // genuinely has not reached refuses, exactly as it always has.
+            guard lock != .notReached else { return }
             Haptics.tap()
             action()
         } label: {
@@ -765,15 +840,17 @@ struct StopNode: View {
                     .frame(width: side, height: side)
                     .overlay {
                         Circle().strokeBorder(
-                            isDone ? .clear : (isUnlocked ? ink.line.opacity(0.8) : CU.C.hairlineStrong),
-                            lineWidth: isUnlocked && !isDone ? 2.5 : 1
+                            isDone ? .clear : ringColor,
+                            lineWidth: isOpen && !isDone ? 2.5 : 1
                         )
                     }
                     // Gates carry a second ring, so a checkpoint reads as heavier than a stop.
                     .overlay {
                         if stop.kind.isGate {
                             Circle()
-                                .strokeBorder(isDone ? ink.bandInk.opacity(0.55) : ink.line.opacity(0.4),
+                                .strokeBorder(isDone
+                                              ? ink.bandInk.opacity(0.55)
+                                              : ink.line.opacity(isPaid ? 0.25 : 0.4),
                                               style: StrokeStyle(lineWidth: 1.5, dash: [4, 3]))
                                 .padding(5)
                         }
@@ -811,14 +888,27 @@ struct StopNode: View {
             }
         }
         .buttonStyle(NodeButtonStyle(reduceMotion: reduceMotion))
-        .disabled(!isUnlocked)
+        .disabled(lock == .notReached)
         .accessibilityLabel(label)
-        .accessibilityHint(isUnlocked ? "Starts this stop" : "Finish the stop before it first")
+        .accessibilityHint(hint)
     }
 
+    private var hint: String {
+        if isOpen { return "Starts this stop" }
+        return isPaid ? "Opens the full course" : "Finish the stop before it first"
+    }
+
+    /// "Locked" is the wrong word for a paid stop: nothing has been taken away and nothing has
+    /// been failed. It is simply part of what the full course includes.
     private var label: String {
         var parts = ["\(stop.title), \(stop.kind.label)"]
-        if isDone { parts.append("done") } else if !isUnlocked { parts.append("locked") }
+        if isDone {
+            parts.append("done")
+        } else if isPaid {
+            parts.append("included with the full course")
+        } else if lock == .notReached {
+            parts.append("locked")
+        }
         if isCursor { parts.append("next up") }
         if isFaded { parts.append("worth reviewing") }
         return parts.joined(separator: ", ")

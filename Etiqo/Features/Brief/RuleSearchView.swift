@@ -65,7 +65,7 @@ struct RuleSearchView: View {
 
                     if !ruleHits.isEmpty {
                         VStack(alignment: .leading, spacing: CU.S.xs) {
-                            SectionHeader(title: "Rules", subtitle: "\(ruleHits.count) across the library")
+                            SectionHeader(title: "Rules", subtitle: "\(ruleHits.count) found")
                             ForEach(Array(ruleHits.enumerated()), id: \.offset) { _, hit in
                                 NavigationLink(value: Route.country(hit.country.id)) {
                                     RuleHitRow(hit: hit, highlight: debounced)
@@ -94,12 +94,11 @@ struct RuleSearchView: View {
         }
     }
 
+    /// The chips are the instruction. A sentence above them repeated the field's own placeholder
+    /// and then added "all offline", which is a fact about how the app is built rather than
+    /// anything the person holding it came here to find out.
     private var idleState: some View {
         VStack(alignment: .leading, spacing: CU.S.md) {
-            Text("Search every rule in all \(content.countries.count) destinations, all offline.")
-                .font(.cuCallout).foregroundStyle(CU.C.textSoft)
-                .fixedSize(horizontal: false, vertical: true)
-
             VStack(alignment: .leading, spacing: CU.S.xs) {
                 Text("TRY").font(.cuMicro).foregroundStyle(CU.C.textFaint)
                 FlowChips(items: Self.suggestions) { s in
