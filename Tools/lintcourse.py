@@ -100,6 +100,8 @@ CHECKS = {
     "E-VOCAB-GENDER-TYPE": "gender is neither a string nor null",
     "E-VOCAB-FORMS-TYPE": "forms is neither a string to string object nor null",
     "E-VOCAB-DUPLICATE": "two entries derive the same id, native|english",
+    "E-VOCAB-NATIVE-DUPLICATE": "two entries in one unit share a written form, so a tile is ambiguous",
+    "W-VOCAB-NATIVE-DUPLICATE": "two entries share a written form in different units",
     "E-VOCAB-CIRCULAR": "english equals native after normalisation, COURSES.md 5.5",
     "E-VOCAB-UNCLAIMED": "no unit lists this word in teachesVocab",
     "E-VOCAB-MULTICLAIM": "more than one unit lists this word in teachesVocab",
@@ -188,6 +190,14 @@ CHECKS = {
     "E-SCRIPT-COVERAGE-UNTAUGHT": "a character is taught by no row this course opens, ever",
     "W-SCRIPT-COVERAGE-UNTAUGHT": "the same, downgraded because romanisedUntilTaught is true",
     "W-SCRIPT-PROLOGUE-UNSTAGED": "the alphabet prologue teaches a long row list no unit stages",
+    # Registering a check is what makes it reportable: `Report._add` raises on an id it does not
+    # know, so an unregistered check does not degrade, it takes the whole run down. These three
+    # only fire on a non Latin course that has not had `stagescript.py` run on it yet, which is
+    # every non Latin course at the moment it is first assembled, so the crash landed on exactly
+    # the authors who needed the linter most.
+    "W-SCRIPT-PROLOGUE-IMPLICIT": "no prologueScriptRows, so character coverage cannot fail",
+    "E-PROLOGUE-ROW-UNRESOLVED": "a prologueScriptRows id names no row in scripts.json",
+    "E-PROLOGUE-ROW-MULTICLAIM": "a row is taught by both the prologue and a unit",
 }
 
 
@@ -764,7 +774,48 @@ def read_vocab(rep, data, unit_index, ceiling):
                 vocab[derived] = {"where": where, "unit": unit_ref, "label": derived,
                                   "index": i, "raw": entry}
 
+    check_native_collisions(rep, vocab)
     return vocab
+
+
+def check_native_collisions(rep, vocab):
+    """Two entries that look identical on a tile, whatever their ids say.
+
+    Found by the Arabic author, who paid content for it rather than ship the bug. Arabic is
+    written without short vowels, so من is both min "from" and man "who". The ids differ because
+    the gloss differs, so every id check passes, and then a match up puts two byte identical tiles
+    on screen with different correct answers and no way for the learner to win. That is the same
+    defect as the duplicate gloss bug in the Spanish pilot, wearing the other half of the pair.
+
+    Inside one unit it is an error, because that is where a single exercise draws from. Across the
+    course it is only a warning: homographs are a real property of real languages and a course is
+    allowed to teach both, as long as they never come up together.
+    """
+    by_native = {}
+    for derived, info in vocab.items():
+        native = info["raw"].get("native")
+        if isinstance(native, str) and native.strip():
+            by_native.setdefault(native.strip(), []).append(info)
+
+    for native, entries in sorted(by_native.items()):
+        if len(entries) < 2:
+            continue
+        by_unit = {}
+        for e in entries:
+            by_unit.setdefault(e["unit"], []).append(e)
+        clashed = False
+        for unit, group in sorted(by_unit.items(), key=lambda kv: str(kv[0])):
+            if len(group) > 1:
+                clashed = True
+                rep.error("E-VOCAB-NATIVE-DUPLICATE", group[0]["where"],
+                          "%r is the written form of %s, all in unit %s, so one exercise can show "
+                          "two identical tiles with different right answers"
+                          % (native, ", ".join(repr(g["label"]) for g in group), unit))
+        if not clashed:
+            rep.warn("W-VOCAB-NATIVE-DUPLICATE", entries[0]["where"],
+                     "%r is written the same for %s. Different units, so no single exercise can "
+                     "hold both, but a review session ranges over the whole course"
+                     % (native, ", ".join(repr(e["label"]) for e in entries)))
 
 
 def read_grammar(rep, data, unit_index, ceiling):

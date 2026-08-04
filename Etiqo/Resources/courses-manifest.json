@@ -96,6 +96,78 @@
       "grammarCount": 25,
       "sentenceCount": 644,
       "verification": "single-pass"
+    },
+    {
+      "code": "arabic",
+      "file": "course-arabic",
+      "language": "Arabic",
+      "depth": "core",
+      "cefrCeiling": "A1",
+      "unitCount": 10,
+      "vocabCount": 271,
+      "grammarCount": 24,
+      "sentenceCount": 544,
+      "verification": "single-pass"
+    },
+    {
+      "code": "dutch",
+      "file": "course-dutch",
+      "language": "Dutch",
+      "depth": "standard",
+      "cefrCeiling": "A1",
+      "unitCount": 12,
+      "vocabCount": 300,
+      "grammarCount": 27,
+      "sentenceCount": 669,
+      "verification": "single-pass"
+    },
+    {
+      "code": "greek",
+      "file": "course-greek",
+      "language": "Greek",
+      "depth": "core",
+      "cefrCeiling": "A1",
+      "unitCount": 10,
+      "vocabCount": 285,
+      "grammarCount": 23,
+      "sentenceCount": 596,
+      "verification": "single-pass"
+    },
+    {
+      "code": "hindi",
+      "file": "course-hindi",
+      "language": "Hindi",
+      "depth": "core",
+      "cefrCeiling": "A1",
+      "unitCount": 10,
+      "vocabCount": 250,
+      "grammarCount": 24,
+      "sentenceCount": 555,
+      "verification": "single-pass"
+    },
+    {
+      "code": "polish",
+      "file": "course-polish",
+      "language": "Polish",
+      "depth": "core",
+      "cefrCeiling": "A1",
+      "unitCount": 10,
+      "vocabCount": 260,
+      "grammarCount": 24,
+      "sentenceCount": 563,
+      "verification": "single-pass"
+    },
+    {
+      "code": "turkish",
+      "file": "course-turkish",
+      "language": "Turkish",
+      "depth": "core",
+      "cefrCeiling": "A1",
+      "unitCount": 10,
+      "vocabCount": 264,
+      "grammarCount": 23,
+      "sentenceCount": 587,
+      "verification": "single-pass"
     }
   ]
 }
