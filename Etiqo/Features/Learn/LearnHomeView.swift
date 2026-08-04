@@ -14,6 +14,12 @@ struct LearnHomeView: View {
 
     @State private var courses = LearnCourses()
     @State private var showingPicker = false
+    /// The first-open moment, which is a different question from placement and has to be able to
+    /// be on screen while placement is not.
+    @State private var starting: CourseSummary?
+    /// The language whose arrival is playing, kept because the question that follows it is asked
+    /// once the cover has gone and `starting` is already back to nil by then.
+    @State private var arrivedCode: String?
     @State private var placing: CodeBox?
     @State private var playing: SessionRequest?
     @State private var showingCustoms = false
@@ -74,10 +80,24 @@ struct LearnHomeView: View {
             }
         }
         .sheet(isPresented: $showingPicker) {
-            CoursePickerView(started: Set(progress.startedCourseCodes)) { code in
+            CoursePickerView(started: Set(progress.startedCourseCodes)) { summary in
                 showingPicker = false
-                pick(code)
+                pick(summary)
             }
+        }
+        // Full screen, and before `placing`: this is the arrival, and the where-to-start question
+        // is what follows it. It is driven by `starting` rather than by the picker so that the two
+        // ways into a language, the picker and the empty state's quick picks, get the same moment.
+        //
+        // The next sheet is opened from `onDismiss` rather than from `onFinish`. Asking for a sheet
+        // in the same turn that a cover is being taken down is how one of the two ends up never
+        // appearing, and the one that would go missing here is the placement question.
+        .fullScreenCover(item: $starting, onDismiss: {
+            guard let code = arrivedCode else { return }
+            arrivedCode = nil
+            beginPicked(code)
+        }) { summary in
+            StartLanguageView(course: summary, palette: paletteFor(summary)) { starting = nil }
         }
         .sheet(item: $placing) { box in
             if let course = courses.course(box.id, content) {
@@ -104,18 +124,29 @@ struct LearnHomeView: View {
     // MARK: Empty state
 
     private var emptyState: some View {
-        VStack(alignment: .leading, spacing: CU.S.md) {
+        // Built once here and handed down. Every number on this card is read off it, and the rows
+        // under it are the same list, so counting twice would only be two chances to disagree.
+        let catalogue = LanguageCatalog.summaries(content)
+
+        return VStack(alignment: .leading, spacing: CU.S.md) {
             VStack(alignment: .leading, spacing: CU.S.sm) {
                 Image(systemName: "character.bubble.fill")
                     .font(.system(size: 30, weight: .semibold))
                     .foregroundStyle(CU.C.brand)
-                Text("Fifty words, cold")
+                Text("Start cold")
                     .font(.cuTitle)
                     .foregroundStyle(CU.C.text)
-                // Counted from the catalog rather than written down. It read 119 until English was
-                // dropped for being entirely circular, and a hardcoded number goes stale silently
-                // every time the catalog gains or loses a language.
-                Text("Not fluency. The greetings, numbers, directions and please-and-thank-you you will actually use, in any of \(LanguageCatalog.summaries(content).count) languages, learned in stops of three minutes.")
+                // Two offers, two paragraphs, both counted rather than written down. The old copy
+                // said "any of 119 languages" and had already gone quietly wrong once, when English
+                // was dropped for being entirely circular. It then went wrong a second way: it
+                // described the fifty word course as though it were the only kind there is.
+                if let authored = authoredLine(catalogue) {
+                    Text(authored)
+                        .font(.cuCallout)
+                        .foregroundStyle(CU.C.textSoft)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                Text(essentialsLine(catalogue))
                     .font(.cuCallout)
                     .foregroundStyle(CU.C.textSoft)
                     .fixedSize(horizontal: false, vertical: true)
@@ -128,15 +159,70 @@ struct LearnHomeView: View {
 
             SectionHeader(title: "Opens the most borders",
                           subtitle: "The honest number, counted from the library")
-            ForEach(quickPicks) { summary in
-                CourseRow(summary: summary, started: false, progress: nil) { pick(summary.code) }
+            ForEach(LanguageCatalog.mostUseful(catalogue, limit: 5)) { summary in
+                CourseRow(summary: summary, started: false, progress: nil) { pick(summary) }
             }
         }
     }
 
-    private var quickPicks: [CourseSummary] {
-        LanguageCatalog.mostUseful(LanguageCatalog.summaries(content), limit: 5)
+    /// What the authored courses are, in their own words and their own numbers.
+    ///
+    /// Nil when nothing has been authored yet, so the card silently loses a paragraph rather than
+    /// claiming "0 of 118". Everything printed comes from `courses-manifest.json`, which is the
+    /// same file the picker reads, so this line cannot drift from the rows below it.
+    private func authoredLine(_ catalogue: [CourseSummary]) -> String? {
+        let authored = catalogue.filter(\.hasAuthoredCourse)
+        guard !authored.isEmpty else { return nil }
+
+        let alone = authored.count == 1
+        let opening = "\(authored.count) of the \(catalogue.count) languages here "
+            + (alone ? "has a course of its own" : "have a course of their own")
+
+        // Deepest by vocabulary, with sentences breaking a tie. Naming the strongest course by
+        // name is the only honest way to say how deep this can go: an average across two courses
+        // would describe neither of them.
+        let entries = authored.compactMap { content.courseManifest?.entry($0.code) }
+        guard let deepest = entries.max(by: {
+            ($0.vocabCount, $0.sentenceCount) < ($1.vocabCount, $1.sentenceCount)
+        }), deepest.unitCount > 0, deepest.vocabCount > 0,
+            deepest.grammarCount > 0, deepest.sentenceCount > 0 else {
+            return opening + "."
+        }
+
+        return opening + ". \(deepest.language) is the deepest: "
+            + "\(count(deepest.unitCount, "unit")) and \(count(deepest.sentenceCount, "sentence")) "
+            + "built from \(count(deepest.vocabCount, "word")) and "
+            + "\(count(deepest.grammarCount, "grammar point")), "
+            + "none of it tested before it has been taught."
     }
+
+    /// The other kind of course, said without apology. Most languages are here, and for someone
+    /// flying on Tuesday this is the right offer rather than a shortfall.
+    private func essentialsLine(_ catalogue: [CourseSummary]) -> String {
+        let pace = "Every stop is about three minutes."
+        let rest = catalogue.filter { !$0.hasAuthoredCourse }
+        guard !rest.isEmpty else { return pace }
+
+        let lead = rest.count == catalogue.count
+            ? "All \(catalogue.count) languages here give you"
+            : "The other \(rest.count) give you"
+        // The phrasebook is the same length in every language today, so the number is real. If it
+        // ever stops being the same length the sentence drops the number rather than picking one
+        // language's count and printing it over the others.
+        let sizes = Set(rest.compactMap { content.lexicon($0.code)?.words.count })
+        let offer: String
+        if sizes.count == 1, let words = sizes.first, words > 0 {
+            offer = "the traveller's \(words) words"
+        } else {
+            offer = "the traveller's essentials"
+        }
+
+        return "\(lead) \(offer): the greetings, numbers, directions and please-and-thank-you you "
+            + "will actually use. Not a course, and still the thing you want in your pocket when "
+            + "you land. \(pace)"
+    }
+
+    private func count(_ n: Int, _ noun: String) -> String { "\(n) \(noun)\(n == 1 ? "" : "s")" }
 
     // MARK: Header
 
@@ -309,14 +395,43 @@ struct LearnHomeView: View {
 
     // MARK: Actions
 
-    private func pick(_ code: String) {
-        let isNew = !progress.hasCourse(code)
+    /// First open is asked before `startCourse`, because `startCourse` is the call that writes the
+    /// `CourseProgress` this test reads. One line later the answer is no, and it stays no forever,
+    /// which is exactly the "never again for that language" the moment needs.
+    ///
+    /// On a first open the course is NOT started here, and the order matters more than it looks.
+    /// `startCourse` gives `activeCode` a value, which swaps this view's whole body from the empty
+    /// state to the course path. Doing that in the same turn as `starting = summary` cancelled the
+    /// cover SwiftUI had just been asked to present: it appeared and was torn down inside one
+    /// frame, `onDismiss` fired anyway, and the arrival looked like it had never been built. The
+    /// body has to stay still until the moment has played, so starting the course moves to
+    /// `beginPicked`, which the cover's `onDismiss` calls.
+    private func pick(_ summary: CourseSummary) {
+        guard progress.hasCourse(summary.code) else {
+            arrivedCode = summary.code
+            starting = summary
+            return
+        }
+        beginPicked(summary.code)
+    }
+
+    private func beginPicked(_ code: String) {
         progress.startCourse(code)
         courses.forget(code)
         refreshDerived()
-        if isNew || !progress.courseProgress(code).placementDone {
-            placing = CodeBox(id: code)
-        }
+        askWhereToStart(code)
+    }
+
+    private func askWhereToStart(_ code: String) {
+        guard !progress.courseProgress(code).placementDone else { return }
+        placing = CodeBox(id: code)
+    }
+
+    /// The accent for a language we have a row for but have not built a `Course` from yet. Same
+    /// source as `LanguageCatalog.palette`, the representative country's flag, reached from the
+    /// summary so that the start moment does not have to wait on a course being built.
+    private func paletteFor(_ summary: CourseSummary) -> CountryPalette {
+        summary.representativeCountryId.flatMap { content.country($0)?.palette } ?? .neutral
     }
 
     private func begin(_ depth: CourseBuilder.PlacementDepth, in course: Course) {

@@ -44,6 +44,7 @@ enum GameSelfTest {
         case verbatim       // 12. no identical prompt with an identical option ordering
         case feasibility    // 13. the touches a stop asks for can legally fit in its length
         case positionBias   // 14. the correct answer is not biased toward one tap position
+        case determinism    // 15. the same stop, built twice in one run, comes out identical
     }
 
     struct Failure {
@@ -222,7 +223,8 @@ enum GameSelfTest {
                 let exercises = ExerciseFactory.exercises(for: stop, in: course, tier: tier,
                                                           memory: memory,
                                                           countries: countries,
-                                                          foreignTips: tips)
+                                                          foreignTips: tips,
+                                                          now: clock)
                 r.stops += 1
                 r.exercises += exercises.count
                 let gradedCount = exercises.filter(\.isGraded).count
@@ -299,6 +301,19 @@ enum GameSelfTest {
                 for detail in verbatimFailures(exercises) { fail(.verbatim, site, detail) }
                 for detail in feasibilityFailures(exercises) { fail(.feasibility, site, detail) }
 
+                // 15. The same stop, built again from the same seed, in the same run. Every input
+                // is re-derived rather than reused, the memory fixture included, so what is
+                // asserted is that the seed is the only thing the build reads.
+                let rebuilt = ExerciseFactory.exercises(
+                    for: stop, in: course, tier: tier,
+                    memory: seededMemory(for: stop, in: course, tier: tier),
+                    countries: countries,
+                    foreignTips: tips,
+                    now: clock)
+                for detail in determinismFailures(exercises, rebuilt) {
+                    fail(.determinism, site, detail)
+                }
+
                 for ex in exercises {
                     guard let c = ex.choice, c.options.count == 4,
                           c.options.indices.contains(c.correctIndex) else { continue }
@@ -363,6 +378,28 @@ enum GameSelfTest {
         }
     }
 
+    /// The one clock the whole run reads. A frozen instant, not `Date()`.
+    ///
+    /// This is the fix for a harness that gave two answers off one binary: 10149 Spanish exercises
+    /// on one launch and 10148 on the next. The fixture below used to stamp `lastReviewed` with
+    /// `Date()` *per item*, and the factory then read `Date()` again for its own `now`, so an
+    /// item's mastery was `exp(-(daysAgo + noise) / strength)` where the noise was however many
+    /// microseconds had passed between seeding that key and building the stop.
+    ///
+    /// The noise is far too small to move an item across a demand threshold, and that is exactly
+    /// why it was so hard to see. What it moves is *ties*. `daysAgo` is one of 60 whole numbers and
+    /// `strength` one of five rungs, so hundreds of the keys in a 297 word course share a mastery
+    /// to the bit, and the factory sorts by mastery with no secondary key in six places
+    /// (`GameExerciseFactory.wordFiller`, the script and checkpoint bills, the departure bill, and
+    /// `closers`), several of which then take a `prefix`. With clock noise on top, two keys land in
+    /// the same microsecond on one launch and in different ones on the next, the tie order flips,
+    /// a different word reaches the `prefix`, and one exercise in ten thousand exists or does not.
+    ///
+    /// Frozen, every mastery is `exp(-daysAgo / strength)` exactly: ties are exact ties and the
+    /// sort resolves them the same way every time. The date itself is arbitrary and only has to
+    /// stay put, so it is written as an absolute instant rather than derived from anything.
+    private static let clock = Date(timeIntervalSince1970: 1_700_000_000)
+
     /// A plausible mid-course memory state. Every item at the floor would take the same branch
     /// through the factory every time and leave the strength aware paths untested.
     ///
@@ -371,6 +408,10 @@ enum GameSelfTest {
     /// factory correctly declines to re-drill what the learner plainly knows, and the harness then
     /// reads its own unrealistic fixture as a coverage bug. Spreading the last review over two
     /// months gives the range a real course has.
+    ///
+    /// A pure function of the seed, which is what makes the rebuild in check 15 an assertion
+    /// rather than a coincidence: it re-derives this fixture rather than reusing the dictionary,
+    /// so the fixture is inside what is being proved deterministic.
     private static func seededMemory(for stop: Stop, in course: Course, tier: ExerciseTier) -> [String: ItemMemory] {
         guard tier != .learned else { return [:] }
         var out: [String: ItemMemory] = [:]
@@ -379,7 +420,7 @@ enum GameSelfTest {
             let strength = ItemMemory.ladder[Int(rng.next() % UInt64(ItemMemory.ladder.count))]
             let daysAgo = Double(rng.next() % 60)
             out[key] = ItemMemory(strength: strength,
-                                  lastReviewed: Date().addingTimeInterval(-daysAgo * 86_400))
+                                  lastReviewed: clock.addingTimeInterval(-daysAgo * 86_400))
         }
         return out
     }
@@ -521,7 +562,7 @@ enum GameSelfTest {
         var out: [String] = []
 
         let engine = SessionEngine(course: course, stop: stop, tier: tier, kind: .stop,
-                                   exercises: exercises, memory: memory)
+                                   exercises: exercises, memory: memory, now: clock)
         var guardRail = 0
         while !engine.isFinished, guardRail < SessionEngine.hardCap * 4 {
             guardRail += 1
@@ -559,7 +600,7 @@ enum GameSelfTest {
         // word from the same course, never a string nobody would ever type.
         for ex in exercises where ex.isGraded {
             let probe = SessionEngine(course: course, stop: stop, tier: tier, kind: .stop,
-                                      exercises: [ex], memory: memory)
+                                      exercises: [ex], memory: memory, now: clock)
             switch ex.content {
             case .choice(let c):
                 guard c.options.count > 1, c.options.indices.contains(c.correctIndex) else { break }
@@ -875,6 +916,57 @@ enum GameSelfTest {
         return ["an item is touched \(most) times across \(exercises.count) items, which the gap cannot schedule"]
     }
 
+    // MARK: 15. Determinism
+
+    /// One stop, built twice off the same seed inside one run, compared item by item.
+    ///
+    /// This check exists because the harness itself drifted and nothing in the harness noticed:
+    /// two runs off one binary reported 10149 and 10148 Spanish exercises, and the report gave no
+    /// way to tell which number was the true one. Every other figure here is a measurement only if
+    /// the build is a function of the seed, so that has to be asserted rather than assumed, and a
+    /// count that moves by one is worth catching precisely because the next thing to move that way
+    /// will be a verdict.
+    ///
+    /// Compared with `==` rather than on a summary of the two lists, because `Exercise` is
+    /// `Hashable` over everything it carries and a hand written comparison would only ever assert
+    /// the fields whoever wrote it thought of. The signature is for the message, not the verdict.
+    private static func determinismFailures(_ first: [Exercise], _ second: [Exercise]) -> [String] {
+        if first.count != second.count {
+            return ["rebuilt as \(second.count) exercises, was \(first.count)"]
+        }
+        for (i, pair) in zip(first, second).enumerated() where pair.0 != pair.1 {
+            // Only the first divergence. Everything after it is downstream of the same cause, and
+            // a stop that reports twelve differences reads as twelve bugs.
+            return ["exercise \(i) rebuilt differently:"
+                    + " \(signature(pair.0)) then \(signature(pair.1))"]
+        }
+        return []
+    }
+
+    /// Enough of an exercise to say what changed, in one line somebody can search the code for.
+    private static func signature(_ ex: Exercise) -> String {
+        var parts = [ex.id, ex.kind.rawValue, ex.itemKeys.joined(separator: ",")]
+        switch ex.content {
+        case .choice(let c):
+            parts.append("\"\(c.prompt.display)\"")
+            parts.append(c.options.map(\.id).joined(separator: ">"))
+            parts.append("correct \(c.correctIndex)")
+        case .tiles(let t):
+            parts.append("\"\(t.answer)\"")
+            parts.append(t.tiles.map(\.id).joined(separator: ">"))
+        case .typed(let t):
+            parts.append("\"\(t.answer)\"")
+        case .match(let m):
+            parts.append(m.leftOrder.joined(separator: ">"))
+            parts.append(m.rightOrder.joined(separator: ">"))
+        case .present(let c):
+            parts.append("\"\(c.native.nonEmpty ?? c.english)\"")
+        case .scriptRow(let r):
+            parts.append(r.chars.map(\.c).joined(separator: ">"))
+        }
+        return parts.filter { !$0.isEmpty }.joined(separator: " ")
+    }
+
     // MARK: Which content source built this route
 
     /// The course file this route was actually built from, or nil when it came from the fifty word
@@ -1074,11 +1166,11 @@ enum GameSelfTest {
         // And the forward direction: a fully populated game save has to survive the same trip.
         var populated = decoded
         var course = CourseProgress(code: "ja")
-        course.memory["w:こんにちは|hello"] = ItemMemory(strength: 45, lastReviewed: Date())
+        course.memory["w:こんにちは|hello"] = ItemMemory(strength: 45, lastReviewed: clock)
         var record = StopRecord()
         record.completions = 2
         record.bestFirstTryPercent = 90
-        record.lastCompleted = Date()
+        record.lastCompleted = clock
         record.tierPlayed = 1
         course.stops["ja.leg1.s1"] = record
         course.legTier["ja.leg1"] = 2
@@ -1216,7 +1308,8 @@ enum GameSelfTest {
               let stop = course.stop(stopId) else { return "no such stop: \(stopId)" }
         let exercises = ExerciseFactory.exercises(for: stop, in: course, tier: tier,
                                                   countries: ExerciseFactory.countryLookup(course, content),
-                                                  foreignTips: ExerciseFactory.foreignTips(course, content))
+                                                  foreignTips: ExerciseFactory.foreignTips(course, content),
+                                                  now: clock)
         let gate = course.curriculum(at: stop)
         var lines = ["\(stopId) \"\(stop.title)\" at \(tier.title): \(exercises.count) items, "
                      + "\(exercises.filter(\.isGraded).count) graded, slotCount \(stop.slotCount)"]

@@ -8,7 +8,9 @@ import SwiftUI
 struct CoursePickerView: View {
     /// Codes already in flight, drawn with a progress hint rather than hidden.
     let started: Set<String>
-    let onPick: (String) -> Void
+    /// The whole row, not its code. The caller needs the depth and the flag the instant a language
+    /// is chosen, to open the start moment on it, and it already has them here.
+    let onPick: (CourseSummary) -> Void
 
     @Environment(ContentStore.self) private var content
     @Environment(ProgressStore.self) private var progress
@@ -77,7 +79,7 @@ struct CoursePickerView: View {
                     CourseRow(summary: summary,
                               started: started.contains(summary.code),
                               progress: courseFill(summary.code)) {
-                        onPick(summary.code)
+                        onPick(summary)
                     }
                     .cuGutter()
                 }
@@ -101,6 +103,8 @@ struct CourseRow: View {
     let started: Bool
     let progress: Double?
     let action: () -> Void
+
+    @Environment(ContentStore.self) private var content
 
     var body: some View {
         Button {
@@ -132,6 +136,7 @@ struct CourseRow: View {
                         scriptRow(showsNativeName: false, rigid: true)
                         scriptRow(showsNativeName: false, rigid: false)
                     }
+                    depthLine
                     if let progress {
                         XPBar(progress: progress, height: 4,
                               tint: LinearGradient(colors: [CU.C.jade, CU.C.jade],
@@ -154,7 +159,76 @@ struct CourseRow: View {
                 .strokeBorder(CU.C.hairline, lineWidth: 1))
         }
         .cuPressable()
-        .accessibilityLabel("\(summary.name), \(summary.reachLine)\(started ? ", in progress" : "")")
+        .accessibilityLabel("\(summary.name), \(summary.reachLine), \(spokenDepth)\(started ? ", in progress" : "")")
+    }
+
+    // MARK: What kind of course this is
+
+    /// The one thing the row was not saying: whether there is a real course behind this flag.
+    ///
+    /// It gets its own line rather than a fourth item in the script row. That row already spends
+    /// the whole width at the largest accessibility sizes, and the last thing added to it clipped
+    /// three rows the day "opens 25 countries" became "opens 25 destinations". A line of its own
+    /// can wrap, and a chip that will not wrap is given a stacked layout to fall back to.
+    @ViewBuilder private var depthLine: some View {
+        if summary.depth != nil {
+            ViewThatFits(in: .horizontal) {
+                HStack(spacing: CU.S.xxs) { courseChip; sizeText }
+                VStack(alignment: .leading, spacing: CU.S.xxs) { courseChip; sizeText }
+            }
+        } else {
+            // Nothing here may read as a course. A language with no authored file is the fifty
+            // word phrasebook, which is worth choosing and is not worth dressing up: that is the
+            // honest labelling rule in LEARN-ROADMAP.md, and this row is where it is kept.
+            Text(essentialsLabel)
+                .font(.cuCaption)
+                .foregroundStyle(CU.C.textFaint)
+                .fixedSize(horizontal: false, vertical: true)
+        }
+    }
+
+    @ViewBuilder private var courseChip: some View {
+        if let depth = summary.depth {
+            Chip(text: depth.label.uppercased(), tint: CU.C.brand, background: CU.C.brandTint)
+        }
+    }
+
+    /// "12 units, 297 words". Two numbers, no jargon, and both of them checkable by the learner
+    /// once they are inside. It says how far the course goes without asking anyone to know what a
+    /// CEFR band is, and it cannot quietly overpromise the way an adjective could.
+    @ViewBuilder private var sizeText: some View {
+        if let line = sizeLine {
+            Text(line)
+                .font(.cuCaption)
+                .foregroundStyle(CU.C.textFaint)
+                .lineLimit(1)
+                .fixedSize(horizontal: true, vertical: false)
+        }
+    }
+
+    private var sizeLine: String? {
+        var parts: [String] = []
+        if let units = summary.unitCount, units > 0 {
+            parts.append("\(units) unit\(units == 1 ? "" : "s")")
+        }
+        if let words = summary.wordCount, words > 0 { parts.append("\(words) words") }
+        return parts.isEmpty ? nil : parts.joined(separator: ", ")
+    }
+
+    /// Counted from the phrasebook this language actually has, for the same reason the header
+    /// counts: a written-down fifty would outlive the day a lexicon changed length, and would go
+    /// on being printed on 116 rows without anyone noticing.
+    private var essentialsLabel: String {
+        guard let words = content.lexicon(summary.code)?.words.count, words > 0 else {
+            return "Traveller essentials"
+        }
+        return "Traveller essentials, \(words) words"
+    }
+
+    private var spokenDepth: String {
+        guard let depth = summary.depth else { return essentialsLabel }
+        guard let line = sizeLine else { return depth.label }
+        return "\(depth.label), \(line)"
     }
 
     /// The script's own name sits in this row rather than beside the language name: it is the

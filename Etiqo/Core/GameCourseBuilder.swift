@@ -138,6 +138,59 @@ enum CourseBuilder {
         slug.isSingleton ? "\(legId).\(slug.word)" : "\(legId).\(slug.word).\(n)"
     }
 
+    // MARK: Stop titles
+    //
+    // A stop title says what is in that stop, and the count goes in the subtitle where a count
+    // belongs. Word stops have always done this: the path reads Hello, Please, Sorry, and a learner
+    // knows what they are about to open and can find the one they want to replay.
+    //
+    // Sentence stops did not. Unit one of Spanish is 28 sentences, which is five stops, and all
+    // five read "Putting it together, 6 sentences". Five identical labels down a column is not a
+    // path, it is a wall, and the stop kind's own label already says "Putting it together" on the
+    // card anyway, so the title was spending itself on something the screen states elsewhere.
+    // Grammar stops had the same information the wrong way round: the rule was in the subtitle and
+    // the kind was in the title.
+
+    /// How long a node label can be before it stops being a label. `CoursePathView` gives the title
+    /// two lines at `.cuLabel`, and a gloss is authored English of any length: the longest sentence
+    /// in the Spanish course is 62 characters.
+    static let titleLimit = 38
+
+    /// A line of authored English as a node label. Trailing full stops go, because a label is not a
+    /// sentence; a question mark stays, because it is part of what the sentence is.
+    static func headline(_ text: String) -> String {
+        var s = text.trimmingCharacters(in: .whitespacesAndNewlines)
+        while s.hasSuffix(".") { s.removeLast() }
+        if s.count > titleLimit {
+            let cut = s.prefix(titleLimit)
+            // Cut on a word, never mid word. A label that breaks inside a word reads as a bug.
+            if let space = cut.lastIndex(of: " ") {
+                s = String(cut[cut.startIndex..<space])
+            } else {
+                s = String(cut)
+            }
+            s += "..."
+        }
+        return s.isEmpty ? text : s.capitalizedFirst
+    }
+
+    /// A sentence stop, named after the first sentence it teaches.
+    ///
+    /// The first rather than a summary of all six, because the stop teaches them in order and the
+    /// first is the one on screen when the learner arrives. Falls back to the stop kind's own label
+    /// only when the gloss is empty, which `CourseFile.validate` already reports as a file bug.
+    static func sentenceTitle(_ chunk: [UsableString]) -> String {
+        guard let gloss = chunk.first?.gloss.nonEmpty else { return StopKind.sentences.label }
+        return headline(gloss)
+    }
+
+    /// A grammar stop, named after the rule it teaches. Three points to a stop at most, and the
+    /// first one is the one the stop opens on.
+    static func grammarTitle(_ points: [GrammarPoint]) -> String {
+        guard let title = points.first?.title.nonEmpty else { return StopKind.grammar.label }
+        return headline(title)
+    }
+
     // MARK: Entry point
 
     static func build(code: String,
@@ -229,7 +282,9 @@ enum CourseBuilder {
             runCursor += scriptBlocks[legIndex]
             for (i, run) in mine.enumerated() {
                 scriptStops.append(scriptStop(id: stopId(leg: legId, .script, i + 1),
-                                              legId: legId, run: run))
+                                              legId: legId,
+                                              run: run,
+                                              hasWordsBehind: !taught.isEmpty))
             }
 
             let sizes = chunkSizes(total: words.count, maxPer: wordsPerStop)
@@ -244,10 +299,12 @@ enum CourseBuilder {
                 teaching.append(Stop(id: stopId(leg: legId, .words, i + 1),
                                      legId: legId,
                                      kind: .teaching,
-                                     title: chunk.first?.english.capitalizedFirst ?? spec.title,
+                                     title: headline(chunk.first?.english ?? spec.title),
                                      subtitle: "\(chunk.count) new words",
                                      index: 0,
-                                     slotCount: teachingSlots(newWords: chunk.count, known: known),
+                                     slotCount: teachingSlots(newWords: chunk,
+                                                              known: known,
+                                                              capabilities: capabilities),
                                      newWordIds: chunk.map(\.id),
                                      categories: [spec.category]))
                 known += chunk.count
@@ -275,7 +332,7 @@ enum CourseBuilder {
                 stops.append(Stop(id: stopId(leg: legId, .sentences),
                                   legId: legId,
                                   kind: .sentences,
-                                  title: "Putting it together",
+                                  title: sentenceTitle(assigned),
                                   subtitle: assigned.count == 1 ? "One sentence" : "\(assigned.count) sentences",
                                   index: 0,
                                   slotCount: assigned.count * 2 + 3,
@@ -287,8 +344,8 @@ enum CourseBuilder {
                 stops.append(Stop(id: stopId(leg: legId, .grammar),
                                   legId: legId,
                                   kind: .grammar,
-                                  title: "How it works",
-                                  subtitle: points.first?.title ?? "The small print",
+                                  title: grammarTitle(points),
+                                  subtitle: points.count == 1 ? "One rule" : "\(points.count) rules",
                                   index: 0,
                                   // Three per point, not two: a point met twice at a gap of four
                                   // needs a slot for the gap itself, and the stop fills it with
@@ -471,7 +528,9 @@ enum CourseBuilder {
             runCursor += mine.count
             for (i, run) in mine.enumerated() {
                 stops.append(scriptStop(id: authoredStopId(leg: legId, .script, i + 1),
-                                        legId: legId, run: run))
+                                        legId: legId,
+                                        run: run,
+                                        hasWordsBehind: !taught.isEmpty))
             }
 
             // New vocabulary, in the order the unit teaches it. A word listed by two units is
@@ -490,10 +549,12 @@ enum CourseBuilder {
                 stops.append(Stop(id: authoredStopId(leg: legId, .words, i + 1),
                                   legId: legId,
                                   kind: .teaching,
-                                  title: chunk.first?.english.capitalizedFirst ?? unit.title,
+                                  title: headline(chunk.first?.english ?? unit.title),
                                   subtitle: "\(chunk.count) new words",
                                   index: 0,
-                                  slotCount: teachingSlots(newWords: chunk.count, known: known),
+                                  slotCount: teachingSlots(newWords: chunk,
+                                                           known: known,
+                                                           capabilities: capabilities),
                                   newWordIds: chunk.map(\.id),
                                   categories: [category]))
                 known += chunk.count
@@ -511,8 +572,8 @@ enum CourseBuilder {
                 stops.append(Stop(id: authoredStopId(leg: legId, .grammar, i + 1),
                                   legId: legId,
                                   kind: .grammar,
-                                  title: "How it works",
-                                  subtitle: chunk.first?.title ?? "The small print",
+                                  title: grammarTitle(chunk),
+                                  subtitle: chunk.count == 1 ? "One rule" : "\(chunk.count) rules",
                                   index: 0,
                                   // Three per point: a point met twice at a gap of four needs a
                                   // slot for the gap itself, and the stop fills it with the
@@ -533,7 +594,7 @@ enum CourseBuilder {
                 stops.append(Stop(id: authoredStopId(leg: legId, .sentences, i + 1),
                                   legId: legId,
                                   kind: .sentences,
-                                  title: "Putting it together",
+                                  title: sentenceTitle(chunk),
                                   subtitle: chunk.count == 1 ? "One sentence" : "\(chunk.count) sentences",
                                   index: 0,
                                   slotCount: chunk.count * 2 + 3,
@@ -974,7 +1035,11 @@ enum CourseBuilder {
         if !runs.isEmpty {
             for (i, run) in runs.enumerated() {
                 stops.append(scriptStop(id: stopId(leg: legId, .script, i + 1),
-                                        legId: legId, run: run))
+                                        legId: legId,
+                                        run: run,
+                                        // The prologue runs before the first word on both routes,
+                                        // so a prologue stop has no closers to reach for.
+                                        hasWordsBehind: !taught.isEmpty))
             }
             let title = scripts.first.map { $0.name } ?? "The writing system"
             return finishPrologue(legId: legId,
@@ -1104,9 +1169,28 @@ enum CourseBuilder {
     /// with a two character row, "Extra letters", and under the curriculum gate that stop shipped
     /// as a row card and nothing else: one of its two characters is the answer, the other is the
     /// only legal distractor, and the rest of the alphabet has not been taught yet.
+    ///
+    /// The last row has no next one to fold into, so it folds backwards instead. Hiragana ends on
+    /// "The small tsu", one character, and forward folding left it standing alone as
+    /// `japanese.l0.c21`: a row card, one glyph question, and a stop that could not reach the four
+    /// graded items the self test calls a lesson however little it advertised. Katakana ends on two
+    /// characters, Greek on two, Bengali on three, and all four had the same stop. Folding backwards
+    /// costs nothing anywhere else: the group it joins is re-chunked, so hiragana's last thirteen
+    /// characters come out 5, 4, 4 where they were 6, 6, 1, and all four scripts keep exactly the
+    /// run count they had. That matters more than it looks: a run's index in this array is the
+    /// identity `legacyScriptStopIds` migrates on, and a course that gained or lost a run here would
+    /// move somebody's alphabet ticks.
     static func scriptRuns(_ scripts: [WritingScript]) -> [ScriptRun] {
+        /// One row, or several short ones folded together, before chunking.
+        struct Group {
+            var labels: [String]
+            var note: String
+            var chars: [ScriptChar]
+        }
+
         var out: [ScriptRun] = []
         for script in scripts {
+            var groups: [Group] = []
             var heldChars: [ScriptChar] = []
             var heldLabels: [String] = []
             var heldNote = ""
@@ -1124,16 +1208,28 @@ enum CourseBuilder {
                 heldChars = []
                 heldLabels = []
                 heldNote = ""
-                let label = labels.filter { !$0.isEmpty }.joined(separator: " and ")
-                let sizes = chunkSizes(total: chars.count, maxPer: charsPerStop)
+                groups.append(Group(labels: labels, note: note, chars: chars))
+            }
+            // The backward fold. Its label joins the one it lands on, which is what the forward
+            // fold does too, so "Blended voiced sounds and The small tsu" reads the same way
+            // "W and N and Voiced sounds" already did.
+            if groups.count > 1, let tail = groups.last, tail.chars.count < minCharsPerRun {
+                groups.removeLast()
+                groups[groups.count - 1].labels += tail.labels
+                groups[groups.count - 1].chars += tail.chars
+            }
+
+            for group in groups {
+                let label = group.labels.filter { !$0.isEmpty }.joined(separator: " and ")
+                let sizes = chunkSizes(total: group.chars.count, maxPer: charsPerStop)
                 var cursor = 0
                 for size in sizes {
-                    let chunk = Array(chars[cursor..<min(cursor + size, chars.count)])
+                    let chunk = Array(group.chars[cursor..<min(cursor + size, group.chars.count)])
                     cursor += size
                     guard !chunk.isEmpty else { continue }
                     out.append(ScriptRun(script: script,
                                          rowLabel: label,
-                                         rowNote: note,
+                                         rowNote: group.note,
                                          chars: chunk,
                                          partCount: sizes.count))
                 }
@@ -1147,7 +1243,10 @@ enum CourseBuilder {
         }
     }
 
-    private static func scriptStop(id: String, legId: String, run: ScriptRun) -> Stop {
+    private static func scriptStop(id: String,
+                                   legId: String,
+                                   run: ScriptRun,
+                                   hasWordsBehind: Bool) -> Stop {
         Stop(id: id,
              legId: legId,
              kind: .script,
@@ -1156,11 +1255,47 @@ enum CourseBuilder {
                  ? run.chars.map(\.c).joined(separator: " ")
                  : run.rowLabel,
              index: 0,
-             slotCount: min(11, max(6, run.chars.count + 5)),
+             slotCount: scriptSlots(chars: run.chars.count, hasWordsBehind: hasWordsBehind),
              scriptId: run.script.id,
              rowLabel: run.rowLabel,
              characters: run.chars,
              isFirstScriptStop: run.opensScript)
+    }
+
+    /// What a script stop can honestly ask, on the same reasoning `teachingSlots` runs on and with
+    /// one difference that decides the whole shape of it: a character's ceiling is D2. There is no
+    /// D3 question about a glyph, so a character's ladder is two rungs and never three.
+    ///
+    /// `chars + 5` was the old base. It assumed the row's first three characters are met both ways,
+    /// a match up over the row, and two closers over the words behind it, and on a first pass all
+    /// of that is true. On a replay none of the doubles are: the learner enters a character at D2 or
+    /// above, the ceiling is D2, and the second reading has nowhere to go. `japanese.l0.c1` is five
+    /// characters and it advertised ten slots for a Fluent pass that can build six.
+    ///
+    /// So: one reading per character always, the row's leading three met both ways less the one a
+    /// replay has already climbed, the match up wherever the row is wide enough for one, and the two
+    /// closers only where a word actually sits behind them.
+    ///
+    /// Characters already taught are deliberately not credited here, which is the one thing that
+    /// looks wrong and is not. `characterFiller` draws on exactly them, but filler is only ever
+    /// reached for when the bill has a touch left that the gap will not take yet: `SessionPlanner`
+    /// stops when the bill empties, so no amount of alphabet behind a stop makes that stop longer.
+    /// The closers are the only thing that does, and they need words.
+    ///
+    /// The arithmetic lands on `chars + 5` for any run that has words behind it, which is exactly
+    /// what shipped, so every script stop on a word leg keeps the length it fills today. What comes
+    /// down is the prologue, where the closers do not exist, and it comes down by two on the run
+    /// that opens the alphabet.
+    ///
+    /// Still capped at eleven. An alphabet stop longer than that stops being a change of gear.
+    static func scriptSlots(chars: Int, hasWordsBehind: Bool) -> Int {
+        let doubled = min(3, chars)
+        // One of the row's second readings is already climbed on a replay: a character's ceiling
+        // is D2, so entering above D1 leaves it nowhere to go.
+        var slots = chars + doubled - (doubled + 2) / 3
+        if chars >= 3 { slots += 1 }      // the match up, which wants three pairs down each column
+        if hasWordsBehind { slots += 2 }  // two closers over the words the learner already holds
+        return min(11, slots)
     }
 
     // MARK: Situations
@@ -1290,12 +1425,24 @@ enum CourseBuilder {
 
     // MARK: Placement
     //
-    // Shared by both paths for now, and deliberately not rewritten yet. It probes the last word of
-    // each spine category and treats it as that category's hardest, which is a pure ordering
-    // convention with no difficulty metadata behind it; an authored course has real CEFR levels and
-    // should be placed against those instead. It stays correct in the meantime because `score`
-    // credits a leg only when the probe it asked was actually asked and passed, so an authored
-    // course whose legs the probes never touched simply credits nothing and unlocks leg one.
+    // A ladder, not a quiz. The old version asked one word from each of the eight spine categories
+    // and treated the last word of a category as its hardest, which is an ordering convention with
+    // no difficulty behind it. On an authored course it was worse than imprecise: the route is
+    // twelve CEFR units and the eight categories cut across them, so `score` looked for probes that
+    // named a leg the probes had never been drawn from, credited nothing, and every learner who
+    // said "I know a few words" was handed unit one. That is the bug the owner found by playing.
+    //
+    // What replaces it is a fixed form staircase over the route's own order. Rungs are legs, spread
+    // across the creditable range, and each rung asks the deepest words its leg teaches. The run is
+    // a fixed queue because the player gets one, so convergence happens in `score`: the learner's
+    // level is the highest rung they cleared with every rung below it also clear, and the legs
+    // between two rungs are inferred from the rung above them. That is the same monotone assumption
+    // every ladder test makes, and it is why a wrong answer stops the walk rather than reducing it.
+    //
+    // Two rules the probe never breaks. Its distractors come from the curriculum at the rung's own
+    // leg, never from beyond it, so a probe over unit six is a question a learner who has finished
+    // unit six could answer. And the last three word legs are never creditable, which is what keeps
+    // "even a perfect run leaves the last three legs to play" true on a route of any length.
 
     enum PlacementDepth: Int, Hashable, CaseIterable {
         case none = 0, few = 8, some = 12
@@ -1316,61 +1463,112 @@ enum CourseBuilder {
         }
     }
 
-    /// One item per word leg, drawn from that leg's hardest words, in leg order. The twelve item
-    /// version adds two glyph drills and two transliteration reads. No timer, no lives, and the
-    /// player can bail out on any question.
+    /// Credited legs are unlocked, not completed, and the last three word legs are never among
+    /// them. Even a perfect run leaves those three plus every checkpoint to play, because an expert
+    /// opening a finished looking course is the worst possible first session.
+    ///
+    /// Three legs of eight was the shipped promise and the screen still prints it, so it is a
+    /// reserve rather than a skip cap: a twelve unit route keeps its last three units back for the
+    /// same reason the eight leg one keeps shopping, time and emergency.
+    static let placementReserve = 3
+
+    /// Two questions a rung, recognise it and then produce it. One question is a coin toss on a
+    /// four way, and a rung that decides whether nine units are skipped may not turn on one.
+    static let placementItemsPerRung = 2
+
+    /// Written into every probe's id so `score` can tell which rung an answer belongs to. Matching
+    /// on the item key instead is what broke before: the twelve item run topped up from the whole
+    /// lexicon, and a bonus word landing in a leg's category failed that leg and, through the walk,
+    /// every leg after it.
+    static let placementIdPrefix = "placement"
+
+    /// The legs a placement run may credit, in the order `Progress.isUnlocked` indexes them.
+    ///
+    /// Indexed over every non prologue leg, departure included, because that is the list the
+    /// unlock frontier counts against and an index that means something else here would open the
+    /// wrong part of the path. Only legs that teach words are creditable, and departure teaches
+    /// none and sits last, so the prefix taken below is always word legs.
+    static func placementLegs(in course: Course) -> [Leg] {
+        let legs = course.legs.filter { !$0.isPrologue }
+        let wordLegs = legs.filter { !$0.wordIds.isEmpty }.count
+        return Array(legs.prefix(max(0, wordLegs - placementReserve)))
+    }
+
+    /// Which legs the ladder stands on: evenly spread over the creditable range, always including
+    /// the first and the last of it.
+    ///
+    /// The last matters most. A perfect run has to be able to reach the top of the creditable
+    /// range, or the promise on the picker screen is the wrong way round and an expert is held
+    /// further back than the copy says.
+    static func placementRungs(in course: Course, depth: PlacementDepth) -> [Int] {
+        let legs = placementLegs(in: course)
+        guard depth != .none, !legs.isEmpty else { return [] }
+        let count = min(legs.count, depth.rawValue / placementItemsPerRung)
+        guard count > 1 else { return count == 1 ? [legs.count - 1] : [] }
+
+        let last = Double(legs.count - 1)
+        var out: [Int] = []
+        for i in 0..<count {
+            let at = Int((Double(i) * last / Double(count - 1)).rounded())
+            if out.last != at { out.append(at) }
+        }
+        return out
+    }
+
+    /// The probe itself: a staircase of vocabulary questions over the route's own order.
+    ///
+    /// Every item is drawn under the curriculum at its own rung, so a question about unit six is
+    /// answerable by somebody who has finished unit six and by nobody else. That is the rule the
+    /// stop builder lives under and there is no reason placement should be exempt from it: an
+    /// unanswerable probe does not measure a learner, it just fails them.
+    ///
+    /// No glyph drill and no transliteration read, which the twelve item run used to carry.
+    /// Reading the alphabet is not a rung on this ladder: a learner who reads hiragana and knows no
+    /// words must not skip nine units, and the alphabet has its own prologue that placement never
+    /// credits either way.
+    ///
+    /// Empty when the route has nothing to spare, which is a three unit probe course with the
+    /// reserve taken out of it. `LearnHomeView` reads that as "no placement to run" and marks it
+    /// done, which is the honest answer: there is nowhere to be placed.
     static func placement(for course: Course, depth: PlacementDepth) -> [Exercise] {
         guard depth != .none else { return [] }
+        let legs = placementLegs(in: course)
+        let rungs = placementRungs(in: course, depth: depth)
+        guard !rungs.isEmpty else { return [] }
+
         var rng = GameRandom("\(course.code)|placement|\(depth.rawValue)")
+
+        // Whatever the ladder does not spend goes on the deepest rungs, where the answer actually
+        // decides how far the learner skips. A rung near the bottom that an expert clears blind
+        // tells us nothing a third question would sharpen.
+        var wanted = [Int](repeating: placementItemsPerRung, count: rungs.count)
+        let spare = max(0, depth.rawValue - rungs.count * placementItemsPerRung)
+        for k in 0..<spare { wanted[rungs.count - 1 - (k % rungs.count)] += 1 }
+
         var out: [Exercise] = []
+        for (r, legIndex) in rungs.enumerated() {
+            let leg = legs[legIndex]
+            // The ledger at the end of this leg. The checkpoint is the last stop of a word leg, so
+            // its curriculum is everything the route has taught up to and including this unit.
+            guard let anchor = leg.checkpointStop ?? leg.stops.last else { continue }
+            let gate = course.curriculum(at: anchor)
+            // The deepest words the leg teaches, hardest first. What somebody who has really done
+            // this unit knows, rather than the greeting it happened to open with.
+            let candidates = course.words(Array(leg.wordIds.suffix(6))).reversed()
 
-        for spec in spine {
-            let words = course.lexicon.words(in: spec.category)
-            guard let word = words.last else { continue }
-            if let ex = ExerciseFactory.wordToMeaning(word: word,
-                                                     course: course,
-                                                     tier: .learned,
-                                                     idPrefix: "placement.\(spec.slug)",
-                                                     rng: &rng) {
+            var made = 0
+            for word in candidates where made < wanted[r] {
+                let id = "\(placementIdPrefix)|\(leg.id)|\(made + 1)"
+                // Recognise it, then produce it. Both directions of the same rung, because reading
+                // a word you would never reach for is most of what a half remembered language is.
+                let built = made % 2 == 0
+                    ? ExerciseFactory.wordToMeaning(word: word, course: course, tier: .learned,
+                                                    idPrefix: id, rng: &rng, gate: gate)
+                    : ExerciseFactory.meaningToWord(word: word, course: course, tier: .learned,
+                                                    idPrefix: id, rng: &rng, gate: gate)
+                guard let ex = built, course.capabilities.supports(ex.kind) else { continue }
                 out.append(ex)
-            }
-        }
-
-        if depth == .some {
-            if let script = course.scripts.first {
-                let rows = script.rows
-                if let first = rows.first?.chars.first,
-                   let ex = ExerciseFactory.glyph(char: first, script: script, course: course,
-                                                  reverse: false, tier: .learned,
-                                                  idPrefix: "placement.g1", rng: &rng) {
-                    out.append(ex)
-                }
-                if let late = rows.last?.chars.last,
-                   let ex = ExerciseFactory.glyph(char: late, script: script, course: course,
-                                                  reverse: true, tier: .learned,
-                                                  idPrefix: "placement.g2", rng: &rng) {
-                    out.append(ex)
-                }
-            }
-            let readable = course.lexicon.words.filter(\.showsRoman)
-            for (i, word) in readable.sampled(2, using: &rng).enumerated() {
-                if let ex = ExerciseFactory.transliteration(word: word, course: course,
-                                                           tier: .learned,
-                                                           idPrefix: "placement.t\(i)", rng: &rng) {
-                    out.append(ex)
-                }
-            }
-            // Top up with vocabulary if the course has no script to test.
-            while out.count < depth.rawValue {
-                let pool = course.lexicon.words.filter { w in
-                    !out.contains { $0.itemKeys.contains(ItemKey.word(w)) }
-                }
-                guard let word = pool.sampled(1, using: &rng).first,
-                      let ex = ExerciseFactory.wordToMeaning(word: word, course: course,
-                                                             tier: .learned,
-                                                             idPrefix: "placement.x\(out.count)",
-                                                             rng: &rng) else { break }
-                out.append(ex)
+                made += 1
             }
         }
 
@@ -1379,10 +1577,12 @@ enum CourseBuilder {
         return Array(ExerciseFactory.dropCircular(out).prefix(depth.rawValue))
     }
 
-    /// Credited legs are unlocked, not completed, and never more than five of the eight. Even a
-    /// perfect run leaves shopping, time and emergency plus every checkpoint to play, because an
-    /// expert opening a finished looking course is the worst possible first session.
-    static let maxPlacementSkip = 5
+    /// The leg a probe was drawn from, or nil for anything that is not a probe.
+    static func placementLegId(of exerciseId: String) -> String? {
+        let parts = exerciseId.split(separator: "|", omittingEmptySubsequences: false)
+        guard parts.count == 3, String(parts[0]) == placementIdPrefix else { return nil }
+        return String(parts[1])
+    }
 
     struct PlacementOutcome: Hashable {
         var creditedLegIds: [String] = []
@@ -1390,24 +1590,41 @@ enum CourseBuilder {
         var unlockedLegs: Int = 1
     }
 
+    /// Where the ladder converged.
+    ///
+    /// Walk the creditable legs in route order. A leg the run never probed is inferred from the
+    /// rung above it, which is what makes four questions place a twelve unit course; a probed leg
+    /// with a wrong answer in it stops the walk, and everything from there up stays locked. So the
+    /// result is the highest rung cleared with every rung below it also cleared, which is the
+    /// convergence point of a staircase and not an average of the run.
+    ///
+    /// A dropped item is not a wrong answer. `dropCircular` can remove a probe before the player
+    /// ever sees it, so a leg with nothing left to judge is treated as unprobed rather than failed.
     static func score(placement exercises: [Exercise], correct: Set<String>, course: Course) -> PlacementOutcome {
         var outcome = PlacementOutcome()
-        let wordLegs = course.legs.filter { !$0.isPrologue && $0.category != nil }
-        var credited = 0
-        for leg in wordLegs {
-            guard credited < maxPlacementSkip, let category = leg.category else { break }
-            // Only the leg's own probe counts, which is the word `placement` actually asked. The
-            // twelve item run tops up from the whole lexicon, and every word belongs to one of the
-            // eight spine categories, so scoring the category as a whole made one missed bonus
-            // word fail the leg it happened to land in and, through the break, every leg after it.
-            guard let probe = course.lexicon.words(in: category).last else { break }
-            let probeKey = ItemKey.word(probe)
-            let asked = exercises.filter { $0.itemKeys.contains(probeKey) }
-            guard !asked.isEmpty, asked.allSatisfy({ correct.contains($0.id) }) else { break }
-            credited += 1
-            outcome.creditedLegIds.append(leg.id)
-            outcome.seededWordIds += course.lexicon.words(in: category).map(\.id)
+        let legs = placementLegs(in: course)
+        guard !legs.isEmpty else { return outcome }
+
+        var asked: [String: [Exercise]] = [:]
+        for ex in exercises {
+            guard let legId = placementLegId(of: ex.id) else { continue }
+            asked[legId, default: []].append(ex)
         }
+        guard !asked.isEmpty else { return outcome }
+
+        var credited = 0
+        for (i, leg) in legs.enumerated() {
+            guard let items = asked[leg.id], !items.isEmpty else { continue }
+            guard items.allSatisfy({ correct.contains($0.id) }) else { break }
+            credited = i + 1
+        }
+        guard credited > 0 else { return outcome }
+
+        outcome.creditedLegIds = legs.prefix(credited).map(\.id)
+        // The legs' own words, not a whole lexicon category. On the authored route a category
+        // spans several units, and seeding all of it would claim the learner knows words from
+        // units the probe never reached.
+        outcome.seededWordIds = legs.prefix(credited).flatMap(\.wordIds)
         outcome.unlockedLegs = credited + 1
         return outcome
     }
@@ -1436,22 +1653,54 @@ enum CourseBuilder {
         return (0..<parts).map { base + ($0 < rem ? 1 : 0) }
     }
 
-    /// `2n` for two touches of each new word, plus the extras a stop can only build when the
-    /// learner has something behind them.
+    /// What a teaching stop can honestly ask, counted off the words it introduces rather than off
+    /// their number.
     ///
-    /// The old flat `2n + 4` assumed a match up, an odd one out or a cloze, and two closers were
-    /// always available. Under the curriculum gate none of them are on the first teaching stop of
-    /// a course: the match up wants three pairs and there are only four words in the world, the
-    /// odd one out wants a word from a theme the route has not reached, and a closer wants a word
-    /// whose ladder still has a rung left. Twelve slots there described a lesson the curriculum
-    /// cannot honestly fill, and the stop reported itself two thirds empty for doing the right
-    /// thing.
-    static func teachingSlots(newWords: Int, known: Int) -> Int {
+    /// `2n` was the old base and it is a claim about a ladder, not about a count. A new word is
+    /// billed two touches, and the second one is a rung up rather than the same question again:
+    /// `SessionPlanner` refuses a repeat at the same demand, and `CourseCapabilities.ceiling`
+    /// refuses a rung the course cannot build a question for. So a word only has a second touch
+    /// when its ladder has a rung above where the learner enters it, and two things take that rung
+    /// away.
+    ///
+    /// The first is the word. A word this course can only ever ask at D2 has a two rung ladder, and
+    /// a Polished or Fluent replay enters at D2 more often than not. That is not an edge case: unit
+    /// one of Japanese teaches あなた, なまえ, です, は, か and さん in one stop, and every one of
+    /// them is too short to tile, has no romanisation to split and appears in no shipped string, so
+    /// all six top out at D2. The stop advertised fourteen slots over six words with one rung each.
+    ///
+    /// The second is the entry point. Everything enters at D1 on a first pass and both touches are
+    /// real; on a replay the learner enters where their own memory puts them, and about a third of
+    /// the words arrive with their second rung already climbed. That third is worth a slot only
+    /// where the stop has something to put in the hole it leaves, and that something is the review
+    /// pool: `wordFiller` fills a slot the bill cannot, `closers` end on a word already held. At
+    /// the first stop of a course both are empty, which is why `spanish.u01.words.1` advertised ten
+    /// and asked six.
+    ///
+    /// Typing is deliberately not counted when the ladder is measured, which is why the ceiling is
+    /// read at Learned. `typedRecall` raises a word to D3 only at Polished and Fluent, and those are
+    /// the same passes where the entry point has already moved up: counting the rung it adds while
+    /// ignoring the rung the learner has climbed would be counting one slot twice.
+    static func teachingSlots(newWords: [LexWord], known: Int, capabilities: CourseCapabilities) -> Int {
+        // One rung per word, which is the only touch the route can promise at every tier.
+        var rungs = newWords.count
+        // A second rung for the words that have one to spare: reachable at D3 through a sentence
+        // this course ships or a tile split it can make, both of which exist on every pass.
+        let laddered = newWords.filter {
+            capabilities.ceiling(forWord: $0.id, tier: .learned) == .d3
+        }.count
+        rungs += laddered
+        // A third of those second rungs are already climbed on a replay. The review pool covers
+        // them where there is one; what it cannot cover comes off the advertisement rather than
+        // off the stop.
+        let spent = (laddered + 2) / 3
+        rungs -= max(0, spent - min(known, 8))
+
         var extras = 0
         if known >= 2 { extras += 1 }   // a match up: one new word and two already known
         if known >= 4 { extras += 2 }   // two closers, at the level the learner has earned
         if known >= 8 { extras += 1 }   // an odd one out, once a second theme exists to draw on
-        return min(14, 2 * newWords + extras)
+        return min(14, rungs + extras)
     }
 
     /// Two slots a word, floored at six so a checkpoint is still a checkpoint and capped at twelve

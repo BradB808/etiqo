@@ -242,12 +242,10 @@ struct ChapterMark: Hashable {
     /// are the covers rather than chapters, and numbering them would put a thirteenth unit on a
     /// twelve unit course.
     let ordinal: Int?
-    /// "A1", "A2". Nil for a phrasebook course, which has no CEFR anywhere in it.
-    let level: String?
 
     /// Named rather than `none`, because `mark ?? .none` on an optional resolves to
     /// `Optional.none` and Swift only warns about it.
-    static let blank = ChapterMark(ordinal: nil, level: nil)
+    static let blank = ChapterMark(ordinal: nil)
 }
 
 /// Deterministic per leg. `String.hashValue` is seeded per process, so hashing here would re-tilt
@@ -257,23 +255,6 @@ extension Leg {
     var stampTilt: Double {
         let h = id.unicodeScalars.reduce(0) { ($0 &* 31 &+ Int($1.value)) % 997 }
         return Double(h % 11) - 5
-    }
-}
-
-/// The CEFR level, set in the same quiet ticket vocabulary as the unit number beside it.
-private struct LevelMark: View {
-    let level: String
-    let ink: LegInk
-
-    var body: some View {
-        Text(level)
-            .font(.system(size: Font.cuMicroSize, weight: .black, design: .monospaced))
-            .tracking(0.5)
-            .foregroundStyle(ink.bandInk.opacity(0.9))
-            .padding(.horizontal, 6)
-            .padding(.vertical, 3)
-            .background(Capsule().strokeBorder(ink.bandInk.opacity(0.45), lineWidth: 1))
-            .fixedSize()
     }
 }
 
@@ -334,7 +315,6 @@ struct LegStationHeader: View {
                 ordinalMark
                 title
                 Spacer(minLength: CU.S.xs)
-                if let level = mark.level { LevelMark(level: level, ink: ink) }
                 if !leg.isPrologue {
                     TierPips(tier: tier, accent: ink.bandInk)
                 }
@@ -352,7 +332,6 @@ struct LegStationHeader: View {
         VStack(alignment: .leading, spacing: CU.S.xs) {
             HStack(spacing: CU.S.xs) {
                 ordinalMark
-                if let level = mark.level { LevelMark(level: level, ink: ink) }
                 Spacer(minLength: 0)
                 disclosure
             }
@@ -450,7 +429,6 @@ struct LegStationHeader: View {
         var parts: [String] = []
         if let ordinal = mark.ordinal { parts.append("Unit \(ordinal)") }
         parts.append(leg.title)
-        if let level = mark.level { parts.append("level \(level)") }
         if !leg.subtitle.isEmpty { parts.append(leg.subtitle) }
         parts.append("\(doneCount) of \(leg.stops.count) stops done")
         if let strength {
@@ -702,11 +680,6 @@ struct RouteIndexRail: View {
                     }
                     .foregroundStyle(item.isOpen ? ink.line : CU.C.textFaint)
                     Spacer(minLength: 0)
-                    if let level = item.mark.level {
-                        Text(level)
-                            .font(.system(size: Font.cuMicroSize * 0.92, weight: .black, design: .monospaced))
-                            .foregroundStyle(CU.C.textFaint)
-                    }
                 }
                 Text(item.title)
                     .font(.cuMicro)
@@ -746,7 +719,6 @@ struct RouteIndexRail: View {
         var parts: [String] = []
         if let ordinal = item.mark.ordinal { parts.append("Unit \(ordinal)") }
         parts.append(item.title)
-        if let level = item.mark.level { parts.append("level \(level)") }
         parts.append("\(item.done) of \(item.total) stops done")
         if !item.isOpen { parts.append("not open yet") }
         if item.isFocus { parts.append("where you are") }

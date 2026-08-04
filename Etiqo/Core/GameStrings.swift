@@ -34,6 +34,36 @@ struct UsableString: Identifiable, Hashable {
     /// A phrase's own context line, verbatim, or nil.
     let context: String?
     let category: LexCategory?
+    /// The tokens the course file says may be blanked, verbatim and in the authored order.
+    /// Empty for the phrasebook pool, which has nobody to ask: 116 courses are still assembled
+    /// from a lexicon and a phrasebook, and for those the app keeps choosing the gap itself.
+    let clozeTargets: [String]
+
+    /// Hand written only so `clozeTargets` can default to empty. A `let` that carries its own
+    /// default value is dropped from the synthesised memberwise init altogether, which would
+    /// leave no way to set it, and giving it a default is what keeps every phrasebook caller
+    /// unchanged.
+    init(id: String,
+         source: Source,
+         tokens: [String],
+         display: String,
+         gloss: String,
+         isRomanised: Bool,
+         native: String?,
+         context: String?,
+         category: LexCategory?,
+         clozeTargets: [String] = []) {
+        self.id = id
+        self.source = source
+        self.tokens = tokens
+        self.display = display
+        self.gloss = gloss
+        self.isRomanised = isRomanised
+        self.native = native
+        self.context = context
+        self.category = category
+        self.clozeTargets = clozeTargets
+    }
 
     var wordId: String? {
         if case .lexicon(let id) = source { return id }
@@ -130,7 +160,11 @@ enum GameStrings {
                             // other's place mislabels it. The source carries the id, so anything
                             // that wants the literal line can fetch the sentence back.
                             context: nil,
-                            category: category)
+                            category: category,
+                            // Carried, not consulted here: the file was validated against the
+                            // tokens by `CourseFile.validate()`, and `clozeIndex` is the one
+                            // place that decides which of the author's gaps is used.
+                            clozeTargets: sentence.clozeTargets)
     }
 
     /// Native first, romanisation second. Allowing the romanisation is what rescues the languages
@@ -183,15 +217,17 @@ enum GameStrings {
 
     // MARK: Cloze
 
-    /// Which token to take out. Shortest first, because function words are short in most of these
-    /// languages and are the ones worth drilling; then the token that occurs in the most other
-    /// strings; then the first. Deterministic, so a replayed stop asks the same gap.
+    /// Which token to take out. The author's choice when the course file made one, and otherwise
+    /// shortest first, because function words are short in most of these languages and are the
+    /// ones worth drilling; then the token that occurs in the most other strings; then the first.
+    /// Deterministic either way, so a replayed stop asks the same gap.
     ///
     /// A token with no letters in it is never the gap. Nine of the 119 languages write a two form
     /// word as "this / that", and since the ranking is shortest first the slash won every time:
     /// "alstublieft ____ alsjeblieft" with four punctuation marks to choose between.
     static func clozeIndex(for string: UsableString, inventory: [String: Int]) -> Int? {
         guard string.tokens.count >= 3 else { return nil }
+        if let authored = authoredClozeIndex(for: string) { return authored }
         let ranked = string.tokens.enumerated()
             .filter { !AnswerChecker.normalise($0.element).isEmpty }
             .sorted { a, b in
@@ -201,6 +237,44 @@ enum GameStrings {
             return a.offset < b.offset
         }
         return ranked.first?.offset
+    }
+
+    /// The gap the author asked for, or nil when the file named none and the ranking above should
+    /// decide instead.
+    ///
+    /// Authored targets win outright rather than being a tie break, because the ranking cannot see
+    /// the thing that makes a gap wrong. Blanking a token that a second token could also fill
+    /// leaves a question with two right answers and no way for the app to know which one it just
+    /// marked wrong. The author read the sentence; shortest token first did not.
+    ///
+    /// Nil when nothing matches, which sends the caller back to today's behaviour rather than
+    /// dropping the exercise: a target that is not one of the tokens is a file bug, and
+    /// `CourseFile.validate()` already reports it by name.
+    private static func authoredClozeIndex(for string: UsableString) -> Int? {
+        // Matched on `normaliseToken`, the fold written for a word inside a sentence: it ignores
+        // case and the punctuation an author leaves on a token ("¿Dónde"), and it keeps accents,
+        // so "el" cannot capture "él". `normalise` would strip a leading article and swallow the
+        // difference between "el baño" and "baño".
+        let wanted = Set(string.clozeTargets.map(AnswerChecker.normaliseToken)).subtracting([""])
+        guard !wanted.isEmpty else { return nil }
+
+        // The same letters rule the ranking below obeys. An author naming a punctuation only token
+        // would otherwise reopen "alstublieft ____ alsjeblieft" through the front door.
+        let candidates = string.tokens.enumerated()
+            .filter { !AnswerChecker.normalise($0.element).isEmpty }
+            .filter { wanted.contains(AnswerChecker.normaliseToken($0.element)) }
+            .map(\.offset)
+
+        guard let only = candidates.first else { return nil }
+        guard candidates.count > 1 else { return only }
+        // Several permitted gaps, so pick one the way the rest of the game picks anything: a
+        // GameRandom seeded from a stable string. Seeded on the string id alone, so the same
+        // sentence asks the same gap on every rebuild, on every later launch and in every stop it
+        // appears in, while different sentences spread across their authors' alternatives instead
+        // of all defaulting to the leftmost one. `GameSeed.hash` is FNV-1a rather than `Hasher`
+        // for exactly that reason: a per process seed would make the gap move after a restart.
+        var rng = GameRandom(seed: GameSeed.combine("cloze", string.id))
+        return candidates.sampled(1, using: &rng).first ?? only
     }
 
     /// The string with one token replaced by a ruled gap.

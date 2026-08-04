@@ -23,9 +23,14 @@ struct CourseSummary: Identifiable, Hashable {
     /// the 119 flags there are fifty words. Nil is the answer to "is this a course", so it has to
     /// be printable rather than silently absent.
     let depth: CourseDepth?
-    /// The highest CEFR level the authored course reaches, "A2" rather than "fluent". Nil for the
-    /// same reason and at the same time as `depth`.
-    let cefrCeiling: String?
+    /// How big the course actually is. Nil for the same reason and at the same time as `depth`.
+    ///
+    /// This used to be the CEFR ceiling, and "reaches A1" is what a row said. CEFR is real and the
+    /// builder needs it, but A1 is a code from a language teaching framework and the person reading
+    /// this row is deciding whether to learn some Spanish before a trip. Two counts they already
+    /// understand say more about how far a course goes than a label they have to look up.
+    let unitCount: Int?
+    let wordCount: Int?
 
     var id: String { code }
     var countryCount: Int { countryIds.count }
@@ -126,7 +131,8 @@ enum LanguageCatalog {
                                         continent: rep?.continent ?? ordered.first?.continent ?? "",
                                         demonyms: ordered.prefix(6).map(\.demonym),
                                         depth: entry?.depth,
-                                        cefrCeiling: entry?.cefrCeiling.nonEmpty)
+                                        unitCount: entry?.unitCount,
+                                        wordCount: entry?.vocabCount)
             summary.searchHaystack = ([lex.language, scriptNativeName ?? ""]
                                       + ordered.prefix(8).map(\.name)
                                       + ordered.prefix(8).map(\.demonym))

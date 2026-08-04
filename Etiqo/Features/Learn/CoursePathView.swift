@@ -57,8 +57,7 @@ struct CoursePathView: View {
     @State private var overrides: [String: Bool] = [:]
     /// Which course `overrides` belongs to.
     @State private var loadedCode: String?
-    /// Leg id to its number in the journey and the level it teaches. Derived once per course, not
-    /// once per body: it reads ids off every stop in the course to get there.
+    /// Leg id to its number in the journey. Derived once per course rather than once per body.
     @State private var marks: [String: ChapterMark] = [:]
     /// Leg id to how well its material is holding. Memoised because `legStrength` walks every item
     /// key in the leg, and twelve units of Spanish is some fifteen hundred of them.
@@ -487,14 +486,20 @@ struct CoursePathView: View {
         return out
     }
 
-    /// Which number each unit is, and which level it teaches.
+    /// Which number each unit is.
+    ///
+    /// It used to carry the CEFR level too, read back off the authored ids. CEFR is real and the
+    /// engine needs it: placement has to have something to place against and ordering has to mean
+    /// something. But it is scaffolding for the builder, not information for a traveller. "A1" on
+    /// every chip told a learner nothing that the unit's own goal line underneath it does not tell
+    /// them better, in words they already know.
     private static func chapterMarks(_ course: Course) -> [String: ChapterMark] {
         var out: [String: ChapterMark] = [:]
         var unit = 0
         for leg in course.legs {
             let numbered = !leg.isPrologue && !isFinale(leg)
             if numbered { unit += 1 }
-            out[leg.id] = ChapterMark(ordinal: numbered ? unit : nil, level: level(of: leg))
+            out[leg.id] = ChapterMark(ordinal: numbered ? unit : nil)
         }
         return out
     }
@@ -507,29 +512,4 @@ struct CoursePathView: View {
         leg.stops.count == 1 && leg.stops.first?.kind == .departure
     }
 
-    /// The CEFR level a leg teaches, read back off the ids its own stops carry.
-    ///
-    /// `Leg` does not have one. COURSES.md 3.4 puts `cefr` on the unit and section 4 maps a unit
-    /// onto a leg without carrying it across. It is not lost, though: an authored sentence id is
-    /// `es.s.a1.0042` and a grammar point id is `es.g.a1.estar-location`, both content addressed
-    /// and both stating the level in the same position. A phrasebook course ships no id in that
-    /// shape and gets no level at all, which is right, because it has no CEFR to state and a
-    /// guessed one would be worse than none.
-    private static func level(of leg: Leg) -> String? {
-        for stop in leg.stops {
-            for raw in stop.stringIds + stop.pointIds {
-                // A `UsableString` id keeps the `s:` prefix `GameStrings` gives it. A grammar
-                // point id is the authored id verbatim, with no prefix at all.
-                let body = raw.hasPrefix("s:") ? String(raw.dropFirst(2)) : raw
-                let parts = body.split(separator: ".")
-                guard parts.count == 4, parts[1] == "s" || parts[1] == "g" else { continue }
-                let text = parts[2].uppercased()
-                guard text.count == 2,
-                      let band = text.first, "ABC".contains(band),
-                      let step = text.last, "123".contains(step) else { continue }
-                return text
-            }
-        }
-        return nil
-    }
 }
