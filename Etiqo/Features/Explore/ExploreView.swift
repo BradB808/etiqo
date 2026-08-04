@@ -246,7 +246,11 @@ struct ExploreView: View {
 
     private func featuredSection(_ items: [ExploreCountryItem]) -> some View {
         VStack(alignment: .leading, spacing: CU.S.sm) {
-            SectionHeader(title: "Deep dives", subtitle: "The most detailed briefings in the library")
+            // Not "Explore", even though that is the obvious word: it is the name of the tab this
+            // section is already inside, and a heading that repeats the screen it sits on tells a
+            // reader nothing. This says what the cards are for instead.
+            SectionHeader(title: "Learn a culture",
+                          subtitle: "How people actually behave, and what they will expect of you")
                 .cuGutter()
 
             ScrollView(.horizontal) {
