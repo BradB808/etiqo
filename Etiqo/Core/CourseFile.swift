@@ -143,6 +143,17 @@ struct CourseFile: Codable, Identifiable {
     let sentences: [AuthoredSentence]
     /// Ordered. The order is the whole curriculum.
     let units: [AuthoredUnit]
+    /// Rows the alphabet prologue teaches, the other half of staging. When this is present it is
+    /// the whole truth: a row in neither the prologue nor a unit is not taught by this course.
+    let prologueScriptRows: [String]
+    /// True when the course shows its romanisation until a script leg has taught the characters.
+    /// Chinese needs it, because hanzi is an open set and `scripts.json` teaches 27 characters,
+    /// so without this a learner is shown characters nobody taught them.
+    let romanisedUntilTaught: Bool
+    /// The legal `forms` keys for this language, keyed by part of speech. Spanish inflects for
+    /// person, Japanese for politeness and form, and a drill written against one renders nonsense
+    /// for the other.
+    let formAxes: [String: [String]]
 
     var id: String { code }
     var isRightToLeft: Bool { direction == "rtl" }
@@ -150,6 +161,7 @@ struct CourseFile: Codable, Identifiable {
     enum CodingKeys: String, CodingKey {
         case schemaVersion, code, language, nativeName, depth, cefrCeiling, direction
         case scriptIds, latinKey, provenance, vocab, grammar, sentences, units
+        case prologueScriptRows, romanisedUntilTaught, formAxes
     }
 
     init(from decoder: Decoder) throws {
@@ -158,6 +170,9 @@ struct CourseFile: Codable, Identifiable {
         code = try c.decodeIfPresent(String.self, forKey: .code) ?? ""
         language = try c.decodeIfPresent(String.self, forKey: .language) ?? ""
         nativeName = try c.decodeIfPresent(String.self, forKey: .nativeName) ?? ""
+        prologueScriptRows = try c.decodeIfPresent([String].self, forKey: .prologueScriptRows) ?? []
+        romanisedUntilTaught = try c.decodeIfPresent(Bool.self, forKey: .romanisedUntilTaught) ?? false
+        formAxes = try c.decodeIfPresent([String: [String]].self, forKey: .formAxes) ?? [:]
         let depthClaim = try c.decodeIfPresent(String.self, forKey: .depth)
         depth = CourseDepth(claim: depthClaim)
         cefrCeiling = try c.decodeIfPresent(String.self, forKey: .cefrCeiling) ?? ""
@@ -237,6 +252,18 @@ struct AuthoredVocab: Codable, Hashable, Identifiable {
     /// when the paradigm cannot be vouched for: an unverifiable paradigm is omitted, never guessed.
     let forms: [String: String]?
     let note: String?
+    /// A second correct spelling of the same word, deliberately outside the id: kanji beside kana,
+    /// Cyrillic beside Latin for Serbian, traditional beside simplified. Shown, never a key, and
+    /// never the answer to a graded question until a leg has taught its script.
+    let nativeAlt: String?
+    /// The class that decides a paradigm: godan against ichidan, adj-i against adj-na. Two words
+    /// with the same ending and different classes take different endings, so a drill that cannot
+    /// read this cannot group correctly.
+    let inflectionClass: String?
+    /// Optional here, unlike on a sentence. Most languages do not need it because register is a
+    /// property of the utterance. Japanese does, because politeness is lexicalised in pairs that
+    /// are not inflectionally related.
+    let register: String?
 
     /// The spaced repetition key, and the reason there is no `id` field in the JSON.
     ///
@@ -253,6 +280,7 @@ struct AuthoredVocab: Codable, Hashable, Identifiable {
 
     enum CodingKeys: String, CodingKey {
         case native, roman, english, topic, pos, gender, cefr, unit, forms, note
+        case nativeAlt, inflectionClass, register
     }
 
     init(from decoder: Decoder) throws {
@@ -269,6 +297,9 @@ struct AuthoredVocab: Codable, Hashable, Identifiable {
         unit = try c.decodeIfPresent(String.self, forKey: .unit) ?? ""
         forms = try c.decodeIfPresent([String: String].self, forKey: .forms)
         note = try c.decodeIfPresent(String.self, forKey: .note)?.nonEmpty
+        nativeAlt = try c.decodeIfPresent(String.self, forKey: .nativeAlt)?.nonEmpty
+        inflectionClass = try c.decodeIfPresent(String.self, forKey: .inflectionClass)?.nonEmpty
+        register = try c.decodeIfPresent(String.self, forKey: .register)?.nonEmpty
     }
 }
 
@@ -325,10 +356,14 @@ struct AuthoredExample: Codable, Hashable, Identifiable {
     let roman: String
     let english: String
     let note: String?
+    /// The word by word reading. A word order point is the whole lesson in an SOV language and its
+    /// examples are exactly where a literal gloss earns its keep, so without this the authors were
+    /// writing it into `note`, where the app cannot style it differently from an aside.
+    let literal: String?
 
     var id: String { native + "|" + english }
 
-    enum CodingKeys: String, CodingKey { case native, roman, english, note }
+    enum CodingKeys: String, CodingKey { case native, roman, english, note, literal }
 
     init(from decoder: Decoder) throws {
         let c = try decoder.container(keyedBy: CodingKeys.self)
@@ -336,6 +371,7 @@ struct AuthoredExample: Codable, Hashable, Identifiable {
         english = try c.decodeIfPresent(String.self, forKey: .english) ?? ""
         roman = try c.decodeIfPresent(String.self, forKey: .roman)?.nonEmpty ?? native
         note = try c.decodeIfPresent(String.self, forKey: .note)?.nonEmpty
+        literal = try c.decodeIfPresent(String.self, forKey: .literal)?.nonEmpty
     }
 }
 
@@ -426,9 +462,14 @@ struct AuthoredUnit: Codable, Hashable, Identifiable {
     let teachesVocab: [String]
     let teachesGrammar: [String]
     let sentences: [String]
+    /// Writing system rows this unit opens, computed by Tools/stagescript.py rather than authored.
+    /// Half of the staging mechanism, and dropping it silently is what left the whole alphabet in
+    /// front of the first word.
+    let teachesScriptRows: [String]
 
     enum CodingKeys: String, CodingKey {
         case id, title, cefr, goal, topic, teachesVocab, teachesGrammar, sentences
+        case teachesScriptRows
     }
 
     init(from decoder: Decoder) throws {
@@ -438,6 +479,7 @@ struct AuthoredUnit: Codable, Hashable, Identifiable {
         cefr = try c.decodeIfPresent(String.self, forKey: .cefr) ?? ""
         goal = try c.decodeIfPresent(String.self, forKey: .goal) ?? ""
         topic = try c.decodeIfPresent(String.self, forKey: .topic) ?? ""
+        teachesScriptRows = try c.decodeIfPresent([String].self, forKey: .teachesScriptRows) ?? []
         teachesVocab = try c.decodeIfPresent([String].self, forKey: .teachesVocab) ?? []
         teachesGrammar = try c.decodeIfPresent([String].self, forKey: .teachesGrammar) ?? []
         sentences = try c.decodeIfPresent([String].self, forKey: .sentences) ?? []

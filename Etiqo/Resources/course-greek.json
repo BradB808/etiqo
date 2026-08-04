@@ -505,7 +505,7 @@
   {
    "native": "ο",
    "roman": "o",
-   "english": "the (masculine)",
+   "english": "definite article (masculine)",
    "topic": "smalltalk",
    "pos": "det",
    "gender": null,
@@ -522,7 +522,7 @@
   {
    "native": "η",
    "roman": "ee",
-   "english": "the (feminine)",
+   "english": "definite article (feminine)",
    "topic": "smalltalk",
    "pos": "det",
    "gender": null,
@@ -539,7 +539,7 @@
   {
    "native": "το",
    "roman": "to",
-   "english": "the (neuter)",
+   "english": "definite article (neuter)",
    "topic": "smalltalk",
    "pos": "det",
    "gender": null,
@@ -556,7 +556,7 @@
   {
    "native": "ένας",
    "roman": "E-nas",
-   "english": "a (masculine)",
+   "english": "indefinite article (masculine)",
    "topic": "smalltalk",
    "pos": "det",
    "gender": null,
@@ -571,7 +571,7 @@
   {
    "native": "μία",
    "roman": "MEE-a",
-   "english": "a (feminine)",
+   "english": "indefinite article (feminine)",
    "topic": "smalltalk",
    "pos": "det",
    "gender": null,
@@ -586,7 +586,7 @@
   {
    "native": "ένα",
    "roman": "E-na",
-   "english": "a (neuter)",
+   "english": "indefinite article (neuter)",
    "topic": "smalltalk",
    "pos": "det",
    "gender": null,
@@ -4567,9 +4567,9 @@
     }
    ],
    "requiresVocab": [
-    "ο|the (masculine)",
-    "η|the (feminine)",
-    "το|the (neuter)",
+    "ο|definite article (masculine)",
+    "η|definite article (feminine)",
+    "το|definite article (neuter)",
     "φίλος|friend",
     "γυναίκα|woman",
     "παιδί|child",
@@ -4626,7 +4626,7 @@
     "είμαι|to be",
     "καλά|well",
     "αυτός|he",
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "άντρας|man",
     "εσείς|you (plural or polite)"
    ],
@@ -4678,7 +4678,7 @@
     "αυτή|she",
     "είμαι|to be",
     "καλά|well",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "γυναίκα|woman"
    ],
    "requiresGrammar": [
@@ -5028,9 +5028,9 @@
     }
    ],
    "requiresVocab": [
-    "ο|the (masculine)",
-    "η|the (feminine)",
-    "το|the (neuter)",
+    "ο|definite article (masculine)",
+    "η|definite article (feminine)",
+    "το|definite article (neuter)",
     "καφές|coffee",
     "πατάτα|potato",
     "ψωμί|bread",
@@ -5086,9 +5086,9 @@
     }
    ],
    "requiresVocab": [
-    "ένας|a (masculine)",
-    "μία|a (feminine)",
-    "ένα|a (neuter)",
+    "ένας|indefinite article (masculine)",
+    "μία|indefinite article (feminine)",
+    "ένα|indefinite article (neuter)",
     "θέλω|to want",
     "καφές|coffee",
     "μπίρα|beer",
@@ -5242,9 +5242,9 @@
     }
    ],
    "requiresVocab": [
-    "ο|the (masculine)",
-    "η|the (feminine)",
-    "το|the (neuter)",
+    "ο|definite article (masculine)",
+    "η|definite article (feminine)",
+    "το|definite article (neuter)",
     "φίλος|friend",
     "γυναίκα|woman",
     "βιβλίο|book",
@@ -5313,8 +5313,8 @@
     "ξενοδοχείο|hotel",
     "παιδί|child",
     "κρέας|meat",
-    "ο|the (masculine)",
-    "το|the (neuter)"
+    "ο|definite article (masculine)",
+    "το|definite article (neuter)"
    ],
    "requiresGrammar": [
     "el.g.a1.two-cases"
@@ -5363,9 +5363,9 @@
    ],
    "requiresVocab": [
     "σε|to",
-    "ο|the (masculine)",
-    "η|the (feminine)",
-    "το|the (neuter)",
+    "ο|definite article (masculine)",
+    "η|definite article (feminine)",
+    "το|definite article (neuter)",
     "ξενοδοχείο|hotel",
     "σταθμός|station",
     "πόλη|city",
@@ -5440,9 +5440,9 @@
     "σπίτι|house",
     "νησί|island",
     "βιβλίο|book",
-    "ο|the (masculine)",
-    "η|the (feminine)",
-    "το|the (neuter)"
+    "ο|definite article (masculine)",
+    "η|definite article (feminine)",
+    "το|definite article (neuter)"
    ],
    "requiresGrammar": [
     "el.g.a1.plural-nouns"
@@ -5501,9 +5501,9 @@
     "αυτή|this (feminine)",
     "αυτό|this (neuter)",
     "εκείνος|that",
-    "ο|the (masculine)",
-    "η|the (feminine)",
-    "το|the (neuter)",
+    "ο|definite article (masculine)",
+    "η|definite article (feminine)",
+    "το|definite article (neuter)",
     "σπίτι|house",
     "πόλη|city",
     "δρόμος|street",
@@ -7175,7 +7175,7 @@
    "cefr": "A1",
    "unit": "u02",
    "usesVocab": [
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "άντρας|man",
     "είμαι|to be",
     "φίλος|friend"
@@ -7207,7 +7207,7 @@
    "cefr": "A1",
    "unit": "u02",
    "usesVocab": [
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "γυναίκα|woman",
     "είμαι|to be",
     "φίλη|female friend"
@@ -7239,7 +7239,7 @@
    "cefr": "A1",
    "unit": "u02",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "παιδί|child",
     "είμαι|to be",
     "καλά|well"
@@ -7271,7 +7271,7 @@
    "cefr": "A1",
    "unit": "u02",
    "usesVocab": [
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "φίλος|friend",
     "είμαι|to be",
     "εντάξει|okay"
@@ -7303,7 +7303,7 @@
    "cefr": "A1",
    "unit": "u02",
    "usesVocab": [
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "φίλη|female friend",
     "είμαι|to be",
     "εντάξει|okay"
@@ -7335,7 +7335,7 @@
    "cefr": "A1",
    "unit": "u02",
    "usesVocab": [
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "άνθρωπος|person",
     "είμαι|to be",
     "εντάξει|okay"
@@ -7367,7 +7367,7 @@
    "cefr": "A1",
    "unit": "u02",
    "usesVocab": [
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "κύριος|mister",
     "είμαι|to be",
     "καλά|well"
@@ -7400,7 +7400,7 @@
    "cefr": "A1",
    "unit": "u02",
    "usesVocab": [
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "κυρία|madam",
     "είμαι|to be",
     "μια χαρά|just fine"
@@ -7434,7 +7434,7 @@
    "usesVocab": [
     "αυτός|he",
     "είμαι|to be",
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "άντρας|man"
    ],
    "usesGrammar": [
@@ -7466,7 +7466,7 @@
    "usesVocab": [
     "αυτή|she",
     "είμαι|to be",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "γυναίκα|woman"
    ],
    "usesGrammar": [
@@ -7498,7 +7498,7 @@
    "usesVocab": [
     "αυτός|he",
     "είμαι|to be",
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "άνθρωπος|person"
    ],
    "usesGrammar": [
@@ -7530,7 +7530,7 @@
    "usesVocab": [
     "αυτή|she",
     "είμαι|to be",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "φίλη|female friend"
    ],
    "usesGrammar": [
@@ -7562,7 +7562,7 @@
    "usesVocab": [
     "αυτό|it",
     "είμαι|to be",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "βιβλίο|book"
    ],
    "usesGrammar": [
@@ -7594,7 +7594,7 @@
    "usesVocab": [
     "αυτό|it",
     "είμαι|to be",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "σπίτι|house"
    ],
    "usesGrammar": [
@@ -7626,7 +7626,7 @@
    "usesVocab": [
     "αυτό|it",
     "είμαι|to be",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "όνομα|name"
    ],
    "usesGrammar": [
@@ -7656,7 +7656,7 @@
    "unit": "u02",
    "usesVocab": [
     "είμαι|to be",
-    "ένας|a (masculine)",
+    "ένας|indefinite article (masculine)",
     "άντρας|man"
    ],
    "usesGrammar": [
@@ -7686,7 +7686,7 @@
    "unit": "u02",
    "usesVocab": [
     "είμαι|to be",
-    "μία|a (feminine)",
+    "μία|indefinite article (feminine)",
     "γυναίκα|woman"
    ],
    "usesGrammar": [
@@ -7716,7 +7716,7 @@
    "unit": "u02",
    "usesVocab": [
     "είμαι|to be",
-    "ένα|a (neuter)",
+    "ένα|indefinite article (neuter)",
     "παιδί|child"
    ],
    "usesGrammar": [
@@ -7746,7 +7746,7 @@
    "unit": "u02",
    "usesVocab": [
     "είμαι|to be",
-    "ένα|a (neuter)",
+    "ένα|indefinite article (neuter)",
     "σπίτι|house"
    ],
    "usesGrammar": [
@@ -7776,7 +7776,7 @@
    "unit": "u02",
    "usesVocab": [
     "είμαι|to be",
-    "ένα|a (neuter)",
+    "ένα|indefinite article (neuter)",
     "βιβλίο|book"
    ],
    "usesGrammar": [
@@ -7806,7 +7806,7 @@
    "unit": "u02",
    "usesVocab": [
     "είμαι|to be",
-    "μία|a (feminine)",
+    "μία|indefinite article (feminine)",
     "πόλη|city"
    ],
    "usesGrammar": [
@@ -7836,7 +7836,7 @@
    "unit": "u02",
    "usesVocab": [
     "είμαι|to be",
-    "μία|a (feminine)",
+    "μία|indefinite article (feminine)",
     "χώρα|country"
    ],
    "usesGrammar": [
@@ -7866,7 +7866,7 @@
    "cefr": "A1",
    "unit": "u02",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "σπίτι|house",
     "είμαι|to be",
     "εντάξει|okay"
@@ -7898,7 +7898,7 @@
    "unit": "u02",
    "usesVocab": [
     "είμαι|to be",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "βιβλίο|book"
    ],
    "usesGrammar": [
@@ -7928,7 +7928,7 @@
    "unit": "u02",
    "usesVocab": [
     "είμαι|to be",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "παιδί|child"
    ],
    "usesGrammar": [
@@ -8138,7 +8138,7 @@
    "usesVocab": [
     "ίσως|maybe",
     "είμαι|to be",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "παιδί|child"
    ],
    "usesGrammar": [
@@ -8167,7 +8167,7 @@
    "cefr": "A1",
    "unit": "u02",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "παιδί|child",
     "είμαι|to be",
     "εντάξει|okay"
@@ -8368,7 +8368,7 @@
    "unit": "u03",
    "usesVocab": [
     "θέλω|to want",
-    "ένα|a (neuter)",
+    "ένα|indefinite article (neuter)",
     "βιβλίο|book"
    ],
    "usesGrammar": [
@@ -8397,7 +8397,7 @@
    "unit": "u03",
    "usesVocab": [
     "διαβάζω|to read",
-    "ένα|a (neuter)",
+    "ένα|indefinite article (neuter)",
     "βιβλίο|book"
    ],
    "usesGrammar": [
@@ -8455,7 +8455,7 @@
    "unit": "u03",
    "usesVocab": [
     "γράφω|to write",
-    "ένα|a (neuter)",
+    "ένα|indefinite article (neuter)",
     "βιβλίο|book"
    ],
    "usesGrammar": [
@@ -8850,7 +8850,7 @@
    "unit": "u03",
    "usesVocab": [
     "περιμένω|to wait",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "παιδί|child"
    ],
    "usesGrammar": [
@@ -8908,7 +8908,7 @@
    "cefr": "A1",
    "unit": "u03",
    "usesVocab": [
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "άνθρωπος|person",
     "περιμένω|to wait"
    ],
@@ -8938,7 +8938,7 @@
    "cefr": "A1",
    "unit": "u03",
    "usesVocab": [
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "κυρία|madam",
     "περιμένω|to wait"
    ],
@@ -8969,7 +8969,7 @@
    "cefr": "A1",
    "unit": "u03",
    "usesVocab": [
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "κύριος|mister",
     "δεν|not",
     "καταλαβαίνω|to understand"
@@ -9001,7 +9001,7 @@
    "unit": "u03",
    "usesVocab": [
     "ψάχνω|to look for",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "σπίτι|house"
    ],
    "usesGrammar": [
@@ -9030,7 +9030,7 @@
    "unit": "u03",
    "usesVocab": [
     "ψάχνω|to look for",
-    "ένα|a (neuter)",
+    "ένα|indefinite article (neuter)",
     "σπίτι|house"
    ],
    "usesGrammar": [
@@ -9059,7 +9059,7 @@
    "unit": "u03",
    "usesVocab": [
     "ψάχνω|to look for",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "βιβλίο|book"
    ],
    "usesGrammar": [
@@ -9088,7 +9088,7 @@
    "unit": "u03",
    "usesVocab": [
     "στέλνω|to send",
-    "ένα|a (neuter)",
+    "ένα|indefinite article (neuter)",
     "βιβλίο|book"
    ],
    "usesGrammar": [
@@ -9117,7 +9117,7 @@
    "unit": "u03",
    "usesVocab": [
     "δίνω|to give",
-    "ένα|a (neuter)",
+    "ένα|indefinite article (neuter)",
     "βιβλίο|book"
    ],
    "usesGrammar": [
@@ -9146,7 +9146,7 @@
    "unit": "u03",
    "usesVocab": [
     "παίρνω|to take",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "βιβλίο|book"
    ],
    "usesGrammar": [
@@ -9175,7 +9175,7 @@
    "unit": "u03",
    "usesVocab": [
     "παίρνω|to take",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "βιβλίο|book"
    ],
    "usesGrammar": [
@@ -9205,7 +9205,7 @@
    "unit": "u03",
    "usesVocab": [
     "κλείνω|to close",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "βιβλίο|book"
    ],
    "usesGrammar": [
@@ -9234,7 +9234,7 @@
    "unit": "u03",
    "usesVocab": [
     "ανοίγω|to open",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "βιβλίο|book"
    ],
    "usesGrammar": [
@@ -9319,7 +9319,7 @@
    "unit": "u03",
    "usesVocab": [
     "βλέπω|to see",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "παιδί|child"
    ],
    "usesGrammar": [
@@ -9376,7 +9376,7 @@
    "unit": "u03",
    "usesVocab": [
     "βλέπω|to see",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "σπίτι|house"
    ],
    "usesGrammar": [
@@ -9636,7 +9636,7 @@
    "unit": "u03",
    "usesVocab": [
     "έχω|to have",
-    "ένα|a (neuter)",
+    "ένα|indefinite article (neuter)",
     "σπίτι|house"
    ],
    "usesGrammar": [
@@ -9695,7 +9695,7 @@
    "unit": "u03",
    "usesVocab": [
     "έχω|to have",
-    "ένα|a (neuter)",
+    "ένα|indefinite article (neuter)",
     "βιβλίο|book"
    ],
    "usesGrammar": [
@@ -9725,7 +9725,7 @@
    "unit": "u03",
    "usesVocab": [
     "έχω|to have",
-    "ένα|a (neuter)",
+    "ένα|indefinite article (neuter)",
     "παιδί|child"
    ],
    "usesGrammar": [
@@ -9952,7 +9952,7 @@
    "unit": "u03",
    "usesVocab": [
     "ξέρω|to know",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "παιδί|child"
    ],
    "usesGrammar": [
@@ -9983,7 +9983,7 @@
    "usesVocab": [
     "δεν|not",
     "ξέρω|to know",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "όνομα|name"
    ],
    "usesGrammar": [
@@ -10013,7 +10013,7 @@
    "unit": "u03",
    "usesVocab": [
     "θέλω|to want",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "βιβλίο|book"
    ],
    "usesGrammar": [
@@ -10070,7 +10070,7 @@
    "unit": "u03",
    "usesVocab": [
     "θέλω|to want",
-    "ένα|a (neuter)",
+    "ένα|indefinite article (neuter)",
     "σπίτι|house"
    ],
    "usesGrammar": [
@@ -10131,7 +10131,7 @@
    "unit": "u03",
    "usesVocab": [
     "ξέρω|to know",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "σπίτι|house",
     "αλλά|but",
     "δεν|not",
@@ -10191,7 +10191,7 @@
    "usesVocab": [
     "τι|what",
     "κάνω|to do",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "παιδί|child"
    ],
    "usesGrammar": [
@@ -10421,7 +10421,7 @@
    "usesVocab": [
     "ποιος|who",
     "είμαι|to be",
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "άντρας|man"
    ],
    "usesGrammar": [
@@ -10453,7 +10453,7 @@
    "usesVocab": [
     "ποιο|which",
     "είμαι|to be",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "όνομα|name"
    ],
    "usesGrammar": [
@@ -10485,7 +10485,7 @@
    "usesVocab": [
     "ποιο|which",
     "είμαι|to be",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "πρόβλημα|problem"
    ],
    "usesGrammar": [
@@ -10631,7 +10631,7 @@
    "usesVocab": [
     "πού|where",
     "είμαι|to be",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "σπίτι|house"
    ],
    "usesGrammar": [
@@ -10663,7 +10663,7 @@
    "usesVocab": [
     "πού|where",
     "είμαι|to be",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "παιδί|child"
    ],
    "usesGrammar": [
@@ -10835,7 +10835,7 @@
    "usesVocab": [
     "πώς|how",
     "είμαι|to be",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "χώρα|country"
    ],
    "usesGrammar": [
@@ -11353,7 +11353,7 @@
    "unit": "u04",
    "usesVocab": [
     "κάνω|to do",
-    "μία|a (feminine)",
+    "μία|indefinite article (feminine)",
     "ερώτηση|question"
    ],
    "usesGrammar": [
@@ -11468,7 +11468,7 @@
    "unit": "u04",
    "usesVocab": [
     "αγαπάω|to love",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "παιδί|child"
    ],
    "usesGrammar": [
@@ -11497,7 +11497,7 @@
    "unit": "u04",
    "usesVocab": [
     "ξεχνάω|to forget",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "όνομα|name"
    ],
    "usesGrammar": [
@@ -11750,7 +11750,7 @@
    "unit": "u04",
    "usesVocab": [
     "μαθαίνω|to learn",
-    "μία|a (feminine)",
+    "μία|indefinite article (feminine)",
     "γλώσσα|language"
    ],
    "usesGrammar": [
@@ -11779,7 +11779,7 @@
    "unit": "u04",
    "usesVocab": [
     "γράφω|to write",
-    "μία|a (feminine)",
+    "μία|indefinite article (feminine)",
     "λέξη|word"
    ],
    "usesGrammar": [
@@ -11808,7 +11808,7 @@
    "unit": "u04",
    "usesVocab": [
     "μαθαίνω|to learn",
-    "μία|a (feminine)",
+    "μία|indefinite article (feminine)",
     "λέξη|word"
    ],
    "usesGrammar": [
@@ -11867,7 +11867,7 @@
    "unit": "u04",
    "usesVocab": [
     "έχω|to have",
-    "ένα|a (neuter)",
+    "ένα|indefinite article (neuter)",
     "πρόβλημα|problem"
    ],
    "usesGrammar": [
@@ -12071,7 +12071,7 @@
    "unit": "u05",
    "usesVocab": [
     "θέλω|to want",
-    "ένας|a (masculine)",
+    "ένας|indefinite article (masculine)",
     "καφές|coffee",
     "παρακαλώ|please"
    ],
@@ -12102,7 +12102,7 @@
    "unit": "u05",
    "usesVocab": [
     "θέλω|to want",
-    "μία|a (feminine)",
+    "μία|indefinite article (feminine)",
     "μπίρα|beer"
    ],
    "usesGrammar": [
@@ -12132,7 +12132,7 @@
    "unit": "u05",
    "usesVocab": [
     "θέλω|to want",
-    "ένα|a (neuter)",
+    "ένα|indefinite article (neuter)",
     "νερό|water",
     "παρακαλώ|please"
    ],
@@ -12163,7 +12163,7 @@
    "unit": "u05",
    "usesVocab": [
     "θέλω|to want",
-    "ένα|a (neuter)",
+    "ένα|indefinite article (neuter)",
     "ποτήρι|glass",
     "νερό|water"
    ],
@@ -12194,7 +12194,7 @@
    "unit": "u05",
    "usesVocab": [
     "θέλω|to want",
-    "ένα|a (neuter)",
+    "ένα|indefinite article (neuter)",
     "τραπέζι|table",
     "παρακαλώ|please"
    ],
@@ -12223,7 +12223,7 @@
    "cefr": "A1",
    "unit": "u05",
    "usesVocab": [
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "κατάλογος|menu",
     "παρακαλώ|please"
    ],
@@ -12252,7 +12252,7 @@
    "cefr": "A1",
    "unit": "u05",
    "usesVocab": [
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "λογαριασμός|bill",
     "παρακαλώ|please"
    ],
@@ -12282,7 +12282,7 @@
    "unit": "u05",
    "usesVocab": [
     "θέλω|to want",
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "λογαριασμός|bill"
    ],
    "usesGrammar": [
@@ -12311,7 +12311,7 @@
    "unit": "u05",
    "usesVocab": [
     "πίνω|to drink",
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "καφές|coffee"
    ],
    "usesGrammar": [
@@ -12457,7 +12457,7 @@
    "unit": "u05",
    "usesVocab": [
     "θέλω|to want",
-    "ένα|a (neuter)",
+    "ένα|indefinite article (neuter)",
     "τσάι|tea"
    ],
    "usesGrammar": [
@@ -12515,7 +12515,7 @@
    "cefr": "A1",
    "unit": "u05",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "παιδί|child",
     "πίνω|to drink",
     "γάλα|milk"
@@ -12632,7 +12632,7 @@
    "unit": "u05",
    "usesVocab": [
     "θέλω|to want",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "ψωμί|bread"
    ],
    "usesGrammar": [
@@ -12661,7 +12661,7 @@
    "unit": "u05",
    "usesVocab": [
     "δίνω|to give",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "ψωμί|bread"
    ],
    "usesGrammar": [
@@ -12778,7 +12778,7 @@
    "unit": "u05",
    "usesVocab": [
     "τρώω|to eat",
-    "μία|a (feminine)",
+    "μία|indefinite article (feminine)",
     "σαλάτα|salad"
    ],
    "usesGrammar": [
@@ -12807,7 +12807,7 @@
    "unit": "u05",
    "usesVocab": [
     "θέλω|to want",
-    "μία|a (feminine)",
+    "μία|indefinite article (feminine)",
     "σαλάτα|salad"
    ],
    "usesGrammar": [
@@ -12894,7 +12894,7 @@
    "unit": "u05",
    "usesVocab": [
     "τρώω|to eat",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "πατάτα|potato"
    ],
    "usesGrammar": [
@@ -12923,7 +12923,7 @@
    "unit": "u05",
    "usesVocab": [
     "θέλω|to want",
-    "ένα|a (neuter)",
+    "ένα|indefinite article (neuter)",
     "παγωτό|ice cream"
    ],
    "usesGrammar": [
@@ -12952,7 +12952,7 @@
    "cefr": "A1",
    "unit": "u05",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "παιδί|child",
     "θέλω|to want",
     "παγωτό|ice cream"
@@ -12983,7 +12983,7 @@
    "unit": "u05",
    "usesVocab": [
     "θέλω|to want",
-    "ένα|a (neuter)",
+    "ένα|indefinite article (neuter)",
     "γλυκό|dessert"
    ],
    "usesGrammar": [
@@ -13045,7 +13045,7 @@
    "unit": "u05",
    "usesVocab": [
     "τρώω|to eat",
-    "ένα|a (neuter)",
+    "ένα|indefinite article (neuter)",
     "φρούτο|fruit"
    ],
    "usesGrammar": [
@@ -13074,7 +13074,7 @@
    "unit": "u05",
    "usesVocab": [
     "θέλω|to want",
-    "ένα|a (neuter)",
+    "ένα|indefinite article (neuter)",
     "φρούτο|fruit"
    ],
    "usesGrammar": [
@@ -13104,7 +13104,7 @@
    "cefr": "A1",
    "unit": "u05",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "φαγητό|food",
     "είμαι|to be",
     "εντάξει|okay"
@@ -13137,7 +13137,7 @@
    "usesVocab": [
     "πού|where",
     "είμαι|to be",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "φαγητό|food"
    ],
    "usesGrammar": [
@@ -13306,7 +13306,7 @@
    "cefr": "A1",
    "unit": "u05",
    "usesVocab": [
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "σαλάτα|salad",
     "έχω|to have",
     "λάδι|oil"
@@ -13337,7 +13337,7 @@
    "unit": "u05",
    "usesVocab": [
     "δίνω|to give",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "πιάτο|plate"
    ],
    "usesGrammar": [
@@ -13367,7 +13367,7 @@
    "unit": "u05",
    "usesVocab": [
     "θέλω|to want",
-    "ένα|a (neuter)",
+    "ένα|indefinite article (neuter)",
     "πιάτο|plate",
     "παρακαλώ|please"
    ],
@@ -13399,7 +13399,7 @@
    "usesVocab": [
     "πού|where",
     "είμαι|to be",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "ποτήρι|glass"
    ],
    "usesGrammar": [
@@ -13428,7 +13428,7 @@
    "cefr": "A1",
    "unit": "u05",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "τραπέζι|table",
     "είμαι|to be",
     "εντάξει|okay"
@@ -13462,7 +13462,7 @@
    "usesVocab": [
     "πότε|when",
     "ανοίγω|to open",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "εστιατόριο|restaurant"
    ],
    "usesGrammar": [
@@ -13493,7 +13493,7 @@
    "usesVocab": [
     "πότε|when",
     "κλείνω|to close",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "ταβέρνα|taverna"
    ],
    "usesGrammar": [
@@ -13522,7 +13522,7 @@
    "unit": "u05",
    "usesVocab": [
     "αγαπάω|to love",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "ταβέρνα|taverna"
    ],
    "usesGrammar": [
@@ -13551,7 +13551,7 @@
    "unit": "u05",
    "usesVocab": [
     "ψάχνω|to look for",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "εστιατόριο|restaurant"
    ],
    "usesGrammar": [
@@ -13582,7 +13582,7 @@
    "usesVocab": [
     "πού|where",
     "είμαι|to be",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "ταβέρνα|taverna"
    ],
    "usesGrammar": [
@@ -13613,7 +13613,7 @@
    "usesVocab": [
     "δεν|not",
     "ξέρω|to know",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "πόλη|city"
    ],
    "usesGrammar": [
@@ -13643,7 +13643,7 @@
    "unit": "u05",
    "usesVocab": [
     "ξέρω|to know",
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "άντρας|man"
    ],
    "usesGrammar": [
@@ -13672,7 +13672,7 @@
    "unit": "u05",
    "usesVocab": [
     "βλέπω|to see",
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "κύριος|mister"
    ],
    "usesGrammar": [
@@ -13701,7 +13701,7 @@
    "unit": "u05",
    "usesVocab": [
     "βλέπω|to see",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "κυρία|madam"
    ],
    "usesGrammar": [
@@ -13730,7 +13730,7 @@
    "unit": "u05",
    "usesVocab": [
     "περιμένω|to wait",
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "άνθρωπος|person"
    ],
    "usesGrammar": [
@@ -13759,7 +13759,7 @@
    "cefr": "A1",
    "unit": "u05",
    "usesVocab": [
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "καφές|coffee",
     "είμαι|to be",
     "εντάξει|okay"
@@ -13817,7 +13817,7 @@
    "cefr": "A1",
    "unit": "u05",
    "usesVocab": [
-    "ένα|a (neuter)",
+    "ένα|indefinite article (neuter)",
     "κρασί|wine",
     "παρακαλώ|please"
    ],
@@ -13846,7 +13846,7 @@
    "cefr": "A1",
    "unit": "u05",
    "usesVocab": [
-    "μία|a (feminine)",
+    "μία|indefinite article (feminine)",
     "μπίρα|beer",
     "παρακαλώ|please"
    ],
@@ -13905,7 +13905,7 @@
    "usesVocab": [
     "πόσο|how much",
     "κάνω|to do",
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "καφές|coffee"
    ],
    "usesGrammar": [
@@ -13934,7 +13934,7 @@
    "cefr": "A1",
    "unit": "u05",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "εστιατόριο|restaurant",
     "είμαι|to be",
     "εντάξει|okay"
@@ -13996,7 +13996,7 @@
    "usesVocab": [
     "πόσο|how much",
     "κοστίζω|to cost",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "κρασί|wine"
    ],
    "usesGrammar": [
@@ -14027,7 +14027,7 @@
    "cefr": "A1",
    "unit": "u06",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "κρασί|wine",
     "κοστίζω|to cost",
     "έξι|six",
@@ -14063,7 +14063,7 @@
    "usesVocab": [
     "πόσο|how much",
     "κοστίζω|to cost",
-    "ένα|a (neuter)",
+    "ένα|indefinite article (neuter)",
     "ποτήρι|glass",
     "κρασί|wine"
    ],
@@ -14271,7 +14271,7 @@
    "unit": "u06",
    "usesVocab": [
     "θέλω|to want",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "απόδειξη|receipt",
     "παρακαλώ|please"
    ],
@@ -14388,7 +14388,7 @@
    "unit": "u06",
    "usesVocab": [
     "πληρώνω|to pay",
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "λογαριασμός|bill"
    ],
    "usesGrammar": [
@@ -14417,7 +14417,7 @@
    "cefr": "A1",
    "unit": "u06",
    "usesVocab": [
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "λογαριασμός|bill",
     "παρακαλώ|please"
    ],
@@ -14449,7 +14449,7 @@
    "usesVocab": [
     "πόσο|how much",
     "κοστίζω|to cost",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "φρούτο|fruit"
    ],
    "usesGrammar": [
@@ -14480,7 +14480,7 @@
    "cefr": "A1",
    "unit": "u06",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "φρούτο|fruit",
     "κοστίζω|to cost",
     "τρία|three",
@@ -14603,7 +14603,7 @@
    "usesVocab": [
     "πού|where",
     "είμαι|to be",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "αγορά|market"
    ],
    "usesGrammar": [
@@ -14635,7 +14635,7 @@
    "usesVocab": [
     "πότε|when",
     "ανοίγω|to open",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "μαγαζί|shop"
    ],
    "usesGrammar": [
@@ -14664,7 +14664,7 @@
    "cefr": "A1",
    "unit": "u06",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "μαγαζί|shop",
     "κλείνω|to close"
    ],
@@ -14693,7 +14693,7 @@
    "cefr": "A1",
    "unit": "u06",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "μαγαζί|shop",
     "ανοίγω|to open"
    ],
@@ -15000,7 +15000,7 @@
    "cefr": "A1",
    "unit": "u06",
    "usesVocab": [
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "τιμή|price",
     "είμαι|to be",
     "δέκα|ten",
@@ -15034,7 +15034,7 @@
    "usesVocab": [
     "δεν|not",
     "ξέρω|to know",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "τιμή|price"
    ],
    "usesGrammar": [
@@ -15064,7 +15064,7 @@
    "unit": "u06",
    "usesVocab": [
     "ξέρω|to know",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "τιμή|price"
    ],
    "usesGrammar": [
@@ -15096,7 +15096,7 @@
    "usesVocab": [
     "πόσο|how much",
     "κοστίζω|to cost",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "γάλα|milk"
    ],
    "usesGrammar": [
@@ -15127,7 +15127,7 @@
    "cefr": "A1",
    "unit": "u06",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "γάλα|milk",
     "κοστίζω|to cost",
     "ένα|one",
@@ -15276,7 +15276,7 @@
    "cefr": "A1",
    "unit": "u06",
    "usesVocab": [
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "γυναίκα|woman",
     "πληρώνω|to pay"
    ],
@@ -15306,7 +15306,7 @@
    "cefr": "A1",
    "unit": "u06",
    "usesVocab": [
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "φίλος|friend",
     "περιμένω|to wait"
    ],
@@ -15337,7 +15337,7 @@
    "unit": "u06",
    "usesVocab": [
     "βλέπω|to see",
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "φίλος|friend"
    ],
    "usesGrammar": [
@@ -15366,7 +15366,7 @@
    "cefr": "A1",
    "unit": "u06",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "παιδί|child",
     "τρώω|to eat"
    ],
@@ -15397,7 +15397,7 @@
    "cefr": "A1",
    "unit": "u06",
    "usesVocab": [
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "ταβέρνα|taverna",
     "έχω|to have",
     "δέκα|ten",
@@ -15434,7 +15434,7 @@
     "πόσα|how many",
     "τραπέζι|table",
     "έχω|to have",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "εστιατόριο|restaurant"
    ],
    "usesGrammar": [
@@ -15519,7 +15519,7 @@
    "cefr": "A1",
    "unit": "u06",
    "usesVocab": [
-    "ένας|a (masculine)",
+    "ένας|indefinite article (masculine)",
     "καφές|coffee",
     "παρακαλώ|please"
    ],
@@ -15549,7 +15549,7 @@
    "cefr": "A1",
    "unit": "u06",
    "usesVocab": [
-    "μία|a (feminine)",
+    "μία|indefinite article (feminine)",
     "μπίρα|beer",
     "παρακαλώ|please"
    ],
@@ -15580,7 +15580,7 @@
    "cefr": "A1",
    "unit": "u06",
    "usesVocab": [
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "τιμή|price",
     "είμαι|to be",
     "εντάξει|okay"
@@ -15703,7 +15703,7 @@
    "cefr": "A1",
    "unit": "u06",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "παιδί|child",
     "διαβάζω|to read",
     "βιβλίο|book"
@@ -15766,7 +15766,7 @@
    "cefr": "A1",
    "unit": "u06",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "φαγητό|food",
     "κοστίζω|to cost",
     "εννιά|nine",
@@ -15828,7 +15828,7 @@
    "cefr": "A1",
    "unit": "u06",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "βιβλίο|book",
     "κοστίζω|to cost",
     "δεκαπέντε|fifteen",
@@ -15862,7 +15862,7 @@
    "cefr": "A1",
    "unit": "u06",
    "usesVocab": [
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "τιμή|price",
     "είμαι|to be",
     "τριάντα|thirty",
@@ -15959,7 +15959,7 @@
    "usesVocab": [
     "πού|where",
     "είμαι|to be",
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "σταθμός|station"
    ],
    "usesGrammar": [
@@ -15989,7 +15989,7 @@
    "cefr": "A1",
    "unit": "u07",
    "usesVocab": [
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "σταθμός|station",
     "είμαι|to be",
     "εκεί|there"
@@ -16021,7 +16021,7 @@
    "usesVocab": [
     "πηγαίνω|to go",
     "σε|to",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "ξενοδοχείο|hotel"
    ],
    "usesGrammar": [
@@ -16052,7 +16052,7 @@
    "usesVocab": [
     "πηγαίνω|to go",
     "σε|to",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "παραλία|beach"
    ],
    "usesGrammar": [
@@ -16082,7 +16082,7 @@
    "cefr": "A1",
    "unit": "u07",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "ξενοδοχείο|hotel",
     "είμαι|to be",
     "κοντά|near"
@@ -16113,7 +16113,7 @@
    "cefr": "A1",
    "unit": "u07",
    "usesVocab": [
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "παραλία|beach",
     "είμαι|to be",
     "μακριά|far"
@@ -16146,7 +16146,7 @@
    "usesVocab": [
     "πού|where",
     "είμαι|to be",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "αεροδρόμιο|airport"
    ],
    "usesGrammar": [
@@ -16176,7 +16176,7 @@
    "unit": "u07",
    "usesVocab": [
     "παίρνω|to take",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "λεωφορείο|bus"
    ],
    "usesGrammar": [
@@ -16212,7 +16212,7 @@
     "δύο|two",
     "εισιτήριο|ticket",
     "για|for",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "νησί|island"
    ],
    "usesGrammar": [
@@ -16244,7 +16244,7 @@
    "usesVocab": [
     "πόσο|how much",
     "κοστίζω|to cost",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "εισιτήριο|ticket"
    ],
    "usesGrammar": [
@@ -16276,7 +16276,7 @@
    "usesVocab": [
     "πότε|when",
     "φεύγω|to leave",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "πλοίο|ship"
    ],
    "usesGrammar": [
@@ -16307,7 +16307,7 @@
    "cefr": "A1",
    "unit": "u07",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "πλοίο|ship",
     "πηγαίνω|to go",
     "σε|to",
@@ -16339,7 +16339,7 @@
    "cefr": "A1",
    "unit": "u07",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "τρένο|train",
     "φεύγω|to leave"
    ],
@@ -16369,7 +16369,7 @@
    "cefr": "A1",
    "unit": "u07",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "ξενοδοχείο|hotel",
     "είμαι|to be",
     "αριστερά|left"
@@ -16400,7 +16400,7 @@
    "cefr": "A1",
    "unit": "u07",
    "usesVocab": [
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "πλατεία|square",
     "είμαι|to be",
     "δεξιά|right"
@@ -16518,11 +16518,11 @@
    "cefr": "A1",
    "unit": "u07",
    "usesVocab": [
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "χάρτης|map",
     "είμαι|to be",
     "σε|to",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "τραπέζι|table"
    ],
    "usesGrammar": [
@@ -16552,7 +16552,7 @@
    "unit": "u07",
    "usesVocab": [
     "ψάχνω|to look for",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "ξενοδοχείο|hotel"
    ],
    "usesGrammar": [
@@ -16582,7 +16582,7 @@
    "unit": "u07",
    "usesVocab": [
     "ψάχνω|to look for",
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "σταθμός|station"
    ],
    "usesGrammar": [
@@ -16612,7 +16612,7 @@
    "unit": "u07",
    "usesVocab": [
     "θέλω|to want",
-    "ένα|a (neuter)",
+    "ένα|indefinite article (neuter)",
     "δωμάτιο|room"
    ],
    "usesGrammar": [
@@ -16671,7 +16671,7 @@
    "cefr": "A1",
    "unit": "u07",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "δωμάτιο|room",
     "κοστίζω|to cost",
     "πενήντα|fifty",
@@ -16704,7 +16704,7 @@
    "usesVocab": [
     "είμαι|to be",
     "σε|to",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "ξενοδοχείο|hotel"
    ],
    "usesGrammar": [
@@ -16735,7 +16735,7 @@
    "usesVocab": [
     "είμαι|to be",
     "σε|to",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "παραλία|beach"
    ],
    "usesGrammar": [
@@ -16766,7 +16766,7 @@
    "usesVocab": [
     "είμαι|to be",
     "σε|to",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "σπίτι|house"
    ],
    "usesGrammar": [
@@ -16797,7 +16797,7 @@
    "usesVocab": [
     "δουλεύω|to work",
     "σε|to",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "αεροδρόμιο|airport"
    ],
    "usesGrammar": [
@@ -16828,7 +16828,7 @@
    "usesVocab": [
     "μένω|to live",
     "σε|to",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "πόλη|city"
    ],
    "usesGrammar": [
@@ -16860,7 +16860,7 @@
    "usesVocab": [
     "μένω|to live",
     "σε|to",
-    "ένα|a (neuter)",
+    "ένα|indefinite article (neuter)",
     "ξενοδοχείο|hotel"
    ],
    "usesGrammar": [
@@ -16952,7 +16952,7 @@
    "usesVocab": [
     "πηγαίνω|to go",
     "με|with",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "λεωφορείο|bus"
    ],
    "usesGrammar": [
@@ -16983,7 +16983,7 @@
    "usesVocab": [
     "πηγαίνω|to go",
     "με|with",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "τρένο|train"
    ],
    "usesGrammar": [
@@ -17043,10 +17043,10 @@
    "unit": "u07",
    "usesVocab": [
     "θέλω|to want",
-    "ένα|a (neuter)",
+    "ένα|indefinite article (neuter)",
     "ταξί|taxi",
     "για|for",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "αεροδρόμιο|airport"
    ],
    "usesGrammar": [
@@ -17079,12 +17079,12 @@
    "cefr": "A1",
    "unit": "u07",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "λιμάνι|port",
     "είμαι|to be",
     "μακριά|far",
     "από|from",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "πόλη|city"
    ],
    "usesGrammar": [
@@ -17115,7 +17115,7 @@
    "usesVocab": [
     "πηγαίνω|to go",
     "σε|to",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "λιμάνι|port"
    ],
    "usesGrammar": [
@@ -17146,7 +17146,7 @@
    "usesVocab": [
     "περιμένω|to wait",
     "σε|to",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "πλατεία|square"
    ],
    "usesGrammar": [
@@ -17176,7 +17176,7 @@
    "unit": "u07",
    "usesVocab": [
     "περιμένω|to wait",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "λεωφορείο|bus"
    ],
    "usesGrammar": [
@@ -17207,7 +17207,7 @@
    "cefr": "A1",
    "unit": "u07",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "λεωφορείο|bus",
     "πηγαίνω|to go",
     "σε|to",
@@ -17241,7 +17241,7 @@
    "cefr": "A1",
    "unit": "u07",
    "usesVocab": [
-    "ένας|a (masculine)",
+    "ένας|indefinite article (masculine)",
     "καφές|coffee",
     "χωρίς|without",
     "ζάχαρη|sugar",
@@ -17276,7 +17276,7 @@
    "unit": "u07",
    "usesVocab": [
     "θέλω|to want",
-    "μία|a (feminine)",
+    "μία|indefinite article (feminine)",
     "σαλάτα|salad",
     "χωρίς|without",
     "τυρί|cheese"
@@ -17309,7 +17309,7 @@
    "cefr": "A1",
    "unit": "u07",
    "usesVocab": [
-    "ένα|a (neuter)",
+    "ένα|indefinite article (neuter)",
     "τσάι|tea",
     "με|with",
     "γάλα|milk",
@@ -17344,7 +17344,7 @@
    "usesVocab": [
     "ευχαριστώ|thank you",
     "για|for",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "βιβλίο|book"
    ],
    "usesGrammar": [
@@ -17375,7 +17375,7 @@
    "cefr": "A1",
    "unit": "u07",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "βιβλίο|book",
     "είμαι|to be",
     "για|for",
@@ -17436,7 +17436,7 @@
    "cefr": "A1",
    "unit": "u07",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "παιδί|child",
     "είμαι|to be",
     "εκεί|there"
@@ -17498,7 +17498,7 @@
     "μένω|to live",
     "κοντά|near",
     "σε|to",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "πλατεία|square"
    ],
    "usesGrammar": [
@@ -17529,7 +17529,7 @@
    "usesVocab": [
     "πηγαίνω|to go",
     "σε|to",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "εστιατόριο|restaurant"
    ],
    "usesGrammar": [
@@ -17560,7 +17560,7 @@
    "usesVocab": [
     "τρώω|to eat",
     "σε|to",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "ταβέρνα|taverna"
    ],
    "usesGrammar": [
@@ -17593,7 +17593,7 @@
     "πίνω|to drink",
     "καφές|coffee",
     "σε|to",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "πλατεία|square"
    ],
    "usesGrammar": [
@@ -17625,7 +17625,7 @@
    "usesVocab": [
     "δουλεύω|to work",
     "σε|to",
-    "ένα|a (neuter)",
+    "ένα|indefinite article (neuter)",
     "εστιατόριο|restaurant"
    ],
    "usesGrammar": [
@@ -17659,7 +17659,7 @@
     "πόσο|how much",
     "μακριά|far",
     "είμαι|to be",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "παραλία|beach"
    ],
    "usesGrammar": [
@@ -17720,7 +17720,7 @@
    "cefr": "A1",
    "unit": "u07",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "νησί|island",
     "έχω|to have",
     "τρεις|three (with men or women)",
@@ -17754,7 +17754,7 @@
    "usesVocab": [
     "πηγαίνω|to go",
     "σε|to",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "νησί|island"
    ],
    "usesGrammar": [
@@ -17788,7 +17788,7 @@
    "cefr": "A1",
    "unit": "u07",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "εισιτήριο|ticket",
     "για|for",
     "πλοίο|ship",
@@ -17827,7 +17827,7 @@
     "δεν|not",
     "πηγαίνω|to go",
     "με|with",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "ταξί|taxi"
    ],
    "usesGrammar": [
@@ -17859,7 +17859,7 @@
    "unit": "u08",
    "usesVocab": [
     "αυτό|this (neuter)",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "σπίτι|house",
     "είμαι|to be",
     "μεγάλος|big"
@@ -17893,7 +17893,7 @@
    "unit": "u08",
    "usesVocab": [
     "αυτή|this (feminine)",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "πόλη|city",
     "είμαι|to be",
     "μεγάλος|big"
@@ -17928,11 +17928,11 @@
    "unit": "u08",
    "usesVocab": [
     "αυτός|this",
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "δρόμος|street",
     "πηγαίνω|to go",
     "σε|to",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "παραλία|beach"
    ],
    "usesGrammar": [
@@ -17964,7 +17964,7 @@
    "unit": "u08",
    "usesVocab": [
     "εκείνος|that",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "ξενοδοχείο|hotel",
     "είμαι|to be",
     "ακριβός|expensive"
@@ -17997,7 +17997,7 @@
    "cefr": "A1",
    "unit": "u08",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "ξενοδοχείο|hotel",
     "είμαι|to be",
     "πολύ|very",
@@ -18060,7 +18060,7 @@
    "cefr": "A1",
    "unit": "u08",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "φαγητό|food",
     "είμαι|to be",
     "νόστιμος|tasty"
@@ -18092,7 +18092,7 @@
    "cefr": "A1",
    "unit": "u08",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "ψάρι|fish",
     "είμαι|to be",
     "πολύ|very",
@@ -18124,7 +18124,7 @@
    "cefr": "A1",
    "unit": "u08",
    "usesVocab": [
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "σαλάτα|salad",
     "είμαι|to be",
     "νόστιμος|tasty"
@@ -18157,7 +18157,7 @@
    "unit": "u08",
    "usesVocab": [
     "αυτός|this",
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "καφές|coffee",
     "είμαι|to be",
     "κρύος|cold"
@@ -18189,7 +18189,7 @@
    "cefr": "A1",
    "unit": "u08",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "νερό|water",
     "είμαι|to be",
     "κρύος|cold"
@@ -18221,7 +18221,7 @@
    "unit": "u08",
    "usesVocab": [
     "θέλω|to want",
-    "ένα|a (neuter)",
+    "ένα|indefinite article (neuter)",
     "κρύος|cold",
     "νερό|water"
    ],
@@ -18253,7 +18253,7 @@
    "unit": "u08",
    "usesVocab": [
     "θέλω|to want",
-    "μία|a (feminine)",
+    "μία|indefinite article (feminine)",
     "κρύος|cold",
     "μπίρα|beer"
    ],
@@ -18284,7 +18284,7 @@
    "cefr": "A1",
    "unit": "u08",
    "usesVocab": [
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "καφές|coffee",
     "είμαι|to be",
     "ζεστός|hot"
@@ -18315,7 +18315,7 @@
    "cefr": "A1",
    "unit": "u08",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "ψωμί|bread",
     "είμαι|to be",
     "ζεστός|hot"
@@ -18430,7 +18430,7 @@
    "cefr": "A1",
    "unit": "u08",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "παιδί|child",
     "είμαι|to be",
     "κουρασμένος|tired"
@@ -18462,7 +18462,7 @@
    "cefr": "A1",
    "unit": "u08",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "ελληνικά|Greek (the language)",
     "είμαι|to be",
     "δύσκολος|difficult"
@@ -18494,7 +18494,7 @@
    "cefr": "A1",
    "unit": "u08",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "αγγλικά|English",
     "είμαι|to be",
     "εύκολος|easy"
@@ -18528,7 +18528,7 @@
    "unit": "u08",
    "usesVocab": [
     "αυτή|this (feminine)",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "λέξη|word",
     "είμαι|to be",
     "δύσκολος|difficult"
@@ -18593,7 +18593,7 @@
    "unit": "u08",
    "usesVocab": [
     "αυτό|this (neuter)",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "βιβλίο|book",
     "είμαι|to be",
     "πολύ|very",
@@ -18627,7 +18627,7 @@
    "unit": "u08",
    "usesVocab": [
     "είμαι|to be",
-    "ένα|a (neuter)",
+    "ένα|indefinite article (neuter)",
     "καλός|good",
     "εστιατόριο|restaurant"
    ],
@@ -18658,7 +18658,7 @@
    "cefr": "A1",
    "unit": "u08",
    "usesVocab": [
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "ταβέρνα|taverna",
     "είμαι|to be",
     "καλός|good"
@@ -18689,7 +18689,7 @@
    "cefr": "A1",
    "unit": "u08",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "κρασί|wine",
     "είμαι|to be",
     "κακός|bad"
@@ -18720,7 +18720,7 @@
    "cefr": "A1",
    "unit": "u08",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "τρένο|train",
     "είμαι|to be",
     "γρήγορος|fast"
@@ -18752,7 +18752,7 @@
    "cefr": "A1",
    "unit": "u08",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "λεωφορείο|bus",
     "δεν|not",
     "είμαι|to be",
@@ -18789,7 +18789,7 @@
     "τι|what",
     "χρώμα|colour",
     "είμαι|to be",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "σπίτι|house"
    ],
    "usesGrammar": [
@@ -18819,7 +18819,7 @@
    "cefr": "A1",
    "unit": "u08",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "σπίτι|house",
     "είμαι|to be",
     "άσπρος|white"
@@ -18850,7 +18850,7 @@
    "cefr": "A1",
    "unit": "u08",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "σπίτι|house",
     "είμαι|to be",
     "άσπρος|white"
@@ -18942,7 +18942,7 @@
    "cefr": "A1",
    "unit": "u08",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "βιβλίο|book",
     "είμαι|to be",
     "μπλε|blue"
@@ -18973,7 +18973,7 @@
    "cefr": "A1",
    "unit": "u08",
    "usesVocab": [
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "θάλασσα|sea",
     "είμαι|to be",
     "μπλε|blue"
@@ -19004,7 +19004,7 @@
    "cefr": "A1",
    "unit": "u08",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "τραπέζι|table",
     "είμαι|to be",
     "μαύρος|black"
@@ -19036,7 +19036,7 @@
    "unit": "u08",
    "usesVocab": [
     "έχω|to have",
-    "ένα|a (neuter)",
+    "ένα|indefinite article (neuter)",
     "μαύρος|black",
     "βιβλίο|book"
    ],
@@ -19067,7 +19067,7 @@
    "cefr": "A1",
    "unit": "u08",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "φαγητό|food",
     "είμαι|to be",
     "φτηνός|cheap"
@@ -19100,7 +19100,7 @@
    "unit": "u08",
    "usesVocab": [
     "αυτό|this (neuter)",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "μαγαζί|shop",
     "είμαι|to be",
     "φτηνός|cheap"
@@ -19134,7 +19134,7 @@
    "unit": "u08",
    "usesVocab": [
     "εκείνος|that",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "μαγαζί|shop",
     "είμαι|to be",
     "ακριβός|expensive"
@@ -19168,7 +19168,7 @@
    "unit": "u08",
    "usesVocab": [
     "αυτή|this (feminine)",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "ταβέρνα|taverna",
     "είμαι|to be",
     "φτηνός|cheap"
@@ -19200,7 +19200,7 @@
    "cefr": "A1",
    "unit": "u08",
    "usesVocab": [
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "τιμή|price",
     "είμαι|to be",
     "καλός|good"
@@ -19233,7 +19233,7 @@
    "unit": "u08",
    "usesVocab": [
     "αυτός|this",
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "άντρας|man",
     "είμαι|to be",
     "καλός|good"
@@ -19267,7 +19267,7 @@
    "unit": "u08",
    "usesVocab": [
     "αυτή|this (feminine)",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "γυναίκα|woman",
     "είμαι|to be",
     "ωραίος|nice"
@@ -19300,7 +19300,7 @@
    "cefr": "A1",
    "unit": "u08",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "νησί|island",
     "είμαι|to be",
     "πολύ|very",
@@ -19332,7 +19332,7 @@
    "cefr": "A1",
    "unit": "u08",
    "usesVocab": [
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "παραλία|beach",
     "είμαι|to be",
     "όμορφος|beautiful"
@@ -19365,7 +19365,7 @@
    "unit": "u08",
    "usesVocab": [
     "αυτή|this (feminine)",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "πλατεία|square",
     "είμαι|to be",
     "όμορφος|beautiful"
@@ -19398,7 +19398,7 @@
    "unit": "u08",
    "usesVocab": [
     "θέλω|to want",
-    "ένα|a (neuter)",
+    "ένα|indefinite article (neuter)",
     "μικρός|small",
     "δωμάτιο|room"
    ],
@@ -19430,7 +19430,7 @@
    "unit": "u08",
    "usesVocab": [
     "έχω|to have",
-    "ένα|a (neuter)",
+    "ένα|indefinite article (neuter)",
     "μεγάλος|big",
     "σπίτι|house"
    ],
@@ -19463,7 +19463,7 @@
    "unit": "u08",
    "usesVocab": [
     "αυτό|this (neuter)",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "δωμάτιο|room",
     "είμαι|to be",
     "μικρός|small"
@@ -19495,7 +19495,7 @@
    "cefr": "A1",
    "unit": "u08",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "ξενοδοχείο|hotel",
     "είμαι|to be",
     "νέος|new"
@@ -19528,7 +19528,7 @@
    "unit": "u08",
    "usesVocab": [
     "αυτό|this (neuter)",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "βιβλίο|book",
     "είμαι|to be",
     "παλιός|old"
@@ -19589,7 +19589,7 @@
    "unit": "u08",
    "usesVocab": [
     "θέλω|to want",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "πράσινος|green"
    ],
    "usesGrammar": [
@@ -19620,7 +19620,7 @@
    "cefr": "A1",
    "unit": "u08",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "πράσινος|green",
     "ή|or",
     "κίτρινος|yellow"
@@ -19740,7 +19740,7 @@
    "cefr": "A1",
    "unit": "u08",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "μικρός|small",
     "νησί|island",
     "είμαι|to be",
@@ -19803,7 +19803,7 @@
    "unit": "u09",
    "usesVocab": [
     "έχω|to have",
-    "ένας|a (masculine)",
+    "ένας|indefinite article (masculine)",
     "αδελφός|brother"
    ],
    "usesGrammar": [
@@ -19862,7 +19862,7 @@
    "cefr": "A1",
    "unit": "u09",
    "usesVocab": [
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "μητέρα|mother",
     "δουλεύω|to work"
    ],
@@ -19892,7 +19892,7 @@
    "cefr": "A1",
    "unit": "u09",
    "usesVocab": [
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "πατέρας|father",
     "είμαι|to be",
     "γιατρός|doctor"
@@ -19923,7 +19923,7 @@
    "cefr": "A1",
    "unit": "u09",
    "usesVocab": [
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "αδελφός|brother",
     "είμαι|to be",
     "δάσκαλος|teacher"
@@ -19954,7 +19954,7 @@
    "cefr": "A1",
    "unit": "u09",
    "usesVocab": [
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "αδελφή|sister",
     "είμαι|to be",
     "γιατρός|doctor"
@@ -19985,7 +19985,7 @@
    "cefr": "A1",
    "unit": "u09",
    "usesVocab": [
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "οικογένεια|family",
     "είμαι|to be",
     "μεγάλος|big"
@@ -20021,7 +20021,7 @@
     "πόσα|how many",
     "παιδί|child",
     "έχω|to have",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "οικογένεια|family"
    ],
    "usesGrammar": [
@@ -20054,10 +20054,10 @@
    "cefr": "A1",
    "unit": "u09",
    "usesVocab": [
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "παππούς|grandfather",
     "και|and",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "γιαγιά|grandmother",
     "μένω|to live",
     "εδώ|here"
@@ -20089,11 +20089,11 @@
    "cefr": "A1",
    "unit": "u09",
    "usesVocab": [
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "γιος|son",
     "δουλεύω|to work",
     "σε|to",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "γραφείο|office"
    ],
    "usesGrammar": [
@@ -20124,11 +20124,11 @@
    "cefr": "A1",
    "unit": "u09",
    "usesVocab": [
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "κόρη|daughter",
     "πηγαίνω|to go",
     "σε|to",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "σχολείο|school"
    ],
    "usesGrammar": [
@@ -20159,7 +20159,7 @@
    "cefr": "A1",
    "unit": "u09",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "παιδί|child",
     "πηγαίνω|to go",
     "σε|to",
@@ -20193,11 +20193,11 @@
    "cefr": "A1",
    "unit": "u09",
    "usesVocab": [
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "σκύλος|dog",
     "είμαι|to be",
     "σε|to",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "κουζίνα|kitchen"
    ],
    "usesGrammar": [
@@ -20228,11 +20228,11 @@
    "cefr": "A1",
    "unit": "u09",
    "usesVocab": [
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "γάτα|cat",
     "είμαι|to be",
     "σε|to",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "κρεβάτι|bed"
    ],
    "usesGrammar": [
@@ -20265,10 +20265,10 @@
    "unit": "u09",
    "usesVocab": [
     "έχω|to have",
-    "ένας|a (masculine)",
+    "ένας|indefinite article (masculine)",
     "σκύλος|dog",
     "και|and",
-    "μία|a (feminine)",
+    "μία|indefinite article (feminine)",
     "γάτα|cat"
    ],
    "usesGrammar": [
@@ -20328,7 +20328,7 @@
    "unit": "u09",
    "usesVocab": [
     "ανοίγω|to open",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "πόρτα|door"
    ],
    "usesGrammar": [
@@ -20358,7 +20358,7 @@
    "unit": "u09",
    "usesVocab": [
     "κλείνω|to close",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "παράθυρο|window"
    ],
    "usesGrammar": [
@@ -20388,7 +20388,7 @@
    "cefr": "A1",
    "unit": "u09",
    "usesVocab": [
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "πόρτα|door",
     "είμαι|to be",
     "κόκκινος|red"
@@ -20419,7 +20419,7 @@
    "cefr": "A1",
    "unit": "u09",
    "usesVocab": [
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "κουζίνα|kitchen",
     "είμαι|to be",
     "μικρός|small"
@@ -20450,7 +20450,7 @@
    "cefr": "A1",
    "unit": "u09",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "κρεβάτι|bed",
     "είμαι|to be",
     "μεγάλος|big"
@@ -20483,7 +20483,7 @@
    "cefr": "A1",
    "unit": "u09",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "γραφείο|office",
     "είμαι|to be",
     "κοντά|near",
@@ -20519,7 +20519,7 @@
    "usesVocab": [
     "δουλεύω|to work",
     "σε|to",
-    "ένα|a (neuter)",
+    "ένα|indefinite article (neuter)",
     "γραφείο|office"
    ],
    "usesGrammar": [
@@ -20549,7 +20549,7 @@
    "cefr": "A1",
    "unit": "u09",
    "usesVocab": [
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "δουλειά|job",
     "είμαι|to be",
     "δύσκολος|difficult"
@@ -21085,7 +21085,7 @@
    "cefr": "A1",
    "unit": "u09",
    "usesVocab": [
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "γιατρός|doctor",
     "δεν|not",
     "μπορώ|to be able"
@@ -21223,7 +21223,7 @@
    "cefr": "A1",
    "unit": "u09",
    "usesVocab": [
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "πατέρας|father",
     "διαβάζω|to read"
    ],
@@ -21255,10 +21255,10 @@
    "cefr": "A1",
    "unit": "u09",
    "usesVocab": [
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "μητέρα|mother",
     "και|and",
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "πατέρας|father",
     "δουλεύω|to work"
    ],
@@ -21319,10 +21319,10 @@
    "unit": "u09",
    "usesVocab": [
     "έχω|to have",
-    "μία|a (feminine)",
+    "μία|indefinite article (feminine)",
     "κόρη|daughter",
     "και|and",
-    "ένας|a (masculine)",
+    "ένας|indefinite article (masculine)",
     "γιος|son"
    ],
    "usesGrammar": [
@@ -21354,7 +21354,7 @@
    "usesVocab": [
     "πού|where",
     "είμαι|to be",
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "σκύλος|dog"
    ],
    "usesGrammar": [
@@ -21385,11 +21385,11 @@
    "cefr": "A1",
    "unit": "u09",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "παιδί|child",
     "τρώω|to eat",
     "σε|to",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "κουζίνα|kitchen"
    ],
    "usesGrammar": [
@@ -21419,7 +21419,7 @@
    "cefr": "A1",
    "unit": "u09",
    "usesVocab": [
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "οικογένεια|family",
     "τρώω|to eat",
     "μαζί|together"
@@ -21454,7 +21454,7 @@
     "δουλεύω|to work",
     "μαζί|together",
     "με|with",
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "αδελφός|brother"
    ],
    "usesGrammar": [
@@ -21546,11 +21546,11 @@
    "cefr": "A1",
    "unit": "u09",
    "usesVocab": [
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "παππούς|grandfather",
     "είμαι|to be",
     "σε|to",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "κρεβάτι|bed"
    ],
    "usesGrammar": [
@@ -21581,10 +21581,10 @@
    "cefr": "A1",
    "unit": "u09",
    "usesVocab": [
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "γιαγιά|grandmother",
     "διαβάζω|to read",
-    "ένα|a (neuter)",
+    "ένα|indefinite article (neuter)",
     "βιβλίο|book"
    ],
    "usesGrammar": [
@@ -21646,7 +21646,7 @@
    "usesVocab": [
     "είμαι|to be",
     "δέκα|ten",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "ώρα|hour"
    ],
    "usesGrammar": [
@@ -21704,11 +21704,11 @@
    "cefr": "A1",
    "unit": "u10",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "τρένο|train",
     "φεύγω|to leave",
     "σε|to",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "εφτά|seven"
    ],
    "usesGrammar": [
@@ -21739,11 +21739,11 @@
    "cefr": "A1",
    "unit": "u10",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "λεωφορείο|bus",
     "φεύγω|to leave",
     "σε|to",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "οχτώ|eight"
    ],
    "usesGrammar": [
@@ -21775,7 +21775,7 @@
    "usesVocab": [
     "πότε|when",
     "φεύγω|to leave",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "τρένο|train"
    ],
    "usesGrammar": [
@@ -21926,7 +21926,7 @@
    "usesVocab": [
     "δεν|not",
     "δουλεύω|to work",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "Κυριακή|Sunday"
    ],
    "usesGrammar": [
@@ -21957,11 +21957,11 @@
    "cefr": "A1",
    "unit": "u10",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "Σάββατο|Saturday",
     "πηγαίνω|to go",
     "σε|to",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "παραλία|beach"
    ],
    "usesGrammar": [
@@ -21991,7 +21991,7 @@
    "cefr": "A1",
    "unit": "u10",
    "usesVocab": [
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "Τρίτη|Tuesday",
     "έχω|to have",
     "δουλειά|job"
@@ -22021,7 +22021,7 @@
    "cefr": "A1",
    "unit": "u10",
    "usesVocab": [
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "Παρασκευή|Friday",
     "φεύγω|to leave"
    ],
@@ -22052,11 +22052,11 @@
    "cefr": "A1",
    "unit": "u10",
    "usesVocab": [
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "Τετάρτη|Wednesday",
     "είμαι|to be",
     "σε|to",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "γραφείο|office"
    ],
    "usesGrammar": [
@@ -22087,11 +22087,11 @@
    "cefr": "A1",
    "unit": "u10",
    "usesVocab": [
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "Πέμπτη|Thursday",
     "πηγαίνω|to go",
     "σε|to",
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "γιατρός|doctor"
    ],
    "usesGrammar": [
@@ -22319,7 +22319,7 @@
    "cefr": "A1",
    "unit": "u10",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "πρωί|morning",
     "πίνω|to drink",
     "καφές|coffee"
@@ -22351,7 +22351,7 @@
    "unit": "u10",
    "usesVocab": [
     "δουλεύω|to work",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "πρωί|morning"
    ],
    "usesGrammar": [
@@ -22382,11 +22382,11 @@
    "cefr": "A1",
    "unit": "u10",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "βράδυ|evening",
     "τρώω|to eat",
     "σε|to",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "ταβέρνα|taverna"
    ],
    "usesGrammar": [
@@ -22473,7 +22473,7 @@
    "unit": "u10",
    "usesVocab": [
     "μένω|to live",
-    "μία|a (feminine)",
+    "μία|indefinite article (feminine)",
     "εβδομάδα|week"
    ],
    "usesGrammar": [
@@ -22505,7 +22505,7 @@
    "usesVocab": [
     "μένω|to live",
     "εδώ|here",
-    "ένας|a (masculine)",
+    "ένας|indefinite article (masculine)",
     "μήνας|month"
    ],
    "usesGrammar": [
@@ -22537,7 +22537,7 @@
    "usesVocab": [
     "δουλεύω|to work",
     "εδώ|here",
-    "ένας|a (masculine)",
+    "ένας|indefinite article (masculine)",
     "χρόνος|year"
    ],
    "usesGrammar": [
@@ -22601,7 +22601,7 @@
     "μετά|after",
     "πηγαίνω|to go",
     "σε|to",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "ξενοδοχείο|hotel"
    ],
    "usesGrammar": [
@@ -22633,7 +22633,7 @@
    "unit": "u10",
    "usesVocab": [
     "πριν|before",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "πρωινό|breakfast",
     "πίνω|to drink",
     "καφές|coffee"
@@ -23039,7 +23039,7 @@
     "μπορώ|to be able",
     "να|to (before another verb)",
     "έχω|to have",
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "λογαριασμός|bill",
     "παρακαλώ|please"
    ],
@@ -23075,7 +23075,7 @@
     "μπορώ|to be able",
     "να|to (before another verb)",
     "έχω|to have",
-    "ένα|a (neuter)",
+    "ένα|indefinite article (neuter)",
     "ποτήρι|glass",
     "νερό|water"
    ],
@@ -23110,7 +23110,7 @@
     "μπορώ|to be able",
     "να|to (before another verb)",
     "έχω|to have",
-    "ο|the (masculine)",
+    "ο|definite article (masculine)",
     "κατάλογος|menu"
    ],
    "usesGrammar": [
@@ -23237,7 +23237,7 @@
     "θα|will",
     "είμαι|to be",
     "σε|to",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "ξενοδοχείο|hotel"
    ],
    "usesGrammar": [
@@ -23273,7 +23273,7 @@
     "θα|will",
     "είμαι|to be",
     "εδώ|here",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "Τρίτη|Tuesday"
    ],
    "usesGrammar": [
@@ -23334,7 +23334,7 @@
    "usesVocab": [
     "θα|will",
     "έχω|to have",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "εισιτήριο|ticket"
    ],
    "usesGrammar": [
@@ -23368,7 +23368,7 @@
     "θα|will",
     "είμαι|to be",
     "εδώ|here",
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "βράδυ|evening"
    ],
    "usesGrammar": [
@@ -23492,7 +23492,7 @@
    "usesVocab": [
     "θα|will",
     "έχω|to have",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "απόδειξη|receipt"
    ],
    "usesGrammar": [
@@ -23599,7 +23599,7 @@
     "είμαι|to be",
     "κοντά|near",
     "σε|to",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "παραλία|beach"
    ],
    "usesGrammar": [
@@ -23690,11 +23690,11 @@
    "cefr": "A1",
    "unit": "u10",
    "usesVocab": [
-    "το|the (neuter)",
+    "το|definite article (neuter)",
     "απόγευμα|afternoon",
     "πηγαίνω|to go",
     "σε|to",
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "αγορά|market"
    ],
    "usesGrammar": [
@@ -23724,7 +23724,7 @@
    "cefr": "A1",
    "unit": "u10",
    "usesVocab": [
-    "η|the (feminine)",
+    "η|definite article (feminine)",
     "νύχτα|night",
     "είμαι|to be",
     "ζεστός|hot"
@@ -23839,12 +23839,12 @@
     "αυτές|they (all women)",
     "αυτά|they (things)",
     "είμαι|to be",
-    "ο|the (masculine)",
-    "η|the (feminine)",
-    "το|the (neuter)",
-    "ένας|a (masculine)",
-    "μία|a (feminine)",
-    "ένα|a (neuter)",
+    "ο|definite article (masculine)",
+    "η|definite article (feminine)",
+    "το|definite article (neuter)",
+    "ένας|indefinite article (masculine)",
+    "μία|indefinite article (feminine)",
+    "ένα|indefinite article (neuter)",
     "άντρας|man",
     "γυναίκα|woman",
     "παιδί|child",

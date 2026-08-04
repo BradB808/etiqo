@@ -12,7 +12,30 @@ struct ScriptRow: Codable, Hashable, Identifiable {
     let label: String
     let note: String
     let chars: [ScriptChar]
+    /// The stable id `scripts.json` now carries, "hiragana.dakuten", which a course file names in
+    /// `prologueScriptRows` and `teachesScriptRows` to say when this row is taught.
+    ///
+    /// Separate from `id`, which is the label and is what the UI has always keyed on. Falls back
+    /// to the label so a row without one still decodes, though every row in the shipped file has
+    /// had one since the scripts were extended.
+    let rowId: String
+
     var id: String { label }
+
+    enum CodingKeys: String, CodingKey {
+        case label, note, chars
+        case rowId = "id"
+    }
+
+    // Hand written because a synthesized decoder throws on a missing key rather than applying the
+    // property default, which is the trap this project has fallen into five times.
+    init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        label = try c.decodeIfPresent(String.self, forKey: .label) ?? ""
+        note = try c.decodeIfPresent(String.self, forKey: .note) ?? ""
+        chars = try c.decodeIfPresent([ScriptChar].self, forKey: .chars) ?? []
+        rowId = try c.decodeIfPresent(String.self, forKey: .rowId)?.nonEmpty ?? label
+    }
 }
 
 struct WritingScript: Codable, Hashable, Identifiable {

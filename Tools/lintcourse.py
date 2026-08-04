@@ -101,6 +101,7 @@ CHECKS = {
     "E-VOCAB-FORMS-TYPE": "forms is neither a string to string object nor null",
     "E-VOCAB-DUPLICATE": "two entries derive the same id, native|english",
     "E-VOCAB-NATIVE-DUPLICATE": "two entries in one unit share a written form, so a tile is ambiguous",
+    "E-VOCAB-GLOSS-COLLIDE": "two entries in one unit share an english gloss once normalised",
     "W-VOCAB-NATIVE-DUPLICATE": "two entries share a written form in different units",
     "E-VOCAB-CIRCULAR": "english equals native after normalisation, COURSES.md 5.5",
     "E-VOCAB-UNCLAIMED": "no unit lists this word in teachesVocab",
@@ -775,7 +776,52 @@ def read_vocab(rep, data, unit_index, ceiling):
                                   "index": i, "raw": entry}
 
     check_native_collisions(rep, vocab)
+    check_gloss_collisions(rep, vocab)
     return vocab
+
+
+def check_gloss_collisions(rep, vocab):
+    """Two entries in one unit whose glosses are the same answer to the grader.
+
+    Third appearance of this bug class, so it gets a check. Spanish shipped it, Thai shipped it,
+    and the harness caught both only after a build: `matchPairs two pairs share a gloss` means an
+    exercise put two rows on screen that are both right, which a learner cannot win.
+
+    The comparison has to be the engine's, not a human's, and that is the part worth writing down.
+    `AnswerChecker.normalise` folds case and accents, strips punctuation and whitespace, and drops
+    a LEADING "the ", "a ", "an " or "to ". So "the (masculine)" and "a (masculine)" both come out
+    as "(masculine)": genuinely distinct to a reader, identical to the grader. Every collision
+    found on the first run was that exact shape, in five languages, and no author would have
+    spotted it by eye.
+    """
+    LEADING = ("the ", "a ", "an ", "to ")
+    DROPPED = set("-'\u2019\u2018`.,!?/")
+
+    def engine_normalise(raw):
+        s = unicodedata.normalize("NFD", raw)
+        s = "".join(c for c in s if unicodedata.category(c) != "Mn").lower().strip()
+        for article in LEADING:
+            if s.startswith(article):
+                s = s[len(article):]
+                break
+        return "".join(c for c in s if not c.isspace() and c not in DROPPED)
+
+    by_unit = {}
+    for derived, info in vocab.items():
+        english = info["raw"].get("english")
+        if not isinstance(english, str) or not english.strip():
+            continue
+        key = engine_normalise(english)
+        if key:
+            by_unit.setdefault((info["unit"], key), []).append(info)
+
+    for (unit, key), group in sorted(by_unit.items(), key=lambda kv: (str(kv[0][0]), kv[0][1])):
+        if len(group) < 2:
+            continue
+        rep.error("E-VOCAB-GLOSS-COLLIDE", group[0]["where"],
+                  "in unit %s, %s all normalise to %r, so a match up can offer two correct rows. "
+                  "Note that a leading the, a, an or to is stripped before comparing"
+                  % (unit, ", ".join(repr(g["label"]) for g in group), key))
 
 
 def check_native_collisions(rep, vocab):

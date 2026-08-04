@@ -483,16 +483,48 @@ enum CourseBuilder {
         let wordById = Dictionary(lexicon.words.map { ($0.id, $0) }, uniquingKeysWith: { a, _ in a })
         let stringById = Dictionary(strings.map { ($0.id, $0) }, uniquingKeysWith: { a, _ in a })
 
-        // Alphabet first, unchanged, and still driven by `scripts.json` rather than by the course
-        // file. The whole of the primary script leads; a second or third script is dealt into the
-        // units after the first, which is the same balance `build` draws and for the same reason.
+        // Alphabet first, still driven by `scripts.json` rather than by the course file, but WHEN
+        // each row arrives is the course's decision now.
+        //
+        // The old rule was "the whole primary script leads". That was right when a script taught
+        // its 46 base kana and wrong the moment the scripts were completed: hiragana is 15 rows
+        // and 103 characters once the voiced series, the small ya yu yo and the small tsu are in
+        // it, so the rule put all of that in front of the learner's first word. Ten stops was
+        // already the number the owner noticed.
+        //
+        // `Tools/stagescript.py` works out the first unit whose words actually need each row, and
+        // writes it into `prologueScriptRows` and each unit's `teachesScriptRows`. A run can be cut
+        // from several rows, because short rows fold together, so it lands at the EARLIEST position
+        // any of its rows is due. Early is safe and late is a gate violation.
         let runs = scriptRuns(scripts)
-        let primaryScriptId = scripts.first?.id
-        let prologueRuns = runs.filter { $0.script.id == primaryScriptId }
-        let trailingRuns = Array(runs.dropFirst(prologueRuns.count))
-        let scriptBlocks: [Int] = file.units.count > 1
-            ? [0] + blockSizes(total: trailingRuns.count, parts: file.units.count - 1)
-            : [trailingRuns.count]
+        let staged = !file.prologueScriptRows.isEmpty
+            || file.units.contains { !$0.teachesScriptRows.isEmpty }
+
+        var runDue: [Int: [ScriptRun]] = [:]        // -1 is the prologue, 0 upward is a unit index
+        if staged {
+            var rowDue: [String: Int] = [:]
+            for row in file.prologueScriptRows { rowDue[row] = -1 }
+            for (i, unit) in file.units.enumerated() {
+                for row in unit.teachesScriptRows where rowDue[row] == nil { rowDue[row] = i }
+            }
+            for run in runs {
+                // A row the file never places is one no word in this course needs, so it is not
+                // taught at all rather than being swept into the prologue.
+                let due = run.rowIds.compactMap { rowDue[$0] }.min()
+                guard let due else { continue }
+                runDue[due, default: []].append(run)
+            }
+        }
+
+        let prologueRuns = staged
+            ? (runDue[-1] ?? [])
+            : runs.filter { $0.script.id == scripts.first?.id }
+        let trailingRuns = staged ? [] : Array(runs.dropFirst(prologueRuns.count))
+        let scriptBlocks: [Int] = staged
+            ? []
+            : (file.units.count > 1
+               ? [0] + blockSizes(total: trailingRuns.count, parts: file.units.count - 1)
+               : [trailingRuns.count])
         var runCursor = 0
 
         var index = 0
@@ -523,9 +555,14 @@ enum CourseBuilder {
 
             // Any script this unit still owes, at its head, for the same reason `build` puts it
             // there: a leg that opens on the alphabet reads as a change of gear.
-            let block = scriptBlocks.indices.contains(unitIndex) ? scriptBlocks[unitIndex] : 0
-            let mine = Array(trailingRuns[runCursor..<min(runCursor + block, trailingRuns.count)])
-            runCursor += mine.count
+            let mine: [ScriptRun]
+            if staged {
+                mine = runDue[unitIndex] ?? []
+            } else {
+                let block = scriptBlocks.indices.contains(unitIndex) ? scriptBlocks[unitIndex] : 0
+                mine = Array(trailingRuns[runCursor..<min(runCursor + block, trailingRuns.count)])
+                runCursor += mine.count
+            }
             for (i, run) in mine.enumerated() {
                 stops.append(scriptStop(id: authoredStopId(leg: legId, .script, i + 1),
                                         legId: legId,
@@ -1150,6 +1187,10 @@ enum CourseBuilder {
         /// "Consonants 3" on the path three times over. A split row shows its own characters
         /// instead, which is both distinct and the more useful of the two labels.
         var partCount = 1
+        /// The `scripts.json` row ids this run was cut from, usually one, more when short rows
+        /// were folded together. Staging needs them: `Tools/stagescript.py` decides per row, and a
+        /// run has to land wherever its earliest row is due.
+        var rowIds: [String] = []
         /// True on the first run of each script rather than only on the first of the course.
         /// Katakana opens leg one for a Japanese learner and its own line, "worth learning second,
         /// most of what a visitor needs to read is a borrowed English word", is the whole reason
@@ -1186,6 +1227,7 @@ enum CourseBuilder {
             var labels: [String]
             var note: String
             var chars: [ScriptChar]
+            var rowIds: [String]
         }
 
         var out: [ScriptRun] = []
@@ -1194,21 +1236,25 @@ enum CourseBuilder {
             var heldChars: [ScriptChar] = []
             var heldLabels: [String] = []
             var heldNote = ""
+            var heldRowIds: [String] = []
             for (i, row) in script.rows.enumerated() {
                 let chars = heldChars + row.chars
                 let labels = heldLabels + [row.label]
+                let rowIds = heldRowIds + [row.rowId]
                 let note = heldNote.isEmpty ? row.note : heldNote
                 let isLast = i == script.rows.count - 1
                 if chars.count < minCharsPerRun, !isLast {
                     heldChars = chars
                     heldLabels = labels
+                    heldRowIds = rowIds
                     heldNote = note
                     continue
                 }
                 heldChars = []
                 heldLabels = []
+                heldRowIds = []
                 heldNote = ""
-                groups.append(Group(labels: labels, note: note, chars: chars))
+                groups.append(Group(labels: labels, note: note, chars: chars, rowIds: rowIds))
             }
             // The backward fold. Its label joins the one it lands on, which is what the forward
             // fold does too, so "Blended voiced sounds and The small tsu" reads the same way
@@ -1217,6 +1263,7 @@ enum CourseBuilder {
                 groups.removeLast()
                 groups[groups.count - 1].labels += tail.labels
                 groups[groups.count - 1].chars += tail.chars
+                groups[groups.count - 1].rowIds += tail.rowIds
             }
 
             for group in groups {
@@ -1231,7 +1278,8 @@ enum CourseBuilder {
                                          rowLabel: label,
                                          rowNote: group.note,
                                          chars: chunk,
-                                         partCount: sizes.count))
+                                         partCount: sizes.count,
+                                         rowIds: group.rowIds))
                 }
             }
         }
@@ -1779,16 +1827,34 @@ enum CourseBuilder {
             let primary = min(runs.filter { $0.script.id == scripts.first?.id }.count, runs.count)
             for i in 0..<primary { new[i] = stopId(leg: prologueId, .script, i + 1) }
         } else {
-            // Both builders emit their script stops in run order, prologue first and then leg by
-            // leg, so walking the route is the same identity the array index already carries.
-            for (i, id) in route.flatMap(\.stops).filter({ $0.kind == .script }).map(\.id).enumerated()
-            where i < new.count {
-                new[i] = id
+            // Matched on what a stop actually teaches, not on its position.
+            //
+            // This used to pair run i with the route's i-th script stop, which held only while
+            // every run became a stop in run order. Staging broke both halves: a row no word needs
+            // is not taught at all, so the lists are different lengths, and the rest arrive in the
+            // order the units need them rather than in script order. The result was a map pointing
+            // at stops that do not exist, which is the one outcome worse than not migrating, since
+            // a learner's completed alphabet ticks would resolve to nothing.
+            //
+            // A run and its stop share their characters, and a chunk of a script row is unique
+            // within that script, so the first character is identity enough.
+            var byFirstChar: [String: String] = [:]
+            for stop in route.flatMap(\.stops) where stop.kind == .script {
+                guard let scriptId = stop.scriptId, let first = stop.characters.first?.c else { continue }
+                byFirstChar["\(scriptId)|\(first)"] = stop.id
+            }
+            for (i, run) in runs.enumerated() {
+                guard let first = run.chars.first?.c else { continue }
+                new[i] = byFirstChar["\(run.script.id)|\(first)"] ?? ""
             }
         }
 
+        // A target that is not in the route is dropped rather than written. A missing entry leaves
+        // one alphabet tick unmigrated; a dangling one sends it somewhere that does not exist.
+        let real = Set(route.flatMap(\.stops).map(\.id))
         var map: [String: String] = [:]
         for i in runs.indices where !old[i].isEmpty && !new[i].isEmpty && old[i] != new[i] {
+            guard route.isEmpty || real.contains(new[i]) else { continue }
             map[old[i]] = new[i]
         }
         return map

@@ -17,12 +17,12 @@
       "code": "japanese",
       "file": "course-japanese",
       "language": "Japanese",
-      "depth": "core",
+      "depth": "standard",
       "cefrCeiling": "A1",
-      "unitCount": 3,
-      "vocabCount": 73,
-      "grammarCount": 9,
-      "sentenceCount": 121,
+      "unitCount": 12,
+      "vocabCount": 314,
+      "grammarCount": 29,
+      "sentenceCount": 788,
       "verification": "single-pass"
     },
     {
@@ -167,6 +167,90 @@
       "vocabCount": 264,
       "grammarCount": 23,
       "sentenceCount": 587,
+      "verification": "single-pass"
+    },
+    {
+      "code": "chinese",
+      "file": "course-chinese",
+      "language": "Chinese",
+      "depth": "core",
+      "cefrCeiling": "A1",
+      "unitCount": 10,
+      "vocabCount": 234,
+      "grammarCount": 23,
+      "sentenceCount": 458,
+      "verification": "single-pass"
+    },
+    {
+      "code": "indonesian",
+      "file": "course-indonesian",
+      "language": "Indonesian",
+      "depth": "standard",
+      "cefrCeiling": "A1",
+      "unitCount": 12,
+      "vocabCount": 307,
+      "grammarCount": 28,
+      "sentenceCount": 646,
+      "verification": "single-pass"
+    },
+    {
+      "code": "korean",
+      "file": "course-korean",
+      "language": "Korean",
+      "depth": "core",
+      "cefrCeiling": "A1",
+      "unitCount": 10,
+      "vocabCount": 264,
+      "grammarCount": 23,
+      "sentenceCount": 544,
+      "verification": "single-pass"
+    },
+    {
+      "code": "swahili",
+      "file": "course-swahili",
+      "language": "Swahili",
+      "depth": "core",
+      "cefrCeiling": "A1",
+      "unitCount": 10,
+      "vocabCount": 263,
+      "grammarCount": 25,
+      "sentenceCount": 558,
+      "verification": "single-pass"
+    },
+    {
+      "code": "thai",
+      "file": "course-thai",
+      "language": "Thai",
+      "depth": "core",
+      "cefrCeiling": "A1",
+      "unitCount": 10,
+      "vocabCount": 218,
+      "grammarCount": 22,
+      "sentenceCount": 469,
+      "verification": "single-pass"
+    },
+    {
+      "code": "ukrainian",
+      "file": "course-ukrainian",
+      "language": "Ukrainian",
+      "depth": "core",
+      "cefrCeiling": "A1",
+      "unitCount": 10,
+      "vocabCount": 264,
+      "grammarCount": 24,
+      "sentenceCount": 541,
+      "verification": "single-pass"
+    },
+    {
+      "code": "vietnamese",
+      "file": "course-vietnamese",
+      "language": "Vietnamese",
+      "depth": "core",
+      "cefrCeiling": "A1",
+      "unitCount": 10,
+      "vocabCount": 271,
+      "grammarCount": 23,
+      "sentenceCount": 539,
       "verification": "single-pass"
     }
   ]

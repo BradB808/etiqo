@@ -199,7 +199,9 @@ enum GameSelfTest {
         // and no two old stops may land on the same one, or a learner carried across it loses a
         // tick to an overwrite rather than to a move.
         let live = Set(ids)
-        let remap = CourseBuilder.legacyScriptStopIds(code: course.code, scripts: course.scripts)
+        let remap = CourseBuilder.legacyScriptStopIds(code: course.code,
+                                                      scripts: course.scripts,
+                                                      route: course.legs)
         for (old, new) in remap.sorted(by: { $0.key < $1.key }) where !live.contains(new) {
             fail(.structure, course.code, "route migration sends \(old) to \(new), which is not a stop")
         }

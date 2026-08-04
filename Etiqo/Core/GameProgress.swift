@@ -235,7 +235,9 @@ extension ProgressStore {
         updateLanguage { lang in
             for course in courses {
                 guard var c = lang.courses[course.code] else { continue }
-                let map = CourseBuilder.legacyScriptStopIds(code: course.code, scripts: course.scripts)
+                let map = CourseBuilder.legacyScriptStopIds(code: course.code,
+                                                            scripts: course.scripts,
+                                                            route: course.legs)
                 guard !map.isEmpty else { continue }
                 // Rebuilt rather than edited in place: two ids swap addresses whenever a run moves
                 // into a slot another run has just left, and moving them one at a time deletes the

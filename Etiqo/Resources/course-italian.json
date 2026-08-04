@@ -625,7 +625,7 @@
   {
    "native": "il",
    "roman": "eel",
-   "english": "the (masculine)",
+   "english": "definite article (masculine)",
    "topic": "smalltalk",
    "pos": "det",
    "gender": "m",
@@ -649,7 +649,7 @@
   {
    "native": "la",
    "roman": "lah",
-   "english": "the (feminine)",
+   "english": "definite article (feminine)",
    "topic": "smalltalk",
    "pos": "det",
    "gender": "f",
@@ -661,7 +661,7 @@
   {
    "native": "un",
    "roman": "oon",
-   "english": "a (masculine)",
+   "english": "indefinite article (masculine)",
    "topic": "smalltalk",
    "pos": "det",
    "gender": "m",
@@ -673,7 +673,7 @@
   {
    "native": "una",
    "roman": "OO-na",
-   "english": "a (feminine)",
+   "english": "indefinite article (feminine)",
    "topic": "smalltalk",
    "pos": "det",
    "gender": "f",
@@ -4262,9 +4262,9 @@
     }
    ],
    "requiresVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "lo|the (masculine, before s plus a consonant)",
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "libro|book",
     "zaino|backpack",
     "specchio|mirror",
@@ -4341,8 +4341,8 @@
     }
    ],
    "requiresVocab": [
-    "un|a (masculine)",
-    "una|a (feminine)",
+    "un|indefinite article (masculine)",
+    "una|indefinite article (feminine)",
     "libro|book",
     "casa|house",
     "zaino|backpack",
@@ -4491,7 +4491,7 @@
    "requiresVocab": [
     "c'è|there is",
     "ci sono|there are",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "due|two",
     "libro|book",
     "acqua|water",
@@ -4665,7 +4665,7 @@
     "caffè|coffee",
     "libro|book",
     "conto|bill",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "non|not"
    ],
    "requiresGrammar": [
@@ -4782,8 +4782,8 @@
     "gelato|ice cream",
     "per favore|please",
     "prendere|to take",
-    "un|a (masculine)",
-    "il|the (masculine)"
+    "un|indefinite article (masculine)",
+    "il|definite article (masculine)"
    ],
    "requiresGrammar": [
     "it.g.a1.present-ere"
@@ -4835,8 +4835,8 @@
     "famiglia|family",
     "figlio|son",
     "due|two",
-    "una|a (feminine)",
-    "un|a (masculine)"
+    "una|indefinite article (feminine)",
+    "un|indefinite article (masculine)"
    ],
    "requiresGrammar": [
     "it.g.a1.essere"
@@ -4963,8 +4963,8 @@
     "sorella|sister",
     "libro|book",
     "casa|house",
-    "il|the (masculine)",
-    "la|the (feminine)",
+    "il|definite article (masculine)",
+    "la|definite article (feminine)",
     "i|the (masculine plural)"
    ],
    "requiresGrammar": [
@@ -5039,8 +5039,8 @@
     "bello|beautiful",
     "casa|house",
     "libro|book",
-    "una|a (feminine)",
-    "un|a (masculine)",
+    "una|indefinite article (feminine)",
+    "un|indefinite article (masculine)",
     "le|the (feminine plural)",
     "i|the (masculine plural)"
    ],
@@ -5156,8 +5156,8 @@
     "da|from",
     "su|on",
     "con|with",
-    "il|the (masculine)",
-    "la|the (feminine)",
+    "il|definite article (masculine)",
+    "la|definite article (feminine)",
     "mercato|market",
     "stazione|station",
     "banca|bank",
@@ -5299,7 +5299,7 @@
     "bene|well",
     "grazie|thank you",
     "viaggio|trip",
-    "un|a (masculine)"
+    "un|indefinite article (masculine)"
    ],
    "requiresGrammar": [
     "it.g.a1.essere"
@@ -5421,7 +5421,7 @@
     "tre|three",
     "sette|seven",
     "dieci|ten",
-    "una|a (feminine)",
+    "una|indefinite article (feminine)",
     "essere|to be",
     "treno|train",
     "partire|to leave",
@@ -5482,8 +5482,8 @@
     "lunedì|Monday",
     "sabato|Saturday",
     "domenica|Sunday",
-    "il|the (masculine)",
-    "la|the (feminine)",
+    "il|definite article (masculine)",
+    "la|definite article (feminine)",
     "lavorare|to work",
     "dormire|to sleep",
     "andare|to go",
@@ -5543,8 +5543,8 @@
     "musica|music",
     "film|movie",
     "calcio|football",
-    "il|the (masculine)",
-    "la|the (feminine)",
+    "il|definite article (masculine)",
+    "la|definite article (feminine)",
     "i|the (masculine plural)"
    ],
    "requiresGrammar": [
@@ -5660,7 +5660,7 @@
     "ristorante|restaurant",
     "che cosa|what",
     "a|to",
-    "il|the (masculine)"
+    "il|definite article (masculine)"
    ],
    "requiresGrammar": [
     "it.g.a1.avere",
@@ -8197,7 +8197,7 @@
    "unit": "u03",
    "usesVocab": [
     "essere|to be",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "libro|book"
    ],
    "usesGrammar": [
@@ -8228,7 +8228,7 @@
    "unit": "u03",
    "usesVocab": [
     "essere|to be",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "tavolo|table"
    ],
    "usesGrammar": [
@@ -8259,7 +8259,7 @@
    "unit": "u03",
    "usesVocab": [
     "essere|to be",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "letto|bed"
    ],
    "usesGrammar": [
@@ -8290,7 +8290,7 @@
    "unit": "u03",
    "usesVocab": [
     "essere|to be",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "telefono|phone"
    ],
    "usesGrammar": [
@@ -8321,7 +8321,7 @@
    "unit": "u03",
    "usesVocab": [
     "essere|to be",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "orologio|clock"
    ],
    "usesGrammar": [
@@ -8352,7 +8352,7 @@
    "unit": "u03",
    "usesVocab": [
     "essere|to be",
-    "una|a (feminine)",
+    "una|indefinite article (feminine)",
     "sedia|chair"
    ],
    "usesGrammar": [
@@ -8383,7 +8383,7 @@
    "unit": "u03",
    "usesVocab": [
     "essere|to be",
-    "una|a (feminine)",
+    "una|indefinite article (feminine)",
     "borsa|bag"
    ],
    "usesGrammar": [
@@ -8414,7 +8414,7 @@
    "unit": "u03",
    "usesVocab": [
     "essere|to be",
-    "una|a (feminine)",
+    "una|indefinite article (feminine)",
     "casa|house"
    ],
    "usesGrammar": [
@@ -8445,7 +8445,7 @@
    "unit": "u03",
    "usesVocab": [
     "essere|to be",
-    "una|a (feminine)",
+    "una|indefinite article (feminine)",
     "porta|door"
    ],
    "usesGrammar": [
@@ -8476,7 +8476,7 @@
    "unit": "u03",
    "usesVocab": [
     "essere|to be",
-    "una|a (feminine)",
+    "una|indefinite article (feminine)",
     "finestra|window"
    ],
    "usesGrammar": [
@@ -8507,7 +8507,7 @@
    "unit": "u03",
    "usesVocab": [
     "essere|to be",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "zaino|backpack"
    ],
    "usesGrammar": [
@@ -8538,7 +8538,7 @@
    "unit": "u03",
    "usesVocab": [
     "essere|to be",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "specchio|mirror"
    ],
    "usesGrammar": [
@@ -8569,7 +8569,7 @@
    "unit": "u03",
    "usesVocab": [
     "essere|to be",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "amico|friend"
    ],
    "usesGrammar": [
@@ -8599,7 +8599,7 @@
    "unit": "u03",
    "usesVocab": [
     "essere|to be",
-    "una|a (feminine)",
+    "una|indefinite article (feminine)",
     "amica|friend (female)"
    ],
    "usesGrammar": [
@@ -8635,7 +8635,7 @@
    "usesVocab": [
     "non|not",
     "essere|to be",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "libro|book",
     "telefono|phone"
    ],
@@ -8670,7 +8670,7 @@
    "unit": "u03",
    "usesVocab": [
     "essere|to be",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "gatto|cat",
     "non|not",
     "cane|dog"
@@ -8705,7 +8705,7 @@
    "usesVocab": [
     "non|not",
     "essere|to be",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "gatto|cat"
    ],
    "usesGrammar": [
@@ -8739,7 +8739,7 @@
     "scusi|excuse me",
     "dove|where",
     "essere|to be",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "bagno|toilet"
    ],
    "usesGrammar": [
@@ -8772,7 +8772,7 @@
    "usesVocab": [
     "dove|where",
     "essere|to be",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "bagno|toilet"
    ],
    "usesGrammar": [
@@ -8804,7 +8804,7 @@
    "usesVocab": [
     "dove|where",
     "essere|to be",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "telefono|phone"
    ],
    "usesGrammar": [
@@ -8836,7 +8836,7 @@
    "usesVocab": [
     "dove|where",
     "essere|to be",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "gatto|cat"
    ],
    "usesGrammar": [
@@ -8868,7 +8868,7 @@
    "usesVocab": [
     "dove|where",
     "essere|to be",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "cane|dog"
    ],
    "usesGrammar": [
@@ -8900,7 +8900,7 @@
    "usesVocab": [
     "dove|where",
     "essere|to be",
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "chiave|key"
    ],
    "usesGrammar": [
@@ -8932,7 +8932,7 @@
    "usesVocab": [
     "dove|where",
     "essere|to be",
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "borsa|bag"
    ],
    "usesGrammar": [
@@ -8964,7 +8964,7 @@
    "usesVocab": [
     "dove|where",
     "essere|to be",
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "cucina|kitchen"
    ],
    "usesGrammar": [
@@ -8996,7 +8996,7 @@
    "usesVocab": [
     "dove|where",
     "essere|to be",
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "camera|room"
    ],
    "usesGrammar": [
@@ -9030,7 +9030,7 @@
     "scusi|excuse me",
     "dove|where",
     "essere|to be",
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "porta|door"
    ],
    "usesGrammar": [
@@ -9126,7 +9126,7 @@
    "usesVocab": [
     "dove|where",
     "essere|to be",
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "acqua|water"
    ],
    "usesGrammar": [
@@ -9157,7 +9157,7 @@
    "usesVocab": [
     "dove|where",
     "essere|to be",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "orologio|clock"
    ],
    "usesGrammar": [
@@ -9187,7 +9187,7 @@
    "cefr": "A1",
    "unit": "u03",
    "usesVocab": [
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "acqua|water",
     "per favore|please"
    ],
@@ -9217,7 +9217,7 @@
    "cefr": "A1",
    "unit": "u03",
    "usesVocab": [
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "chiave|key",
     "per favore|please"
    ],
@@ -9247,7 +9247,7 @@
    "cefr": "A1",
    "unit": "u03",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "telefono|phone",
     "per favore|please"
    ],
@@ -9277,7 +9277,7 @@
    "cefr": "A1",
    "unit": "u03",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "nome|name",
     "per favore|please"
    ],
@@ -9307,7 +9307,7 @@
    "unit": "u03",
    "usesVocab": [
     "scusi|excuse me",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "nome|name"
    ],
    "usesGrammar": [
@@ -9342,7 +9342,7 @@
     "di|of",
     "chi|who",
     "essere|to be",
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "borsa|bag"
    ],
    "usesGrammar": [
@@ -9377,7 +9377,7 @@
     "di|of",
     "chi|who",
     "essere|to be",
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "chiave|key"
    ],
    "usesGrammar": [
@@ -9447,7 +9447,7 @@
     "di|of",
     "chi|who",
     "essere|to be",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "cane|dog"
    ],
    "usesGrammar": [
@@ -9482,7 +9482,7 @@
     "di|of",
     "chi|who",
     "essere|to be",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "libro|book"
    ],
    "usesGrammar": [
@@ -9514,7 +9514,7 @@
    "usesVocab": [
     "chi|who",
     "essere|to be",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "insegnante|teacher"
    ],
    "usesGrammar": [
@@ -9546,7 +9546,7 @@
    "usesVocab": [
     "lui|he",
     "essere|to be",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "insegnante|teacher"
    ],
    "usesGrammar": [
@@ -9576,7 +9576,7 @@
    "cefr": "A1",
    "unit": "u03",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "insegnante|teacher",
     "essere|to be",
     "inglese|English"
@@ -9672,7 +9672,7 @@
    "cefr": "A1",
    "unit": "u03",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "medico|doctor",
     "essere|to be",
     "italiano|Italian"
@@ -9704,7 +9704,7 @@
    "unit": "u03",
    "usesVocab": [
     "essere|to be",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "bagno|toilet"
    ],
    "usesGrammar": [
@@ -9738,7 +9738,7 @@
    "usesVocab": [
     "sì|yes",
     "essere|to be",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "bagno|toilet"
    ],
    "usesGrammar": [
@@ -9771,7 +9771,7 @@
    "usesVocab": [
     "scusi|excuse me",
     "essere|to be",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "bagno|toilet"
    ],
    "usesGrammar": [
@@ -9808,7 +9808,7 @@
    "usesVocab": [
     "non|not",
     "essere|to be",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "bagno|toilet",
     "mi dispiace|I'm sorry"
    ],
@@ -9845,7 +9845,7 @@
    "usesVocab": [
     "non|not",
     "essere|to be",
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "cucina|kitchen",
     "camera|room"
    ],
@@ -9878,7 +9878,7 @@
    "usesVocab": [
     "essere|to be",
     "tu|you (friendly)",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "insegnante|teacher"
    ],
    "usesGrammar": [
@@ -9913,7 +9913,7 @@
    "usesVocab": [
     "essere|to be",
     "Lei|you (polite)",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "medico|doctor"
    ],
    "usesGrammar": [
@@ -10014,7 +10014,7 @@
    "unit": "u03",
    "usesVocab": [
     "e|and",
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "chiave|key"
    ],
    "usesGrammar": [
@@ -10046,7 +10046,7 @@
    "usesVocab": [
     "grazie|thank you",
     "e|and",
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "borsa|bag"
    ],
    "usesGrammar": [
@@ -10076,7 +10076,7 @@
    "unit": "u03",
    "usesVocab": [
     "anche|also",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "gatto|cat"
    ],
    "usesGrammar": [
@@ -10106,7 +10106,7 @@
    "unit": "u04",
    "usesVocab": [
     "c'è|there is",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "bagno|toilet"
    ],
    "usesGrammar": [
@@ -10139,7 +10139,7 @@
    "usesVocab": [
     "scusi|excuse me",
     "c'è|there is",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "bagno|toilet"
    ],
    "usesGrammar": [
@@ -10173,7 +10173,7 @@
    "usesVocab": [
     "sì|yes",
     "c'è|there is",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "bagno|toilet"
    ],
    "usesGrammar": [
@@ -10207,7 +10207,7 @@
    "usesVocab": [
     "non|not",
     "c'è|there is",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "bagno|toilet",
     "mi dispiace|I'm sorry"
    ],
@@ -10238,7 +10238,7 @@
    "unit": "u04",
    "usesVocab": [
     "c'è|there is",
-    "una|a (feminine)",
+    "una|indefinite article (feminine)",
     "camera|room"
    ],
    "usesGrammar": [
@@ -10271,7 +10271,7 @@
    "usesVocab": [
     "scusi|excuse me",
     "c'è|there is",
-    "una|a (feminine)",
+    "una|indefinite article (feminine)",
     "camera|room"
    ],
    "usesGrammar": [
@@ -10303,7 +10303,7 @@
    "unit": "u04",
    "usesVocab": [
     "c'è|there is",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "telefono|phone"
    ],
    "usesGrammar": [
@@ -10394,7 +10394,7 @@
    "unit": "u04",
    "usesVocab": [
     "c'è|there is",
-    "una|a (feminine)",
+    "una|indefinite article (feminine)",
     "finestra|window"
    ],
    "usesGrammar": [
@@ -10424,7 +10424,7 @@
    "unit": "u04",
    "usesVocab": [
     "c'è|there is",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "letto|bed"
    ],
    "usesGrammar": [
@@ -10454,7 +10454,7 @@
    "unit": "u04",
    "usesVocab": [
     "c'è|there is",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "specchio|mirror"
    ],
    "usesGrammar": [
@@ -10489,7 +10489,7 @@
    "unit": "u04",
    "usesVocab": [
     "c'è|there is",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "tavolo|table",
     "e|and",
     "ci sono|there are",
@@ -10529,7 +10529,7 @@
    "unit": "u04",
    "usesVocab": [
     "c'è|there is",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "cane|dog",
     "e|and",
     "ci sono|there are",
@@ -12212,7 +12212,7 @@
    "cefr": "A1",
    "unit": "u04",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "uomo|man",
     "essere|to be",
     "italiano|Italian"
@@ -12244,7 +12244,7 @@
    "cefr": "A1",
    "unit": "u04",
    "usesVocab": [
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "donna|woman",
     "essere|to be",
     "inglese|English"
@@ -12276,7 +12276,7 @@
    "cefr": "A1",
    "unit": "u04",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "bambino|child",
     "essere|to be",
     "americano|American"
@@ -12308,7 +12308,7 @@
    "cefr": "A1",
    "unit": "u04",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "ragazzo|boy",
     "essere|to be",
     "italiano|Italian"
@@ -12340,7 +12340,7 @@
    "cefr": "A1",
    "unit": "u04",
    "usesVocab": [
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "ragazza|girl",
     "essere|to be",
     "inglese|English"
@@ -12491,7 +12491,7 @@
    "cefr": "A1",
    "unit": "u04",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "numero|number",
     "essere|to be",
     "sette|seven"
@@ -12525,7 +12525,7 @@
    "unit": "u04",
    "usesVocab": [
     "essere|to be",
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "camera|room",
     "numero|number",
     "nove|nine"
@@ -12560,7 +12560,7 @@
    "cefr": "A1",
    "unit": "u04",
    "usesVocab": [
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "camera|room",
     "numero|number",
     "tre|three",
@@ -13194,7 +13194,7 @@
    "cefr": "A1",
    "unit": "u05",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "medico|doctor",
     "lavorare|to work",
     "oggi|today"
@@ -13257,7 +13257,7 @@
    "unit": "u05",
    "usesVocab": [
     "guardare|to watch",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "orologio|clock"
    ],
    "usesGrammar": [
@@ -13349,7 +13349,7 @@
     "non|not",
     "guardare|to watch",
     "mai|never",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "orologio|clock"
    ],
    "usesGrammar": [
@@ -13380,7 +13380,7 @@
    "unit": "u05",
    "usesVocab": [
     "ascoltare|to listen",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "medico|doctor"
    ],
    "usesGrammar": [
@@ -13443,7 +13443,7 @@
    "unit": "u05",
    "usesVocab": [
     "comprare|to buy",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "libro|book",
     "per|for",
     "amico|friend"
@@ -13504,7 +13504,7 @@
    "unit": "u05",
    "usesVocab": [
     "comprare|to buy",
-    "una|a (feminine)",
+    "una|indefinite article (feminine)",
     "borsa|bag"
    ],
    "usesGrammar": [
@@ -13534,7 +13534,7 @@
    "unit": "u05",
    "usesVocab": [
     "aspettare|to wait",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "amico|friend"
    ],
    "usesGrammar": [
@@ -13592,7 +13592,7 @@
    "unit": "u05",
    "usesVocab": [
     "aspettare|to wait",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "medico|doctor"
    ],
    "usesGrammar": [
@@ -13622,7 +13622,7 @@
    "unit": "u05",
    "usesVocab": [
     "cercare|to look for",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "bagno|toilet"
    ],
    "usesGrammar": [
@@ -13685,7 +13685,7 @@
    "usesVocab": [
     "non|not",
     "trovare|to find",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "telefono|phone"
    ],
    "usesGrammar": [
@@ -13718,7 +13718,7 @@
    "usesVocab": [
     "non|not",
     "trovare|to find",
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "casa|house"
    ],
    "usesGrammar": [
@@ -13749,7 +13749,7 @@
    "unit": "u05",
    "usesVocab": [
     "chiamare|to call",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "medico|doctor"
    ],
    "usesGrammar": [
@@ -13779,7 +13779,7 @@
    "unit": "u05",
    "usesVocab": [
     "chiamare|to call",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "medico|doctor"
    ],
    "usesGrammar": [
@@ -13869,7 +13869,7 @@
     "studiare|to study",
     "spesso|often",
     "con|with",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "amico|friend"
    ],
    "usesGrammar": [
@@ -14040,7 +14040,7 @@
    "cefr": "A1",
    "unit": "u05",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "medico|doctor",
     "arrivare|to arrive",
     "adesso|now"
@@ -14074,7 +14074,7 @@
    "usesVocab": [
     "giocare|to play",
     "con|with",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "cane|dog"
    ],
    "usesGrammar": [
@@ -14238,7 +14238,7 @@
    "unit": "u05",
    "usesVocab": [
     "c'è|there is",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "telefono|phone",
     "in|in (a country or a room)",
     "camera|room"
@@ -14297,7 +14297,7 @@
    "unit": "u06",
    "usesVocab": [
     "vorrei|I would like",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "caffè|coffee",
     "per favore|please"
    ],
@@ -14330,7 +14330,7 @@
    "unit": "u06",
    "usesVocab": [
     "vorrei|I would like",
-    "una|a (feminine)",
+    "una|indefinite article (feminine)",
     "birra|beer",
     "per favore|please"
    ],
@@ -14363,7 +14363,7 @@
    "unit": "u06",
    "usesVocab": [
     "vorrei|I would like",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "conto|bill",
     "per favore|please"
    ],
@@ -14394,7 +14394,7 @@
    "cefr": "A1",
    "unit": "u06",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "conto|bill",
     "per favore|please"
    ],
@@ -14426,7 +14426,7 @@
    "unit": "u06",
    "usesVocab": [
     "vorrei|I would like",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "pesce|fish",
     "per favore|please"
    ],
@@ -14459,7 +14459,7 @@
    "unit": "u06",
    "usesVocab": [
     "vorrei|I would like",
-    "una|a (feminine)",
+    "una|indefinite article (feminine)",
     "camera|room",
     "per favore|please"
    ],
@@ -14493,10 +14493,10 @@
    "unit": "u06",
    "usesVocab": [
     "vorrei|I would like",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "gelato|ice cream",
     "per|for",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "bambino|child"
    ],
    "usesGrammar": [
@@ -14527,7 +14527,7 @@
    "unit": "u06",
    "usesVocab": [
     "prendere|to take",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "gelato|ice cream"
    ],
    "usesGrammar": [
@@ -14615,7 +14615,7 @@
    "unit": "u06",
    "usesVocab": [
     "prendere|to take",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "pesce|fish"
    ],
    "usesGrammar": [
@@ -14648,7 +14648,7 @@
    "unit": "u06",
    "usesVocab": [
     "prendere|to take",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "caffè|coffee",
     "con|with",
     "latte|milk"
@@ -14682,7 +14682,7 @@
    "usesVocab": [
     "non|not",
     "prendere|to take",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "vino|wine"
    ],
    "usesGrammar": [
@@ -14717,7 +14717,7 @@
     "prendere|to take",
     "anche|also",
     "tu|you (friendly)",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "caffè|coffee"
    ],
    "usesGrammar": [
@@ -14839,7 +14839,7 @@
     "i|the (masculine plural)",
     "bambino|child",
     "bere|to drink",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "latte|milk"
    ],
    "usesGrammar": [
@@ -14870,7 +14870,7 @@
    "unit": "u06",
    "usesVocab": [
     "bere|to drink",
-    "una|a (feminine)",
+    "una|indefinite article (feminine)",
     "birra|beer"
    ],
    "usesGrammar": [
@@ -14901,7 +14901,7 @@
    "unit": "u06",
    "usesVocab": [
     "leggere|to read",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "libro|book"
    ],
    "usesGrammar": [
@@ -14993,7 +14993,7 @@
    "unit": "u06",
    "usesVocab": [
     "scrivere|to write",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "numero|number",
     "di|of",
     "telefono|phone"
@@ -15085,7 +15085,7 @@
    "unit": "u06",
    "usesVocab": [
     "vedere|to see",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "gatto|cat"
    ],
    "usesGrammar": [
@@ -15115,7 +15115,7 @@
    "unit": "u06",
    "usesVocab": [
     "vedere|to see",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "ristorante|restaurant"
    ],
    "usesGrammar": [
@@ -15178,7 +15178,7 @@
    "unit": "u06",
    "usesVocab": [
     "mettere|to put",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "libro|book",
     "in|in (a country or a room)",
     "borsa|bag"
@@ -15363,7 +15363,7 @@
    "unit": "u06",
    "usesVocab": [
     "aprire|to open",
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "finestra|window"
    ],
    "usesGrammar": [
@@ -15393,7 +15393,7 @@
    "cefr": "A1",
    "unit": "u06",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "ristorante|restaurant",
     "aprire|to open",
     "adesso|now"
@@ -15425,7 +15425,7 @@
    "unit": "u06",
    "usesVocab": [
     "aprire|to open",
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "porta|door"
    ],
    "usesGrammar": [
@@ -15574,7 +15574,7 @@
    "unit": "u06",
    "usesVocab": [
     "preferire|to prefer",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "pesce|fish"
    ],
    "usesGrammar": [
@@ -15604,7 +15604,7 @@
    "unit": "u06",
    "usesVocab": [
     "preferire|to prefer",
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "carne|meat"
    ],
    "usesGrammar": [
@@ -15635,7 +15635,7 @@
    "unit": "u06",
    "usesVocab": [
     "preferire|to prefer",
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "verdura|vegetables"
    ],
    "usesGrammar": [
@@ -15669,7 +15669,7 @@
     "i|the (masculine plural)",
     "bambino|child",
     "preferire|to prefer",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "gelato|ice cream"
    ],
    "usesGrammar": [
@@ -15703,7 +15703,7 @@
    "unit": "u06",
    "usesVocab": [
     "mangiare|to eat",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "pane|bread",
     "con|with",
     "formaggio|cheese"
@@ -15737,7 +15737,7 @@
    "usesVocab": [
     "non|not",
     "mangiare|to eat",
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "carne|meat"
    ],
    "usesGrammar": [
@@ -15768,7 +15768,7 @@
    "unit": "u06",
    "usesVocab": [
     "mangiare|to eat",
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "frutta|fruit"
    ],
    "usesGrammar": [
@@ -15802,7 +15802,7 @@
    "unit": "u06",
    "usesVocab": [
     "comprare|to buy",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "pane|bread",
     "e|and",
     "formaggio|cheese"
@@ -15836,7 +15836,7 @@
    "unit": "u06",
    "usesVocab": [
     "c'è|there is",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "ristorante|restaurant",
     "in|in (a country or a room)",
     "città|city"
@@ -15935,11 +15935,11 @@
    "cefr": "A1",
    "unit": "u06",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "vino|wine",
     "essere|to be",
     "per|for",
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "cena|dinner"
    ],
    "usesGrammar": [
@@ -15973,7 +15973,7 @@
     "quanto|how much",
     "pagare|to pay",
     "per|for",
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "cena|dinner"
    ],
    "usesGrammar": [
@@ -16093,7 +16093,7 @@
     "avere|to have",
     "caldo|heat",
     "aprire|to open",
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "finestra|window"
    ],
    "usesGrammar": [
@@ -16428,7 +16428,7 @@
    "unit": "u07",
    "usesVocab": [
     "avere|to have",
-    "una|a (feminine)",
+    "una|indefinite article (feminine)",
     "sorella|sister",
     "e|and",
     "due|two",
@@ -16823,7 +16823,7 @@
     "mio|my",
     "nonno|grandfather",
     "avere|to have",
-    "una|a (feminine)",
+    "una|indefinite article (feminine)",
     "casa|house",
     "in|in (a country or a room)",
     "città|city"
@@ -16861,7 +16861,7 @@
     "mio|my",
     "zio|uncle",
     "avere|to have",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "cane|dog"
    ],
    "usesGrammar": [
@@ -17134,7 +17134,7 @@
    "cefr": "A1",
    "unit": "u07",
    "usesVocab": [
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "nostro|our",
     "casa|house",
     "essere|to be",
@@ -17171,7 +17171,7 @@
    "cefr": "A1",
    "unit": "u07",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "mio|my",
     "telefono|phone",
     "essere|to be",
@@ -17209,7 +17209,7 @@
    "usesVocab": [
     "non|not",
     "trovare|to find",
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "mio|my",
     "chiave|key"
    ],
@@ -17279,7 +17279,7 @@
    "unit": "u07",
    "usesVocab": [
     "essere|to be",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "mio|my",
     "zaino|backpack"
    ],
@@ -17313,7 +17313,7 @@
    "cefr": "A1",
    "unit": "u07",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "tuo|your",
     "caffè|coffee",
     "essere|to be",
@@ -17349,7 +17349,7 @@
    "cefr": "A1",
    "unit": "u07",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "mio|my",
     "amico|friend",
     "arrivare|to arrive",
@@ -17383,7 +17383,7 @@
    "unit": "u07",
    "usesVocab": [
     "avere|to have",
-    "una|a (feminine)",
+    "una|indefinite article (feminine)",
     "camera|room"
    ],
    "usesGrammar": [
@@ -17416,7 +17416,7 @@
    "usesVocab": [
     "non|not",
     "avere|to have",
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "chiave|key"
    ],
    "usesGrammar": [
@@ -17448,7 +17448,7 @@
    "unit": "u07",
    "usesVocab": [
     "avere|to have",
-    "una|a (feminine)",
+    "una|indefinite article (feminine)",
     "amica|friend (female)",
     "in|in (a country or a room)",
     "Italia|Italy"
@@ -17587,7 +17587,7 @@
    "cefr": "A1",
    "unit": "u07",
    "usesVocab": [
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "famiglia|family",
     "mangiare|to eat",
     "a|to",
@@ -17621,7 +17621,7 @@
    "cefr": "A1",
    "unit": "u07",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "nonno|grandfather",
     "guardare|to watch",
     "i|the (masculine plural)",
@@ -17696,7 +17696,7 @@
     "fratello|brother",
     "lavorare|to work",
     "in|in (a country or a room)",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "ristorante|restaurant"
    ],
    "usesGrammar": [
@@ -17727,7 +17727,7 @@
    "cefr": "A1",
    "unit": "u08",
    "usesVocab": [
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "casa|house",
     "essere|to be",
     "grande|big"
@@ -17761,7 +17761,7 @@
    "unit": "u08",
    "usesVocab": [
     "avere|to have",
-    "una|a (feminine)",
+    "una|indefinite article (feminine)",
     "casa|house",
     "piccolo|small"
    ],
@@ -17796,7 +17796,7 @@
    "usesVocab": [
     "abitare|to live",
     "in|in (a country or a room)",
-    "una|a (feminine)",
+    "una|indefinite article (feminine)",
     "casa|house",
     "rosso|red"
    ],
@@ -17829,7 +17829,7 @@
    "cefr": "A1",
    "unit": "u08",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "mio|my",
     "zaino|backpack",
     "essere|to be",
@@ -17864,7 +17864,7 @@
    "unit": "u08",
    "usesVocab": [
     "cercare|to look for",
-    "una|a (feminine)",
+    "una|indefinite article (feminine)",
     "borsa|bag",
     "nero|black"
    ],
@@ -17934,7 +17934,7 @@
    "unit": "u08",
    "usesVocab": [
     "avere|to have",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "gatto|cat",
     "nero|black",
     "e|and",
@@ -17970,7 +17970,7 @@
    "cefr": "A1",
    "unit": "u08",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "vino|wine",
     "rosso|red",
     "essere|to be",
@@ -18035,7 +18035,7 @@
    "cefr": "A1",
    "unit": "u08",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "gelato|ice cream",
     "essere|to be",
     "molto|very",
@@ -18256,7 +18256,7 @@
    "cefr": "A1",
    "unit": "u08",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "libro|book",
     "essere|to be",
     "difficile|difficult"
@@ -18321,7 +18321,7 @@
    "unit": "u08",
    "usesVocab": [
     "avere|to have",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "telefono|phone",
     "nuovo|new"
    ],
@@ -18354,7 +18354,7 @@
    "cefr": "A1",
    "unit": "u08",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "mio|my",
     "telefono|phone",
     "essere|to be",
@@ -18590,7 +18590,7 @@
    "cefr": "A1",
    "unit": "u08",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "libro|book",
     "essere|to be",
     "molto|very",
@@ -18687,7 +18687,7 @@
    "cefr": "A1",
    "unit": "u08",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "vino|wine",
     "essere|to be",
     "cattivo|bad"
@@ -18720,7 +18720,7 @@
    "cefr": "A1",
    "unit": "u08",
    "usesVocab": [
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "borsa|bag",
     "essere|to be",
     "brutto|ugly"
@@ -18754,7 +18754,7 @@
    "cefr": "A1",
    "unit": "u08",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "tuo|your",
     "cane|dog",
     "essere|to be",
@@ -18792,7 +18792,7 @@
    "usesVocab": [
     "che cosa|what",
     "cercare|to look for",
-    "una|a (feminine)",
+    "una|indefinite article (feminine)",
     "sedia|chair",
     "verde|green"
    ],
@@ -18825,7 +18825,7 @@
    "cefr": "A1",
    "unit": "u08",
    "usesVocab": [
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "porta|door",
     "essere|to be",
     "verde|green"
@@ -18859,7 +18859,7 @@
    "unit": "u08",
    "usesVocab": [
     "avere|to have",
-    "una|a (feminine)",
+    "una|indefinite article (feminine)",
     "borsa|bag",
     "blu|blue"
    ],
@@ -18962,7 +18962,7 @@
    "usesVocab": [
     "abitare|to live",
     "in|in (a country or a room)",
-    "una|a (feminine)",
+    "una|indefinite article (feminine)",
     "bello|beautiful",
     "casa|house"
    ],
@@ -18995,7 +18995,7 @@
    "unit": "u08",
    "usesVocab": [
     "avere|to have",
-    "una|a (feminine)",
+    "una|indefinite article (feminine)",
     "bello|beautiful",
     "camera|room"
    ],
@@ -19029,7 +19029,7 @@
    "cefr": "A1",
    "unit": "u08",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "ristorante|restaurant",
     "essere|to be",
     "piccolo|small",
@@ -19064,7 +19064,7 @@
    "cefr": "A1",
    "unit": "u08",
    "usesVocab": [
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "cena|dinner",
     "essere|to be",
     "buono|good"
@@ -19098,7 +19098,7 @@
    "unit": "u08",
    "usesVocab": [
     "preferire|to prefer",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "pane|bread",
     "bianco|white"
    ],
@@ -19131,7 +19131,7 @@
    "unit": "u08",
    "usesVocab": [
     "prendere|to take",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "gelato|ice cream",
     "piccolo|small"
    ],
@@ -19400,7 +19400,7 @@
    "cefr": "A1",
    "unit": "u08",
    "usesVocab": [
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "mio|my",
     "casa|house",
     "essere|to be",
@@ -19438,7 +19438,7 @@
    "cefr": "A1",
    "unit": "u08",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "mio|my",
     "zaino|backpack",
     "essere|to be",
@@ -19476,7 +19476,7 @@
    "cefr": "A1",
    "unit": "u08",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "gelato|ice cream",
     "essere|to be",
     "più|more",
@@ -19514,7 +19514,7 @@
     "scusi|excuse me",
     "dove|where",
     "essere|to be",
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "stazione|station"
    ],
    "usesGrammar": [
@@ -19547,7 +19547,7 @@
    "cefr": "A1",
    "unit": "u09",
    "usesVocab": [
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "stazione|station",
     "essere|to be",
     "lì|there",
@@ -19582,7 +19582,7 @@
    "cefr": "A1",
    "unit": "u09",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "museo|museum",
     "essere|to be",
     "a|to",
@@ -19617,7 +19617,7 @@
    "unit": "u09",
    "usesVocab": [
     "c'è|there is",
-    "una|a (feminine)",
+    "una|indefinite article (feminine)",
     "farmacia|pharmacy",
     "qui|here",
     "vicino|near"
@@ -19651,7 +19651,7 @@
    "cefr": "A1",
    "unit": "u09",
    "usesVocab": [
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "banca|bank",
     "essere|to be",
     "vicino|near",
@@ -19687,7 +19687,7 @@
    "cefr": "A1",
    "unit": "u09",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "museo|museum",
     "essere|to be",
     "lontano|far",
@@ -19725,7 +19725,7 @@
    "usesVocab": [
     "andare|to go",
     "a|to",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "mercato|market",
     "con|with",
     "mio|my",
@@ -19883,7 +19883,7 @@
    "cefr": "A1",
    "unit": "u09",
    "usesVocab": [
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "chiesa|church",
     "essere|to be",
     "in|in (a country or a room)",
@@ -19975,7 +19975,7 @@
    "usesVocab": [
     "venire|to come",
     "da|from",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "ospedale|hospital"
    ],
    "usesGrammar": [
@@ -20043,7 +20043,7 @@
    "cefr": "A1",
    "unit": "u09",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "ospedale|hospital",
     "essere|to be",
     "lontano|far",
@@ -20082,7 +20082,7 @@
     "chiave|key",
     "essere|to be",
     "su|on",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "tavolo|table"
    ],
    "usesGrammar": [
@@ -20149,7 +20149,7 @@
    "cefr": "A1",
    "unit": "u09",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "parco|park",
     "essere|to be",
     "più|more",
@@ -20287,12 +20287,12 @@
    "cefr": "A1",
    "unit": "u09",
    "usesVocab": [
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "scuola|school",
     "essere|to be",
     "vicino|near",
     "a|to",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "parco|park"
    ],
    "usesGrammar": [
@@ -20424,7 +20424,7 @@
    "usesVocab": [
     "andare|to go",
     "a|to",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "ristorante|restaurant",
     "con|with",
     "i|the (masculine plural)",
@@ -20461,11 +20461,11 @@
    "cefr": "A1",
    "unit": "u09",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "gatto|cat",
     "essere|to be",
     "su|on",
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "sedia|chair"
    ],
    "usesGrammar": [
@@ -20498,7 +20498,7 @@
    "usesVocab": [
     "lì|there",
     "c'è|there is",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "museo|museum",
     "molto|very",
     "bello|beautiful"
@@ -20532,7 +20532,7 @@
    "cefr": "A1",
    "unit": "u09",
    "usesVocab": [
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "piazza|square",
     "essere|to be",
     "qui|here",
@@ -20570,7 +20570,7 @@
     "bambino|child",
     "giocare|to play",
     "a|to",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "parco|park"
    ],
    "usesGrammar": [
@@ -20603,7 +20603,7 @@
    "usesVocab": [
     "andare|to go",
     "a|to",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "mercato|market",
     "spesso|often"
    ],
@@ -20737,7 +20737,7 @@
    "usesVocab": [
     "scusi|excuse me",
     "c'è|there is",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "bagno|toilet",
     "qui|here"
    ],
@@ -20811,7 +20811,7 @@
     "a|to",
     "scuola|school",
     "con|with",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "mio|my",
     "amico|friend"
    ],
@@ -20844,7 +20844,7 @@
    "cefr": "A1",
    "unit": "u09",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "negozio|shop",
     "essere|to be",
     "vicino|near",
@@ -20881,7 +20881,7 @@
     "quanto|how much",
     "essere|to be",
     "lontano|far",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "museo|museum"
    ],
    "usesGrammar": [
@@ -20915,7 +20915,7 @@
    "usesVocab": [
     "non|not",
     "c'è|there is",
-    "una|a (feminine)",
+    "una|indefinite article (feminine)",
     "banca|bank",
     "in|in (a country or a room)",
     "centro|centre"
@@ -20979,7 +20979,7 @@
    "cefr": "A1",
    "unit": "u09",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "tuo|your",
     "zaino|backpack",
     "essere|to be",
@@ -21014,7 +21014,7 @@
    "usesVocab": [
     "venire|to come",
     "da|from",
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "scuola|school"
    ],
    "usesGrammar": [
@@ -21155,7 +21155,7 @@
    "usesVocab": [
     "venire|to come",
     "a|to",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "parco|park",
     "con|with",
     "noi|we"
@@ -21222,7 +21222,7 @@
    "cefr": "A1",
    "unit": "u09",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "cane|dog",
     "essere|to be",
     "in|in (a country or a room)",
@@ -21256,7 +21256,7 @@
    "unit": "u09",
    "usesVocab": [
     "c'è|there is",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "mercato|market",
     "in|in (a country or a room)",
     "piazza|square"
@@ -21321,7 +21321,7 @@
    "usesVocab": [
     "andare|to go",
     "a|to",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "museo|museum",
     "essere|to be",
     "molto|very",
@@ -21485,7 +21485,7 @@
    "unit": "u10",
    "usesVocab": [
     "fare|to do",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "viaggio|trip",
     "in|in (a country or a room)",
     "Italia|Italy"
@@ -21577,7 +21577,7 @@
    "usesVocab": [
     "dovere|to have to",
     "prendere|to take",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "autobus|bus"
    ],
    "usesGrammar": [
@@ -21638,7 +21638,7 @@
    "usesVocab": [
     "vorrei|I would like",
     "prenotare|to book",
-    "una|a (feminine)",
+    "una|indefinite article (feminine)",
     "camera|room"
    ],
    "usesGrammar": [
@@ -21672,7 +21672,7 @@
    "usesVocab": [
     "dovere|to have to",
     "prenotare|to book",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "albergo|hotel",
     "a|to",
     "Roma|Rome"
@@ -21764,7 +21764,7 @@
    "usesVocab": [
     "dove|where",
     "essere|to be",
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "fermata|stop",
     "di|of",
     "autobus|bus"
@@ -21799,7 +21799,7 @@
    "usesVocab": [
     "non|not",
     "trovare|to find",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "mio|my",
     "passaporto|passport"
    ],
@@ -21834,7 +21834,7 @@
     "dove|where",
     "potere|to be able to",
     "comprare|to buy",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "biglietto|ticket"
    ],
    "usesGrammar": [
@@ -21865,7 +21865,7 @@
    "cefr": "A1",
    "unit": "u10",
    "usesVocab": [
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "mio|my",
     "valigia|suitcase",
     "essere|to be",
@@ -21970,7 +21970,7 @@
    "unit": "u10",
    "usesVocab": [
     "volere|to want",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "caffè|coffee"
    ],
    "usesGrammar": [
@@ -22037,7 +22037,7 @@
    "cefr": "A1",
    "unit": "u10",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "aereo|plane",
     "arrivare|to arrive",
     "a|to",
@@ -22174,7 +22174,7 @@
    "usesVocab": [
     "dovere|to have to",
     "comprare|to buy",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "biglietto|ticket",
     "a|to",
     "stazione|station"
@@ -22211,7 +22211,7 @@
    "usesVocab": [
     "potere|to be able to",
     "camminare|to walk",
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "strada|road",
     "non|not",
     "essere|to be",
@@ -22247,7 +22247,7 @@
    "unit": "u10",
    "usesVocab": [
     "avere|to have",
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "mappa|map",
     "in|in (a country or a room)",
     "borsa|bag"
@@ -22314,7 +22314,7 @@
    "usesVocab": [
     "volere|to want",
     "vedere|to see",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "mare|sea"
    ],
    "usesGrammar": [
@@ -22376,7 +22376,7 @@
    "cefr": "A1",
    "unit": "u10",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "passaporto|passport",
     "essere|to be",
     "in|in (a country or a room)",
@@ -22409,7 +22409,7 @@
    "cefr": "A1",
    "unit": "u10",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "albergo|hotel",
     "essere|to be",
     "vicino|near",
@@ -22507,7 +22507,7 @@
    "usesVocab": [
     "potere|to be able to",
     "vedere|to see",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "tuo|your",
     "biglietto|ticket"
    ],
@@ -22543,7 +22543,7 @@
     "scusi|excuse me",
     "dove|where",
     "essere|to be",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "orario|timetable",
     "di|of",
     "treno|train"
@@ -22576,7 +22576,7 @@
    "cefr": "A1",
    "unit": "u10",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "viaggio|trip",
     "essere|to be",
     "lungo|long"
@@ -22611,7 +22611,7 @@
    "usesVocab": [
     "non|not",
     "c'è|there is",
-    "una|a (feminine)",
+    "una|indefinite article (feminine)",
     "fermata|stop",
     "qui|here"
    ],
@@ -22714,7 +22714,7 @@
    "unit": "u10",
    "usesVocab": [
     "prendere|to take",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "autobus|bus",
     "per|for",
     "centro|centre"
@@ -22811,7 +22811,7 @@
    "cefr": "A1",
    "unit": "u10",
    "usesVocab": [
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "macchina|car",
     "essere|to be",
     "nuovo|new"
@@ -22844,7 +22844,7 @@
    "usesVocab": [
     "dovere|to have to",
     "trovare|to find",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "albergo|hotel"
    ],
    "usesGrammar": [
@@ -22906,7 +22906,7 @@
    "unit": "u10",
    "usesVocab": [
     "volere|to want",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "biglietto|ticket",
     "signora|madam"
    ],
@@ -22970,7 +22970,7 @@
    "cefr": "A1",
    "unit": "u10",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "mare|sea",
     "essere|to be",
     "vicino|near",
@@ -23004,7 +23004,7 @@
    "unit": "u10",
    "usesVocab": [
     "avere|to have",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "passaporto|passport",
     "italiano|Italian"
    ],
@@ -23122,7 +23122,7 @@
    "unit": "u11",
    "usesVocab": [
     "essere|to be",
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "uno|one"
    ],
    "usesGrammar": [
@@ -23217,7 +23217,7 @@
     "che cosa|what",
     "ora|hour",
     "partire|to leave",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "treno|train"
    ],
    "usesGrammar": [
@@ -23248,7 +23248,7 @@
    "cefr": "A1",
    "unit": "u11",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "treno|train",
     "partire|to leave",
     "a|to",
@@ -23283,7 +23283,7 @@
    "cefr": "A1",
    "unit": "u11",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "museo|museum",
     "aprire|to open",
     "a|to",
@@ -23319,7 +23319,7 @@
    "usesVocab": [
     "mi|to me",
     "piacere|to like",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "caffè|coffee"
    ],
    "usesGrammar": [
@@ -23352,7 +23352,7 @@
     "non|not",
     "mi|to me",
     "piacere|to like",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "pesce|fish"
    ],
    "usesGrammar": [
@@ -23385,7 +23385,7 @@
    "usesVocab": [
     "ti|to you",
     "piacere|to like",
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "musica|music",
     "italiano|Italian"
    ],
@@ -23456,7 +23456,7 @@
    "usesVocab": [
     "ti|to you",
     "piacere|to like",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "calcio|football",
     "sì|yes",
     "molto|very"
@@ -23488,7 +23488,7 @@
    "cefr": "A1",
    "unit": "u11",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "martedì|Tuesday",
     "studiare|to study",
     "italiano|Italian"
@@ -23523,7 +23523,7 @@
     "domenica|Sunday",
     "andare|to go",
     "a|to",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "mare|sea"
    ],
    "usesGrammar": [
@@ -23589,7 +23589,7 @@
     "mi|to me",
     "piacere|to like",
     "camminare|to walk",
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "mattina|morning"
    ],
    "usesGrammar": [
@@ -23619,10 +23619,10 @@
    "cefr": "A1",
    "unit": "u11",
    "usesVocab": [
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "sera|evening",
     "guardare|to watch",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "film|movie"
    ],
    "usesGrammar": [
@@ -23687,7 +23687,7 @@
    "cefr": "A1",
    "unit": "u11",
    "usesVocab": [
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "mese|month",
     "avere|to have",
     "quattro|four",
@@ -23763,7 +23763,7 @@
     "sera|evening",
     "andare|to go",
     "a|to",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "ristorante|restaurant",
     "con|with",
     "gli|the (masculine plural, before a vowel or s plus a consonant)",
@@ -23800,7 +23800,7 @@
    "cefr": "A1",
    "unit": "u11",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "treno|train",
     "di|of",
     "le|the (feminine plural)",
@@ -23972,7 +23972,7 @@
     "che cosa|what",
     "ora|hour",
     "essere|to be",
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "cena|dinner",
     "le|the (feminine plural)",
     "otto|eight"
@@ -24007,7 +24007,7 @@
    "cefr": "A1",
    "unit": "u11",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "sabato|Saturday",
     "pomeriggio|afternoon",
     "giocare|to play",
@@ -24071,7 +24071,7 @@
    "cefr": "A1",
    "unit": "u11",
    "usesVocab": [
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "domenica|Sunday",
     "mattina|morning",
     "non|not",
@@ -24141,7 +24141,7 @@
     "non|not",
     "ti|to you",
     "piacere|to like",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "vino|wine"
    ],
    "usesGrammar": [
@@ -24175,7 +24175,7 @@
    "usesVocab": [
     "mi|to me",
     "piacere|to like",
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "tuo|your",
     "casa|house"
    ],
@@ -24273,7 +24273,7 @@
    "cefr": "A1",
    "unit": "u11",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "film|movie",
     "essere|to be",
     "a|to",
@@ -24370,7 +24370,7 @@
    "cefr": "A1",
    "unit": "u11",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "lunedì|Monday",
     "lavorare|to work",
     "sempre|always"
@@ -24409,7 +24409,7 @@
     "sette|seven",
     "giorno|day",
     "in|in (a country or a room)",
-    "una|a (feminine)",
+    "una|indefinite article (feminine)",
     "settimana|week"
    ],
    "usesGrammar": [
@@ -24538,7 +24538,7 @@
    "usesVocab": [
     "andare|to go",
     "a|to",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "mercato|market",
     "sabato|Saturday",
     "mattina|morning"
@@ -24606,7 +24606,7 @@
    "cefr": "A1",
    "unit": "u11",
    "usesVocab": [
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "notte|night",
     "dormire|to sleep",
     "bene|well"
@@ -24640,7 +24640,7 @@
    "usesVocab": [
     "che cosa|what",
     "fare|to do",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "sabato|Saturday"
    ],
    "usesGrammar": [
@@ -24673,7 +24673,7 @@
    "usesVocab": [
     "mi|to me",
     "piacere|to like",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "gelato|ice cream"
    ],
    "usesGrammar": [
@@ -24708,7 +24708,7 @@
     "mi|to me",
     "piacere|to like",
     "lavorare|to work",
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "domenica|Sunday"
    ],
    "usesGrammar": [
@@ -24744,7 +24744,7 @@
     "le|the (feminine plural)",
     "quattro|four",
     "di|of",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "pomeriggio|afternoon"
    ],
    "usesGrammar": [
@@ -24882,7 +24882,7 @@
    "usesVocab": [
     "prima|first",
     "fare|to do",
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "doccia|shower",
     "poi|then",
     "colazione|breakfast"
@@ -25049,7 +25049,7 @@
    "cefr": "A2",
    "unit": "u12",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "lavoro|work",
     "cominciare|to start",
     "a|to",
@@ -25147,7 +25147,7 @@
    "unit": "u12",
    "usesVocab": [
     "finire|to finish",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "lavoro|work",
     "a|to",
     "le|the (feminine plural)",
@@ -25351,7 +25351,7 @@
     "ieri|yesterday",
     "avere|to have",
     "mangiare|to eat",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "pesce|fish"
    ],
    "usesGrammar": [
@@ -25386,7 +25386,7 @@
     "sera|evening",
     "avere|to have",
     "vedere|to see",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "film|movie"
    ],
    "usesGrammar": [
@@ -25453,7 +25453,7 @@
    "usesVocab": [
     "avere|to have",
     "prendere|to take",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "treno|train",
     "di|of",
     "le|the (feminine plural)",
@@ -25491,7 +25491,7 @@
     "essere|to be",
     "andare|to go",
     "a|to",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "mercato|market"
    ],
    "usesGrammar": [
@@ -25594,7 +25594,7 @@
    "cefr": "A2",
    "unit": "u12",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "treno|train",
     "essere|to be",
     "partire|to leave",
@@ -25633,7 +25633,7 @@
    "usesVocab": [
     "avere|to have",
     "leggere|to read",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "libro|book",
     "molto|very",
     "bello|beautiful"
@@ -25766,10 +25766,10 @@
    "usesVocab": [
     "avere|to have",
     "incontrare|to meet",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "amico|friend",
     "a|to",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "mercato|market"
    ],
    "usesGrammar": [
@@ -25898,10 +25898,10 @@
    "cefr": "A2",
    "unit": "u12",
    "usesVocab": [
-    "la|the (feminine)",
+    "la|definite article (feminine)",
     "mattina|morning",
     "bere|to drink",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "caffè|coffee"
    ],
    "usesGrammar": [
@@ -26032,7 +26032,7 @@
    "usesVocab": [
     "avere|to have",
     "prenotare|to book",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "albergo|hotel",
     "a|to",
     "Roma|Rome"
@@ -26129,7 +26129,7 @@
    "cefr": "A2",
    "unit": "u12",
    "usesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "medico|doctor",
     "arrivare|to arrive",
     "subito|right away"
@@ -26290,7 +26290,7 @@
    "usesVocab": [
     "avere|to have",
     "comprare|to buy",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "pane|bread",
     "e|and",
     "poi|then",
@@ -26364,7 +26364,7 @@
    "usesVocab": [
     "avere|to have",
     "vedere|to see",
-    "un|a (masculine)",
+    "un|indefinite article (masculine)",
     "film|movie",
     "italiano|Italian"
    ],
@@ -26531,7 +26531,7 @@
    "usesVocab": [
     "avere|to have",
     "pagare|to pay",
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "conto|bill"
    ],
    "usesGrammar": [
@@ -26788,11 +26788,11 @@
    "goal": "Name the things around you and put the right word for the in front of each one.",
    "topic": "home",
    "teachesVocab": [
-    "il|the (masculine)",
+    "il|definite article (masculine)",
     "lo|the (masculine, before s plus a consonant)",
-    "la|the (feminine)",
-    "un|a (masculine)",
-    "una|a (feminine)",
+    "la|definite article (feminine)",
+    "un|indefinite article (masculine)",
+    "una|indefinite article (feminine)",
     "libro|book",
     "tavolo|table",
     "sedia|chair",
