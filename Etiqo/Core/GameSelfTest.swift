@@ -101,6 +101,7 @@ enum GameSelfTest {
         // 8 first. A save file that no longer decodes is somebody's entire history, so if this
         // one fails the rest of the numbers are beside the point.
         report.globalFailures += persistenceFailures()
+        report.globalFailures += testingUnlockFailures()
 
         // The corpus was exactly the keys of `lexicons.json`, because every course was built from
         // one. An authored course is keyed to a code some country lists and needs no lexicon
@@ -1121,6 +1122,21 @@ enum GameSelfTest {
     /// `progress-v0.json` is a real pre-game save: countries, badges, streak, review queue and
     /// not one game field. If it stops decoding, an update wipes everybody's history, which is
     /// the one failure in this file that is worse than a broken exercise.
+    /// The tripwire on `Paywall.unlockedForTesting`.
+    ///
+    /// That flag exists so a TestFlight build can be played end to end while the Paid Apps
+    /// Agreement is still pending and no purchase can complete. It is a build for one person, and
+    /// left on it would ship the entire paid course free to everybody, silently, with the paywall
+    /// still drawing perfectly. Nothing else in the app would look wrong.
+    ///
+    /// So it is not left to memory. The harness runs before every submission and refuses to pass
+    /// while the flag is on, which turns "remember to flip it back" into "the build tells you".
+    private static func testingUnlockFailures() -> [Failure] {
+        guard Paywall.unlockedForTesting else { return [] }
+        return [Failure(check: .structure, code: "-", site: "Paywall.unlockedForTesting",
+                        detail: "is true, so every unit is free. Set it to false before submitting.")]
+    }
+
     private static func persistenceFailures() -> [Failure] {
         func fail(_ detail: String) -> Failure {
             Failure(check: .persistence, code: "-", site: "progress-v0.json", detail: detail)

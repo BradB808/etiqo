@@ -567,6 +567,18 @@ enum Paywall {
     /// sentence, and so nothing bakes the number into a permanent string.
     static let freeUnitCount = 3
 
+    /// TEMPORARY, AND IT MUST BE FALSE BEFORE ANY APP STORE SUBMISSION.
+    ///
+    /// True opens every unit in every language regardless of entitlement. It exists because the
+    /// Paid Apps Agreement is still Pending User Info, so no purchase can complete in sandbox or on
+    /// TestFlight, and a build with the wall live would let a tester see three units of each course
+    /// and nothing else, with a dead button as the only way forward.
+    ///
+    /// This is not defended by discipline. `GameSelfTest` fails outright while it is true, and the
+    /// harness is run before every submission, so the tripwire is what catches it rather than
+    /// somebody remembering. Flip it to false, watch the harness go green, then archive.
+    static let unlockedForTesting = true
+
     /// The whole app's answer to "has the full course been paid for?".
     ///
     /// A closure rather than a mirrored `Bool`, and the reason is SwiftUI rather than taste: called
@@ -670,7 +682,9 @@ extension ProgressStore {
     /// they paid for. Assignment works, so the plain mirror in `EtiqoApp` compiles, but installing
     /// `Paywall.entitlement` once is the wiring to prefer. See the note on that property.
     var paidUnlocked: Bool {
-        get { Paywall.entitlement() }
+        // One place, so the testing switch cannot be honoured on the path and missed by the player,
+        // which is exactly how the "Keep going" bypass happened.
+        get { Paywall.unlockedForTesting || Paywall.entitlement() }
         set { Paywall.entitlement = { newValue } }
     }
 
