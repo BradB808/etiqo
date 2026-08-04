@@ -94,15 +94,26 @@ enum LanguageCatalog {
             let all = countriesByCode[code] ?? []
             guard !all.isEmpty else { return nil }
 
-            // A course whose words are already English teaches an English speaker nothing, and
-            // every exercise in it would be "what does *no* mean?" with the answer "no". English
-            // is 50 of 50; the circular guard would strip the course to nothing anyway, so it is
-            // cleaner never to offer it than to offer an empty one. Partly circular languages,
-            // Jamaican Patois at 26 of 50 and the other English creoles, stay: the words that do
-            // differ are worth teaching, and the guard drops the rest question by question.
-            let identical = lex.words.filter {
-                AnswerChecker.normalise($0.native) == AnswerChecker.normalise($0.english)
-            }.count
+            // A course built from a phrasebook whose words are already English teaches an English
+            // speaker nothing: every exercise would be "what does *no* mean?" with the answer
+            // "no". The English lexicon is 50 of 50 like that, so the phrasebook path is refused.
+            //
+            // An AUTHORED English course is a different thing and is offered. English is spoken in
+            // 61 of the 200 destinations, more than any other language here, and it is the most
+            // studied language in the world, so its absence was a hole rather than a decision. The
+            // circularity was never a property of English, only of translation shaped content
+            // pointed at itself. An authored course glosses "queue" as "a line of people waiting",
+            // which is a definition rather than a translation, and the circular guard passes it on
+            // its own merits without needing an exception.
+            //
+            // Partly circular languages, Jamaican Patois at 26 of 50 and the other English
+            // creoles, were always offered: the words that do differ are worth teaching, and the
+            // guard drops the rest question by question.
+            let identical = content.authoredCourse(code) == nil
+                ? lex.words.filter {
+                      AnswerChecker.normalise($0.native) == AnswerChecker.normalise($0.english)
+                  }.count
+                : 0
             guard identical < lex.words.count else { return nil }
 
             let rep = representative(for: code,

@@ -24,6 +24,78 @@
       "grammarCount": 9,
       "sentenceCount": 121,
       "verification": "single-pass"
+    },
+    {
+      "code": "english",
+      "file": "course-english",
+      "language": "English",
+      "depth": "standard",
+      "cefrCeiling": "A2",
+      "unitCount": 12,
+      "vocabCount": 357,
+      "grammarCount": 27,
+      "sentenceCount": 655,
+      "verification": "single-pass"
+    },
+    {
+      "code": "french",
+      "file": "course-french",
+      "language": "French",
+      "depth": "standard",
+      "cefrCeiling": "A1",
+      "unitCount": 12,
+      "vocabCount": 300,
+      "grammarCount": 28,
+      "sentenceCount": 684,
+      "verification": "single-pass"
+    },
+    {
+      "code": "german",
+      "file": "course-german",
+      "language": "German",
+      "depth": "standard",
+      "cefrCeiling": "A1",
+      "unitCount": 12,
+      "vocabCount": 300,
+      "grammarCount": 28,
+      "sentenceCount": 648,
+      "verification": "single-pass"
+    },
+    {
+      "code": "italian",
+      "file": "course-italian",
+      "language": "Italian",
+      "depth": "standard",
+      "cefrCeiling": "A1",
+      "unitCount": 12,
+      "vocabCount": 300,
+      "grammarCount": 29,
+      "sentenceCount": 646,
+      "verification": "single-pass"
+    },
+    {
+      "code": "portuguese",
+      "file": "course-portuguese",
+      "language": "Portuguese",
+      "depth": "standard",
+      "cefrCeiling": "A1",
+      "unitCount": 12,
+      "vocabCount": 307,
+      "grammarCount": 29,
+      "sentenceCount": 705,
+      "verification": "single-pass"
+    },
+    {
+      "code": "russian",
+      "file": "course-russian",
+      "language": "Russian",
+      "depth": "core",
+      "cefrCeiling": "A1",
+      "unitCount": 10,
+      "vocabCount": 273,
+      "grammarCount": 25,
+      "sentenceCount": 644,
+      "verification": "single-pass"
     }
   ]
 }

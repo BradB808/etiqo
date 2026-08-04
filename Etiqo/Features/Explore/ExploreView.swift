@@ -9,6 +9,13 @@ import SwiftUI
 // Performance note: all filtering, sorting and progress lookups happen exactly once per
 // body pass inside `ExploreModel`. Cards receive flat value types and never touch a store,
 // so scrolling 200 cells never re-runs a filter.
+//
+// That "once per body pass" is only cheap if body passes are rare, and typing made them
+// anything but. The field drove the model directly, so every keystroke lowercased 200 country
+// names in `ContentStore.search`, rebuilt an item for every survivor and re-sorted the lot,
+// between one letter and the next. The search field is the one control that fires a state
+// change per keypress, so it is the one that has to be damped. `RuleSearchView` already
+// learned this and its comment says the same thing.
 
 struct ExploreView: View {
     @Environment(ContentStore.self) private var content
@@ -16,6 +23,9 @@ struct ExploreView: View {
     @Environment(\.dynamicTypeSize) private var typeSize
 
     @State private var query = ""
+    /// What the model actually reads. Trails `query` by one short pause so a burst of typing
+    /// costs one rebuild rather than one per letter.
+    @State private var debouncedQuery = ""
     @State private var filter: ExploreFilter = .all
     @State private var sort: ExploreSort = .alphabetical
 
@@ -26,8 +36,12 @@ struct ExploreView: View {
             : [GridItem(.flexible(), spacing: CU.S.sm), GridItem(.flexible(), spacing: CU.S.sm)]
     }
 
-    private var trimmedQuery: String {
-        query.trimmingCharacters(in: .whitespacesAndNewlines)
+    private var trimmedQuery: String { debouncedQuery }
+
+    /// Clearing is not typing. The x button and "Clear" expect the list back at once, and waiting
+    /// out a debounce there reads as the tap having missed.
+    private var searchDebounce: Duration {
+        query.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty ? .zero : .milliseconds(180)
     }
 
     var body: some View {
@@ -58,6 +72,13 @@ struct ExploreView: View {
             ToolbarItem(placement: .topBarTrailing) { sortMenu }
         }
         .onChange(of: sort) { _, _ in Haptics.select() }
+        .task(id: query) {
+            let wait = searchDebounce
+            if wait > .zero {
+                guard (try? await Task.sleep(for: wait)) != nil else { return }
+            }
+            debouncedQuery = query.trimmingCharacters(in: .whitespacesAndNewlines)
+        }
         .etiqoDestinations()
     }
 
