@@ -123,106 +123,24 @@ struct LearnHomeView: View {
 
     // MARK: Empty state
 
+    /// The button and the rows, and nothing above them.
+    ///
+    /// There was a card here that explained what Learn is: a heading, and two counted paragraphs
+    /// about the two kinds of course. Every word of it was true and the whole thing was in the way.
+    /// Somebody opening this tab has already decided to learn a language, and the rows underneath
+    /// answer "which one" better than a paragraph about the offer ever did.
     private var emptyState: some View {
-        // Built once here and handed down. Every number on this card is read off it, and the rows
-        // under it are the same list, so counting twice would only be two chances to disagree.
         let catalogue = LanguageCatalog.summaries(content)
 
         return VStack(alignment: .leading, spacing: CU.S.md) {
-            VStack(alignment: .leading, spacing: CU.S.sm) {
-                Image(systemName: "character.bubble.fill")
-                    .font(.system(size: 30, weight: .semibold))
-                    .foregroundStyle(CU.C.brand)
-                Text("Start cold")
-                    .font(.cuTitle)
-                    .foregroundStyle(CU.C.text)
-                // Two offers, two paragraphs, both counted rather than written down. The old copy
-                // said "any of 119 languages" and had already gone quietly wrong once, when English
-                // was dropped for being entirely circular. It then went wrong a second way: it
-                // described the fifty word course as though it were the only kind there is.
-                if let authored = authoredLine(catalogue) {
-                    Text(authored)
-                        .font(.cuCallout)
-                        .foregroundStyle(CU.C.textSoft)
-                        .fixedSize(horizontal: false, vertical: true)
-                }
-                Text(essentialsLine(catalogue))
-                    .font(.cuCallout)
-                    .foregroundStyle(CU.C.textSoft)
-                    .fixedSize(horizontal: false, vertical: true)
-                PrimaryButton(title: "Choose a language", symbol: "globe") { showingPicker = true }
-                    .padding(.top, CU.S.xs)
-            }
-            .padding(CU.S.md)
-            .frame(maxWidth: .infinity, alignment: .leading)
-            .cuCard(radius: CU.R.lg)
+            PrimaryButton(title: "Choose a language", symbol: "globe") { showingPicker = true }
 
-            SectionHeader(title: "Opens the most borders",
-                          subtitle: "The honest number, counted from the library")
+            SectionHeader(title: "Opens the most borders", subtitle: nil)
             ForEach(LanguageCatalog.mostUseful(catalogue, limit: 5)) { summary in
                 CourseRow(summary: summary, started: false, progress: nil) { pick(summary) }
             }
         }
     }
-
-    /// What the authored courses are, in their own words and their own numbers.
-    ///
-    /// Nil when nothing has been authored yet, so the card silently loses a paragraph rather than
-    /// claiming "0 of 118". Everything printed comes from `courses-manifest.json`, which is the
-    /// same file the picker reads, so this line cannot drift from the rows below it.
-    private func authoredLine(_ catalogue: [CourseSummary]) -> String? {
-        let authored = catalogue.filter(\.hasAuthoredCourse)
-        guard !authored.isEmpty else { return nil }
-
-        let alone = authored.count == 1
-        let opening = "\(authored.count) of the \(catalogue.count) languages here "
-            + (alone ? "has a course of its own" : "have a course of their own")
-
-        // Deepest by vocabulary, with sentences breaking a tie. Naming the strongest course by
-        // name is the only honest way to say how deep this can go: an average across two courses
-        // would describe neither of them.
-        let entries = authored.compactMap { content.courseManifest?.entry($0.code) }
-        guard let deepest = entries.max(by: {
-            ($0.vocabCount, $0.sentenceCount) < ($1.vocabCount, $1.sentenceCount)
-        }), deepest.unitCount > 0, deepest.vocabCount > 0,
-            deepest.grammarCount > 0, deepest.sentenceCount > 0 else {
-            return opening + "."
-        }
-
-        return opening + ". \(deepest.language) is the deepest: "
-            + "\(count(deepest.unitCount, "unit")) and \(count(deepest.sentenceCount, "sentence")) "
-            + "built from \(count(deepest.vocabCount, "word")) and "
-            + "\(count(deepest.grammarCount, "grammar point")), "
-            + "none of it tested before it has been taught."
-    }
-
-    /// The other kind of course, said without apology. Most languages are here, and for someone
-    /// flying on Tuesday this is the right offer rather than a shortfall.
-    private func essentialsLine(_ catalogue: [CourseSummary]) -> String {
-        let pace = "Every stop is about three minutes."
-        let rest = catalogue.filter { !$0.hasAuthoredCourse }
-        guard !rest.isEmpty else { return pace }
-
-        let lead = rest.count == catalogue.count
-            ? "All \(catalogue.count) languages here give you"
-            : "The other \(rest.count) give you"
-        // The phrasebook is the same length in every language today, so the number is real. If it
-        // ever stops being the same length the sentence drops the number rather than picking one
-        // language's count and printing it over the others.
-        let sizes = Set(rest.compactMap { content.lexicon($0.code)?.words.count })
-        let offer: String
-        if sizes.count == 1, let words = sizes.first, words > 0 {
-            offer = "the traveller's \(words) words"
-        } else {
-            offer = "the traveller's essentials"
-        }
-
-        return "\(lead) \(offer): the greetings, numbers, directions and please-and-thank-you you "
-            + "will actually use. Not a course, and still the thing you want in your pocket when "
-            + "you land. \(pace)"
-    }
-
-    private func count(_ n: Int, _ noun: String) -> String { "\(n) \(noun)\(n == 1 ? "" : "s")" }
 
     // MARK: Header
 
