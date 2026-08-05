@@ -1,10 +1,10 @@
 # Privacy Policy
 
-Last updated: 1 August 2026
+Last updated: 5 August 2026
 
 ## The short version
 
-> Etiqo does not collect anything about you. There is no account, no server, no analytics, and no internet connection. What Etiqo knows about your learning stays on your iPhone, and deleting the app deletes all of it.
+> Etiqo does not collect anything about you. There is no account, no server and no analytics. What Etiqo knows about your learning stays on your iPhone, and deleting the app deletes all of it. The one time Etiqo talks to the network is when you buy or restore the full course, and that conversation is between your iPhone and Apple.
 
 That is the whole policy in one paragraph. The rest of this page explains it properly, because you deserve the detail and not just the reassurance.
 
@@ -33,13 +33,23 @@ All of that lives in a single file inside Etiqo's own private storage area on yo
 
 We want to be specific here, because "we respect your privacy" is easy to say and hard to check.
 
-- Etiqo makes no network requests. Not one. The app has no networking code in it at all, which is why it works in aeroplane mode and in a country where your phone has no signal.
+- Etiqo makes no network requests of its own. Every country, phrase and lesson is bundled inside the app, which is why it works in aeroplane mode and in a country where your phone has no signal. The single exception is the purchase, described under "Buying the full course" below, and that request is made by Apple's own software on your behalf.
 - There is no Etiqo server. There is nothing for your data to be sent to.
 - There is no account, no sign in, no email address, no password.
 - There are no analytics, no crash reporting, no advertising, and no third party SDKs of any kind embedded in the app.
 - Etiqo does not use the advertising identifier (IDFA) and does not track you across apps or websites. You will never see the App Tracking Transparency prompt, because there is nothing to ask you about.
 - Etiqo never asks for your location, camera, microphone, contacts, photos, health data, or notifications.
 - We do not sell your data, share it, rent it, or hand it to data brokers. We could not if we wanted to, because we never receive it.
+
+## Buying the full course
+
+Etiqo's language courses are free for the first three units of every language. Unlocking the rest is a single purchase, made once, that never expires.
+
+That purchase runs through Apple's in-app purchase system, and it is the only part of Etiqo that uses the network. When you tap to buy, or tap Restore, your iPhone contacts Apple to fetch the price, take the payment and confirm the result. We are not in the middle of that. We never see your name, your Apple Account, your email address, your card, or your billing address, and Apple does not pass them to us.
+
+Etiqo does not even keep a note of the result. Whether the course is unlocked is not written to your progress file or anywhere else on your device; the app asks Apple's own on-device records each time it launches and takes the answer from there. So there is no purchase record of ours to leak, and none to keep after you delete the app.
+
+Because the purchase belongs to your Apple Account rather than to any record we hold, tapping Restore is what recovers it on a new iPhone, or after deleting and reinstalling. Apple describes what it collects when you buy something in its own privacy policy at apple.com/legal/privacy.
 
 ## Why we store what we store
 

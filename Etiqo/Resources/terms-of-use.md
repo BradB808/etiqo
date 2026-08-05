@@ -1,6 +1,6 @@
 # Terms of Use
 
-Last updated: 1 August 2026
+Last updated: 5 August 2026
 
 These terms are the deal between you and Brad Brunton for using Etiqo. By using the app you are agreeing to them. We have tried to write them in plain English, because terms you cannot read are not really terms at all.
 
@@ -26,7 +26,7 @@ Where Etiqo describes laws on alcohol, drugs, religious observance, dress, relat
 
 ## What Etiqo is
 
-Etiqo is a learning app about cultural norms, etiquette and local rules across roughly 200 countries. It runs entirely on your device, with all its content bundled inside. It does not connect to the internet.
+Etiqo is a learning app about cultural norms, etiquette and local rules across roughly 200 countries, with language courses alongside them. It runs on your device, with all its content bundled inside, and it works with no signal. The only part that uses the network is the purchase described under "Price" below, which Apple handles.
 
 ## Your licence to use Etiqo
 
@@ -43,7 +43,7 @@ Please do not:
 
 ## Your data
 
-Etiqo collects nothing about you. Your learning progress is stored only on your device, and you can erase it at any time from Settings. The Privacy Policy explains all of this in full and is part of these terms.
+Etiqo collects nothing about you. Your learning progress is stored only on your device, and you can erase it at any time from Settings. If you buy the full course, Apple processes the payment and we never see who you are. The Privacy Policy explains all of this in full and is part of these terms.
 
 ## Who owns what
 
@@ -53,7 +53,15 @@ Etiqo also builds on work by others, used under their licences. The Acknowledgem
 
 ## Price
 
-Etiqo is currently free, with no purchases and no subscriptions. If that ever changes, we will make the price and what you get for it clear before you pay anything, and Apple will handle the transaction under its own terms.
+Etiqo is free to download, and the whole cultural side of the app — every country, every rule, the quizzes, the badges — is free with no purchase of any kind.
+
+The language courses are free for the first three units of every language. Unlocking the rest of every language is a single purchase, made once. It is not a subscription, there is nothing to cancel, and it does not expire. The price is shown to you in the app before you buy, in your own currency, and you will not be charged anything you have not agreed to on that screen.
+
+Apple takes the payment under its own terms, and the purchase is attached to your Apple Account rather than to any account with us. That is what makes **Restore** work: on a new iPhone, or after deleting and reinstalling, tapping Restore brings the unlock back at no further cost. We do not hold a record of your purchase, so Restore is the route, not writing to us.
+
+Refunds are handled by Apple, not by us, through reportaproblem.apple.com. We cannot issue one, reverse one, or see whether you have asked for one. If a refund is granted, the unlock ends with it.
+
+If the price ever changes, that change applies to new purchases. It does not reach back into one you have already made.
 
 ## If something goes wrong
 
