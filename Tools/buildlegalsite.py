@@ -17,9 +17,12 @@ outside that subset raises rather than being silently dropped.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import html
 import pathlib
 import re
+import shutil
+import subprocess
 import sys
 
 REPO = pathlib.Path(__file__).resolve().parent.parent
@@ -33,6 +36,45 @@ PAGES = [
     ("terms-of-use.md", "terms.html", "Terms of Use"),
     ("acknowledgements.md", "acknowledgements.html", "Acknowledgements"),
 ]
+
+# Screenshots are content-hashed into their filenames. Without that, a browser that cached a bad
+# image keeps showing it after the fix is deployed, and the only advice available is "clear your
+# cache" — which is not advice, it is an apology. A changed image means a changed URL, so a stale
+# copy can never be served.
+SHOTS_SRC = pathlib.Path(
+    "/private/tmp/claude-501/-Users-bradb-Coding/04214f2e-61f2-4d94-be40-48d2a34f577d"
+    "/scratchpad/appstore-shots"
+)
+OUT_DIR = DEFAULT_OUT
+SHOT_WIDTH = 620
+SHOTS = ["01-explore", "02-learn", "03-lesson", "04-languages", "05-country", "06-profile"]
+
+
+def build_shots(src_dir: pathlib.Path, out_dir: pathlib.Path) -> dict[str, str]:
+    """Resize the App Store PNGs to web JPEGs with content-hashed names. Returns stem -> filename."""
+    shots_dir = out_dir / "shots"
+    shots_dir.mkdir(parents=True, exist_ok=True)
+    for stale in shots_dir.glob("*.jpg"):
+        stale.unlink()
+
+    names: dict[str, str] = {}
+    for stem in SHOTS:
+        src = src_dir / f"{stem}.png"
+        if not src.exists():
+            raise SystemExit(f"missing screenshot: {src}")
+        tmp = shots_dir / f".{stem}.tmp.jpg"
+        # --resampleWidth, NOT -Z. -Z is resampleHeightWidthMax and scales the LONGEST side, which
+        # on a portrait screenshot silently produces a 285-wide image instead of a 620-wide one.
+        subprocess.run(
+            ["sips", "--resampleWidth", str(SHOT_WIDTH), "-s", "format", "jpeg",
+             "-s", "formatOptions", "82", str(src), "--out", str(tmp)],
+            check=True, capture_output=True,
+        )
+        digest = hashlib.sha256(tmp.read_bytes()).hexdigest()[:8]
+        final = shots_dir / f"{stem}.{digest}.jpg"
+        shutil.move(tmp, final)
+        names[stem] = final.name
+    return names
 
 # Anything a reviewer can reach must not need a login, must not show an interstitial, and must not
 # 404. That rules out raw.githubusercontent.com, Gists, Notion and Google Docs links. Plain static
@@ -123,18 +165,30 @@ SHELL = """<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title} &middot; Etiqo</title>
-<meta name="description" content="{title} for Etiqo, a travel etiquette and language app for iPhone.">
+<meta name="description" content="{description}">
+<meta property="og:title" content="{title} &middot; Etiqo">
+<meta property="og:description" content="{description}">
+<meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='14' font-size='14'>&#127757;</text></svg>">
 <style>
 :root {{
   --bg: #fdfcfa; --fg: #1c1b19; --muted: #57534e; --rule: #e7e5e1;
-  --accent: #1f5f4f; --quote-bg: #f4f2ee;
+  --accent: #a8431d; --quote-bg: #f4f2ee; --card: #ffffff;
+  --ink: #17120f;
 }}
 @media (prefers-color-scheme: dark) {{
   :root {{
-    --bg: #14130f; --fg: #eeece6; --muted: #a8a29a; --rule: #2e2c27;
-    --accent: #7fc7ad; --quote-bg: #1d1b16;
+    --bg: #14120f; --fg: #eeece6; --muted: #a8a29a; --rule: #2e2b26;
+    --accent: #e8845a; --quote-bg: #1d1a16; --card: #1c1916;
   }}
+}}
+:root[data-theme="dark"] {{
+  --bg: #14120f; --fg: #eeece6; --muted: #a8a29a; --rule: #2e2b26;
+  --accent: #e8845a; --quote-bg: #1d1a16; --card: #1c1916;
+}}
+:root[data-theme="light"] {{
+  --bg: #fdfcfa; --fg: #1c1b19; --muted: #57534e; --rule: #e7e5e1;
+  --accent: #a8431d; --quote-bg: #f4f2ee; --card: #ffffff;
 }}
 * {{ box-sizing: border-box; }}
 body {{
@@ -172,9 +226,71 @@ footer a {{ color: var(--muted); }}
 .cards a:hover, .cards a:focus {{ border-color: var(--accent); }}
 .cards strong {{ display: block; margin-bottom: .3rem; color: var(--accent); }}
 .cards span {{ color: var(--muted); font-size: .9rem; }}
+
+/* ---- landing page ------------------------------------------------------ */
+/* Only index.html carries `.home`, so the document pages keep their narrow measure. */
+.home .wrap {{ max-width: none; padding: 0; }}
+.home footer {{ max-width: 42rem; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }}
+/* The nav sits ON the hero rather than above it, so the dark band starts at the top of the page
+   instead of leaving a pale strip that reads as a rendering mistake. */
+.home nav {{ position: absolute; top: 0; left: 0; right: 0; z-index: 3; border: 0;
+  max-width: 64rem; margin: 0 auto; padding: 1.75rem 1.25rem; }}
+.home nav a {{ color: #b8ab9d; }}
+.home nav a.brand {{ color: #fff; }}
+.home nav a:hover, .home nav a:focus {{ color: #fff; }}
+.home .wrap {{ position: relative; }}
+
+.hero {{ background: linear-gradient(170deg, #241b16 0%, #17120f 55%, #100d0b 100%);
+  color: #f6f2ec; padding: 7rem 1.25rem 0; text-align: center; overflow: hidden; }}
+.hero-inner {{ max-width: 46rem; margin: 0 auto; }}
+.hero h1 {{ font-size: clamp(3rem, 12vw, 5.5rem); letter-spacing: -.04em; margin: 0 0 1rem;
+  line-height: 1; color: #fff; }}
+.hero p.tag {{ font-size: clamp(1.05rem, 3.2vw, 1.35rem); line-height: 1.5; color: #d8cfc4;
+  margin: 0 auto 2rem; max-width: 34rem; }}
+.badge {{ display: inline-block; border: 1px solid #4a3f36; border-radius: 999px;
+  padding: .6rem 1.4rem; color: #e9dfd3; font-size: .95rem; margin-bottom: 3rem; }}
+.badge strong {{ color: #fff; }}
+
+/* A device frame drawn in CSS. No image asset, so nothing to go stale or 404. */
+.phone {{ width: min(310px, 74vw); margin: 0 auto; border-radius: 3rem; padding: .55rem;
+  background: linear-gradient(160deg, #4a423b, #221d19); box-shadow: 0 2.5rem 5rem rgba(0,0,0,.45);
+  position: relative; }}
+/* Three defences against the same bug, because it shipped once already and it is the kind a
+   reader sees instantly. `height: auto` stops the HTML height attribute being honoured literally
+   against the CSS width. `aspect-ratio` pins the box to the real device shape whatever file
+   arrives. `object-fit: cover` means a wrong-sized image crops rather than distorts. */
+.phone img {{ display: block; width: 100%; height: auto; border-radius: 2.5rem;
+  aspect-ratio: 1320 / 2868; object-fit: cover; }}
+/* No drawn notch. The screenshots are full captures and already contain the status bar and the
+   Dynamic Island, so a CSS pill on top of them renders as two notches. */
+.hero .phone {{ margin-bottom: -4rem; }}
+
+.features {{ max-width: 64rem; margin: 0 auto; padding: 7rem 1.25rem 2rem; }}
+.feature {{ display: grid; gap: 2.5rem; align-items: center; margin-bottom: 6rem;
+  grid-template-columns: 1fr; }}
+.feature .copy h2 {{ font-size: clamp(1.6rem, 5vw, 2.2rem); margin: 0 0 .75rem;
+  letter-spacing: -.02em; }}
+.feature .copy p {{ font-size: 1.08rem; color: var(--muted); margin: 0 0 .6rem; }}
+.feature .kicker {{ display: inline-block; font-size: .78rem; letter-spacing: .09em;
+  text-transform: uppercase; color: var(--accent); font-weight: 700; margin-bottom: .6rem; }}
+@media (min-width: 48rem) {{
+  .feature {{ grid-template-columns: 1fr 1fr; gap: 4rem; }}
+  .feature.flip .copy {{ order: 2; }}
+}}
+
+.closer {{ background: var(--quote-bg); border-top: 1px solid var(--rule);
+  padding: 4rem 1.25rem; text-align: center; }}
+.closer h2 {{ margin: 0 0 .75rem; font-size: clamp(1.5rem, 5vw, 2rem); }}
+.closer p {{ max-width: 34rem; margin: 0 auto; color: var(--muted); }}
+.facts {{ display: flex; flex-wrap: wrap; justify-content: center; gap: 2.5rem 3.5rem;
+  max-width: 52rem; margin: 3rem auto 1rem; padding: 0; list-style: none; }}
+.facts li {{ margin: 0; }}
+.facts b {{ display: block; font-size: clamp(1.8rem, 6vw, 2.6rem); letter-spacing: -.03em;
+  line-height: 1; color: var(--accent); }}
+.facts span {{ font-size: .9rem; color: var(--muted); }}
 </style>
 </head>
-<body>
+<body class="{bodyclass}">
 <div class="wrap">
 <nav>
   <a class="brand" href="./">Etiqo</a>
@@ -228,21 +344,101 @@ removes it too. The <a href="./privacy.html">Privacy Policy</a> sets out the det
 in a country where your phone has no data.</p>
 """
 
-INDEX_BODY = """<h1>Etiqo</h1>
-<p>Etiqo teaches you how to behave somewhere you have never been: the greetings, the table, the
-dress, the gestures that land badly, and the local rules worth knowing before you arrive. Roughly 200
-countries, plus language courses, all of it usable with no signal.</p>
-<p>This site holds the documents that go with the app, and the way to reach a human.</p>
-<ul class="cards">
-<li><a href="./support.html"><strong>Support</strong><span>Restore a purchase, report something wrong, or ask a question</span></a></li>
-<li><a href="./privacy.html"><strong>Privacy Policy</strong><span>What stays on your iPhone, and why nothing leaves it</span></a></li>
-<li><a href="./terms.html"><strong>Terms of Use</strong><span>The deal, the disclaimers, and what the purchase covers</span></a></li>
-<li><a href="./acknowledgements.html"><strong>Acknowledgements</strong><span>The open data and open source Etiqo is built on</span></a></li>
-</ul>
+# The landing page. `.home .wrap` is unconstrained, so these full-bleed sections can sit inside the
+# shared shell without closing it, and the document pages keep their narrow measure untouched.
+INDEX_BODY = """<section class="hero">
+  <div class="hero-inner">
+    <h1>Etiqo</h1>
+    <p class="tag">Know how to behave somewhere you have never been. 200 countries, the rules
+    that actually matter, and the language to go with them.</p>
+    <p class="badge">Coming soon to the <strong>App Store</strong></p>
+  </div>
+  <div class="phone"><img src="./shots/{s_country}" alt="Etiqo showing Japan: harmony first, read the room before you speak" width="620" height="1347" decoding="async" loading="eager"></div>
+</section>
+
+<section class="features">
+
+  <div class="feature">
+    <div class="copy">
+      <span class="kicker">Explore</span>
+      <h2>Two hundred countries, read before you land</h2>
+      <p>Greetings, the table, dress, gestures, money, and the local rules worth knowing. Written
+      as what to expect and what will be expected of you, never as a claim about a people.</p>
+      <p>Every country is bundled inside the app, so it opens on the plane and in a country where
+      your phone has no data.</p>
+    </div>
+    <div class="phone"><img src="./shots/{s_explore}" alt="The Explore tab, browsing countries by continent" width="620" height="1347" decoding="async" loading="lazy"></div>
+  </div>
+
+  <div class="feature flip">
+    <div class="copy">
+      <span class="kicker">Learn</span>
+      <h2>A real course, not a phrasebook</h2>
+      <p>Language courses that build: vocabulary, sentences, a grammar pack, and a route you work
+      through stop by stop. Nothing is ever tested before it has been taught.</p>
+      <p>Non-Latin scripts are taught properly. Start Japanese and you learn hiragana first,
+      arriving a few characters at a time, exactly when the words need them.</p>
+    </div>
+    <div class="phone"><img src="./shots/{s_learn}" alt="A Japanese course in progress, showing the route through hiragana" width="620" height="1347" decoding="async" loading="lazy"></div>
+  </div>
+
+  <div class="feature">
+    <div class="copy">
+      <span class="kicker">Practice</span>
+      <h2>Short lessons that get harder</h2>
+      <p>Read it, hear it, choose it, then build it. Words come back on a spaced schedule, and the
+      questions get more demanding as you hold on to them.</p>
+      <p>Every course speaks out loud, so you hear a word before you are asked to use it.</p>
+    </div>
+    <div class="phone"><img src="./shots/{s_lesson}" alt="A lesson asking what konnichiwa means" width="620" height="1347" decoding="async" loading="lazy"></div>
+  </div>
+
+  <div class="feature flip">
+    <div class="copy">
+      <span class="kicker">119 languages</span>
+      <h2>Pick by where you are going</h2>
+      <p>Languages are ranked by how many destinations they open, not by how popular they are. Each
+      one says plainly how deep it goes, so you know before you start whether you are getting a
+      full course or the traveller essentials.</p>
+      <p>Traveller essentials are free in all 119.</p>
+    </div>
+    <div class="phone"><img src="./shots/{s_languages}" alt="Choosing a language, ranked by how many destinations each opens" width="620" height="1347" decoding="async" loading="lazy"></div>
+  </div>
+
+  <div class="feature">
+    <div class="copy">
+      <span class="kicker">Cultural profile</span>
+      <h2>How things tend to work here</h2>
+      <p>Formality, punctuality, directness, personal space. The dimensions that decide whether you
+      read as polite or as rude, on a scale you can compare between two countries at a glance.</p>
+      <p>Then a quiz, once you have read enough to have earned it.</p>
+    </div>
+    <div class="phone"><img src="./shots/{s_profile}" alt="Japan's cultural profile: formality, punctuality, directness" width="620" height="1347" decoding="async" loading="lazy"></div>
+  </div>
+
+</section>
+
+<section class="closer">
+  <h2>No account. No tracking. No signal needed.</h2>
+  <p>Etiqo has no sign-in, no server and no analytics. Everything it knows about your learning stays
+  on your iPhone, and deleting the app deletes all of it.</p>
+  <ul class="facts">
+    <li><b>200</b><span>countries</span></li>
+    <li><b>5,520</b><span>rules</span></li>
+    <li><b>2,270</b><span>quiz questions</span></li>
+    <li><b>119</b><span>languages</span></li>
+  </ul>
+</section>
+
+<p style="max-width:42rem;margin:3rem auto 0;padding:0 1.25rem;color:var(--muted);font-size:.95rem">
+Etiqo is educational, not authoritative. Laws and customs change, they vary within a country, and we
+can be wrong. Always check official guidance before you rely on anything here for a real trip. The
+<a href="./terms.html">Terms of Use</a> set this out in full.
+</p>
 """
 
 
-def build() -> dict[str, str]:
+def build(out: pathlib.Path = DEFAULT_OUT) -> dict[str, str]:
     """Returns filename -> html for every page on the site."""
     site: dict[str, str] = {}
 
@@ -259,12 +455,23 @@ def build() -> dict[str, str]:
         ):
             raise SystemExit(f"{src_name} has no 'Last updated' line; refusing to publish it")
 
-        site[out_name] = SHELL.format(title=title, body=render(md), email=SUPPORT_EMAIL)
+        site[out_name] = SHELL.format(
+            title=title, body=render(md), email=SUPPORT_EMAIL, bodyclass="doc",
+            description=f"{title} for Etiqo, a travel etiquette and language app for iPhone.",
+        )
 
     site["support.html"] = SHELL.format(
-        title="Support", body=SUPPORT_BODY.format(email=SUPPORT_EMAIL), email=SUPPORT_EMAIL
+        title="Support", body=SUPPORT_BODY.format(email=SUPPORT_EMAIL), email=SUPPORT_EMAIL,
+        bodyclass="doc",
+        description="Support for Etiqo: restoring a purchase, refunds, reporting something wrong.",
     )
-    site["index.html"] = SHELL.format(title="Etiqo", body=INDEX_BODY, email=SUPPORT_EMAIL)
+    shots = build_shots(SHOTS_SRC, out)
+    site["index.html"] = SHELL.format(
+        title="Etiqo", email=SUPPORT_EMAIL, bodyclass="home",
+        body=INDEX_BODY.format(**{f"s_{k.split('-', 1)[1]}": v for k, v in shots.items()}),
+        description=("Know how to behave somewhere you have never been. 200 countries, the rules "
+                     "that matter, and the language to go with them. Works with no signal."),
+    )
     # Tells GitHub Pages to serve the files as-is rather than running them through Jekyll, which
     # would drop anything beginning with an underscore.
     site[".nojekyll"] = ""
@@ -277,7 +484,7 @@ def main() -> int:
     ap.add_argument("--check", action="store_true", help="verify only, write nothing")
     args = ap.parse_args()
 
-    site = build()
+    site = build(args.out)
 
     if args.check:
         stale = [
