@@ -577,7 +577,7 @@ enum Paywall {
     /// This is not defended by discipline. `GameSelfTest` fails outright while it is true, and the
     /// harness is run before every submission, so the tripwire is what catches it rather than
     /// somebody remembering. Flip it to false, watch the harness go green, then archive.
-    static let unlockedForTesting = true
+    static let unlockedForTesting = false
 
     /// The whole app's answer to "has the full course been paid for?".
     ///
