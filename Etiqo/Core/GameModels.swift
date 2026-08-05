@@ -1259,6 +1259,18 @@ struct Course: Identifiable, Hashable {
     let latinKey: String?
     let phrases: [AttributedPhrase]
 
+    /// Nil for a course generated from the fifty word lexicon, set for one built from an authored
+    /// `course-<code>.json`. Ninety eight of the 119 languages are nil today.
+    ///
+    /// This is what the paywall is scoped to, and it is the reason the field exists at all. The
+    /// unlock sells authored courses; a phrasebook language is free end to end, because five paid
+    /// units containing twenty five more words out of the same fifty is not a thing to charge for.
+    /// See `Paywall.computeFreeLegIds`.
+    let depth: CourseDepth?
+
+    /// Whether this course was authored rather than generated. The paywall's only question.
+    var isAuthored: Bool { depth != nil }
+
     var id: String { code }
 
     /// The writing system, in English and in its own characters. These are the script's names,
@@ -1385,7 +1397,9 @@ extension Course {
                       scripts: [],
                       latinVariant: nil,
                       latinKey: nil,
-                      phrases: [])
+                      phrases: [],
+                      // Authored, so SwiftUI previews of the path render the locked states.
+                      depth: .standard)
     }()
 }
 

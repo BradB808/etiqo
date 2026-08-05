@@ -617,6 +617,20 @@ enum Paywall {
     }
 
     private static func computeFreeLegIds(for course: Course) -> Set<String> {
+        // A phrasebook language is free end to end, and this is the first thing checked because it
+        // decides 98 of the 119.
+        //
+        // Every language gets an eight unit route whether or not anybody authored a course for it,
+        // because `CourseBuilder.build` lays the same spine over the fifty word lexicon. Charging
+        // for units four to eight of that spine would be charging for twenty five more words out of
+        // the same fifty, on a row the picker has already labelled "Traveller essentials, 50 words".
+        // It is defensible and it is not worth defending: it is the likeliest refund in the app and
+        // the one claim a reviewer could read as overselling under guideline 2.3.1.
+        //
+        // So the unlock sells authored courses. That also keeps the promise self maintaining: a
+        // language authored later becomes paid content the day its JSON lands, with no edit here.
+        guard course.isAuthored else { return Set(course.legs.map(\.id)) }
+
         let units = course.units
         // The degenerate case is stated rather than left to `prefix` to decide silently: a course
         // with three units or fewer has nothing to sell, so Departure is free too instead of being

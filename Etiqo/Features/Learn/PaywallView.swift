@@ -104,11 +104,11 @@ struct PaywallView: View {
 
     private var titleBlock: some View {
         VStack(alignment: .leading, spacing: CU.S.xxs) {
-            Text("Unlock every unit")
+            Text("Unlock every course")
                 .font(.cuTitle)
                 .foregroundStyle(CU.C.text)
                 .fixedSize(horizontal: false, vertical: true)
-            Text("The first three units of every language are free, always. This is for everything after them.")
+            Text("The first three units of every course are free, always. This is for everything after them.")
                 .font(.cuBody)
                 .foregroundStyle(CU.C.textSoft)
                 .fixedSize(horizontal: false, vertical: true)
@@ -121,8 +121,13 @@ struct PaywallView: View {
             // No count of courses. It would have to be read from the catalog to stay true, that
             // read walks 200 destinations, and a stale literal on the one screen that must not
             // overstate the offer is not worth the sentence.
+            //
+            // "Course", not "language", and the distinction is load bearing rather than fussy. The
+            // picker lists 119 languages and only 21 of them are authored courses; the other 98 are
+            // the fifty word phrasebook and are now free end to end. Saying "every language" here
+            // would promise 119 courses that do not exist. See `Paywall.computeFreeLegIds`.
             row("books.vertical.fill",
-                "Every unit, every language",
+                "Every course, start to finish",
                 "Every unit of every language course, including courses added later.")
             row("checkmark.seal.fill",
                 "One payment, not a subscription",
@@ -302,7 +307,7 @@ struct PaywallView: View {
                     .foregroundStyle(CU.C.text)
                     .multilineTextAlignment(.center)
                     .fixedSize(horizontal: false, vertical: true)
-                Text("Every unit in every language. Thank you.")
+                Text("Every course, start to finish. Thank you.")
                     .font(.cuBody)
                     .foregroundStyle(CU.C.textSoft)
                     .multilineTextAlignment(.center)

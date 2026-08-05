@@ -426,7 +426,9 @@ enum CourseBuilder {
                       scripts: scripts,
                       latinVariant: latinVariant,
                       latinKey: latinKey,
-                      phrases: phrases)
+                      phrases: phrases,
+                      // Generated from the lexicon, so it claims no depth and is free end to end.
+                      depth: nil)
     }
 
     // MARK: Authored entry point
@@ -698,7 +700,8 @@ enum CourseBuilder {
                       scripts: scripts,
                       latinVariant: latinVariant,
                       latinKey: latinKey,
-                      phrases: phrases)
+                      phrases: phrases,
+                      depth: file.depth)
     }
 
     // MARK: Authored content, in the engine's own types
