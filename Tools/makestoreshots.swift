@@ -19,7 +19,19 @@ import CoreGraphics
 import CoreText
 import UniformTypeIdentifiers
 
-let W = 1320, H = 2868
+// Both accepted portrait sizes are produced, because App Store Connect shows the 6.5" row expanded
+// and the 6.9" row COLLAPSED, so the obvious place to drop a file is the one that rejects the
+// larger size. Filling the 6.9" row is still the better move (one upload serves 6.5", 6.7" and
+// 6.9"), but having both means picking the wrong row costs nothing.
+//   6.9" accepts 1260x2736, 1320x2868, 1290x2796
+//   6.5" accepts 1242x2688, 1284x2778
+// Read off the live media manager on 5 August 2026, not from documentation.
+let SIZES: [(name: String, w: Int, h: Int)] = [
+    ("6.9-inch", 1320, 2868),
+    ("6.5-inch", 1284, 2778),
+]
+
+var W = 1320, H = 2868
 
 func rgb(_ hex: UInt32, _ a: CGFloat = 1) -> CGColor {
     CGColor(srgbRed: CGFloat((hex >> 16) & 0xFF) / 255,
@@ -85,13 +97,14 @@ func drawText(_ ctx: CGContext, _ text: String, font: CTFont, colour: CGColor,
     ]
     let attributed = NSAttributedString(string: text, attributes: attrs)
     let setter = CTFramesetterCreateWithAttributedString(attributed)
-    let bounds = CGSize(width: CGFloat(W) - 200, height: 1400)
+    let bounds = CGSize(width: CGFloat(W) - 200 * (CGFloat(W) / 1320.0), height: 1400)
     let size = CTFramesetterSuggestFrameSizeWithConstraints(
         setter, CFRangeMake(0, 0), nil, bounds, nil)
 
     // The context is y-up, so a box positioned by its top edge has its origin at top minus height.
-    let rect = CGRect(x: 100, y: CGFloat(H) - topY - size.height,
-                      width: CGFloat(W) - 200, height: size.height)
+    let inset = 100 * (CGFloat(W) / 1320.0)
+    let rect = CGRect(x: inset, y: CGFloat(H) - topY - size.height,
+                      width: CGFloat(W) - inset * 2, height: size.height)
     let frame = CTFramesetterCreateFrame(setter, CFRangeMake(0, 0),
                                          CGPath(rect: rect, transform: nil), nil)
     CTFrameDraw(frame, ctx)
@@ -113,9 +126,18 @@ let outDir = URL(fileURLWithPath: args[2])
 try? FileManager.default.createDirectory(at: outDir, withIntermediateDirectories: true)
 
 let space = CGColorSpace(name: CGColorSpace.sRGB)!
-var made = 0
+var made = 0, wanted = 0
 
-for (i, p) in panels.enumerated() {
+for size in SIZES {
+  W = size.w; H = size.h
+  // Every measurement below is expressed against the canvas width, so one layout serves both sizes
+  // instead of a second set of hand-tuned numbers that can drift from the first.
+  let k = CGFloat(W) / 1320.0
+  let sizeDir = outDir.appendingPathComponent(size.name)
+  try? FileManager.default.createDirectory(at: sizeDir, withIntermediateDirectories: true)
+
+  for (i, p) in panels.enumerated() {
+    wanted += 1
     guard let shot = loadImage(inDir.appendingPathComponent("\(p.file).png")) else {
         print("SKIP  \(p.file): source not found")
         continue
@@ -145,33 +167,36 @@ for (i, p) in panels.enumerated() {
     if let glow = CGGradient(colorsSpace: space,
                              colors: [rgb(p.ink, 0.13), rgb(p.ink, 0)] as CFArray,
                              locations: [0, 1]) {
-        ctx.drawRadialGradient(glow, startCenter: CGPoint(x: CGFloat(W) / 2, y: CGFloat(H) - 560),
-                               startRadius: 0, endCenter: CGPoint(x: CGFloat(W) / 2, y: CGFloat(H) - 560),
-                               endRadius: 900, options: [])
+        ctx.drawRadialGradient(glow, startCenter: CGPoint(x: CGFloat(W) / 2, y: CGFloat(H) - 560 * k),
+                               startRadius: 0, endCenter: CGPoint(x: CGFloat(W) / 2, y: CGFloat(H) - 560 * k),
+                               endRadius: 900 * k, options: [])
     }
 
     // ---- headline and subhead -------------------------------------------
-    let hHeight = drawText(ctx, p.headline, font: roundedFont(132, .heavy), colour: rgb(p.ink),
-                           topY: 300, lineGap: 8, tracking: -3.5)
-    drawText(ctx, p.sub, font: roundedFont(50, .medium), colour: rgb(p.ink, 0.72),
-             topY: 300 + hHeight + 46, lineGap: 0, tracking: -0.4)
+    let hHeight = drawText(ctx, p.headline, font: roundedFont(132 * k, .heavy), colour: rgb(p.ink),
+                           topY: 300 * k, lineGap: 8 * k, tracking: -3.5 * k)
+    drawText(ctx, p.sub, font: roundedFont(50 * k, .medium), colour: rgb(p.ink, 0.72),
+             topY: 300 * k + hHeight + 46 * k, lineGap: 0, tracking: -0.4 * k)
 
     // ---- device ----------------------------------------------------------
     // Deliberately runs off the bottom edge. A whole phone floating in the middle wastes the panel
     // and makes the screen smaller than the thing it is meant to show.
-    let deviceW: CGFloat = 1010
-    let bezel: CGFloat = 20
+    let deviceW: CGFloat = CGFloat(W) * 0.765
+    let bezel: CGFloat = CGFloat(W) / 66
     let innerW = deviceW - bezel * 2
-    let innerH = innerW * CGFloat(H) / CGFloat(W)
+    // From the SHOT's aspect, never the canvas's. They are close but not equal (1320x2868 is 0.4602,
+    // 1284x2778 is 0.4622), and taking the canvas ratio would stretch the screen inside the frame by
+    // a hair at one size and not the other — the exact bug this whole file exists to avoid.
+    let innerH = innerW * CGFloat(shot.height) / CGFloat(shot.width)
     let deviceH = innerH + bezel * 2
     let deviceX = (CGFloat(W) - deviceW) / 2
-    let deviceTopY: CGFloat = 300 + hHeight + 46 + 120 + 90
+    let deviceTopY: CGFloat = 300 * k + hHeight + (46 + 120 + 90) * k
     let deviceRect = CGRect(x: deviceX, y: CGFloat(H) - deviceTopY - deviceH,
                             width: deviceW, height: deviceH)
 
     ctx.saveGState()
-    ctx.setShadow(offset: CGSize(width: 0, height: -34), blur: 80, color: rgb(0x000000, 0.45))
-    let outer = CGPath(roundedRect: deviceRect, cornerWidth: 116, cornerHeight: 116, transform: nil)
+    ctx.setShadow(offset: CGSize(width: 0, height: -34 * k), blur: 80 * k, color: rgb(0x000000, 0.45))
+    let outer = CGPath(roundedRect: deviceRect, cornerWidth: 116 * k, cornerHeight: 116 * k, transform: nil)
     ctx.addPath(outer)
     ctx.setFillColor(rgb(0x2B2521))
     ctx.fillPath()
@@ -179,7 +204,7 @@ for (i, p) in panels.enumerated() {
 
     let innerRect = deviceRect.insetBy(dx: bezel, dy: bezel)
     ctx.saveGState()
-    ctx.addPath(CGPath(roundedRect: innerRect, cornerWidth: 98, cornerHeight: 98, transform: nil))
+    ctx.addPath(CGPath(roundedRect: innerRect, cornerWidth: 98 * k, cornerHeight: 98 * k, transform: nil))
     ctx.clip()
     ctx.draw(shot, in: innerRect)
     ctx.restoreGState()
@@ -188,18 +213,19 @@ for (i, p) in panels.enumerated() {
     // Numbered by panel order, not by the source file's own number, because the order these are
     // uploaded in is the order they appear and only the first three reach the install sheet.
     let slug = String(p.file.dropFirst(3))
-    let dst = outDir.appendingPathComponent(String(format: "%02d-%@.png", i + 1, slug))
+    let dst = sizeDir.appendingPathComponent(String(format: "%02d-%@.png", i + 1, slug))
     guard let sink = CGImageDestinationCreateWithURL(dst as CFURL, UTType.png.identifier as CFString, 1, nil) else {
         print("SKIP  \(p.file): no destination"); continue
     }
     CGImageDestinationAddImage(sink, out, nil)
     if CGImageDestinationFinalize(sink) {
-        print("OK    \(dst.lastPathComponent)  \(W)x\(H)  \"\(p.headline.replacingOccurrences(of: "\n", with: " "))\"")
+        print("OK    \(size.name)/\(dst.lastPathComponent)  \(W)x\(H)  \"\(p.headline.replacingOccurrences(of: "\n", with: " "))\"")
         made += 1
     } else {
         print("SKIP  \(p.file): write failed")
     }
+  }
 }
 
-print("\n\(made) store panels written to \(outDir.path)")
-exit(made == panels.count ? 0 : 1)
+print("\n\(made) of \(wanted) store panels written to \(outDir.path)")
+exit(made == wanted ? 0 : 1)
