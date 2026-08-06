@@ -116,9 +116,19 @@ Distribution > App Information.
 ### 6. Pricing and Availability
 
 - **Price: Free.** A free app still needs a price schedule set explicitly.
-- **Availability:** your EU decision. The DSA declaration currently reads *In Review*. Worth
-  confirming what was actually declared, because the earlier "not a trader" reasoning rested on
-  Etiqo being free with no revenue, and a 10.99 unlock ends that argument.
+- **Availability: keep all 175 storefronts, EU included.** DECIDED 6 Aug 2026.
+
+  The DSA declaration went in as **"I'm a trader under the DSA"**, which is the correct answer once
+  the app sells something, and it verified to **Active** on 6 August. Being a trader means the
+  contact details on file are published on the App Store product page in all 27 EU countries, and
+  the address on file is the home address at 1357 Third Ave, Trail.
+
+  Brad's call, made knowingly: leave it. The alternatives were a P.O. Box in Trail at roughly
+  100 to 200 dollars a year plus a re-verification cycle, or dropping 27 storefronts including
+  Germany, France, Italy, Spain and the Netherlands. Neither is worth it for this app.
+
+  Not a one-way door: the DSA contact details can be edited later, at the cost of another
+  verification cycle. Revisit only if the address genuinely becomes a problem.
 - Untick **Apple Vision Pro** — App Store Connect already says version 1.0 is not compatible.
 - Decide on **Apple Silicon Mac**, currently ticked.
 
