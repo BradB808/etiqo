@@ -218,6 +218,18 @@ struct BriefView: View {
                           subtitle: code == nil ? "Tap to save it · hold to copy"
                                                 : "Tap to save it · hold to copy · speaker to hear it")
 
+            // Say WHY there is no speaker, once, rather than letting the controls vanish without
+            // explanation. A tester reported "some of the places don't have the spoken translation",
+            // having reasonably read the silence as a gap in the app rather than a limit of the
+            // phone. iOS ships voices for about 40 of the 119 languages here, and Etiqo will not
+            // hand a phrase to the wrong voice to fill the space, so the honest move is to name it.
+            //
+            // Deliberately not per row: eight repetitions of the same sentence is noise, and the
+            // fact belongs to the language rather than to any one phrase.
+            if code == nil, let language = Speech.phraseLanguageName(for: country, content: content) {
+                quietNote("No iPhone voice speaks \(language), so these are written only. Reading them aloud would mean handing \(language) to another language's voice, which comes out wrong.")
+            }
+
             greetingCard(country, code: Speech.code(for: country, text: country.greeting.native, content: content))
 
             if !country.bestPhrase.isEmpty {

@@ -267,6 +267,19 @@ enum Speech {
         return TextScript.isReadable(text, by: code)
     }
 
+    /// The display name of the language a country's phrases are written in, whether or not iOS can
+    /// speak it. `languageName(_:)` cannot answer this, because it takes a voice code and the whole
+    /// point here is the case where there is no voice.
+    ///
+    /// Exists so a screen with no speakers can say WHICH language iOS has no voice for. A tester
+    /// reported "some of the places don't have the spoken translation", which is the absence being
+    /// read as a missing feature rather than a platform limit. Roughly 79 of the 119 languages are
+    /// in this state and no amount of work here will change that, so the fix is to name it.
+    static func phraseLanguageName(for country: Country, content: ContentStore) -> String? {
+        guard let slug = PhraseLanguage.slug(for: country, content: content) else { return nil }
+        return content.lexicon(slug)?.language
+    }
+
     /// "Japanese", "Brazilian Portuguese" and so on, for accessibility labels.
     static func languageName(_ code: String) -> String? {
         Locale.current.localizedString(forIdentifier: code)
