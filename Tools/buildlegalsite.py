@@ -314,17 +314,11 @@ SUPPORT_BODY = """<h1>Support</h1>
 broken, wrong, or missing, write to <a href="mailto:{email}">{email}</a>. A real person reads every
 message, and a reply usually takes a day or two.</p>
 
-<h2>Getting your purchase back</h2>
-<p>Unlocking the full course is a single purchase, and it belongs to your Apple Account rather than
-to any account with us. On a new iPhone, or after deleting and reinstalling, open Etiqo, go to the
-Learn tab, open any locked unit and tap <strong>Restore</strong>. Settings has the same button.</p>
-<p>Because we hold no record of who bought what, Restore is the route. There is nothing we can look
-up on our side, and nothing we need from you.</p>
-
-<h2>Refunds</h2>
-<p>Refunds are handled by Apple, not by us. Ask at
-<a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> using the Apple Account that
-made the purchase. We cannot issue, reverse, or see a refund request.</p>
+<h2>Is there anything to pay for?</h2>
+<p>No. Etiqo is free: every country, every rule, every quiz and every language course is included,
+with no purchase, no subscription and no advertising.</p>
+<p>A paid option may arrive in a later version, for content beyond what this one contains. If it
+does, anything free today stays free.</p>
 
 <h2>Something in the app is wrong</h2>
 <p>Etiqo describes laws and customs across roughly 200 countries, and those change. If you know a
