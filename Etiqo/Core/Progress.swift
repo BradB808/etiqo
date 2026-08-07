@@ -250,6 +250,23 @@ struct UserProgress: Codable {
     /// else nests inside `LanguageProgress`, which hand-writes its decoder for the same reason.
     var language: LanguageProgress? = nil
 
+    /// The marketing version of the first build this install ever ran, written once and never
+    /// rewritten. "1.0" means the app was here before there was anything to buy.
+    ///
+    /// Exists only so a later release can tell an early adopter from a new arrival WITHOUT an
+    /// account, a server or a network call. The progress file survives an app update, so the
+    /// answer travels with the install.
+    ///
+    /// Deliberately local only. iCloud key-value storage would survive a delete and reinstall too,
+    /// and was rejected: it makes network calls, and "no network request of any kind" is a true
+    /// and load-bearing claim in the privacy policy and on the store listing. Deleting the app is
+    /// a deliberate act, and coming back later to whatever the app is by then is a fair outcome.
+    ///
+    /// Nil on any save file written before this field existed, which is the correct reading:
+    /// those installs predate it and are early by definition. Nothing decides anything on this
+    /// today. It is recorded now because it can only ever be recorded now.
+    var firstSeenVersion: String? = nil
+
     init() {}
 
     enum CodingKeys: String, CodingKey {
@@ -259,6 +276,7 @@ struct UserProgress: Codable {
         case totalCorrect, totalAnswered, perfectQuizzes, bestCombo
         case homeCountryId, focusCountryId, hasOnboarded, hasSeenIntro
         case soundEnabled, hapticsEnabled, reduceCelebration, language
+        case firstSeenVersion
     }
 
     init(from decoder: Decoder) throws {
@@ -285,6 +303,7 @@ struct UserProgress: Codable {
         hapticsEnabled = try c.decodeIfPresent(Bool.self, forKey: .hapticsEnabled) ?? true
         reduceCelebration = try c.decodeIfPresent(Bool.self, forKey: .reduceCelebration) ?? false
         language = try c.decodeIfPresent(LanguageProgress.self, forKey: .language)
+        firstSeenVersion = try c.decodeIfPresent(String.self, forKey: .firstSeenVersion)
     }
 
     var accuracy: Double { totalAnswered == 0 ? 0 : Double(totalCorrect) / Double(totalAnswered) }
@@ -425,6 +444,27 @@ final class ProgressStore {
         } else {
             data = UserProgress()
         }
+        stampFirstSeenVersion()
+    }
+
+    /// Records the marketing version this install first ran, once, and never again.
+    ///
+    /// Deliberately in `init` rather than behind a feature: it has to run on the very first launch
+    /// of the very first version, and there is exactly one chance to do that. A build that ships
+    /// without it can never work out afterwards whether an install predates a change, because the
+    /// evidence was never written.
+    ///
+    /// The guard is what makes it a marker rather than a version tracker. Once set it is left
+    /// alone, so updating from 1.0 to 1.1 does not overwrite "1.0" with "1.1" and quietly erase the
+    /// only fact this exists to preserve.
+    ///
+    /// A reset from Settings clears it, which is correct: "delete all my data" that leaves a hidden
+    /// record behind is not a delete.
+    private func stampFirstSeenVersion() {
+        guard data.firstSeenVersion == nil else { return }
+        data.firstSeenVersion =
+            Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "1.0"
+        save()
     }
 
     private func save() {

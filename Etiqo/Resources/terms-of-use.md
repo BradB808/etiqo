@@ -55,7 +55,7 @@ Etiqo also builds on work by others, used under their licences. The Acknowledgem
 
 Etiqo is free. Every country, every rule, every quiz, every phrase and every language course is included, with no purchase of any kind, no subscription and no advertising.
 
-We may add a paid option in a future version, for content beyond what this version contains. If we ever do, the price and exactly what it covers will be shown to you in the app before you buy anything, Apple will take the payment under its own terms, and nothing you already have will be taken away or moved behind it. Anything free in this version stays free.
+A paid option may arrive in a future version, and it may cover content that is free in this one. If that happens, the price and exactly what it covers will be shown to you in the app before you buy anything, Apple will take the payment under its own terms, and you will never be charged without agreeing on that screen.
 
 ## If something goes wrong
 
