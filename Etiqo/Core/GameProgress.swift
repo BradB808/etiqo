@@ -567,6 +567,25 @@ enum Paywall {
     /// sentence, and so nothing bakes the number into a permanent string.
     static let freeUnitCount = 3
 
+    /// Whether THIS RELEASE sells the unlock at all.
+    ///
+    /// False for 1.0, which ships free with no in-app purchase, because the Canadian GST/HST
+    /// registration that Apple's Paid Apps Agreement depends on is still outstanding and the app is
+    /// finished. Version 1.1 turns this on once that clears.
+    ///
+    /// Everything the purchase needs stays in the binary and stays tested: `EntitlementStore`, the
+    /// StoreKit listener, `PaywallView`, the free-unit boundary and the lock states. None of it is
+    /// reachable while this is false, because `paidUnlocked` answers true for everyone, so no stop
+    /// is ever paid-locked, no lock glyph draws, and neither paywall trigger can fire. Turning the
+    /// purchase on later is this one line plus a build.
+    ///
+    /// Deliberately NOT the same switch as `unlockedForTesting`, and the difference is the point:
+    ///   - `unlockedForTesting` is a temporary escape hatch, and `GameSelfTest` FAILS while it is
+    ///     true, so a build can never ship with it left on by accident.
+    ///   - `sellsUpgrade` is a considered release decision. False is a correct, shippable state,
+    ///     so it carries no tripwire.
+    static let sellsUpgrade = false
+
     /// TEMPORARY, AND IT MUST BE FALSE BEFORE ANY APP STORE SUBMISSION.
     ///
     /// True opens every unit in every language regardless of entitlement. It exists because the
@@ -696,9 +715,11 @@ extension ProgressStore {
     /// they paid for. Assignment works, so the plain mirror in `EtiqoApp` compiles, but installing
     /// `Paywall.entitlement` once is the wiring to prefer. See the note on that property.
     var paidUnlocked: Bool {
-        // One place, so the testing switch cannot be honoured on the path and missed by the player,
-        // which is exactly how the "Keep going" bypass happened.
-        get { Paywall.unlockedForTesting || Paywall.entitlement() }
+        // One place, so neither switch can be honoured on the path and missed by the player, which
+        // is exactly how the "Keep going" bypass happened. A release that does not sell the upgrade
+        // answers true for everyone, and every lock, caption and paywall trigger downstream reads
+        // this one predicate.
+        get { !Paywall.sellsUpgrade || Paywall.unlockedForTesting || Paywall.entitlement() }
         set { Paywall.entitlement = { newValue } }
     }
 
