@@ -267,6 +267,15 @@ struct UserProgress: Codable {
     /// today. It is recorded now because it can only ever be recorded now.
     var firstSeenVersion: String? = nil
 
+    /// When Etiqo last asked iOS to show the rating prompt. Nil means never.
+    ///
+    /// Ours, not Apple's. `requestReview` is already rate limited to three prompts a year and may
+    /// silently show nothing, but that limit is invisible from here: a call that displays nothing
+    /// looks identical to one that does. Without our own record the app would keep firing at every
+    /// stamp, burning the year's allowance on somebody having a good afternoon and leaving nothing
+    /// for the moment they have actually fallen for the thing.
+    var lastReviewRequest: Date? = nil
+
     init() {}
 
     enum CodingKeys: String, CodingKey {
@@ -276,7 +285,7 @@ struct UserProgress: Codable {
         case totalCorrect, totalAnswered, perfectQuizzes, bestCombo
         case homeCountryId, focusCountryId, hasOnboarded, hasSeenIntro
         case soundEnabled, hapticsEnabled, reduceCelebration, language
-        case firstSeenVersion
+        case firstSeenVersion, lastReviewRequest
     }
 
     init(from decoder: Decoder) throws {
@@ -304,6 +313,7 @@ struct UserProgress: Codable {
         reduceCelebration = try c.decodeIfPresent(Bool.self, forKey: .reduceCelebration) ?? false
         language = try c.decodeIfPresent(LanguageProgress.self, forKey: .language)
         firstSeenVersion = try c.decodeIfPresent(String.self, forKey: .firstSeenVersion)
+        lastReviewRequest = try c.decodeIfPresent(Date.self, forKey: .lastReviewRequest)
     }
 
     var accuracy: Double { totalAnswered == 0 ? 0 : Double(totalCorrect) / Double(totalAnswered) }
@@ -470,6 +480,18 @@ final class ProgressStore {
     private func save() {
         guard let d = try? JSONEncoder().encode(data) else { return }
         try? d.write(to: url, options: .atomic)
+    }
+
+    /// Stamps the rating request and persists it immediately.
+    ///
+    /// Written before iOS is asked rather than after, because `requestReview` reports nothing back:
+    /// there is no completion handler and no way to learn whether a sheet appeared. Recording the
+    /// attempt is the only honest thing available, and recording it first means a crash between the
+    /// two cannot leave us thinking we never asked.
+    @MainActor
+    func recordReviewRequest(at now: Date = Date()) {
+        data.lastReviewRequest = now
+        save()
     }
 
     /// Writes `data` as it stands. The language game pays Miles, touches the streak and checks

@@ -1,4 +1,5 @@
 import SwiftUI
+import StoreKit
 
 // MARK: - Confetti
 
@@ -116,10 +117,44 @@ struct CelebrationLayer: View {
             hold = 1.2
         }
 
+        // Whether THIS celebration was one of the two that mean real work was finished. Captured
+        // before the async hop, because `showing` is nil by the time it lands.
+        let earned: Bool
+        switch next.kind {
+        case .stamp, .seal: earned = true
+        default:            earned = false
+        }
+
         DispatchQueue.main.asyncAfter(deadline: .now() + hold) {
             showing = nil
             wantsConfetti = false
-            DispatchQueue.main.asyncAfter(deadline: .now() + 0.28) { pump() }
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.28) {
+                pump()
+                // Only once the queue has drained. Asking between two celebrations would put a
+                // system sheet on top of the next toast, and a rating prompt covering the thing
+                // being celebrated is the exact moment somebody decides the app is pushy.
+                if earned, progress.pendingCelebrations.isEmpty { askForReviewIfEarned() }
+            }
+        }
+    }
+
+    /// Hands the decision to `ReviewPrompt`, then to iOS, which may show nothing at all.
+    ///
+    /// The delay lets the confetti and the toast finish leaving. Apple's own guidance is to ask
+    /// after a moment of delight and never in the middle of a task, and a sheet that slides up
+    /// while the celebration is still animating out reads as an interruption rather than a moment.
+    ///
+    /// The timestamp is written whether or not iOS actually displays anything, because we cannot
+    /// tell, and treating a silent no-op as "not asked yet" is how an app burns its three prompts a
+    /// year in one sitting.
+    private func askForReviewIfEarned() {
+        guard ReviewPrompt.shouldAsk(progress.data) else { return }
+        progress.recordReviewRequest()
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.9) {
+            if let scene = UIApplication.shared.connectedScenes
+                .first(where: { $0.activationState == .foregroundActive }) as? UIWindowScene {
+                AppStore.requestReview(in: scene)
+            }
         }
     }
 
