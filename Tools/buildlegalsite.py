@@ -19,6 +19,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import html
+import json
 import pathlib
 import re
 import shutil
@@ -30,6 +31,11 @@ SRC = REPO / "Etiqo" / "Resources"
 DEFAULT_OUT = REPO.parent / "etiqo-legal"
 
 SUPPORT_EMAIL = "sakaclothing.customerservice@gmail.com"
+
+# Etiqo went live on 18 August 2026. Every "get the app" link on the site is built from this one
+# constant, so a moved listing is a one line change and there is no second copy to forget.
+APP_STORE_URL = "https://apps.apple.com/us/app/etiqo/id6797440322"
+SITE_URL = "https://bradb808.github.io/etiqo-legal/"
 
 PAGES = [
     ("privacy-policy.md", "privacy.html", "Privacy Policy"),
@@ -45,36 +51,86 @@ SHOTS_SRC = pathlib.Path(
     "/private/tmp/claude-501/-Users-bradb-Coding/04214f2e-61f2-4d94-be40-48d2a34f577d"
     "/scratchpad/appstore-shots"
 )
+# The full size App Store PNGs live in a scratch directory that does not survive between sessions,
+# and it has already been wiped once. The web JPEGs derived from them are therefore committed to the
+# repo, so a fresh checkout can rebuild the site with no external input. The PNGs still win when
+# they are present, and refresh these copies as a side effect of being used.
+SITE_ASSETS = REPO / "Tools" / "site-assets"
+SHOTS_VENDORED = SITE_ASSETS / "shots"
 OUT_DIR = DEFAULT_OUT
 SHOT_WIDTH = 620
 SHOTS = ["01-explore", "02-learn", "03-lesson", "04-languages", "05-country", "06-profile"]
 
 
+def build_badges(out_dir: pathlib.Path) -> dict[str, str]:
+    """Copy Apple's App Store badges out with content-hashed names. Returns lockup -> filename.
+
+    These are Apple's own artwork, used unaltered, which is what the Identity Guidelines require:
+    a hand-drawn lookalike is a violation, and scaling the supplied SVG is not. Two lockups ship,
+    black for light backgrounds and white for dark, and the page picks between them.
+    """
+    names: dict[str, str] = {}
+    for lockup in ("blk", "wht"):
+        src = SITE_ASSETS / f"appstore-badge-{lockup}.svg"
+        if not src.exists():
+            raise SystemExit(f"missing App Store badge: {src}")
+        blob = src.read_bytes()
+        final = out_dir / f"appstore-badge-{lockup}.{hashlib.sha256(blob).hexdigest()[:8]}.svg"
+        if not final.exists() or final.read_bytes() != blob:
+            final.write_bytes(blob)
+        names[lockup] = final.name
+
+    for stale in out_dir.glob("appstore-badge-*.svg"):
+        if stale.name not in set(names.values()):
+            stale.unlink()
+    return names
+
+
 def build_shots(src_dir: pathlib.Path, out_dir: pathlib.Path) -> dict[str, str]:
-    """Resize the App Store PNGs to web JPEGs with content-hashed names. Returns stem -> filename."""
+    """Web JPEGs with content-hashed names, from the App Store PNGs. Returns stem -> filename.
+
+    Nothing in the output directory is removed until every replacement has been written. The
+    previous order — empty the directory, then read the sources — turned one missing input file
+    into six deleted published images, which is exactly what happened the first time the scratch
+    directory was cleared.
+    """
+    from_png = all((src_dir / f"{stem}.png").exists() for stem in SHOTS)
+    if from_png:
+        SHOTS_VENDORED.mkdir(parents=True, exist_ok=True)
+        for stem in SHOTS:
+            tmp = SHOTS_VENDORED / f"{stem}.tmp"
+            # --resampleWidth, NOT -Z. -Z is resampleHeightWidthMax and scales the LONGEST side,
+            # which on a portrait screenshot silently produces a 285 wide image instead of a 620
+            # wide one, and the page then stretches it back.
+            subprocess.run(
+                ["sips", "--resampleWidth", str(SHOT_WIDTH), "-s", "format", "jpeg",
+                 "-s", "formatOptions", "82", str(src_dir / f"{stem}.png"), "--out", str(tmp)],
+                check=True, capture_output=True,
+            )
+            shutil.move(tmp, SHOTS_VENDORED / f"{stem}.jpg")
+
     shots_dir = out_dir / "shots"
     shots_dir.mkdir(parents=True, exist_ok=True)
-    for stale in shots_dir.glob("*.jpg"):
-        stale.unlink()
 
     names: dict[str, str] = {}
     for stem in SHOTS:
-        src = src_dir / f"{stem}.png"
-        if not src.exists():
-            raise SystemExit(f"missing screenshot: {src}")
-        tmp = shots_dir / f".{stem}.tmp.jpg"
-        # --resampleWidth, NOT -Z. -Z is resampleHeightWidthMax and scales the LONGEST side, which
-        # on a portrait screenshot silently produces a 285-wide image instead of a 620-wide one.
-        subprocess.run(
-            ["sips", "--resampleWidth", str(SHOT_WIDTH), "-s", "format", "jpeg",
-             "-s", "formatOptions", "82", str(src), "--out", str(tmp)],
-            check=True, capture_output=True,
-        )
-        digest = hashlib.sha256(tmp.read_bytes()).hexdigest()[:8]
-        final = shots_dir / f"{stem}.{digest}.jpg"
-        shutil.move(tmp, final)
+        web = SHOTS_VENDORED / f"{stem}.jpg"
+        if not web.exists():
+            raise SystemExit(
+                f"missing screenshot: no {src_dir / (stem + '.png')} and no {web}"
+            )
+        blob = web.read_bytes()
+        final = shots_dir / f"{stem}.{hashlib.sha256(blob).hexdigest()[:8]}.jpg"
+        # Write only on a real change, so --check keeps its promise to write nothing.
+        if not final.exists() or final.read_bytes() != blob:
+            final.write_bytes(blob)
         names[stem] = final.name
+
+    for stale in shots_dir.glob("*.jpg"):
+        if stale.name not in set(names.values()):
+            stale.unlink()
     return names
+
 
 # Anything a reviewer can reach must not need a login, must not show an interstitial, and must not
 # 404. That rules out raw.githubusercontent.com, Gists, Notion and Google Docs links. Plain static
@@ -164,13 +220,13 @@ SHELL = """<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title} &middot; Etiqo</title>
+<title>{doc_title}</title>
 <meta name="description" content="{description}">
-<meta property="og:title" content="{title} &middot; Etiqo">
+<meta property="og:title" content="{doc_title}">
 <meta property="og:description" content="{description}">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='14' font-size='14'>&#127757;</text></svg>">
-<style>
+{head_extra}<style>
 :root {{
   --bg: #fdfcfa; --fg: #1c1b19; --muted: #57534e; --rule: #e7e5e1;
   --accent: #a8431d; --quote-bg: #f4f2ee; --card: #ffffff;
@@ -247,9 +303,31 @@ footer a {{ color: var(--muted); }}
   line-height: 1; color: #fff; }}
 .hero p.tag {{ font-size: clamp(1.05rem, 3.2vw, 1.35rem); line-height: 1.5; color: #d8cfc4;
   margin: 0 auto 2rem; max-width: 34rem; }}
-.badge {{ display: inline-block; border: 1px solid #4a3f36; border-radius: 999px;
-  padding: .6rem 1.4rem; color: #e9dfd3; font-size: .95rem; margin-bottom: 3rem; }}
-.badge strong {{ color: #fff; }}
+/* Apple's own badge, used unaltered. The Identity Guidelines allow proportional scaling and
+   nothing else, so the only styling here is height, the clear space Apple asks for, and a focus
+   ring. `width: auto` lets the SVG's own 119.66:40 ratio decide the width, so it can never be
+   stretched the way the screenshots once were. */
+.badge {{ display: inline-block; line-height: 0; text-decoration: none;
+  padding: 6px;  /* Apple asks for clear space of at least a tenth of the badge height. */
+  transition: transform .15s ease; }}
+.badge img {{ display: block; height: 56px; width: auto; }}
+.badge:hover {{ transform: translateY(-1px); }}
+.badge:focus-visible {{ outline: 2px solid currentColor; outline-offset: 4px; border-radius: 12px; }}
+.badge-meta {{ color: #b0a396; font-size: .88rem; margin: .9rem 0 3rem; }}
+/* The hero band is dark whatever the theme, so it always takes the white lockup and carries only
+   that one image. The closer follows the page, so it carries both and hides one. */
+.closer .badge {{ margin-top: 2.5rem; }}
+.closer .badge .wht {{ display: none; }}
+@media (prefers-color-scheme: dark) {{
+  :root:not([data-theme="light"]) .closer .badge .blk {{ display: none; }}
+  :root:not([data-theme="light"]) .closer .badge .wht {{ display: block; }}
+}}
+:root[data-theme="dark"] .closer .badge .blk {{ display: none; }}
+:root[data-theme="dark"] .closer .badge .wht {{ display: block; }}
+@media (prefers-reduced-motion: reduce) {{
+  .badge {{ transition: none; }}
+  .badge:hover {{ transform: none; }}
+}}
 
 /* A device frame drawn in CSS. No image asset, so nothing to go stale or 404. */
 .phone {{ width: min(310px, 74vw); margin: 0 auto; border-radius: 3rem; padding: .55rem;
@@ -298,6 +376,7 @@ footer a {{ color: var(--muted); }}
   <a href="./terms.html">Terms</a>
   <a href="./acknowledgements.html">Acknowledgements</a>
   <a href="./support.html">Support</a>
+  <a href="{store}">App Store</a>
 </nav>
 {body}
 <footer>
@@ -310,15 +389,19 @@ Questions go to <a href="mailto:{email}">{email}</a>, and a real person reads th
 """
 
 SUPPORT_BODY = """<h1>Support</h1>
-<p>Etiqo is a travel etiquette and language app for iPhone, made by one person. If something is
-broken, wrong, or missing, write to <a href="mailto:{email}">{email}</a>. A real person reads every
-message, and a reply usually takes a day or two.</p>
+<p>Etiqo is a travel etiquette and language app for iPhone, made by one person. It is
+<a href="{store}">on the App Store</a>, free. If something is broken, wrong, or missing, write to
+<a href="mailto:{email}">{email}</a>. A real person reads every message, and a reply usually takes a
+day or two.</p>
 
 <h2>Is there anything to pay for?</h2>
-<p>No. Etiqo is free: every country, every rule, every quiz and every language course is included,
-with no purchase, no subscription and no advertising.</p>
-<p>A paid option may arrive in a later version, for content beyond what this one contains. If it
-does, anything free today stays free.</p>
+<p>No. This version is free: every country, every rule, every quiz and every language course is
+included, with no purchase, no subscription and no advertising.</p>
+<p>A paid option may arrive in a later version, and it may cover things that are free in this one.
+If that happens, the price and exactly what it covers are shown to you in the app before you buy
+anything, Apple takes the payment under its own terms, and nothing is charged without you agreeing
+on that screen. The <a href="./terms.html">Terms of Use</a> say the same, and they are the version
+that binds.</p>
 
 <h2>Something in the app is wrong</h2>
 <p>Etiqo describes laws and customs across roughly 200 countries, and those change. If you know a
@@ -345,7 +428,8 @@ INDEX_BODY = """<section class="hero">
     <h1>Etiqo</h1>
     <p class="tag">Know how to behave somewhere you have never been. 200 countries, the rules
     that actually matter, and the language to go with them.</p>
-    <p class="badge">Coming soon to the <strong>App Store</strong></p>
+    <a class="badge" href="{store}"><img class="wht" src="./{b_wht}" alt="Download on the App Store" width="168" height="56" decoding="async"></a>
+    <p class="badge-meta">Free &middot; iPhone &middot; iOS 18 or later &middot; no account, works offline</p>
   </div>
   <div class="phone"><img src="./shots/{s_country}" alt="Etiqo showing Japan: harmony first, read the room before you speak" width="620" height="1347" decoding="async" loading="eager"></div>
 </section>
@@ -394,7 +478,7 @@ INDEX_BODY = """<section class="hero">
       <p>Languages are ranked by how many destinations they open, not by how popular they are. Each
       one says plainly how deep it goes, so you know before you start whether you are getting a
       full course or the traveller essentials.</p>
-      <p>Traveller essentials are free in all 119.</p>
+      <p>Every one of them is free in this version.</p>
     </div>
     <div class="phone"><img src="./shots/{s_languages}" alt="Choosing a language, ranked by how many destinations each opens" width="620" height="1347" decoding="async" loading="lazy"></div>
   </div>
@@ -422,6 +506,7 @@ INDEX_BODY = """<section class="hero">
     <li><b>2,270</b><span>quiz questions</span></li>
     <li><b>119</b><span>languages</span></li>
   </ul>
+  <a class="badge" href="{store}"><img class="blk" src="./{b_blk}" alt="Download on the App Store" width="168" height="56" decoding="async" loading="lazy"><img class="wht" src="./{b_wht}" alt="Download on the App Store" width="168" height="56" decoding="async" loading="lazy"></a>
 </section>
 
 <p style="max-width:42rem;margin:3rem auto 0;padding:0 1.25rem;color:var(--muted);font-size:.95rem">
@@ -430,6 +515,26 @@ can be wrong. Always check official guidance before you rely on anything here fo
 <a href="./terms.html">Terms of Use</a> set this out in full.
 </p>
 """
+
+
+INDEX_DESCRIPTION = (
+    "Know how to behave somewhere you have never been. 200 countries, the rules that matter, "
+    "and the language to go with them. Works with no signal."
+)
+
+
+def page(title: str, body: str, description: str, bodyclass: str = "doc",
+         head_extra: str = "", doc_title: str | None = None) -> str:
+    """One place that knows the shell's arguments, so adding one is not five call sites.
+
+    `doc_title` exists because the default suffix turns the landing page into "Etiqo &middot;
+    Etiqo", which is what a search result and a shared link were both showing.
+    """
+    return SHELL.format(
+        title=title, body=body, description=description, bodyclass=bodyclass,
+        doc_title=doc_title or f"{title} &middot; Etiqo",
+        email=SUPPORT_EMAIL, store=APP_STORE_URL, head_extra=head_extra,
+    )
 
 
 def build(out: pathlib.Path = DEFAULT_OUT) -> dict[str, str]:
@@ -449,22 +554,53 @@ def build(out: pathlib.Path = DEFAULT_OUT) -> dict[str, str]:
         ):
             raise SystemExit(f"{src_name} has no 'Last updated' line; refusing to publish it")
 
-        site[out_name] = SHELL.format(
-            title=title, body=render(md), email=SUPPORT_EMAIL, bodyclass="doc",
+        site[out_name] = page(
+            title=title, body=render(md), bodyclass="doc",
             description=f"{title} for Etiqo, a travel etiquette and language app for iPhone.",
+            head_extra=f'<link rel="canonical" href="{SITE_URL}{out_name}">\n',
         )
 
-    site["support.html"] = SHELL.format(
-        title="Support", body=SUPPORT_BODY.format(email=SUPPORT_EMAIL), email=SUPPORT_EMAIL,
+    site["support.html"] = page(
+        title="Support", body=SUPPORT_BODY.format(email=SUPPORT_EMAIL, store=APP_STORE_URL),
         bodyclass="doc",
-        description="Support for Etiqo: restoring a purchase, refunds, reporting something wrong.",
+        description="Support for Etiqo: reporting something wrong, your data, what it costs.",
+        head_extra=f'<link rel="canonical" href="{SITE_URL}support.html">\n',
     )
+
     shots = build_shots(SHOTS_SRC, out)
-    site["index.html"] = SHELL.format(
-        title="Etiqo", email=SUPPORT_EMAIL, bodyclass="home",
-        body=INDEX_BODY.format(**{f"s_{k.split('-', 1)[1]}": v for k, v in shots.items()}),
-        description=("Know how to behave somewhere you have never been. 200 countries, the rules "
-                     "that matter, and the language to go with them. Works with no signal."),
+    badges = build_badges(out)
+    hero_shot = f"{SITE_URL}shots/{shots['05-country']}"
+
+    # Now that there is a real product page to point at, say so in the machine-readable way too.
+    # Built with json.dumps rather than a template, so no brace in it can collide with .format.
+    linked_data = json.dumps({
+        "@context": "https://schema.org",
+        "@type": "MobileApplication",
+        "name": "Etiqo",
+        "description": INDEX_DESCRIPTION,
+        "applicationCategory": "TravelApplication",
+        "operatingSystem": "iOS 18.0 or later",
+        "url": SITE_URL,
+        "installUrl": APP_STORE_URL,
+        "screenshot": hero_shot,
+        "author": {"@type": "Person", "name": "Brad Brunton"},
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+    }, separators=(",", ":"))
+
+    site["index.html"] = page(
+        title="Etiqo", bodyclass="home", description=INDEX_DESCRIPTION,
+        doc_title="Etiqo &middot; Travel etiquette and language for 200 countries",
+        body=INDEX_BODY.format(
+            store=APP_STORE_URL,
+            b_blk=badges["blk"], b_wht=badges["wht"],
+            **{f"s_{k.split('-', 1)[1]}": v for k, v in shots.items()},
+        ),
+        head_extra=(
+            f'<link rel="canonical" href="{SITE_URL}">\n'
+            f'<meta property="og:url" content="{SITE_URL}">\n'
+            f'<meta property="og:image" content="{hero_shot}">\n'
+            f'<script type="application/ld+json">{linked_data}</script>\n'
+        ),
     )
     # Tells GitHub Pages to serve the files as-is rather than running them through Jekyll, which
     # would drop anything beginning with an underscore.

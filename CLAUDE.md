@@ -109,9 +109,24 @@ that work are worth keeping in mind when writing or editing any country text:
 
 ## Store and hosting
 
+Etiqo is **live**: <https://apps.apple.com/us/app/etiqo/id6797440322>, app ID `6797440322`,
+released 18 August 2026, free, iPhone only, iOS 18 or later. The public site is
+<https://bradb808.github.io/etiqo-legal/>, built out of this repo into the sibling `etiqo-legal`
+checkout and served from its `main` by GitHub Pages. A site change is not published until that
+second repo is committed and pushed.
+
 - `Tools/buildlegalsite.py` generates the public legal site **from the same markdown that ships
   inside the app**, so the hosted copy and the in-app copy cannot drift. Mismatched "Last updated"
   dates on one policy is a free rejection. Never hand-edit the HTML.
+- Every asset the site needs is committed under `Tools/site-assets/`. It used to read the
+  screenshots straight out of a scratch directory, which does not survive between sessions, and
+  `build_shots` emptied the output directory *before* it read its inputs — so the first run after
+  the scratch directory was cleared deleted all six published images and then failed. Write the
+  replacements first, prune afterwards.
+- The two App Store badges are **Apple's own SVGs, used unaltered**, because the Identity
+  Guidelines forbid redrawing them and permit proportional scaling only. Black lockup on light
+  backgrounds, white on dark. The hero band is dark whatever the theme, so it always takes the
+  white one; the closer carries both and hides one.
 - `Tools/makestoreshots.swift` generates App Store screenshots at both accepted sizes. App Store
   Connect renders the 6.5" row expanded and the **6.9" row collapsed**, so the obvious place to drop
   a file is the one that rejects the larger size.
