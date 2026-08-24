@@ -65,16 +65,20 @@ public enum OlliePose {
 public func ollie(_ c: CGContext, feet: CGPoint, scale: CGFloat, expr: OllieExpr = .neutral,
                   pose: OlliePose = .idle, lean: CGFloat = 0, blink: CGFloat = 0,
                   look: CGPoint = .zero, spin: CGFloat = 0, squash: CGFloat = 0,
-                  limbs showLimbs: Bool = true, canvasHeight H: CGFloat) {
+                  limbs showLimbs: Bool = true, shadow: Bool = true,
+                  canvasHeight H: CGFloat) {
     let R: CGFloat = 150                    // sphere radius in local units
     let cy: CGFloat = R + 46                // sphere centre above the feet
 
-    // Shadow sits in world space so a lean never tips the ground.
-    c.saveGState()
-    c.translateBy(x: feet.x, y: H - feet.y)
-    c.scaleBy(x: scale, y: scale)
-    oEll(c, CGPoint(x: 0, y: 6), R * 0.86 * (1 + squash * 0.5), R * 0.2, oRGB("#000000", 0.22))
-    c.restoreGState()
+    // Shadow sits in world space so a lean never tips the ground. Off for a cutout, where there
+    // is no ground for it to fall on and it renders as a grey smear on transparency.
+    if shadow {
+        c.saveGState()
+        c.translateBy(x: feet.x, y: H - feet.y)
+        c.scaleBy(x: scale, y: scale)
+        oEll(c, CGPoint(x: 0, y: 6), R * 0.86 * (1 + squash * 0.5), R * 0.2, oRGB("#000000", 0.22))
+        c.restoreGState()
+    }
 
     c.saveGState()
     c.translateBy(x: feet.x, y: H - feet.y)

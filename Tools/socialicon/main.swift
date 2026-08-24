@@ -167,6 +167,31 @@ write(light, outDir.appendingPathComponent("pfp-app-icon-cream.png"))
 let b = newCtx(); drawOllie(b)
 write(b, outDir.appendingPathComponent("pfp-ollie.png"))
 
+// Ollie on nothing at all, full body, for slides, stickers and anywhere a background already
+// exists. Drawn on its own canvas rather than cropped out of a square, so the limbs are not
+// clipped and there is no matte fringe around the edges.
+// Ollie on nothing at all, full body, for slides, stickers and anywhere a background already
+// exists. Its own canvas rather than a crop of a square, sized so the arms are not clipped, and
+// with the ground shadow off because there is no ground.
+let MW = 1400, MH = 1020
+func cutout(_ name: String, _ expr: OllieExpr, _ pose: OlliePose) {
+    guard let m = CGContext(data: nil, width: MW, height: MH, bitsPerComponent: 8, bytesPerRow: 0,
+                            space: space,
+                            bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue) else { return }
+    ollie(m, feet: CGPoint(x: CGFloat(MW) / 2, y: CGFloat(MH) - 60), scale: 2.4,
+          expr: expr, pose: pose, shadow: false, canvasHeight: CGFloat(MH))
+    guard let img = m.makeImage(),
+          let d = CGImageDestinationCreateWithURL(outDir.appendingPathComponent(name) as CFURL,
+                                                  UTType.png.identifier as CFString, 1, nil)
+    else { return }
+    CGImageDestinationAddImage(d, img, nil); CGImageDestinationFinalize(d)
+    print("wrote \(name)  \(MW)x\(MH)")
+}
+cutout("ollie-mascot.png", .happy, .idle)
+cutout("ollie-mascot-cheer.png", .delighted, .armsUp)
+cutout("ollie-mascot-point.png", .cheeky, .point)
+cutout("ollie-mascot-shocked.png", .shocked, .shrug)
+
 // A preview that applies the circular mask, because "it will be cropped to a circle" is worth
 // seeing rather than imagining — including at the size it is actually used.
 let PW = 1500, PH = 820
