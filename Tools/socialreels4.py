@@ -21,7 +21,7 @@ import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from socialposts import BADGE_WHT, HOUSE, SHOTS, country_dark, load, mix  # noqa: E402
 
-OUT = pathlib.Path.home() / "Coding" / "Social Media Posts" / "Reels-Scenes"
+OUT = pathlib.Path.home() / "Coding" / "Social Media Posts" / "All Posts" / "Reels-Scenes"
 
 REELS: list[tuple] = [
 
@@ -142,8 +142,8 @@ REELS: list[tuple] = [
                            line1="First domesticated near Lake Titicaca, thousands of years ago.")),
     ("stamp", None, dict(word="SEALED", house="terracotta",
                          headline="Read a country.\nEarn the stamp.",
-                         line1="Etiqo gives you a passport. Finish a country's modules and its "
-                               "quiz, and it gets sealed.", badge=True)),
+                         line1="Learn a place properly and it gets sealed in your passport. "
+                               "Proof you did the work before you went.", badge=True)),
 
     # ---- a route across a map -----------------------------------------------------------------
     ("map", None, dict(house="green", flags=["🇹🇭", "🇰🇭", "🇻🇳", "🇱🇦", "🇲🇾"],
@@ -186,13 +186,13 @@ REELS: list[tuple] = [
 
     # ---- the cabin ----------------------------------------------------------------------------
     ("plane", None, dict(house="espresso", ollie=True,
-                         headline="It works\non the plane",
-                         line1="No account, no server, no network request of its own. Etiqo opens "
-                               "with no signal at all.", badge=True)),
+                         headline="Read it on the way\nto the airport",
+                         line1="Two hundred countries, ready for the plane, the taxi and the "
+                               "queue at the border.", badge=True)),
     ("plane", None, dict(house="blue",
                          headline="Twelve hours is\nenough to prepare",
-                         line1="Two hundred countries are already inside the app. Read the one "
-                               "you're flying to before the wheels touch down.", badge=True)),
+                         line1="Land knowing the greeting, the table, and what will be expected "
+                               "of you.", badge=True)),
     ("plane", "Japan", dict(
         headline="Don't take a call\non a Japanese train",
         line1="The carriage is treated as shared quiet space. You'll get stares, and near the "

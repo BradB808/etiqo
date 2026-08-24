@@ -20,7 +20,7 @@ import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from socialposts import (BADGE_WHT, HOUSE, SHOTS, country_dark, load)  # noqa: E402
 
-OUT = pathlib.Path.home() / "Coding" / "Social Media Posts" / "Reels"
+OUT = pathlib.Path.home() / "Coding" / "Social Media Posts" / "All Posts" / "Reels"
 
 # (template, country|None, fields). Country supplies the flag, the eyebrow and the palette.
 REELS: list[tuple] = [
@@ -134,13 +134,13 @@ REELS: list[tuple] = [
         line1="More than any other country on earth. About a fifth of the world's total.")),
     ("count", None, dict(
         number=200, suffix="", prop="🌍", house="terracotta",
-        headline="countries in Etiqo",
-        line1="Every one bundled inside the app, so it opens with no signal at all.", badge=True)),
+        headline="countries, before you land",
+        line1="Read the one you are flying to before the wheels leave the ground.", badge=True)),
     ("count", None, dict(
         number=5520, suffix="", prop="📖", house="green",
-        headline="rules, written out",
-        line1="Greetings, the table, dress, gestures, money and the local rules worth knowing.",
-        badge=True)),
+        headline="rules nobody tells you",
+        line1="Greetings, the table, dress, gestures and money. The things locals never think to "
+              "explain, because to them it is obvious.", badge=True)),
 
     # ---- same thing, different country ----
     ("versus", "France", dict(
@@ -194,8 +194,8 @@ REELS: list[tuple] = [
                          headline="Lessons that\nget harder",
                          line1="Spaced review that keeps it in", badge=True)),
     ("phone", None, dict(house="plum", image="04-languages",
-                         headline="119 languages,\nranked by use",
-                         line1="By how many destinations each one opens", badge=True)),
+                         headline="The language of\nwhere you're going",
+                         line1="Enough to be polite before you are fluent", badge=True)),
     ("phone", None, dict(house="blue", image="06-profile",
                          headline="How things\nwork here",
                          line1="Formality, punctuality, directness", badge=True)),
@@ -231,9 +231,9 @@ REELS: list[tuple] = [
     ("pop", "Iceland", dict(prop="🦟", headline="Iceland has\nno mosquitoes",
                             line1="None at all, despite Greenland and Scandinavia being thick "
                                   "with them. Nobody is quite sure why.")),
-    ("pop", None, dict(prop="✈️", house="espresso", headline="It works\non the plane",
-                       line1="No account, no server, no network request of its own. Etiqo opens "
-                             "with no signal at all.", badge=True)),
+    ("pop", None, dict(prop="✈️", house="espresso", headline="Read it on the way\nto the airport",
+                       line1="Two hundred countries, ready for the plane, the taxi and the queue "
+                             "at the border.", badge=True)),
 ]
 
 

@@ -21,7 +21,7 @@ import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from socialposts import BADGE_WHT, HOUSE, SHOTS, country_dark, load  # noqa: E402
 
-OUT = pathlib.Path.home() / "Coding" / "Social Media Posts" / "Reels-Ollie"
+OUT = pathlib.Path.home() / "Coding" / "Social Media Posts" / "All Posts" / "Reels-Ollie"
 
 # (template, country|None, fields)
 REELS: list[tuple] = [
@@ -198,7 +198,8 @@ REELS: list[tuple] = [
                               line1="Armenian has its own alphabet, invented in 405 AD and still "
                                     "in daily use.")),
     ("speak", "Samoa", dict(native="Talofa lava", headline="Hello, respectfully",
-                            line1="Etiqo teaches 119 languages, and speaks every phrase out loud.")),
+                            line1="Say it properly on the first day and everything after it is "
+                                  "easier.")),
 
     # ---- a number counts ----------------------------------------------------------------------
     ("count", "Papua New Guinea", dict(
@@ -232,7 +233,7 @@ REELS: list[tuple] = [
                          line1="The rules that actually matter", badge=True)),
     ("promo", None, dict(house="green", image="02-learn",
                          headline="Learn the culture.\nThen the language.",
-                         line1="Free, offline, no account", badge=True)),
+                         line1="Because how you behave matters more than the words", badge=True)),
 ]
 
 

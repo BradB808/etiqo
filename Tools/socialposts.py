@@ -26,7 +26,7 @@ COUNTRIES = REPO / "Etiqo" / "Resources" / "countries.json"
 SHOTS = REPO / "Tools" / "site-assets" / "shots"
 BADGE_WHT = REPO / "Tools" / "site-assets" / "appstore-badge-wht.svg"
 BADGE_BLK = REPO / "Tools" / "site-assets" / "appstore-badge-blk.svg"
-OUT = pathlib.Path.home() / "Coding" / "Social Media Posts"
+OUT = pathlib.Path.home() / "Coding" / "Social Media Posts" / "All Posts"
 
 CREAM = "#FBF4EA"
 CREAM_INK = "#191310"
@@ -206,21 +206,21 @@ SHOTS_SPEC = [
     ("05-country",   "Know how\nto behave",              "Greetings, table, dress, gestures", "espresso"),
     ("02-learn",     "A real course,\nnot a phrasebook", "Vocabulary, sentences, grammar",  "green"),
     ("03-lesson",    "Lessons that\nget harder",         "Spaced review that keeps it in",  "amber"),
-    ("04-languages", "119 languages,\nranked by use",    "By how many destinations each opens", "plum"),
+    ("04-languages", "The language of\nwhere you're going",  "Enough to be polite before you are fluent", "plum"),
     ("06-profile",   "How things\nwork here",            "Formality, punctuality, directness", "blue"),
 ]
 
 BRAND = [
-    ("No account.\nNo tracking.\nNo signal needed.",
-     "Everything Etiqo knows about your learning stays on your iPhone.", "espresso"),
-    ("5,520 rules.\n200 countries.\nZero ads.",
-     "Free, and every country is bundled inside the app.", "terracotta"),
-    ("It works\non the plane.",
-     "No sign-in, no server, no network request of its own. It opens with no signal at all.", "green"),
+    ("Arrive knowing\nhow to behave.",
+     "The etiquette of two hundred countries, learned before you land.", "espresso"),
+    ("Be a guest,\nnot a tourist.",
+     "Know what will be expected of you, long before anyone has to explain it.", "terracotta"),
+    ("Read it on the way\nto the airport.",
+     "Two hundred countries, ready for the plane, the taxi and the queue at the border.", "green"),
     ("Learn the culture.\nThen the language.",
-     "Because knowing how to behave matters more than knowing the words.", "plum"),
-    ("119 languages.\n21 full courses.\nAll free.",
-     "Ranked by how many destinations each one opens, not by how popular it is.", "blue"),
+     "Because how you behave matters more than how many words you know.", "plum"),
+    ("Respect travels further\nthan fluency.",
+     "Get the greeting right and the rest of the trip follows.", "blue"),
 ]
 
 QUIZZES = [
@@ -336,7 +336,8 @@ def check(spec: dict) -> int:
 GENERIC_TAGS = ["#travel", "#traveltips", "#culturaletiquette", "#traveladvice",
                 "#solotravel", "#culture", "#etiqo"]
 
-APP_LINK = "Etiqo is free on the App Store. 200 countries, no account, works offline."
+APP_LINK = ("Etiqo teaches you how to behave in two hundred countries, before you land. "
+            "On the App Store.")
 
 
 def tags_for(eyebrow: str) -> str:
