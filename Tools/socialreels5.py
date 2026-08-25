@@ -11,7 +11,7 @@ import argparse, json, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from socialposts import BADGE_WHT, HOUSE, SHOTS  # noqa: E402
 
-OUT = pathlib.Path.home() / "Coding" / "Social Media Posts" / "All Posts" / "Reels-AppStore"
+OUT = pathlib.Path.home() / "Coding" / "Etiqo_Social Media Posts_Brand" / "Reels-AppStore"
 
 # (style, house, shot, headline, sub, extras)
 REELS = [
@@ -38,6 +38,10 @@ REELS = [
  ("straight","amber","04-languages","Respect travels further\nthan fluency","Get the greeting right and the rest of the trip follows",{"ollie":True}),
  ("hand","terracotta","06-profile","Then a quiz,\nonce you've earned it","Learn a country properly and it gets stamped",{"ollie":True}),
  ("closeup","espresso","01-explore","Don't be the one\nwho gets it wrong","The mistakes people remember long after you leave",{}),
+ # The launch announcement. Flags scroll behind, the phone lands, confetti fires on the beat.
+ ("launch","terracotta","01-explore","Etiqo is live\non the App Store","Learn the cultural etiquette and phrases before you land, in 200 countries",
+  {"flags":["🇯🇵","🇮🇹","🇬🇭","🇧🇷","🇳🇴","🇹🇭","🇲🇦","🇰🇷","🇮🇳","🇫🇷","🇪🇬","🇲🇽","🇻🇳","🇬🇷","🇪🇹","🇹🇷","🇵🇹","🇰🇪","🇨🇴","🇮🇸","🇳🇱","🇵🇪","🇸🇪","🇦🇪","🇰🇭","🇫🇯","🇨🇱","🇩🇰","🇲🇳","🇱🇰"],
+   "screens":["01-explore","07-brief","02-learn","03-lesson","05-country"]}),
 ]
 
 def build():
@@ -46,7 +50,10 @@ def build():
         top,bot,ink = HOUSE[house]
         r={"id":f"{i:02d}","style":style,"bg":[top,bot],"ink":ink,"accent":"#F5883F",
            "headline":head,"line1":sub,"image":str(SHOTS/f"{shot}.jpg")}
+        if "screens" in extra:
+            r["screens"] = [str(SHOTS / f"{n}.jpg") for n in extra["screens"]]
         for k,v in extra.items():
+            if k == "screens": continue
             r["image2"]=str(SHOTS/f"{v}.jpg") if k=="image2" else r.get("image2")
             if k!="image2": r[k]=v
         if "image2" in r and r["image2"] is None: del r["image2"]

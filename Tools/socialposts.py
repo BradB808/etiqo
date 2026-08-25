@@ -26,7 +26,7 @@ COUNTRIES = REPO / "Etiqo" / "Resources" / "countries.json"
 SHOTS = REPO / "Tools" / "site-assets" / "shots"
 BADGE_WHT = REPO / "Tools" / "site-assets" / "appstore-badge-wht.svg"
 BADGE_BLK = REPO / "Tools" / "site-assets" / "appstore-badge-blk.svg"
-OUT = pathlib.Path.home() / "Coding" / "Social Media Posts" / "All Posts"
+OUT = pathlib.Path.home() / "Coding" / "Etiqo_Social Media Posts_Brand"
 
 CREAM = "#FBF4EA"
 CREAM_INK = "#191310"

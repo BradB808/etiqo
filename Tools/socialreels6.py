@@ -10,7 +10,7 @@ import argparse, json, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from socialposts import HOUSE, country_dark, load, mix  # noqa: E402
 
-OUT = pathlib.Path.home() / "Coding" / "Social Media Posts" / "All Posts" / "Reels-BigArt"
+OUT = pathlib.Path.home() / "Coding" / "Etiqo_Social Media Posts_Brand" / "Reels-BigArt"
 
 P = lambda skin,hair,hairC,shirt: {"skin":skin,"hair":hair,"hairC":hairC,"shirt":shirt}
 S = ["#F2C9A0","#E0A878","#C98A5E","#A2683F","#6E4526"]

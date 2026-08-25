@@ -118,6 +118,64 @@ func device(_ c: CGContext, _ shot: CGImage?, centre: CGPoint, width: CGFloat, r
     c.restoreGState()
 }
 
+/// The same device, but the SCREEN cycles through several captures.
+///
+/// Drawn as its own function rather than by threading options through `device` — the other twenty
+/// reels are settled and there is no reason to put a second code path inside the thing they all
+/// depend on.
+func deviceCycling(_ c: CGContext, _ shots: [CGImage], at t: CGFloat, hold: CGFloat,
+                   centre: CGPoint, width: CGFloat, rotation: CGFloat, alpha: CGFloat) {
+    guard alpha > 0.01, !shots.isEmpty else { return }
+    let bez = width * 0.031
+    let sw = width - bez * 2
+    let sh = sw * CGFloat(shots[0].height) / CGFloat(shots[0].width)
+    let dh = sh + bez * 2
+
+    // Which two screens, and how far between them. The fade occupies the last 12% of each hold so
+    // the screen sits still long enough to actually be read.
+    let slot = t / hold
+    let idx = Int(floor(slot)) % shots.count
+    let nxt = (idx + 1) % shots.count
+    let frac = slot - floor(slot)
+    let blend = frac > 0.88 ? (frac - 0.88) / 0.12 : 0
+
+    c.saveGState()
+    c.setAlpha(alpha)
+    c.translateBy(x: centre.x, y: CH - centre.y)
+    c.rotate(by: rotation)
+
+    c.setShadow(offset: CGSize(width: 0, height: -22), blur: 54,
+                color: CGColor(srgbRed: 0, green: 0, blue: 0, alpha: 0.52))
+    c.setFillColor(oRGB("#3A322C"))
+    c.addPath(CGPath(roundedRect: CGRect(x: -width / 2, y: -dh / 2, width: width, height: dh),
+                     cornerWidth: width * 0.125, cornerHeight: width * 0.125, transform: nil))
+    c.fillPath()
+    c.setShadow(offset: .zero, blur: 0, color: nil)
+
+    let screen = CGRect(x: -sw / 2, y: -dh / 2 + bez, width: sw, height: sh)
+    let clip = CGPath(roundedRect: screen, cornerWidth: width * 0.10, cornerHeight: width * 0.10,
+                      transform: nil)
+    c.saveGState(); c.addPath(clip); c.clip()
+    c.draw(shots[idx], in: screen)
+    if blend > 0.001 {
+        c.saveGState(); c.setAlpha(alpha * blend)
+        c.draw(shots[nxt], in: screen)
+        c.restoreGState()
+    }
+    c.restoreGState()
+
+    c.saveGState(); c.addPath(clip); c.clip()
+    let sp = CGColorSpace(name: CGColorSpace.sRGB)!
+    if let g = CGGradient(colorsSpace: sp,
+                          colors: [oRGB("#FFFFFF", 0.16), oRGB("#FFFFFF", 0)] as CFArray,
+                          locations: [0, 1]) {
+        c.drawLinearGradient(g, start: CGPoint(x: -sw / 2, y: dh / 2),
+                             end: CGPoint(x: sw / 4, y: -dh / 2), options: [])
+    }
+    c.restoreGState()
+    c.restoreGState()
+}
+
 func badge5(_ c: CGContext, _ img: CGImage?, cy: CGFloat, h: CGFloat, scale: CGFloat) {
     guard let img, scale > 0.02 else { return }
     let hh = h * scale, ww = hh * CGFloat(img.width) / CGFloat(img.height)
@@ -173,6 +231,60 @@ func bgFlags(_ c: CGContext, _ a: CGColor, _ b: CGColor, flags: [String], f: Int
     }
 }
 
+/// Rows of flags scrolling past at different speeds, behind everything else.
+///
+/// Each row wraps on its own span rather than on the screen width, so the loop seam never lands in
+/// the same place twice and the wall reads as continuous motion rather than a repeating tile.
+func flagMarquee(_ c: CGContext, _ flags: [String], f: Int, top: CGFloat, rows: Int, alpha: CGFloat) {
+    guard !flags.isEmpty else { return }
+    let step: CGFloat = 168
+    let span = CGFloat(flags.count) * step
+    for r in 0..<rows {
+        let dir: CGFloat = r % 2 == 0 ? -1 : 1
+        let speed = 1.5 + CGFloat(r % 3) * 0.7
+        let y = top + CGFloat(r) * 176
+        let shift = CGFloat(f) * speed * dir
+        // Two passes so the row is filled while one copy is sliding out.
+        for k in -1...Int(CW / span) + 1 {
+            for (i, fl) in flags.enumerated() {
+                var x = CGFloat(i) * step + CGFloat(k) * span + shift + CGFloat(r) * 61
+                x = x.truncatingRemainder(dividingBy: span * CGFloat(Int(CW / span) + 3))
+                if x < -140 { x += span * CGFloat(Int(CW / span) + 3) }
+                guard x > -140, x < CW + 140 else { continue }
+                sGlyph(c, fl, at: CGPoint(x: x, y: y), size: 108, alpha: alpha,
+                       rot: sin(CGFloat(f) * 0.04 + CGFloat(i) + CGFloat(r)) * 0.07)
+            }
+        }
+    }
+}
+
+/// A real burst: pieces launch upward in a fan and fall under gravity, rotating as they go.
+/// The earlier sparkle drifted outward in a ring, which reads as a transition rather than as
+/// something being celebrated.
+func confettiBurst(_ c: CGContext, progress: CGFloat, origin: CGPoint, count: Int = 70) {
+    guard progress > 0, progress < 1.6 else { return }
+    let cols = [oRGB("#F5883F"), oRGB("#FFD166"), oRGB("#2FBF6B"), oRGB("#FFF6EC"),
+                oRGB("#E8622F"), oRGB("#7FC3E8"), oRGB("#E85A8A")]
+    let t = progress * 1.5
+    for i in 0..<count {
+        let ang = -CGFloat.pi / 2 + (sRnd(i * 3) - 0.5) * 2.6
+        let speed = 460 + sRnd(i * 7) * 900
+        let x = origin.x + cos(ang) * speed * t
+        let y = origin.y + sin(ang) * speed * t + 1750 * t * t
+        guard y < CH + 120 else { continue }
+        let w = 15 + sRnd(i * 11) * 20
+        c.saveGState()
+        c.setAlpha(min(1, (1.5 - progress) * 1.6))
+        c.setFillColor(cols[i % cols.count])
+        c.translateBy(x: x, y: CH - y)
+        c.rotate(by: sRnd(i * 5) * 6 + t * (4 + sRnd(i * 13) * 8))
+        // Squashing on one axis over time reads as a flat piece tumbling.
+        c.scaleBy(x: 1, y: max(0.15, abs(cos(t * 6 + sRnd(i * 17) * 6))))
+        c.fill(CGRect(x: -w / 2, y: -w / 4, width: w, height: w / 2))
+        c.restoreGState()
+    }
+}
+
 /// A simple hand holding the device from below: palm, four fingers behind, thumb over the edge.
 func hand(_ c: CGContext, centre: CGPoint, width: CGFloat, alpha: CGFloat) {
     guard alpha > 0.01 else { return }
@@ -192,6 +304,7 @@ func hand(_ c: CGContext, centre: CGPoint, width: CGFloat, alpha: CGFloat) {
 func stage(_ c: CGContext, _ r: R5, f: Int, ink: CGColor, accent: CGColor, _ badge: CGImage?) {
     let style = gs(r, "style")
     let shot = (r["image"] as? String).flatMap(loadImg)
+    let cycle = ((r["screens"] as? [String]) ?? []).compactMap(loadImg)
     let shot2 = (r["image2"] as? String).flatMap(loadImg)
     let flags = (r["flags"] as? [String]) ?? []
     let bgA = oRGB((r["bg"] as? [String])?[0] ?? "#2A211C")
@@ -203,6 +316,25 @@ func stage(_ c: CGContext, _ r: R5, f: Int, ink: CGColor, accent: CGColor, _ bad
     case "bokeh", "duo", "hand": bgBokeh(c, bgA, bgB, f: f)
     // The cabin and the market are pale and busy, and a light headline drawn over either of them
     // disappears. Both start BELOW the type instead of behind it.
+    case "launch":
+        bgPlain(c, bgA, bgB, f: f)
+        flagMarquee(c, flags, f: f, top: 250, rows: 8, alpha: 0.5)
+        // Scrims. A full-bleed marquee behind a light headline makes the headline unreadable, and
+        // masking the flags out of the top band instead would leave an obvious empty stripe. Fading
+        // the ground back IN over the top and bottom keeps the wall continuous and the type clean.
+        let spx = CGColorSpace(name: CGColorSpace.sRGB)!
+        if let gt = CGGradient(colorsSpace: spx,
+                               colors: [bgA, bgA.copy(alpha: 0.92)!, bgA.copy(alpha: 0)!] as CFArray,
+                               locations: [0, 0.55, 1]) {
+            c.drawLinearGradient(gt, start: CGPoint(x: 0, y: CH),
+                                 end: CGPoint(x: 0, y: CH - 620), options: [])
+        }
+        if let gb = CGGradient(colorsSpace: spx,
+                               colors: [bgB, bgB.copy(alpha: 0.9)!, bgB.copy(alpha: 0)!] as CFArray,
+                               locations: [0, 0.5, 1]) {
+            c.drawLinearGradient(gb, start: CGPoint(x: 0, y: 0),
+                                 end: CGPoint(x: 0, y: 430), options: [])
+        }
     case "plane":  bgPlain(c, bgA, bgB, f: f); scenePlane(c, frame: f, top: 640, height: 820)
     case "market": bgPlain(c, bgA, bgB, f: f); sceneMarket(c, frame: f, top: 640, height: 820)
     default:       bgPlain(c, bgA, bgB, f: f)
@@ -258,6 +390,23 @@ func stage(_ c: CGContext, _ r: R5, f: Int, ink: CGColor, accent: CGColor, _ bad
     case "flags":
         device(c, shot, centre: CGPoint(x: CW / 2, y: cy), width: dw,
                rotation: sin(CGFloat(f) * 0.028) * 0.02, alpha: rise)
+    case "launch":
+        // The phone lands, and the confetti fires on the same frame it settles.
+        let land = back5(cue5(f, 26, 30))
+        let bob = sin(CGFloat(f) * 0.055) * 10
+        let pos = CGPoint(x: CW / 2, y: cy + (1 - land) * 520 + bob)
+        let rot = (1 - land) * 0.14 + sin(CGFloat(f) * 0.02) * 0.012
+        if cycle.count > 1 {
+            // Cycling only starts once the phone has landed, so the first screen is not already
+            // sliding away while the device is still arriving.
+            deviceCycling(c, cycle, at: max(0, CGFloat(f) - 44), hold: 34,
+                          centre: pos, width: dw * 1.04, rotation: rot, alpha: min(1, land * 1.4))
+        } else {
+            device(c, shot, centre: pos, width: dw * 1.04, rotation: rot, alpha: min(1, land * 1.4))
+        }
+        confettiBurst(c, progress: cue5(f, 52, 62) * 1.55, origin: CGPoint(x: CW / 2, y: cy - 120))
+        confettiBurst(c, progress: cue5(f, 96, 62) * 1.55, origin: CGPoint(x: CW / 2 - 240, y: cy))
+        confettiBurst(c, progress: cue5(f, 118, 62) * 1.55, origin: CGPoint(x: CW / 2 + 240, y: cy))
     case "closeup":
         // Cropped hard: the screen fills the frame and runs off the bottom edge.
         device(c, shot, centre: CGPoint(x: CW / 2, y: devTop + 520), width: 760,

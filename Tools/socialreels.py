@@ -20,7 +20,7 @@ import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from socialposts import (BADGE_WHT, HOUSE, SHOTS, country_dark, load)  # noqa: E402
 
-OUT = pathlib.Path.home() / "Coding" / "Social Media Posts" / "All Posts" / "Reels"
+OUT = pathlib.Path.home() / "Coding" / "Etiqo_Social Media Posts_Brand" / "Reels"
 
 # (template, country|None, fields). Country supplies the flag, the eyebrow and the palette.
 REELS: list[tuple] = [

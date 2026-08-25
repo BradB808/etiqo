@@ -21,7 +21,7 @@ import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from socialposts import BADGE_WHT, HOUSE, SHOTS, country_dark, load, mix  # noqa: E402
 
-OUT = pathlib.Path.home() / "Coding" / "Social Media Posts" / "All Posts" / "Reels-Scenes"
+OUT = pathlib.Path.home() / "Coding" / "Etiqo_Social Media Posts_Brand" / "Reels-Scenes"
 
 REELS: list[tuple] = [
 
