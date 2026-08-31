@@ -55,7 +55,14 @@ struct TodayView: View {
                 Color.clear.frame(height: 12)
             }
             .padding(.top, CU.S.xs)
+            // Pin the column to the viewport width. A vertical ScrollView will happily let itself
+            // be dragged sideways the moment any child lays out wider than the screen, and the
+            // rubber band makes even a few points of overflow feel like a broken page. Fixing the
+            // width here means an over-wide child is clipped instead of dragging the whole tab
+            // with it, so the page can only ever scroll up and down.
+            .containerRelativeFrame(.horizontal, alignment: .leading)
         }
+        .scrollBounceBehavior(.basedOnSize, axes: .horizontal)
         .background(CU.C.surface0)
         .navigationTitle("Etiqo")
         .navigationBarTitleDisplayMode(.large)
