@@ -660,7 +660,8 @@ for r in reels {
                                                        CGBitmapInfo.byteOrder32Big.rawValue) else { break }
         c.setShouldAntialias(true)
         backdrop(c, oRGB(bg[0]), oRGB(bg.count > 1 ? bg[1] : bg[0]), frame: frame)
-        chip(c, S(r, "eyebrow"), ink, frame: frame)
+        // Country attribution is composited on afterwards by Tools/addcountrytags.py so
+        // every set carries the same chip in the same place.
         switch tpl {
         case "sign":    tSign(c, r, f: frame, ink: ink, accent: accent)
         case "react":   tReact(c, r, f: frame, ink: ink, accent: accent)

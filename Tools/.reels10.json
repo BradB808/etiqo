@@ -1,0 +1,859 @@
+{
+ "reels": [
+  {
+   "id": "21",
+   "tpl": "xcheck",
+   "eyebrow": "🇧🇬  BULGARIA",
+   "bg": [
+    "#811F07",
+    "#200903"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#EA360A",
+   "headline": "Nod here and you\njust said no",
+   "wrong": "Nodding up and down\nreads as no",
+   "wrongEmoji": "↕️",
+   "right": "Say 'da' or 'ne'\nout loud instead",
+   "rightEmoji": "🗣️",
+   "line1": "Up and down means no here and side to side means yes, which costs visitors meals, seats and directions."
+  },
+  {
+   "id": "22",
+   "tpl": "xcheck",
+   "eyebrow": "🇮🇷  IRAN",
+   "bg": [
+    "#7B1807",
+    "#200703"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#DB2709",
+   "headline": "The first two offers\nare meant to be refused",
+   "wrong": "Accept the first time\nit is offered",
+   "wrongEmoji": "🤲",
+   "right": "Decline twice, accept\non the third offer",
+   "rightEmoji": "3️⃣",
+   "line1": "The first answer is almost never the real one. Food, money or a waved-away fare gets offered three times: decline twice, then accept on the third."
+  },
+  {
+   "id": "23",
+   "tpl": "versus",
+   "eyebrow": "🇯🇵  JAPAN",
+   "bg": [
+    "#770D1E",
+    "#1F0409"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#D41434",
+   "headline": "The escalator side flips\nbetween these two cities",
+   "sides": [
+    {
+     "flag": "🇯🇵",
+     "emoji": "⬅️",
+     "label": "Tokyo: stand left"
+    },
+    {
+     "flag": "🇯🇵",
+     "emoji": "➡️",
+     "label": "Osaka: stand right"
+    }
+   ],
+   "line1": "Copy whichever side people are standing on, and keep the other one clear."
+  },
+  {
+   "id": "24",
+   "tpl": "bubble",
+   "eyebrow": "🇳🇪  NIGER",
+   "bg": [
+    "#7D3C07",
+    "#201003"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#DF6909",
+   "headline": "Men do the make-up. Women choose.",
+   "actor": "🕺",
+   "prop": "💄",
+   "line1": "At the Gerewol, Wodaabe men spend hours on ochre make-up and whitened teeth, then line-dance and roll their eyes while the women walk the line and choose."
+  },
+  {
+   "id": "25",
+   "tpl": "xcheck",
+   "eyebrow": "🇨🇿  CZECHIA",
+   "bg": [
+    "#81130C",
+    "#1F0504"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#ED2115",
+   "headline": "One finger up gets you\ntwo beers",
+   "wrong": "Index finger up\nfor one beer",
+   "wrongEmoji": "☝️",
+   "right": "Thumb up for one\nthumb plus index for two",
+   "rightEmoji": "👍",
+   "line1": "Czech counting starts at the thumb, so a lone index finger reads as two."
+  },
+  {
+   "id": "26",
+   "tpl": "xcheck",
+   "eyebrow": "🇻🇳  VIETNAM",
+   "bg": [
+    "#821C0E",
+    "#200704"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#EF331A",
+   "headline": "Don't wait for a gap\nJust walk, slowly",
+   "wrong": "Waiting for a gap,\nthen running for it",
+   "wrongEmoji": "🏃",
+   "right": "One slow steady pace,\nnever stop, never run",
+   "rightEmoji": "🚶",
+   "line1": "With well over 60 million registered motorbikes on the roads, traffic flows around a steady walker."
+  },
+  {
+   "id": "27",
+   "tpl": "phrase",
+   "eyebrow": "🇮🇱  ISRAEL",
+   "bg": [
+    "#063170",
+    "#030F20"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#0851BD",
+   "native": "מי האחרון?",
+   "headline": "Mi ha-acharon?",
+   "line1": "Who is last?",
+   "line2": "Ask it instead of hunting for the end of the queue."
+  },
+  {
+   "id": "28",
+   "tpl": "bubble",
+   "eyebrow": "🇹🇳  TUNISIA",
+   "bg": [
+    "#851109",
+    "#200503"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#F51D0F",
+   "headline": "This gesture means give me a moment",
+   "actor": "🧑",
+   "prop": "🤌",
+   "line1": "Fingertips gathered and gently bobbing means wait, slow down. The most useful gesture in the country."
+  },
+  {
+   "id": "29",
+   "tpl": "xcheck",
+   "eyebrow": "🇷🇸  SERBIA",
+   "bg": [
+    "#762222",
+    "#1C0707"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#DB4444",
+   "headline": "Sit on cold stone and\nsomeone will move you",
+   "wrong": "Perching on a cold step\nfor a quick rest",
+   "wrongEmoji": "🪨",
+   "right": "Staying off the stone\nno steps, no kerbs",
+   "rightEmoji": "🚶",
+   "line1": "Cold stone is widely held to cause illness here, so a stranger will move you off that step, and she will not be asking."
+  },
+  {
+   "id": "30",
+   "tpl": "bubble",
+   "eyebrow": "🇰🇿  KAZAKHSTAN",
+   "bg": [
+    "#066773",
+    "#031D20"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#08B1C5",
+   "headline": "Meal ends, and every palm goes up",
+   "actor": "🧓",
+   "prop": "🤲",
+   "line1": "The bata is an elder's blessing that closes a meal: cupped palms raised, then drawn down over the face. Guests join in, so copy the room."
+  },
+  {
+   "id": "31",
+   "tpl": "bubble",
+   "eyebrow": "🇵🇭  PHILIPPINES",
+   "bg": [
+    "#06326B",
+    "#031020"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#0750B0",
+   "headline": "Directions come from the lips here",
+   "actor": "🧍",
+   "prop": "👄",
+   "line1": "Nguso: a purse of the lips and a lift of the chin means over there, not a finger."
+  },
+  {
+   "id": "32",
+   "tpl": "pop",
+   "eyebrow": "🇧🇫  BURKINA FASO",
+   "bg": [
+    "#7C1807",
+    "#200703"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#DE2809",
+   "prop": "🐎",
+   "headline": "Every Friday at dawn\na war is called off",
+   "line1": "In Ouagadougou the Mogho Naaba, emperor of the Mossi, prepares to ride to war and is talked out of it. Fifteen minutes, in public, for centuries."
+  },
+  {
+   "id": "33",
+   "tpl": "phrase",
+   "eyebrow": "🇵🇱  POLAND",
+   "bg": [
+    "#821224",
+    "#200408"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#F02345",
+   "native": "Dziękuję",
+   "headline": "Dziękuję",
+   "line1": "Thank you",
+   "line2": "Said while handing over money, it means keep the change."
+  },
+  {
+   "id": "34",
+   "tpl": "xcheck",
+   "eyebrow": "🇦🇪  UNITED ARAB EMIRATES",
+   "bg": [
+    "#851A07",
+    "#200703"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#F52D0A",
+   "headline": "The gahwa stops when\nyou wobble the cup",
+   "wrong": "Setting the empty cup down\nit comes back full",
+   "wrongEmoji": "☕",
+   "right": "A shake side to side\nas you hand it back",
+   "rightEmoji": "👋",
+   "line1": "A small side-to-side shake as you hand the cup back is the only signal that reliably means enough."
+  },
+  {
+   "id": "35",
+   "tpl": "xcheck",
+   "eyebrow": "🇹🇭  THAILAND",
+   "bg": [
+    "#6C1622",
+    "#1D070A"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#BE243A",
+   "headline": "Chase the rolling coin\nNever stand on it",
+   "wrong": "Trap the rolling note\nunder your foot",
+   "wrongEmoji": "🦶",
+   "right": "Chase it down and\npick it up by hand",
+   "rightEmoji": "✋",
+   "line1": "Every Thai note and coin carries the King's image, so a foot on one reads as a direct insult to the monarchy."
+  },
+  {
+   "id": "36",
+   "tpl": "pop",
+   "eyebrow": "🇲🇬  MADAGASCAR",
+   "bg": [
+    "#852316",
+    "#200603"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#F64831",
+   "prop": "🍚",
+   "headline": "The drink with dinner\nis the burnt bit of rice",
+   "line1": "Ranon'ampango is made by boiling the pot with the toasted rice crust still stuck to the bottom. It is boiled, so say yes."
+  },
+  {
+   "id": "37",
+   "tpl": "count",
+   "eyebrow": "🇸🇮  SLOVENIA",
+   "bg": [
+    "#061973",
+    "#030820"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#0829C6",
+   "number": 2,
+   "suffix": "",
+   "prop": "👫",
+   "headline": "people the word midva covers",
+   "line1": "Slovene keeps a dual, a whole grammatical number reserved for exactly two people, so 'midva' means us two and nobody else."
+  },
+  {
+   "id": "38",
+   "tpl": "xcheck",
+   "eyebrow": "🇳🇵  NEPAL",
+   "bg": [
+    "#771607",
+    "#200703"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#D12409",
+   "headline": "One bite makes the\nwhole plate unusable",
+   "wrong": "Passing someone the\nrest of your snack",
+   "wrongEmoji": "🍪",
+   "right": "Serving their share\nonto a separate plate",
+   "rightEmoji": "🍽️",
+   "line1": "Jutho means anything your lips have touched can't be shared."
+  },
+  {
+   "id": "39",
+   "tpl": "xcheck",
+   "eyebrow": "🇬🇹  GUATEMALA",
+   "bg": [
+    "#235878",
+    "#06141D"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#48A6DF",
+   "headline": "That carpet took all night\nOnly the procession crosses",
+   "wrong": "Cutting straight across\nthe sawdust carpet",
+   "wrongEmoji": "👞",
+   "right": "Walking the long way\nround it",
+   "rightEmoji": "🌸",
+   "line1": "In Holy Week whole streets are covered in dyed sawdust and flowers, laid overnight, and only the procession is meant to destroy them."
+  },
+  {
+   "id": "40",
+   "tpl": "bubble",
+   "eyebrow": "🇦🇲  ARMENIA",
+   "bg": [
+    "#816207",
+    "#201903"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#ECB10A",
+   "headline": "Never shake hands across a doorway",
+   "actor": "🧍",
+   "prop": "🚪",
+   "line1": "A handshake over a threshold is widely held to bring bad luck. Step fully inside, or wait until you are both outside."
+  },
+  {
+   "id": "41",
+   "tpl": "xcheck",
+   "eyebrow": "🇵🇹  PORTUGAL",
+   "bg": [
+    "#851A07",
+    "#200703"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#F52D0A",
+   "headline": "The bread on your table\nis not a gift",
+   "wrong": "Eating it because\nit arrived unasked",
+   "wrongEmoji": "🥖",
+   "right": "Send back what\nyou will not eat",
+   "rightEmoji": "↩️",
+   "line1": "Bread, olives and cheese go on the bill, charged per item you touch. Send them back and it costs you nothing."
+  },
+  {
+   "id": "42",
+   "tpl": "xcheck",
+   "eyebrow": "🇧🇩  BANGLADESH",
+   "bg": [
+    "#066B56",
+    "#03201A"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#07B08D",
+   "headline": "Clear your plate and\nmore food arrives",
+   "wrong": "Empty plate, so you\nmust still be hungry",
+   "wrongEmoji": "🍽️",
+   "right": "Leave one mouthful\nto show you are full",
+   "rightEmoji": "🍚",
+   "line1": "An empty plate reads as still hungry and the next helping is already on its way. Leave a mouthful behind to show your host you have been fed properly."
+  },
+  {
+   "id": "43",
+   "tpl": "xcheck",
+   "eyebrow": "🇲🇲  MYANMAR",
+   "bg": [
+    "#856F07",
+    "#201B03"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#F5CC0A",
+   "headline": "Kiss the air\nto call the waiter",
+   "wrong": "That sound aimed\nat a person",
+   "wrongEmoji": "😠",
+   "right": "That sound in a teashop,\nfor the waiter",
+   "rightEmoji": "☕",
+   "line1": "A loud kissing sound is the standard way to get service, and crude anywhere else."
+  },
+  {
+   "id": "44",
+   "tpl": "pop",
+   "eyebrow": "🇱🇾  LIBYA",
+   "bg": [
+    "#851109",
+    "#200503"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#F51D0F",
+   "prop": "🏘️",
+   "headline": "This old town has\ntwo streets, stacked",
+   "line1": "Ghadames old town is a covered maze: shaded alleys at ground level for the men, a linked network of rooftops above for the women."
+  },
+  {
+   "id": "45",
+   "tpl": "versus",
+   "eyebrow": "🇦🇱  ALBANIA",
+   "bg": [
+    "#851A07",
+    "#200703"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#F52D0A",
+   "headline": "A thousand here\nusually means a hundred",
+   "sides": [
+    {
+     "flag": "🇦🇱",
+     "emoji": "🗣️",
+     "label": "Spoken: a thousand"
+    },
+    {
+     "flag": "🇦🇱",
+     "emoji": "🧾",
+     "label": "Written: 100 lek"
+    }
+   ],
+   "line1": "Prices are still spoken in old lek, so check the written price before you hand any money over."
+  },
+  {
+   "id": "46",
+   "tpl": "versus",
+   "eyebrow": "🇰🇬  KYRGYZSTAN",
+   "bg": [
+    "#851A07",
+    "#200703"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#F52D0A",
+   "headline": "What your tea bowl\nis telling you",
+   "sides": [
+    {
+     "flag": "🇰🇬",
+     "emoji": "🍵",
+     "label": "Half full — stay"
+    },
+    {
+     "flag": "🇰🇬",
+     "emoji": "🍵",
+     "label": "Brim full — go"
+    }
+   ],
+   "line1": "A half-filled bowl is respect. A bowl filled to the brim is the quiet signal that the visit is over."
+  },
+  {
+   "id": "47",
+   "tpl": "bubble",
+   "eyebrow": "🇭🇰  HONG KONG",
+   "bg": [
+    "#851619",
+    "#200304"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#F63137",
+   "headline": "Tap two fingers to say thank you",
+   "actor": "🧑",
+   "prop": "🫖",
+   "line1": "When someone fills your teacup, tap two bent fingers beside it. It thanks the pourer without breaking the conversation, from dim sum halls to boardrooms."
+  },
+  {
+   "id": "48",
+   "tpl": "xcheck",
+   "eyebrow": "🇫🇯  FIJI",
+   "bg": [
+    "#1C6580",
+    "#04181F"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#3CBCEC",
+   "headline": "Buy the kava root first\nthen you enter the village",
+   "wrong": "Arriving at the village\nempty-handed",
+   "wrongEmoji": "🚶",
+   "right": "Half a kilo of waka\nfor the village headman",
+   "rightEmoji": "🌿",
+   "line1": "Dried kava root from any market is your entry ticket. Hat off, sunglasses off."
+  },
+  {
+   "id": "49",
+   "tpl": "versus",
+   "eyebrow": "🇧🇦  BOSNIA AND HERZEGOVINA",
+   "bg": [
+    "#06176B",
+    "#030820"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#0723B0",
+   "headline": "One line in Sarajevo,\ntwo empires",
+   "sides": [
+    {
+     "flag": "🇧🇦",
+     "emoji": "🕌",
+     "label": "Ottoman"
+    },
+    {
+     "flag": "🇧🇦",
+     "emoji": "🏛️",
+     "label": "Austro-Hungarian"
+    }
+   ],
+   "line1": "A marked line on Ferhadija street is where Ottoman architecture stops and Austro-Hungarian begins."
+  },
+  {
+   "id": "50",
+   "tpl": "phrase",
+   "eyebrow": "🇹🇷  TÜRKIYE",
+   "bg": [
+    "#85100A",
+    "#200403"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#F51D12",
+   "native": "Hoş bulduk",
+   "headline": "Hos bulduk",
+   "line1": "We have found it well",
+   "line2": "The reply to hoş geldiniz, which nobody expects you to know."
+  },
+  {
+   "id": "51",
+   "tpl": "count",
+   "eyebrow": "🇮🇳  INDIA",
+   "bg": [
+    "#855316",
+    "#201303"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#F69D31",
+   "number": 17,
+   "suffix": "",
+   "prop": "💵",
+   "headline": "languages on an Indian banknote",
+   "line1": "Hindi and English on the front, fifteen more on a panel on the back. The language map of the country you just landed in."
+  },
+  {
+   "id": "52",
+   "tpl": "versus",
+   "eyebrow": "🇿🇼  ZIMBABWE",
+   "bg": [
+    "#857207",
+    "#201C03"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#F5D10A",
+   "headline": "Your wave might be\na political statement",
+   "sides": [
+    {
+     "flag": "🇿🇼",
+     "emoji": "✋",
+     "label": "Opposition"
+    },
+    {
+     "flag": "🇿🇼",
+     "emoji": "✊",
+     "label": "ZANU-PF"
+    }
+   ],
+   "line1": "An open palm is the opposition's symbol and a raised fist is ZANU-PF's, so a salute near a rally reads as taking sides. Ordinary waving is fine."
+  },
+  {
+   "id": "53",
+   "tpl": "quiz",
+   "eyebrow": "🇮🇪  IRELAND",
+   "bg": [
+    "#854D07",
+    "#201303"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#F58C0A",
+   "headline": "A driver lifts one finger\noff the wheel. Meaning?",
+   "options": [
+    "Hello",
+    "Slow down",
+    "Let me past",
+    "You're too close"
+   ],
+   "answer": 0,
+   "line1": "On a country road it greets the oncoming driver. Return it, or you're the rude one."
+  },
+  {
+   "id": "54",
+   "tpl": "count",
+   "eyebrow": "🇮🇶  IRAQ",
+   "bg": [
+    "#7C1117",
+    "#1E0506"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#E51D29",
+   "number": 20,
+   "suffix": "M",
+   "prop": "🍲",
+   "headline": "walkers fed free to Karbala",
+   "line1": "The Arbaeen pilgrimage moves on foot, and roadside stalls called mawakib feed and house every walker for nothing. The largest annual gathering on earth."
+  },
+  {
+   "id": "55",
+   "tpl": "pop",
+   "eyebrow": "🇨🇳  CHINA",
+   "bg": [
+    "#851815",
+    "#200403"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#F6332E",
+   "prop": "🧢",
+   "headline": "One gift here says\nhis wife is cheating",
+   "line1": "Wearing a green hat means your wife is unfaithful, a well-understood humiliation with no innocent reading. Pick any other colour."
+  },
+  {
+   "id": "56",
+   "tpl": "phrase",
+   "eyebrow": "🇰🇮  KIRIBATI",
+   "bg": [
+    "#852816",
+    "#200803"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#F65031",
+   "native": "Matauninga",
+   "headline": "Matauninga",
+   "line1": "Excuse me",
+   "line2": "Stoop low as you pass a seated person"
+  },
+  {
+   "id": "57",
+   "tpl": "bubble",
+   "eyebrow": "🇳🇱  NETHERLANDS",
+   "bg": [
+    "#6F171A",
+    "#1D0708"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#C7262C",
+   "headline": "Say your own name, not theirs",
+   "actor": "🧑",
+   "prop": "🤝",
+   "line1": "A Dutch handshake comes with your first name said out loud, yours rather than theirs. Do it as you take the hand and the introduction is complete."
+  },
+  {
+   "id": "58",
+   "tpl": "count",
+   "eyebrow": "🇬🇪  GEORGIA",
+   "bg": [
+    "#851A07",
+    "#200703"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#F52D0A",
+   "number": 8000,
+   "suffix": " years",
+   "prop": "🍷",
+   "headline": "of wine fermented in buried clay",
+   "line1": "Georgia ferments wine in clay qvevri sunk into the ground, the oldest continuous winemaking tradition anywhere."
+  },
+  {
+   "id": "59",
+   "tpl": "quiz",
+   "eyebrow": "🇲🇻  MALDIVES",
+   "bg": [
+    "#7E1120",
+    "#1F0508"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#E81E3B",
+   "headline": "You bought coral at a stall.\nWhat happens at the airport?",
+   "options": [
+    "It gets seized",
+    "Nothing, it is legal",
+    "You pay export duty",
+    "You show the receipt"
+   ],
+   "answer": 0,
+   "line1": "Exporting coral, black coral and turtle products is prohibited and checked at the airport. Buying it from a stall does not make it legal to carry out."
+  },
+  {
+   "id": "60",
+   "tpl": "xcheck",
+   "eyebrow": "🇬🇲  GAMBIA",
+   "bg": [
+    "#851A07",
+    "#200703"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#F52D0A",
+   "headline": "One bowl, and your own\ninvisible slice of it",
+   "wrong": "Reaching across the bowl\nfor the good bits",
+   "wrongEmoji": "🫳",
+   "right": "Eat the wedge in front\nof you, right hand only",
+   "rightEmoji": "🍲",
+   "line1": "In Gambia the meal arrives as one communal bowl, and your wedge is the one directly in front of you."
+  },
+  {
+   "id": "61",
+   "tpl": "quiz",
+   "eyebrow": "🇪🇸  SPAIN",
+   "bg": [
+    "#816C07",
+    "#201B03"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#EBC30A",
+   "headline": "Why does Spain eat\ndinner at 9.30?",
+   "options": [
+    "Franco set clocks to Berlin",
+    "The afternoon siesta",
+    "Late summer sunsets",
+    "An old Roman habit"
+   ],
+   "answer": 0,
+   "line1": "Franco moved the clocks in 1940 to match Berlin, so Madrid sits an hour ahead of the sun."
+  },
+  {
+   "id": "62",
+   "tpl": "xcheck",
+   "eyebrow": "🇴🇲  OMAN",
+   "bg": [
+    "#851F16",
+    "#200503"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#F64231",
+   "headline": "Some greetings here\ntouch noses, not hands",
+   "wrong": "Starting it with\nsomeone you just met",
+   "wrongEmoji": "🧍",
+   "right": "Accepting it warmly\nfrom a close friend",
+   "rightEmoji": "👃",
+   "line1": "Between close friends and male relatives a light touch of noses is the greeting, sometimes repeated. Don't start it with a stranger, but accept it warmly."
+  },
+  {
+   "id": "63",
+   "tpl": "bubble",
+   "eyebrow": "🇭🇹  HAITI",
+   "bg": [
+    "#7E1120",
+    "#1F0508"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#E81E3B",
+   "headline": "Call 'Onè' and wait for 'Respè'",
+   "actor": "🧑",
+   "prop": "🚪",
+   "line1": "You call honour at the door, the household answers respect, and that is your invitation in."
+  },
+  {
+   "id": "64",
+   "tpl": "bubble",
+   "eyebrow": "🇲🇺  MAURITIUS",
+   "bg": [
+    "#857007",
+    "#201B03"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#F5CD0A",
+   "headline": "Ask what the house eats first",
+   "actor": "🧑",
+   "prop": "🎁",
+   "line1": "Beef lands badly in a Hindu home, pork and alcohol in a Muslim one, and many families are vegetarian during festivals. Ask before you bring anything."
+  },
+  {
+   "id": "65",
+   "tpl": "quiz",
+   "eyebrow": "🇷🇴  ROMANIA",
+   "bg": [
+    "#857707",
+    "#201D03"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#F5DA0A",
+   "headline": "Romania's Merry Cemetery\ncarves what on its crosses?",
+   "options": [
+    "Rude rhyming epitaphs",
+    "Bible verses",
+    "Just a name and dates",
+    "Nothing at all"
+   ],
+   "answer": 0,
+   "line1": "At Săpânța the crosses are painted bright blue and carved with rhyming, frequently rude epitaphs about how the person actually lived."
+  },
+  {
+   "id": "66",
+   "tpl": "bubble",
+   "eyebrow": "🇻🇪  VENEZUELA",
+   "bg": [
+    "#856F07",
+    "#201B03"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#F5CC0A",
+   "headline": "Finger under the eye? Watch out.",
+   "actor": "🧍",
+   "prop": "👁️",
+   "line1": "Pulling down the lower eyelid means keep your eyes open, and it is often your first hint that something is off."
+  },
+  {
+   "id": "67",
+   "tpl": "quiz",
+   "eyebrow": "🇦🇫  AFGHANISTAN",
+   "bg": [
+    "#066B06",
+    "#032003"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#07B007",
+   "headline": "What does a thumbs up\nmean in Afghanistan?",
+   "options": [
+    "Well done",
+    "A crude insult",
+    "I agree",
+    "Thank you"
+   ],
+   "answer": 1,
+   "line1": "Traditionally the raised thumb is a crude insult across the region. A right hand flat on the heart is the safe way to say hello, thank you, or no thank you."
+  },
+  {
+   "id": "68",
+   "tpl": "pop",
+   "eyebrow": "🇫🇲  MICRONESIA",
+   "bg": [
+    "#254C76",
+    "#07111C"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#4B90DC",
+   "prop": "🪨",
+   "headline": "Money four metres wide\nthat nobody ever moves",
+   "line1": "Yap's rai stone discs change owner without being moved, and one that sank on the voyage home still counts as somebody's wealth."
+  },
+  {
+   "id": "69",
+   "tpl": "phrase",
+   "eyebrow": "🇲🇹  MALTA",
+   "bg": [
+    "#7C121A",
+    "#1E0507"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#E4202F",
+   "native": "Mela",
+   "headline": "Mela",
+   "line1": "Of course. Well then. Go on.",
+   "line2": "Tone decides which one it means."
+  },
+  {
+   "id": "70",
+   "tpl": "count",
+   "eyebrow": "🇳🇮  NICARAGUA",
+   "bg": [
+    "#064874",
+    "#031420"
+   ],
+   "ink": "#FDF7F2",
+   "accent": "#087BC9",
+   "number": 4,
+   "suffix": " words",
+   "prop": "🧭",
+   "headline": "the whole Nicaraguan address system",
+   "line1": "Arriba, abajo, al lago, al sur: up, down, lake, south. Learn them before you go looking for a door."
+  }
+ ]
+}

@@ -511,7 +511,10 @@ func tplVersus(_ ctx: CGContext, _ r: Reel, frame: Int, ink: CGColor, accent: CG
     if !note.isEmpty {
         let p = easeOutCubic(cue(frame, from: 126, len: 22))
         ctx.saveGState(); ctx.setAlpha(p)
-        text(ctx, note, font(40, .semibold), accent, centreX: W / 2,
+        // The payoff was drawn in `accent`, which is the country's own flag colour — crimson on a
+        // dark crimson ground for Japan, about 3:1. Every other template puts this line in ink at
+        // reduced alpha, which reads on any of the two hundred grounds.
+        text(ctx, note, font(40, .semibold), ink.copy(alpha: 0.82)!, centreX: W / 2,
              top: SAFE_BOT - 120 + (1 - p) * 22, width: 900)
         ctx.restoreGState()
     }
@@ -889,7 +892,8 @@ for r in reels {
                                               CGBitmapInfo.byteOrder32Big.rawValue) else { break }
         ctx.setShouldAntialias(true)
         background(ctx, rgb(bg[0]), rgb(bg.count > 1 ? bg[1] : bg[0]), frame: frame)
-        eyebrowChip(ctx, str(r, "eyebrow"), ink, frame: frame)
+        // Country attribution is composited on afterwards by Tools/addcountrytags.py so
+        // every set carries the same chip in the same place.
 
         switch tpl {
         case "bubble":   tplBubble(ctx, r, frame: frame, ink: ink, accent: accent)

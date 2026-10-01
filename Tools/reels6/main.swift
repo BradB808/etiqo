@@ -283,7 +283,7 @@ for r in reels {
         case "doorstep": tDoorstep(c, r, f: frame, accent: accent)
         default: break
         }
-        chip6(c, g6(r, "eyebrow"), f: frame)
+        // Country attribution is composited on afterwards by Tools/addcountrytags.py.
         subtitle(c, g6(r, "headline"), g6(r, "line1"), f: frame, accent: accent)
         CVPixelBufferUnlockBaseAddress(buf, [])
         ad.append(buf, withPresentationTime: CMTime(value: CMTimeValue(frame), timescale: FPS))

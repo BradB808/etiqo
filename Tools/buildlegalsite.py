@@ -86,6 +86,59 @@ def build_badges(out_dir: pathlib.Path) -> dict[str, str]:
     return names
 
 
+# Ollie, the Etiqo globe, drawn by `Tools/ollie.swift`. The two cutouts under `Tools/site-assets`
+# were rendered with the throwaway main documented at the top of that file:
+#
+#     ollie(ctx, feet: …, scale: 1.0, expr: .happy, pose: .wave, shadow: false,
+#           rim: <nil | #3A322B at width 8>, canvasHeight: H)
+#
+# `shadow: false` because a cutout has no ground for the shadow to fall on and it renders as a
+# grey smear on transparency. Two files rather than one for the same reason Apple's badge ships
+# twice: OLLIE_LIMB is #8E3417, and against the dark theme's near-black grounds his arms, legs and
+# feet fall within a shade of the background and drop out of the silhouette, leaving a floating
+# head. The dark copy carries the thin die-cut edge that fixes it; the light copy does not need it
+# and looks like a sticker with it.
+OLLIE_SIZE = (562, 380)
+
+
+def build_mascot(out_dir: pathlib.Path) -> dict[str, str]:
+    """Copy Ollie out with content-hashed names. Returns tone -> filename."""
+    names: dict[str, str] = {}
+    for tone in ("light", "dark"):
+        src = SITE_ASSETS / f"ollie-{tone}.png"
+        if not src.exists():
+            raise SystemExit(f"missing mascot: {src}")
+        blob = src.read_bytes()
+        final = out_dir / f"ollie-{tone}.{hashlib.sha256(blob).hexdigest()[:8]}.png"
+        if not final.exists() or final.read_bytes() != blob:
+            final.write_bytes(blob)
+        names[tone] = final.name
+
+    for stale in out_dir.glob("ollie-*.png"):
+        if stale.name not in set(names.values()):
+            stale.unlink()
+    return names
+
+
+def ollie_img(names: dict[str, str], variant: str) -> str:
+    """Ollie as a light/dark pair, for one placement.
+
+    `alt=""` on both: he sits beside a heading that already says the thing, so announcing him
+    twice — once per theme copy — would be noise rather than information.
+
+    `loading="lazy"` is what stops the hidden copy being downloaded. An image the theme has ruled
+    out is `display: none`, generates no box, never intersects the viewport, and so is never
+    fetched; without the attribute the browser would pull both files on every visit.
+    """
+    w, h = OLLIE_SIZE
+    tags = "".join(
+        f'<img class="{cls}" src="./{names[tone]}" alt="" width="{w}" height="{h}"'
+        f' decoding="async" loading="lazy">'
+        for tone, cls in (("light", "lt"), ("dark", "dk"))
+    )
+    return f'<span class="ollie {variant}">{tags}</span>'
+
+
 def build_shots(src_dir: pathlib.Path, out_dir: pathlib.Path) -> dict[str, str]:
     """Web JPEGs with content-hashed names, from the App Store PNGs. Returns stem -> filename.
 
@@ -283,6 +336,35 @@ footer a {{ color: var(--muted); }}
 .cards strong {{ display: block; margin-bottom: .3rem; color: var(--accent); }}
 .cards span {{ color: var(--muted); font-size: .9rem; }}
 
+/* ---- Ollie ------------------------------------------------------------- */
+/* The mascot appears on the two pages that greet somebody — the landing page's closing card and
+   the top of Support — and nowhere else. A waving cartoon beside a liability clause reads as a
+   joke about the clause, so Privacy, Terms and Acknowledgements stay as they are.
+   The light/dark swap is deliberately the same mechanism the App Store badge already uses, and
+   for a related reason: see build_mascot for why one file cannot serve both grounds. */
+.ollie {{ line-height: 0; }}
+.ollie img {{ display: block; width: auto; }}
+.ollie .dk {{ display: none; }}
+@media (prefers-color-scheme: dark) {{
+  :root:not([data-theme="light"]) .ollie .lt {{ display: none; }}
+  :root:not([data-theme="light"]) .ollie .dk {{ display: block; }}
+}}
+:root[data-theme="dark"] .ollie .lt {{ display: none; }}
+:root[data-theme="dark"] .ollie .dk {{ display: block; }}
+/* Sized by height with `width: auto`, so the intrinsic 562x380 decides the width and no rule can
+   stretch him. The width/height attributes reserve the right box before the file arrives. */
+.ollie-closer img {{ height: 8.25rem; margin: 0 auto 1.25rem; }}
+.ollie-greet img {{ height: 4.75rem; }}
+@media (max-width: 30rem) {{
+  .ollie-closer img {{ height: 6.5rem; }}
+  .ollie-greet img {{ height: 3.75rem; }}
+}}
+/* Support opens with Ollie beside the word rather than above it, so the heading keeps its place
+   as the first thing read. Wraps to two lines on a narrow phone instead of squeezing either. */
+.page-head {{ display: flex; align-items: center; flex-wrap: wrap; gap: .35rem 1.1rem;
+  margin: 0 0 1.5rem; }}
+.page-head h1 {{ margin: 0; }}
+
 /* ---- landing page ------------------------------------------------------ */
 /* Only index.html carries `.home`, so the document pages keep their narrow measure. */
 .home .wrap {{ max-width: none; padding: 0; }}
@@ -388,7 +470,7 @@ Questions go to <a href="mailto:{email}">{email}</a>, and a real person reads th
 </html>
 """
 
-SUPPORT_BODY = """<h1>Support</h1>
+SUPPORT_BODY = """<div class="page-head">{ollie}<h1>Support</h1></div>
 <p>Etiqo is a travel etiquette and language app for iPhone, made by one person. It is
 <a href="{store}">on the App Store</a>, free. If something is broken, wrong, or missing, write to
 <a href="mailto:{email}">{email}</a>. A real person reads every message, and a reply usually takes a
@@ -417,8 +499,8 @@ and you can erase all of it at any time from Settings, under &ldquo;Your data&rd
 removes it too. The <a href="./privacy.html">Privacy Policy</a> sets out the detail.</p>
 
 <h2>Requirements</h2>
-<p>iPhone running iOS 18 or later. Etiqo does its work with no signal, so it is usable on a plane and
-in a country where your phone has no data.</p>
+<p>iPhone running iOS 18 or later. There is nothing to sign up for and nothing to configure before
+you can read a country.</p>
 """
 
 # The landing page. `.home .wrap` is unconstrained, so these full-bleed sections can sit inside the
@@ -429,7 +511,7 @@ INDEX_BODY = """<section class="hero">
     <p class="tag">Know how to behave somewhere you have never been. 200 countries, the rules
     that actually matter, and the language to go with them.</p>
     <a class="badge" href="{store}"><img class="wht" src="./{b_wht}" alt="Download on the App Store" width="168" height="56" decoding="async"></a>
-    <p class="badge-meta">Free &middot; iPhone &middot; iOS 18 or later &middot; no account, works offline</p>
+    <p class="badge-meta">Free &middot; iPhone &middot; iOS 18 or later &middot; no account</p>
   </div>
   <div class="phone"><img src="./shots/{s_country}" alt="Etiqo showing Japan: harmony first, read the room before you speak" width="620" height="1347" decoding="async" loading="eager"></div>
 </section>
@@ -442,8 +524,8 @@ INDEX_BODY = """<section class="hero">
       <h2>Two hundred countries, read before you land</h2>
       <p>Greetings, the table, dress, gestures, money, and the local rules worth knowing. Written
       as what to expect and what will be expected of you, never as a claim about a people.</p>
-      <p>Every country is bundled inside the app, so it opens on the plane and in a country where
-      your phone has no data.</p>
+      <p>Every country is written to the same depth, so the one nobody else covers reads as
+      fully as the one everybody does.</p>
     </div>
     <div class="phone"><img src="./shots/{s_explore}" alt="The Explore tab, browsing countries by continent" width="620" height="1347" decoding="async" loading="lazy"></div>
   </div>
@@ -497,7 +579,8 @@ INDEX_BODY = """<section class="hero">
 </section>
 
 <section class="closer">
-  <h2>No account. No tracking. No signal needed.</h2>
+  {ollie}
+  <h2>No account. No tracking. Nothing to set up.</h2>
   <p>Etiqo has no sign-in, no server and no analytics. Everything it knows about your learning stays
   on your iPhone, and deleting the app deletes all of it.</p>
   <ul class="facts">
@@ -517,9 +600,15 @@ can be wrong. Always check official guidance before you rely on anything here fo
 """
 
 
+# No "works offline" / "no signal" line here, and none anywhere else in the marketing copy on this
+# site. It was a selling point while the app made no network request of any kind, and it is the one
+# claim a later ad-supported build would turn into a lie in the App Store listing, the share card
+# and the search result all at once. The privacy policy still describes the current build honestly,
+# which is a different thing: see `Etiqo/Resources/privacy-policy.md`, which has to be rewritten
+# alongside the App Store privacy disclosures if that day comes.
 INDEX_DESCRIPTION = (
     "Know how to behave somewhere you have never been. 200 countries, the rules that matter, "
-    "and the language to go with them. Works with no signal."
+    "and the language to go with them. Read it before you land."
 )
 
 
@@ -560,16 +649,23 @@ def build(out: pathlib.Path = DEFAULT_OUT) -> dict[str, str]:
             head_extra=f'<link rel="canonical" href="{SITE_URL}{out_name}">\n',
         )
 
+    # The assets come first now, because two pages need the mascot's hashed filenames. build_shots
+    # is what creates the output directory, so it stays ahead of the two that only write into it.
+    shots = build_shots(SHOTS_SRC, out)
+    badges = build_badges(out)
+    mascot = build_mascot(out)
+    hero_shot = f"{SITE_URL}shots/{shots['05-country']}"
+
     site["support.html"] = page(
-        title="Support", body=SUPPORT_BODY.format(email=SUPPORT_EMAIL, store=APP_STORE_URL),
+        title="Support",
+        body=SUPPORT_BODY.format(
+            email=SUPPORT_EMAIL, store=APP_STORE_URL,
+            ollie=ollie_img(mascot, "ollie-greet"),
+        ),
         bodyclass="doc",
         description="Support for Etiqo: reporting something wrong, your data, what it costs.",
         head_extra=f'<link rel="canonical" href="{SITE_URL}support.html">\n',
     )
-
-    shots = build_shots(SHOTS_SRC, out)
-    badges = build_badges(out)
-    hero_shot = f"{SITE_URL}shots/{shots['05-country']}"
 
     # Now that there is a real product page to point at, say so in the machine-readable way too.
     # Built with json.dumps rather than a template, so no brace in it can collide with .format.
@@ -593,6 +689,7 @@ def build(out: pathlib.Path = DEFAULT_OUT) -> dict[str, str]:
         body=INDEX_BODY.format(
             store=APP_STORE_URL,
             b_blk=badges["blk"], b_wht=badges["wht"],
+            ollie=ollie_img(mascot, "ollie-closer"),
             **{f"s_{k.split('-', 1)[1]}": v for k, v in shots.items()},
         ),
         head_extra=(

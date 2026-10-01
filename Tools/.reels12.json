@@ -1,0 +1,120 @@
+{
+ "reels": [
+  {
+   "id": "71",
+   "tpl": "sign",
+   "eyebrow": "",
+   "bg": [
+    "#C0512B",
+    "#3F170A"
+   ],
+   "ink": "#FFF3EA",
+   "accent": "#C0512B",
+   "headline": "Be a guest,\nnot a tourist",
+   "line1": "The difference is whether you learned anything about the place before you got off the plane."
+  },
+  {
+   "id": "72",
+   "tpl": "spin",
+   "eyebrow": "",
+   "bg": [
+    "#1F5F4F",
+    "#081A15"
+   ],
+   "ink": "#EAF7F1",
+   "accent": "#1F5F4F",
+   "headline": "Respect travels further\nthan fluency",
+   "line1": "Nobody expects you to be fluent. Getting the greeting right is what decides the next ten minutes."
+  },
+  {
+   "id": "73",
+   "tpl": "teach",
+   "eyebrow": "",
+   "bg": [
+    "#2A211C",
+    "#090605"
+   ],
+   "ink": "#F6EFE7",
+   "accent": "#2A211C",
+   "headline": "Three things that mark\nyou out as a visitor",
+   "items": [
+    "Walking in without a greeting",
+    "Starting to eat before the host does",
+    "Photographing people without asking"
+   ],
+   "line1": "None of them are rude at home. All three are noticed here, and nobody will tell you."
+  },
+  {
+   "id": "74",
+   "tpl": "sign",
+   "eyebrow": "",
+   "bg": [
+    "#2F4A6B",
+    "#0B131D"
+   ],
+   "ink": "#EAF1FA",
+   "accent": "#2F4A6B",
+   "headline": "Every room has rules\nnobody says out loud",
+   "line1": "Locals never explain them because they have never had to. That is exactly why you arrive not knowing."
+  },
+  {
+   "id": "75",
+   "tpl": "spin",
+   "eyebrow": "",
+   "bg": [
+    "#7A3350",
+    "#230D16"
+   ],
+   "ink": "#FCEDF4",
+   "accent": "#7A3350",
+   "headline": "You are a guest in\nsomeone's home country",
+   "line1": "Behave the way you would in their house and the doors open. It is not complicated, it is just unfamiliar."
+  },
+  {
+   "id": "76",
+   "tpl": "teach",
+   "eyebrow": "",
+   "bg": [
+    "#B07013",
+    "#372103"
+   ],
+   "ink": "#FFF6E6",
+   "accent": "#B07013",
+   "headline": "Learning the culture\nis the whole point",
+   "items": [
+    "How people greet each other",
+    "How the table works",
+    "What the doorway expects of you"
+   ],
+   "line1": "Three things, learned before you land, and you stop being the person the room is working around."
+  },
+  {
+   "id": "77",
+   "tpl": "sign",
+   "eyebrow": "",
+   "bg": [
+    "#1F5F4F",
+    "#081A15"
+   ],
+   "ink": "#EAF7F1",
+   "accent": "#1F5F4F",
+   "headline": "Fitting in beats\nstanding out",
+   "line1": "Getting it right is quiet. Nobody praises you for it. They simply treat you like someone who belongs there."
+  },
+  {
+   "id": "78",
+   "tpl": "promo",
+   "eyebrow": "",
+   "bg": [
+    "#C0512B",
+    "#3F170A"
+   ],
+   "ink": "#FFF3EA",
+   "accent": "#C0512B",
+   "image": "/Users/bradb/Coding/Cultra/Tools/site-assets/shots/07-brief.jpg",
+   "badge": "wht",
+   "headline": "Read the country\non the way to it",
+   "line1": "Land knowing how to behave"
+  }
+ ]
+}

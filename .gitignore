@@ -11,3 +11,11 @@ Research/flags-svg/
 
 # macOS
 .DS_Store
+
+# Local agent configuration and Python caches
+.codex/
+__pycache__/
+*.py[cod]
+
+# Regenerable commercial frame sequences
+Commercial/**/renders/

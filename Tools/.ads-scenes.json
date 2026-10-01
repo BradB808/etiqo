@@ -1,0 +1,198 @@
+{
+ "scenes": [
+  {
+   "id": "01",
+   "scene": "mistake-montage",
+   "name": "Three mistakes, struck out",
+   "hero": "Three props, one at a time, each a classic traveller error: chopsticks standing upright in a bowl of rice; a shoe, worn indoors, on a doormat; a bouquet of twelve flowers. Each lands, gets a hard red pulse ring and a diagonal strike, and is swept off. After the third the phone rises with the answer and the ground warms from a cold grey-blue to the house colour.",
+   "beats": [
+    "0.0-0.4s cold ground, first prop drops in and settles",
+    "0.4-1.0s red ring pulses out from it, a strike crosses it, it is swept left",
+    "1.0-2.2s shoe, same treatment, swept",
+    "2.2-3.4s twelve-stem bouquet, same treatment, swept",
+    "3.4-4.6s ground warms to the house colour, phone rises from below showing the country screen",
+    "4.6-6.6s phone holds, call to action"
+   ],
+   "props": [
+    "rice bowl",
+    "upright chopsticks",
+    "shoe",
+    "doormat",
+    "bouquet of twelve stems",
+    "pulse ring",
+    "strike line"
+   ]
+  },
+  {
+   "id": "02",
+   "scene": "before-you-land",
+   "name": "Forty minutes of descent",
+   "hero": "An aircraft window fills the upper frame. Outside, cloud bands scroll past and part to reveal a city grid resolving out of blur. A countdown chip ticks 40 down toward 12. The phone rises into the window light showing the brief screen.",
+   "beats": [
+    "0.0-1.0s window with a lowered shade, shade slides up",
+    "1.0-2.2s cloud bands scroll past, countdown ticks",
+    "2.2-3.6s clouds part, a city grid fades up below, still soft",
+    "3.6-4.8s phone rises into frame over the window, brief screen on it",
+    "4.8-6.6s city sharpens, countdown reaches 12, call to action"
+   ],
+   "props": [
+    "aircraft window with rounded corners and a shade",
+    "cloud bands",
+    "city grid of blocks",
+    "countdown chip"
+   ]
+  },
+  {
+   "id": "03",
+   "scene": "flag-rush",
+   "name": "Two hundred, then one",
+   "hero": "Three rows of flags stream horizontally at speed with motion trails, decelerate hard, and land with one flag centred and enlarged inside a focus ring. The phone slides up showing that country. Confetti on the landing.",
+   "beats": [
+    "0.0-1.6s three rows streaming fast, trails behind each flag",
+    "1.6-3.0s rows decelerate, trails shorten",
+    "3.0-3.6s one flag snaps to centre and scales up in a ring",
+    "3.6-4.8s the other rows dim and slow to a drift, phone slides up",
+    "4.8-6.6s confetti, phone holds, call to action"
+   ],
+   "props": [
+    "flag rows with trail streaks",
+    "focus ring",
+    "confetti"
+   ]
+  },
+  {
+   "id": "04",
+   "scene": "two-doors",
+   "name": "Two welcomes",
+   "hero": "The frame splits. Left is cold and desaturated with a door closing to a sliver. Right is warm with a door opening wide and light spilling across the floor. The phone stands in the centre; a dotted path runs from it to the open door.",
+   "beats": [
+    "0.0-1.0s both doors equal, both ajar, the split line draws down the middle",
+    "1.0-2.4s left cools and its door swings shut to a sliver",
+    "2.4-3.8s right warms, its door swings wide, a light wedge falls across the floor",
+    "3.8-4.8s phone rises in the centre showing the country screen",
+    "4.8-6.6s a dotted path draws from the phone to the open door, call to action"
+   ],
+   "props": [
+    "two doorways with frames",
+    "light wedge on the floor",
+    "split rule",
+    "dotted path",
+    "floor line"
+   ]
+  },
+  {
+   "id": "05",
+   "scene": "rule-stack",
+   "name": "Five thousand, stacked",
+   "hero": "Small rule cards fly in from off-frame and stack into a tall slightly-leaning tower while a counter ticks up to 5,520. The tower then compresses down and pours into the phone screen, which lights up.",
+   "beats": [
+    "0.0-2.0s cards fly in fast and stack, counter racing",
+    "2.0-3.2s the tower is tall and leaning, counter reaches 5,520",
+    "3.2-4.2s the tower compresses downward, cards shrinking as they fall",
+    "4.2-5.0s they pour into the phone, its screen brightens",
+    "5.0-6.6s phone holds, call to action"
+   ],
+   "props": [
+    "small rule card with two text rules",
+    "tall stack",
+    "ticking counter",
+    "phone"
+   ]
+  },
+  {
+   "id": "06",
+   "scene": "ninety-seconds",
+   "name": "Ninety seconds",
+   "hero": "A large ring timer counts 90 down to 0, its arc sweeping away. Behind it the phone shows the lesson screen with a progress bar filling in step with the arc. At zero the ring snaps to a tick and the phone shows a completed lesson.",
+   "beats": [
+    "0.0-0.8s the ring draws itself, 90 in the middle",
+    "0.8-3.6s arc sweeps, digits fall, phone progress bar fills",
+    "3.6-4.6s last ten counts slow and grow slightly",
+    "4.6-5.2s zero, ring snaps to a tick, small burst",
+    "5.2-6.6s phone holds the finished lesson, call to action"
+   ],
+   "props": [
+    "ring timer with a sweeping arc",
+    "large digits",
+    "progress bar",
+    "tick"
+   ]
+  },
+  {
+   "id": "07",
+   "scene": "say-it-right",
+   "name": "Say it right",
+   "hero": "The native script reveals left to right as if written, the romanisation snaps in beneath it, then the meaning fades in under that. A speaker pulse rings out on each arrival. The phone sits to one side showing the learn screen.",
+   "beats": [
+    "0.0-1.6s native script reveals stroke by stroke behind a moving clip",
+    "1.6-2.2s a pulse ring goes out from it",
+    "2.2-3.0s romanisation snaps in beneath",
+    "3.0-3.8s the meaning fades in under that",
+    "3.8-4.8s phone rises at the side showing the learn screen",
+    "4.8-6.6s hold, call to action"
+   ],
+   "props": [
+    "large native script",
+    "romanisation",
+    "gloss line",
+    "pulse rings",
+    "phone"
+   ]
+  },
+  {
+   "id": "08",
+   "scene": "stamp-collect",
+   "name": "Earn the stamp",
+   "hero": "A passport spread lies open. Stamps thud down one at a time, each a ring with a flag inside, at a slightly different angle, filling the spread. A counter ticks. The phone rises showing the profile screen.",
+   "beats": [
+    "0.0-0.8s the passport spread opens",
+    "0.8-3.4s six stamps thud down in sequence, each rocking as it lands",
+    "3.4-4.2s the page is full, counter settles",
+    "4.2-5.0s phone rises over the spread showing the profile",
+    "5.0-6.6s hold, call to action"
+   ],
+   "props": [
+    "passport spread with a centre fold and ruled lines",
+    "stamp ring with a flag inside",
+    "counter"
+   ]
+  },
+  {
+   "id": "09",
+   "scene": "room-warms",
+   "name": "The room can tell",
+   "hero": "A ring of simple faceless figures surrounds the centre, all cool grey and turned outward. The phone rises in the middle; as it lands the figures turn inward one by one and warm to full colour, leaning slightly toward it.",
+   "beats": [
+    "0.0-1.2s the ring of grey figures fades up, all facing outward",
+    "1.2-2.4s phone rises in the centre showing the country screen",
+    "2.4-4.4s figures turn inward and warm one at a time, going round the ring",
+    "4.4-5.2s the whole ring is warm and leaning in",
+    "5.2-6.6s hold, call to action"
+   ],
+   "props": [
+    "simple faceless figure: rounded-rect body and dome head",
+    "ring layout",
+    "warm/cool colour lerp"
+   ]
+  },
+  {
+   "id": "10",
+   "scene": "hero-turn",
+   "name": "The product film",
+   "hero": "A premium product shot. The phone turns slowly in space with its screen cycling through five captures, flags orbit on an ellipse behind it, a light sweep crosses the glass, and the wordmark sets above. Badge lands with confetti.",
+   "beats": [
+    "0.0-1.2s the phone rises and begins to turn, first screen",
+    "1.2-3.6s it turns through vertical, screens cycling, flags orbiting behind",
+    "3.6-4.4s a light sweep crosses the glass",
+    "4.4-5.2s it settles square on, wordmark above",
+    "5.2-6.6s confetti, badge, call to action"
+   ],
+   "props": [
+    "turning phone with cycling screens",
+    "orbiting flags on an ellipse",
+    "light sweep",
+    "wordmark"
+   ]
+  }
+ ]
+}

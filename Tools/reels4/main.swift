@@ -303,7 +303,8 @@ for r in reels {
         case "ollie":    tOllie(c, r, f: frame, ink: ink, accent: accent)
         default: break
         }
-        chipTop(c, g(r, "eyebrow"), ink, f: frame)
+        // Country attribution is composited on afterwards by Tools/addcountrytags.py, which can
+        // draw a vector flag and sits higher up the frame. Two chips is one too many.
         if tpl != "phone" && tpl != "plane" { markBottom(c, ink, f: frame) }
         CVPixelBufferUnlockBaseAddress(buf, [])
         ad.append(buf, withPresentationTime: CMTime(value: CMTimeValue(frame), timescale: FPS))

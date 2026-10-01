@@ -1,0 +1,1536 @@
+{
+ "scenes": [
+  {
+   "id": "11",
+   "country": "Trinidad and Tobago",
+   "name": "moonrise-opening",
+   "metaphor": "Here \"good night\" is how you say hello, so night behaves like morning. A pale disc climbs the arc a sun would climb, and the street switches on window by window, until the latest moment is the brightest one.",
+   "mechanic": "Locked camera. A dashed arc track spans the frame; a pale disc travels it and its position is the master driver for the whole frame: sky ground colour lerps near-black to warm indigo as a function of disc height, facade window rectangles snap to amber in left-to-right order keyed to the disc's x, and a sagging bulb string lights bulb by bulb in the same order. Illumination is a rising function of lateness. At the apex every window is lit and Ollie stands off his bench into a held wave.",
+   "beats": [
+    "0.0-1.0s near-black frame, dark town silhouette, Ollie small on a bench, dashed arc easing in",
+    "1.0-2.4s the pale disc rises onto the track; the first facade's windows snap amber one rect at a time",
+    "2.4-3.8s sky lerps toward warm indigo, the bulb string lights left to right along its sag",
+    "3.8-5.0s more facades fill in, a steelpan ellipse catches a highlight, the frame is at its brightest yet",
+    "5.0-6.0s the disc decelerates to the apex dead centre-top, every window lit",
+    "6.0-6.6s Ollie stands and raises one arm into a held wave; caption plate rises"
+   ],
+   "composition": "Headline top fifth. Dashed arc from (60,1180) through apex (540,700) to (1020,1180). Town band y=1150-1420, five flat facades with window grids. Bulb string sags across y=1100-1160. Bench and Ollie at (250,1400), small. Caption plate 1560-1790.",
+   "mascot": "yes — a small dark silhouette on a bench who stands and waves at the apex",
+   "primitives": [
+    "dashed arc track",
+    "moon disc",
+    "flat facade block with window grid",
+    "string light line with bulb circles",
+    "bench",
+    "steelpan ellipse",
+    "palm silhouette",
+    "Ollie"
+   ],
+   "palette": "Sky drives near-black to deep warm indigo. Town silhouettes black with red roof lines. Windows and bulbs hot amber, the only warm colour. Disc pale cream and deliberately cool. Thin red rule under the headline.",
+   "why_distinct": "One travelling object driving a global illumination inversion — the whole frame's light state is the animation. No other scene changes the light of the entire frame, and nothing is revealed, stamped or scrolled."
+  },
+  {
+   "id": "12",
+   "country": "Israel",
+   "name": "empty-motorway",
+   "metaphor": "A six-lane motorway from directly above, packed bumper to bumper, draining completely to bare asphalt while one child's bicycle rolls down the centre line. The country going quiet, shown as subtraction.",
+   "mechanic": "Top-down orthographic view, six lanes running bottom to top, cars as rounded rects streaming at speed. At 1.6s every car freezes mid-lane, then lane by lane from the outside in the cars fade and shrink to nothing. A waveform bar pinned under the headline compresses to a flat line in sync. On bare tarmac one bicycle travels slowly up the centre dividing line, wheels turning.",
+   "beats": [
+    "0.0-1.0s dense traffic streams upward in all six lanes, the waveform jagged and loud",
+    "1.0-1.6s the flow stutters and every car stops dead in place",
+    "1.6-3.4s cars fade lane by lane, outer lanes first; the waveform collapses toward flat",
+    "3.4-4.2s bare asphalt, flat line, one beat of complete stillness",
+    "4.2-5.8s a small bicycle enters bottom centre and rolls slowly up the empty road",
+    "5.8-6.6s the bicycle holds mid-frame, caption plate rises, the flat waveform gives one tiny pulse"
+   ],
+   "composition": "Headline top fifth with a narrow waveform bar beneath it. Motorway full width y=520-1520, six lanes with dashed markings and a hard shoulder each side. The bicycle travels the exact vertical centre. Caption plate 1580-1800.",
+   "mascot": "absent",
+   "primitives": [
+    "six-lane road slab",
+    "dashed lane markings",
+    "car rectangle with windscreen notch",
+    "bicycle",
+    "audio waveform bar",
+    "overhead gantry sign"
+   ],
+   "palette": "Asphalt cool charcoal-blue, markings white, Israel-blue stripes in the hard shoulders. Cars start mixed muted colours; as they vanish the frame reduces to blue-grey and white, leaving the bicycle as the only saturated blue object.",
+   "why_distinct": "Locked top-down camera, no parallax; the animation is removal rather than entrance and the payoff is an empty frame with one small object in it."
+  },
+  {
+   "id": "13",
+   "country": "Mali",
+   "name": "insult-fuse",
+   "metaphor": "Two family nameplates wired together. Saying your surname lights a fuse that runs the wire and bursts into a shower of teasing, and when the smoke clears the plates have locked together like puzzle tabs. The mockery is the joint that holds them.",
+   "mechanic": "A nameplate drops in left and settles; a cord snaps taut to a second plate right. A bright spark ignites at the left plate and travels the cord, the spent length darkening and sagging behind it, until the right plate jolts and erupts in a radial burst of small flat jab-objects fired on outward arcs. They tumble and pile at the base. Both plates then slide inward and interlock tab-in-notch, the cord hanging slack as a smile curve.",
+   "beats": [
+    "0.0-1.0s the left nameplate drops in and bounces to rest with a dust puff",
+    "1.0-1.6s a cord whips out and snaps taut to the right plate, which shivers",
+    "1.6-3.1s a spark travels the cord left to right, burnt length darkening and sagging behind it",
+    "3.1-4.2s the right plate jolts and fires a radial burst of bean, sandal, fish and spoon shapes",
+    "4.2-5.3s the jabs tumble and pile in a low heap on the ground line",
+    "5.3-6.6s the plates slide together and interlock with a settle bounce, cord slack as a smile; caption plate rises"
+   ],
+   "composition": "Headline top fifth. Hero band 700-1350: nameplates at x=250 and x=830, joined at plate mid-height. Burst above and around the right plate; pile accumulates on a ground line at y=1360. Caption plate 1500-1740.",
+   "mascot": "absent",
+   "primitives": [
+    "nameplate rounded rect with beveled border",
+    "cord path",
+    "spark blob with trailing glow",
+    "bean shape",
+    "flat sandal",
+    "fish",
+    "wooden spoon",
+    "dust puff",
+    "ground line"
+   ],
+   "palette": "Warm sand ground. Nameplates Mali green and red with gold edges. The spark is white-hot with a gold trail, the burnt cord dark brown. Jabs in gold, brick and green so the burst reads celebratory.",
+   "why_distinct": "A single point of light travelling a path and detonating, resolving into two objects mechanically joining. Paired with Sierra Leone as the batch's only chain-reaction scenes, and unlike that one the propagation is along a wire rather than through a row of bodies."
+  },
+  {
+   "id": "14",
+   "country": "Palau",
+   "name": "crayon-ceiling",
+   "metaphor": "The rule that limits Palau was written by its children, so one wobbly crayon line crosses the sky and everything the adult world sends at the island is stopped dead by it. The flimsiest object in the picture is the one that holds.",
+   "mechanic": "A crayon nib drags a wobbly wax line across the frame at y=980 and exits; the line stays, the only hand-drawn thing among hard flat shapes. From the waterline four heavy silhouettes grow upward on staggered starts — hotel tower, trawler net, jet, cruise liner. Each is clipped by the line: growth stops, the object squashes against it, and the line bows downward then springs back with a decaying wobble. The liner bows it deepest. Nothing ever crosses.",
+   "beats": [
+    "0.0-1.4s pale sky, bright reef band, a crayon nib drags a wax line across the frame and exits right",
+    "1.4-2.6s a hotel tower extrudes up storey by storey and stops hard at the line, squashing its top course",
+    "2.6-3.6s a trawler net billows up and a jet climbs a diagonal, both clipped flat at the line",
+    "3.6-5.0s the cruise liner hull rises broad and slow and bows the line deep toward the water",
+    "5.0-5.9s the line springs back, wobbles twice and settles dead straight, all four clipped at the same height",
+    "5.9-6.6s the reef band brightens a notch, a turtle and two fish drift across; caption plate rises"
+   ],
+   "composition": "Headline top fifth. Crayon line full width at y=980 with 25px hand-wobble. Growth zone from waterline y=1440 up to the line: hotel x=190, net x=430, jet entering x=640, liner x=700-1020. Reef band y=1440-1520. Empty pale sky above the line left deliberately vacant. Caption plate 1560-1790.",
+   "mascot": "absent — the scene is about scale and a character would give the eye something else to read",
+   "primitives": [
+    "crayon nib",
+    "wobbly wax line",
+    "hotel tower block with window grid",
+    "trawler net arc",
+    "jet silhouette",
+    "cruise liner hull with funnels",
+    "waterline",
+    "coral fan",
+    "fish",
+    "turtle"
+   ],
+   "palette": "Sky above the line pale near-white and empty. Water Palau sky-blue. The crayon line in flag yellow-gold, thick and wax-bright, the highest-contrast object despite being the flimsiest. Tourism silhouettes flat charcoal-navy with no detail.",
+   "why_distinct": "Vertical growth clamped by an elastic boundary that deforms and holds. Shares the boundary family only with Vatican, whose barrier is a moving aperture, and here the hero object never moves at all."
+  },
+  {
+   "id": "15",
+   "country": "Croatia",
+   "name": "knot-becomes-tie",
+   "metaphor": "One continuous ribbon of cloth that starts as a 1600s Croatian soldier's knotted neck-scarf and, without cutting away, lengthens and re-knots itself into a modern necktie. The tie is literally the same piece of fabric.",
+   "mechanic": "A single filled ribbon path hangs in mid-frame in a short soldier's knot with a red-and-white check. The knot loosens and rotates open, the ends swing, the front end elongates downward while the back retracts, vertices easing frame by frame. The knot re-cinches tight and narrows, the blade resolves to a point with a centre crease, and the check drains out of the blade to pool in the knot alone. A collar V strokes in at the end. Nothing else in frame moves.",
+   "beats": [
+    "0.0-1.0s the checked soldier's scarf hangs knotted, swinging gently, both ends short",
+    "1.0-2.2s the knot loosens and rotates open, the ends swinging wider apart",
+    "2.2-3.8s the front end elongates past the midline while the back retracts and the ribbon narrows",
+    "3.8-4.8s the knot re-cinches small, the blade tip resolves to a point and a crease appears",
+    "4.8-5.8s the check drains down out of the blade and pools in the knot, leaving the blade solid",
+    "5.8-6.6s a collar V strokes in around the knot, the tie settles with one swing; caption plate rises"
+   ],
+   "composition": "Headline top fifth. Ribbon hangs from y=640, knot at (540,760), blade growing to y=1420 so the change reads as vertical growth on the centre axis. Ghosted date markers at the left and right margins at knot height. Caption plate 1560-1790.",
+   "mascot": "absent",
+   "primitives": [
+    "ribbon cloth path",
+    "knot lozenge",
+    "checkerboard fill",
+    "pointed tie blade",
+    "shirt collar V",
+    "fold crease line"
+   ],
+   "palette": "Deep Croatian blue ground. Scarf and knot in flag red and white check, finished blade solid deep red with a darker crease, collar white. Three colours only, so the silhouette change is what the eye tracks.",
+   "why_distinct": "A single object continuously morphing under a locked camera. Of the three transform scenes this is the only garment and the only one where the object never leaves its spot or changes identity class — it stays cloth throughout."
+  },
+  {
+   "id": "16",
+   "country": "Congo",
+   "name": "pavement-runway",
+   "metaphor": "Ollie stands on an ordinary grey Brazzaville pavement in plain grey. Garments fly in and snap onto him, and with each piece the slab under him flips from grey to saturated colour until the whole street has become a runway.",
+   "mechanic": "Locked camera, straight on. Six garment shapes fly in from alternating off-frame edges on fast arcs and snap into place in order — shoes, trousers, shirt, jacket, hat, cane — each landing with a squash and a puff. On each landing the slab directly under him snaps to a saturated colour and the change propagates one slab outward each way, so colour spreads across the pavement in step with the outfit. On the last beat he plants the cane and cocks a leg, a velvet rope snaps in front and a spotlight ellipse tightens.",
+   "beats": [
+    "0.0-1.0s grey pavement, grey Ollie centred, slab grid visible",
+    "1.0-2.0s shoes fly in and snap on; the slab under him flips yellow and propagates one slab each way",
+    "2.0-3.2s trousers and shirt arrive from opposite edges, two more slab pairs flip green and red",
+    "3.2-4.4s the jacket swings in and settles on his shoulders as the colour reaches the frame edges",
+    "4.4-5.4s the hat drops from above, the cane arrives from the left and he plants it",
+    "5.4-6.6s he cocks a leg into the pose, a velvet rope snaps in, the spotlight tightens; caption plate rises"
+   ],
+   "composition": "Headline top fifth. Pavement band y=1180-1360 full width as ten slabs with mortar gaps. Ollie centred, body y=700-1180, clear air above and to the sides for the garment arcs. Velvet rope at y=1400. Caption plate 1560-1790.",
+   "mascot": "yes — Ollie is the wearer and never moves from his spot",
+   "primitives": [
+    "paving slab grid",
+    "two-tone brogue shoe",
+    "trousers",
+    "shirt with collar",
+    "jacket with lapels",
+    "fedora",
+    "cane",
+    "pocket square",
+    "velvet rope and posts",
+    "spotlight ellipse",
+    "Ollie"
+   ],
+   "palette": "Ground cool concrete grey, everything starts desaturated. Garments in Congo green, yellow and red plus a magenta pocket square. The slab flips use the same four colours in sequence so the ground ends as a runway that rhymes with the outfit.",
+   "why_distinct": "Accretion onto a figure driving a state change in the floor beneath him. Of the assembling scenes it is the only one that builds onto a character, and the camera never moves."
+  },
+  {
+   "id": "17",
+   "country": "Grenada",
+   "name": "pattern-drain",
+   "metaphor": "Camouflage only works while the jungle is there to hide in. A dappled wall of leaves drains itself away band by band until the frame is flat and plain, and the one patch of pattern still standing is the shape of a t-shirt — the thing designed to disappear is the last thing left visible.",
+   "mechanic": "Removal of context, not inspection. The whole hero area is a dense dapple of overlapping leaf blobs in olive, sand and brown; hanging invisibly inside it are an adult tee and a tiny toddler tee, drawn in exactly the same dapple so at 0.0s neither can be found. From 1.3s the leaf blobs are removed in horizontal bands from the top down, each band's blobs shrinking to nothing on a 0.06s stagger, the wall behind resolving to flat institutional grey. The two garment-shaped patches are excluded from the removal, so as the field empties their silhouettes emerge purely by what is left. Once the wall is bare, both patches shift from olive to hot red and a folded-shirt rectangle slides them into an open suitcase, whose lid rotates shut and slides off frame-left.",
+   "beats": [
+    "0.0-1.3s a dense dapple of leaf blobs fills the frame, nothing readable as an object inside it",
+    "1.3-3.0s the blobs are removed in bands from the top down, the wall behind resolving to flat grey",
+    "3.0-4.0s the last bands go and two dappled patches are left standing alone in the shape of a large tee and a toddler tee",
+    "4.0-4.9s the two patches shift from olive to hot red and hold, unmistakable against the plain wall",
+    "4.9-5.8s a suitcase slides in below, both tees fold flat and drop into it",
+    "5.8-6.6s the lid rotates shut and the case slides off frame-left; caption plate rises"
+   ],
+   "composition": "Headline top fifth. Dapple field fills x=60-1020, y=560-1420. Adult tee silhouette centred at (470,940), 420px tall; toddler tee at (760,1180), 190px tall. Suitcase enters at (540,1440). Caption plate 1540-1780.",
+   "mascot": "absent",
+   "primitives": [
+    "leaf blob cluster",
+    "t-shirt silhouette large and small",
+    "flat wall panel",
+    "suitcase with handle and clasps",
+    "folded garment rectangle"
+   ],
+   "palette": "Dapple in olive, sand and brown; the wall behind it flat institutional grey-blue. The two garment patches keep the dapple until they flip to Grenada flag red at full saturation, the only red in the frame. Suitcase in muted grey-blue.",
+   "why_distinct": "A pattern that stops working because its background is taken away — the object is exposed by subtraction of everything around it, with no scan bar, no belt, no inspection and no travelling edge. It is the only scene in the batch whose hero is a texture."
+  },
+  {
+   "id": "18",
+   "country": "Uzbekistan",
+   "name": "three-pours",
+   "metaphor": "A teapot and a single piala. The tea is poured into the bowl and returned to the pot three times, and the colour of the stream tells you why: muddy first, oily second, proper tea third. The third bowl is the one you are handed.",
+   "mechanic": "Locked side view. Cycle one: the pot tips, an arcing stream path draws down into the bowl, the bowl fills, then the bowl tips and the stream arcs back into the pot; a small label appears beneath. Cycle two runs the same path faster with a different stream colour. Cycle three pours and does not return: the bowl stays full, the pot sets down, and the bowl slides toward the viewer scaling up with steam rising. Three dots below fill one per cycle.",
+   "beats": [
+    "0.0-0.9s teapot and empty piala sit still, the lid gives one small lift and settle",
+    "0.9-2.1s pour one: a dull grey-brown stream arcs in, fills, then arcs back to the pot; first dot fills; label loy",
+    "2.1-3.3s pour two: same arc faster, the stream now glossy amber; returns; second dot fills; label moy",
+    "3.3-4.6s pour three: a clear deep red-amber stream fills the bowl and the pot rights itself and sets down",
+    "4.6-5.6s the third dot fills, the label choy lands, steam curls rise",
+    "5.6-6.6s the full bowl slides forward and scales up, settling centre-frame; caption plate rises"
+   ],
+   "composition": "Headline top fifth. Teapot at (330,900) 300px tall; piala at (760,1150) wide and shallow. The pour arc sweeps between them and is the strongest line in the composition. Three progress dots at (760,1330). Final bowl slides to (540,1200) and grows 25 percent. Caption plate 1560-1790.",
+   "mascot": "absent",
+   "primitives": [
+    "teapot with spout, handle and domed lid",
+    "shallow piala bowl",
+    "liquid stream arc path",
+    "liquid fill level",
+    "steam curls",
+    "three progress dots",
+    "low tray",
+    "cotton-flower motif"
+   ],
+   "palette": "Warm cream ground, cobalt teapot and bowl with a white cotton-flower motif. The three streams carry the meaning: silty grey-brown, glossy oil-amber with a specular highlight, then clear deep red-amber. Steam soft white.",
+   "why_distinct": "A repeating fill-and-empty cycle where the repetition itself is the fact and the colour grade carries the meaning. The batch's only liquid and its only deliberate loop; unlike Sudan's filling scene the same vessel empties again each time."
+  },
+  {
+   "id": "19",
+   "country": "Sudan",
+   "name": "pyramid-pour",
+   "metaphor": "The famous pyramid is a single container; the unfamiliar ones are a quantity that will not fit inside it. So the broad Egyptian pyramid is drawn as a hollow vessel and narrow Nubian pyramids pour into it until it is full and still they keep coming, spilling out past both edges of the frame.",
+   "mechanic": "Filling and overflow, not counting. One broad low pyramid sits centre as a hollow 6px outline vessel. From a point above, narrow steep pyramid shapes drop in a steady stream, tumbling with slight rotation, and settle by simple stacking into the vessel's interior — each landing shifts the ones beneath by a few pixels so the pile visibly packs. At 3.4s the fill reaches the apex; the stream does not stop. The overflow rides up over the vessel's sloped sides and runs down them left and right, building drifts that spread outward along the sand until both drifts run off the frame edges. The vessel outline stays hollow and unfilled behind the pile the entire time, so the icon is visibly just a container.",
+   "beats": [
+    "0.0-0.9s a broad low pyramid outline sits alone on flat sand, hollow, drawn as a thin line",
+    "0.9-1.8s the first narrow Nubian pyramids drop in from above and settle in its base with small sand puffs",
+    "1.8-3.4s a steady stream pours in, packing upward until the interior is solid with steep little pyramids",
+    "3.4-4.6s the fill reaches the apex and the stream keeps coming, riding over the sloped sides",
+    "4.6-5.6s two drifts run down the outside and spread along the sand until they leave the frame both sides",
+    "5.6-6.6s the pour stops, the last few settle with a 40ms overshoot, the hollow outline still visible through the pile; caption plate rises"
+   ],
+   "composition": "Headline top fifth on flat sand-cream. Vessel pyramid based at x=540, 700px wide and 420px tall, apex at y=1000, base on a sand line at y=1420. Nubian pyramids roughly 90px wide, 240px tall, entering from y=420. Overflow drifts spread along y=1360-1440 to both frame edges. Caption plate 1520-1780.",
+   "mascot": "absent",
+   "primitives": [
+    "broad low triangle outline",
+    "narrow steep stepped triangle with a door notch",
+    "sand line",
+    "sand puff of three ellipses",
+    "sun disc"
+   ],
+   "palette": "Sudanese red, black and green on sand cream. The pouring pyramids alternate black and deep red fills with a thin green ground line; the containing Egyptian pyramid is the only unfilled shape in the frame from the first frame to the last.",
+   "why_distinct": "A container filling past its capacity and spilling, so the quantity is read as volume against a known vessel rather than as a crowd on a horizon. Nothing grows out of the ground and nothing is revealed; and unlike Uzbekistan's cycle this vessel never empties."
+  },
+  {
+   "id": "20",
+   "country": "Marshall Islands",
+   "name": "shunting-sail",
+   "metaphor": "One word means both hello and goodbye, so the hero is the sailing canoe that never turns around. Its hull is identical at both ends; to sail back it simply swings the sail from one tip to the other. The same unchanged object serves the arrival and the departure.",
+   "mechanic": "An end-for-end sail pivot, done twice. The hull is a symmetrical double-ended shape with an outrigger; the sail is a triangle hinged at a mast at the hull's exact centre. The boat translates left to right, stops dead, and the sail's foot sweeps 160 degrees about the mast base so its peak crosses to the other tip. The hull does not rotate a single degree — that refusal is the whole read. It translates back, shunts again faster, and comes to rest at centre. Each pass leaves a wake line and at 5.6s the two opposite-direction wakes draw together into one band.",
+   "beats": [
+    "0.0-1.0s a symmetrical outrigger canoe sits at the left of a wide ocean band, sail leaning to the right-hand tip",
+    "1.0-2.2s it slides right leaving a thin wake and stops at the far marker post",
+    "2.2-3.0s the sail sweeps end for end about the mast while the hull never turns",
+    "3.0-4.2s the same boat, unaltered, slides back left along a second wake line",
+    "4.2-5.2s a faster second shunt and a short pass bring it to rest at centre frame",
+    "5.2-6.6s the two opposite wakes draw together into a single band under the hull; caption plate rises"
+   ],
+   "composition": "Headline top fifth. Ocean band full width y=900-1300. Hull 420px wide at y=1180, identical at both ends. Mast at hull centre rising to y=820, sail a 300px triangle. Outrigger below at y=1260 on two struts. Marker posts at x=120 and x=960. Wake lines at y=1240 and y=1290. Caption plate 1560-1800.",
+   "mascot": "absent",
+   "primitives": [
+    "double-ended canoe hull",
+    "outrigger float with struts",
+    "mast line",
+    "triangular sail",
+    "wake lines",
+    "marker posts",
+    "ocean band"
+   ],
+   "palette": "Deep ocean blue ground. Sail white with the flag's orange stripe along its foot, hull and outrigger warm sand. The two wake lines are drawn one orange and one white so the merged band visibly carries both directions at once.",
+   "why_distinct": "A journey along a line whose meaning is that the traveller is unchanged at the end; there is no back face anywhere in the scene because the same side of the same object is visible throughout. Against Cyprus, the other journey scene, that one rewrites the route while this one rewrites nothing at all."
+  },
+  {
+   "id": "21",
+   "country": "Lithuania",
+   "name": "stem-pairing",
+   "metaphor": "A bouquet counted by pairing. Stems drop into a paper wrap two at a time and a bracket snaps under each completed pair. When every stem has a partner the bouquet lies flat before a headstone; pull one out and the odd, unpaired stem stands it back up at a front door.",
+   "mechanic": "Pairing brackets are the whole device. Six pairs drop in over 1.6s, each landing pair drawing a 90px bracket beneath it. At twelve stems with six brackets the palette cools, the bouquet group rotates 90 degrees about its base to lie flat, and a headstone slides up behind. Then one stem lifts back out, its bracket snaps and vanishes leaving one stem visibly alone, and the group counter-rotates upright as the headstone slides away and a door slides in.",
+   "beats": [
+    "0.0-0.8s an empty paper cone wrap stands on a florist's counter line at centre frame",
+    "0.8-2.4s stems drop in two at a time, six pairs, each pair snapping a bracket shut underneath",
+    "2.4-3.2s twelve stems, six brackets, nothing unpaired; the light cools, the bouquet rotates flat and a headstone slides up",
+    "3.2-4.2s one stem lifts back out, its bracket breaks, one stem is left with no partner",
+    "4.2-5.2s the headstone slides away, the bouquet swings upright, warm colour floods back and a door slides in",
+    "5.2-6.6s eleven stems fan and hold with the odd one standing proud; caption plate rises"
+   ],
+   "composition": "Headline top fifth. Paper wrap based at (540,1400) opening upward, stems y=760-1380. Brackets in a row at y=1310. Headstone and door share one background slot, x=300-780. Caption plate 1560-1800.",
+   "mascot": "absent",
+   "primitives": [
+    "stem with five-petal flower head",
+    "paper cone wrap",
+    "square pairing bracket",
+    "rounded headstone",
+    "door with a small bell",
+    "counter line"
+   ],
+   "palette": "Lithuanian yellow, green and red. Red heads on green stems, warm yellow wrap. The even state desaturates to slate grey-blue; the odd state restores full yellow.",
+   "why_distinct": "Grouping into pairs with a visible bracket, and a state that reverses when one item is removed. The other sorting scene, Eswatini, sorts by what refuses to attach; here everything attaches and the parity is the point."
+  },
+  {
+   "id": "22",
+   "country": "Lesotho",
+   "name": "two-beat-unroll",
+   "metaphor": "Thanks here is not a word, it is two cupped claps — so a rolled Basotho blanket, set down as a gift, is shoved open by exactly two beats: the first wide and quick, the second softer and slower, until it lies fully open with its stripes running edge to edge.",
+   "mechanic": "Two beats, two unrolls, and the beat does the work. A tight cylinder of rolled blanket sits at the left of a bare ground line, its stripes visible only as bands on the end face. At 1.6s two plain crescents meet at the base of the frame and a hard white ring snaps outward; on that exact frame the roll spins and travels right, paying out cloth behind it over 0.35s and covering half the ground before stopping dead. At 3.0s a smaller, dimmer ring marks a softer second beat and the roll pays out the rest on a slower ease, ending as a flat panel with the cylinder gone entirely. The stripe bands then snap into alignment along the panel one after another and a conical hat drops onto its centre.",
+   "beats": [
+    "0.0-1.0s a tightly rolled blanket sits at the left of a bare ground line, stripes visible on its end face",
+    "1.0-1.6s two plain crescents rise at the base of the frame and open beneath it",
+    "1.6-2.4s first beat: the crescents meet, a hard ring snaps out, and on that frame the roll spins right and lays out half the cloth",
+    "2.4-3.0s the roll stops dead mid-frame, half the blanket flat behind it",
+    "3.0-4.2s second, softer beat: a smaller dimmer ring, and the roll pays out the remainder on a slower ease until nothing is left rolled",
+    "4.2-5.4s the stripe bands snap into alignment along the open panel one after another and a conical hat drops onto its centre",
+    "5.4-6.6s the panel settles with a small overshoot, the crescents lower out of frame; caption plate rises"
+   ],
+   "composition": "Headline top fifth. Ground line at y=1320. The roll starts as a 200px cylinder at (250,1230) and travels to (860,1230), leaving a flat panel 620x180 behind it. Crescents meet at centre y=1480, 160px wide. Rings expand to 620px radius, clipped above the caption plate. Conical hat 180px tall landing at (540,1150). Caption plate 1560-1800.",
+   "mascot": "absent",
+   "primitives": [
+    "rolled blanket cylinder",
+    "flat striped blanket panel",
+    "stripe bands",
+    "cupped palm crescent",
+    "impact ring",
+    "conical Basotho hat with spiral finial",
+    "ground line",
+    "ground shadow ellipse"
+   ],
+   "palette": "Lesotho blue ground with green and white. Blanket deep blue with white and green stripe bands and a warm ochre binding along one edge; hat white with a green band. The first ring white at full opacity, the second smaller and half opacity so the softer beat is visible as well as felt.",
+   "why_distinct": "Deployment by unrolling, advanced only on the two frames the beats land, which fuses timing and geometry into one event. Nothing hinges and nothing is uncovered, so it does not collide with Guinea's folding panels; and unlike the UK's paired doors the rhythm here drives a single object across the ground."
+  },
+  {
+   "id": "23",
+   "country": "Argentina",
+   "name": "mate-hub",
+   "metaphor": "A mate circle from straight above. The gourd never passes neighbour to neighbour: it goes out from the pourer at the centre, is drunk dry, and comes all the way back to be refilled. The path it leaves draws a five-pointed star with a hollow rim, and that star is the rule.",
+   "mechanic": "Hub and spoke made visible by a trail that never rubs out. Five seat discs ring a central kettle. The gourd travels out along a spoke, its liquid rect draining to zero, then straight back to the hub where the kettle tips and it refills. Out to the second seat, back; the third, back. The travelled path stays drawn, so by the fourth trip the frame holds a clean five-pointed star with no line anywhere around the rim. At 5.0s one seat takes the gourd and does not drain it: that disc dims to grey and pushes outward, and the next spoke bends around it.",
+   "beats": [
+    "0.0-1.0s straight overhead: five plain seat discs in a ring with a kettle and gourd at the centre",
+    "1.0-2.0s the gourd runs out to the first seat, drains to empty, and returns to be refilled",
+    "2.0-3.6s the same out-and-back to the second and third seats, every travelled line staying drawn",
+    "3.6-5.0s the fourth trip completes a five-pointed star with no line ever running around the rim",
+    "5.0-5.8s the fifth seat takes the gourd and does not drink; its disc dims to grey and slides a step outward",
+    "5.8-6.6s the gourd returns and the next spoke bends past the dimmed seat to the one beyond; caption plate rises"
+   ],
+   "composition": "Headline top fifth. Ring centred at (540,1120), 380px radius, five 150px seat discs at twelve, two, four, seven and ten o'clock. Kettle 170px tall at the hub with the gourd beside it. Trail drawn as a 10px stroke. Caption plate 1560-1800.",
+   "mascot": "absent",
+   "primitives": [
+    "seat disc",
+    "kettle with spout and handle",
+    "gourd blob with straight bombilla line",
+    "liquid level rect",
+    "persistent trail stroke",
+    "curved bypass arc"
+   ],
+   "palette": "Argentine sky blue ground, white seat discs, sun-gold hub. The mate is deep green and the trail is stroked in the same green so the star reads as the drink's own path. The retiring seat drains to flat grey, the only dead colour in frame.",
+   "why_distinct": "The batch's only self-drawing diagram: a shape produced by repeating one short route until the accumulated line is the rule. Liechtenstein no longer leaves a trail, so nothing else here draws a persistent path."
+  },
+  {
+   "id": "24",
+   "country": "Bahrain",
+   "name": "pearl-xray",
+   "metaphor": "A tray of nine identical white pearls. A lab scan bar passes down and turns each one into its cross-section — natural pearls are concentric rings all the way through, but one has a big solid bead at its core. That one gets ringed, lifted and dropped into a sealed box.",
+   "mechanic": "Reveal by cross-section, then extraction. A thin cyan scan bar translates down the tray; a clip mask tied to its y position draws each pearl below it as solid white and each above it as its interior. Eight interiors draw as six concentric rings; the eighth is one large flat grey disc under a single thin skin ring, and that difference is the entire read. A red ring closes around the odd pearl, it lifts out of the tray, the tray tips 8 degrees and it slides down a chute into a box whose gate rotates shut.",
+   "beats": [
+    "0.0-1.0s a shallow tray of nine identical white pearls sits at centre",
+    "1.0-2.6s a thin cyan scan bar drops down the tray, every pearl it passes redrawing as concentric rings",
+    "2.6-3.6s the eighth pearl draws differently — a big solid bead core under one thin skin — and the bar stops on it",
+    "3.6-4.6s a red ring closes around that pearl and it lifts clear of the tray",
+    "4.6-5.6s the tray tips and the fake slides down a chute into a sealed box whose gate swings shut",
+    "5.6-6.6s the eight remaining cross-sections fill back to solid white pearls; caption plate rises"
+   ],
+   "composition": "Headline top fifth. Shallow rounded trapezoid tray x=140-940, y=900-1180, holding a 3x3 grid of 140px pearls. Scan bar spans the tray width, travelling y=880 to y=1200. Chute from the tray's right lip to a box at (820,1340). Caption plate 1560-1800.",
+   "mascot": "absent",
+   "primitives": [
+    "shallow tray trapezoid",
+    "pearl circle",
+    "concentric ring cross-section",
+    "solid bead core disc",
+    "scan bar",
+    "chute ramp",
+    "sealed box with hinged gate"
+   ],
+   "palette": "Bahraini red and white on deep pearl-grey. Pearls white with a soft vertical gradient, rings cool grey, the bead core flat opaque grey so it reads as fake at a glance. Flag ring, chute lip and box gate in Bahrain red; the scan bar a cold cyan, the only cool accent.",
+   "why_distinct": "The batch's only cross-section: opaque objects made transparent and left that way, with the payoff an extraction. Grenada no longer uses a scan bar or a belt, so nothing else here inspects."
+  },
+  {
+   "id": "25",
+   "country": "Sierra Leone",
+   "name": "load-share",
+   "metaphor": "The greeting asks after your body, not your mood — so the hero is a body under a load, and the answer is the load being taken off it by everyone else. One bent figure, five upright ones, and a weight that travels down the line until nobody is carrying more than one bundle.",
+   "mechanic": "Propagation along a row. Five faceless figures stand evenly spaced on a ground line; the leftmost is bent almost double under a column of five bundles on a head pad, the other four are upright and empty-handed. Ollie walks in and knocks twice. On the second knock the top bundle lifts off and arcs to figure two, who takes it and bends slightly under it; on a 0.25s delay that figure passes one on to figure three, and so on down the row, each transfer arcing over the gap and each receiving figure bending a few degrees as it lands. Spine angle is driven directly by bundles held, so the bend visibly travels along the row while the first figure straightens by one notch per bundle that leaves — 52 degrees forward to dead vertical. The first figure's fill lerps grey to green as it rises.",
+   "beats": [
+    "0.0-1.2s five figures on a ground line, the leftmost bent double under five bundles, the other four upright and empty-handed",
+    "1.2-2.0s Ollie walks in and knocks twice; the top bundle lifts free",
+    "2.0-3.4s the bundle arcs to the next figure, who bends slightly and passes one on, the transfer running down the row",
+    "3.4-4.4s the last bundles complete the chain; every figure now carries exactly one and is only slightly bent",
+    "4.4-5.4s the first figure snaps upright with a 60ms overshoot and its fill floods grey to full green",
+    "5.4-6.6s a hard shadow lands at its feet, it takes one step forward and Ollie falls in beside it; caption plate rises"
+   ],
+   "composition": "Headline top fifth. Ground line at y=1400. Five figures at x=250, 420, 590, 760, 930, each 620px tall upright, hips at y=1120. The bundle column rises from the first figure's head pad to y=560. Transfer arcs peak 120px above head height. Ollie at x=120, y=1300, 220px tall. Caption plate 1560-1800.",
+   "mascot": "yes — Ollie knocks twice to ask the question, walks the line as the weight travels, and ends beside the figure he unloaded",
+   "primitives": [
+    "standing body polygon, no face",
+    "bent body polygon",
+    "head pad ring",
+    "rounded-rect bundle with tie band",
+    "ground line",
+    "hard shadow ellipse",
+    "Ollie"
+   ],
+   "palette": "Sierra Leone green, white and blue. Flat pale blue ground, bundles white and blue with green ties. Only the first figure changes colour, grey to full green as it comes up; the other four stay a neutral mid-blue so the eye tracks the travelling bundle, not them.",
+   "why_distinct": "A load propagating down a row of bodies, with posture mechanically coupled to how many bundles each one holds. Against Mali, the other chain-reaction scene, that one is a spark on a wire that detonates once; here the thing that propagates is mass, and every node visibly changes shape as it passes."
+  },
+  {
+   "id": "26",
+   "country": "Taiwan",
+   "name": "receipt-zoom",
+   "metaphor": "Every till receipt in Taiwan is a lottery ticket, so the scene starts on a whole street of shops and pushes in without cutting until one discarded scrap fills the frame and its printed number row is the biggest thing you have ever seen. The prize was in the litter the entire time.",
+   "mechanic": "One continuous macro-to-micro zoom, six seconds, no cut. Every element is drawn as a flat vector and scaled about a fixed focal point at (540,1080) on an exponential ramp of roughly 400x total. The frame opens on a wide row of tiny shopfronts with scooters and awnings; as the scale ramps, shopfronts leave the frame edges, a pavement fills the view, then one kerbside scrap of paper grows from four pixels to a full-frame sheet. Detail is layered in by opacity as it becomes legible — first the receipt's ragged tear edge, then its printed line rows, finally the single row of eight large printed digits. At 5.2s the zoom decelerates and stops; the digit row is ruled underneath by a gold line that draws left to right, and the whole sheet floods from newsprint grey to gold.",
+   "beats": [
+    "0.0-1.2s a wide flat street of small shopfronts, awnings and parked scooters, the whole block in view",
+    "1.2-2.6s the push-in continues, shopfronts sliding off the frame edges, one pavement filling the view",
+    "2.6-3.8s a small pale scrap on the kerb grows until it is the largest object in frame, its torn edge resolving",
+    "3.8-5.2s the zoom keeps going into the paper until one row of eight printed digits spans the full width",
+    "5.2-5.9s the zoom eases to a stop and a gold rule draws left to right beneath the digit row",
+    "5.9-6.6s the whole sheet floods newsprint grey to gold; caption plate rises"
+   ],
+   "composition": "Headline top fifth, held at constant screen size while everything behind it scales. Focal point fixed at (540,1080). Street band initially y=900-1300; the receipt scrap initially a 12px shape at the focal point, ending as a sheet filling x=60-1020, y=520-1500 with its digit row across y=980-1180. Caption plate 1560-1800.",
+   "mascot": "absent",
+   "primitives": [
+    "shopfront row with awnings",
+    "scooter",
+    "kerb and pavement band",
+    "receipt sheet with ragged tear edge",
+    "printed line rows",
+    "large printed digit row",
+    "gold rule line"
+   ],
+   "palette": "Taiwan red and blue on soft off-white. Street elements cool blue-grey and deliberately low contrast so they read as background even at full size. The receipt starts newsprint grey; the gold flood at the end is the only warm colour in the whole six seconds.",
+   "why_distinct": "The batch's only zoom, and the only scene whose scale changes continuously across all six seconds. Nothing falls, nothing is redirected, no digits roll or count — the digits are printed and static from the moment they are legible, and the entire mechanic is the change of magnification."
+  },
+  {
+   "id": "27",
+   "country": "Cyprus",
+   "name": "path-bend",
+   "metaphor": "A traveller's route is a dashed line crossing the frame. A loaded meze table sits beside it and bends the line — the route hooks off course and ends on a chair that was not there a second ago. Passing by is not an option the road offers.",
+   "mechanic": "A dashed stroke path is drawn left to right by animating dash-phase; Ollie is translated along it with a two-frame walk squash. At 2.2s a plate slides off the table along a tangent and lands on the path. From 2.6s the path's last third re-solves each frame toward new control points, curling into a J-hook that terminates on an empty chair seat; Ollie's along-path position carries him around the new curve whether he steers or not. The chair slides out to meet him, he drops onto it, and the table grows one extra place setting.",
+   "beats": [
+    "0.0-1.2s headline sets, the dashed path draws in from bottom-left, the table sits still and loaded",
+    "1.2-2.2s Ollie walks the dashed line, passing level with the table, not stopping",
+    "2.2-2.8s one plate slides off the table onto the path and the dash pattern stutters where it lands",
+    "2.8-4.2s the far third of the path curls upward into a hook ending at an empty chair",
+    "4.2-5.4s Ollie is carried around the curl and drops onto the chair as it slides in to meet him",
+    "5.4-6.6s the table extends by one full place setting; caption plate rises"
+   ],
+   "composition": "Headline top fifth. Meze table across the upper-middle third, side on, crowded with small dishes. The dashed path enters bottom-left at y=1250 and crosses right. Empty chair at frame-right of the table. Caption plate at y=1620.",
+   "mascot": "yes — Ollie is the passer-by, curved off course and landing on the chair with an ungainly bounce",
+   "primitives": [
+    "long side-on table with cloth",
+    "small round meze dish",
+    "tumbler",
+    "wine carafe",
+    "four-leg chair with back rungs",
+    "dashed route line",
+    "fork",
+    "plate",
+    "Ollie"
+   ],
+   "palette": "Warm copper and olive table and dishes on pale limestone cream. The path is mid-blue so it reads as a separate diagram layer; the moment it bends it warms to the table's copper, so the road takes on the table's colour.",
+   "why_distinct": "A journey whose route line is rewritten mid-shot while the walker keeps walking. Against the Marshall Islands, the other journey scene, that one changes nothing about its object or its route; here the line itself is the thing that moves."
+  },
+  {
+   "id": "28",
+   "country": "Namibia",
+   "name": "empty-overlap",
+   "metaphor": "Five language circles overlap, and every place two of them share is cancelled out. The only ground left standing at the end is the small lens at the dead centre that belongs to none of them — and that empty region grows until it is the whole frame. English wins by owning nothing.",
+   "mechanic": "Boolean subtraction, done on screen. Five large translucent filled circles, each carrying a distinct non-lexical dot-cluster mark, drift inward from the frame edges and settle into an overlapping rosette. From 1.6s each pairwise intersection lens is punched out one at a time — the lens flashes white for two frames then becomes a hole through both circles, its dot marks falling away as small specks — running through all the pairwise overlaps on a 0.12s stagger, so the rosette becomes visibly moth-eaten. At 3.6s the only region still filled by nothing and punched by nothing is the small central lens where all five agree, drawn as clean unfilled ground. From 4.2s that central region scales up about its own centre, pushing the five perforated circles outward past the frame edges, until at 5.6s it fills the frame as plain ground with the five dot-cluster marks arranged small and equal across it.",
+   "beats": [
+    "0.0-1.6s five big translucent coloured circles drift in from the edges and settle into an overlapping rosette",
+    "1.6-2.6s the first pairwise overlaps flash white and punch through as holes, their marks falling away as specks",
+    "2.6-3.6s the punching runs through every remaining pair until the rosette is riddled with holes",
+    "3.6-4.2s the only untouched region is the small empty lens at the dead centre where all five meet",
+    "4.2-5.6s that empty lens scales up about its centre, pushing the perforated circles off the frame edges",
+    "5.6-6.6s it fills the frame as plain ground with the five marks sitting small and equal on it; caption plate rises"
+   ],
+   "composition": "Headline top fifth. Rosette occupies a 900px square centred at (540,980), five circles of radius 230-300 arranged so all five share a 140px central lens. Two circles carry small side labels on thin leader lines. The final expanded ground fills x=0-1080, y=420-1500 with the five marks spaced across y=1000. Caption plate at y=1620.",
+   "mascot": "absent — this one is a diagram and a character would only crowd the geometry",
+   "primitives": [
+    "large translucent circle",
+    "small dot-cluster mark",
+    "intersection lens",
+    "punched hole",
+    "thin leader line with label plate"
+   ],
+   "palette": "Each circle takes one hue from the Namibian flag set — blue, red, green, gold, sand — at full saturation and about 70 percent opacity so the overlaps read darker. The punched holes and the central lens are the page ground itself, so the winning region is literally an absence of colour, and at thumbnail size the eye reads holes spreading through colour.",
+   "why_distinct": "Set logic performed as physical subtraction: shapes eating holes in each other until the only survivor is the region nobody claimed, which then becomes the ground. No spokes, no network, no collisions, nothing lands or stamps, and the payload is an empty shape that grows."
+  },
+  {
+   "id": "29",
+   "country": "Canada",
+   "name": "weightless-sorry",
+   "metaphor": "A balance scale of the kind used for legal liability. Sorry-chips rain onto the liability pan and it does not budge, then the chips start falling straight through the pan as if it were not there. The word has been legislated out of the physics.",
+   "mechanic": "A two-pan balance beam sits dead level. Chips — small lozenges with a tiny quotation tick — drop one at a time onto the left pan. The first lands and the beam twitches 2 degrees then springs back; the second twitch is 1 degree; by the fourth there is none. From 3.2s the chips stop resting and pass cleanly through the pan, its surface rippling once as each goes by, piling on the floor beneath instead. The pile grows tall and cheerful while the beam stays stubbornly horizontal.",
+   "beats": [
+    "0.0-1.0s the balance scale draws in, beam dead level, one document resting on the right pan",
+    "1.0-2.0s the first sorry-chip lands on the left pan; the beam twitches and springs back",
+    "2.0-3.2s two more land, each twitch smaller, until the beam ignores them entirely",
+    "3.2-4.6s chips begin passing straight through the pan, which ripples as they go",
+    "4.6-5.6s a growing heap builds on the floor while the beam stays perfectly horizontal",
+    "5.6-6.6s a final chip falls through, the heap settles; caption plate rises"
+   ],
+   "composition": "Headline top fifth. Balance scale centred at y=950, beam about 700px wide, pans on thin hanger lines. Floor line at y=1400 with the heap building on it. Caption plate at y=1620.",
+   "mascot": "yes — small: Ollie stands at frame-left near the top, casually dropping a chip every beat, entirely unbothered",
+   "primitives": [
+    "balance scale post, beam and two pan bowls",
+    "hanger lines",
+    "rounded lozenge chip with tick mark",
+    "plain document rectangle with ruled lines",
+    "floor line",
+    "Ollie"
+   ],
+   "palette": "Canadian red chips on cool off-white; the scale in charcoal so the red heap is the only warm mass. A chip passing through the pan drops to lower opacity for those frames so the pass-through reads at thumbnail size.",
+   "why_distinct": "The batch's only balance, and a physics failure rather than a measurement: mass that produces no torque and then loses collision entirely. Nothing is counted, stamped or marked."
+  },
+  {
+   "id": "30",
+   "country": "Kyrgyzstan",
+   "name": "thread-pull",
+   "metaphor": "The room and everything in it is drawn with one unbroken gold line whose loose end hangs out of the window. Whistling indoors pulls that end. The house does not lose objects, it loses the line the objects are made of.",
+   "mechanic": "Everything inside — rug, chest, teapot, lamp, shelf — is one continuous stroke, precomputed as a flat polyline so it can be trimmed by point index, starting at the far corner and ending at the sill. Ollie whistles; a thin ribbon crosses to the sill and hooks the loose end. From 1.8s the polyline is trimmed from the window end four points per frame and re-emitted outside as one straight taut thread, so the objects come apart backwards. At 4.2s Ollie clamps his mouth, the ribbon snaps and the trim runs backwards at double speed, every object re-forming in its original order.",
+   "beats": [
+    "0.0-1.4s the room draws itself with one continuous gold stroke, ending at the window sill",
+    "1.4-1.8s Ollie whistles; a thin ribbon crosses to the sill and hooks the loose end",
+    "1.8-3.4s the line is pulled out of the window as a straight taut thread; teapot and lamp come apart backwards",
+    "3.4-4.2s the rug's motif unwinds into a straight run and the room is nearly bare",
+    "4.2-5.6s Ollie clamps his mouth shut, the ribbon snaps, the thread goes slack and pours back in",
+    "5.6-6.6s every object redraws in order, teapot last; caption plate rises"
+   ],
+   "composition": "Headline top fifth. Room interior y=600-1450: shelf and hanging lamp upper-left, chest and teapot centre, patterned rug across the lower band. Open window on the right edge at y=800, the taut thread leaving to frame-right. Ollie bottom-left at y=1330. Caption plate at y=1620.",
+   "mascot": "yes — Ollie is the whistler and the one who stops it",
+   "primitives": [
+    "wall-hung rug with diamond motif",
+    "low chest with front panels",
+    "teapot with spout and lid knob",
+    "hanging lamp on a cord",
+    "wall shelf with bracket",
+    "open window rectangle with sill",
+    "continuous gold stroke path",
+    "taut thread",
+    "Ollie"
+   ],
+   "palette": "Kyrgyz red wall with a warm clay floor; every object drawn in one gold stroke with no fills, so the amount of gold left in frame is the only quantity that changes. The window opening is cool pale blue and the thread carries the gold out of the red.",
+   "why_distinct": "A trim-and-restore: a single object-outline path spent out of the frame and poured back. Against Israel's draining motorway the objects there fade in place; here nothing fades, the line is physically pulled somewhere else."
+  },
+  {
+   "id": "31",
+   "country": "Botswana",
+   "name": "rain-coin",
+   "metaphor": "One shape doing two jobs. Rain falls, and halfway down every drop rotates flat into a coin — same object, two meanings, one word. It lands on cracked Kalahari ground and the cracks close.",
+   "mechanic": "Drops fall from the top on staggered timings. A transition band sits at y=900: as each drop's centre crosses it the shape runs a 6-frame morph — the point retracts, the body widens, and it rotates 90 degrees on its vertical axis from edge-on drop to face-on disc with a struck rim. Drops that entered earlier are already coins lower down, so any single frame shows the whole morph sequence stacked vertically. Coins land on cracked ground drawn as hard-edged plates; each landing shrinks the nearest gap toward zero and tints its plate greener. From 5.2s every coin launches upward together and morphs back into drops at apex.",
+   "beats": [
+    "0.0-1.0s cracked ground draws in, gaps wide and dark; the first drops enter at the top",
+    "1.0-2.4s drops cross the mid band and flip into coins; the column shows drop, mid-morph and coin at once",
+    "2.4-4.2s coins land in a steady fall; the cracks they touch narrow and the plates green",
+    "4.2-5.2s the ground is closed and green, drops still arriving and flipping",
+    "5.2-6.2s every coin launches upward in one burst and turns back into drops at apex",
+    "6.2-6.6s the burst hangs; caption plate rises"
+   ],
+   "composition": "Headline top fifth. Full-height column of falling shapes from y=350 to the ground line at y=1350. Transition band at y=900, marked only by the change in the shapes themselves. Cracked ground y=1350-1560. Caption plate at y=1620.",
+   "mascot": "yes, briefly — Ollie stands small at frame-right, arms up for the final upward burst",
+   "primitives": [
+    "teardrop shape",
+    "coin disc with struck rim",
+    "cracked ground plate polygon",
+    "low horizon line",
+    "grass tuft",
+    "Ollie"
+   ],
+   "palette": "Botswana light blue sky, black-and-white banding used sparingly on the ground plate edges, coins warm gold. The ground starts bleached tan and shifts plate by plate toward green as coins land.",
+   "why_distinct": "A continuous shape-morph running down a falling column and then inverted. Of the three transform scenes this is the only one that morphs many copies at once and the only one where gravity does the work."
+  },
+  {
+   "id": "32",
+   "country": "Hong Kong",
+   "name": "fish-hull",
+   "metaphor": "The fish on the platter is the hull of a boat. Start to turn it over and the silhouette becomes a sampan going past the point of no return — which is exactly the reading at the table. The correct move is drawn instead: lift the spine out and eat what is underneath.",
+   "mechanic": "A whole steamed fish lies on an oval platter, side on. From 1.4s it rotates about its long axis; past 25 degrees its outline cross-fades over 8 frames into a sampan hull of the same silhouette — tail becomes stern, dorsal line becomes gunwale, a mast and awning grow. The platter's oval fills with flat blue and gains ripple arcs, so the plate becomes water without the frame changing. Rotation continues to 65 degrees and the hull starts to slip under. At 3.6s the motion is caught and reversed, the hull cross-fading back into a fish and the blue draining. Then the spine draws out as a single hinged line and the body opens along that seam.",
+   "beats": [
+    "0.0-1.4s whole fish on an oval platter, still, chopsticks resting at the side",
+    "1.4-2.4s the fish begins to roll; past 25 degrees its silhouette becomes a sampan hull",
+    "2.4-3.6s the platter fills with water and ripples; the hull tips further and starts to go under",
+    "3.6-4.4s the roll is caught and reversed; hull turns back into fish, water drains from the platter",
+    "4.4-5.6s the spine lifts out as one clean hinged line and sets down beside the platter",
+    "5.6-6.6s the fish opens along the seam showing the flesh underneath; caption plate rises"
+   ],
+   "composition": "Headline top fifth. Oval platter centred at y=1000, about 800px wide, fish lying nose-left. Chopsticks diagonal at the lower right. The removed spine sets down at the platter's right edge in the last third. Caption plate at y=1620.",
+   "mascot": "absent — the dual-reading silhouette has to be the only thing the eye resolves",
+   "primitives": [
+    "whole fish with tail, dorsal fin, gill line and round eye",
+    "sampan hull with stern, mast and curved awning",
+    "oval platter with rim",
+    "concentric ripple arcs",
+    "chopsticks",
+    "spine line with rib ticks"
+   ],
+   "palette": "Hong Kong red for the platter rim and awning, pale bone-white fish, deep harbour blue flooding the platter only during the capsize beats. The blue arriving and draining is the strongest colour event in the shot.",
+   "why_distinct": "The batch's only silhouette pun: one object rotating about its own axis while its identity cross-fades, then unwinding. No camera move, no reveal, and unlike the other transforms the object returns to what it was."
+  },
+  {
+   "id": "33",
+   "country": "Vatican City",
+   "name": "slat-gate",
+   "metaphor": "The doorway itself decides. Three stone slats sit in the gatepost at knee, waist and shoulder, and they close on any gap they find — so a bare-legged visitor is held at the threshold until the clothing covers the gap, and only then does the far ceiling light up.",
+   "mechanic": "An aperture that closes on gaps rather than measures them. A stone gatepost stands centre with three horizontal slats retracted inside it. A garment silhouette — shorts on a plain legs shape, no face, no hands — tracks in from frame-left. As it reaches the post the knee slat shoots out across the opening and stops against the bare leg, the waist and shoulder slats staying home because those zones are covered; the post gives one hard jolt and the figure is pushed back 80px, while the far ceiling panel snaps from warm gold to flat grey. From 3.6s the garment's lower edge extends downward frame by frame until the knee zone is covered; the instant the gap closes the slat retracts smoothly into the post, the opening clears, the figure walks through, and the ceiling panel relights gold and grows to fill the upper middle.",
+   "beats": [
+    "0.0-1.0s a stone gatepost with three slat mouths draws in; the ceiling panel far up the corridor is grey",
+    "1.0-2.0s a shorts-and-legs silhouette tracks in from the left toward the opening",
+    "2.0-2.8s the knee slat shoots out and stops dead against the bare leg while the other two stay home",
+    "2.8-3.6s the post jolts, the figure is pushed back, and the ceiling panel stays flatly grey",
+    "3.6-4.8s the garment's lower edge extends downward until the knee zone is covered",
+    "4.8-6.6s the slat retracts into the post, the figure walks through and the ceiling relights gold and expands; caption plate rises"
+   ],
+   "composition": "Headline top fifth. Lit ceiling panel upper-middle at y=700, small and far, growing at the end. Gatepost centre at y=1150 with the three slat mouths at y=1230, y=1120 and y=1000. The garment silhouette enters from frame-left along the floor band at y=1380. Caption plate at y=1620.",
+   "mascot": "absent — the read has to be a plain human silhouette, and Ollie is round",
+   "primitives": [
+    "stone gatepost with three slat mouths",
+    "sliding stone slat",
+    "plain legs-and-shorts silhouette",
+    "extendable garment hem",
+    "vaulted ceiling panel with fresco grid",
+    "floor band"
+   ],
+   "palette": "Vatican gold and white. Corridor in cool grey stone; the ceiling panel is the only gold in frame so its state is the entire outcome. The slats are stone grey with a single alarm-red edge used nowhere else in the scene.",
+   "why_distinct": "A physical aperture that closes on an uncovered zone — no ruler, no bracket, no numbers, and nothing sweeps across the frame. Against Palau, the other boundary scene, that limit is a fixed elastic line objects fail to cross; here the barrier moves and eventually gives way."
+  },
+  {
+   "id": "34",
+   "country": "Seychelles",
+   "name": "held-frame",
+   "metaphor": "Until you greet the driver, the day does not start. Ollie is already aboard and nothing blocks him, but every moving thing in the frame is stuck mid-movement and straining. One greeting, answered, and the whole frame lets go at once.",
+   "mechanic": "Every animated element is authored with a normal cycle then held: at 0.6s each freezes at a non-resting phase — wheel spokes at 40 degrees, the palm frond bent 30 degrees off vertical, road dashes stopped between marks, the sun pinned partway up its arc. Held elements desaturate to slate with a thin cyan hold-outline and vibrate against the hold with growing amplitude, snapping back every time. At 3.0s Ollie leans forward and raises an arm; an arc-stroke travels to the steering circle, which rotates 15 degrees. Every hold-outline pops and all elements release simultaneously, over-speeding to catch up and flicking to full colour on the frame they release, then easing to a cruise.",
+   "beats": [
+    "0.0-0.6s bus cutaway draws in with everything moving normally, Ollie boarding",
+    "0.6-1.2s every moving element freezes mid-phase, desaturates to slate and gains a cyan hold-outline",
+    "1.2-3.0s the held wheel, frond, dashes and sun shudder against the hold with growing amplitude",
+    "3.0-3.8s Ollie leans forward and raises an arm; one thin arc travels to the steering circle",
+    "3.8-4.0s the steering circle turns 15 degrees and every hold-outline pops",
+    "4.0-6.6s everything releases at once and over-speeds back to full colour, then eases to a cruise; caption plate rises"
+   ],
+   "composition": "Headline top fifth. Bus in side cutaway, nose-left, y=850-1300, nearly full width, driver's seat and steering circle at its left end, Ollie seated third row. Front wheel visible at y=1300 with road dashes at y=1360. A palm frond leans in from frame-right at y=760, sun disc on a thin arc at y=700. Caption plate at y=1620.",
+   "mascot": "yes — Ollie is the passenger, and his raised arm is the only deliberate movement in the frame",
+   "primitives": [
+    "bus in side cutaway with wheels, door and window band",
+    "driver's seat with steering circle",
+    "passenger seat shape",
+    "palm frond",
+    "sun disc on a thin arc",
+    "road dash marks",
+    "thin arc-stroke",
+    "cyan hold-outline",
+    "Ollie"
+   ],
+   "palette": "Seychelles blue bus with a yellow-red-green flank stripe on warm sand. Held elements low-saturation slate with cyan outlines; the release repaints them element by element, so at thumbnail the shot reads grey-and-stuck becoming coloured-and-going.",
+   "why_distinct": "Withheld motion — a frame full of energy pinned mid-cycle and released at once. Against Liechtenstein, the other stillness scene, that one's frame is genuinely asleep and never wakes; this one is straining the whole time."
+  },
+  {
+   "id": "35",
+   "country": "Dominica",
+   "name": "island-split",
+   "metaphor": "One island silhouette that everyone treats as a single place tears in half and the two halves walk a thousand kilometres apart, each growing its own name, currency and language. The mistake is two things being read as one shape.",
+   "mechanic": "A single filled island silhouette sits centred with one name chip beneath it. A jagged vertical seam cracks down both the silhouette and the chip; the halves peel apart with a shudder, translate outward and morph by path interpolation into the true, clearly unlike outlines of Dominica and the Dominican Republic. A caliper extends between them until its bars snap onto each coast, carrying a fixed 1,000 km label riding on the rule. The torn chip halves re-form into their own names and a currency chip and language chip drop beneath each island.",
+   "beats": [
+    "0.0-1.1s one teal island silhouette sits alone mid-frame with a single name chip beneath it",
+    "1.1-2.2s a jagged seam cracks down the silhouette and straight through the chip; both tear in two",
+    "2.2-3.5s the halves slide out to opposite sides and reshape into two real, clearly unlike outlines",
+    "3.5-4.4s a caliper rule extends between them and its end bars snap onto each coast",
+    "4.4-5.5s each torn chip half re-forms into its own name and currency and language chips drop beneath",
+    "5.5-6.6s the left island holds and brightens as the one this card is about; caption plate settles"
+   ],
+   "composition": "Headline top fifth on plain near-black. Hero silhouette centred at (540,900), splitting to x=300 and x=800. Caliper rule at y=1200. Name chips at y=1200 under each island, currency and language chips at y=1320. Caption plate 1500-1700.",
+   "mascot": "absent — this one stays a clean diagram so the two shapes carry all the reading",
+   "primitives": [
+    "island silhouette",
+    "island outline pair",
+    "name chip that tears",
+    "caliper rule with end bars",
+    "rounded-rect label chip",
+    "sea ground band"
+   ],
+   "palette": "Dominica greens and yellow for the left island on deep near-black; the Dominican Republic in a cooler blue-red so the two never read as siblings. Caliper and chips bone white. Both islands stay fully lit — neither is the wrong answer.",
+   "why_distinct": "The batch's only division: one filled shape tearing and its halves migrating and changing shape. The caliper's label is fixed before the bars land, so nothing counts, and no other scene ends with one object having become two unlike ones."
+  },
+  {
+   "id": "36",
+   "country": "Saudi Arabia",
+   "name": "shore-post",
+   "metaphor": "One body of water, two shores, and each shore's sign faces its own people. The name is not right or wrong, it belongs to the ground you are standing on.",
+   "mechanic": "Two identical signposts lie buried flat in the sand, one per shore. They rise together by rotating about their buried bases from flat to upright over 14 frames with a small overshoot. As they lock upright the near post's board holds its face to camera while the far post's board scales-x through zero to -1, resolving into a plain timber back with two batten strokes. Ollie walks down the near beach and plants his feet, pressing a line of footprints into the sand; as the last footprint lands the near board strokes gold-green and the water's gradient warms outward from the near bank while staying cool at the far one. The far post is never dimmed or crossed; it simply keeps facing away.",
+   "beats": [
+    "0.0-1.1s a channel of water down the middle, a flat shore each side, two signposts lying buried flat",
+    "1.1-2.2s both posts swing upright together about their buried bases and settle with a small overshoot",
+    "2.2-3.2s the near board turns its face to us; the far board turns away, showing a blank back with two battens",
+    "3.2-4.4s Ollie walks down the near beach pressing footprints into the sand and plants his feet",
+    "4.4-5.6s the near board strokes gold-green and the water warms out from the near bank only",
+    "5.6-6.6s both posts stand, one readable and one facing its own people; caption plate rises"
+   ],
+   "composition": "Headline top fifth. Water channel x=420-660 running y=560-1440. Near shore x=0-420, far shore x=660-1080. Near signpost base at (300,1200) with a 260x120 board at y=980; far signpost base at (820,1120) with its board at y=920. Ollie at (200,1320). Caption plate 1520-1720.",
+   "mascot": "yes — Ollie stands only on the near shore and never points across the water; his position is the entire argument",
+   "primitives": [
+    "water channel band",
+    "flat shore mass",
+    "signpost with rounded-rect board",
+    "blank board back with batten strokes",
+    "scrolling sine wave stroke",
+    "sand ripple line",
+    "footprint mark",
+    "Ollie"
+   ],
+   "palette": "Sand-gold shores against deep teal water that warms toward the near bank and stays cool at the far one. Saudi green reserved for the near board's stroke. The far board's back is neutral timber grey — never red, never crossed, never faded.",
+   "why_distinct": "The batch's only mirrored two-sided composition: two ground-anchored objects rising by base rotation and facing opposite ways, with no ring, no card and no wipe. Where Dominica's shape divides, here one water stays one water and only the audience changes."
+  },
+  {
+   "id": "37",
+   "country": "Guinea",
+   "name": "fold-room",
+   "metaphor": "Two friends walking hand in hand are ordinary here and the street does nothing about them. Romance is not banned, it is relocated — so when a heart appears in the open, the paving creases and four walls fold up around it until it is indoors.",
+   "mechanic": "An almost empty plaza: a ground line, a few paving joints, two faceless figures walking left to right with hands linked by a short bar. They cross the whole frame unremarked. Midway a small pink heart lifts off the paving and dashed crease lines snap into the ground around it in a square. Four trapezoid wall flaps hinge up on those creases, each rotating about its base edge and darkening as it turns, meeting at the top to close into a small house. A pitched roof and a square window settle on; the heart reappears inside the window pulsing warm. The linked pair walks straight past and no crease ever forms under them.",
+   "beats": [
+    "0.0-1.3s an almost empty plaza; two faceless figures walk in with linked hands and nothing reacts to them",
+    "1.3-2.1s a small pink heart lifts off the paving ahead of them and dashed creases snap into the ground",
+    "2.1-3.4s four wall flaps hinge up on the creases, darkening as they turn, and close over the heart",
+    "3.4-4.3s a pitched roof and a window settle on; the heart reappears in the window, pulsing warm",
+    "4.3-5.5s the linked pair walks straight past and the paving under them never creases",
+    "5.5-6.6s the pair exits right, the lit window holds; caption plate rises"
+   ],
+   "composition": "Headline top fifth. Ground line at y=1280 full width with sparse paving joints below. The figures walk x=120 to x=980, bodies y=1120-1280. Heart lifts at (620,1120). Creases form a 300pt square centred on (620,1240). The folded house occupies x=470-770, roofline y=880, window at (620,1060). Caption plate 1520-1720.",
+   "mascot": "absent — Ollie taking a position here would read as a verdict on people rather than on places",
+   "primitives": [
+    "ground line with paving joints",
+    "faceless figure with linked-hand bar",
+    "heart",
+    "dashed crease line",
+    "trapezoid wall flap",
+    "pitched roof",
+    "square window",
+    "warm window glow"
+   ],
+   "palette": "Guinea red, yellow and green. Plaza bleached pale yellow-grey, wall flaps green and darkening as they rotate, roof red, window glow warm amber. The heart is a soft pink that never changes colour — only what surrounds it changes.",
+   "why_distinct": "Flat ground hinging up into volume. Of the assembling scenes it is the only one that builds architecture, and Lesotho's blanket now unrolls rather than folds, so nothing else in the batch hinges."
+  },
+  {
+   "id": "38",
+   "country": "Vanuatu",
+   "name": "vine-drop",
+   "metaphor": "The vine has almost no give — it stops you dead, a hand's width off tilled soil. Elastic bounces. So the scene is one long vertical fall ending in an abrupt full stop, raced against a ghost elastic line that keeps wobbling long after the vine has gone still.",
+   "mechanic": "A lattice tower fills the left of the frame with a coiled vine on its platform. The coil releases and a vine path pays out downward, the tip accelerating under gravity while the coil radius shrinks. A depth gauge on the left edge empties as the tip descends, ticked 30 m at the top and 0 at the bottom, and it is the countdown the eye reads the fall against. At 3.0s the vine snaps taut in two frames, the tip halting just above the soil; dust puffs sideways. The vine then hangs perfectly still while a dashed grey elastic line drops in on the right and oscillates through four decaying bounces before fading out.",
+   "beats": [
+    "0.0-1.0s a lattice tower stands tall with a coil of vine on its platform, Ollie waiting below and looking up",
+    "1.0-1.4s the coil releases and the vine tip tips over the edge",
+    "1.4-3.0s the vine pays out down the whole frame, rungs streaming past, the depth gauge running down toward zero",
+    "3.0-3.3s the vine snaps taut and stops dead a hand's width above the soil, dust puffing sideways, Ollie ducking",
+    "3.3-4.8s a dashed grey elastic ghost line drops beside it and bounces four times, wobbling, then fades away",
+    "4.8-6.6s the vine hangs absolutely still against the tower; caption plate rises"
+   ],
+   "composition": "Headline top fifth. Tower lattice x=240-560, y=380 down to the soil strip at y=1420. Vine pays out along x=400. Depth gauge as a narrow bar at x=120, y=400-1400. Ghost elastic line at x=760. Ollie small at (620,1380). Soil strip and a palm silhouette across the bottom. Caption plate 1520-1720.",
+   "mascot": "yes — Ollie stands at the base as a spectator and ducks when the dust puffs; he never jumps, the ritual is not his to perform",
+   "primitives": [
+    "wooden tower lattice",
+    "coil of vine",
+    "vine path with ankle band",
+    "tilled soil strip",
+    "dust puff ellipses",
+    "dashed elastic ghost line",
+    "depth gauge bar",
+    "palm silhouette",
+    "Ollie"
+   ],
+   "palette": "Vanuatu red, green, black and gold. Tower warm brown-gold on deep green, vine saturated green, soil red-brown. The ghost elastic is desaturated grey so it reads instantly as the imposter.",
+   "why_distinct": "The batch's only countdown and its only vertical-travel scene, ending on an absence of motion contrasted against a decaying oscillation. No camera move, no card, no stamp."
+  },
+  {
+   "id": "39",
+   "country": "Liechtenstein",
+   "name": "sleeping-border",
+   "metaphor": "An invasion nobody noticed is best drawn as a village that never reacts. 170 dots wander in over the border, curve about, wander out — and not one window lights up, not one thing on screen so much as turns to look.",
+   "mechanic": "Stillness as the mechanic, with exactly one moving group. A dark night valley plate with a dashed vertical border. On the left a column of roughly 170 tiny dots assembles and marches across the border on a wandering bezier, loops through a field and marches back out. Nothing is drawn behind them — no trail, no track, no record — so at every moment the only evidence of the incursion is the dots themselves, and when they leave the frame is identical to 0.0s. Every house window is authored with a warm lit state that is never triggered. Ollie sleeps in one window, his Z's rising on a loop whose rhythm never breaks or changes rate for the entire 6.6 seconds, and a single cow chews once.",
+   "beats": [
+    "0.0-1.2s a dark alpine valley at night: dashed border, unlit village, Ollie asleep in a window with Z's rising",
+    "1.2-2.6s on the left a column of tiny dots assembles and starts to march, one torch beam swinging",
+    "2.6-4.0s the column wanders over the dashed border and curves through the field, leaving nothing behind it",
+    "4.0-5.0s nothing reacts at all: every window stays dark, the cow chews once, Ollie's Z's keep the same beat",
+    "5.0-6.2s the column loops and marches back out the way it came",
+    "6.2-6.6s the frame is identical to the first frame; caption plate rises"
+   ],
+   "composition": "Headline top fifth. Map plate y=520-1380, high three-quarter angle drawn flat. Dashed border vertical at x=520. Six unlit houses x=640-980 around y=1000, Ollie's window in the nearest. Ridge silhouette at y=560. Cow and barn at (780,1240). Caption plate 1500-1700.",
+   "mascot": "yes — Ollie is asleep in a window and his complete non-reaction is the punchline",
+   "primitives": [
+    "night valley plate",
+    "dashed border line",
+    "alpine ridge silhouette",
+    "house with square window",
+    "barn",
+    "cow",
+    "road line",
+    "marching dot",
+    "torch beam cone",
+    "Ollie asleep with Z's"
+   ],
+   "palette": "Liechtenstein blue and red on near-black: deep midnight blue ground, faint gold dashed border, soft red dots. The critical restraint is that no window ever turns warm — the only lights are one torch beam and the stars.",
+   "why_distinct": "A scene whose payoff is that the frame ends exactly as it started, with no trail, no track and no reaction. Against Seychelles, the other stillness scene, that frame is straining against a hold and then explodes; this one is genuinely asleep and stays asleep."
+  },
+  {
+   "id": "40",
+   "country": "Eswatini",
+   "name": "tag-refusal",
+   "metaphor": "Souvenir status is being tested, so the test is a price tag. Three ordinary crafts accept one. The red turaco feather and the leopard skin refuse it, then lift out of the market entirely and go to sit on the royal shield where they belong.",
+   "mechanic": "A market rail crosses the frame with five items hanging. Five price tags swing down on strings; three land and stick with a settle-bounce. The two aimed at the feather and the leopard swatch slide off — the tag rotates, loses grip, the string goes slack and the tag flutters down on a leaf-fall path. The feather and swatch then detach from the rail and rise, rotating upright as they climb, and dock onto a royal shield at the top of the frame, which strokes itself in gold with the feather standing upright in a headband above it.",
+   "beats": [
+    "0.0-1.2s a market rail with five items hanging; five tags swing down on strings",
+    "1.2-2.2s three tags land and stick on the bowl, the basket and the beaded necklace",
+    "2.2-3.2s the two tags aimed at the feather and the leopard swatch slide off and flutter to the floor",
+    "3.2-4.5s the feather and the swatch lift off the rail and rise, rotating upright as they climb",
+    "4.5-5.6s they dock onto a royal shield at the top, which strokes itself gold, the feather upright in the headband",
+    "5.6-6.6s the rail below carries on swinging with the three souvenirs that are actually for sale; caption plate rises"
+   ],
+   "composition": "Headline top fifth sharing the upper zone with the shield's landing point at y=560. Market rail horizontal at y=1180, items hanging y=1180-1400 across the full width. Tags drop from y=980. The two ascending items travel y=1280 to y=620. Caption plate 1560-1760.",
+   "mascot": "absent — the objects sort themselves; a mascot arbitrating would turn protocol into a scolding",
+   "primitives": [
+    "market rail with hooks",
+    "carved bowl",
+    "woven basket",
+    "beaded necklace",
+    "red turaco feather",
+    "leopard-spot hide swatch",
+    "price tag with string",
+    "Nguni royal shield",
+    "headband",
+    "gold glow rays"
+   ],
+   "palette": "Eswatini blue, yellow, red and black. Warm ochre market ground, the three ordinary crafts in muted browns and blues, the feather saturated crimson and the swatch gold-black so the restricted items are the brightest things in frame before they move.",
+   "why_distinct": "Sorting by adhesion failure plus levitation — tags that will not stick and objects that leave the shop upward. Against Lithuania, the other sorting scene, everything there attaches and the question is parity; here the question is what refuses."
+  },
+  {
+   "id": "42",
+   "country": "Syria",
+   "name": "peel-lift",
+   "metaphor": "The phrase means may God give you strength, and it is said to people mid-work. So the work is a load that visibly bends the tool: a long bread peel bowed almost to breaking under a tray of loaves. The words are the exact moment the bend comes out of it.",
+   "mechanic": "Side view of a domed clay oven right, its mouth a dark arch. The peel runs from the lower left to the oven as a quadratic curve whose control point sits well below the chord, so the shaft sags and the loaded paddle hangs low. A faceless baker leans back 22 degrees; strain zigzags flicker at the midpoint and the rig judders lower and stalls. Ollie walks in, stops and raises one arm; a single soft ring pulses along the ground. As it reaches the grip the control point animates up through the chord and a touch past it over 12 frames — the sag lifts out, the shaft straightens and rings once, the paddle levels. The peel glides forward and the loaves slide into the oven.",
+   "beats": [
+    "0.0-1.2s a domed oven and a long peel sagging badly under a heavy tray of loaves; the baker leans back hard",
+    "1.2-1.9s strain zigzags flicker at the middle of the shaft and the load judders a little lower",
+    "1.9-2.6s Ollie steps in at the lower left, stops and raises one arm; a soft ring pulses along the ground",
+    "2.6-3.8s the ring reaches the grip and the bend comes out of the shaft; it straightens, rings once, the paddle levels",
+    "3.8-5.0s the baker straightens upright and the peel glides forward, the loaves sliding into the oven mouth",
+    "5.0-6.6s the arch floods with warm light and the empty peel lifts easily; caption plate rises"
+   ],
+   "composition": "Headline top fifth. Domed oven x=680-1040, y=820-1240, arched mouth at (830,1120). Peel grip at (180,1180), paddle at (700,1080), sagging control point at (440,1320) travelling to (440,1080). Faceless baker at (150,1120). Ollie at (260,1360). Ground line y=1380. Caption plate 1520-1720.",
+   "mascot": "yes — Ollie says it and does not touch the load; he raises an arm from the roadside and stays exactly where he is",
+   "primitives": [
+    "domed clay oven with arched mouth",
+    "bread peel shaft curve and paddle",
+    "round loaf",
+    "faceless baker figure",
+    "strain zigzag",
+    "pulse ring",
+    "oven glow",
+    "ground line",
+    "Ollie"
+   ],
+   "palette": "Syrian red, white, black and green. Oven warm terracotta-red on near-black; the sagging peel and baker cold slate with white line work, warming to bone-white on the straightening as the oven mouth floods red-amber. One green band on the apron.",
+   "why_distinct": "Deflection reversing — one curve's control point rising until the sag leaves the shaft. Of the force scenes, Haiti applies force to stop a mass and Pakistan gears one object's rise to everything else's retreat; this one removes a force already present and the object stays exactly where it is."
+  },
+  {
+   "id": "43",
+   "country": "Benin",
+   "name": "cloth-drape",
+   "metaphor": "A wrapped stone is not a stone any more. Ownership here is a piece of red cloth, and the moment it settles over an ordinary object that object stops being scenery — so the cloth falls, takes the shape of what is under it, and stays.",
+   "mechanic": "Drape and conform. A laterite verge holds six plain grey objects: four that will be marked and two controls. A large red cloth square billows in from the left as a soft quadrilateral with wave-rippled edges, hangs over the first object for four frames as a loose rectangle, then settles — its outline interpolating over 10 frames from a flat sheet into the exact silhouette of the stone beneath, with two fold creases resolving down its face. The object is never revealed again; the cloth is the mark and stays on. A second cloth billows in and conforms to the tree trunk, a third to the doorway post, a fourth to the mound, each on a 0.4s stagger and each taking a slightly different silhouette. Each conformed shape then raises a soft halo. The loose rock and the fence stake stay bare grey and haloless throughout.",
+   "beats": [
+    "0.0-1.1s a laterite verge with six plain grey objects, nothing marking any of them out from any other",
+    "1.1-2.1s a red cloth billows in from the left, hangs loose over the stone and settles into its exact silhouette",
+    "2.1-3.3s a second and third cloth billow in and conform to the tree trunk and the doorway post",
+    "3.3-4.2s a fourth conforms to the low mound; four red silhouettes now stand along the verge",
+    "4.2-5.3s each draped shape raises a soft halo while the loose rock and the fence stake stay grey and unhaloed",
+    "5.3-6.6s a small offering bowl slides in at the foot of each draped shape; caption plate rises"
+   ],
+   "composition": "Headline top fifth. Verge and laterite road bands y=1120-1440. Marked objects along y=1120: stone x=200, trunk x=440, post x=700, mound x=940. Controls lower and smaller: loose rock at (330,1220), fence stake at (830,1200). Cloths enter at y=900 and fall onto their objects. Halos at radius 110. Caption plate 1540-1740.",
+   "mascot": "absent — the mark teaches itself; putting Ollie in to point at it would turn local grammar into a telling-off",
+   "primitives": [
+    "laterite road and verge band",
+    "rounded stone",
+    "tree trunk",
+    "doorway post",
+    "low earth mound",
+    "loose rock",
+    "fence stake",
+    "red cloth square with fold creases",
+    "small offering bowl",
+    "halo ring"
+   ],
+   "palette": "Benin green, yellow and red. Ground warm ochre-red, unmarked objects flat cool grey, the cloths a strong saturated crimson that is the only red on screen. Halos soft yellow. The two controls never warm and never halo, so the only difference visible is the cloth.",
+   "why_distinct": "A soft object falling and taking the shape of a hard one, and then staying. No line, no tension, no chaining and nothing is uncovered — against Namibia, the other masking scene, that one subtracts regions until an absence is left, while here a covering is added and becomes the object's new outline."
+  },
+  {
+   "id": "44",
+   "country": "Timor-Leste",
+   "name": "steam-ending",
+   "metaphor": "The ending of the word is exhaled, not received. OBRIGAD hangs in the air with its last space empty, and whichever cup is lifted breathes the letter that fills it. The word finishes differently depending on who is breathing.",
+   "mechanic": "A slab reading OBRIGAD hangs centre with a dark empty socket cut into its right end. Two cups sit below on badge tiles. The left cup lifts — the only moving thing in frame — and breathes a steam curl that climbs, thickens and stiffens at the top into a solid U which drops into the socket; the rim closes on it and the whole slab takes the left cup's hue. The cup settles and the U dissolves back into vapour that sinks into that same cup. The right cup then lifts and does the same with an A. Finally both cups lift together and the right cup breathes a second, complete slab of its own into existence beside the first, so two whole words hang side by side, each built by its own breath.",
+   "beats": [
+    "0.0-1.0s the OBRIGAD slab settles centre-frame, the socket at its end dark and empty, two cups resting below",
+    "1.0-2.2s the left cup lifts, breathes a steam curl that stiffens into a U and drops into the socket; the slab takes its hue",
+    "2.2-3.0s the cup settles, the U dissolves and the vapour sinks back into the cup that made it, socket empty again",
+    "3.0-4.3s the right cup lifts, its steam hardens into an A that docks, and the slab takes the right cup's hue",
+    "4.3-5.6s both cups lift at once and the right cup breathes an entire second slab into being beside the first",
+    "5.6-6.6s the two finished words hold side by side, each in its own cup's colour; caption plate rises"
+   ],
+   "composition": "Headline on two lines in the top fifth. Slab horizontal at y=880, about 760px wide, socket at its right end. Cups on saucers below and outboard, left at (250,1260) and right at (830,1260), each on a badge tile. Steam curls travel up and inboard to the socket. The second slab is breathed into place at x centre 750, y=1000, the first easing left to x centre 330. Caption plate at y=1580.",
+   "mascot": "absent",
+   "primitives": [
+    "coffee cup and saucer",
+    "steam curl ribbon",
+    "word slab with cut socket",
+    "solid letter block",
+    "circle-with-arrow badge tile",
+    "circle-with-cross badge tile"
+   ],
+   "palette": "Timor red on deep black. The left cup cool slate, the right cup warm red, and the docked letter plus the whole slab always take the exact hue of the cup currently raised — that inheritance is the entire read. Steam warm off-white with a yellow rim.",
+   "why_distinct": "Generation and inheritance: an object exhaled into existence by whoever is speaking, with the second word built rather than split off. Nothing travels between the parties, nothing is rejected, and unlike Dominica nothing tears — the batch's other assembling scenes build clothing and architecture, this one builds language out of vapour."
+  },
+  {
+   "id": "45",
+   "country": "United Kingdom",
+   "name": "matched-tokens",
+   "metaphor": "Two front doors on a terraced street put the identical token down on the pavement, one each, perfectly level. The one time somebody starts building a real answer it is quietly flattened, and the two identical tokens are all that is left.",
+   "mechanic": "Symmetry, not a rally. Nothing crosses the gap. The left door opens and sets a rounded pill token down on its own doorstep; 0.4s later the right door opens in exact mirror and sets an identical token on its step at exactly the same height, the two motions matched frame for frame. Above the right step a genuine answer then starts stacking — a heart, a thermometer, a plaster — piling into a tall wobbly tower that breaks the mirror. At 3.4s the tower compresses vertically to a single line and vanishes, and the right door repeats its original motion precisely, restoring the symmetry. Both doors close in sync and the two identical pills sit level with each other, the composition perfectly mirrored about the centre line.",
+   "beats": [
+    "0.0-1.0s two facing front doors sit shut on a strip of pavement",
+    "1.0-2.0s the left door opens and sets a pill token down on its step; the right door mirrors it exactly",
+    "2.0-3.4s above the right step a tower of heart, thermometer and plaster stacks up, wobbling, breaking the mirror",
+    "3.4-4.2s the tower squashes flat to a line and disappears",
+    "4.2-5.2s the right door repeats its original motion exactly and both doors close in sync",
+    "5.2-6.6s the two identical pills hold level on their steps, the frame perfectly symmetrical; caption plate rises"
+   ],
+   "composition": "Headline top fifth. Two door elevations face each other, left at x=170 and right at x=910, both about 300x520, on a pavement strip at y=1300. Pills rest on the steps at y=1340, exactly level. The rejected tower builds upward from the right step to about y=620. A faint vertical centre line at x=540 makes the symmetry readable. Caption plate at y=1580.",
+   "mascot": "absent",
+   "primitives": [
+    "terraced front door with letterbox and step",
+    "pavement strip",
+    "rounded pill token",
+    "heart icon",
+    "thermometer",
+    "sticking plaster",
+    "centre line"
+   ],
+   "palette": "Overcast grey-blue pavement and sky, one door postbox red, the other navy. Both tokens bright cream and identical. The rejected tower is drawn in a warmer, softer palette than everything else — visibly a different kind of thing to what belongs in this exchange.",
+   "why_distinct": "A mirror held, broken once and restored: two fixed objects performing the same action rather than passing anything between them. No arc, no trajectory, nothing crosses the gap, and the meaning sits in the two tokens being byte-identical and level."
+  },
+  {
+   "id": "46",
+   "country": "Zambia",
+   "name": "shout-shrink",
+   "metaphor": "Volume is not leverage, it costs you height. The counter and the covered plate never move by a pixel; every raised voice knocks Ollie down a notch against that fixed edge until he cannot see over it. Going quiet is what grows him back.",
+   "mechanic": "A long counter edge runs across the frame at a fixed height with a covered plate on it, and that line never changes for the whole six seconds — it is the ruler the scene is measured against. Ollie shouts: a short burst of straight strokes flicks outward and is gone within two frames, so the shout is never an object that travels or lands. On the same frame he snaps a notch smaller, scaling about his planted feet. Three more shouts, three more notches, and the plate does not shift. By the fourth he is below the counter edge. He stops, stands completely still, and grows back in one slow smooth ramp, visibly far slower than he shrank.",
+   "beats": [
+    "0.0-0.9s Ollie stands at a long counter, head well above the edge, a covered plate further along it",
+    "0.9-2.4s he shouts, each burst of strokes flicking out and vanishing while he snaps a notch smaller",
+    "2.4-3.3s a fourth shout drops him below the counter edge, arms up, unable to see over it",
+    "3.3-4.6s he goes quiet and still and grows back in one slow smooth ramp, much slower than he shrank",
+    "4.6-5.8s his head clears the edge and the plate slides along the counter to him",
+    "5.8-6.6s he holds the plate at full height; caption plate rises"
+   ],
+   "composition": "Headline top fifth. Counter edge a hard horizontal band at y=1080 across the full width, floor line at y=1420. Ollie at x=330 on the floor line, scaling about his feet from 300px tall down to 110px. Covered plate at x=820 on the counter, motionless until the final slide. Four faint notch ticks up the left margin. Caption plate at y=1600.",
+   "mascot": "yes — Ollie is the customer and the measuring stick; he is the only thing in frame that changes size",
+   "primitives": [
+    "long counter edge band",
+    "covered plate with domed lid",
+    "short straight shout stroke",
+    "notch tick marks",
+    "floor line",
+    "counter flap",
+    "Ollie"
+   ],
+   "palette": "Zambian green counter with a black under-shadow and a copper rim on the plate lid. Shout strokes hot flag red-orange, the only warm colour, alive for two frames each. Ollie keeps his orange unchanged so scale is the single variable the eye is given.",
+   "why_distinct": "The batch's only scale comparison against an inert reference: one fixed horizontal line and one character changing height against it. Sound is never drawn as a thing that flies or lands, and unlike Sierra Leone nothing is carried and no posture bends — the body stays the same shape and only its size changes."
+  },
+  {
+   "id": "47",
+   "country": "Haiti",
+   "name": "shout-lasso",
+   "metaphor": "On a tap-tap the phrase is the brake cable. A wave does nothing and the bus blows past. The shout leaves Ollie as four physical syllable links chained together, hooks the rear bumper and yanks the bus to a stop on its suspension.",
+   "mechanic": "A painted tap-tap crosses the frame at speed with motion streaks. Ollie waves and is simply passed, arm drooping in the dust. A second tap-tap enters; this time he plants his feet and four syllable links launch in sequence, chained by a taut line, flying after the bus. The final link hooks the rear bumper, the chain snaps tight, the bus nose-dives on its front suspension, the rear lifts and it rocks back level. The rear door swings open, the chain slackens into a gentle curve, and Ollie trots along it to board.",
+   "beats": [
+    "0.0-1.1s a tap-tap tears past at speed; Ollie waves from the kerb and is ignored, dust puff",
+    "1.1-2.0s a second tap-tap enters and Ollie plants his feet",
+    "2.0-3.0s four syllable links fire out in sequence on a chain, flying after the bus",
+    "3.0-3.8s the last link hooks the rear bumper, the chain snaps taut, the bus nose-dives and rocks back level",
+    "3.8-5.0s the bus settles, the rear door swings open and the chain slackens into a curve",
+    "5.0-6.6s Ollie trots along the slack chain to board; caption plate rises"
+   ],
+   "composition": "Headline top fifth. Road surface at y=1180 with the tap-tap in profile in the middle band, about 700px long, moving right. Ollie on the kerb at (140,1120). The chain arcs from his mouth height up over the road down to the bumper. Caption plate at y=1620.",
+   "mascot": "yes — Ollie waves uselessly in the first act, plants his feet in the second, then boards along the slack chain",
+   "primitives": [
+    "tap-tap bus in profile with painted roof panels and rear door",
+    "road strip and kerb",
+    "motion streak line",
+    "dust puff",
+    "syllable link block",
+    "chain line",
+    "suspension bounce",
+    "Ollie"
+   ],
+   "palette": "Haitian blue and red bus panels with hot yellow and white pattern bands. The chain and syllable links bright yellow so the shout is the loudest thing in frame. Road and kerb muted grey.",
+   "why_distinct": "Force applied to a moving mass — a lasso, an impact and a rebound. The batch's only vehicle and only chain; nothing scrolls past a static character, the character stays put and stops a moving object."
+  },
+  {
+   "id": "48",
+   "country": "Afghanistan",
+   "name": "word-roots",
+   "metaphor": "The thank-you is not carried, it is grown. Tashakor and manana are rooted in the ground you happen to be standing on: take a step and the stem behind you folds back into the soil while a different one pushes up under your feet.",
+   "mechanic": "A soil band runs across the middle, filled two-tone with a soft feathered join at the centre. Ollie stands on the cool indigo left; the soil swells and a stem pushes up beside him, its bud opening into a plate reading tashakor. He steps right and the instant his weight leaves, that stem folds back down and the soil closes over the plate. Standing over the join he gets a stem that rises and forks into two heads carrying both words at once. He steps into the ochre band and a stem rises and opens manana while the forked stem folds away, rise and fold timed as one motion trading places. Finally the soil turns semi-transparent to reveal one continuous root network under both colours.",
+   "beats": [
+    "0.0-1.1s a soil band with a feathered two-tone join draws in, Ollie standing on the cool indigo left side",
+    "1.1-2.2s the soil swells and a stem rises beside him, its bud opening into a plate reading tashakor",
+    "2.2-3.2s he steps right, the stem folds back down and the soil closes over the plate behind him",
+    "3.2-4.4s standing over the join a stem rises and forks, both words up at once, each half-lit",
+    "4.4-5.5s he steps into the ochre band, a stem rises and opens manana while the forked stem folds away",
+    "5.5-6.6s the soil goes semi-transparent to show one continuous root network under both bands; caption plate rises"
+   ],
+   "composition": "Headline top fifth. Soil band full width y=1150-1400 with the feathered join centred on x=540 across about 160px. Ollie walks along the top of the band from x=260 to x=800. Stems rise to bud plates at about y=820, each plate roughly 380px wide. In the final beat roots are drawn y=1180-1400. Caption plate at y=1620.",
+   "mascot": "yes — Ollie is the traveller; he never speaks and never carries a word, he only changes where he is standing",
+   "primitives": [
+    "soil band with feathered two-tone fill",
+    "rising stem with one leaf",
+    "closed bud opening into a word plate",
+    "forked twin-headed stem",
+    "closed soil seam",
+    "root network lines",
+    "Ollie"
+   ],
+   "palette": "Cool indigo clay left, warm ochre sand right, feathered over 160px. Each word plate takes the colour of the soil it grew out of, which is the whole read. Stems and roots a single Afghan red so the underground network reads as one system feeding both sides.",
+   "why_distinct": "Growth and retraction keyed to footfall, with the meaning in the fold-away: the word does not come with him. The batch's only scene where the ground is the actor, and unlike Palau's clamped growth nothing here is stopped — the stems complete and then withdraw."
+  },
+  {
+   "id": "49",
+   "country": "Cape Verde",
+   "name": "chatter-snuff",
+   "metaphor": "Chatter is visible clutter hanging in the air of a bar. The first note leaves the guitar as a spreading ring that snuffs every squiggle it touches into a dot that sinks onto a tabletop. One squiggle keeps jittering after everything else has settled — that is the tourist, and everyone can see him.",
+   "mechanic": "A dim room is packed with about twenty-four jagged chatter squiggles jittering above the tables. A warm note leaves the guitar's soundhole as a thin expanding ring; every squiggle the ring passes collapses into a small round dot that sinks and rests on the nearest tabletop. After the first sweep one squiggle at the near-left table survives, still jittering, now the brightest and only moving thing in a still room. The second ring reaches it and it collapses too, leaving a field of resting dots and a single long melody ribbon arcing across the top of the frame.",
+   "beats": [
+    "0.0-1.0s a dim bar, two dozen jagged chatter squiggles jitter thickly above the tables",
+    "1.0-1.6s a warm note leaves the guitar's soundhole as a thin expanding ring",
+    "1.6-3.4s the ring sweeps outward, each squiggle it touches collapsing into a dot that sinks onto a table",
+    "3.4-4.4s one squiggle at the near-left table survives and keeps jittering, alone in the stillness",
+    "4.4-5.4s a second ring reaches it, it collapses and sinks; the room is a field of still dots",
+    "5.4-6.6s one long unbroken melody ribbon arcs across the top of the frame; caption plate rises"
+   ],
+   "composition": "Headline top fifth. Bar interior in flat elevation: three round tables with glasses along y=1200-1330, a low stage right with a guitar on a stool and a mic stand, no player. The air where the chatter lives is y=600-1100. Rings originate at the soundhole around (860,1080). Caption plate at y=1620.",
+   "mascot": "absent — this room belongs to the singer and the listeners",
+   "primitives": [
+    "round bar table with glasses",
+    "low stage platform",
+    "acoustic guitar body with soundhole",
+    "stool",
+    "mic on a stand",
+    "jagged chatter squiggle",
+    "small round dot",
+    "expanding thin ring",
+    "long melody ribbon"
+   ],
+   "palette": "Deep night blue room, almost monochrome. Chatter squiggles cold pale grey. Guitar and rings lit in Cape Verde amber-yellow, the only warm light. The surviving lone squiggle flips to hot red for its solo beat, so the tourist is literally the one thing lit up.",
+   "why_distinct": "Subtraction by a radial sweep, ending on a single exposed offender. Against Israel's motorway, which empties lane by lane into nothing, this one converts what it removes into a resting residue and finishes by singling one object out with colour."
+  },
+  {
+   "id": "50",
+   "country": "Pakistan",
+   "name": "wallet-repel",
+   "metaphor": "Money and hospitality have the same polarity. The further the banknote rises out of the wallet, the further the dishes slide away — offering to pay does not add to the meal, it physically empties it.",
+   "mechanic": "A long cloth spread lies across the middle, loaded with dishes and a pouring teapot. A wallet slides in from the guest edge and opens; a banknote begins to rise. Every dish slides outward by exactly the distance the note rises, so the two are visibly geared together. As the mat empties its warm green cools to grey and a hairline crack opens down the centre. At full note height the cloth is bare and cracked. Then the note drops, the wallet snaps shut and slides off-frame, the crack seals, colour floods back and every dish rushes home, followed by an extra dish and a second teapot landing from the host's side.",
+   "beats": [
+    "0.0-1.0s dishes settle onto a warm cloth spread, the teapot pouring a thin stream into a cup",
+    "1.0-2.2s a wallet slides in from the left edge and opens, a banknote starts to rise",
+    "2.2-3.4s each dish slides away in exact proportion to the note's height, the cloth cools to grey, a crack opens",
+    "3.4-4.2s the note reaches full height, the cloth is bare and the crack is wide",
+    "4.2-5.4s the note drops, the wallet snaps shut and slides off-frame, the crack seals and every dish rushes home",
+    "5.4-6.6s an extra dish and a second teapot land from the host's side, more than before; caption plate rises"
+   ],
+   "composition": "Headline top fifth. Cloth spread full width y=1000-1200, drawn flat and slightly top-down so the dishes read as a row of circles and rounded shapes. Guest side left, host side right. Wallet enters at (60,1080). Banknote rises y=1080 to y=780. Caption plate at y=1600.",
+   "mascot": "absent",
+   "primitives": [
+    "long cloth spread with woven border",
+    "covered pot",
+    "flatbread disc",
+    "bowl of rice",
+    "teapot with spout",
+    "small cup",
+    "pouring stream",
+    "wallet",
+    "banknote rectangle",
+    "hairline crack"
+   ],
+   "palette": "Deep Pakistan green cloth with a white woven border, dishes warm cream and copper. As the note rises the cloth desaturates to grey and the dishes lose their rim light; the return floods back to green in under half a second so the recovery reads as relief.",
+   "why_distinct": "A repulsion field with hard causal gearing — one object's rise directly drives everything else away — then an overshoot on the return. Of the force scenes it is the only one where the force is invisible and acts at a distance, and the only scene whose hero act is a withdrawal."
+  }
+ ],
+ "families": [
+  {
+   "family": "chain reaction and relay",
+   "ids": [
+    "13",
+    "25"
+   ]
+  },
+  {
+   "family": "force and impact",
+   "ids": [
+    "42",
+    "47",
+    "50"
+   ]
+  },
+  {
+   "family": "assembling",
+   "ids": [
+    "16",
+    "37",
+    "44"
+   ]
+  },
+  {
+   "family": "disassembling",
+   "ids": [
+    "12",
+    "30",
+    "49"
+   ]
+  },
+  {
+   "family": "filling and overflow",
+   "ids": [
+    "18",
+    "19"
+   ]
+  },
+  {
+   "family": "transforming into another thing",
+   "ids": [
+    "15",
+    "31",
+    "32"
+   ]
+  },
+  {
+   "family": "sorting and grouping",
+   "ids": [
+    "21",
+    "40"
+   ]
+  },
+  {
+   "family": "a pattern that breaks",
+   "ids": [
+    "17"
+   ]
+  },
+  {
+   "family": "reveal by masking",
+   "ids": [
+    "28",
+    "43"
+   ]
+  },
+  {
+   "family": "cutaway or cross-section",
+   "ids": [
+    "24"
+   ]
+  },
+  {
+   "family": "journey along a line",
+   "ids": [
+    "20",
+    "27"
+   ]
+  },
+  {
+   "family": "a diagram that draws itself",
+   "ids": [
+    "23"
+   ]
+  },
+  {
+   "family": "rhythm and pulse",
+   "ids": [
+    "22",
+    "45"
+   ]
+  },
+  {
+   "family": "comparison of scale",
+   "ids": [
+    "46"
+   ]
+  },
+  {
+   "family": "mirroring and symmetry",
+   "ids": [
+    "36"
+   ]
+  },
+  {
+   "family": "boundary and limit",
+   "ids": [
+    "14",
+    "33"
+   ]
+  },
+  {
+   "family": "zoom from macro to micro",
+   "ids": [
+    "26"
+   ]
+  },
+  {
+   "family": "progressive illumination",
+   "ids": [
+    "11"
+   ]
+  },
+  {
+   "family": "balance and scales",
+   "ids": [
+    "29"
+   ]
+  },
+  {
+   "family": "countdown and gauge",
+   "ids": [
+    "38"
+   ]
+  },
+  {
+   "family": "splitting and division",
+   "ids": [
+    "35"
+   ]
+  },
+  {
+   "family": "growth and retraction",
+   "ids": [
+    "48"
+   ]
+  },
+  {
+   "family": "stillness and withheld motion",
+   "ids": [
+    "34",
+    "39"
+   ]
+  }
+ ],
+ "primitives": [
+  "Ollie the round orange mascot",
+  "Ollie asleep with Z's",
+  "faceless figure with dome head",
+  "bent body polygon",
+  "plain legs-and-shorts silhouette",
+  "head pad ring",
+  "hard shadow ellipse",
+  "ground line",
+  "floor line",
+  "horizon line",
+  "counter line",
+  "paving slab grid",
+  "paving joints",
+  "laterite road and verge band",
+  "soil band with feathered two-tone fill",
+  "tilled soil strip",
+  "sand line",
+  "sand ripple line",
+  "cracked ground plate polygon",
+  "ocean band",
+  "water channel band",
+  "flat shore mass",
+  "waterline",
+  "wake line",
+  "scrolling sine wave stroke",
+  "concentric ripple arcs",
+  "expanding thin ring",
+  "impact ring",
+  "pulse ring",
+  "halo ring",
+  "spotlight ellipse",
+  "dust puff ellipses",
+  "sand puff ellipses",
+  "gold glow rays",
+  "oven glow",
+  "warm window glow",
+  "night valley plate",
+  "alpine ridge silhouette",
+  "palm silhouette",
+  "palm frond",
+  "grass tuft",
+  "coral fan",
+  "fish",
+  "turtle",
+  "cow",
+  "sun disc",
+  "moon disc",
+  "teardrop shape",
+  "coin disc with struck rim",
+  "dashed arc track",
+  "dashed route line",
+  "dashed border line",
+  "dashed crease line",
+  "persistent trail stroke",
+  "curved bypass arc",
+  "thin arc-stroke",
+  "cord or wire path",
+  "chain line",
+  "taut thread",
+  "continuous gold stroke path",
+  "vine path with ankle band",
+  "coil of vine",
+  "wooden tower lattice",
+  "depth gauge bar",
+  "notch tick marks",
+  "measuring caliper rule with end bars",
+  "scan bar",
+  "spark blob with trailing glow",
+  "strain zigzag",
+  "motion streak line",
+  "short straight shout stroke",
+  "syllable link block",
+  "jagged chatter squiggle",
+  "small round dot",
+  "marching dot",
+  "torch beam cone",
+  "audio waveform bar",
+  "melody ribbon",
+  "steam curl ribbon",
+  "liquid stream arc path",
+  "liquid fill level rect",
+  "flat facade block with window grid",
+  "house with square window",
+  "hotel tower block with window grid",
+  "barn",
+  "low stage platform",
+  "market rail with hooks",
+  "conveyor belt with roller ticks",
+  "counter edge band",
+  "counter flap",
+  "open window rectangle with sill",
+  "terraced front door with letterbox and step",
+  "door with a small bell",
+  "doorway post",
+  "stone gatepost with slat mouths",
+  "sliding stone slat",
+  "turnstile arms",
+  "vaulted ceiling panel with fresco grid",
+  "domed clay oven with arched mouth",
+  "trapezoid wall flap",
+  "pitched roof",
+  "square window",
+  "wall shelf with bracket",
+  "hanging lamp on a cord",
+  "low chest with front panels",
+  "wall-hung rug with diamond motif",
+  "long side-on table with cloth",
+  "long cloth spread with woven border",
+  "low tray",
+  "shallow tray trapezoid",
+  "oval platter with rim",
+  "bench",
+  "stool",
+  "four-leg chair with back rungs",
+  "velvet rope and posts",
+  "string light line with bulb circles",
+  "shopfront row with awnings",
+  "scooter",
+  "road strip and kerb",
+  "six-lane road slab",
+  "dashed lane markings",
+  "overhead gantry sign",
+  "car rectangle with windscreen notch",
+  "bicycle",
+  "bus in side cutaway",
+  "tap-tap bus in profile",
+  "driver's seat with steering circle",
+  "passenger seat shape",
+  "double-ended canoe hull",
+  "outrigger float with struts",
+  "mast line",
+  "triangular sail",
+  "sampan hull with mast and awning",
+  "cruise liner hull with funnels",
+  "trawler net arc",
+  "jet silhouette",
+  "marker post",
+  "signpost with rounded-rect board",
+  "blank board back with batten strokes",
+  "nameplate rounded rect",
+  "word slab with cut socket",
+  "solid letter block",
+  "large printed digit row",
+  "gold rule line",
+  "rounded-rect label chip",
+  "name chip that tears",
+  "price tag with string",
+  "prize plate",
+  "badge tile",
+  "teapot with spout and lid",
+  "shallow piala bowl",
+  "carved bowl",
+  "bowl of rice",
+  "covered pot",
+  "covered plate with domed lid",
+  "flatbread disc",
+  "small cup and saucer",
+  "tumbler",
+  "wine carafe",
+  "small round meze dish",
+  "glass",
+  "fork",
+  "plate",
+  "chopsticks",
+  "kettle with spout and handle",
+  "gourd with bombilla line",
+  "round loaf",
+  "bread peel shaft and paddle",
+  "whole fish with fin, gill and eye",
+  "spine line with rib ticks",
+  "bean shape",
+  "wooden spoon",
+  "flat sandal",
+  "woven basket",
+  "beaded necklace",
+  "red turaco feather",
+  "leopard-spot hide swatch",
+  "Nguni royal shield",
+  "headband",
+  "conical Basotho hat with spiral finial",
+  "rolled blanket cylinder",
+  "flat striped blanket panel",
+  "stripe bands",
+  "red cloth square with fold creases",
+  "ribbon cloth path",
+  "knot lozenge",
+  "checkerboard fill",
+  "pointed tie blade",
+  "shirt collar V",
+  "fold crease line",
+  "t-shirt silhouette",
+  "extendable garment hem",
+  "trousers",
+  "shirt with collar",
+  "jacket with lapels",
+  "fedora",
+  "two-tone brogue shoe",
+  "cane",
+  "pocket square",
+  "cupped palm crescent",
+  "stem with flower head",
+  "forked twin-headed stem",
+  "closed bud word plate",
+  "root network lines",
+  "paper cone wrap",
+  "square pairing bracket",
+  "rounded headstone",
+  "heart icon",
+  "thermometer",
+  "sticking plaster",
+  "rounded pill token",
+  "rounded lozenge chip with tick",
+  "plain document rectangle",
+  "receipt sheet with ragged tear edge",
+  "printed line rows",
+  "till printer box with slot",
+  "wallet",
+  "banknote rectangle",
+  "hairline crack",
+  "suitcase with handle and clasps",
+  "folded garment rectangle",
+  "rounded-rect bundle with tie band",
+  "bin with hinged lid",
+  "sealed box with hinged gate",
+  "chute ramp",
+  "open pocket trapezoid",
+  "pearl circle",
+  "concentric ring cross-section",
+  "solid bead core disc",
+  "broad low triangle outline",
+  "narrow steep stepped triangle",
+  "island silhouette",
+  "island outline pair",
+  "sea ground band",
+  "large translucent circle",
+  "small dot-cluster mark",
+  "intersection lens",
+  "punched hole",
+  "thin leader line with label plate",
+  "leaf blob cluster",
+  "flat wall panel",
+  "dashed elastic ghost line",
+  "balance scale post, beam and pans",
+  "hanger lines",
+  "offering bowl",
+  "rounded stone",
+  "loose rock",
+  "tree trunk",
+  "low earth mound",
+  "fence stake",
+  "footprint mark",
+  "acoustic guitar body with soundhole",
+  "mic on a stand",
+  "steelpan ellipse",
+  "crayon nib",
+  "wobbly wax line",
+  "scanner portal arch",
+  "dark caption plate"
+ ]
+}

@@ -66,6 +66,7 @@ public func ollie(_ c: CGContext, feet: CGPoint, scale: CGFloat, expr: OllieExpr
                   pose: OlliePose = .idle, lean: CGFloat = 0, blink: CGFloat = 0,
                   look: CGPoint = .zero, spin: CGFloat = 0, squash: CGFloat = 0,
                   limbs showLimbs: Bool = true, shadow: Bool = true,
+                  rim: CGColor? = nil, rimWidth: CGFloat = 13,
                   canvasHeight H: CGFloat) {
     let R: CGFloat = 150                    // sphere radius in local units
     let cy: CGFloat = R + 46                // sphere centre above the feet
@@ -89,7 +90,15 @@ public func ollie(_ c: CGContext, feet: CGPoint, scale: CGFloat, expr: OllieExpr
     // ---- legs ----
     // A head-and-shoulders portrait wants the sphere alone; arm and leg stubs entering a circular
     // avatar mask read as handles rather than limbs.
+    //
+    // The optional rim is not decoration. OLLIE_LIMB is #8E3417, and on any ground within a shade
+    // or two of it the arms and legs disappear completely while the face stays put — which reads
+    // as a mascot drawn without limbs. A die-cut edge makes the character legible on any colour.
     if showLimbs { for dx in [CGFloat(-52), CGFloat(52)] {
+        if let rim {
+            oCap(c, CGPoint(x: dx, y: cy - R + 26), CGPoint(x: dx, y: 22), 24 + rimWidth, rim)
+            oEll(c, CGPoint(x: dx + (dx < 0 ? -6 : 6), y: 16), 28 + rimWidth, 14 + rimWidth, rim)
+        }
         oCap(c, CGPoint(x: dx, y: cy - R + 26), CGPoint(x: dx, y: 22), 24, OLLIE_LIMB)
         oEll(c, CGPoint(x: dx + (dx < 0 ? -6 : 6), y: 16), 28, 14, OLLIE_INK)
     } }
@@ -120,6 +129,24 @@ public func ollie(_ c: CGContext, feet: CGPoint, scale: CGFloat, expr: OllieExpr
     }
 
     func limbs() {
+        // Rim first, as a complete second pass: stroking each piece as it is drawn would let the
+        // next piece's rim cut a pale notch across the arm it overlaps.
+        if let rim {
+            for (i, h) in [handL, handR].enumerated() {
+                let shoulder = CGPoint(x: i == 0 ? -R + 16 : R - 16, y: cy - 16)
+                oCap(c, shoulder, h, 26 + rimWidth, rim)
+                oEll(c, h, 32 + rimWidth, 32 + rimWidth, rim)
+                if pose == .point && i == 1 {
+                    oCap(c, h, CGPoint(x: h.x + 48, y: h.y + 10), 19 + rimWidth, rim)
+                }
+                if pose == .presentLeft && i == 0 {
+                    oCap(c, h, CGPoint(x: h.x - 44, y: h.y + 18), 19 + rimWidth, rim)
+                }
+                if pose == .presentRight && i == 1 {
+                    oCap(c, h, CGPoint(x: h.x + 44, y: h.y + 18), 19 + rimWidth, rim)
+                }
+            }
+        }
         for (i, h) in [handL, handR].enumerated() {
             let shoulder = CGPoint(x: i == 0 ? -R + 16 : R - 16, y: cy - 16)
             oCap(c, shoulder, h, 26, OLLIE_LIMB)
@@ -141,6 +168,7 @@ public func ollie(_ c: CGContext, feet: CGPoint, scale: CGFloat, expr: OllieExpr
     // ---- the sphere ----
     let centre = CGPoint(x: 0, y: cy)
     let space = CGColorSpace(name: CGColorSpace.sRGB)!
+    if let rim { oEll(c, centre, R + rimWidth, R + rimWidth, rim) }
     c.saveGState()
     c.addPath(CGPath(ellipseIn: CGRect(x: -R, y: cy - R, width: R * 2, height: R * 2),
                      transform: nil))
